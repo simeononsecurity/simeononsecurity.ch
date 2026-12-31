@@ -101,7 +101,7 @@ After calculating ALE, you choose one of four responses:
 
 A **Business Impact Analysis (BIA)** identifies critical processes and quantifies what downtime costs. Key outputs:
 
-- **RTO** (Recovery Time Objective) — maximum tolerable downtime before business impact becomes unacceptable.
+- **RTO** (Recovery Time Objective): the target time for restoring a system or resource after disruption. Set the target inside the business downtime limit.
 - **Maximum tolerable downtime (MTD)** covers the entire business interruption. Apply the RTO above to the system resource. Reserve time within the MTD for work after restoration, such as reconciling orders. [NIST SP 800-34 Rev. 1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
 - **RPO** (Recovery Point Objective) — maximum acceptable data loss measured in time.
 - **MTBF** (Mean Time Between Failures) — average uptime between failures; higher is better.
@@ -110,6 +110,8 @@ A **Business Impact Analysis (BIA)** identifies critical processes and quantifie
 The BIA feeds directly into [Security Architecture](/casp-plus/security-architecture/) decisions about redundancy and recovery design.
 
 **Separate the recovery target from the impact limit (1.2).** If a warehouse tolerates six hours of downtime and needs two hours to reconcile orders, set the system recovery time objective at four hours or less. A 15-minute recovery point objective separately limits how far back the restored records should go.
+
+**Score the warehouse drill (1.2).** The outage begins at 08:00. The application returns at 11:30, reconciliation ends at 14:15, and the newest restored order is from 07:40. The 3-hour-30-minute restore meets the four-hour RTO. The 6-hour-15-minute interruption misses the six-hour business limit, and the 20-minute data gap misses the 15-minute RPO. Ask separate owners to reduce reconciliation time and verify the backup or replication schedule.
 
 **Compare the change in expected loss.** A safeguard lowers estimated annual loss from $50,000 to $20,000 at an annual cost of $24,000. The expected net benefit is $6,000. Revisit the decision if frequency estimates change, residual risk exceeds tolerance or a contract mandates the safeguard.
 

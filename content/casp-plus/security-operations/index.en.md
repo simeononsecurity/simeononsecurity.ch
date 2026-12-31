@@ -115,7 +115,7 @@ You fix root causes. Controls that treat symptoms leave the underlying vulnerabi
 - **Input validation** rejects malformed input at ingestion. Drives SQL injection and command injection prevention.
 - **Output encoding** neutralizes data before rendering. Stops stored and reflected XSS.
 - **Parameterized queries / prepared statements** prevent SQL injection by separating code from data.
-- **CSRF tokens** verify that a state-changing request originated from the legitimate UI.
+- **CSRF protection** for cookie-authenticated state changes includes server-side checks for the expected token on each covered endpoint.
 - **CSRF tokens** help verify that a request carries an expected session-associated token, but do not prove user intent or a legitimate UI origin.
 - **Least privilege** limits the blast radius of any compromised component.
 - **Secrets management** keeps API keys and credentials in a vault (HashiCorp Vault, AWS Secrets Manager), not in code.
@@ -178,7 +178,7 @@ You share IOCs in standard formats so automation and partner organizations can a
 |----------|------|--------|
 | **STIX 2.1** | Structured language to describe threat objects, relationships, and campaigns | JSON |
 | **TAXII 2.1** | API-based transport protocol for distributing STIX bundles | REST/HTTPS |
-| **Sigma** | Generic log-based detection rule format convertible to any SIEM | YAML |
+| **Sigma** | Log-based detection rule format. Deployment needs a compatible backend and matching log fields. | YAML |
 | **YARA** | Pattern matching to identify malware files and processes by strings or byte patterns | Custom |
 | **Snort / Suricata** | Network intrusion detection signatures | Rule-based |
 
@@ -224,7 +224,7 @@ Evidence must be collected from most volatile to least volatile to maximize what
 
 | Order | Data type | How to collect |
 |-------|-----------|---------------|
-| 1 | CPU registers, cache | Memory acquisition tool (Volatility/LiME) |
+| 1 | CPU registers, cache | Platform-specific capture with documented register or cache support |
 | 2 | RAM contents | Live memory dump |
 | 3 | Network connections, ARP table | `netstat`, `ss`, `arp -a` |
 | 4 | Running processes | `ps`, `tasklist`, process tree |
@@ -233,9 +233,11 @@ Evidence must be collected from most volatile to least volatile to maximize what
 | 7 | Logs and config | Copy log files; preserve timestamps |
 | 8 | Archived / remote logs | SIEM export, cloud log archive |
 
-*An analyst who reboots before capturing memory loses everything above line 5. Order of volatility is a tested concept.*
+*A reboot changes or clears live artifacts such as active processes, in-memory buffers and open connections. Check saved captures and external records for independent evidence.*
 
 Rebooting destroys the previous live state. Copies already captured by authorized tools or independent telemetry sources still provide evidence. Verify which records survived. Acquire memory with a supported collection tool before using an analyzer such as Volatility. CPU registers and cache require separate hardware or platform support.
+
+**Choose the evidence after a restart (4.4).** A dispatch workstation restarted before responders arrived. The endpoint collector retained a process record from one minute before restart, and a switch retained connection metadata. Preserve both and record each source's clock offset. Mark the prior memory image unavailable. The process record supports a reported execution, and the switch record supports observed traffic. Neither establishes the contents of the old process memory.
 
 ### Forensic Analysis Techniques
 

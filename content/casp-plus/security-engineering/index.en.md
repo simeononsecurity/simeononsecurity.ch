@@ -114,7 +114,7 @@ You troubleshoot and harden the protocols that keep traffic authentic and confid
 
 | Technology | Protects | Troubleshooting tip |
 |-----------|----------|---------------------|
-| **DNSSEC** | DNS integrity; prevents record spoofing | Check signature validation with `dig +dnssec` |
+| **DNSSEC** | DNS data origin authentication and integrity | Ask a trusted validating resolver over a protected path and check its validation result |
 | **SPF** | Authorizes sending IPs for a domain | Too many DNS lookups (>10) cause permerror |
 | **DKIM** | Signs email messages cryptographically | Key rotation must sync with DNS TTL |
 | **DMARC** | Instructs receivers on SPF/DKIM failures | Start with `p=none` to observe, then enforce |
@@ -131,6 +131,8 @@ dig +short TXT selector1._domainkey.example.com
 ```
 
 **Read DNS and email results separately (3.3).** Asking for DNSSEC records alone leaves validation unproven. Check the result from a trusted validating resolver over a protected path. For email, an SPF pass for a mail provider's unrelated domain leaves the visible sender unverified. DMARC passes when at least one successful SPF or DKIM identity aligns with the visible From domain.
+
+**Compare two resolver records (3.3).** A lab DNS response contains signature records. The record lacks a validation outcome. A report from the approved validating resolver marks the same answer set as authenticated. Use the second record as evidence of validation after checking its source, protected transport and query time. Preserve both records and investigate if the two reports concern different names, answer sets or time windows.
 
 ### Narrow a network fault after a change (3.3)
 
@@ -213,7 +215,7 @@ The **Purdue Model** (ICS reference architecture) organizes OT into five levels:
 
 Treat the limitations below as risks to verify for each model. Check who has permission to install updates and whether the device supports disabling unused network interfaces. [NISTIR 8259A](https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8259A.pdf) lists both capabilities.
 
-- **IoT devices** ship with weak defaults, minimal update mechanisms, and no EDR. Segment them on a dedicated VLAN and monitor traffic behavior.
+- **IoT devices** vary in default configuration, update support and endpoint telemetry. Verify each model, restrict its permitted network paths and monitor traffic from its segment.
 - **SoC and embedded systems** have constrained resources. Secure the network perimeter around them and apply firmware signing.
 
 **Separate telemetry from device-state evidence (3.5).** A room sensor sends readings every minute, but its last configuration report predates a scheduled update. Record the readings as current telemetry and the configuration as unverified. Ask for a dated post-update device report and compare its installed revision with the approved revision. Check endpoint detection coverage separately. [NIST IoT cybersecurity state awareness catalog](https://pages.nist.gov/IoT-Device-Cybersecurity-Requirement-Catalogs/technical/state/)
@@ -294,7 +296,7 @@ Quantum computers running Shor's algorithm can break RSA, ECC, and Diffie-Hellma
 | **Key transport** | RSA-OAEP or ML-KEM | Asymmetric; keeps the key secret |
 | **Digital signatures** | ECDSA or ML-DSA | Non-repudiation and integrity |
 | **Password storage** | Argon2id | Memory-hard; resists GPU cracking |
-| **Sensitive data in database** | Tokenization | Token has no mathematical relation to original |
+| **Sensitive data in database** | Tokenization | Replaces a sensitive value with a surrogate. Check who holds any lookup or reversal capability. |
 | **Software distribution** | Code signing (Authenticode, GPG) | Checks integrity and the signing key. Validate signer identity and key control separately. |
 | **Long-term data confidentiality** | Post-quantum hybrid | Combine classical + PQC during migration period |
 

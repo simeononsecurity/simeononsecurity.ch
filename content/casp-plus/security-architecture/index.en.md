@@ -29,7 +29,7 @@ You place controls where traffic flows so each inspects the traffic it is design
 | **Firewall** | Network boundary and segment boundaries | Filters traffic by rule; stateful or stateless |
 | **IPS** | Inline on critical paths | Detects and blocks attacks in real time |
 | **IDS** | Tap or SPAN port | Detects and alerts without disrupting flow |
-| **WAF** | In front of web and API servers | Filters Layer 7 attacks; stops OWASP Top 10 |
+| **WAF** | In front of web and API servers | Inspects HTTP requests and applies configured application-layer rules |
 | **VPN** | At the edge for remote and site-to-site | Encrypts traffic over untrusted networks |
 | **NAC** | At access layer switches and wireless APs | Checks device health before granting network access |
 | **API gateway** | In front of microservices | Enforces auth, rate limits, and input validation |
@@ -53,15 +53,15 @@ The layout of your network defines what attackers can reach after compromising o
 
 A single point of failure ends availability. You engineer it out through redundancy.
 
-- **Load balancing** distributes traffic across servers, removes single points of failure, and enables rolling deploys.
-- **Active-active clustering** runs all nodes simultaneously and shares load. Highest availability, highest cost.
-- **Active-passive clustering** keeps standby nodes for automatic failover. Lower cost, brief failover delay.
+- **Load balancing** distributes traffic across servers and supports rolling deploys. A shared balancer still needs its own recovery or redundancy.
+- **Active-active clustering** runs multiple nodes simultaneously and shares load. Check capacity under failure and how nodes coordinate state.
+- **Active-passive clustering** keeps standby nodes for failover. Measure the switch time and check whether the standby holds current state.
 - **Recoverability** requires tested backups and runbooks. Untested backups are assumptions, not assets.
 - **Interoperability** uses open standards so heterogeneous components integrate without re-architecture.
 - **Vertical scaling** adds RAM or CPU to one server. Fast but limited.
-- **Horizontal scaling** adds servers behind a load balancer. Scales further but requires stateless application design.
+- **Horizontal scaling** adds service instances. Stateless workers may share traffic through a load balancer. Stateful services need a design for placement, consistency and recovery.
 
-*Active-active provides better performance under load. Active-passive provides simpler failover logic. The exam will present scenarios where you choose one — match availability requirement to cost.*
+*Compare both designs against the same outage, capacity and consistency targets. Include shared dependencies and recovery effort in the cost estimate.*
 
 ### Decide which state survives failover (2.1)
 
@@ -182,14 +182,16 @@ A private connection still needs access checks. If a scheduled function reads in
 You design identity so employees authenticate once and access all systems.
 
 - **Federation** extends trust across organizational boundaries using SAML assertions or OIDC tokens. A healthcare provider can federate with a partner lab without sharing passwords.
-- **SSO** lets a user authenticate once to an IdP and receive a token accepted by all connected apps.
-- **SCIM** (System for Cross-domain Identity Management) automates user provisioning and deprovisioning across systems so a terminated employee loses access everywhere within minutes.
+- **SSO** lets participating apps reuse authentication from a trusted identity provider. Each relying party checks its intended assertion or token.
+- **SCIM** (System for Cross-domain Identity Management) automates account and group updates across connected systems. Verify session revocation and check systems outside the connector's scope.
 
 **Measure revocation (2.4).** Treat removal within minutes as a target. A SCIM acknowledgment records a provisioning result. Verify when each application denies a new sign-in and when existing sessions lose access. Record both times. [SCIM user schema](https://www.rfc-editor.org/rfc/rfc7643#section-4.1.1) and [NIST session requirements](https://pages.nist.gov/800-63-4/sp800-63b.html)
 
 **Check each relying party (2.4).** Single sign-on reuses an authenticated session. Each application should validate the issuer and its own intended audience. Provisioning schedules, connector errors and existing application sessions affect removal time. After a role change, compare directory state, downstream entitlements and a request from an existing session.
 
 For example, payroll and benefits use separate [OpenID Connect clients](https://openid.net/specs/openid-connect-core-1_0.html). If an ID token lists only payroll in its audience (`aud`), benefits must reject the token even when both applications trust the same identity provider.
+
+**Record three offboarding results (2.4).** The directory disables a user at 09:00. A connector confirms the payroll account update at 09:02, a new sign-in is denied at 09:03, and an existing browser session still reads a payslip at 09:07. Record the connector update and new sign-in denial as confirmed. Mark revocation of the existing session as failed. Ask the application owner to revoke the session and confirm a subsequent request is denied.
 
 ### Reconcile physical and logical access (2.4)
 
