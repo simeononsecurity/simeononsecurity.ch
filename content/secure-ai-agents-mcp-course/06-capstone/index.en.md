@@ -1,7 +1,7 @@
 ---
 title: "Capstone: Review a Secure Agent and MCP Design"
 date: 2026-10-10
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Produce and evaluate a review-ready security package for an AI agent with MCP tools."
@@ -64,7 +64,7 @@ Do not connect a live issue service. Treat the capstone as a design and local po
 
 The simulator counts successful actions on one **Policy** instance. After the first approved comment, four more approved comments bring the counter to five. The sixth receives `deny_rate`. The counter has no time window and resets with a new instance. In your proposed service design, specify which identity shares a limit, when the window resets, and how concurrent workers share the count.
 
-The nine printed cases also leave **approval expiry** untested. The script defines `deny_expired`, but no named case waits for expiry. Record expiry as a separate evidence gap. Keep proposed downstream event fields separate from the local decisions in your package.
+The default nine cases leave **approval expiry** untested. Run [the boundary cases](/secure-ai-agents-mcp-course/04-attack-defense-lab/#test-the-approval-boundary-and-run-limit) to verify approval before, at and after expiry, plus each of the six quota decisions. Save the boundary output in **`attack-test.md`** if you claim these checks. If you skip boundary mode, record expiry as an evidence gap. Keep proposed downstream event fields separate from the local decisions in your package.
 
 ## Decision Rubric
 

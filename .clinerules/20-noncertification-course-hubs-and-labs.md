@@ -40,6 +40,9 @@ each assessed skill otherwise requiring a cloud account, SIEM, MCP server or ext
 - Reject input/output path collisions and existing evidence files before writing or removing files.
 - Run every fixture on a fresh temporary local copy. Record expected and observed decisions
   and exit code. Check allow, deny, revocation and cleanup wherever claimed.
+- Use a controlled clock for expiry and timeout boundaries. Check the last
+  allowed state and the first denied state without waiting on the wall clock.
+  Run the documented default command when adding another exercise mode.
 
 ## Cross-Page Consistency
 

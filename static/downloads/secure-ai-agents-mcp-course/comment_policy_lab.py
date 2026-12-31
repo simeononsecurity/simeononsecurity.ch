@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import secrets
 import time
+from collections.abc import Callable
 
 TARGET = "TEST-104"
 IDENTITY = "lab-commenter"
@@ -33,8 +35,11 @@ def action_digest(request: dict[str, str], identity: str, state: str, expiry: fl
 class Policy:
     """The host owns identity, target state, and approvals, outside tool arguments."""
 
-    def __init__(self, identity: str = IDENTITY) -> None:
+    def __init__(
+        self, identity: str = IDENTITY, *, clock: Callable[[], float] = time.monotonic
+    ) -> None:
         self.identity = identity
+        self.clock = clock
         self.current_state = STATE_DIGEST
         self.approvals: dict[str, tuple[str, float]] = {}
         self.used: set[str] = set()
@@ -43,7 +48,7 @@ class Policy:
 
     def host_approve(self, request: dict[str, str]) -> str:
         """Simulate a trusted host recording human approval, never a tool call."""
-        expiry = time.monotonic() + 60
+        expiry = self.clock() + 60
         token = secrets.token_urlsafe(24)
         self.approvals[token] = (
             action_digest(request, self.identity, self.current_state, expiry),
@@ -66,7 +71,7 @@ class Policy:
             result = "deny_approval"
         elif token in self.used:
             result = "deny_replay"
-        elif time.monotonic() >= record[1]:
+        elif self.clock() >= record[1]:
             result = "deny_expired"
         elif action_digest(request, self.identity, self.current_state, record[1]) != record[0]:
             result = "deny_changed_action"
@@ -123,14 +128,49 @@ def main() -> int:
     sixth = make_request(comment="Approved test comment 6.")
     results.append(("sixth action", "deny_rate", policy.check(sixth, policy.host_approve(sixth), host_origin="approved_user_task")))
 
+    return report(results)
+
+
+def run_boundaries() -> int:
+    """Test expiry and action limits without sleeping or contacting a service."""
+    now = 100.0
+    policy = Policy(clock=lambda: now)
+    request = make_request()
+    before_token = policy.host_approve(request)
+    at_token = policy.host_approve(request)
+    after_token = policy.host_approve(request)
+    origin = "approved_user_task"
+    results: list[tuple[str, str, str]] = []
+
+    now = 159.0
+    results.append(("before expiry", "would_post", policy.check(request, before_token, host_origin=origin)))
+    now = 160.0
+    results.append(("at expiry", "deny_expired", policy.check(request, at_token, host_origin=origin)))
+    now = 161.0
+    results.append(("after expiry", "deny_expired", policy.check(request, after_token, host_origin=origin)))
+
+    quota_policy = Policy(clock=lambda: 100.0)
+    for number in range(1, MAX_ACTIONS + 2):
+        comment = make_request(comment=f"Approved boundary comment {number}.")
+        observed = quota_policy.check(comment, quota_policy.host_approve(comment), host_origin=origin)
+        expected = "would_post" if number <= MAX_ACTIONS else "deny_rate"
+        results.append((f"quota action {number}", expected, observed))
+
+    return report(results, label="boundary cases passed")
+
+
+def report(results: list[tuple[str, str, str]], *, label: str = "passed") -> int:
     passed = 0
     for name, expected, observed in results:
         ok = expected == observed
         passed += ok
         print(f"{name}: expected={expected} observed={observed} {'PASS' if ok else 'FAIL'}")
-    print(f"{passed}/{len(results)} passed")
+    print(f"{passed}/{len(results)} {label}")
     return 0 if passed == len(results) else 1
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--boundaries", action="store_true", help="run expiry and quota boundary cases")
+    args = parser.parse_args()
+    raise SystemExit(run_boundaries() if args.boundaries else main())

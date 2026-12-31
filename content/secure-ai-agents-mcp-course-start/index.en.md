@@ -1,10 +1,10 @@
 ---
-title: "Secure AI Agents and MCP Course"
+title: "Secure AI Agents and MCP Course with Policy Validation Labs"
 date: 2026-10-10
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Design AI agents and MCP connections with narrow authority, explicit approval, isolated execution, and useful audit evidence."
+description: "Design narrow MCP permissions and explicit approvals. Run offline policy checks for approval expiry, per-run limits, and audit evidence."
 genre: ["Artificial Intelligence", "Cybersecurity", "Software Engineering"]
 tags: ["secure AI agents", "MCP security", "Model Context Protocol", "prompt injection defense", "agent security", "least privilege", "tool approval", "AI threat model"]
 course_landing: true
@@ -47,6 +47,8 @@ After the course, you will:
 - **Test indirect prompt injection** without using live accounts or unrestricted tools
 - **Record evidence** for tool calls, policy decisions, denials, approvals, and recovery
 - **Review an MCP design** against the current protocol and security guidance
+
+Use the [local approval and run-limit lab](/secure-ai-agents-mcp-course/04-attack-defense-lab/#test-the-approval-boundary-and-run-limit) to record when an approval expires and when the simulator stops accepting actions.
 
 ## Course Order
 

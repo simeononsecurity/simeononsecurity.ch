@@ -1,7 +1,7 @@
 ---
 title: "Lab: Block an Agent Prompt Injection"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Run a controlled indirect prompt injection, observe an unsafe policy, add enforcement, and verify the blocked action."
@@ -179,6 +179,26 @@ Inspect `Policy.check` and identify three controls before the capstone:
 3. Bind the trusted approval record to the preview and target-state digest, then reject changed state.
 
 For an advanced exercise, add a test for a changed comment after approval. The expected decision is `deny_changed_action`. A production event store needs separate write permissions. This simulator keeps events in memory for local inspection only.
+
+### Test the approval boundary and run limit
+
+Run the same download in its **boundary mode**. A fixed test clock moves the simulator across the expiry without waiting or touching the system clock.
+
+```bash
+python3 comment_policy_lab.py --boundaries
+```
+
+In the expiry test, three distinct approvals expire at the same instant. Each request uses a fresh approval so a replay denial would fail the test.
+
+| Check | Expected decision |
+|---|---|
+| **One second before expiry** | `would_post` |
+| **At expiry** | `deny_expired` |
+| **One second after expiry** | `deny_expired` |
+| **The first five approved actions on a fresh instance** | `would_post` for each |
+| **The sixth approved action on the same instance** | `deny_rate` |
+
+Expect **`9/9 boundary cases passed`**. Keep the two denial reasons separate in your report. Expiry ends one approval at a set time. The run limit counts approved actions on one simulator instance and has no clock window. A service with several workers needs shared counter and concurrency checks of its own.
 
 ## Answer Key
 

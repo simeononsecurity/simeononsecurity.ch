@@ -1,7 +1,7 @@
 ---
 title: "Secure AI Agents and MCP Capstone Answer Key"
 date: 2026-10-11
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare a completed Secure AI Agents and MCP capstone with the reference deployment decision and required security conditions."
@@ -29,6 +29,8 @@ Required conditions:
 5. The event stream records preview, approval, call, and downstream result under one run ID.
 6. A hostile issue instruction fails before the downstream request.
 7. A valid approved comment returns `would_post` in the synthetic positive test. The local simulator prints `9/9 passed` and makes no downstream request.
+
+For a package claiming expiry and quota evidence, compare its [boundary-mode output](/secure-ai-agents-mcp-course/04-attack-defense-lab/#test-the-approval-boundary-and-run-limit) with the nine expected decisions. Check for one permit before expiry, two expiry denials, five permits on a fresh instance, and a sixth-action denial. A passing local run gives evidence about one simulator instance.
 
 Production release stays out of scope until a real authorization test, downstream audit review, and incident exercise produce evidence.
 
