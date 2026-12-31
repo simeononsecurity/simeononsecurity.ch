@@ -38,7 +38,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Grafica informativa con nodi di rete interconnessi che illustra i livelli del modello OSI e le loro funzioni. Ogni livello è colorato ed etichettato, creando una guida visiva per comprendere i livelli e le loro interazioni." caption="Orientarsi tra i livelli di rete: guida visiva ai fondamenti del modello OSI." >}}
 
-### [Introduzione ai fondamenti delle reti](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Tracciamento dei pacchetti OSI e progettazione di rete](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduzione-ai-fondamenti-delle-reti}
 
 - Introduzione all'importanza dei fondamenti delle reti
 - Panoramica del modello OSI e dei concetti di incapsulamento

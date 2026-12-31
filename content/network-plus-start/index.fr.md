@@ -38,7 +38,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un graphique informatif présentant des nœuds réseau interconnectés et illustrant les couches du modèle OSI et leurs fonctions. Chaque couche est codée par couleur et étiquetée, ce qui forme un guide visuel pour comprendre les couches et leurs interactions." caption="Parcourir les couches réseau : un guide visuel des fondamentaux du modèle OSI." >}}
 
-### [Introduction aux fondamentaux des réseaux](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Suivi des paquets OSI et conception réseau](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduction-aux-fondamentaux-des-réseaux}
 
 - Introduction à l'importance des fondamentaux des réseaux
 - Panorama du modèle OSI et des concepts d'encapsulation

@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Zrozumienie modelu OSI, topologii i typów sieci"
+title: "CompTIA Network+ N10-009: Śledzenie pakietów OSI i projektowanie sieci"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Poznaj znaczenie podstaw sieci, w tym modelu OSI, topologii sieci i różnych typów sieci, dla budowania wydajnych i niezawodnych infrastruktur."
+description: "Prześledź ICMP i HTTP przez router, sprawdź przywrócenie łącza i porównaj nowoczesne projekty sieci przed egzaminem N10-009."
 genre: ["Technologia", "Tworzenie sieci", "Infrastruktura IT", "Architektura sieci", "Informatyka", "Transmisja danych", "Technologia informacyjna", "Bezpieczeństwo sieci", "Zarządzanie siecią", "Internet"]
 tags: ["podstawy sieci", "Model OSI", "topologie sieci", "typy sieci", "enkapsulacja danych", "warstwy sieci", "Topologia siatki", "topologia gwiazdy", "topologia magistrali", "topologia pierścienia", "topologia hybrydowa", "sieć peer-to-peer", "sieć klient-serwer", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hiperwizor", "łącza satelitarne", "DSL", "internet kablowy", "linia dzierżawiona", "metro-optyczny"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ Odniesienia:
 - [Model OSI według Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Jak działa Internet, Uniwersytet Stanforda](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratorium etapowe, etap 02: OSI i nowoczesne sieci
+
+Rozbuduj [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `02-before`.
+
+**Skonfiguruj i sprawdź.** Pokaż zależność między PDU, enkapsulacją oraz adresami MAC i IP. Dla SD-WAN, VXLAN, automatycznego wdrażania, zerowego zaufania, SASE, SSE, podwójnego stosu, tuneli i NAT64 połącz wymagania i oczekiwane wyniki z urządzeniami topologii.
+
+### Awaria i przywrócenie działania
+
+Wyłącz łącze SW1–R1. Porównaj gwiazdę oraz siatkę pełną i częściową. Włącz łącze i sprawdź aplikację.
+
+### Wynik do oddania i warunek zaliczenia
+
+Oddaj **`02-networking-fundamentals-osi-model-topologies-network-types.md`** z celem, objętymi węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania środowiska.
+
+**Zaliczenie.** Dokument omawia wszystkie tematy i potwierdza diagnozę, przywrócenie usługi i uporządkowanie środowiska.
+
+[Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### Sprawdź osobno ścieżkę IP i usługę WWW
+
+W **trybie symulacji** wyślij prostą PDU z PC-A do SRV1, aby utworzyć żądanie echa ICMP. Gdy brakuje odwzorowania adresu, najpierw może pojawić się ARP. Porównaj PDU na wejściu i wyjściu R1. Adresy MAC się zmieniają, a końcowe adresy IPv4 to nadal `10.10.10.10` i `10.10.30.10`. R1 zmniejsza TTL.
+
+W odrębnym teście włącz HTTP na SRV1 i otwórz `http://10.10.30.10/` w przeglądarce PC-A. Filtruj TCP i HTTP. Zapisz nawiązanie połączenia TCP, żądanie HTTP i otrzymaną stronę. Echo potwierdza osiągalność IP. Wczytana strona potwierdza przywrócenie usługi WWW. [Ćwiczenie Cisco z prostą PDU](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Ćwiczenie Cisco z symulacją HTTP](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### Porównaj awarię w różnych topologiach (cel 1.6)
+
+Zaznacz trasę od PC-A do SRV1 przez SW1 i R1. Wyłącz jedynie łącze SW1–R1. Sprawdź osiągalność IP i wyświetlenie strony przed awarią, podczas niej i po naprawie. Drugie łącze między SW1 i SW2 ma inne zadanie i nie stanowi niezależnej bramy. Narysuj siatkę częściową i pełną. Usuń kolejno jedno łącze, a potem jedyny router. Sprawdź, czy pozostaje użyteczna trasa.
+
+### Wybierz nowoczesny projekt sieci (cel 1.8)
+
+Rozwiąż przypadki na papierze. Powiąż wymagania z urządzeniami topologii. Symulator służy do śledzenia pakietów i naprawy łącza.
+
+| Wymaganie | Decyzja | Dowód akceptacji |
+|---|---|---|
+| R2 ma światłowód i łącze komórkowe, a ruch głosowy ma limit strat. | SD-WAN dobiera drogę na podstawie aplikacji i pomiarów. | Droga dla głosu zmienia się po przekroczeniu limitu strat. |
+| Dwie lokalizacje mają przedłużyć segment Ethernet najemcy. | VXLAN przenosi jego ramki przez sieć routowaną. | Identyfikator najemcy jest zgodny, a pozostali są odizolowani. |
+| Zamiennik SW2 ma pobrać zatwierdzoną konfigurację. | Automatyczne wdrożenie najpierw uwierzytelnia urządzenie. | Ewidencja i rejestracja są zgodne co do sprzętu, lokalizacji i rewizji. |
+| Zdalny operator ma mieć tylko wgląd w panel. | Zerowe zaufanie sprawdza tożsamość, urządzenie i żądaną operację. | Odczyt działa, a zmiana jest odrzucana. |
+| Użytkownicy potrzebują filtra WWW i kontroli dostępu. Oddział potrzebuje też wyboru trasy WAN. | SSE zapewnia usługi bezpieczeństwa. SASE łączy je z obsługą WAN. | Reguły bezpieczeństwa działają i oddział rejestruje wybór trasy. |
+| PC-A i SRV1 używają obu rodzin adresów w trakcie migracji. | Podwójny stos uruchamia IPv4 i IPv6 równolegle. | Usługa działa w dwóch oddzielnych testach. |
+| IPv6 musi pokonać odcinek obsługujący tylko IPv4. | Tunel IPv6 przez IPv4 łączy zgodne routery. | Zapis pokazuje zewnętrzny nagłówek IPv4 i wewnętrzny pakiet IPv6. |
+| Urządzenie tylko z IPv6 szuka usługi tylko IPv4 po nazwie. | DNS64 tworzy adres syntetyczny, a NAT64 tłumaczy przepływ. | Sprawdź odpowiedź DNS, przetłumaczony przepływ i odpowiedź usługi. |
+
+Przykład dla oddziału rozwijają [decyzje dotyczące sieci w chmurze (po angielsku)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18).
+
+### Dokumenty egzaminacyjne
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

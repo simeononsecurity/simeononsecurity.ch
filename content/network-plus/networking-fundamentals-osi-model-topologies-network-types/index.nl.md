@@ -1,9 +1,10 @@
 ---
-title: "Netwerk Plus Cursus: Het OSI-model, topologieën en netwerktypes begrijpen"
+title: "CompTIA Network+ N10-009: OSI-pakketanalyse en netwerkontwerp"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Ontdek het belang van netwerkfundamenten, waaronder het OSI-model, netwerktopologieën en verschillende soorten netwerken, voor het bouwen van efficiënte en betrouwbare infrastructuren."
+description: "Volg ICMP en HTTP via een router, controleer herstel van een uplink en vergelijk moderne netwerkontwerpen voor N10-009."
 genre: ["Technologie", "Netwerken", "IT-infrastructuur", "Netwerkarchitectuur", "Informatica", "Datacommunicatie", "Informatie Technologie", "Netwerkbeveiliging", "Netwerkbeheer", "Internet"]
 tags: ["netwerkbeginselen", "OSI-model", "netwerktopologieën", "netwerktypes", "gegevensinkapseling", "netwerklagen", "netwerktopologie", "stertopologie", "bustopologie", "ringtopologie", "hybride topologie", "peer-to-peer netwerk", "client-server-netwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "KAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellietverbindingen", "DSL", "kabelinternet", "huurlijn", "metro-optisch"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ Referenties:
 - [Cisco-overzicht van het OSI-model](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Hoe internet werkt, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Doorlopend practicum, stap 02: OSI en moderne netwerken
+
+Breid de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `02-before`.
+
+**Bouw en controleer.** Toon de samenhang aan tussen PDU’s, inkapseling en MAC- en IP-adressen. Koppel de eisen en verwachte resultaten voor SD-WAN, VXLAN, automatische inrichting, zero trust, SASE, SSE, dual stack, tunnels en NAT64 aan apparatuur uit de topologie.
+
+### Storing en herstel
+
+Schakel de verbinding van SW1 naar R1 uit. Vergelijk een ster, een volledig maasnetwerk en een gedeeltelijk maasnetwerk. Zet de verbinding weer aan en test de toepassing.
+
+### Inleveren en slaagcriterium
+
+Lever **`02-networking-fundamentals-osi-model-topologies-network-types.md`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs van beginsituatie, storing en herstel en bevestiging van opruimen.
+
+**Geslaagd.** Het verslag behandelt alle onderwerpen en bewijst diagnose, herstel en opruimen.
+
+[Vorige stap (Engels)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### Controleer het IP-pad en de webdienst afzonderlijk
+
+Stuur in **simulatiemodus** een eenvoudige PDU van PC-A naar SRV1 voor een ICMP-echoaanvraag. Als het adres nog niet bekend is, verschijnt mogelijk eerst ARP. Vergelijk inkomende en uitgaande PDU’s op R1. De MAC-adressen veranderen en `10.10.10.10` en `10.10.30.10` blijven de IPv4-adressen van de eindpunten. R1 verlaagt de TTL.
+
+Zet bij een afzonderlijke test HTTP aan op SRV1 en open `http://10.10.30.10/` in de browser op PC-A. Selecteer TCP en HTTP in het filter. Noteer de TCP-verbindingsopbouw, de HTTP-aanvraag en de geladen pagina. De echo bewijst IP-bereikbaarheid. De geladen pagina toont herstel van de webdienst. [Cisco-practicum eenvoudige PDU](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Cisco-practicum HTTP-simulatie](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### Vergelijk de storing per topologie (doelstelling 1.6)
+
+Teken het pad van PC-A via SW1 en R1 naar SRV1. Schakel alleen de verbinding SW1–R1 uit. Controleer IP-bereikbaarheid en paginaweergave voor, tijdens en na de storing. De tweede lijn tussen SW1 en SW2 heeft een andere functie en levert geen onafhankelijke gateway. Teken een volledig en een gedeeltelijk maasnetwerk. Streep eerst één lijn en daarna de enige router weg. Zoek beide keren een bruikbaar resterend pad.
+
+### Kies een modern netwerkontwerp (doelstelling 1.8)
+
+Werk de volgende ontwerpen op papier uit. Koppel elke eis aan apparatuur in de topologie. Gebruik de simulator voor pakketonderzoek en herstel van de uplink.
+
+| Eis | Ontwerpbesluit | Bewijs |
+|---|---|---|
+| R2 heeft glasvezel en mobiel bereik en spraak kent een verliesdrempel. | SD-WAN kiest een pad op grond van applicatiebeleid en metingen. | Het spraakpad wisselt zodra het voorkeursnetwerk de verliesdrempel overschrijdt. |
+| Twee locaties willen een Ethernetsegment van één tenant doortrekken. | VXLAN kapselt de frames in voor vervoer over het gerouteerde netwerk. | De tenant-ID komt overeen. Andere tenants blijven gescheiden. |
+| Een vervanger van SW2 moet goedgekeurde instellingen krijgen. | Automatische inrichting verifieert het apparaat. | Inventaris en registratie komen overeen voor apparaat, locatie en revisie. |
+| Een beheerder op afstand krijgt alleen leesrechten. | Zero trust controleert identiteit, apparaat en actie. | Een toegestane leesactie slaagt. Een wijziging wordt geweigerd. |
+| Gebruikers vragen webfiltering en toegangsbewaking. De vestiging heeft ook WAN-padkeuze nodig. | SSE levert beveiliging. SASE combineert beveiliging met WAN-netwerken. | De beveiligingsregels werken. De vestiging houdt WAN-padkeuze bij. |
+| PC-A en SRV1 vereisen beide adresfamilies tijdens de overgang. | Dual stack draait IPv4 en IPv6 naast elkaar. | De dienst werkt in twee afzonderlijke controles. |
+| IPv6 moet een segment met alleen IPv4 doorkruisen. | Een IPv6-over-IPv4-tunnel verbindt geschikte routers. | Het pakketspoor toont een buitenste IPv4-header en een binnenste IPv6-pakket. |
+| Een client met alleen IPv6 wil een dienst met alleen IPv4 via een naam bereiken. | DNS64 geeft een synthetisch IPv6-adres. NAT64 vertaalt de gegevensstroom. | Het DNS-antwoord, de vertaalde stroom en het antwoord van de dienst kloppen. |
+
+Lees het uitgebreidere praktijkgeval bij de [cloudnetwerkkeuzes voor een vestiging (Engels)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18).
+
+### Examenbronnen
+
+- [Examendoelen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Geldende N10-009-examendoelen, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

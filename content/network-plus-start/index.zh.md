@@ -38,7 +38,7 @@ coverCaption: "助力你的网络职业生涯"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="一张信息图，展示互连的网络节点，说明 OSI 模型各层及其功能。每层用不同颜色标记并附有标注，形成便于理解各层及其交互的可视化指南。" caption="认识网络分层：OSI 模型基础的可视化指南。" >}}
 
-### [网络基础入门](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [OSI 数据包追踪与网络设计](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#网络基础入门}
 
 - 网络基础重要性的介绍
 - OSI 模型与封装概念概览

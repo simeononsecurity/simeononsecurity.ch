@@ -38,7 +38,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="相互接続されたネットワークノードを表示し、OSIモデルの層とその機能を説明する情報図。各層は色分けしてラベル付けされ、層とその相互作用を理解するための視覚的なガイドになっています。" caption="ネットワーク層をたどる: OSIモデルの基礎を学ぶ視覚ガイド。" >}}
 
-### [ネットワーキングの基礎入門](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [OSIパケット追跡とネットワーク設計](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ネットワーキングの基礎入門}
 
 - ネットワーキングの基礎の重要性の紹介
 - OSIモデルとカプセル化の概念の概要

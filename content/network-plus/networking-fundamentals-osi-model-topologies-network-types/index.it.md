@@ -1,9 +1,10 @@
 ---
-title: "Corso Network Plus: Capire il modello OSI, le topologie e i tipi di rete"
+title: "CompTIA Network+ N10-009: Tracciamento dei pacchetti OSI e progettazione di rete"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Esplorare l'importanza dei fondamenti di rete, tra cui il modello OSI, le topologie di rete e i vari tipi di rete, per costruire infrastrutture efficienti e affidabili."
+description: "Segui ICMP e HTTP attraverso un router, verifica il ripristino di un collegamento e valuta progetti di rete per N10-009."
 genre: ["Tecnologia", "Collegamento in rete", "Infrastruttura IT", "Architettura di rete", "Informatica", "Comunicazione dati", "Tecnologia dell'informazione", "Sicurezza di rete", "Gestione della rete", "Internet"]
 tags: ["fondamenti di rete", "OSI model", "topologie di rete", "Tipi di rete", "incapsulamento dei dati", "Livelli di rete", "topologia di rete", "topologia a stella", "topologia bus", "topologia ad anello", "topologia ibrida", "rete peer-to-peer", "rete client-server", "LAN", "UOMO", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellite link", "DSL", "Internet via cavo", "linea affittata", "metro-ottico"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ Riferimenti:
 - [Riferimento Cisco al modello OSI](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Come funziona Internet, Università di Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratorio progressivo, tappa 02: OSI e reti moderne
+
+Estendi la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `02-before`.
+
+**Configura e verifica.** Mostra come si collegano PDU, incapsulamento, indirizzi MAC e IP. Per SD-WAN, VXLAN, provisioning automatico, zero trust, SASE, SSE, doppio stack, tunnel e NAT64 associa a ogni requisito e risultato atteso un apparato della topologia.
+
+### Guasto e ripristino
+
+Disattiva il collegamento tra SW1 e R1. Confronta gli effetti su stella, maglia completa e maglia parziale. Ripristina il collegamento e verifica l’applicazione.
+
+### Consegna e criterio di superamento
+
+Consegna **`02-networking-fundamentals-osi-model-topologies-network-types.md`** con obiettivo, nodi interessati, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia.
+
+**Superato.** Il documento tratta tutti gli argomenti e dimostra diagnosi, ripristino e pulizia.
+
+[Tappa precedente (in inglese)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [Tappa successiva (in inglese)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### Verifica separatamente il percorso IP e il servizio web
+
+In **modalità simulazione**, invia una PDU semplice da PC-A a SRV1 per generare una richiesta echo ICMP. Se manca la risoluzione dell’indirizzo, può comparire prima ARP. Confronta i dettagli in ingresso e in uscita su R1. Gli indirizzi MAC cambiano e gli estremi IPv4 restano `10.10.10.10` e `10.10.30.10`. R1 riduce il TTL.
+
+In una prova separata attiva HTTP su SRV1 e apri `http://10.10.30.10/` nel browser di PC-A. Filtra gli eventi TCP e HTTP. Registra l’apertura di TCP, la richiesta HTTP e la pagina ricevuta. L’echo dimostra la raggiungibilità IP. La pagina caricata dimostra il ripristino del servizio web. [Laboratorio Cisco sulla PDU semplice](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Laboratorio Cisco di simulazione HTTP](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### Confronta il guasto nelle diverse topologie (obiettivo 1.6)
+
+Disegna il percorso da PC-A a SRV1 attraverso SW1 e R1. Disattiva il collegamento SW1–R1. Verifica raggiungibilità e caricamento della pagina prima, durante e dopo il guasto. Il secondo collegamento SW1–SW2 ha un altro scopo e non offre un gateway indipendente. Disegna percorsi alternativi con una maglia parziale e una completa. Elimina prima un collegamento e poi l’unico router. Verifica in entrambi i casi se resta un percorso utilizzabile.
+
+### Scegli un progetto di rete moderno (obiettivo 1.8)
+
+Svolgi i casi su carta. Collega ogni requisito alla topologia. Usa il simulatore per seguire i pacchetti e ripristinare il collegamento.
+
+| Requisito | Decisione | Verifica prevista |
+|---|---|---|
+| R2 dispone di fibra e rete mobile. La voce ha una soglia di perdita. | SD-WAN sceglie il percorso in base all’applicazione e alle misure. | La voce cambia percorso quando quello preferito supera la soglia. |
+| Due sedi devono estendere un segmento Ethernet di un tenant. | VXLAN incapsula i frame del tenant sulla rete instradata. | Gli identificatori coincidono e gli altri tenant restano isolati. |
+| Il sostituto di SW2 deve ricevere la configurazione approvata. | Il provisioning automatico autentica l’apparato. | Inventario e registrazione concordano su apparato, sede e revisione. |
+| L’operatore remoto deve soltanto leggere il pannello. | Zero trust verifica identità, apparato e azione. | La lettura autorizzata riesce e la modifica viene negata. |
+| Gli utenti vogliono filtro web e accesso controllato. La filiale deve scegliere il percorso WAN. | SSE eroga le funzioni di sicurezza. SASE le abbina alla rete WAN. | Le regole di sicurezza funzionano e la filiale registra la scelta del percorso. |
+| PC-A e SRV1 richiedono IPv4 e IPv6 durante la migrazione. | Il doppio stack esegue entrambe le famiglie. | Il servizio funziona in due prove distinte. |
+| IPv6 deve attraversare un segmento solo IPv4. | Un tunnel IPv6 su IPv4 collega i router compatibili. | La cattura mostra l’intestazione IPv4 esterna e il pacchetto IPv6 interno. |
+| Un client solo IPv6 richiede per nome un servizio solo IPv4. | DNS64 forma l’indirizzo sintetico. NAT64 traduce il flusso. | Controlla la risposta DNS, il flusso tradotto e la risposta del servizio. |
+
+Approfondisci il caso della filiale con le [scelte di rete nel cloud (in inglese)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18).
+
+### Riferimenti per l’esame
+
+- [Obiettivi dell’esame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi N10-009 in vigore, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

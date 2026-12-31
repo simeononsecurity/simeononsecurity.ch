@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Înțelegerea modelului OSI, a topologiilor și a tipurilor de rețele"
+title: "CompTIA Network+ N10-009: Urmărirea pachetelor OSI și proiectarea rețelelor"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Explorați importanța elementelor fundamentale ale rețelelor, inclusiv modelul OSI, topologiile de rețea și diversele tipuri de rețele, pentru construirea unor infrastructuri eficiente și fiabile."
+description: "Urmărește ICMP și HTTP printr-un router, verifică restabilirea unei legături și compară proiecte de rețea pentru N10-009."
 genre: ["Tehnologie", "Rețea", "Infrastructura IT", "Arhitectura de rețea", "Informatică", "Comunicarea datelor", "Tehnologia informației", "Securitatea rețelelor", "Managementul rețelei", "Internet"]
 tags: ["fundamentele rețelelor", "Modelul OSI", "topologii de rețea", "tipuri de rețele", "încapsularea datelor", "straturi de rețea", "topologie de plasă", "topologie în stea", "topologie bus", "topologie în inel", "topologie hibridă", "rețea peer-to-peer", "rețea client-server", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervizor", "legături prin satelit", "DSL", "internet prin cablu", "linie închiriată", "metro-optic"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ Referințe:
 - [Modelul OSI prezentat de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Cum funcționează internetul, Universitatea Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laborator progresiv, etapa 02: OSI și rețele moderne
+
+Extinde [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială ca `02-before`.
+
+**Configurează și verifică.** Arată legătura dintre PDU-uri, încapsulare și adresele MAC și IP. Asociază cerințele și probele așteptate pentru SD-WAN, VXLAN, configurare automată, încredere zero, SASE, SSE, stivă duală, tuneluri și NAT64 cu echipamente din topologie.
+
+### Defecțiune și remediere
+
+Dezactivează legătura de la SW1 la R1. Compară efectele într-o stea, o plasă completă și una parțială. Restabilește legătura și testează aplicația.
+
+### Livrabil și criteriu de promovare
+
+Predă **`02-networking-fundamentals-osi-model-topologies-network-types.md`** cu scopul, nodurile afectate, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării.
+
+**Promovat.** Fișa acoperă subiectele și atestă diagnosticul, restabilirea serviciului și curățarea.
+
+[Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### Verifică separat ruta IP și serviciul web
+
+În **modul de simulare**, trimite o PDU simplă din PC-A la SRV1 pentru a genera o cerere de ecou ICMP. Dacă adresa nu este rezolvată, poate apărea mai întâi ARP. Compară detaliile PDU la intrarea și ieșirea din R1. Adresele MAC se schimbă, iar `10.10.10.10` și `10.10.30.10` rămân adresele IPv4 finale. R1 scade TTL.
+
+Într-o probă separată, activează HTTP pe SRV1 și deschide `http://10.10.30.10/` în browserul PC-A. Include TCP și HTTP în filtru. Notează stabilirea conexiunii TCP, cererea HTTP și pagina primită. Ecoul atestă că ruta IP funcționează. Pagina încărcată confirmă restabilirea serviciului web. [Laboratorul Cisco cu PDU simplă](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Laboratorul Cisco de simulare HTTP](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### Compară defecțiunea între topologii (obiectivul 1.6)
+
+Marchează traseul de la PC-A prin SW1 și R1 la SRV1. Oprește doar legătura SW1–R1. Verifică accesul IP și afișarea paginii înainte, în timpul și după defecțiune. A doua legătură SW1–SW2 are alt rol și nu oferă un gateway independent. În schițele cu plasă parțială și completă, scoate o legătură și caută o cale funcțională. Repetă după ce scoți singurul router.
+
+### Alege un proiect de rețea modernă (obiectivul 1.8)
+
+Rezolvă cazurile pe hârtie. Leagă fiecare cerință de un echipament din topologie. În simulator urmărește pachetele și verifică remedierea legăturii.
+
+| Cerință | Decizie | Dovadă de acceptare |
+|---|---|---|
+| R2 are fibră și legătură mobilă, iar vocea are o limită de pierdere. | SD-WAN selectează calea după politica aplicației și măsurători. | Calea pentru voce se schimbă la depășirea limitei. |
+| Două sedii trebuie să extindă segmentul Ethernet al unui client. | VXLAN încapsulează cadrele în rețeaua rutată. | Identificatorul coincide, iar ceilalți clienți rămân izolați. |
+| Înlocuitorul pentru SW2 trebuie să primească setările aprobate. | Configurarea automată autentifică dispozitivul. | Inventarul și înregistrarea coincid pentru dispozitiv, locație și revizie. |
+| Un operator la distanță are nevoie doar de citire. | Încrederea zero verifică identitatea, dispozitivul și acțiunea. | Citirea permisă reușește și modificarea este refuzată. |
+| Utilizatorii cer filtrare web și acces controlat. Sucursala are nevoie și de alegerea căii WAN. | SSE oferă funcții de securitate. SASE le combină cu rețeaua WAN. | Politica se aplică și sucursala înregistrează calea WAN. |
+| PC-A și SRV1 au nevoie de ambele familii în timpul migrării. | Stiva duală rulează IPv4 și IPv6 în paralel. | Serviciul funcționează în teste separate. |
+| IPv6 trebuie să traverseze un segment doar IPv4. | Un tunel IPv6 prin IPv4 leagă routerele compatibile. | Captura arată antetul IPv4 exterior și pachetul IPv6 interior. |
+| Un client doar IPv6 caută după nume un serviciu doar IPv4. | DNS64 generează adresa sintetică. NAT64 traduce fluxul. | Verifică răspunsul DNS, fluxul tradus și răspunsul serviciului. |
+
+Pentru cazul extins al sucursalei, vezi [decizii pentru rețele în cloud (în engleză)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18).
+
+### Referințe de examen
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele N10-009 în vigoare, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

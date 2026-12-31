@@ -38,7 +38,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un gráfico informativo que muestra nodos de red interconectados e ilustra las capas del modelo OSI y sus funciones. Cada capa tiene un código de color y una etiqueta, lo que crea una guía visual para entender las capas y sus interacciones." caption="Recorrer las capas de red: una guía visual de los fundamentos del modelo OSI." >}}
 
-### [Introducción a los fundamentos de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Rastreo de paquetes OSI y diseño de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducción-a-los-fundamentos-de-redes}
 
 - Introducción a la importancia de los fundamentos de redes
 - Panorama del modelo OSI y los conceptos de encapsulación

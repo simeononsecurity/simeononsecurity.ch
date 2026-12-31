@@ -38,7 +38,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Przejrzysty graf przedstawiający połączone węzły sieci i warstwy modelu OSI wraz z ich funkcjami. Każda warstwa ma własny kolor i etykietę, co tworzy wizualny przewodnik po warstwach i ich wzajemnych relacjach." caption="Przechodzenie przez warstwy sieci: wizualny przewodnik po podstawach modelu OSI." >}}
 
-### [Wprowadzenie do podstaw sieci](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Śledzenie pakietów OSI i projektowanie sieci](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#wprowadzenie-do-podstaw-sieci}
 
 - Wprowadzenie do znaczenia podstaw sieci
 - Omówienie modelu OSI i koncepcji enkapsulacji

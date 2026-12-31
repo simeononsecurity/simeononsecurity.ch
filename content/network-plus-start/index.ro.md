@@ -38,7 +38,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un grafic informativ care afișează noduri de rețea interconectate și ilustrează straturile modelului OSI și funcțiile lor. Fiecare strat are un cod de culoare și o etichetă, creând un ghid vizual pentru înțelegerea straturilor și a interacțiunilor lor." caption="Parcurgerea straturilor de rețea: un ghid vizual al fundamentelor modelului OSI." >}}
 
-### [Introducere în fundamentele rețelisticii](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Urmărirea pachetelor OSI și proiectarea rețelelor](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducere-în-fundamentele-rețelisticii}
 
 - Introducere în importanța fundamentelor rețelisticii
 - Prezentare generală a modelului OSI și a conceptelor de încapsulare

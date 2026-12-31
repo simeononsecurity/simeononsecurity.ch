@@ -1,9 +1,10 @@
 ---
-title: "Network Plus 课程：了解 OSI 模型、拓扑结构和网络类型"
+title: "CompTIA Network+ N10-009：OSI 数据包追踪与网络设计"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "探索网络基础知识的重要性，包括 OSI 模型、网络拓扑结构和各种类型的网络，以建立高效可靠的基础设施。"
+description: "为 N10-009 备考，练习跨路由器追踪 ICMP 和 HTTP、验证链路恢复并比较现代网络设计。"
 genre: ["技术", "联网", "信息技术基础设施", "网络架构", "计算机科学", "数据通信", "信息技术", "网络安全", "网络管理", "互联网"]
 tags: ["网络基础知识", "OSI 模型", "网络拓扑结构", "网络类型", "数据封装", "网络层", "网状拓扑", "星型拓扑结构", "总线拓扑结构", "环形拓扑结构", "混合拓扑", "点对点网络", "客户机服务器网络", "局域网", "MAN", "广域网", "无线局域网", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "虚拟机管理程序", "卫星链接", "数字订购线路", "有线网络", "租赁线路", "城域光"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ PC-A 经 R1 向 SRV1 请求网页。布线以每台接入交换机为中心形�
 - [Cisco 的 OSI 模型参考资料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [互联网如何运行（斯坦福大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 递进实验第 02 站：OSI 与现代网络
+
+在隔离的模拟器副本中扩展[共享拓扑](/network-plus-start/#渐进式-n10-009-实验)。将初始状态保存为 `02-before`。
+
+**搭建并验证。** 说明 PDU、封装与 MAC 和 IP 地址的关系。将 SD-WAN、VXLAN、零接触部署、零信任、SASE、SSE、双栈、隧道与 NAT64 的要求和预期结果对应到拓扑中的设备。
+
+### 故障与恢复
+
+停用 SW1 到 R1 的链路。比较星形、全网状和部分网状拓扑的情况。恢复链路后测试应用程序。
+
+### 交付要求与通过标准
+
+提交 **`02-networking-fundamentals-osi-model-topologies-network-types.md`**，包括目标、受影响节点、风险、回滚、变更前证据、故障证据、恢复证据与清理结果。
+
+**通过。** 记录覆盖各主题，并用证据证明诊断、服务恢复和清理。
+
+[上一站（英语）](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [下一站（英语）](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### 分别验证 IP 路径和网页服务
+
+在**模拟模式**下从 PC-A 向 SRV1 发送简单 PDU，生成 ICMP 回显请求。地址未解析时可能先出现 ARP。比较 R1 的入站和出站 PDU 详情。MAC 地址会改变，而 `10.10.10.10` 与 `10.10.30.10` 仍是 IPv4 两端的地址。R1 转发时会降低 TTL。
+
+另做一次测试，在 SRV1 启用 HTTP，并用 PC-A 的浏览器打开 `http://10.10.30.10/`。筛选 TCP 和 HTTP。记录 TCP 连接建立、HTTP 请求和返回的页面。回显成功说明 IP 可达。页面成功加载证明网页服务已恢复。[Cisco 简单 PDU 实验](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Cisco HTTP 模拟实验](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### 比较不同拓扑的故障（目标 1.6）
+
+画出 PC-A 经 SW1 和 R1 到 SRV1 的路径。仅停用 SW1 到 R1 的链路。在变更之前、故障期间和恢复之后检查 IP 可达性及页面加载。SW1 到 SW2 的第二条链路另有用途，无法提供独立网关。分别画出部分网状和全网状拓扑。删去一条链路后追踪仍能使用的路径，再删去唯一的路由器进行比较。
+
+### 选择现代网络设计（目标 1.8）
+
+在纸面上完成下列设计。将每项要求与共享拓扑中的设备关联。使用模拟器追踪数据包并验证链路恢复。
+
+| 给定要求 | 设计选择 | 验收证据 |
+|---|---|---|
+| R2 有光纤和蜂窝链路，语音流量有丢包上限。 | SD-WAN 按应用策略和链路测量选择路径。 | 首选链路超过丢包上限时，语音流量切换路径。 |
+| 两站点要跨路由网络传输租户的 Ethernet 网段。 | VXLAN 将租户帧封装到路由承载网络。 | 两端租户标识一致，其他租户仍隔离。 |
+| SW2 的替换设备需要获准的配置。 | 零接触部署先验证设备身份，再下发配置。 | 清单和注册记录中的设备、站点与配置版本一致。 |
+| 远程操作员只需要读取管理面板。 | 零信任策略检查身份、设备和操作类型。 | 获准的读取成功，配置变更被拒绝。 |
+| 远程人员需要网页过滤和受控访问，分支还需要 WAN 选路。 | SSE 提供安全服务。SASE 将其与 WAN 组网结合。 | 安全策略生效，分支另有 WAN 选路记录。 |
+| PC-A 和 SRV1 在迁移期间需要两个地址族。 | 双栈同时运行 IPv4 和 IPv6。 | 服务在两个独立测试中均成功。 |
+| IPv6 必须经过仅支持 IPv4 的区段。 | 在兼容路由器之间建立 IPv6 over IPv4 隧道。 | 捕获显示外层 IPv4 首部和内层 IPv6 包。 |
+| 仅支持 IPv6 的客户端需要按名称访问仅支持 IPv4 的服务。 | DNS64 生成合成地址，NAT64 转换数据流。 | 验证 DNS 回答、转换后的 IPv4 数据流及服务响应。 |
+
+参阅[现代云网络设计决策（英语）](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18)了解完整的分支案例。
+
+### 考试参考
+
+- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [现行 N10-009 考试目标第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -38,7 +38,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Eine informative Grafik mit verbundenen Netzwerkknoten, die die Schichten des OSI-Modells und ihre Funktionen zeigt. Jede Schicht ist farbcodiert und beschriftet und dient als visueller Leitfaden zum Verständnis der Schichten und ihrer Wechselwirkungen." caption="Durch die Netzwerkschichten navigieren: ein visueller Leitfaden zu den Grundlagen des OSI-Modells." >}}
 
-### [Einführung in Netzwerkgrundlagen](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [OSI-Paketanalyse und Netzwerkentwurf](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#einführung-in-netzwerkgrundlagen}
 
 - Einführung in die Bedeutung von Netzwerkgrundlagen
 - Überblick über das OSI-Modell und Kapselungskonzepte

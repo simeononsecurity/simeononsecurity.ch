@@ -38,7 +38,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Een informatieve afbeelding met onderling verbonden netwerkknooppunten die de lagen van het OSI-model en hun functies tonen. Elke laag heeft een eigen kleur en label, als visuele gids voor de lagen en hun onderlinge werking." caption="De netwerklagen doorgronden: een visuele gids voor de basis van het OSI-model." >}}
 
-### [Inleiding tot netwerkfundamenten](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [OSI-pakketanalyse en netwerkontwerp](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#inleiding-tot-netwerkfundamenten}
 
 - Inleiding tot het belang van netwerkfundamenten
 - Overzicht van het OSI-model en encapsulatieconcepten

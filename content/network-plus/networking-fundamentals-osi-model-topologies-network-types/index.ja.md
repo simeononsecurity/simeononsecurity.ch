@@ -1,9 +1,10 @@
 ---
-title: "ネットワーク・プラス・コースOSIモデル、トポロジー、ネットワークタイプを理解する"
+title: "CompTIA Network+ N10-009：OSIパケット追跡とネットワーク設計"
 date: 2023-07-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "効率的で信頼性の高いインフラを構築するために、OSIモデル、ネットワークトポロジー、様々な種類のネットワークなど、ネットワークの基礎の重要性を探求する。"
+description: "N10-009に向けて、ICMPとHTTPの追跡、リンク障害からの復旧確認、ネットワーク方式の比較を練習します。"
 genre: ["テクノロジー", "ネットワーキング", "ITインフラ", "ネットワーク・アーキテクチャ", "コンピューター・サイエンス", "データ通信", "情報技術", "ネットワーク・セキュリティ", "ネットワーク管理", "インターネット"]
 tags: ["ネットワークの基礎", "OSIモデル", "ネットワークトポロジー", "ネットワークタイプ", "データカプセル化", "ネットワーク層", "メッシュトポロジー", "スタートポロジー", "バストポロジー", "リングトポロジー", "ハイブリッド・トポロジー", "ピアツーピアネットワーク", "クライアントサーバネットワーク", "LAN", "MAN", "ワン", "無線LAN", "PAN", "CAN", "サン", "SDWAN", "エムピーエルエス", "mGRE", "vスイッチ", "ブイニック", "エヌエフブイ", "ハイパーバイザー", "衛星リンク", "DSL", "ケーブルインターネット", "専用回線", "メトロオプティカル"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -211,3 +212,53 @@ PC-A は R1 経由で SRV1 にページを要求します。各アクセスス�
 - [Cisco の OSI モデル資料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [インターネットの仕組み（スタンフォード大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 段階別ラボ02：OSIと現代のネットワーク
+
+シミュレーターの分離されたコピーに[共通トポロジー](/network-plus-start/#段階的なn10-009ラボ)を展開します。初期状態を `02-before` として保存します。
+
+**構築と確認。** PDU、MAC・IPアドレス、カプセル化の関係を記録します。SD-WAN、VXLAN、ゼロタッチプロビジョニング、ゼロトラスト、SASE、SSE、デュアルスタック、トンネル、NAT64は要件と確認項目をトポロジー内の機器に対応付けます。
+
+### 障害の再現と復旧
+
+SW1からR1へのリンクを停止します。スター、フルメッシュ、部分メッシュで障害の影響を比較します。リンクを復旧し、アプリケーションを確認します。
+
+### 提出物と合格基準
+
+**`02-networking-fundamentals-osi-model-topologies-network-types.md`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠、片付けの結果を記録します。
+
+**合格。** 全項目を扱い、原因、サービス復旧、片付けを証拠で示します。
+
+[前の段階（英語）](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) | [次の段階（英語）](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)
+
+### IP経路とウェブサービスを別々に確認する
+
+**シミュレーションモード**でPC-AからSRV1に簡易PDUを送信し、ICMPエコー要求を生成します。アドレスが未解決なら先にARPが現れる場合があります。R1の受信と送信を比較します。MACアドレスは差し替わります。IPv4の終端アドレスは `10.10.10.10` と `10.10.30.10` のままです。R1が転送するとTTLが減少します。
+
+別の試行でSRV1のHTTPを有効にし、PC-Aのブラウザーで `http://10.10.30.10/` を開きます。TCPとHTTPをフィルターに含め、TCP接続の確立、HTTP要求、ページ受信を記録します。エコー応答はIP到達性、ページの読み込みはウェブサービス復旧の証拠です。[Ciscoの簡易PDUラボ](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [CiscoのHTTPシミュレーションラボ](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+### トポロジーごとに障害を比較する（目標1.6）
+
+PC-AからSW1とR1を経由してSRV1へ届く経路を描きます。SW1とR1の間だけを停止し、前後と障害中のIP到達性とページ表示を検証します。SW1とSW2の間の2本目のリンクは別の用途を持ち、独立したゲートウェイを提供しません。部分メッシュとフルメッシュを描き、1本のリンクを消して残る経路をたどります。今度は唯一のルーターを除外して確認します。
+
+### 現代のネットワーク方式を選ぶ（目標1.8）
+
+次の要件は机上演習です。要件を共通トポロジーの機器に対応付けます。シミュレーターはパケット追跡とリンク復旧に使います。
+
+| 要件 | 設計判断 | 確認の証拠 |
+|---|---|---|
+| R2に光回線とモバイル回線があり、音声の損失上限がある。 | SD-WANがアプリケーションポリシーと実測値で経路を選ぶ。 | 優先回線が上限を超えると音声経路が変わる。 |
+| 2拠点でテナントのEthernetセグメントを延伸する。 | VXLANでフレームをカプセル化しIP網を通す。 | 両端でテナント識別子が一致し、他テナントと分離される。 |
+| SW2の交換機に承認済み構成を渡す。 | ゼロタッチプロビジョニングで機器を認証して設定する。 | 機器、拠点、構成リビジョンが台帳と登録記録で一致する。 |
+| 遠隔の担当者に管理画面の閲覧を許可する。 | ゼロトラストで利用者、端末、要求操作を確認する。 | 閲覧が成功し、構成変更が拒否される。 |
+| 遠隔利用者はウェブ制御とアプリへの制限付きアクセス、支店はWAN経路選択も必要。 | SSEでセキュリティを提供し、SASEでWAN接続を組み合わせる。 | セキュリティポリシーが働き、支店でWAN経路選択も記録される。 |
+| 移行中のPC-AとSRV1で両アドレスファミリーを使う。 | デュアルスタックでIPv4とIPv6を並行稼働させる。 | 別々の試験で両方の接続が成功する。 |
+| IPv4専用区間でIPv6パケットを運ぶ。 | 対応ルーター間にIPv6 over IPv4トンネルを設ける。 | 外側にIPv4ヘッダー、内側にIPv6パケットが見える。 |
+| IPv6専用クライアントからIPv4専用サービスへ名前で接続する。 | DNS64が合成アドレスを返し、NAT64が通信を変換する。 | DNS回答、変換後の通信、サービス応答を確認する。 |
+
+支店の詳しい例は[クラウドネットワークの設計判断（英語）](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18)で確認できます。
+
+### 試験資料
+
+- [CompTIA Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [現行N10-009試験目標、バージョン6.0（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
