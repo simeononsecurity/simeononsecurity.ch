@@ -581,6 +581,38 @@ cmp "$lab_dir/source.img" "$lab_dir/short.img"
 
 Expect 8, 8 and 4 bytes in that order. Both copy commands succeed. Only the full copy passes the byte comparison. A successful exit confirms the requested copy operation, so check the intended length as a separate step. Use `rsync` for a file tree and a recovery tool with a mapfile when the source has unreadable areas. [GNU dd manual](https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html)
 
+### Preserve hard links during a restore (1.6)
+
+A reporting job updates a file through either of two names. Both names must still refer to the **same inode** after a restore. In your disposable Linux lab, use **`rsync`** and Bash to compare two copies on a filesystem that supports hard links.
+
+```bash
+(
+  set -e
+  restore_dir=$(mktemp -d)
+  mkdir "$restore_dir/source" "$restore_dir/plain" "$restore_dir/linked"
+  printf 'daily report\n' > "$restore_dir/source/report.txt"
+  ln "$restore_dir/source/report.txt" "$restore_dir/source/latest.txt"
+
+  rsync -a "$restore_dir/source/" "$restore_dir/plain/"
+  rsync -aH "$restore_dir/source/" "$restore_dir/linked/"
+
+  for copy in plain linked; do
+    cmp "$restore_dir/source/report.txt" "$restore_dir/$copy/report.txt"
+    cmp "$restore_dir/source/latest.txt" "$restore_dir/$copy/latest.txt"
+    printf '%s: bytes match\n' "$copy"
+    if [[ "$restore_dir/$copy/report.txt" -ef "$restore_dir/$copy/latest.txt" ]]; then
+      printf '%s: same device and inode\n' "$copy"
+    else
+      printf '%s: distinct files\n' "$copy"
+    fi
+  done
+)
+```
+
+**Expected result.** Both copies match the original bytes. Only `linked` reports the same device and inode for both names. The trailing slash copies the source directory’s contents. Archive mode `-a` preserves several attributes, while `-H` preserves hard-link relationships between paths in the transfer set. Keep both names in the same transfer. [rsync manual](https://download.samba.org/pub/rsync/rsync.1)
+
+*Retain the original tree until both checks pass.* A file could match the backup today and then diverge after the application writes through the second name.
+
 ## Plan a VM move (1.7)
 
 A **bare-metal** installation uses hardware directly. A virtual machine receives assigned CPUs, RAM, storage and network interfaces. **Nested virtualization** exposes virtualization support inside a guest. **libvirt** manages guests through interfaces such as **`virsh`** and the graphical **virt-manager**.
