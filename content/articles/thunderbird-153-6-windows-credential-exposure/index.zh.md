@@ -1,14 +1,14 @@
 ---
 title: "Thunderbird 153.6：Windows NTLM 凭据泄露与更新方法（2026）"
 date: 2026-10-28
-lastmod: 2026-11-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "显示特制邮件时，Thunderbird 的两项严重漏洞可能泄露 Windows NTLM 身份验证数据。本文介绍两种触发路径、版本检查方法，以及更新期间限制出站 SMB 的措施。"
 genre: ["网络安全", "电子邮件安全", "Windows 安全"]
 tags: ["Thunderbird 153.6", "Thunderbird 153.6.0esr", "Thunderbird 安全更新", "Thunderbird Windows 漏洞", "Thunderbird NTLM 泄露", "Thunderbird SMB 身份验证", "CVE-2026-118174", "CVE-2026-118176", "MFSA 2026-122", "OpenPGP 密钥附件", "外部附件", "阻止远程内容", "邮箱 URL", "扩展长度 UNC 路径", "Windows 帐户名", "NTLM 身份验证数据", "SMB 凭据泄露", "出站 SMB", "TCP 端口 445", "电子邮件安全", "Windows 邮件客户端", "检查 Thunderbird 版本", "更新 Thunderbird", "NTLM 中继", "离线密码破解"]
-cover: ""
-coverAlt: ""
+cover: "/img/cover/email.webp"
+coverAlt: "笔记本电脑前有一个带挂锁的信封，旁边的手机屏幕显示盾牌图案。"
 coverCaption: ""
 ---
 
@@ -42,6 +42,8 @@ Mozilla 在 Thunderbird 153.6 中修复了两项**可能泄露 Windows 凭据的
 1. 在 Windows 中打开 **Help > About Thunderbird** (帮助 > 关于 Thunderbird)。查看 About 窗口显示的版本。该窗口也会检查更新。Mozilla 的[更新说明](https://support.mozilla.org/en-US/kb/updating-thunderbird)介绍了此操作。
 2. 如果有更新，让 Thunderbird 下载，然后选择 **Restart to update Thunderbird** (重启 Thunderbird 以更新)。重新启动后，再次打开 **Help > About Thunderbird** (帮助 > 关于 Thunderbird)，确认已安装的版本。
 3. 对于 **153 ESR 系列**，将当前版本与 Thunderbird 发行说明中的 **153.6.0esr** 对照。如果组织统一管理更新，请让管理员核实厂商修复是否已部署，不要假设更新已经安装。
+
+**安装当前渠道支持的更新。** 例如，Thunderbird 于 2026 年 12 月 8 日发布了 [153.9.0esr](https://www.thunderbird.net/en-US/thunderbird/153.9.0esr/releasenotes/)。运行 153.6.0esr 的受管 Windows 设备已包含十月修复，但仍需要同一 ESR 分支后续的安全更新。查阅对应渠道的发行说明，并在重启后核对版本。
 
 > **版本说明：** 153.6.0esr 发行说明确认该版本已发布。MFSA 2026-122 将安全修复关联到 Thunderbird 153.6。发行说明没有逐一描述这两项 CVE。漏洞细节请以安全公告为准。
 

@@ -1,14 +1,14 @@
 ---
 title: "Thunderbird 153.6: Ujawnienie danych uwierzytelniających NTLM w Windows i aktualizacja (2026)"
 date: 2026-10-28
-lastmod: 2026-11-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Dwie poważne luki w Thunderbirdzie mogą ujawnić dane uwierzytelniające NTLM w Windows po wyświetleniu spreparowanej wiadomości. Poznaj oba mechanizmy, sprawdź wersję programu i ogranicz wychodzący ruch SMB podczas aktualizacji."
 genre: ["Cyberbezpieczeństwo", "Bezpieczeństwo poczty e-mail", "Bezpieczeństwo Windows"]
 tags: ["Thunderbird 153.6", "Thunderbird 153.6.0esr", "aktualizacja zabezpieczeń Thunderbirda", "luka Thunderbirda w Windows", "ujawnienie NTLM przez Thunderbirda", "uwierzytelnianie SMB w Thunderbirdzie", "CVE-2026-118174", "CVE-2026-118176", "MFSA 2026-122", "załącznik z kluczem OpenPGP", "zewnętrzny załącznik", "blokowanie zdalnej zawartości", "adres URL mailbox", "ścieżka UNC o rozszerzonej długości", "nazwa konta Windows", "dane uwierzytelniające NTLM", "ujawnienie danych SMB", "wychodzący SMB", "port TCP 445", "bezpieczeństwo poczty e-mail", "klient poczty Windows", "sprawdzanie wersji Thunderbirda", "aktualizacja Thunderbirda", "przekaźnik NTLM", "łamanie haseł offline"]
-cover: ""
-coverAlt: ""
+cover: "/img/cover/email.webp"
+coverAlt: "Ilustracja koperty z kłódką przed laptopem i telefonu z tarczą na ekranie."
 coverCaption: ""
 ---
 
@@ -42,6 +42,8 @@ Problem dotyczy **czytania poczty w Thunderbirdzie w Windows** przed zainstalowa
 1. W Windows otwórz **Help > About Thunderbird** (Pomoc > Informacje o programie Thunderbird). Sprawdź wersję widoczną w oknie About, które również sprawdza dostępność aktualizacji. [Instrukcje aktualizacji Mozilli](https://support.mozilla.org/en-US/kb/updating-thunderbird) opisują tę ścieżkę.
 2. Jeśli aktualizacja jest dostępna, pozwól Thunderbirdowi ją pobrać, a następnie wybierz **Restart to update Thunderbird** (Uruchom ponownie Thunderbirda, aby zaktualizować). Po ponownym uruchomieniu otwórz ponownie **Help > About Thunderbird** (Pomoc > Informacje o programie Thunderbird) i potwierdź zainstalowaną wersję.
 3. W przypadku **linii 153 ESR** porównaj uzyskaną wersję z **153.6.0esr** w informacjach o wydaniu Thunderbirda. Jeśli aktualizacjami zarządza organizacja, poproś administratora o potwierdzenie poprawki dostawcy zamiast zakładać, że aktualizacja jest już zainstalowana.
+
+**Zainstaluj obsługiwaną aktualizację swojego kanału.** Na przykład Thunderbird opublikował [153.9.0esr](https://www.thunderbird.net/en-US/thunderbird/153.9.0esr/releasenotes/) 8 grudnia 2026 r. Zarządzane urządzenie z Windows i wersją 153.6.0esr ma październikową poprawkę, ale potrzebuje też późniejszych aktualizacji bezpieczeństwa swojej gałęzi ESR. Przeczytaj informacje o wydaniu dla swojego kanału i sprawdź wersję po ponownym uruchomieniu.
 
 > **Uwaga dotycząca wersji:** Informacje o wydaniu 153.6.0esr potwierdzają dostępność tego wydania, a MFSA 2026-122 łączy poprawki zabezpieczeń z Thunderbirdem 153.6. Informacje o wydaniu nie opisują osobno tych dwóch CVE. Szczegóły luk znajdziesz w biuletynie.
 

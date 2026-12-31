@@ -1,14 +1,14 @@
 ---
 title: "Thunderbird 153.6: Windows NTLM Credential Exposure and How to Update (2026)"
 date: 2026-10-28
-lastmod: 2026-11-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Two high-impact Thunderbird flaws expose Windows NTLM authentication data when a crafted email is displayed. Learn the two paths, check your version, and limit outbound SMB while updating."
 genre: ["Cybersecurity", "Email Security", "Windows Security"]
 tags: ["Thunderbird 153.6", "Thunderbird 153.6.0esr", "Thunderbird security update", "Thunderbird Windows vulnerability", "Thunderbird NTLM leak", "Thunderbird SMB authentication", "CVE-2026-118174", "CVE-2026-118176", "MFSA 2026-122", "OpenPGP key attachment", "external attachment", "remote content blocking", "mailbox URL", "extended-length UNC path", "Windows account name", "NTLM authentication data", "SMB credential exposure", "outbound SMB", "TCP port 445", "email security", "Windows mail client", "Thunderbird version check", "Thunderbird update", "NTLM relay", "offline password cracking"]
-cover: ""
-coverAlt: ""
+cover: "/img/cover/email.webp"
+coverAlt: "Illustration of an envelope with a padlock in front of a laptop and a phone displaying a shield."
 coverCaption: ""
 ---
 
@@ -42,6 +42,8 @@ The affected workflow is **reading email in Thunderbird on Windows** before the 
 1. On Windows, open **Help > About Thunderbird**. Read the version shown in the About window, which also checks for updates. Mozilla's [update instructions](https://support.mozilla.org/en-US/kb/updating-thunderbird) describe this path.
 2. If an update is available, let Thunderbird download it, then select **Restart to update Thunderbird**. Reopen **Help > About Thunderbird** and confirm the installed version after restart.
 3. For the **153 ESR line**, compare the resulting version with **153.6.0esr** in Thunderbird's release notes. If you manage updates through an organization, ask the administrator to verify the deployed vendor fix rather than assuming an update is already installed.
+
+**Use the supported update for your channel.** For example, Thunderbird published [153.9.0esr](https://www.thunderbird.net/en-US/thunderbird/153.9.0esr/releasenotes/) on December 8, 2026. A managed Windows device running 153.6.0esr meets the October fix threshold but still needs later security updates for its ESR line. Check the release notes for your channel and verify the resulting version after restart.
 
 > **Version caveat:** A 153.6.0esr release note confirms the release exists, while MFSA 2026-122 ties the security fixes to Thunderbird 153.6. The release notes do not describe each of these two CVEs individually. Use the advisory for the vulnerability details.
 

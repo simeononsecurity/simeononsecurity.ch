@@ -1,14 +1,14 @@
 ---
 title: "Thunderbird 153.6: Offenlegung von NTLM-Anmeldedaten unter Windows und Update (2026)"
 date: 2026-10-28
-lastmod: 2026-11-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Zwei schwerwiegende Thunderbird-Schwachstellen legen NTLM-Authentifizierungsdaten unter Windows offen, wenn eine präparierte E-Mail angezeigt wird. Erfahre mehr über beide Wege, prüfe deine Version und begrenze ausgehendes SMB während des Updates."
 genre: ["Cybersicherheit", "E-Mail-Sicherheit", "Windows-Sicherheit"]
 tags: ["Thunderbird 153.6", "Thunderbird 153.6.0esr", "Thunderbird-Sicherheitsupdate", "Thunderbird-Schwachstelle unter Windows", "Thunderbird-NTLM-Offenlegung", "Thunderbird-SMB-Authentifizierung", "CVE-2026-118174", "CVE-2026-118176", "MFSA 2026-122", "OpenPGP-Schlüsselanhang", "externer Anhang", "Blockieren externer Inhalte", "mailbox-URL", "erweiterter UNC-Pfad", "Windows-Kontoname", "NTLM-Authentifizierungsdaten", "Offenlegung von SMB-Anmeldedaten", "ausgehendes SMB", "TCP-Port 445", "E-Mail-Sicherheit", "Windows-Mailclient", "Thunderbird-Version prüfen", "Thunderbird aktualisieren", "NTLM-Relay", "Offline-Passwortknacken"]
-cover: ""
-coverAlt: ""
+cover: "/img/cover/email.webp"
+coverAlt: "Illustration eines Briefumschlags mit Vorhängeschloss vor einem Laptop und eines Smartphones mit einem Schild auf dem Display."
 coverCaption: ""
 ---
 
@@ -42,6 +42,8 @@ Betroffen ist das **Lesen von E-Mails in Thunderbird unter Windows**, bevor die 
 1. Öffne unter Windows **Help > About Thunderbird** (Hilfe > Über Thunderbird). Lies die im About-Fenster angezeigte Version ab. Das Fenster sucht auch nach Updates. Mozillas [Update-Anleitung](https://support.mozilla.org/en-US/kb/updating-thunderbird) beschreibt diesen Weg.
 2. Wenn ein Update verfügbar ist, lass Thunderbird es herunterladen und wähle **Restart to update Thunderbird** (Thunderbird zum Aktualisieren neu starten). Öffne danach erneut **Help > About Thunderbird** (Hilfe > Über Thunderbird) und prüfe die installierte Version.
 3. Vergleiche bei der **153-ESR-Reihe** die Version mit **153.6.0esr** in den Thunderbird-Versionshinweisen. Wenn deine Organisation Updates verwaltet, bitte die zuständige Administration, die Korrektur des Herstellers zu prüfen, statt von einem bereits installierten Update auszugehen.
+
+**Verwende das unterstützte Update für deinen Kanal.** Thunderbird veröffentlichte etwa [153.9.0esr](https://www.thunderbird.net/en-US/thunderbird/153.9.0esr/releasenotes/) am 8. Dezember 2026. Ein verwaltetes Windows-Gerät mit 153.6.0esr erfüllt die Mindestversion für die Oktober-Korrektur, braucht aber neuere Sicherheitsupdates seiner ESR-Reihe. Lies die Versionshinweise für deinen Kanal und kontrolliere die Version nach dem Neustart.
 
 > **Versionshinweis:** Die Versionshinweise zu 153.6.0esr bestätigen, dass der Build veröffentlicht wurde. MFSA 2026-122 ordnet die Sicherheitskorrekturen Thunderbird 153.6 zu. Die Versionshinweise beschreiben diese beiden CVEs nicht einzeln. Nutze den Sicherheitshinweis für die Schwachstellendetails.
 

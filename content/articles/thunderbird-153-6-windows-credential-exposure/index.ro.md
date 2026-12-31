@@ -1,14 +1,14 @@
 ---
 title: "Thunderbird 153.6: Expunerea datelor de autentificare NTLM în Windows și actualizarea (2026)"
 date: 2026-10-28
-lastmod: 2026-11-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Două vulnerabilități grave din Thunderbird pot expune datele de autentificare NTLM din Windows la afișarea unui e-mail special conceput. Află cum funcționează cele două căi, verifică versiunea și limitează traficul SMB de ieșire în timpul actualizării."
 genre: ["Securitate cibernetică", "Securitatea e-mailului", "Securitatea Windows"]
 tags: ["Thunderbird 153.6", "Thunderbird 153.6.0esr", "actualizare de securitate Thunderbird", "vulnerabilitate Thunderbird în Windows", "expunere NTLM Thunderbird", "autentificare SMB Thunderbird", "CVE-2026-118174", "CVE-2026-118176", "MFSA 2026-122", "atașament cu cheie OpenPGP", "atașament extern", "blocarea conținutului la distanță", "URL mailbox", "cale UNC cu lungime extinsă", "numele contului Windows", "date de autentificare NTLM", "expunerea acreditărilor SMB", "SMB de ieșire", "portul TCP 445", "securitatea e-mailului", "client de e-mail Windows", "verificarea versiunii Thunderbird", "actualizare Thunderbird", "releu NTLM", "spargerea offline a parolelor"]
-cover: ""
-coverAlt: ""
+cover: "/img/cover/email.webp"
+coverAlt: "Ilustrație cu un plic cu lacăt în fața unui laptop și cu un telefon care afișează un scut."
 coverCaption: ""
 ---
 
@@ -42,6 +42,8 @@ Fluxul afectat este **citirea e-mailurilor în Thunderbird pe Windows** înainte
 1. În Windows, deschide **Help > About Thunderbird** (Ajutor > Despre Thunderbird). Citește versiunea afișată în fereastra About, care verifică și actualizările. [Instrucțiunile Mozilla pentru actualizare](https://support.mozilla.org/en-US/kb/updating-thunderbird) descriu această cale.
 2. Dacă există o actualizare, lasă Thunderbird să o descarce, apoi selectează **Restart to update Thunderbird** (Repornește Thunderbird pentru actualizare). După repornire, deschide din nou **Help > About Thunderbird** (Ajutor > Despre Thunderbird) și confirmă versiunea instalată.
 3. Pentru **linia 153 ESR**, compară versiunea rezultată cu **153.6.0esr** din notele de lansare Thunderbird. Dacă organizația ta gestionează actualizările, cere administratorului să verifice remedierea furnizorului în loc să presupui că actualizarea este deja instalată.
+
+**Instalează actualizarea acceptată pentru canalul tău.** De exemplu, Thunderbird a publicat [153.9.0esr](https://www.thunderbird.net/en-US/thunderbird/153.9.0esr/releasenotes/) pe 8 decembrie 2026. Un dispozitiv Windows administrat cu 153.6.0esr are corecția din octombrie, dar are nevoie și de actualizările de securitate ulterioare pentru ramura sa ESR. Consultă notele de lansare ale canalului și verifică versiunea după repornire.
 
 > **Notă despre versiune:** Notele de lansare pentru 153.6.0esr confirmă existența acestei versiuni. MFSA 2026-122 asociază remedierile de securitate cu Thunderbird 153.6. Notele nu descriu separat aceste două CVE. Consultă buletinul pentru detaliile vulnerabilităților.
 
