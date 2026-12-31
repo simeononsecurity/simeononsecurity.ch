@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Services"
+title: "CompTIA Network+ N10-009: Network Services, Relay and DNS Recovery"
 date: 2023-07-04
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through DHCP DORA and relay, DNS recursion, a controlled fault, saved evidence, and recovery proof."
+description: "Practice N10-009 DHCP relay and leases, DNS views and protected transfers, time services, and management recovery."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Services", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -30,7 +30,7 @@ A DHCP scope defines a range of IP addresses that can be assigned to devices. Wi
 
 ### Reservation and Dynamic Assignment
 
-DHCP allows the reservation of specific IP addresses for devices that require static assignment. This ensures that critical devices, such as servers or network printers, always receive the same IP address.
+A DHCP reservation associates an address with a client identity, such as a printer that still requests a lease. An exclusion leaves an address out of the dynamic pool for a separately configured device. Verify that the actual lease matches the intended reservation.
 
 On the other hand, dynamic assignment involves allocating available IP addresses from the DHCP scope to devices requesting network connectivity. Dynamic assignment is useful for devices that do not require a fixed IP address.
 
@@ -40,7 +40,7 @@ When a device obtains an IP address from a DHCP server, it does so for a specifi
 
 ### DHCP Relay and IP Helper/UDP Forwarding
 
-In larger networks, DHCP relay agents or IP helper addresses are used to forward DHCP requests and responses between DHCP clients and servers located in different subnets. This enables DHCP services to be centralized and provides efficient IP address allocation across multiple network segments.
+A DHCP relay forwards messages between clients and servers on different subnets. In a basic IPv4 design, the server uses the relay gateway address, `giaddr`, to identify the client subnet and choose an address pool. Use the received relay address and the selected scope to distinguish an incorrect relay or pool from a server without available leases. [RFC 2131, section 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS: Translating Names into IP Addresses
 
@@ -62,7 +62,7 @@ DNS utilizes various record types to manage different types of information. Thes
 - **Service (SRV)**: Defines the location of specific services within a domain.
 - **Name server (NS)**: Indicates the authoritative DNS servers for a domain.
 
-These records are organized in a global hierarchy, starting from the root DNS servers, which store information about top-level domains (e.g., .com, .org). This hierarchical structure allows efficient and decentralized resolution of domain names.
+These records are organized in a global hierarchy. Root servers are authoritative for the root zone and refer resolvers to name servers for top-level domains such as .com and .org. Those servers in turn refer resolvers to the delegated domains.
 
 ### Internal vs. External DNS and Zone Transfers
 
@@ -72,7 +72,7 @@ Zone transfers are mechanisms used to replicate DNS zone data between authoritat
 
 ### DNS Caching and Time to Live (TTL)
 
-DNS caching improves performance by storing recently resolved domain name and IP address mappings. Caches can exist on DNS servers, routers, and even individual devices. The Time to Live (TTL) value associated with DNS records determines how long cached information remains valid before it needs to be refreshed from authoritative DNS servers.
+DNS caches store recent answers to reduce repeat queries. The record TTL sets how long ordinary caches may reuse an answer. If the record changes, clients may still see a previously cached answer until its TTL expires. Check authoritative answers separately from recursive cache results.
 
 ### Reverse DNS and Recursive Lookup
 
@@ -84,7 +84,7 @@ Reverse DNS, also known as reverse lookup, is the process of resolving an IP add
 
 ### Stratum and Time Sources
 
-NTP operates based on a hierarchical model called stratum. Stratum 0 represents the most accurate time source, typically provided by atomic clocks or satellite-based systems. Stratum 1 servers synchronize their time with stratum 0 sources, and so on.
+NTP stratum describes distance through the synchronization hierarchy. A primary stratum 1 server connects to a reference clock, such as a GNSS receiver. Servers synchronized through NTP advertise one level higher than their upstream source. Stratum is not a measurement of current clock error. Check offset, delay and source health as well. [NTPv4 specification](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients and Servers
 
@@ -121,7 +121,7 @@ SDN offers flexibility, centralized management, and programmability, enabling or
 
 The spine and leaf architecture is a scalable and high-bandwidth solution for datacenter networks. It consists of the following components:
 
-- **Software-Defined Network**: The spine and leaf architecture often leverage SDN principles for centralized control and programmability.
+- **Software-defined control**: A spine-and-leaf network may use a controller for centralized policy. The topology itself only describes how the switches connect.
 - **Top-of-Rack Switching**: Each rack in the datacenter is connected to a top-of-rack switch, which provides connectivity to servers and other devices.
 - **Backbone**: The spine layer consists of high-speed switches that interconnect all the leaf switches.
 - **Traffic Flows**: In the spine and leaf architecture, traffic flows occur both north-south (between the datacenter and external networks) and east-west (between servers within the datacenter).
@@ -138,8 +138,8 @@ Cloud computing has revolutionized the way organizations store, process, and acc
 
 When considering cloud connectivity, organizations must choose between various deployment options, such as:
 
-- **Branch Office**: Branch offices typically connect to the cloud through dedicated network connections, such as MPLS or VPN tunnels.
-- **On-Premises Datacenter**: On-premises datacenters can establish direct connections to cloud service providers, enabling secure and low-latency connectivity.
+- **Branch Office**: Branches may use a carrier service or a VPN over an available connection. Choose transport and encryption separately.
+- **On-Premises Datacenter**: A direct cloud interconnect provides a private path. Verify encryption explicitly. AWS Direct Connect, for example, does not encrypt traffic in transit by default. [AWS Direct Connect encryption](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - **Colocation**: Organizations colocating their infrastructure in third-party datacenters can leverage the datacenter's connectivity options, such as direct cross-connects to cloud providers.
 
 Each deployment option has unique considerations regarding network design, security, and performance.
@@ -213,6 +213,12 @@ Use **SSH** for an encrypted command-line session, a **graphical user interface 
 
 A printer needs a predictable address but still uses DHCP. A **reservation** associates an address with the printer’s client identity. A manually configured router uses no lease. Keep its address outside the dynamic pool or use an **exclusion**. Check the printer’s lease and compare the offered gateway and resolver with the approved scope options. If the printer changes network adapters, verify the client identifier before changing the scope.
 
+### Protect a zone transfer and verify split DNS (objective 3.4)
+
+An internal resolver should return the private app address for the lab domain. The public resolver should return the public service address. Query each resolver from its intended network and record the answer and TTL. Different answers are expected for split DNS. Check the client’s resolver and the configured view before changing either zone.
+
+An authorized secondary needs to receive the new internal zone serial. Transaction Signature (TSIG) authenticates DNS messages using a shared secret and protects integrity. To protect transfer contents in transit, use zone transfer over TLS with peer authentication and authorization where supported. Verify the primary and secondary agree on the new serial and that only approved secondaries perform transfers. The public answer stays independent. [TSIG specification](https://www.rfc-editor.org/rfc/rfc8945) · [Requirements for zone transfer over TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
 ## Next Steps
 
 Continue with [Cloud Computing and Infrastructure Concepts](/network-plus/cloud-computing-infrastructure-concepts/) and return to the [Network+ course](/network-plus-start/).
@@ -237,7 +243,7 @@ Submit **`05-network-services-connectivity-options-architecture.md`** with purpo
 
 ### Reproducible route and filled sample
 
-On SRV1, enable DHCP and create pool `USERS` with gateway `10.10.10.1`, DNS `10.10.30.10`, start `10.10.10.100`, mask `255.255.255.0`. On R1 G0/1.10 add `ip helper-address 10.10.30.10`. Set PC-A to DHCP. Expected address is in `10.10.10.100/24`. Use Simulation Mode to record DORA. Supplied time rows are `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms`, `NTS cookie accepted, authenticated NTP exchange`, and `PTP grandmaster GM1, offset 180 ns`. Use design rows for DoH, DoT, secured zone transfer, and jump-host work. Packet Tracer does not provide complete implementations.
+On SRV1, enable DHCP and create pool `USERS` with gateway `10.10.10.1`, DNS `10.10.30.10`, start `10.10.10.100`, mask `255.255.255.0`. On R1 G0/1.10 add `ip helper-address 10.10.30.10`. Set the pool capacity to 25 addresses and set PC-A to DHCP. Expect an available address between `10.10.10.100` and `10.10.10.124` with prefix length /24. In Simulation Mode, record discover, offer, request and acknowledgment (DORA). Supplied time rows are `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms`, `NTS cookie accepted, authenticated NTP exchange`, and `PTP grandmaster GM1, offset 180 ns`. Use design rows for DoH, DoT, secured zone transfer, and jump-host work. Packet Tracer does not provide complete implementations.
 
 ### Primary reference
 

@@ -1,9 +1,10 @@
 ---
-title: "Cours Réseau Plus : Exploration des services de réseau, des options de connectivité et de l'architecture"
+title: "CompTIA Network+ N10-009 : Services réseau, relais DHCP et rétablissement du DNS"
 date: 2023-07-04
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Découvrez les fonctionnalités des services DHCP, DNS et NTP, comprenez l'architecture des réseaux d'entreprise et des centres de données, et explorez les concepts de cloud et les options de connectivité pour une communication et une gestion des données transparentes."
+description: "Préparez le N10-009 avec le relais DHCP, les vues DNS, les transferts de zone protégés et le rétablissement de l’accès d’administration."
 genre: ["Technologie", "Mise en réseau", "Connectivité", "Échange de données", "Architecture du réseau", "Informatique en nuage", "Services de réseau", "DNS", "DHCP", "NTP"]
 tags: ["services de réseau", "options de connectivité", "l'architecture", "DHCP", "DNS", "NTP", "réseau d'entreprise", "réseau de centres de données", "concepts de nuages", "connectivité", "architecture à trois niveaux", "réseau défini par logiciel", "architecture de la colonne vertébrale et des feuilles", "les flux de trafic", "succursale", "on-premises datacenter", "colocation", "réseaux de stockage", "Fibre Channel sur Ethernet", "iSCSI", "explorer le DHCP", "comprendre les DNS", "synchronisation de l'heure du réseau", "architecture des réseaux d'entreprise", "options de connectivité au nuage", "architecture de réseau à trois niveaux", "avantages des réseaux définis par logiciel", "l'architecture des réseaux de type spine et leaf (épine dorsale et feuille)", "connectivité en nuage pour les succursales", "les types de réseaux de stockage"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -29,7 +30,7 @@ Une portée DHCP définit une plage d'adresses IP pouvant être attribuées à d
 
 ### Réservation et attribution dynamique
 
-Le protocole DHCP permet de réserver des adresses IP spécifiques pour les appareils nécessitant une attribution statique. Cela permet de s'assurer que les périphériques critiques, tels que les serveurs ou les imprimantes de réseau, reçoivent toujours la même adresse IP.
+Une réservation DHCP associe une adresse à l’identifiant d’un client, par exemple une imprimante qui demande toujours un bail. Une exclusion retire une adresse de la plage dynamique pour un appareil configuré manuellement. Vérifiez le bail reçu par le client.
 
 D'autre part, l'attribution dynamique consiste à attribuer les adresses IP disponibles à partir de l'étendue DHCP aux périphériques qui demandent une connectivité réseau. L'attribution dynamique est utile pour les périphériques qui n'ont pas besoin d'une adresse IP fixe.
 
@@ -39,7 +40,7 @@ Lorsqu'un appareil obtient une adresse IP d'un serveur DHCP, il le fait pour une
 
 ### Relais DHCP et aide IP/transfert UDP
 
-Dans les grands réseaux, les agents de relais DHCP ou les adresses IP Helper sont utilisés pour transmettre les demandes et les réponses DHCP entre les clients et les serveurs DHCP situés dans des sous-réseaux différents. Cela permet de centraliser les services DHCP et d'assurer une attribution efficace des adresses IP sur plusieurs segments du réseau.
+Un relais DHCP transmet les messages entre des clients et des serveurs situés sur des sous-réseaux différents. Dans un réseau IPv4 simple, le serveur choisit le sous-réseau et la plage à partir de l’adresse de relais `giaddr`. Comparez cette adresse à la plage sélectionnée pour distinguer un défaut de relais d’un problème de plage. [RFC 2131, section 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS : Traduire les noms en adresses IP
 
@@ -61,7 +62,7 @@ Le DNS utilise divers types d'enregistrements pour gérer différents types d'in
 - **Service (SRV)** : Définit l'emplacement de services spécifiques au sein d'un domaine.
 - **Serveur de noms (NS)** : Indique les serveurs DNS faisant autorité pour un domaine.
 
-Ces enregistrements sont organisés dans une hiérarchie globale, en commençant par les serveurs DNS racine, qui stockent des informations sur les domaines de premier niveau (par exemple, .com, .org). Cette structure hiérarchique permet une résolution efficace et décentralisée des noms de domaine.
+Les serveurs racine font autorité pour la zone racine. Ils orientent le résolveur vers les serveurs des domaines de premier niveau, comme .com et .org. Ceux-ci fournissent à leur tour les délégations.
 
 ### DNS interne ou externe et transferts de zone
 
@@ -71,7 +72,7 @@ Les transferts de zone sont des mécanismes utilisés pour répliquer les donné
 
 ### Mise en cache DNS et durée de vie (TTL)
 
-La mise en cache DNS améliore les performances en stockant les correspondances entre les noms de domaine et les adresses IP récemment résolus. Les caches peuvent exister sur les serveurs DNS, les routeurs et même les appareils individuels. La valeur TTL (Time to Live) associée aux enregistrements DNS détermine la durée de validité des informations mises en cache avant qu'elles ne doivent être rafraîchies par les serveurs DNS faisant autorité.
+Le cache DNS réduit les requêtes répétées. La durée de vie (TTL) limite le temps de réutilisation d’une réponse en fonctionnement normal. Après un changement, comparez les réponses des serveurs faisant autorité et celles du résolveur récursif.
 
 ### DNS inversé et recherche récursive
 
@@ -83,7 +84,7 @@ Le DNS inversé, également connu sous le nom de recherche inversée, est le pro
 
 ### Strate et sources de temps
 
-NTP fonctionne sur la base d'un modèle hiérarchique appelé strate. La strate 0 représente la source de temps la plus précise, généralement fournie par des horloges atomiques ou des systèmes basés sur des satellites. Les serveurs de strate 1 synchronisent leur temps avec les sources de strate 0, et ainsi de suite.
+La strate NTP indique la position dans la hiérarchie de synchronisation. Un serveur primaire de strate 1 est relié à une horloge de référence, par exemple un récepteur GNSS. Un serveur synchronisé via NTP annonce une strate de plus que sa source. Contrôlez aussi le décalage, le délai et l’état de la source. [Spécification NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients et serveurs
 
@@ -120,7 +121,7 @@ Le SDN offre flexibilité, gestion centralisée et programmabilité, ce qui perm
 
 L'architecture "spine and leaf" est une solution évolutive et à large bande passante pour les réseaux de centres de données. Elle se compose des éléments suivants :
 
-- **Réseau défini par logiciel** : L'architecture spine and leaf s'appuie souvent sur les principes SDN pour un contrôle centralisé et la programmabilité.
+- **Pilotage défini par logiciel** : Une topologie spine-leaf décrit les liaisons entre commutateurs. Un contrôleur SDN facultatif centralise les politiques.
 - **Commutation au sommet du rack** : Chaque rack du centre de données est connecté à un commutateur en tête de rack, qui fournit une connectivité aux serveurs et autres dispositifs.
 - **Backbone** : La couche dorsale est constituée de commutateurs à grande vitesse qui interconnectent tous les commutateurs secondaires.
 - **Flux de trafic** : Dans l'architecture "spine" et "leaf", les flux de trafic se produisent à la fois dans le sens nord-sud (entre le centre de données et les réseaux externes) et dans le sens est-ouest (entre les serveurs au sein du centre de données).
@@ -137,8 +138,8 @@ L'informatique en nuage a révolutionné la manière dont les entreprises stocke
 
 Lorsqu'elles envisagent de recourir à la connectivité en nuage, les entreprises doivent choisir entre différentes options de déploiement, notamment :
 
-- **Les succursales** : Les succursales se connectent généralement au nuage par le biais de connexions réseau dédiées, telles que des tunnels MPLS ou VPN.
-- **Centre de données sur site** : Les centres de données sur site peuvent établir des connexions directes avec les fournisseurs de services en nuage, ce qui permet une connectivité sécurisée et à faible latence.
+- **Succursale** : Une succursale peut utiliser un service d’opérateur ou établir un tunnel VPN sur une liaison disponible. Choisissez séparément le transport et le chiffrement.
+- **Centre de données sur site** : Une liaison directe offre un chemin privé. Vérifiez le chiffrement séparément. AWS Direct Connect ne chiffre pas le trafic en transit par défaut. [Chiffrement sur AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - **Colocation** : Les entreprises qui hébergent leur infrastructure dans des centres de données tiers peuvent exploiter les options de connectivité du centre de données, telles que les connexions croisées directes avec les fournisseurs de services en nuage.
 
 Chaque option de déploiement comporte des considérations uniques en matière de conception, de sécurité et de performance du réseau.
@@ -203,6 +204,12 @@ Utilisez **SSH** pour une session chiffrée en ligne de commande, une **interfac
 
 Une imprimante exige une adresse prévisible via DHCP. Une **réservation** associe une adresse à son identité de client. Un routeur configuré manuellement ne prend pas de bail. Gardez son adresse hors de la plage dynamique ou créez une **exclusion**. Contrôlez le bail de l’imprimante et comparez la passerelle et le résolveur proposés aux options approuvées de l’étendue. Si la carte réseau change, vérifiez l’identifiant client avant de modifier l’étendue.
 
+### Protéger un transfert de zone et vérifier les vues DNS (objectif 3.4)
+
+Interrogez le résolveur interne depuis le réseau interne et le résolveur public depuis son réseau. Le premier doit renvoyer l’adresse privée de l’application et le second, celle du service public. Notez chaque réponse et son TTL. Vérifiez le résolveur du client et la vue configurée avant de modifier une zone.
+
+Un serveur secondaire autorisé doit recevoir le nouveau numéro de série de la zone interne. TSIG authentifie les messages DNS avec un secret partagé et protège leur intégrité. Pour protéger le contenu en transit, utilisez des transferts sur TLS avec authentification et autorisation des pairs si le système le permet. Vérifiez les numéros de série et limitez les transferts aux secondaires autorisés. [Spécification TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Exigences pour les transferts sur TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
 ## Références
 
 - DHCP : [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
@@ -210,3 +217,34 @@ Une imprimante exige une adresse prévisible via DHCP. Une **réservation** asso
 - NTP : [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Concepts de l'informatique en nuage : [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pour la suite
+
+Poursuivez avec [Concepts du cloud et de l’infrastructure (en anglais)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) ou revenez au [cours Network+](/network-plus-start/).
+
+## Atelier progressif, étape 05 : services réseau
+
+Prolongez la [topologie commune](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez `05-before`.
+
+**Configurer et vérifier.** Notez les résultats attendus et observés pour DORA et le relais DHCP, la récursion DNS, les transferts protégés, les vues DNS, DNSSEC, DoH, DoT, NTP, PTP, NTS, l’administration par VPN, les bastions et les architectures. Reliez chaque décision à un équipement de la topologie.
+
+### Panne et rétablissement
+
+Indiquez une mauvaise adresse au relais DHCP. Montrez l’absence d’offre, corrigez l’adresse et renouvelez le bail du client.
+
+### Travail à remettre et critère de réussite
+
+Remettez **`05-network-services-connectivity-options-architecture.md`** avec l’objectif, les nœuds touchés, le risque, le retour arrière, les preuves avant la panne, pendant la panne et après rétablissement, puis la confirmation du nettoyage.
+
+**Réussite.** Le dossier traite chaque sujet et prouve le diagnostic, le rétablissement du service et le nettoyage.
+
+[Étape précédente (en anglais)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) | [Étape suivante](/network-plus/routing-technologies-concepts/)
+
+### Procédure reproductible et données d’exemple
+
+Activez DHCP sur SRV1. Créez la plage `USERS` avec la passerelle `10.10.10.1`, le DNS `10.10.30.10`, le début `10.10.10.100` et le masque `255.255.255.0`. Ajoutez `ip helper-address 10.10.30.10` sur R1 G0/1.10. Limitez la plage à 25 adresses. PC-A doit obtenir par DHCP une adresse libre de `10.10.10.100` à `10.10.10.124`, avec un préfixe /24. En mode simulation, relevez les phases découverte, offre, demande et accusé de réception (DORA). Les mesures temporelles fournies sont `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms` · `NTS cookie accepted, authenticated NTP exchange` · `PTP grandmaster GM1, offset 180 ns`. Pour DoH, DoT, les transferts protégés et les bastions, documentez les choix d’architecture. Packet Tracer ne prend pas toutes ces fonctions en charge.
+
+### Références de l’examen
+
+- [Objectifs de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs en vigueur du N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

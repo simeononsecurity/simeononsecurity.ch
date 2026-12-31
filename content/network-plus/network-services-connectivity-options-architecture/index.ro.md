@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Explorarea serviciilor de rețea, a opțiunilor de conectivitate și a arhitecturii"
+title: "CompTIA Network+ N10-009: Servicii de rețea, releu DHCP și restabilirea DNS"
 date: 2023-07-04
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Descoperiți funcționalitățile serviciilor DHCP, DNS și NTP, înțelegeți arhitectura rețelelor corporative și a centrelor de date și explorați conceptele de cloud și opțiunile de conectivitate pentru o comunicare și o gestionare a datelor fără întreruperi."
+description: "Exersează pentru N10-009 releul DHCP, vederile DNS, transferurile de zonă protejate și restabilirea accesului de administrare."
 genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
 tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -29,7 +30,7 @@ Un domeniu de cuprindere DHCP definește un interval de adrese IP care pot fi at
 
 ### Rezervare și alocare dinamică
 
-DHCP permite rezervarea unor adrese IP specifice pentru dispozitive care necesită o atribuire statică. Acest lucru asigură că dispozitivele critice, cum ar fi serverele sau imprimantele de rețea, primesc întotdeauna aceeași adresă IP.
+O rezervare DHCP leagă o adresă de identificatorul unui client. O imprimantă cu rezervare solicită în continuare o concesiune. O excludere scoate o adresă din intervalul dinamic pentru un dispozitiv configurat manual. Verifică adresa primită de client.
 
 Pe de altă parte, atribuirea dinamică presupune alocarea adreselor IP disponibile din domeniul DHCP către dispozitivele care solicită conectivitate la rețea. Atribuirea dinamică este utilă pentru dispozitivele care nu necesită o adresă IP fixă.
 
@@ -39,7 +40,7 @@ Atunci când un dispozitiv obține o adresă IP de la un server DHCP, o face pen
 
 ### DHCP Relay și IP Helper/UDP Forwarding
 
-În rețelele mai mari, agenții releu DHCP sau adresele IP helper sunt utilizate pentru a redirecționa cererile și răspunsurile DHCP între clienții DHCP și serverele situate în subrețele diferite. Acest lucru permite centralizarea serviciilor DHCP și asigură o alocare eficientă a adreselor IP pe mai multe segmente de rețea.
+Un releu DHCP transmite mesaje între clienți și servere din subrețele diferite. Într-o configurație IPv4 simplă, serverul folosește adresa releului `giaddr` pentru a alege subrețeaua clientului și intervalul. Compară adresa primită și intervalul ales pentru a separa o problemă la releu de lipsa adreselor. [RFC 2131, secțiunea 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS: Traducerea numelor în adrese IP
 
@@ -61,7 +62,7 @@ DNS utilizează diverse tipuri de înregistrări pentru a gestiona diferite tipu
 - **Service (SRV)**: Define locația unor servicii specifice în cadrul unui domeniu.
 - **Server de nume (NS)**: Indică serverele DNS autoritare pentru un domeniu.
 
-Aceste înregistrări sunt organizate într-o ierarhie globală, pornind de la serverele DNS rădăcină, care stochează informații despre domeniile de nivel superior (de exemplu, .com, .org). Această structură ierarhică permite o rezolvare eficientă și descentralizată a numelor de domenii.
+Serverele rădăcină sunt autoritative pentru zona rădăcină. Ele îndrumă rezolvoarele către serverele domeniilor de nivel superior, precum .com și .org. Acestea la rândul lor indică serverele domeniilor delegate.
 
 ### DNS intern vs. DNS extern și transferuri de zone
 
@@ -71,7 +72,7 @@ Transferurile de zonă sunt mecanisme utilizate pentru a replica datele zonei DN
 
 ### DNS Caching și Time to Live (TTL)
 
-Caching-ul DNS îmbunătățește performanța prin stocarea corespondențelor dintre numele de domeniu și adresele IP rezolvate recent. Cache-urile pot exista pe serverele DNS, pe routere și chiar pe dispozitive individuale. Valoarea Time to Live (TTL) asociată înregistrărilor DNS determină cât timp rămân valabile informațiile stocate în cache înainte de a fi nevoie de o reîmprospătare de la serverele DNS autoritare.
+Memoria cache DNS păstrează răspunsurile pentru a reduce solicitările repetate. TTL limitează durata reutilizării în condiții normale. După o schimbare, compară separat răspunsurile autoritative și cele ale rezolvorului recursiv.
 
 ### Reverse DNS și căutarea recursivă
 
@@ -83,7 +84,7 @@ Reverse DNS, cunoscut și sub numele de reverse lookup, este procesul de rezolva
 
 ### Stratum și surse de timp
 
-NTP funcționează pe baza unui model ierarhic numit stratum. Stratul 0 reprezintă cea mai precisă sursă de timp, furnizată de obicei de ceasuri atomice sau de sisteme bazate pe sateliți. Serverele din stratul 1 își sincronizează timpul cu sursele din stratul 0, și așa mai departe.
+Stratul NTP arată poziția în ierarhia de sincronizare. Un server primar de strat 1 se conectează la un ceas de referință, de exemplu un receptor GNSS. Un server sincronizat prin NTP anunță următorul strat față de sursa sa. Verifică și abaterea, întârzierea și starea sursei. [Specificația NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clienți și servere
 
@@ -120,7 +121,7 @@ SDN oferă flexibilitate, gestionare centralizată și programabilitate, permiț
 
 Arhitectura spine and leaf este o soluție scalabilă și cu lățime de bandă mare pentru rețelele centrelor de date. Ea este formată din următoarele componente:
 
-- **Rețea definită de software**: Arhitectura "spine and leaf" utilizează adesea principiile SDN pentru control centralizat și programabilitate.
+- **Control definit prin software**: Topologia spine-leaf descrie legăturile dintre comutatoare. Un controler SDN opțional administrează central politicile.
 - **Comutarea de vârf de raft**: Fiecare rack din centrul de date este conectat la un comutator de top-of-rack, care asigură conectivitatea cu serverele și alte dispozitive.
 - **Backbone**: Stratul de coloană vertebrală este format din switch-uri de mare viteză care interconectează toate switch-urile leaf.
 - **Fluxuri de trafic**: În arhitectura spine și leaf, fluxurile de trafic se produc atât în direcția nord-sud (între centrul de date și rețelele externe), cât și est-vest (între serverele din cadrul centrului de date).
@@ -137,8 +138,8 @@ Cloud computing a revoluționat modul în care organizațiile stochează, proces
 
 Atunci când iau în considerare conectivitatea în cloud, organizațiile trebuie să aleagă între diferite opțiuni de implementare, cum ar fi:
 
-- **Branch Office**: Sucursalele se conectează de obicei la cloud prin conexiuni de rețea dedicate, cum ar fi MPLS sau tuneluri VPN.
-- **Centrul de date on-premise**: Centrele de date la fața locului pot stabili conexiuni directe cu furnizorii de servicii cloud, permițând o conectivitate sigură și cu latență redusă.
+- **Sucursala**: O sucursală poate folosi un serviciu al operatorului sau un tunel VPN printr-o conexiune disponibilă. Alege separat transportul și criptarea.
+- **Centru de date local**: O interconectare directă oferă o cale privată. Verifică separat criptarea. AWS Direct Connect nu criptează implicit traficul în tranzit. [Criptarea în AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - **Colocare**: Organizațiile care își colocalizează infrastructura în centre de date terțe pot profita de opțiunile de conectivitate ale centrului de date, cum ar fi conexiunile încrucișate directe cu furnizorii de servicii cloud.
 
 Fiecare opțiune de implementare are considerații unice în ceea ce privește proiectarea, securitatea și performanța rețelei.
@@ -203,6 +204,12 @@ Folosește **SSH** pentru o sesiune criptată în linie de comandă, o **interfa
 
 O imprimantă are nevoie de o adresă previzibilă prin DHCP. O **rezervare** asociază adresa cu identitatea de client a imprimantei. Un router configurat manual nu folosește o concesiune. Ține adresa sa în afara intervalului dinamic sau definește o **excludere**. Verifică adresa închiriată imprimantei și compară poarta și rezolvatorul oferite cu opțiunile aprobate ale domeniului DHCP. Dacă adaptorul se schimbă, verifică identificatorul clientului înainte de modificarea domeniului.
 
+### Protejează transferul de zonă și verifică vederile DNS (obiectivul 3.4)
+
+Interoghează rezolvorul intern din rețeaua internă și pe cel public din rețeaua destinată lui. Primul trebuie să dea adresa privată a aplicației, iar al doilea pe cea a serviciului public. Înregistrează răspunsul și TTL. Verifică rezolvorul clientului și vederea configurată înainte de a modifica o zonă.
+
+Un server secundar autorizat trebuie să primească noul număr de serie al zonei interne. TSIG autentifică mesajele DNS cu un secret partajat și protejează integritatea. Pentru confidențialitatea conținutului în tranzit, folosește transferul prin TLS cu autentificarea și autorizarea participanților, dacă există suport. Verifică numerele de serie și faptul că numai serverele secundare autorizate efectuează transferuri. [Specificația TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Cerințele transferului prin TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
 ## Referințe
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
@@ -210,3 +217,34 @@ O imprimantă are nevoie de o adresă previzibilă prin DHCP. O **rezervare** as
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Concepte de cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pașii următori
+
+Continuă cu [Cloud computing și infrastructură (în engleză)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) sau revino la [cursul Network+](/network-plus-start/).
+
+## Laborator progresiv, etapa 05: servicii de rețea
+
+Extinde [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea `05-before`.
+
+**Configurează și verifică.** Notează rezultatele așteptate și observate pentru DORA și releul DHCP, recursia DNS, transferuri protejate, vederi DNS, DNSSEC, DoH, DoT, NTP, PTP, NTS, administrare prin VPN, servere intermediare și arhitecturi. Leagă fiecare decizie de un echipament din topologie.
+
+### Defecțiune și remediere
+
+Configurează o adresă greșită la releul DHCP. Arată că oferta lipsește, corectează adresa și reînnoiește concesiunea clientului.
+
+### Livrabil și criteriu de promovare
+
+Predă **`05-network-services-connectivity-options-architecture.md`** cu scopul, nodurile afectate, riscul, revenirea, dovezile inițiale, dovezile defectului și ale remedierii și confirmarea curățării.
+
+**Promovat.** Fișa tratează toate subiectele și atestă diagnosticul, restabilirea serviciului și curățarea.
+
+[Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) | [Etapa următoare](/network-plus/routing-technologies-concepts/)
+
+### Procedură repetabilă și date de exemplu
+
+Activează DHCP pe SRV1. Creează intervalul `USERS` cu gateway `10.10.10.1`, DNS `10.10.30.10`, început `10.10.10.100` și mască `255.255.255.0`. Adaugă `ip helper-address 10.10.30.10` pe R1 G0/1.10. Limitează intervalul la 25 de adrese. PC-A trebuie să obțină prin DHCP o adresă disponibilă între `10.10.10.100` și `10.10.10.124`, cu prefixul /24. Notează descoperirea, oferta, cererea și confirmarea (DORA) în modul de simulare. Datele de timp furnizate sunt `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms` · `NTS cookie accepted, authenticated NTP exchange` · `PTP grandmaster GM1, offset 180 ns`. Pentru DoH, DoT, transferuri protejate și servere intermediare, înregistrează alegerile de proiectare. Packet Tracer nu implementează integral aceste funcții.
+
+### Referințe de examen
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele N10-009 în vigoare, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

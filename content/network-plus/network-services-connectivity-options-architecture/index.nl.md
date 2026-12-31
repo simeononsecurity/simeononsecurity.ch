@@ -1,9 +1,10 @@
 ---
-title: "Cursus Netwerk Plus: Netwerkservices, verbindingsopties en architectuur verkennen"
+title: "CompTIA Network+ N10-009: Netwerkdiensten, DHCP-relay en DNS-herstel"
 date: 2023-07-04
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Ontdek de functionaliteiten van DHCP, DNS en NTP-services, begrijp de netwerkarchitectuur van bedrijven en datacenters en verken cloudconcepten en connectiviteitsopties voor naadloze communicatie en gegevensbeheer."
+description: "Oefen voor N10-009 met DHCP-relay, verschillende DNS-weergaven, beveiligde zoneoverdrachten en herstel van beheerstoegang."
 genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
 tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -29,7 +30,7 @@ Een DHCP-bereik definieert een bereik van IP-adressen die aan apparaten kunnen w
 
 ### Reservering en dynamische toewijzing
 
-DHCP staat de reservering toe van specifieke IP-adressen voor apparaten die statische toewijzing vereisen. Dit zorgt ervoor dat kritieke apparaten, zoals servers of netwerkprinters, altijd hetzelfde IP-adres krijgen.
+Een DHCP-reservering koppelt een adres aan een client-ID. Een printer met een reservering vraagt nog steeds een lease aan. Een uitsluiting houdt een adres buiten de dynamische pool voor een handmatig ingesteld apparaat. Controleer het ontvangen leaseadres.
 
 Aan de andere kant worden bij dynamische toewijzing beschikbare IP-adressen uit het DHCP-bereik toegewezen aan apparaten die om netwerkconnectiviteit vragen. Dynamische toewijzing is nuttig voor apparaten die geen vast IP-adres nodig hebben.
 
@@ -39,7 +40,7 @@ Wanneer een apparaat een IP-adres van een DHCP-server krijgt, doet het dit voor 
 
 ### DHCP Relay en IP Helper/UDP doorsturen
 
-In grotere netwerken worden DHCP relay agents of IP helper adressen gebruikt om DHCP verzoeken en antwoorden door te sturen tussen DHCP clients en servers die zich in verschillende subnetten bevinden. Hierdoor kunnen DHCP-diensten worden gecentraliseerd en kunnen IP-adressen efficiënt over meerdere netwerksegmenten worden toegewezen.
+Een DHCP-relay stuurt berichten door tussen clients en servers in verschillende subnetten. In een eenvoudige IPv4-opzet gebruikt de server het relay-adres `giaddr` om het clientsubnet en de pool te bepalen. Vergelijk dit veld met het gekozen bereik om relayfouten van poolproblemen te onderscheiden. [RFC 2131, paragraaf 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS: Namen vertalen naar IP-adressen
 
@@ -61,7 +62,7 @@ DNS gebruikt verschillende recordtypes om verschillende soorten informatie te be
 - **Dienst (SRV)**: Definieert de locatie van specifieke services binnen een domein.
 - **Naamserver (NS)**: Geeft de gezaghebbende DNS-servers voor een domein aan.
 
-Deze records zijn georganiseerd in een globale hiërarchie, beginnend bij de root DNS-servers, die informatie over topleveldomeinen opslaan (bijv. .com, .org). Deze hiërarchische structuur maakt efficiënte en gedecentraliseerde resolutie van domeinnamen mogelijk.
+De rootservers zijn gezaghebbend voor de rootzone. Ze verwijzen resolvers naar de naamservers voor topleveldomeinen zoals .com en .org. Die verwijzen vervolgens naar de gedelegeerde domeinen.
 
 ### Interne versus externe DNS en zoneoverdrachten
 
@@ -71,7 +72,7 @@ Zoneoverdrachten zijn mechanismen die worden gebruikt om DNS-zonegegevens te rep
 
 ### DNS-caching en tijd tot leven (TTL)
 
-DNS caching verbetert de prestaties door recentelijk opgeloste domeinnaam- en IP-adreskoppelingen op te slaan. Caches kunnen bestaan op DNS-servers, routers en zelfs individuele apparaten. De Time to Live (TTL)-waarde die aan DNS-records is gekoppeld, bepaalt hoe lang informatie in de cache geldig blijft voordat deze door gezaghebbende DNS-servers moet worden vernieuwd.
+DNS-caches bewaren antwoorden om herhaalde aanvragen te beperken. De TTL bepaalt hoe lang een antwoord bij normaal gebruik opnieuw mag worden gebruikt. Vergelijk na een wijziging de gezaghebbende antwoorden met die van de recursieve resolver.
 
 ### Omgekeerde DNS en recursief zoeken
 
@@ -83,7 +84,7 @@ Omgekeerde DNS, ook bekend als omgekeerde opzoeking, is het proces van het omzet
 
 ### Stratum en tijdbronnen
 
-NTP werkt op basis van een hiërarchisch model dat stratum heet. Stratum 0 vertegenwoordigt de meest nauwkeurige tijdbron, typisch geleverd door atoomklokken of satellietgebaseerde systemen. Stratum 1 servers synchroniseren hun tijd met stratum 0 bronnen, enzovoort.
+Het NTP-stratum geeft de plaats in de synchronisatiehiërarchie aan. Een primaire server met stratum 1 is verbonden met een referentieklok, zoals een GNSS-ontvanger. Een server die via NTP synchroniseert, meldt een stratum hoger dan zijn bron. Controleer ook tijdsverschil, vertraging en bronstatus. [NTPv4-specificatie](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients en servers
 
@@ -120,7 +121,7 @@ SDN biedt flexibiliteit, gecentraliseerd beheer en programmeerbaarheid, waardoor
 
 De ruggengraat- en bladarchitectuur is een schaalbare oplossing met hoge bandbreedte voor datacenternetwerken. Ze bestaat uit de volgende componenten:
 
-- **Software-gedefinieerd netwerk**: De spine en leaf architectuur maakt vaak gebruik van SDN principes voor gecentraliseerde controle en programmeerbaarheid.
+- **Softwaregedefinieerd beheer**: Een spine-leaf-topologie beschrijft hoe switches zijn verbonden. Een optionele SDN-controller dient voor centraal beleid.
 - **Top-of-Rack Switching**: Elk rack in het datacenter is verbonden met een top-of-rack switch, die connectiviteit biedt aan servers en andere apparaten.
 - **Ruggengraatlaag**: De ruggengraatlaag bestaat uit snelle switches die alle bladschakelaars met elkaar verbinden.
 - **Verkeersstromen**: In de ruggengraat- en bladarchitectuur vinden verkeersstromen zowel noord-zuid (tussen het datacenter en externe netwerken) als oost-west (tussen servers binnen het datacenter) plaats.
@@ -137,8 +138,8 @@ Cloud computing heeft een revolutie teweeggebracht in de manier waarop organisat
 
 Wanneer organisaties cloudconnectiviteit overwegen, moeten ze kiezen tussen verschillende implementatieopties, zoals:
 
-- **Branch Office**: Vestigingen maken doorgaans verbinding met de cloud via speciale netwerkverbindingen, zoals MPLS of VPN-tunnels.
-- **Datacenter op locatie**: Datacenters op locatie kunnen directe verbindingen tot stand brengen met cloudserviceproviders, waardoor veilige connectiviteit met lage latency mogelijk is.
+- **Vestiging**: Een vestiging gebruikt bijvoorbeeld een providerdienst of een VPN over een beschikbare verbinding. Kies transport en versleuteling afzonderlijk.
+- **Eigen datacenter**: Een rechtstreekse verbinding biedt een privaat pad. Controleer versleuteling apart. AWS Direct Connect versleutelt verkeer onderweg standaard niet. [Versleuteling bij AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - **Colocatie**: Organisaties die hun infrastructuur coloceren in datacenters van derden kunnen gebruikmaken van de connectiviteitsopties van het datacenter, zoals directe kruisverbindingen met cloudproviders.
 
 Elke implementatieoptie heeft unieke overwegingen met betrekking tot netwerkontwerp, beveiliging en prestaties.
@@ -203,6 +204,12 @@ Gebruik **SSH** voor een versleutelde opdrachtregelsessie, een **grafische gebru
 
 Een printer heeft een voorspelbaar adres via DHCP nodig. Een **reservering** koppelt een adres aan de clientidentiteit. Een handmatig ingestelde router gebruikt geen lease. Houd zijn adres buiten de dynamische reeks of stel een **uitsluiting** in. Controleer de printerlease en vergelijk de aangeboden gateway en resolver met de goedgekeurde bereikopties. Controleer na een adapterwissel eerst de clientidentificatie voordat je het bereik wijzigt.
 
+### Beveilig zoneoverdracht en controleer DNS-weergaven (doelstelling 3.4)
+
+Bevraag de interne resolver vanaf het interne netwerk en de openbare resolver vanaf zijn bedoelde netwerk. De eerste geeft het private adres van de toepassing en de tweede het openbare dienstadres. Noteer antwoord en TTL. Controleer de resolver van de client en de ingestelde weergave voordat je een zone wijzigt.
+
+Een bevoegde secundaire server heeft het nieuwe serienummer van de interne zone nodig. TSIG verifieert DNS-berichten met een gedeeld geheim en beschermt de integriteit. Gebruik voor vertrouwelijkheid tijdens transport zoneoverdracht via TLS met authenticatie en autorisatie van de tegenpartij, als het systeem dit ondersteunt. Controleer of de serienummers gelijk zijn en alleen bevoegde secundaire servers overdrachten uitvoeren. [TSIG-specificatie](https://www.rfc-editor.org/rfc/rfc8945) · [Vereisten voor overdracht via TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
 ## Referenties
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
@@ -210,3 +217,34 @@ Een printer heeft een voorspelbaar adres via DHCP nodig. Een **reservering** kop
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Cloudconcepten: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Volgende stappen
+
+Lees [Cloudcomputing en infrastructuur (Engels)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) of keer terug naar de [Network+-cursus](/network-plus-start/).
+
+## Doorlopend practicum, stap 05: netwerkdiensten
+
+Breid de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla `05-before` op.
+
+**Bouw en controleer.** Leg de verwachte en waargenomen uitkomsten vast voor DHCP-DORA en relay, DNS-recursie, beveiligde overdracht, DNS-weergaven, DNSSEC, DoH, DoT, NTP, PTP, NTS, beheer via VPN, jumpservers en architectuur. Koppel je keuzes aan apparaten uit de topologie.
+
+### Storing en herstel
+
+Stel een fout doeladres in op de DHCP-relay. Toon aan dat er geen aanbod binnenkomt, herstel het adres en vernieuw de lease van de client.
+
+### Inleveren en slaagcriterium
+
+Lever **`05-network-services-connectivity-options-architecture.md`** in met doel, betrokken apparaten, risico, terugdraaiplan, bewijs van beginsituatie, storing en herstel en bevestiging van opruimen.
+
+**Geslaagd.** Het verslag behandelt alle onderwerpen en onderbouwt de diagnose, het herstel en het opruimen.
+
+[Vorige stap (Engels)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) | [Volgende stap](/network-plus/routing-technologies-concepts/)
+
+### Herhaalbare procedure en voorbeeldgegevens
+
+Schakel DHCP in op SRV1. Maak pool `USERS` met gateway `10.10.10.1`, DNS `10.10.30.10`, beginadres `10.10.10.100` en masker `255.255.255.0`. Voeg `ip helper-address 10.10.30.10` toe op R1 G0/1.10. Beperk de pool tot 25 adressen. PC-A krijgt via DHCP een vrij adres van `10.10.10.100` tot `10.10.10.124` met /24. Noteer in simulatiemodus ontdekking, aanbod, aanvraag en bevestiging (DORA). De tijdvoorbeelden zijn `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms` · `NTS cookie accepted, authenticated NTP exchange` · `PTP grandmaster GM1, offset 180 ns`. Leg de ontwerpkeuzes vast voor DoH, DoT, beveiligde overdracht en jumpservers. Packet Tracer ondersteunt deze functies slechts gedeeltelijk.
+
+### Examenbronnen
+
+- [Examendoelen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Geldende N10-009-examendoelen, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

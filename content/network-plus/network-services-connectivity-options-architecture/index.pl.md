@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Odkrywanie usług sieciowych, opcji łączności i architektury"
+title: "CompTIA Network+ N10-009: Usługi sieciowe, przekaźnik DHCP i przywracanie DNS"
 date: 2023-07-04
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Odkryj funkcje usług DHCP, DNS i NTP, poznaj architekturę sieci korporacyjnych i centrów danych oraz poznaj koncepcje chmury i opcje łączności w celu zapewnienia płynnej komunikacji i zarządzania danymi."
+description: "Przećwicz na potrzeby N10-009 działanie przekaźnika DHCP, widoki DNS, ochronę transferu stref i odzyskiwanie dostępu administracyjnego."
 genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
 tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -29,7 +30,7 @@ Zakres DHCP definiuje zakres adresów IP, które mogą być przypisane do urząd
 
 ### Rezerwacja i przypisanie dynamiczne
 
-DHCP umożliwia rezerwację określonych adresów IP dla urządzeń, które wymagają przypisania statycznego. Zapewnia to, że krytyczne urządzenia, takie jak serwery lub drukarki sieciowe, zawsze otrzymują ten sam adres IP.
+Rezerwacja DHCP wiąże adres z identyfikatorem klienta. Drukarka z rezerwacją nadal zgłasza żądanie dzierżawy. Wykluczenie pozostawia adres poza pulą dynamiczną dla urządzenia konfigurowanego ręcznie. Sprawdź dzierżawę przyznaną klientowi.
 
 Z drugiej strony, dynamiczne przypisywanie polega na przydzielaniu dostępnych adresów IP z zakresu DHCP urządzeniom żądającym łączności sieciowej. Przypisanie dynamiczne jest przydatne dla urządzeń, które nie wymagają stałego adresu IP.
 
@@ -39,7 +40,7 @@ Gdy urządzenie uzyskuje adres IP z serwera DHCP, robi to na określony czas zwa
 
 ### Przekaźnik DHCP i IP Helper/UDP Forwarding
 
-W większych sieciach agenci przekazywania DHCP lub adresy pomocnicze IP są używane do przekazywania żądań i odpowiedzi DHCP między klientami DHCP a serwerami znajdującymi się w różnych podsieciach. Umożliwia to centralizację usług DHCP i zapewnia wydajną alokację adresów IP w wielu segmentach sieci.
+Przekaźnik DHCP przekazuje komunikaty między klientami i serwerami w różnych podsieciach. W prostym wdrożeniu IPv4 serwer dobiera podsieć klienta i pulę na podstawie adresu przekaźnika w polu `giaddr`. Porównaj to pole z wybranym zakresem, aby odróżnić błąd przekaźnika od problemu z pulą. [RFC 2131, sekcja 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS: Tłumaczenie nazw na adresy IP
 
@@ -61,7 +62,7 @@ DNS wykorzystuje różne typy rekordów do zarządzania różnymi typami informa
 - **Usługa (SRV)**: Określa lokalizację określonych usług w domenie.
 - **Serwer nazw (NS)**: Wskazuje autorytatywne serwery DNS dla domeny.
 
-Rekordy te są zorganizowane w globalnej hierarchii, począwszy od głównych serwerów DNS, które przechowują informacje o domenach najwyższego poziomu (np. .com, .org). Ta hierarchiczna struktura umożliwia wydajne i zdecentralizowane rozwiązywanie nazw domen.
+Serwery główne DNS są autorytatywne dla strefy głównej. Kierują resolwery do serwerów domen najwyższego poziomu, takich jak .com i .org. Te wskazują serwery domen delegowanych.
 
 ### Wewnętrzny a zewnętrzny DNS i transfery stref
 
@@ -71,7 +72,7 @@ Transfery stref to mechanizmy używane do replikacji danych strefy DNS między a
 
 ### Buforowanie DNS i czas życia (TTL)
 
-Buforowanie DNS poprawia wydajność poprzez przechowywanie ostatnio rozwiązanych mapowań nazw domen i adresów IP. Pamięć podręczna może istnieć na serwerach DNS, routerach, a nawet pojedynczych urządzeniach. Wartość TTL (Time to Live) powiązana z rekordami DNS określa, jak długo buforowane informacje pozostają ważne, zanim będą musiały zostać odświeżone z autorytatywnych serwerów DNS.
+Pamięć podręczna DNS przechowuje odpowiedzi, aby ograniczyć ponowne zapytania. TTL określa, jak długo odpowiedź pozostaje w użyciu w normalnych warunkach. Po zmianie sprawdź osobno odpowiedź autorytatywną i odpowiedź resolwera rekurencyjnego.
 
 ### Odwrotny DNS i wyszukiwanie rekursywne
 
@@ -83,7 +84,7 @@ Reverse DNS, znany również jako reverse lookup, to proces rozwiązywania adres
 
 ### Stratum i źródła czasu
 
-NTP działa w oparciu o hierarchiczny model zwany warstwą. Warstwa 0 reprezentuje najdokładniejsze źródło czasu, zwykle dostarczane przez zegary atomowe lub systemy satelitarne. Serwery warstwy 1 synchronizują swój czas ze źródłami warstwy 0 i tak dalej.
+Warstwa NTP oznacza pozycję w hierarchii synchronizacji. Serwer warstwy 1 jest połączony z zegarem odniesienia, np. odbiornikiem GNSS. Serwer synchronizowany przez NTP zgłasza warstwę o jeden wyższą od źródła. Sprawdź też odchyłkę, opóźnienie i stan źródła. [Specyfikacja NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Klienci i serwery
 
@@ -120,7 +121,7 @@ SDN oferuje elastyczność, scentralizowane zarządzanie i programowalność, um
 
 Architektura Spine and Leaf to skalowalne rozwiązanie o wysokiej przepustowości dla sieci centrów danych. Składa się ona z następujących komponentów:
 
-- **Software-Defined Network**: Architektura spine and leaf często wykorzystuje zasady SDN do scentralizowanej kontroli i programowalności.
+- **Sterowanie definiowane programowo**: Topologia spine-leaf określa połączenia przełączników. Opcjonalny kontroler SDN zarządza regułami centralnie.
 - **Top-of-Rack Switching**: Każda szafa w centrum danych jest podłączona do przełącznika top-of-rack, który zapewnia łączność z serwerami i innymi urządzeniami.
 - **Backbone**: Warstwa kręgosłupa składa się z szybkich przełączników, które łączą wszystkie przełączniki listkowe.
 - **Przepływ ruchu**: W architekturze spine i leaf ruch odbywa się zarówno w kierunku północ-południe (między centrum danych a sieciami zewnętrznymi), jak i w kierunku wschód-zachód (między serwerami w centrum danych).
@@ -137,8 +138,8 @@ Przetwarzanie w chmurze zrewolucjonizowało sposób, w jaki organizacje przechow
 
 Rozważając łączność w chmurze, organizacje muszą wybierać między różnymi opcjami wdrożenia, takimi jak:
 
-- **Oddział**: Oddziały zazwyczaj łączą się z chmurą za pośrednictwem dedykowanych połączeń sieciowych, takich jak tunele MPLS lub VPN.
-- **Lokalne centrum danych**: Lokalne centra danych mogą nawiązywać bezpośrednie połączenia z dostawcami usług w chmurze, umożliwiając bezpieczną łączność o niskich opóźnieniach.
+- **Oddział**: Oddział może używać usługi operatora lub tunelu VPN w dostępnej sieci. Dobierz transport i szyfrowanie osobno.
+- **Lokalne centrum danych**: Łącze bezpośrednie zapewnia prywatny tor. Sprawdź szyfrowanie oddzielnie. AWS Direct Connect domyślnie nie szyfruje danych w tranzycie. [Szyfrowanie w AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - **Kolokacja**: Organizacje kolokujące swoją infrastrukturę w zewnętrznych centrach danych mogą wykorzystać opcje łączności centrum danych, takie jak bezpośrednie połączenia krzyżowe z dostawcami usług w chmurze.
 
 Każda opcja wdrożenia ma unikalne względy dotyczące projektowania sieci, bezpieczeństwa i wydajności.
@@ -203,6 +204,12 @@ Użyj **SSH** do szyfrowanej sesji wiersza poleceń, **graficznego interfejsu u�
 
 Drukarka wymaga przewidywalnego adresu z DHCP. **Rezerwacja** wiąże adres z tożsamością klienta drukarki. Ręcznie skonfigurowany router nie korzysta z dzierżawy. Umieść jego adres poza pulą dynamiczną lub zastosuj **wykluczenie**. Sprawdź dzierżawę drukarki i porównaj oferowaną bramę i serwer DNS z zatwierdzonymi opcjami zakresu. Po wymianie karty sieciowej zweryfikuj identyfikator klienta przed zmianą zakresu.
 
+### Zabezpiecz transfer strefy i sprawdź widoki DNS (cel 3.4)
+
+Odpytaj wewnętrzny i publiczny resolwer z przeznaczonych dla nich sieci. Pierwszy powinien zwrócić prywatny adres aplikacji, a drugi publiczny adres usługi. Zapisz odpowiedź i TTL. Przed zmianą strefy sprawdź resolwer klienta i konfigurację widoku.
+
+Uprawniony serwer wtórny potrzebuje nowego numeru seryjnego strefy wewnętrznej. TSIG uwierzytelnia komunikaty DNS za pomocą współdzielonego sekretu i chroni ich integralność. Aby chronić treść w tranzycie, użyj transferu po TLS z uwierzytelnianiem i autoryzacją obu stron, jeśli wdrożenie to obsługuje. Upewnij się, że numery seryjne są zgodne, a transfer wykonują jedynie uprawnione serwery wtórne. [Specyfikacja TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Wymagania transferu po TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
 ## Referencje
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
@@ -210,3 +217,34 @@ Drukarka wymaga przewidywalnego adresu z DHCP. **Rezerwacja** wiąże adres z to
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Koncepcje chmury: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Dalsza nauka
+
+Przejdź do [chmury obliczeniowej i infrastruktury (po angielsku)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) lub wróć do [kursu Network+](/network-plus-start/).
+
+## Laboratorium etapowe, etap 05: usługi sieciowe
+
+Rozbuduj [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan `05-before`.
+
+**Skonfiguruj i sprawdź.** Zanotuj przewidywane i zaobserwowane wyniki dla DORA i przekaźnika DHCP, rekursji DNS, chronionych transferów, widoków DNS, DNSSEC, DoH, DoT, NTP, PTP, NTS, zarządzania przez VPN, serwerów pośredniczących i architektur. Powiąż każdą decyzję z urządzeniem w topologii.
+
+### Awaria i przywrócenie działania
+
+Wpisz błędny adres docelowy przekaźnika DHCP. Wykaż brak oferty, popraw adres i odnów dzierżawę klienta.
+
+### Wynik do oddania i warunek zaliczenia
+
+Oddaj **`05-network-services-connectivity-options-architecture.md`**. Uwzględnij cel, objęte urządzenia, ryzyko, wycofanie zmian, dowody stanu początkowego, awarii i naprawy oraz potwierdzenie uporządkowania środowiska.
+
+**Zaliczenie.** Dokument omawia wszystkie tematy i potwierdza diagnozę, przywrócenie usługi i uporządkowanie środowiska.
+
+[Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) | [Następny etap](/network-plus/routing-technologies-concepts/)
+
+### Powtarzalna procedura i dane przykładowe
+
+Włącz DHCP na SRV1. Utwórz pulę `USERS` z bramą `10.10.10.1`, DNS `10.10.30.10`, początkiem `10.10.10.100` i maską `255.255.255.0`. Dodaj `ip helper-address 10.10.30.10` na R1 G0/1.10. Ogranicz pulę do 25 adresów. PC-A powinien uzyskać przez DHCP wolny adres od `10.10.10.100` do `10.10.10.124` z prefiksem /24. W trybie symulacji zapisz wykrywanie, ofertę, żądanie i potwierdzenie (DORA). Przykładowe dane czasu: `NTPv4 source 10.10.30.10, stratum 3, offset 4 ms` · `NTS cookie accepted, authenticated NTP exchange` · `PTP grandmaster GM1, offset 180 ns`. Dla DoH, DoT, chronionych transferów i serwerów pośredniczących opisz założenia projektowe. Packet Tracer nie obsługuje wszystkich tych funkcji.
+
+### Dokumenty egzaminacyjne
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
