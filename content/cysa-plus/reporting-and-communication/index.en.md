@@ -1,7 +1,7 @@
 ---
 title: "CySA+ CS0-004 Reporting and Communication"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master reporting and communication for the CompTIA CySA+ CS0-004 exam. Learn vulnerability and incident reporting, security metrics, compliance frameworks, and communicating risk to stakeholders."
@@ -92,6 +92,8 @@ Give finance the expected interruption and fallback. Give engineering the affect
 Only the supplier has contractual approval to install the billing update. The SLA requires acknowledgement within 60 minutes of receipt. The supplier received the ticket at 09:10 UTC and acknowledged receipt at 09:55. At noon the team's seven-day verification deadline passed without an installation date. Which deadline did the team miss?
 
 The supplier met the **acknowledgement SLA** in 45 minutes. Report the missed **internal verification deadline** and escalate the scheduling delay to the service owner. Ask the supplier for an installation window and assign engineering to maintain temporary access restrictions. Give finance the expected billing outage and fallback procedure before the restart. Keep the finding open until engineering verifies the installed build and tests invoice processing.
+
+**Run the domain checkpoint.** In the [offline analyst lab](/cysa-plus-start/#run-the-offline-analyst-lab), count all findings already due at the cutoff. Compare late and unverified findings in the two case files. One overdue finding closes in the follow-up. Explain why the number still open falls while the on-time rate stays at one of three.
 
 ## Communicate a suspected mailbox compromise (4.2)
 

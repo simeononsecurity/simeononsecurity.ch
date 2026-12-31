@@ -245,6 +245,8 @@ A plug-in connects the case system to a provider. The provider API supplies regi
 
 Suppose the **security orchestration, automation and response (SOAR)** platform receives two deliveries of alert A17 after a timeout. Have the workflow owner match the source and alert ID against the case register. Link both delivery attempts to one ticket. A separate alert A18 for the same mailbox still needs review.
 
+**Run the domain checkpoint.** In the [offline analyst lab](/cysa-plus-start/#run-the-offline-analyst-lab), compare producer and event ID before counting alerts. Two producers share `E17`. Explain which delivery is a retry and why the mail event still belongs in the case. In the negative fixture, preserve the two inconsistent records for review.
+
 ## Review AI output before escalation (1.6)
 
 Check the AI usage policy, contractual limits and applicable privacy law before processing messages. Use approved, minimized inputs. Ask the assistant to compare two sanitized message headers, analyze sign-in logs, correlate events and draft an incident timeline. Keep proposed actions separate from authorized automation.

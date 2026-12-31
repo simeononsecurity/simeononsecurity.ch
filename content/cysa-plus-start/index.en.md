@@ -1,10 +1,10 @@
 ---
-title: "CompTIA CySA+ CS0-004 V4 Course and Analyst Cases"
+title: "CompTIA CySA+ CS0-004 V4 Course and Offline Analyst Lab"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Review all 15 CySA+ CS0-004 objectives. Practice sign-in triage, evidence preservation, supplier escalation, and vulnerability decisions."
+description: "Review all 15 CySA+ CS0-004 objectives. Use a four-domain offline lab to correlate alerts, verify a fix and containment, and report remediation."
 genre: ["CompTIA CySA+ Course", "Cybersecurity Analyst", "Security Operations", "Vulnerability Management", "Incident Response", "CompTIA Certification", "SIEM", "Threat Intelligence", "Threat Hunting", "Security Analysis"]
 tags: ["CompTIA CySA+", "CS0-004", "cybersecurity analyst", "security operations", "vulnerability management", "incident response", "threat intelligence", "threat hunting", "SIEM", "log analysis", "digital forensics", "reporting", "compliance", "CompTIA certification"]
 course_landing: true
@@ -49,6 +49,12 @@ Start with [sign-in and mailbox records](/cysa-plus/security-operations/#compare
 | 3.3 | An authorized owner wants to release an account from isolation. Give the criteria, evidence, approval owner and verification step. |
 | 4.1 | A supplier's update requires downtime and misses the service target. Give the next action, mitigation owner and detail a business stakeholder needs. |
 | 4.2 | The incoming analyst needs to continue a suspected payment incident. Write a handover with confirmed facts, evidence references, the unresolved decision and the next update time. |
+
+## Run the offline analyst lab
+
+Download and extract the [offline analyst lab](/downloads/cysa-plus-analyst-lab.zip) into a fresh folder. It needs Python 3.10 or later. Each domain supplies one part of a billing case. Follow the enclosed README, predict the four results for the open case, then run the checks on both records.
+
+Pass the lab by explaining which alert is a duplicate, which deployed build needs attention, whether containment is verified, and which due findings missed their target. Record the source fields and command output behind each decision. Keep the report's successful exit separate from the case's open actions.
 
 ## Resources
 

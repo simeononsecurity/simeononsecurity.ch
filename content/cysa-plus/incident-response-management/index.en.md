@@ -138,6 +138,8 @@ Suppose the **custody log** shows the analyst transferred export E7 to the inves
 
 Suppose the mail owner approves release, but a synthetic invoice still reaches an unintended recipient. **Keep the account isolated.** Preserve the failed trace and escalate to the mail owner. Repeat the test after correction and record the expected recipient, actual recipients, monitoring status and renewed approval before release.
 
+**Run the domain checkpoint.** In the [offline analyst lab](/cysa-plus-start/#run-the-offline-analyst-lab), the open case records a successful action on a different account. Record the containment status for the approved account. Compare the follow-up action and its read-back against the same approved rule before changing the status.
+
 For **root cause analysis**, separate the forwarding path from the reason an unauthorized change succeeded. Suppose the approved policy blocked external forwarding, but the policy assignment history shows the billing group fell outside scope after a reorganization. This explains the missing control. The original source of account access still needs investigation.
 
 Assign the **corrective action** to the policy owner. Require a group coverage check after each reorganization. Verify coverage on the next change and retain the result with the incident record.

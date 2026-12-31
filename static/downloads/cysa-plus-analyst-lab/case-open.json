@@ -1,0 +1,25 @@
+{
+  "alert_deliveries": [
+    {"producer": "identity", "event_id": "E17", "account": "billing-demo", "observed": "sign-in"},
+    {"producer": "identity", "event_id": "E17", "account": "billing-demo", "observed": "sign-in"},
+    {"producer": "mail", "event_id": "E17", "account": "billing-demo", "observed": "rule-added"},
+    {"producer": "mail", "event_id": "E18", "account": "billing-demo", "observed": "trace-requested"}
+  ],
+  "deployment": {"asset": "billing-worker", "build": "release-a"},
+  "assessments": [
+    {"asset": "billing-worker", "build": "release-a", "result": "affected"},
+    {"asset": "test-worker", "build": "release-b", "result": "fixed"}
+  ],
+  "response": {
+    "approval": {"request": "A1", "account": "billing-demo", "control": "forwarding-rule-73", "time": "2026-10-10T09:12:00Z"},
+    "action": {"request": "A1", "account": "backup-demo", "control": "forwarding-rule-73", "result": "succeeded", "time": "2026-10-10T09:14:00Z"},
+    "readback": null
+  },
+  "report_cutoff": "2026-10-10T16:00:00Z",
+  "findings": [
+    {"id": "F1", "due": "2026-10-10T14:00:00Z", "verified": "2026-10-10T11:00:00Z"},
+    {"id": "F2", "due": "2026-10-10T14:00:00Z", "verified": "2026-10-10T15:00:00Z"},
+    {"id": "F3", "due": "2026-10-10T14:00:00Z", "verified": null},
+    {"id": "F4", "due": "2026-10-11T14:00:00Z", "verified": null}
+  ]
+}
