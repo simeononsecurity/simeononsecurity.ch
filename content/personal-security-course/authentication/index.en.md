@@ -120,6 +120,8 @@ Use the supported steps when you enable a factor:
 
 > **Warning: recovery differs by provider.** Some services use saved codes, recovery contacts, identity proofing, or support review. Confirm the real process before removing an old factor.
 
+**Check what the fallback needs.** Keep a trusted session open. From a separate browser profile, use the spare authenticator to start a new sign-in. If the flow still asks for approval from the phone you planned to replace, record the fallback as dependent on the phone. For a provider-supported test on a low-value account, treat a used recovery code as spent. Save the replacement before relying on the offline copy again. [NIST authenticator recovery guidance](https://pages.nist.gov/800-63-4/sp800-63b.html)
+
 ## What Not to Store
 
 A vault holds credentials. It should not hold everything adjacent to them.

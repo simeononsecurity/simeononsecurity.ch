@@ -74,6 +74,8 @@ This module covers those three first, then least privilege, endpoint integrity, 
 
 **Test a restore.** A backup never restored is an assumption.
 
+**Test the backup with the source computer unavailable.** On a spare trusted device, use your recovery record to locate and unlock an encrypted offline backup. Restore a harmless file to a separate folder and open it. Record the backup date, elapsed time and any account, key or software needed. If the only copy of a recovery key lives on the source computer, the exercise exposes a dependency to fix before relying on the backup. [CISA backup and recovery guidance](https://www.cisa.gov/stopransomware/ransomware-guide)
+
 ## Least Privilege on a Desktop
 
 **Daily administrator use gives launched processes broad rights.** A standard daily account reduces the authority available to routine applications and mistakes.

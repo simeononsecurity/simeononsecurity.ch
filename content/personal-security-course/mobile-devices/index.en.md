@@ -76,6 +76,8 @@ Two supporting steps:
 
 *This connects directly to Module 1. SMS security depends on the provider workflow, device access, phishing resistance, message handling, and carrier account controls.*
 
+**Respond to a suspected unauthorized transfer.** Your phone loses service and you receive a notice of a SIM activation you did not request. From a working device, contact your carrier using its saved support number or official site. Ask the carrier to verify the change and recover the number if needed. Use a separate trusted sign-in route to check your email and financial accounts for unexpected changes. Save the carrier case number and report unauthorized account activity to the provider involved. [FTC SIM swap guidance](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself)
+
 ## Permissions and App Inventory
 
 **Every installed app is code with granted capabilities.** Review the list after major updates and when an app changes purpose.
