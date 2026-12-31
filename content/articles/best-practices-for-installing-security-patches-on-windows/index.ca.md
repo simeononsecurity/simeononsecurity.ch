@@ -1,7 +1,7 @@
 ---
 title: "Instal·lar actualitzacions acumulatives de seguretat a Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Aprèn a instal·lar actualitzacions acumulatives de seguretat a Windows i segueix les pràctiques recomanades per protegir el sistema dels ciberatacs."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Instal·lar actualitzacions acumulatives de seguretat a Windows**
 
-Avui dia, els **ciberatacs** són una amenaça important per a la seguretat dels sistemes informàtics. Una manera de reduir aquest risc és instal·lar **pedaços de seguretat**. Microsoft publica periòdicament **actualitzacions acumulatives de seguretat** per a Windows. Inclouen els pedaços de seguretat anteriors i les noves actualitzacions.
+Microsoft publica **actualitzacions de seguretat acumulatives** per corregir vulnerabilitats de Windows. Tria el paquet segons la versió i l'arquitectura instal·lades. Inclou les correccions anteriors de la base de manteniment i les noves.
 
 ## Per què és important instal·lar actualitzacions acumulatives de seguretat
 
@@ -21,7 +21,7 @@ Les **actualitzacions acumulatives de seguretat** són essencials per mantenir s
 
 ## Què són les actualitzacions acumulatives de seguretat
 
-Com s'ha explicat, Microsoft publica regularment **actualitzacions acumulatives de seguretat**. Inclouen totes les actualitzacions i correccions de seguretat publicades anteriorment, a més de les noves. Un avantatge de les **actualitzacions acumulatives de seguretat** és que estalvien temps i feina perquè no cal instal·lar cada actualització per separat.
+Una **actualització acumulativa** evita instal·lar per separat cada pedaç mensual anterior. Des de Windows 11 24H2, la instal·lació des del Microsoft Update Catalog encara requereix els punts de control previs indicats per al paquet objectiu. Consulta la [guia de Microsoft sobre actualitzacions de punt de control](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Instal·lar una **actualització acumulativa de seguretat** a Windows requereix uns quants passos senzills:
 
-1. **Comprova si hi ha actualitzacions:** Primer, comprova si hi ha una actualització acumulativa de seguretat disponible. Obre **Windows Update** al **Tauler de control** o cerca **Windows Update** a la barra de cerca de Windows. Després, fes clic a **Cerca actualitzacions**.
+1. **Cerca actualitzacions:** Obre **Configuració > Windows Update** a Windows 11 o cerca Windows Update al menú Inici. Selecciona **Cerca actualitzacions**. En un ordinador gestionat, segueix el calendari de l'organització.
 
-2. **Baixa i instal·la:** Si hi ha actualitzacions disponibles, baixa-les i instal·la-les. Normalment, les actualitzacions acumulatives de seguretat inclouen totes les anteriors, de manera que no cal instal·lar-les una per una. Baixa i instal·la el pedaç més recent, que també inclourà els anteriors.
+2. **Baixa i instal·la:** Fes servir Windows Update si està disponible. Gestiona automàticament els requisits dels punts de control. Si instal·les manualment des del catàleg, tria l'arquitectura correcta i aplica els punts necessaris en ordre abans del paquet objectiu.
 
 3. **Reinicia:** Quan acabi la instal·lació, reinicia l'ordinador per aplicar les actualitzacions. Fes-ho encara que Windows no t'ho demani, ja que algunes actualitzacions només s'activen després del reinici.
 
-Algunes actualitzacions requereixen configuració addicional o canvis als paràmetres després de la instal·lació. **Llegeix la informació del pedaç** per comprovar que s'ha instal·lat i configurat correctament. Algunes actualitzacions també tenen requisits addicionals. Per exemple, el pedaç Spectre/Meltdown requereix configurar registres addicionals.
+**Llegeix les notes de la versió** per identificar funcions o configuracions que requereixin un pas addicional. Consulta la [guia de Microsoft per a clients Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) per conèixer els ajustos del registre aplicables a Spectre i Meltdown i l'impacte en el rendiment.
 
 Aquests passos ajuden a mantenir Windows al dia amb els pedaços de seguretat més recents i a protegir el sistema de les ciberamenaces.
 
@@ -49,7 +49,7 @@ Segueix aquestes pràctiques recomanades per instal·lar correctament les **actu
 
 Abans d'instal·lar una **actualització acumulativa de seguretat**, llegeix atentament les **notes de la versió**. Contenen informació important sobre el pedaç, com ara problemes coneguts, requisits del sistema i prerequisits. Això t'ajuda a comprovar-ne la compatibilitat i evitar problemes d'instal·lació.
 
-Per exemple, l'**actualització acumulativa del maig de 2021** per a **Windows 10 versions 2004 i 20H2 tenia un problema conegut** que provocava bloquejos del sistema amb determinats controladors d'impressora. **El problema constava a les notes de la versió**, que recomanaven desinstal·lar el pedaç si es produïa.
+Per exemple, l'**actualització de Windows 10 del març de 2021** [KB5000802](https://support.microsoft.com/help/5000802) provocava errors greus en imprimir en algunes impressores des de certes aplicacions a les versions 2004 i 20H2. L'avís descriu el problema i l'actualització amb què Microsoft el va resoldre.
 
 **Alguns pedaços poden requerir configuració addicional o canvis als paràmetres després de la instal·lació.** Les notes de la versió de cada actualització contenen aquesta informació. Segueix les instruccions per instal·lar i configurar correctament el pedaç.
 
@@ -57,17 +57,17 @@ En resum, llegir les notes de la versió abans d'instal·lar una actualització 
 
 ### Pedaços acumulatius
 
-Per instal·lar **pedaços acumulatius** a Windows, és important entendre com funcionen. Tal com indica el nom, inclouen totes les actualitzacions i els pedaços de seguretat anteriors. Per tant, pots instal·lar el pedaç més recent sense instal·lar primer cadascun dels anteriors.
+Comprova el **canal d'actualització** abans de planificar una instal·lació manual. Windows Update o WSUS resolen els punts de control. Al Microsoft Update Catalog, obre el diàleg de baixada del paquet objectiu i identifica els punts previs abans de preparar la instal·lació fora de línia.
 
 **Tot i així, revisa les notes de la versió de cada pedaç per comprovar que inclou els pedaços anteriors.** Normalment és així, però hi pot haver excepcions. És possible que un pedaç publicat després de l'última actualització acumulativa no estigui inclòs a la més recent i s'hagi d'instal·lar per separat.
 
-**Les notes del pedaç de seguretat més recent potser no indiquen les configuracions addicionals que requereixen els pedaços anteriors.** **Per exemple, el pedaç Spectre/Meltdown requereix configurar registres addicionals.** Per protegir completament el sistema, **revisa les notes de tots els pedaços** i aplica les configuracions addicionals necessàries.
+**Revisa els canvis de configuració per separat.** Les notes més recents poden ometre ajustos anteriors encara necessaris, com els del registre per a algunes mitigacions de Spectre i Meltdown. Revisa la guia original de les funcions que fas servir.
 
 Els pedaços acumulatius solen incloure totes les actualitzacions de seguretat i els pedaços anteriors. Tot i així, revisa les notes de la versió per confirmar que el sistema està protegit.
 
 ### Requisits addicionals
 
-A més de revisar les notes de la versió d'una **actualització acumulativa de seguretat**, comprova si el pedaç té requisits addicionals. Per exemple, el pedaç Spectre/Meltdown requereix configurar registres addicionals. Una configuració incorrecta pot afectar el rendiment del sistema.
+Comprova els **requisits addicionals** abans del desplegament. Les mitigacions aplicables a Spectre i Meltdown depenen de la vulnerabilitat i de la configuració del sistema. Prova l'impacte en el rendiment amb un dispositiu representatiu.
 
 **Per evitar problemes, revisa les notes de la versió i compleix els requisits addicionals.** Poden incloure configuracions noves o canvis a les existents. Entén com funciona el sistema abans de modificar-lo.
 

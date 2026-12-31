@@ -1,7 +1,7 @@
 ---
 title: "Installer les mises à jour cumulatives de sécurité dans Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Apprenez à installer les mises à jour cumulatives de sécurité dans Windows et appliquez les bonnes pratiques pour protéger votre système contre les cyberattaques."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Installer les mises à jour cumulatives de sécurité dans Windows**
 
-Les **cyberattaques** représentent aujourd'hui une menace importante pour la sécurité des systèmes informatiques. L'installation de **correctifs de sécurité** est l'un des moyens de réduire ce risque. Microsoft publie régulièrement des **mises à jour cumulatives de sécurité** pour Windows. Elles regroupent les correctifs précédents et les nouvelles mises à jour de sécurité.
+Microsoft publie des **mises à jour de sécurité cumulatives** pour corriger les vulnérabilités de Windows. Choisissez le paquet correspondant à votre version et à votre architecture. Il contient les correctifs antérieurs de la base de maintenance et les nouveaux.
 
 ## Pourquoi installer les mises à jour cumulatives de sécurité
 
@@ -21,7 +21,7 @@ Les **mises à jour cumulatives de sécurité** sont essentielles pour protéger
 
 ## Comprendre les mises à jour cumulatives de sécurité
 
-Comme indiqué précédemment, Microsoft publie régulièrement des **mises à jour cumulatives de sécurité**. Elles comprennent toutes les mises à jour et corrections de sécurité déjà publiées, ainsi que les nouvelles. Une **mise à jour cumulative de sécurité** fait gagner du temps et réduit les efforts, car il n'est pas nécessaire d'installer chaque mise à jour séparément.
+Une **mise à jour cumulative** évite d’installer séparément chaque correctif mensuel précédent. Depuis Windows 11 24H2, une installation depuis le Microsoft Update Catalog exige encore les points de contrôle précédents indiqués pour le paquet cible. Consultez le [guide Microsoft des mises à jour de point de contrôle](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 L'installation d'une **mise à jour cumulative de sécurité** dans Windows se déroule en quelques étapes simples :
 
-1. **Rechercher des mises à jour :** Vérifiez d'abord si une mise à jour cumulative de sécurité est disponible. Ouvrez **Windows Update** dans le **Panneau de configuration** ou recherchez **Windows Update** dans la barre de recherche de Windows. Cliquez ensuite sur **Rechercher des mises à jour**.
+1. **Recherchez les mises à jour :** sous Windows 11, ouvrez **Paramètres > Windows Update** ou recherchez Windows Update depuis le menu Démarrer. Sélectionnez **Rechercher des mises à jour**. Sur un poste géré, suivez le calendrier fixé par votre organisation.
 
-2. **Télécharger et installer :** Si des mises à jour sont disponibles, téléchargez-les et installez-les. Les mises à jour cumulatives de sécurité comprennent généralement toutes les mises à jour antérieures, vous n'avez donc pas besoin de les installer séparément. Téléchargez et installez la mise à jour la plus récente pour inclure les précédentes.
+2. **Téléchargez et installez :** utilisez Windows Update si disponible. Il gère automatiquement les prérequis liés aux points de contrôle. Pour une installation manuelle depuis le catalogue, choisissez la bonne architecture et appliquez les points de contrôle requis dans l’ordre avant le paquet cible.
 
 3. **Redémarrer :** Une fois l'installation terminée, redémarrez l'ordinateur pour appliquer les mises à jour. Faites-le même si Windows ne vous le demande pas, car certaines mises à jour ne prennent effet qu'après le redémarrage.
 
-Certaines mises à jour nécessitent une configuration supplémentaire ou des changements de paramètres après l'installation. **Lisez les informations du correctif** pour vérifier qu'il est correctement installé et configuré. Certaines mises à jour imposent d'autres exigences. Par exemple, le correctif Spectre/Meltdown nécessite de définir des registres supplémentaires.
+**Lisez les notes de version** pour repérer les fonctionnalités ou paramètres exigeant une étape distincte. Le [guide Microsoft pour les clients Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) indique les réglages de registre applicables à Spectre et Meltdown et leurs effets sur les performances.
 
 Ces étapes contribuent à maintenir Windows à jour et à protéger le système contre les cybermenaces.
 
@@ -49,7 +49,7 @@ Suivez ces bonnes pratiques afin d'installer correctement les **mises à jour cu
 
 Avant d'installer une **mise à jour cumulative de sécurité**, lisez attentivement les **notes de version**. Elles contiennent des renseignements importants sur le correctif, notamment les problèmes connus, les exigences système et les prérequis. Vous pourrez ainsi vérifier sa compatibilité et éviter les problèmes liés à l'installation.
 
-Par exemple, la **mise à jour cumulative de mai 2021** pour **Windows 10 versions 2004 et 20H2 présentait un problème connu** qui provoquait des plantages avec certains pilotes d'imprimante. **Ce problème figurait dans les notes de version**, qui conseillaient aux utilisateurs de désinstaller le correctif s'ils le rencontraient.
+Par exemple, la **mise à jour Windows 10 de mars 2021** [KB5000802](https://support.microsoft.com/help/5000802) provoquait des plantages avec certaines imprimantes et applications sur les versions 2004 et 20H2. La liste des problèmes connus décrit le défaut et la mise à jour corrective publiée par Microsoft.
 
 **Certains correctifs peuvent nécessiter une configuration supplémentaire ou des changements de paramètres après l'installation.** Les notes de version de chaque mise à jour précisent ces éléments. Suivez soigneusement les consignes pour installer et configurer correctement le correctif.
 
@@ -57,17 +57,17 @@ En bref, lire les notes de version avant d'installer une mise à jour cumulative
 
 ### Correctifs cumulatifs
 
-Avant d'installer des **correctifs cumulatifs** dans Windows, il est important de comprendre leur fonctionnement. Comme leur nom l'indique, ils comprennent les mises à jour de sécurité et les correctifs précédents. Vous pouvez donc installer le dernier correctif sans installer d'abord chacun des précédents.
+Vérifiez le **canal de mise à jour** avant de planifier une installation manuelle. Windows Update ou WSUS gère les points de contrôle. Dans le Microsoft Update Catalog, ouvrez la fenêtre de téléchargement du paquet cible et relevez les points précédents avant de préparer l’installation hors ligne.
 
 **Consultez tout de même les notes de version de chaque correctif pour vérifier que les versions antérieures sont bien incluses.** C'est généralement le cas, mais il existe des exceptions. Un correctif publié après la dernière mise à jour cumulative peut ne pas figurer dans la plus récente et devra alors être installé séparément.
 
-**Les notes du correctif de sécurité le plus récent ne décrivent pas toujours les configurations supplémentaires requises par les correctifs précédents.** **Le correctif Spectre/Meltdown exige, par exemple, de définir des registres supplémentaires.** Pour protéger entièrement votre système, **consultez les notes de tous les correctifs** et appliquez les configurations supplémentaires nécessaires.
+**Examinez séparément les changements de configuration.** Les notes récentes peuvent omettre des réglages anciens encore nécessaires, comme certains paramètres de registre liés à Spectre et Meltdown. Consultez le guide initial des fonctionnalités que vous utilisez.
 
 Les correctifs cumulatifs comprennent généralement toutes les mises à jour de sécurité et tous les correctifs antérieurs. Vérifiez tout de même les notes de version pour confirmer que votre système est protégé.
 
 ### Exigences supplémentaires
 
-En plus de lire les notes de version d'une **mise à jour cumulative de sécurité**, vérifiez si le correctif impose des exigences supplémentaires. Par exemple, le correctif Spectre/Meltdown nécessite de définir des registres supplémentaires. Une mauvaise configuration peut nuire aux performances du système.
+Vérifiez les **prérequis supplémentaires** avant le déploiement. Les réglages de protection contre Spectre et Meltdown dépendent de la vulnérabilité et de la configuration du système. Testez les effets sur les performances sur un appareil représentatif.
 
 **Pour éviter les problèmes, consultez les notes de version et respectez les exigences supplémentaires.** Il peut s'agir de définir de nouveaux paramètres ou de modifier la configuration existante. Assurez-vous de bien comprendre votre système avant de le modifier.
 

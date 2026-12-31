@@ -1,7 +1,7 @@
 ---
 title: "Installing Cumulative Security Patches on Windows"
 date: 2023-03-22
-lastmod: 2026-10-11
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Learn how to install cumulative security patches on Windows and follow best practices to keep your system secure from cyber attacks."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Installing Cumulative Security Patches on Windows**
 
-These days **cyber attacks** are a significant threat to the security of computer systems. One of the ways to minimize the risk of such attacks is to install **security patches**. In the case of Windows, **cumulative security patches** are released by Microsoft regularly. These patches contain all the previous security patches, along with new security updates.
+Microsoft releases **cumulative security updates** to fix Windows vulnerabilities. Choose the update for your installed Windows version and architecture. The package includes earlier fixes for its servicing baseline along with the new fixes.
 
 ## Importance of Installing Cumulative Security Patches
 
@@ -21,7 +21,7 @@ These days **cyber attacks** are a significant threat to the security of compute
 
 ## Understanding Cumulative Security Patches
 
-As mentioned earlier, **cumulative security patches** are released by Microsoft regularly. These patches contain all the previously released security updates and fixes along with the new security updates. The advantage of using a **cumulative security patch** is that it saves time and effort by eliminating the need to install each update individually. 
+A **cumulative update** saves you from installing every earlier monthly patch. On Windows 11 24H2 and later, installations from the Microsoft Update Catalog still need any preceding checkpoints listed for the target update. See [Microsoft's checkpoint update guide](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Installing a **cumulative security patch** on Windows involves a few straightforward steps, which are as follows:
 
-1. **Check for Updates:** The first step to installing a cumulative security patch on Windows is to check for updates. You can do this by going to the **Windows Update** section in the **Control Panel** or by searching for **Windows Update** in the Windows search bar. Once you're there, click on the **Check for updates** button to see if any updates are available.
+1. **Check for updates:** Open **Settings > Windows Update** on Windows 11 or search for Windows Update from Start. Select **Check for updates**. On a managed computer, follow your organization's update schedule.
 
-2. **Download and Install:** If any updates are available, download and install them. Note that cumulative security patches usually contain all of the previous updates, so you won't need to install them individually. Simply download and install the latest patch, and it will include all of the previous ones.
+2. **Download and install:** Use Windows Update when available. It handles checkpoint prerequisites automatically. For a manual Catalog install, use the matching architecture and apply any required checkpoints in order before the target update.
 
 3. **Restart:** After the installation is complete, restart the computer to apply the updates. It's important to restart the computer even if you're not prompted to do so, as some updates won't take effect until you do.
 
-Worth noting: some updates may require additional configurations or settings changes after installation. **Reading the patch notes** for each update is crucial to ensure that it's installed and configured correctly. Also, some updates may have additional requirements to consider. For example, the Spectre/Meltdown patch requires additional registers to be set.
+**Read the release notes** for features or settings requiring a separate step. For Spectre and Meltdown mitigations, check [Microsoft's Windows client guidance](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) for the applicable registry settings and the performance impact.
 
 Following these steps can help ensure that your Windows system is up-to-date with the latest security patches and protected against cyber threats.
 
@@ -49,7 +49,7 @@ While installing **cumulative security patches**, you need to follow some best p
 
 Before installing a **cumulative security patch**, you need to read the **release notes** carefully. These notes contain important information regarding the patch, such as known issues, system requirements, and prerequisites. By reading the release notes, you can ensure that the patch is compatible with your system and avoid any issues that may arise from the installation.
 
-For example, the **May 2021 Cumulative Update** for **Windows 10 version 2004 and version 20H2 had a known issue** that caused system crashes when certain printer drivers were used. **This issue was mentioned in the release notes**, and users were advised to uninstall the patch if they encountered this problem.
+For example, the **March 2021 Windows 10 update** [KB5000802](https://support.microsoft.com/help/5000802) caused crashes when printing to certain printers from some apps on versions 2004 and 20H2. The known-issues entry describes the affected behavior and the update Microsoft issued to address it.
 
 Also, **some patches may require additional configurations or settings changes after installation**. The release notes for each update will contain this information, and it's important to follow the instructions carefully to ensure that the patch is installed and configured correctly.
 
@@ -57,17 +57,17 @@ Wrapping up, reading the release notes before installing a cumulative security p
 
 ### Cumulative Patches
 
-When it comes to installing **cumulative patches** on Windows, it's important to understand how they work. As the name suggests, cumulative patches include all previous security updates and patches, which means that you can apply the latest patch to your system without worrying about installing all the previous patches.
+Check the **update channel** before planning a manual install. With Windows Update or WSUS, the servicing process resolves checkpoints. With the Microsoft Update Catalog, open the target update's download dialog and identify the preceding checkpoints before packaging an offline installation.
 
 However, **it's still necessary to review the release notes for each patch to ensure that all previous patches are covered**. While the answer is typically yes, there may be exceptions where certain patches aren't included in the cumulative patch. For example, if a patch was released after the last cumulative patch, it may not be included in the latest patch, and you'll need to install it separately.
 
-Also, **the patch notes for the latest security patch may not provide information about any additional configurations needed from previous patches**. **For example, the Spectre/Meltdown patch requires additional registers to be set**. To ensure that your system is fully secure, **it's important to review the notes for all patches** and implement any additional configurations as needed.
+**Review configuration changes separately.** The newest release notes might omit older settings your environment still needs, such as the registry settings for particular Spectre and Meltdown mitigations. Check the original guidance for the features you use.
 
 Wrapping up, while cumulative patches generally include all previous security updates and patches, it's still important to review the release notes for each patch to ensure that your system is fully protected. By taking the time to understand how cumulative patches work and reviewing the release notes, you can ensure that your system remains secure and protected against cybersecurity threats.
 
 ### Additional Requirements
 
-In addition to reviewing the release notes for a **cumulative security patch**, it's important to check if the patch has any additional requirements that need to be considered. For instance, the Spectre/Meltdown patch requires additional registers to be set, which may impact system performance if not properly configured.
+Check **additional requirements** before rollout. For Spectre and Meltdown, applicable mitigation settings depend on the vulnerability and system configuration. Test related performance changes on a representative device.
 
 **To avoid any issues, make sure to review the release notes for the patch and follow any additional requirements as necessary**. These additional requirements may include setting up new configurations or modifying existing ones, so it's important to have a good understanding of your system and how it works.
 

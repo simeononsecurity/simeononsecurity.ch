@@ -1,7 +1,7 @@
 ---
 title: "Instalarea actualizărilor cumulative de securitate în Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Află cum să instalezi actualizări cumulative de securitate în Windows și urmează bune practici pentru a-ți proteja sistemul împotriva atacurilor cibernetice."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Instalarea actualizărilor cumulative de securitate în Windows**
 
-În prezent, **atacurile cibernetice** reprezintă o amenințare importantă pentru securitatea sistemelor informatice. Instalarea **patch-urilor de securitate** este o modalitate de a reduce acest risc. Microsoft publică în mod regulat **actualizări cumulative de securitate** pentru Windows. Acestea includ patch-urile de securitate anterioare, împreună cu actualizările noi.
+Microsoft publică **actualizări cumulative de securitate** pentru a remedia vulnerabilitățile Windows. Alege pachetul potrivit versiunii Windows și arhitecturii procesorului. Include corecțiile anterioare ale bazei de întreținere și corecțiile noi.
 
 ## Importanța instalării actualizărilor cumulative de securitate
 
@@ -21,7 +21,7 @@ coverCaption: ""
 
 ## Ce sunt actualizările cumulative de securitate
 
-Așa cum am menționat, Microsoft publică periodic **actualizări cumulative de securitate**. Acestea includ toate actualizările și remedierile de securitate publicate anterior, precum și actualizările noi. Un avantaj al unei **actualizări cumulative de securitate** este că economisește timp și efort, deoarece nu trebuie să instalezi fiecare actualizare separat.
+O **actualizare cumulativă** te scutește de instalarea separată a fiecărei actualizări lunare anterioare. Începând cu Windows 11 24H2, instalarea din Microsoft Update Catalog necesită în continuare punctele de control anterioare listate pentru actualizarea țintă. Consultă [ghidul Microsoft despre actualizările cu punct de control](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Instalarea unei **actualizări cumulative de securitate** în Windows presupune câțiva pași simpli:
 
-1. **Verifică dacă există actualizări:** Mai întâi, verifică dacă este disponibilă o actualizare cumulativă de securitate. Deschide secțiunea **Windows Update** din **Panoul de control** sau caută **Windows Update** în bara de căutare Windows. Apoi, apasă **Verifică dacă există actualizări**.
+1. **Caută actualizări:** deschide **Setări > Windows Update** în Windows 11 sau caută Windows Update din meniul Start. Selectează **Căutați actualizări**. Pe un calculator administrat, respectă calendarul organizației.
 
-2. **Descarcă și instalează:** Dacă sunt disponibile actualizări, descarcă-le și instalează-le. Actualizările cumulative de securitate includ de regulă toate actualizările precedente, deci nu trebuie instalate separat. Descarcă și instalează cea mai recentă versiune, care le include și pe cele anterioare.
+2. **Descarcă și instalează:** folosește Windows Update dacă este disponibil. Acesta gestionează automat cerințele legate de punctele de control. La instalarea manuală din catalog, alege arhitectura potrivită și aplică în ordine punctele necesare înaintea actualizării țintă.
 
 3. **Repornește:** După încheierea instalării, repornește computerul pentru a aplica actualizările. Fă acest lucru chiar dacă Windows nu îți solicită repornirea, deoarece unele actualizări intră în vigoare doar după repornire.
 
-Unele actualizări necesită configurări suplimentare sau modificări ale setărilor după instalare. **Citește informațiile despre patch** pentru a verifica dacă a fost instalat și configurat corect. Unele actualizări au cerințe suplimentare. De exemplu, patch-ul Spectre/Meltdown necesită configurarea unor registre suplimentare.
+**Citește notele de lansare** pentru funcțiile sau setările care cer un pas separat. Pentru măsurile împotriva Spectre și Meltdown, consultă [ghidul Microsoft pentru clienți Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) privind setările de registry aplicabile și impactul asupra performanței.
 
 Acești pași ajută la menținerea Windows la zi cu cele mai recente patch-uri de securitate și la protejarea sistemului împotriva amenințărilor cibernetice.
 
@@ -49,7 +49,7 @@ Urmează aceste bune practici pentru a instala corect **actualizările cumulativ
 
 Înainte să instalezi o **actualizare cumulativă de securitate**, citește cu atenție **notele de lansare**. Acestea conțin informații importante despre patch, cum ar fi probleme cunoscute, cerințe de sistem și condiții prealabile. Astfel poți verifica dacă patch-ul este compatibil cu sistemul și poți evita problemele de instalare.
 
-De exemplu, **actualizarea cumulativă din mai 2021** pentru **Windows 10 versiunile 2004 și 20H2 avea o problemă cunoscută** care provoca blocarea sistemului la utilizarea anumitor drivere de imprimantă. **Problema era menționată în notele de lansare**, care recomandau utilizatorilor să dezinstaleze patch-ul dacă o întâlneau.
+De exemplu, **actualizarea Windows 10 din martie 2021** [KB5000802](https://support.microsoft.com/help/5000802) provoca blocări la imprimarea din anumite aplicații către unele imprimante pe versiunile 2004 și 20H2. Lista problemelor cunoscute descrie defectul și actualizarea corectivă publicată de Microsoft.
 
 **Unele patch-uri necesită configurări suplimentare sau modificări ale setărilor după instalare.** Notele de lansare ale fiecărei actualizări oferă aceste informații. Urmează instrucțiunile cu atenție pentru a instala și configura corect patch-ul.
 
@@ -57,17 +57,17 @@ Pe scurt, citirea notelor de lansare înainte de instalarea unei actualizări cu
 
 ### Patch-uri cumulative
 
-Când instalezi **patch-uri cumulative** în Windows, este important să înțelegi cum funcționează. După cum sugerează numele, ele includ toate actualizările și patch-urile de securitate precedente. Astfel, poți aplica cel mai recent patch fără să le instalezi mai întâi pe toate cele anterioare.
+Verifică **canalul de actualizare** înainte de a planifica o instalare manuală. Windows Update sau WSUS gestionează punctele de control. În Microsoft Update Catalog, deschide fereastra de descărcare a actualizării țintă și identifică punctele precedente înainte de a pregăti pachetul offline.
 
 **Totuși, consultă notele de lansare ale fiecărui patch pentru a verifica dacă sunt incluse toate patch-urile precedente.** De regulă sunt incluse, dar pot exista excepții. Un patch publicat după ultima actualizare cumulativă s-ar putea să nu apară în cea mai nouă actualizare și să trebuiască instalat separat.
 
-**Notele celui mai recent patch de securitate s-ar putea să nu menționeze configurările suplimentare necesare pentru patch-urile anterioare.** **De exemplu, patch-ul Spectre/Meltdown necesită configurarea unor registre suplimentare.** Pentru a proteja complet sistemul, **consultă notele tuturor patch-urilor** și aplică orice configurare suplimentară necesară.
+**Verifică separat schimbările de configurare.** Notele recente pot omite setări mai vechi de care ai încă nevoie, cum sunt unele setări de registry pentru Spectre și Meltdown. Verifică instrucțiunile inițiale pentru funcțiile folosite.
 
 Patch-urile cumulative includ de obicei toate actualizările și patch-urile de securitate anterioare. Verifică totuși notele de lansare pentru a confirma că sistemul este protejat.
 
 ### Cerințe suplimentare
 
-Pe lângă notele de lansare ale unei **actualizări cumulative de securitate**, verifică dacă patch-ul are cerințe suplimentare. De exemplu, patch-ul Spectre/Meltdown necesită configurarea unor registre suplimentare. O configurare incorectă poate afecta performanța sistemului.
+Verifică **cerințele suplimentare** înainte de distribuire. Setările aplicabile măsurilor împotriva Spectre și Meltdown depind de vulnerabilitate și de configurația sistemului. Testează impactul asupra performanței pe un dispozitiv reprezentativ.
 
 **Pentru a evita problemele, consultă notele de lansare și respectă cerințele suplimentare.** Acestea pot presupune configurarea unor setări noi sau modificarea celor existente. Înțelege cum funcționează sistemul înainte de a-l modifica.
 

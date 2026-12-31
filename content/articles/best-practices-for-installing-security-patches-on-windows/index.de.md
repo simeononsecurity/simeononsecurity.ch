@@ -1,7 +1,7 @@
 ---
 title: "Kumulative Sicherheitsupdates in Windows installieren"
 date: 2023-03-22
-lastmod: 2026-11-30
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Erfahre, wie du kumulative Sicherheitsupdates in Windows installierst und dein System mit bewährten Verfahren vor Cyberangriffen schützt."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Kumulative Sicherheitsupdates in Windows installieren**
 
-**Cyberangriffe** stellen heute eine erhebliche Bedrohung für die Sicherheit von Computersystemen dar. Eine Möglichkeit, das Risiko zu senken, ist die Installation von **Sicherheitspatches**. Microsoft veröffentlicht regelmäßig **kumulative Sicherheitsupdates** für Windows. Diese enthalten alle früheren Sicherheitspatches sowie neue Sicherheitsupdates.
+Microsoft veröffentlicht **kumulative Sicherheitsupdates**, um Windows-Schwachstellen zu beheben. Wähle das Paket für deine Windows-Version und Prozessorarchitektur. Es enthält frühere Korrekturen für die Wartungsbasis und die neuen Fehlerbehebungen.
 
 ## Warum kumulative Sicherheitsupdates wichtig sind
 
@@ -21,7 +21,7 @@ coverCaption: ""
 
 ## Kumulative Sicherheitsupdates verstehen
 
-Wie bereits erwähnt, veröffentlicht Microsoft regelmäßig **kumulative Sicherheitsupdates**. Sie enthalten alle zuvor veröffentlichten Sicherheitsupdates und Fehlerbehebungen sowie neue Sicherheitsupdates. Ein Vorteil eines **kumulativen Sicherheitsupdates** ist die Zeit- und Arbeitsersparnis: Du musst nicht jedes Update einzeln installieren.
+Mit einem **kumulativen Update** musst du nicht jeden früheren Monatspatch einzeln installieren. Seit Windows 11 24H2 benötigt die Installation aus dem Microsoft Update Catalog weiterhin alle für das Zielupdate aufgeführten vorangehenden Checkpoints. Sieh in [Microsofts Leitfaden zu Checkpoint-Updates](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates) nach.
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Die Installation eines **kumulativen Sicherheitsupdates** in Windows besteht aus wenigen einfachen Schritten:
 
-1. **Nach Updates suchen:** Prüfe zuerst, ob ein kumulatives Sicherheitsupdate verfügbar ist. Öffne dazu **Windows Update** in der **Systemsteuerung** oder suche in der Windows-Suchleiste nach **Windows Update**. Klicke anschließend auf **Nach Updates suchen**.
+1. **Nach Updates suchen:** Öffne in Windows 11 **Einstellungen > Windows Update** oder suche im Startmenü nach Windows Update. Wähle **Nach Updates suchen**. Halte dich auf verwalteten Rechnern an den Updateplan deiner Organisation.
 
-2. **Herunterladen und installieren:** Wenn Updates verfügbar sind, lade sie herunter und installiere sie. Kumulative Sicherheitsupdates enthalten üblicherweise alle früheren Updates, sodass du diese nicht einzeln installieren musst. Lade einfach den neuesten Patch herunter und installiere ihn. Er enthält auch die vorherigen Updates.
+2. **Herunterladen und installieren:** Verwende nach Möglichkeit Windows Update. Es berücksichtigt die Checkpoint-Voraussetzungen automatisch. Wähle bei manueller Installation aus dem Katalog die passende Architektur und installiere die erforderlichen Checkpoints in der richtigen Reihenfolge vor dem Zielupdate.
 
 3. **Neu starten:** Starte den Computer nach der Installation neu, damit die Updates übernommen werden. Starte ihn auch dann neu, wenn Windows dich nicht dazu auffordert, denn manche Updates werden erst nach einem Neustart wirksam.
 
-Einige Updates erfordern nach der Installation zusätzliche Konfigurationen oder geänderte Einstellungen. **Lies die Patchhinweise**, um zu prüfen, ob der Patch korrekt installiert und konfiguriert wurde. Für manche Updates gelten weitere Anforderungen. Der Spectre/Meltdown-Patch erfordert beispielsweise zusätzliche Registereinstellungen.
+**Lies die Versionshinweise**, um zusätzliche Schritte für Funktionen oder Einstellungen zu erkennen. [Microsofts Hinweise für Windows-Clients](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) erklären die passenden Registrierungseinstellungen für Spectre- und Meltdown-Gegenmaßnahmen und deren Auswirkungen auf die Leistung.
 
 Mit diesen Schritten bleibt dein Windows-System mit den neuesten Sicherheitspatches auf dem aktuellen Stand und vor Cyberbedrohungen geschützt.
 
@@ -49,7 +49,7 @@ Beachte diese bewährten Verfahren, damit **kumulative Sicherheitsupdates** ordn
 
 Lies vor der Installation eines **kumulativen Sicherheitsupdates** sorgfältig die **Versionshinweise**. Sie enthalten wichtige Informationen zum Patch, etwa zu bekannten Problemen, Systemanforderungen und Voraussetzungen. So kannst du die Kompatibilität mit deinem System prüfen und Probleme während der Installation vermeiden.
 
-Zum Beispiel enthielt das **kumulative Update vom Mai 2021** für **Windows 10 Version 2004 und Version 20H2 ein bekanntes Problem**, das mit bestimmten Druckertreibern Systemabstürze verursachte. **Das Problem wurde in den Versionshinweisen genannt**. Betroffenen Nutzern wurde empfohlen, den Patch zu deinstallieren.
+Das **Windows-10-Update vom März 2021** [KB5000802](https://support.microsoft.com/help/5000802) führte etwa in den Versionen 2004 und 20H2 beim Drucken aus bestimmten Anwendungen auf bestimmten Druckern zu Abstürzen. Der Eintrag zu bekannten Problemen nennt den Fehler und Microsofts Korrekturupdate.
 
 **Manche Patches erfordern nach der Installation zusätzliche Konfigurationen oder geänderte Einstellungen.** Die Versionshinweise für jedes Update enthalten dazu Informationen. Befolge die Anweisungen sorgfältig, damit der Patch korrekt installiert und konfiguriert wird.
 
@@ -57,17 +57,17 @@ Lies die Versionshinweise vor der Installation eines kumulativen Sicherheitsupda
 
 ### Kumulative Patches
 
-Wenn du **kumulative Patches** in Windows installierst, solltest du verstehen, wie sie funktionieren. Wie der Name sagt, enthalten sie alle früheren Sicherheitspatches und Updates. Du kannst also den neuesten Patch installieren, ohne vorher alle älteren Patches einzeln einzuspielen.
+Prüfe vor einer manuellen Installation den **Updatekanal**. Windows Update oder WSUS berücksichtigen die Checkpoints. Öffne im Microsoft Update Catalog den Downloaddialog für das Zielupdate und ermittle die vorangehenden Checkpoints, bevor du das Offlinepaket zusammenstellst.
 
 **Prüfe trotzdem die Versionshinweise jedes Patches, um festzustellen, ob alle früheren Patches enthalten sind.** In der Regel ist das der Fall, aber es gibt Ausnahmen. Ein Patch, der nach dem letzten kumulativen Update veröffentlicht wurde, ist möglicherweise nicht im neuesten Update enthalten und muss dann separat installiert werden.
 
-**Die Hinweise zum neuesten Sicherheitspatch enthalten möglicherweise keine Angaben zu zusätzlichen Konfigurationen, die frühere Patches voraussetzen.** **Der Spectre/Meltdown-Patch erfordert beispielsweise zusätzliche Registereinstellungen.** Um dein System vollständig zu schützen, **prüfe die Hinweise zu allen Patches** und setze gegebenenfalls zusätzliche Konfigurationen um.
+**Prüfe Konfigurationsänderungen separat.** Aktuelle Versionshinweise erwähnen unter Umständen ältere Einstellungen nicht mehr, die du weiterhin brauchst, etwa Registrierungseinstellungen für bestimmte Spectre- und Meltdown-Gegenmaßnahmen. Prüfe die ursprünglichen Hinweise zu den Funktionen, die du nutzt.
 
 Kumulative Patches umfassen normalerweise alle früheren Sicherheitsupdates und Patches. Prüfe dennoch die Versionshinweise, damit dein System geschützt ist.
 
 ### Zusätzliche Anforderungen
 
-Prüfe zusätzlich zu den Versionshinweisen eines **kumulativen Sicherheitsupdates**, ob der Patch weitere Anforderungen stellt. Für den Spectre/Meltdown-Patch müssen beispielsweise zusätzliche Register eingestellt werden. Eine falsche Konfiguration kann die Systemleistung beeinträchtigen.
+Prüfe vor der Einführung **zusätzliche Voraussetzungen**. Die passende Abwehr gegen Spectre und Meltdown hängt von der Schwachstelle und der Systemkonfiguration ab. Teste die Auswirkungen auf die Leistung auf einem repräsentativen Gerät.
 
 **Lies die Versionshinweise und erfülle alle zusätzlichen Anforderungen, um Probleme zu vermeiden.** Dazu kann es gehören, neue Einstellungen vorzunehmen oder bestehende Konfigurationen zu ändern. Mach dich mit deinem System vertraut, bevor du Änderungen vornimmst.
 

@@ -1,7 +1,7 @@
 ---
 title: "Installare gli aggiornamenti cumulativi di sicurezza in Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Scopri come installare gli aggiornamenti cumulativi di sicurezza in Windows e seguire le pratiche consigliate per proteggere il sistema dagli attacchi informatici."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Installare gli aggiornamenti cumulativi di sicurezza in Windows**
 
-Oggi gli **attacchi informatici** rappresentano una minaccia significativa per la sicurezza dei sistemi informatici. Un modo per ridurre il rischio è installare le **patch di sicurezza**. Microsoft rilascia regolarmente **aggiornamenti cumulativi di sicurezza** per Windows. Questi aggiornamenti includono tutte le patch di sicurezza precedenti insieme alle nuove correzioni.
+Microsoft pubblica **aggiornamenti di sicurezza cumulativi** per correggere le vulnerabilità di Windows. Scegli il pacchetto per la versione e l'architettura installate. Include le correzioni precedenti della base di manutenzione e quelle nuove.
 
 ## Perché installare gli aggiornamenti cumulativi di sicurezza
 
@@ -21,7 +21,7 @@ Gli **aggiornamenti cumulativi di sicurezza** sono fondamentali per proteggere i
 
 ## Cosa sono gli aggiornamenti cumulativi di sicurezza
 
-Come già indicato, Microsoft rilascia regolarmente **aggiornamenti cumulativi di sicurezza**. Includono tutti gli aggiornamenti e le correzioni di sicurezza già pubblicati, insieme a quelli nuovi. Il vantaggio di un **aggiornamento cumulativo di sicurezza** è il risparmio di tempo e lavoro: non occorre installare ogni aggiornamento separatamente.
+Un **aggiornamento cumulativo** evita l'installazione separata delle patch mensili precedenti. Da Windows 11 24H2, l'installazione dal Microsoft Update Catalog richiede ancora i checkpoint precedenti elencati per l'aggiornamento di destinazione. Consulta la [guida Microsoft agli aggiornamenti checkpoint](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Per installare un **aggiornamento cumulativo di sicurezza** in Windows bastano pochi passaggi:
 
-1. **Verifica la disponibilità di aggiornamenti:** Controlla se è disponibile un aggiornamento cumulativo di sicurezza. Apri la sezione **Windows Update** nel **Pannello di controllo** oppure cerca **Windows Update** nella barra di ricerca di Windows. Poi fai clic su **Controlla aggiornamenti**.
+1. **Verifica gli aggiornamenti:** in Windows 11 apri **Impostazioni > Windows Update** o cerca Windows Update dal menu Start. Seleziona **Verifica disponibilità aggiornamenti**. Su un computer gestito, segui il calendario dell'organizzazione.
 
-2. **Scarica e installa:** Se sono disponibili aggiornamenti, scaricali e installali. Gli aggiornamenti cumulativi di sicurezza includono di solito quelli precedenti, quindi non occorre installarli separatamente. Scarica e installa la patch più recente per includere anche le precedenti.
+2. **Scarica e installa:** usa Windows Update se disponibile. Gestisce automaticamente i prerequisiti dei checkpoint. Per l'installazione manuale dal catalogo, scegli l'architettura corretta e applica in ordine i checkpoint necessari prima dell'aggiornamento di destinazione.
 
 3. **Riavvia:** Al termine dell'installazione, riavvia il computer per applicare gli aggiornamenti. Riavvialo anche se il sistema non lo richiede: alcuni aggiornamenti diventano effettivi solo dopo il riavvio.
 
-Alcuni aggiornamenti richiedono configurazioni o modifiche alle impostazioni dopo l'installazione. **Leggi le note della patch** per verificare che sia stata installata e configurata correttamente. Alcuni aggiornamenti hanno altri requisiti. Per esempio, la patch Spectre/Meltdown richiede di impostare registri aggiuntivi.
+**Leggi le note di rilascio** per individuare funzionalità o impostazioni che richiedono un passaggio separato. Per mitigare Spectre e Meltdown, consulta la [guida Microsoft per i client Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) sulle impostazioni di registro applicabili e sull'impatto sulle prestazioni.
 
 Questi passaggi aiutano a mantenere Windows aggiornato con le ultime patch di sicurezza e a proteggere il sistema dalle minacce informatiche.
 
@@ -49,7 +49,7 @@ Segui queste pratiche consigliate per installare correttamente gli **aggiornamen
 
 Prima di installare un **aggiornamento cumulativo di sicurezza**, leggi attentamente le **note di rilascio**. Contengono informazioni importanti sulla patch, tra cui problemi noti, requisiti di sistema e prerequisiti. In questo modo puoi verificare la compatibilità con il sistema e prevenire problemi durante l'installazione.
 
-Per esempio, l'**aggiornamento cumulativo di maggio 2021** per **Windows 10 versione 2004 e versione 20H2 presentava un problema noto** che causava arresti anomali del sistema con alcuni driver di stampante. **Il problema era indicato nelle note di rilascio** e agli utenti veniva consigliato di disinstallare la patch se lo riscontravano.
+Per esempio, l'**aggiornamento di marzo 2021 per Windows 10** [KB5000802](https://support.microsoft.com/help/5000802) causava arresti anomali stampando su alcune stampanti da determinate app nelle versioni 2004 e 20H2. La voce sui problemi noti descrive il guasto e l'aggiornamento correttivo pubblicato da Microsoft.
 
 **Alcune patch richiedono configurazioni o modifiche alle impostazioni dopo l'installazione.** Le note di rilascio di ogni aggiornamento riportano queste informazioni. Segui attentamente le istruzioni per installare e configurare correttamente la patch.
 
@@ -57,17 +57,17 @@ In breve, leggere le note di rilascio prima di installare un aggiornamento cumul
 
 ### Patch cumulative
 
-Per installare le **patch cumulative** in Windows, è importante capirne il funzionamento. Come indica il nome, includono tutte le patch e gli aggiornamenti di sicurezza precedenti. Puoi quindi installare la patch più recente senza installare prima tutte le altre.
+Controlla il **canale di aggiornamento** prima di pianificare un'installazione manuale. Windows Update o WSUS gestiscono i checkpoint. Nel Microsoft Update Catalog, apri la finestra di download dell'aggiornamento di destinazione e identifica i checkpoint precedenti prima di preparare il pacchetto offline.
 
 **Controlla comunque le note di rilascio di ogni patch per verificare che siano incluse tutte le patch precedenti.** In genere lo sono, ma possono esserci eccezioni. Una patch pubblicata dopo l'ultimo aggiornamento cumulativo potrebbe non essere inclusa in quello più recente e potrebbe dover essere installata separatamente.
 
-**Le note dell'ultima patch di sicurezza potrebbero non indicare le configurazioni aggiuntive richieste dalle patch precedenti.** **Per esempio, la patch Spectre/Meltdown richiede di impostare registri aggiuntivi.** Per proteggere completamente il sistema, **esamina le note di tutte le patch** e applica le configurazioni aggiuntive necessarie.
+**Controlla a parte le modifiche alla configurazione.** Le note più recenti potrebbero omettere impostazioni ancora necessarie, come quelle di registro per alcune mitigazioni di Spectre e Meltdown. Consulta le indicazioni originali per le funzionalità che usi.
 
 In genere le patch cumulative includono tutti gli aggiornamenti di sicurezza e le patch precedenti. Continua comunque a controllare le note di rilascio per verificare che il sistema sia protetto.
 
 ### Requisiti aggiuntivi
 
-Oltre a leggere le note di rilascio di un **aggiornamento cumulativo di sicurezza**, verifica se la patch prevede requisiti aggiuntivi. Per esempio, la patch Spectre/Meltdown richiede di impostare registri aggiuntivi. Una configurazione non corretta potrebbe influire sulle prestazioni del sistema.
+Verifica i **requisiti aggiuntivi** prima della distribuzione. Le impostazioni applicabili a Spectre e Meltdown dipendono dalla vulnerabilità e dalla configurazione del sistema. Misura l'effetto sulle prestazioni su un dispositivo rappresentativo.
 
 **Per evitare problemi, leggi le note di rilascio e soddisfa gli eventuali requisiti aggiuntivi.** Potrebbe essere necessario configurare nuove impostazioni o modificare quelle esistenti. Prima di intervenire, assicurati di conoscere il funzionamento del sistema.
 

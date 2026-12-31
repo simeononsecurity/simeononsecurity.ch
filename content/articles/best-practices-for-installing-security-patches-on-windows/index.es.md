@@ -1,7 +1,7 @@
 ---
 title: "Instalar actualizaciones de seguridad acumulativas en Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Aprende a instalar actualizaciones de seguridad acumulativas en Windows y sigue prácticas recomendadas para proteger tu sistema contra ciberataques."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Instalar actualizaciones de seguridad acumulativas en Windows**
 
-Hoy en día, los **ciberataques** representan una amenaza importante para la seguridad de los sistemas informáticos. Instalar **parches de seguridad** es una forma de reducir ese riesgo. Microsoft publica periódicamente **actualizaciones de seguridad acumulativas** para Windows. Estas incluyen todos los parches de seguridad anteriores, además de las nuevas actualizaciones.
+Microsoft publica **actualizaciones de seguridad acumulativas** para corregir vulnerabilidades de Windows. Elige el paquete para la versión y arquitectura instaladas. Incluye las correcciones anteriores de su base de mantenimiento y las nuevas.
 
 ## Por qué es importante instalar actualizaciones de seguridad acumulativas
 
@@ -21,7 +21,7 @@ Las **actualizaciones de seguridad acumulativas** son esenciales para mantener s
 
 ## Qué son las actualizaciones de seguridad acumulativas
 
-Como se indicó, Microsoft publica periódicamente **actualizaciones de seguridad acumulativas**. Incluyen todas las actualizaciones y correcciones de seguridad publicadas anteriormente, además de las nuevas. Una ventaja de una **actualización de seguridad acumulativa** es que ahorra tiempo y esfuerzo porque no tienes que instalar cada actualización por separado.
+Una **actualización acumulativa** evita instalar cada parche mensual anterior por separado. Desde Windows 11 24H2, la instalación desde el Microsoft Update Catalog sigue necesitando los puntos de control previos indicados para la actualización objetivo. Consulta la [guía de Microsoft sobre actualizaciones de punto de control](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Instalar una **actualización de seguridad acumulativa** en Windows requiere unos pocos pasos sencillos:
 
-1. **Buscar actualizaciones:** Primero, comprueba si hay una actualización de seguridad acumulativa disponible. Abre la sección **Windows Update** del **Panel de control** o busca **Windows Update** en la barra de búsqueda de Windows. Después, haz clic en **Buscar actualizaciones**.
+1. **Busca actualizaciones:** Abre **Configuración > Windows Update** en Windows 11 o busca Windows Update desde Inicio. Selecciona **Buscar actualizaciones**. En un equipo gestionado, sigue el calendario de tu organización.
 
-2. **Descargar e instalar:** Si hay actualizaciones disponibles, descárgalas e instálalas. Normalmente, las actualizaciones de seguridad acumulativas incluyen todas las anteriores, así que no tienes que instalarlas por separado. Descarga e instala el parche más reciente, que incluirá los anteriores.
+2. **Descarga e instala:** Usa Windows Update si está disponible. Resuelve automáticamente los requisitos de los puntos de control. Para una instalación manual desde el catálogo, elige la arquitectura correcta e instala en orden los puntos requeridos antes de la actualización objetivo.
 
 3. **Reiniciar:** Cuando termine la instalación, reinicia el equipo para aplicar las actualizaciones. Hazlo aunque Windows no te lo solicite, ya que algunos cambios no surtirán efecto hasta que reinicies.
 
-Algunas actualizaciones requieren configuraciones adicionales o cambios de ajustes después de instalarlas. **Lee la información del parche** para confirmar que se instaló y configuró correctamente. Algunas actualizaciones también tienen requisitos adicionales. Por ejemplo, el parche de Spectre/Meltdown requiere configurar registros adicionales.
+**Lee las notas de la versión** para detectar funciones o ajustes con pasos adicionales. Consulta la [guía de Microsoft para clientes Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) para conocer los ajustes de registro aplicables a Spectre y Meltdown y su efecto en el rendimiento.
 
 Estos pasos ayudan a mantener Windows actualizado con los últimos parches de seguridad y a proteger el sistema frente a ciberamenazas.
 
@@ -49,7 +49,7 @@ Sigue estas prácticas recomendadas para instalar correctamente las **actualizac
 
 Antes de instalar una **actualización de seguridad acumulativa**, lee atentamente las **notas de la versión**. Contienen información importante sobre el parche, como problemas conocidos, requisitos del sistema y condiciones previas. Al leerlas, podrás confirmar que el parche es compatible con el sistema y evitar problemas durante la instalación.
 
-Por ejemplo, la **actualización acumulativa de mayo de 2021** para **Windows 10, versiones 2004 y 20H2, tenía un problema conocido** que provocaba fallos del sistema al usar ciertos controladores de impresora. **El problema aparecía en las notas de la versión**, que recomendaban desinstalar el parche si se presentaba.
+Por ejemplo, la **actualización de marzo de 2021 para Windows 10** [KB5000802](https://support.microsoft.com/help/5000802) causaba fallos al imprimir en ciertas impresoras desde algunas aplicaciones en las versiones 2004 y 20H2. La entrada de problemas conocidos recoge los síntomas y la actualización que publicó Microsoft para corregirlos.
 
 **Algunos parches requieren configuraciones adicionales o cambios de ajustes después de la instalación.** Las notas de la versión de cada actualización incluyen esa información. Sigue las instrucciones con cuidado para instalar y configurar el parche correctamente.
 
@@ -57,17 +57,17 @@ En resumen, leer las notas de la versión antes de instalar una actualización d
 
 ### Parches acumulativos
 
-Para instalar **parches acumulativos** en Windows, es importante entender cómo funcionan. Como indica el nombre, incluyen todas las actualizaciones y los parches de seguridad anteriores. Por eso puedes instalar el último parche sin instalar antes cada uno de los anteriores.
+Comprueba el **canal de actualización** antes de planificar una instalación manual. Windows Update o WSUS resuelven los puntos de control. En el Microsoft Update Catalog, abre el cuadro de descarga de la actualización objetivo y localiza los puntos previos antes de preparar el paquete sin conexión.
 
 **Aun así, revisa las notas de la versión de cada parche para confirmar que incluye los parches anteriores.** Por lo general sí, pero hay excepciones. Un parche publicado después de la última actualización acumulativa podría no estar incluido en la más reciente y tendrías que instalarlo por separado.
 
-**Las notas del parche de seguridad más reciente podrían no mencionar las configuraciones adicionales que requieren parches anteriores.** **Por ejemplo, el parche de Spectre/Meltdown requiere configurar registros adicionales.** Para proteger por completo el sistema, **revisa las notas de todos los parches** y aplica las configuraciones adicionales que correspondan.
+**Revisa los cambios de configuración por separado.** Las notas más recientes pueden omitir ajustes anteriores todavía necesarios, como los del registro para determinadas mitigaciones de Spectre y Meltdown. Consulta la documentación original de las funciones que utilizas.
 
 Los parches acumulativos suelen incluir todas las actualizaciones de seguridad y los parches anteriores. Aun así, revisa las notas de la versión para confirmar que el sistema está protegido.
 
 ### Requisitos adicionales
 
-Además de revisar las notas de la versión de una **actualización de seguridad acumulativa**, comprueba si el parche tiene requisitos adicionales. Por ejemplo, el parche de Spectre/Meltdown requiere configurar registros adicionales. Una configuración incorrecta puede afectar al rendimiento del sistema.
+Comprueba los **requisitos adicionales** antes del despliegue. Los ajustes aplicables a Spectre y Meltdown dependen de la vulnerabilidad y la configuración del sistema. Prueba los efectos en el rendimiento en un equipo representativo.
 
 **Para evitar problemas, revisa las notas de la versión y cumple los requisitos adicionales que correspondan.** Estos pueden incluir nuevas configuraciones o cambios en las existentes. Asegúrate de entender el funcionamiento del sistema antes de modificarlo.
 

@@ -1,7 +1,7 @@
 ---
 title: "Instalowanie zbiorczych aktualizacji zabezpieczeń w systemie Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Dowiedz się, jak instalować zbiorcze aktualizacje zabezpieczeń w systemie Windows i stosować dobre praktyki, które chronią system przed cyberatakami."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Instalowanie zbiorczych aktualizacji zabezpieczeń w systemie Windows**
 
-Obecnie **cyberataki** stanowią poważne zagrożenie dla bezpieczeństwa systemów komputerowych. Jednym ze sposobów ograniczenia ryzyka takich ataków jest instalowanie **poprawek zabezpieczeń**. Microsoft regularnie wydaje dla systemu Windows **zbiorcze aktualizacje zabezpieczeń**. Zawierają one wszystkie wcześniejsze poprawki zabezpieczeń oraz nowe aktualizacje.
+Microsoft wydaje **zbiorcze aktualizacje zabezpieczeń**, by usuwać luki w Windows. Wybierz pakiet pasujący do wersji systemu i architektury procesora. Zawiera on wcześniejsze poprawki właściwe dla danej bazy serwisowej i nowe poprawki.
 
 ## Dlaczego instalowanie zbiorczych aktualizacji zabezpieczeń jest ważne
 
@@ -21,7 +21,7 @@ Obecnie **cyberataki** stanowią poważne zagrożenie dla bezpieczeństwa system
 
 ## Czym są zbiorcze aktualizacje zabezpieczeń
 
-Jak wspomniano wcześniej, Microsoft regularnie wydaje **zbiorcze aktualizacje zabezpieczeń**. Zawierają one wszystkie wcześniej opublikowane aktualizacje i poprawki oraz nowe aktualizacje zabezpieczeń. Zaletą **zbiorczej aktualizacji zabezpieczeń** jest oszczędność czasu i pracy, ponieważ nie trzeba instalować każdej aktualizacji osobno.
+**Aktualizacja zbiorcza** pozwala pominąć osobną instalację poprzednich comiesięcznych poprawek. Od Windows 11 24H2 instalacja z Microsoft Update Catalog nadal wymaga wcześniejszych punktów kontrolnych wymienionych dla aktualizacji docelowej. Zobacz [przewodnik Microsoft po aktualizacjach punktów kontrolnych](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Instalowanie **zbiorczej aktualizacji zabezpieczeń** w systemie Windows obejmuje kilka prostych kroków:
 
-1. **Sprawdź dostępność aktualizacji:** Najpierw sprawdź dostępność zbiorczej aktualizacji zabezpieczeń. Otwórz sekcję **Windows Update** w **Panelu sterowania** albo wyszukaj **Windows Update** w systemie Windows. Następnie kliknij przycisk **Sprawdź aktualizacje**, aby sprawdzić, czy są dostępne nowe aktualizacje.
+1. **Sprawdź dostępność aktualizacji:** w Windows 11 otwórz **Ustawienia > Windows Update** lub wyszukaj Windows Update w menu Start. Wybierz **Sprawdź aktualizacje**. Na zarządzanym komputerze przestrzegaj harmonogramu swojej organizacji.
 
-2. **Pobierz i zainstaluj:** Jeśli aktualizacje są dostępne, pobierz je i zainstaluj. Zbiorcze aktualizacje zabezpieczeń zwykle zawierają wszystkie wcześniejsze aktualizacje, więc nie musisz instalować ich osobno. Pobierz i zainstaluj najnowszą poprawkę, która obejmuje również poprzednie.
+2. **Pobierz i zainstaluj:** użyj Windows Update, jeśli jest dostępny. Automatycznie obsługuje wymagane punkty kontrolne. Przy ręcznej instalacji z katalogu wybierz właściwą architekturę i zastosuj wymagane punkty kontrolne w kolejności przed aktualizacją docelową.
 
 3. **Uruchom ponownie:** Po zakończeniu instalacji uruchom ponownie komputer, aby zastosować aktualizacje. Zrób to także wtedy, gdy system nie wyświetli prośby o ponowne uruchomienie. Niektóre aktualizacje zaczną działać dopiero po restarcie.
 
-Warto pamiętać, że niektóre aktualizacje mogą po instalacji wymagać dodatkowej konfiguracji lub zmiany ustawień. **Przeczytaj informacje o poprawce**, aby upewnić się, że została prawidłowo zainstalowana i skonfigurowana. Niektóre aktualizacje mogą mieć dodatkowe wymagania. Na przykład poprawka Spectre/Meltdown wymaga ustawienia dodatkowych rejestrów.
+**Przeczytaj informacje o wydaniu**, aby znaleźć funkcje lub ustawienia wymagające dodatkowej czynności. [Wskazówki Microsoft dla klientów Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) opisują właściwe ustawienia rejestru dla zabezpieczeń przed Spectre i Meltdown oraz wpływ na wydajność.
 
 Wykonanie tych kroków pomaga utrzymać system Windows w aktualnym stanie i chronić go przed zagrożeniami cybernetycznymi.
 
@@ -49,7 +49,7 @@ Podczas instalowania **zbiorczych aktualizacji zabezpieczeń** przestrzegaj dobr
 
 Przed instalacją **zbiorczej aktualizacji zabezpieczeń** dokładnie przeczytaj **informacje o wydaniu**. Zawierają ważne dane o poprawce, takie jak znane problemy, wymagania systemowe i warunki wstępne. Dzięki temu sprawdzisz zgodność poprawki z systemem i ograniczysz ryzyko problemów podczas instalacji.
 
-Na przykład **aktualizacja zbiorcza z maja 2021 r.** dla **systemu Windows 10 w wersji 2004 i 20H2 miała znany problem**, który powodował awarie systemu przy użyciu niektórych sterowników drukarek. **Problem opisano w informacjach o wydaniu**, a użytkownikom zalecono odinstalowanie poprawki, jeśli go napotkali.
+Na przykład **aktualizacja Windows 10 z marca 2021 r.** [KB5000802](https://support.microsoft.com/help/5000802) powodowała awarie podczas drukowania na niektórych drukarkach z wybranych aplikacji w wersjach 2004 i 20H2. Wpis o znanych problemach opisuje objawy oraz aktualizację naprawczą Microsoftu.
 
 **Niektóre poprawki mogą po instalacji wymagać dodatkowej konfiguracji lub zmian ustawień.** Informacje o wydaniu każdej aktualizacji opisują te wymagania. Przestrzegaj podanych instrukcji, aby prawidłowo zainstalować i skonfigurować poprawkę.
 
@@ -57,17 +57,17 @@ Podsumowując, przed instalacją zbiorczej aktualizacji zabezpieczeń warto prze
 
 ### Aktualizacje zbiorcze
 
-Przed instalacją **aktualizacji zbiorczych** w systemie Windows warto zrozumieć ich działanie. Zgodnie z nazwą obejmują one wszystkie wcześniejsze aktualizacje zabezpieczeń i poprawki. Możesz więc zainstalować najnowszą aktualizację bez wcześniejszego instalowania każdej poprzedniej.
+Sprawdź **kanał aktualizacji**, zanim zaplanujesz ręczną instalację. Windows Update lub WSUS ustala wymagane punkty kontrolne. W Microsoft Update Catalog otwórz okno pobierania aktualizacji docelowej i ustal wcześniejsze punkty przed przygotowaniem pakietu offline.
 
 Mimo to **sprawdź informacje o wydaniu każdej poprawki, aby upewnić się, że aktualizacja zbiorcza obejmuje wszystkie wcześniejsze poprawki**. Zwykle tak jest, ale zdarzają się wyjątki. Poprawka opublikowana po ostatniej aktualizacji zbiorczej może nie być w niej uwzględniona i trzeba ją wtedy zainstalować osobno.
 
-**Informacje o najnowszej poprawce zabezpieczeń mogą też nie zawierać danych o dodatkowej konfiguracji wymaganej przez wcześniejsze poprawki.** **Na przykład poprawka Spectre/Meltdown wymaga ustawienia dodatkowych rejestrów.** Aby w pełni zabezpieczyć system, **przejrzyj informacje o wszystkich poprawkach** i w razie potrzeby wprowadź dodatkowe ustawienia.
+**Sprawdź zmiany konfiguracji osobno.** Najnowsze informacje mogą pomijać potrzebne starsze ustawienia, np. wpisy rejestru dla niektórych zabezpieczeń przed Spectre i Meltdown. Przeczytaj pierwotne wytyczne dla używanych funkcji.
 
 Aktualizacje zbiorcze zazwyczaj obejmują wszystkie wcześniejsze aktualizacje zabezpieczeń i poprawki, ale nadal sprawdzaj informacje o wydaniu. Pozwoli ci to upewnić się, że system jest chroniony.
 
 ### Dodatkowe wymagania
 
-Oprócz sprawdzenia informacji o wydaniu **zbiorczej aktualizacji zabezpieczeń** ustal, czy poprawka ma dodatkowe wymagania. Na przykład poprawka Spectre/Meltdown wymaga ustawienia dodatkowych rejestrów. Nieprawidłowa konfiguracja może wpłynąć na wydajność systemu.
+Sprawdź **dodatkowe wymagania** przed wdrożeniem. Ustawienia dla Spectre i Meltdown zależą od luki i konfiguracji systemu. Przetestuj wpływ na wydajność na reprezentatywnym urządzeniu.
 
 **Aby uniknąć problemów, zapoznaj się z informacjami o wydaniu i spełnij dodatkowe wymagania.** Mogą one obejmować nowe ustawienia lub modyfikację istniejącej konfiguracji. Zrozum, jak działa twój system, zanim wprowadzisz zmiany.
 

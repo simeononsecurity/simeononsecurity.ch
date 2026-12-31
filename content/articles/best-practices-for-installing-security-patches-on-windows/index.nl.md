@@ -1,7 +1,7 @@
 ---
 title: "Cumulatieve beveiligingsupdates installeren in Windows"
 date: 2023-03-22
-lastmod: 2026-11-30
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Leer cumulatieve beveiligingsupdates in Windows installeren en volg praktische stappen om je systeem tegen cyberaanvallen te beschermen."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Cumulatieve beveiligingsupdates installeren in Windows**
 
-**Cyberaanvallen** vormen tegenwoordig een belangrijke bedreiging voor de beveiliging van computersystemen. Een manier om het risico te beperken is het installeren van **beveiligingspatches**. Microsoft brengt regelmatig **cumulatieve beveiligingsupdates** voor Windows uit. Deze updates bevatten alle eerdere beveiligingspatches en nieuwe beveiligingsupdates.
+Microsoft publiceert **cumulatieve beveiligingsupdates** om kwetsbaarheden in Windows te verhelpen. Kies het pakket voor jouw Windows-versie en processorarchitectuur. Het bevat eerdere correcties voor die onderhoudsbasis en de nieuwe correcties.
 
 ## Waarom cumulatieve beveiligingsupdates belangrijk zijn
 
@@ -21,7 +21,7 @@ coverCaption: ""
 
 ## Cumulatieve beveiligingsupdates begrijpen
 
-Zoals eerder vermeld, brengt Microsoft regelmatig **cumulatieve beveiligingsupdates** uit. Ze bevatten alle eerder uitgebrachte beveiligingsupdates en oplossingen, plus nieuwe beveiligingsupdates. Het voordeel van een **cumulatieve beveiligingsupdate** is dat je tijd en moeite bespaart, omdat je niet elke update afzonderlijk hoeft te installeren.
+Een **cumulatieve update** bespaart je de afzonderlijke installatie van alle eerdere maandelijkse patches. Vanaf Windows 11 24H2 vereist installatie vanuit de Microsoft Update Catalog nog steeds de voorafgaande controlepuntupdates die bij de doelupdate staan vermeld. Raadpleeg [Microsofts handleiding voor controlepuntupdates](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 Een **cumulatieve beveiligingsupdate** installeren in Windows bestaat uit een paar eenvoudige stappen:
 
-1. **Controleren op updates:** Controleer eerst of er een cumulatieve beveiligingsupdate beschikbaar is. Open **Windows Update** in het **Configuratiescherm** of zoek in Windows naar **Windows Update**. Klik daarna op **Controleren op updates** om te zien of er updates beschikbaar zijn.
+1. **Zoek naar updates:** open **Instellingen > Windows Update** in Windows 11 of zoek vanuit Start naar Windows Update. Kies **Naar updates zoeken**. Volg op een beheerde computer het updateschema van je organisatie.
 
-2. **Downloaden en installeren:** Download en installeer beschikbare updates. Cumulatieve beveiligingsupdates bevatten meestal alle eerdere updates, dus je hoeft die niet afzonderlijk te installeren. Download en installeer de nieuwste patch. Die bevat ook de eerdere patches.
+2. **Download en installeer:** gebruik Windows Update als het beschikbaar is. Dat regelt de vereiste controlepunten automatisch. Kies bij handmatige installatie uit de catalogus de juiste architectuur en pas de vereiste controlepunten in volgorde toe vóór de doelupdate.
 
 3. **Opnieuw opstarten:** Start de computer na de installatie opnieuw op om de updates toe te passen. Doe dit ook als Windows niet om een herstart vraagt, want sommige updates werken pas na een herstart.
 
-Sommige updates vereisen na de installatie extra configuratie of gewijzigde instellingen. **Lees de patchinformatie** om te controleren of de patch goed is geïnstalleerd en geconfigureerd. Soms gelden er aanvullende vereisten. Voor de Spectre/Meltdown-patch moeten bijvoorbeeld extra registers worden ingesteld.
+**Lees de releaseopmerkingen** voor functies en instellingen die een extra stap vereisen. Raadpleeg [Microsofts richtlijn voor Windows-clients](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) voor de toepasselijke registerinstellingen tegen Spectre en Meltdown en de gevolgen voor de prestaties.
 
 Met deze stappen houd je Windows bijgewerkt met de nieuwste beveiligingspatches en bescherm je het systeem tegen cyberdreigingen.
 
@@ -49,7 +49,7 @@ Volg deze aanbevolen werkwijzen om **cumulatieve beveiligingsupdates** correct t
 
 Lees de **releaseopmerkingen** zorgvuldig voordat je een **cumulatieve beveiligingsupdate** installeert. Ze bevatten belangrijke informatie over de patch, zoals bekende problemen, systeemvereisten en voorwaarden. Zo controleer je of de patch met je systeem werkt en voorkom je problemen tijdens de installatie.
 
-Zo had de **cumulatieve update van mei 2021** voor **Windows 10 versie 2004 en versie 20H2 een bekend probleem** dat systeemcrashes veroorzaakte bij gebruik van bepaalde printerstuurprogramma's. **Dit probleem stond in de releaseopmerkingen**. Gebruikers kregen het advies de patch te verwijderen als ze het probleem ondervonden.
+De **Windows 10-update van maart 2021** [KB5000802](https://support.microsoft.com/help/5000802) veroorzaakte bijvoorbeeld crashes bij afdrukken vanuit bepaalde apps naar bepaalde printers op versies 2004 en 20H2. De lijst met bekende problemen beschrijft het defect en de herstelupdate van Microsoft.
 
 **Sommige patches vereisen na de installatie extra configuratie of gewijzigde instellingen.** De releaseopmerkingen bij elke update bevatten hierover informatie. Volg de instructies zorgvuldig om de patch goed te installeren en configureren.
 
@@ -57,17 +57,17 @@ Kortom, het lezen van de releaseopmerkingen is een belangrijke stap voordat je e
 
 ### Cumulatieve patches
 
-Het is belangrijk te begrijpen hoe **cumulatieve patches** in Windows werken. Ze bevatten, zoals de naam aangeeft, alle eerdere beveiligingsupdates en patches. Je kunt dus de nieuwste patch installeren zonder eerst alle eerdere patches te installeren.
+Controleer het **updatekanaal** voordat je een handmatige installatie voorbereidt. Windows Update of WSUS regelt de controlepunten. Open in de Microsoft Update Catalog het downloadvenster van de doelupdate en stel de voorafgaande controlepuntupdates vast voordat je het offlinepakket samenstelt.
 
 **Controleer wel de releaseopmerkingen van elke patch om na te gaan of alle eerdere patches zijn opgenomen.** Dat is meestal zo, maar er zijn uitzonderingen. Een patch die na de vorige cumulatieve update is uitgebracht, zit mogelijk niet in de nieuwste update en moet dan afzonderlijk worden geïnstalleerd.
 
-**De opmerkingen bij de nieuwste beveiligingspatch bevatten mogelijk geen informatie over extra configuratie uit eerdere patches.** **Voor de Spectre/Meltdown-patch moeten bijvoorbeeld extra registers worden ingesteld.** Controleer voor volledige beveiliging **de informatie bij alle patches** en voer aanvullende configuratie uit waar dat nodig is.
+**Controleer configuratiewijzigingen afzonderlijk.** In de laatste releaseopmerkingen kunnen oudere instellingen ontbreken die je omgeving nog nodig heeft, zoals registerinstellingen voor specifieke maatregelen tegen Spectre en Meltdown. Raadpleeg de oorspronkelijke instructies voor de functies die je gebruikt.
 
 Cumulatieve patches bevatten doorgaans alle eerdere beveiligingsupdates en patches. Controleer toch de releaseopmerkingen om zeker te weten dat je systeem goed is beschermd.
 
 ### Aanvullende vereisten
 
-Controleer naast de releaseopmerkingen van een **cumulatieve beveiligingsupdate** ook of de patch aanvullende vereisten heeft. Voor de Spectre/Meltdown-patch moeten bijvoorbeeld extra registers worden ingesteld. Een onjuiste configuratie kan de systeemprestaties beïnvloeden.
+Controleer **aanvullende vereisten** vóór de uitrol. De instellingen tegen Spectre en Meltdown hangen af van de kwetsbaarheid en systeemconfiguratie. Test de gevolgen voor de prestaties op een representatief apparaat.
 
 **Lees de releaseopmerkingen en volg eventuele aanvullende vereisten om problemen te voorkomen.** Het kan nodig zijn nieuwe instellingen toe te passen of bestaande configuratie te wijzigen. Zorg dat je begrijpt hoe je systeem werkt voordat je dit doet.
 

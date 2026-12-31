@@ -1,7 +1,7 @@
 ---
 title: "Instalar atualizações cumulativas de segurança no Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Aprenda a instalar atualizações cumulativas de segurança no Windows e siga boas práticas para proteger o sistema contra ciberataques."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Instalar atualizações cumulativas de segurança no Windows**
 
-Atualmente, os **ciberataques** representam uma ameaça significativa à segurança dos sistemas de computador. Uma forma de reduzir esse risco é instalar **patches de segurança**. A Microsoft lança regularmente **atualizações cumulativas de segurança** para o Windows. Elas incluem todos os patches de segurança anteriores e as novas atualizações.
+A Microsoft publica **atualizações cumulativas de segurança** para corrigir vulnerabilidades do Windows. Escolha o pacote adequado à sua versão do Windows e à arquitetura do processador. Ele inclui as correções anteriores da base de manutenção e as novas.
 
 ## Por que instalar atualizações cumulativas de segurança
 
@@ -21,7 +21,7 @@ As **atualizações cumulativas de segurança** são essenciais para manter o Wi
 
 ## Entenda as atualizações cumulativas de segurança
 
-Como já foi mencionado, a Microsoft lança regularmente **atualizações cumulativas de segurança**. Elas incluem todas as atualizações e correções de segurança anteriores, além das novas. A vantagem de uma **atualização cumulativa de segurança** é economizar tempo e esforço, pois não é necessário instalar cada atualização separadamente.
+Uma **atualização cumulativa** evita instalar separadamente cada correção mensal anterior. A partir do Windows 11 24H2, a instalação pelo Microsoft Update Catalog ainda exige os pontos de verificação anteriores listados para a atualização de destino. Consulte o [guia da Microsoft sobre atualizações de ponto de verificação](https://learn.microsoft.com/en-us/windows/deployment/update/catalog-checkpoint-cumulative-updates).
 
 ______
 
@@ -29,13 +29,13 @@ ______
 
 A instalação de uma **atualização cumulativa de segurança** no Windows exige algumas etapas simples:
 
-1. **Verifique se há atualizações:** Primeiro, confira se existe uma atualização cumulativa de segurança disponível. Abra a seção **Windows Update** no **Painel de Controle** ou pesquise por **Windows Update** na barra de pesquisa do Windows. Em seguida, clique em **Verificar se há atualizações**.
+1. **Procure atualizações:** abra **Configurações > Windows Update** no Windows 11 ou pesquise Windows Update no menu Iniciar. Selecione **Verificar se há atualizações**. Em um computador gerenciado, siga o cronograma da organização.
 
-2. **Baixe e instale:** Se houver atualizações disponíveis, baixe-as e instale-as. As atualizações cumulativas de segurança geralmente incluem todas as anteriores, então você não precisa instalá-las separadamente. Baixe e instale o patch mais recente, que também inclui os anteriores.
+2. **Baixe e instale:** use o Windows Update se disponível. Ele resolve automaticamente os pré-requisitos dos pontos de verificação. Na instalação manual pelo catálogo, escolha a arquitetura correta e aplique, em ordem, os pontos necessários antes da atualização de destino.
 
 3. **Reinicie:** Quando a instalação terminar, reinicie o computador para aplicar as atualizações. Faça isso mesmo que o Windows não solicite uma reinicialização, pois algumas atualizações só entram em vigor depois dela.
 
-Algumas atualizações exigem configurações adicionais ou alterações depois da instalação. **Leia as informações do patch** para confirmar se ele foi instalado e configurado corretamente. Algumas atualizações também têm requisitos adicionais. Por exemplo, o patch Spectre/Meltdown exige a configuração de registros adicionais.
+**Leia as notas da versão** para identificar recursos ou configurações com etapas adicionais. Para mitigar Spectre e Meltdown, consulte o [guia da Microsoft para clientes Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) sobre as configurações de registro aplicáveis e o impacto no desempenho.
 
 Essas etapas ajudam a manter o Windows atualizado com os patches de segurança mais recentes e a proteger o sistema contra ameaças cibernéticas.
 
@@ -49,7 +49,7 @@ Siga estas boas práticas para instalar corretamente as **atualizações cumulat
 
 Antes de instalar uma **atualização cumulativa de segurança**, leia com atenção as **notas de versão**. Elas trazem informações importantes sobre o patch, como problemas conhecidos, requisitos do sistema e pré-requisitos. Assim, você pode confirmar a compatibilidade do patch e evitar problemas durante a instalação.
 
-Por exemplo, a **atualização cumulativa de maio de 2021** para **Windows 10 versões 2004 e 20H2 tinha um problema conhecido** que causava falhas do sistema com alguns drivers de impressora. **O problema foi mencionado nas notas de versão**, que recomendavam aos usuários desinstalar o patch caso o encontrassem.
+Por exemplo, a **atualização de março de 2021 do Windows 10** [KB5000802](https://support.microsoft.com/help/5000802) causava falhas ao imprimir em determinadas impressoras de alguns aplicativos nas versões 2004 e 20H2. O registro de problemas conhecidos descreve a falha e a atualização corretiva da Microsoft.
 
 **Alguns patches exigem configurações adicionais ou alterações depois da instalação.** As notas de versão de cada atualização incluem essas informações. Siga as instruções com atenção para instalar e configurar o patch corretamente.
 
@@ -57,17 +57,17 @@ Em resumo, ler as notas de versão antes de instalar uma atualização cumulativ
 
 ### Patches cumulativos
 
-Ao instalar **patches cumulativos** no Windows, é importante entender como eles funcionam. Como o nome indica, eles incluem todos os patches e atualizações de segurança anteriores. Assim, você pode instalar o patch mais recente sem instalar cada um dos anteriores primeiro.
+Confira o **canal de atualização** antes de planejar uma instalação manual. O Windows Update ou o WSUS resolve os pontos de verificação. No Microsoft Update Catalog, abra a janela de download da atualização de destino e identifique os pontos anteriores antes de montar o pacote offline.
 
 **Mesmo assim, confira as notas de versão de cada patch para confirmar que todos os patches anteriores estão incluídos.** Geralmente estão, mas pode haver exceções. Um patch lançado depois da última atualização cumulativa talvez não esteja incluído na mais recente e precise ser instalado separadamente.
 
-**As notas do patch de segurança mais recente podem não informar as configurações adicionais exigidas por patches anteriores.** **Por exemplo, o patch Spectre/Meltdown exige a configuração de registros adicionais.** Para proteger o sistema por completo, **revise as notas de todos os patches** e aplique as configurações adicionais necessárias.
+**Confira separadamente as alterações de configuração.** As notas mais recentes podem omitir configurações antigas ainda necessárias, como as de registro para algumas mitigações de Spectre e Meltdown. Consulte as orientações originais dos recursos usados.
 
 Os patches cumulativos costumam incluir todas as atualizações de segurança e patches anteriores. Mesmo assim, confira as notas de versão para confirmar que seu sistema está protegido.
 
 ### Requisitos adicionais
 
-Além de ler as notas de versão de uma **atualização cumulativa de segurança**, verifique se o patch tem requisitos adicionais. Por exemplo, o patch Spectre/Meltdown exige a configuração de registros adicionais. Uma configuração incorreta pode afetar o desempenho do sistema.
+Confira os **requisitos adicionais** antes da implantação. As configurações aplicáveis a Spectre e Meltdown dependem da vulnerabilidade e da configuração do sistema. Teste o efeito no desempenho em um dispositivo representativo.
 
 **Para evitar problemas, confira as notas de versão e cumpra os requisitos adicionais.** Eles podem envolver novas configurações ou alterações nas existentes. Entenda como seu sistema funciona antes de modificá-lo.
 
