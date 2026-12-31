@@ -29,7 +29,7 @@ El **modelo OSI (Interconexión de Sistemas Abiertos)** es un marco conceptual q
 
 3. **Capa 3 - Red**: La capa de red facilita el encaminamiento de paquetes de datos desde el origen hasta el destino a través de múltiples nodos de red. Se ocupa de los problemas relacionados con la **congestión de la red**, el **enrutamiento de paquetes** y el **direccionamiento IP**.
 
-4. **Capa 4 - Transporte**: La capa de transporte garantiza la **entrega de datos de extremo a extremo** y establece una comunicación fiable entre el origen y el destino. Gestiona la **segmentación de datos**, el **control de flujo** y la **recuperación de errores**.
+4. **Capa 4 - Transporte**: Los protocolos de transporte llevan datos entre los extremos de una aplicación. TCP ofrece entrega fiable y ordenada mediante confirmaciones y retransmisiones. UDP envía datagramas sin garantía de entrega. Elige el comportamiento de transporte según las necesidades de tu aplicación. Consulta [especificación de UDP](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
 5. **Capa 5 - Sesión**: La capa de sesión establece, mantiene y finaliza las sesiones de comunicación entre aplicaciones. Gestiona el **control de diálogo** y la **sincronización** entre dispositivos.
 
@@ -51,11 +51,11 @@ En el contexto del modelo OSI, los siguientes elementos contribuyen a la encapsu
 
 - **Cabeceras del Protocolo de Control de Transmisión (TCP)/Protocolo de Datagramas de Usuario (UDP)**: Ambas cabeceras incluyen números de puerto y un campo de suma de comprobación. TCP incluye un número de secuencia. UDP incluye un campo de longitud.
 
-- Indicadores TCP**: Las banderas TCP indican funciones de control y opciones específicas durante una sesión TCP. Incluyen indicadores para establecer conexiones, confirmar datos, finalizar conexiones, etc.
+- **Indicadores TCP**: Las banderas TCP indican funciones de control y opciones específicas durante una sesión TCP. Incluyen indicadores para establecer conexiones, confirmar datos, finalizar conexiones, etc.
 
-- Carga útil**: La carga útil son los datos reales que se transmiten, como una página web, un mensaje de correo electrónico o un archivo multimedia.
+- **Carga útil**: La carga útil son los datos reales que se transmiten, como una página web, un mensaje de correo electrónico o un archivo multimedia.
 
-- Unidad Máxima de Transmisión (MTU)**: La MTU representa el tamaño máximo de un paquete de datos que puede transmitirse a través de una red sin fragmentación.
+- **Unidad Máxima de Transmisión (MTU)**: La MTU representa el tamaño máximo de un paquete de datos que puede transmitirse a través de una red sin fragmentación.
 
 ## Explorar las topologías de red y sus características
 
@@ -208,6 +208,6 @@ PC-A solicita una página a SRV1 por R1. El cableado forma una **estrella** alre
 **Distingue dos observaciones (1.1).** Un conmutador registra ocho errores FCS nuevos en recepción. Estos errores indican fallos en la comprobación de integridad. Compara los contadores de ambos extremos e inspecciona el enlace antes de atribuir el fallo a una causa. La cabecera UDP del ejemplo contiene puertos, longitud y suma de comprobación. Es normal que carezca de campo de secuencia. Antes de concluir que los mensajes llegaron desordenados, consulta los metadatos de secuencia de la aplicación, si existen.
 
 Referencias:
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Referencia del modelo OSI de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Cómo funciona Internet, Universidad de Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -29,13 +29,13 @@ Modelul **OSI (Open Systems Interconnection)** este un cadru conceptual care def
 
 3. **Nivelul 3 - Rețea**: Stratul rețea facilitează rutarea pachetelor de date de la sursă la destinație prin mai multe noduri de rețea. Acesta abordează probleme legate de **congestia rețelei**, **rutarea pachetelor** și **adresarea IP**.
 
-4. **Cercul 4 - Transport**: Stratul de transport asigură **livrarea datelor de la un capăt la altul** și stabilește o comunicare fiabilă între sursă și destinație. Acesta gestionează **segmentarea datelor**, **controlul fluxului** și **recuperarea erorilor**.
+4. **Nivelul 4 - Transport**: Protocoalele de transport transferă date între punctele terminale ale aplicațiilor. TCP asigură livrarea fiabilă și în ordine prin confirmări de primire și retransmisii. UDP trimite datagrame fără garanția livrării. Alege comportamentul de transport potrivit aplicației. Vezi [specificația UDP](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
-5. **Cercul 5 - Sesiune**: Stratul de sesiune stabilește, menține și termină sesiunile de comunicare între aplicații. Acesta gestionează **controlul dialogului** și **sincronizarea** între dispozitive.
+5. **Nivelul 5 - Sesiune**: Stratul de sesiune stabilește, menține și termină sesiunile de comunicare între aplicații. Acesta gestionează **controlul dialogului** și **sincronizarea** între dispozitive.
 
-6. **Cercul 6 - Prezentare**: Stratul de prezentare se concentrează pe **sintaxa** și **semantica** informațiilor schimbate între aplicații. Acesta se ocupă de **criptarea** datelor**, **comprimarea** și **formatul** pentru o interpretare corectă.
+6. **Nivelul 6 - Prezentare**: Stratul de prezentare se concentrează pe **sintaxa** și **semantica** informațiilor schimbate între aplicații. Acesta se ocupă de **criptarea datelor**, **comprimarea** și **formatul** pentru o interpretare corectă.
 
-7. **Cercul 7 - Aplicație**: Stratul de aplicații reprezintă aplicațiile și serviciile de rețea reale utilizate de utilizatorii finali. Acesta furnizează servicii precum **curierul electronic**, **transferul de fișiere**, **navigarea pe internet** și **accesul la distanță**.
+7. **Nivelul 7 - Aplicație**: Stratul de aplicații reprezintă aplicațiile și serviciile de rețea reale utilizate de utilizatorii finali. Acesta furnizează servicii precum **curierul electronic**, **transferul de fișiere**, **navigarea pe internet** și **accesul la distanță**.
 
 ### Încapsularea și decapsularea datelor în cadrul contextului modelului OSI
 
@@ -208,6 +208,6 @@ PC-A solicită o pagină de la SRV1 prin R1. Cablarea formează o **stea** în j
 **Deosebește două observații (1.1).** Un comutator raportează opt erori FCS noi la recepție. Aceste erori indică verificări de integritate eșuate. Compară contoarele de la ambele capete și inspectează legătura înainte de a stabili cauza. Antetul UDP din exemplu conține porturile, lungimea și suma de control. Absența unui câmp pentru numărul de secvență este normală. Înainte de a concluziona că mesajele au sosit în altă ordine, verifică metadatele aplicației privind ordinea mesajelor, dacă există.
 
 Referințe:
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Modelul OSI prezentat de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Cum funcționează internetul, Universitatea Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

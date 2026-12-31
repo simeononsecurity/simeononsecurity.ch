@@ -27,13 +27,13 @@ Il **modello OSI (Open Systems Interconnection)** è un quadro concettuale che d
 
 2. **Livello 2 - Collegamento dati**: Il livello di collegamento dati trasporta le trame tra interfacce di rete collegate direttamente. I ricevitori Ethernet usano la sequenza di controllo della trama per rilevare alterazioni e scartano le trame che non superano la verifica.
 
-3. **Livello 3 - Rete**: Il livello di rete facilita l'instradamento dei pacchetti di dati dalla sorgente alla destinazione attraverso più nodi di rete. Si occupa di problemi legati alla **congestione della rete**, all'instradamento dei pacchetti** e all'**indirizzamento IP**.
+3. **Livello 3 - Rete**: Il livello di rete facilita l'instradamento dei pacchetti di dati dalla sorgente alla destinazione attraverso più nodi di rete. Si occupa di problemi legati alla **congestione della rete**, all'**instradamento dei pacchetti** e all'**indirizzamento IP**.
 
-4. **Livello 4 - Trasporto**: Il livello di trasporto assicura la **consegna dei dati da un capo all'altro** e stabilisce una comunicazione affidabile tra la sorgente e la destinazione. Gestisce la **segmentazione dei dati**, il **controllo del flusso** e il **recupero degli errori**.
+4. **Livello 4 - Trasporto**: I protocolli di trasporto trasferiscono dati tra gli endpoint delle applicazioni. TCP offre una consegna affidabile e ordinata grazie alle conferme di ricezione e alle ritrasmissioni. UDP invia datagrammi senza garanzia di consegna. Scegli il comportamento di trasporto richiesto dall’applicazione. Vedi [specifica UDP](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
-5. 5. **Livello 5 - Sessione**: Il livello di sessione imposta, mantiene e termina le sessioni di comunicazione tra le applicazioni. Gestisce il **controllo del dialogo** e la **sincronizzazione** tra i dispositivi.
+5. **Livello 5 - Sessione**: Il livello di sessione imposta, mantiene e termina le sessioni di comunicazione tra le applicazioni. Gestisce il **controllo del dialogo** e la **sincronizzazione** tra i dispositivi.
 
-6. 6. **Livello 6 - Presentazione**: Il livello di presentazione si concentra sulla **tassi** e sulla **semantica** delle informazioni scambiate tra le applicazioni. Gestisce la **crittografia** dei dati, la **compressione** e la **formattazione** per una corretta interpretazione.
+6. **Livello 6 - Presentazione**: Il livello di presentazione si concentra sulla **sintassi** e sulla **semantica** delle informazioni scambiate tra le applicazioni. Gestisce la **crittografia** dei dati, la **compressione** e la **formattazione** per una corretta interpretazione.
 
 7. **Livello 7 - Applicazione**: Il livello applicativo rappresenta le applicazioni e i servizi di rete utilizzati dagli utenti finali. Fornisce servizi quali **email**, **trasferimento di file**, **navigazione web** e **accesso remoto**.
 
@@ -208,6 +208,6 @@ PC-A richiede una pagina a SRV1 tramite R1. Il cablaggio forma una **stella** in
 **Distingui due osservazioni (1.1).** Uno switch segnala otto nuovi errori FCS in ricezione. Questi errori indicano il mancato superamento dei controlli di integrità. Confronta i contatori alle due estremità e controlla il collegamento prima di stabilire la causa. L’intestazione UDP fornita contiene porte, lunghezza e somma di controllo. L’assenza di un campo di sequenza è normale. Prima di concludere che i messaggi siano arrivati fuori ordine, consulta i metadati di sequenza dell’applicazione, se disponibili.
 
 Riferimenti:
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Riferimento Cisco al modello OSI](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Come funziona Internet, Università di Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

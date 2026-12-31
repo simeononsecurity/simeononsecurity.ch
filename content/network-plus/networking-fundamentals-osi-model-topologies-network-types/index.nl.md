@@ -29,7 +29,7 @@ Het **OSI (Open Systems Interconnection) model** is een conceptueel raamwerk dat
 
 3. **Laag 3 - Netwerk**: De netwerklaag vergemakkelijkt de routering van gegevenspakketten van de bron naar de bestemming over meerdere netwerkknooppunten. Deze laag behandelt problemen met **netwerkcongestie**, **packetrouting** en **IP-adressering**.
 
-4. **Laag 4 - Transport**: De transportlaag zorgt voor **end-to-end gegevenslevering** en voor betrouwbare communicatie tussen bron en bestemming. Ze beheert **datasegmentatie**, **stroomregeling** en **foutherstel**.
+4. **Laag 4 - Transport**: Transportprotocollen vervoeren gegevens tussen eindpunten van toepassingen. TCP levert betrouwbaar en in de juiste volgorde met ontvangstbevestigingen en hertransmissies. UDP verzendt datagrammen zonder aflevergarantie. Kies het transportgedrag dat je toepassing nodig heeft. Zie [de UDP-specificatie](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
 5. **Laag 5 - Sessie**: De sessielaag zet communicatiesessies tussen applicaties op, onderhoudt ze en beëindigt ze. Het beheert **dialoogcontrole** en **synchronisatie** tussen apparaten.
 
@@ -51,11 +51,11 @@ Binnen de context van het OSI-model dragen de volgende elementen bij aan het ink
 
 - **TCP (Transmission Control Protocol)/User Datagram Protocol (UDP) Headers**: Beide koppen bevatten poortnummers en een veld voor de controlesom. TCP bevat een volgnummer. UDP bevat een lengteveld.
 
-- TCP-vlaggen**: TCP-flags geven specifieke controlefuncties en opties aan tijdens een TCP-sessie. Ze bevatten vlaggen voor het tot stand brengen van verbindingen, het bevestigen van gegevens, het beëindigen van verbindingen en meer.
+- **TCP-vlaggen**: TCP-flags geven specifieke controlefuncties en opties aan tijdens een TCP-sessie. Ze bevatten vlaggen voor het tot stand brengen van verbindingen, het bevestigen van gegevens, het beëindigen van verbindingen en meer.
 
 - **Payload**: De payload zijn de gegevens die worden verzonden, zoals een webpagina, e-mailbericht of mediabestand.
 
-- Maximale transmissie-eenheid (MTU)**: MTU staat voor de maximale grootte van een gegevenspakket dat zonder fragmentatie over een netwerk kan worden verzonden.
+- **Maximale transmissie-eenheid (MTU)**: MTU staat voor de maximale grootte van een gegevenspakket dat zonder fragmentatie over een netwerk kan worden verzonden.
 
 ## Netwerk topologieën en hun kenmerken onderzoeken
 
@@ -208,6 +208,6 @@ PC-A vraagt via R1 een pagina op van SRV1. De bekabeling vormt een **ster** rond
 **Houd twee waarnemingen uit elkaar (1.1).** Een switch meldt acht nieuwe FCS-fouten bij ontvangst. Deze fouten wijzen op mislukte integriteitscontroles. Vergelijk de tellers aan beide uiteinden en inspecteer de verbinding voordat je de oorzaak vaststelt. De meegeleverde UDP-kop bevat poortnummers, lengte en controlesom. Het ontbreken van een veld voor het volgnummer is normaal. Controleer eerst of de toepassing metadata over de volgorde bijhoudt en raadpleeg die voordat je concludeert dat berichten in de verkeerde volgorde aankwamen.
 
 Referenties:
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Cisco-overzicht van het OSI-model](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Hoe internet werkt, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

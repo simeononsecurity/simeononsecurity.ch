@@ -29,7 +29,7 @@ Model **OSI (Open Systems Interconnection)** to ramy koncepcyjne, które definiu
 
 3. **Warstwa 3 - Sieć**: Warstwa sieci ułatwia trasowanie pakietów danych od źródła do miejsca docelowego przez wiele węzłów sieci. Zajmuje się kwestiami związanymi z **przeciążeniem sieci**, **routingiem pakietów** i **adresowaniem IP**.
 
-4. **Warstwa 4 - Transport**: Warstwa transportowa zapewnia **dostarczanie danych od końca do końca** i ustanawia niezawodną komunikację między źródłem a miejscem docelowym. Zarządza **segmentacją danych**, **kontrolą przepływu** i **odzyskiwaniem błędów**.
+4. **Warstwa 4 - Transport**: Protokoły transportowe przenoszą dane między punktami końcowymi aplikacji. TCP zapewnia niezawodne dostarczanie we właściwej kolejności za pomocą potwierdzeń i retransmisji. UDP wysyła datagramy bez gwarancji dostarczenia. Wybierz sposób transportu odpowiedni do potrzeb aplikacji. Zobacz [specyfikację UDP](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
 5. **Warstwa 5 - Sesja**: Warstwa sesji ustanawia, utrzymuje i kończy sesje komunikacyjne między aplikacjami. Zarządza **kontrolą dialogu** i **synchronizacją** między urządzeniami.
 
@@ -51,7 +51,7 @@ W kontekście modelu OSI następujące elementy przyczyniają się do enkapsulac
 
 - Nagłówki **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP)**: Oba nagłówki zawierają numery portów i pole sumy kontrolnej. TCP zawiera numer sekwencyjny. UDP zawiera pole długości.
 
-- Flagi TCP**: Flagi TCP wskazują konkretne funkcje kontrolne i opcje podczas sesji TCP. Obejmują one flagi do nawiązywania połączeń, potwierdzania danych, kończenia połączeń i inne.
+- **Flagi TCP**: Flagi TCP wskazują konkretne funkcje kontrolne i opcje podczas sesji TCP. Obejmują one flagi do nawiązywania połączeń, potwierdzania danych, kończenia połączeń i inne.
 
 - **Ładunek**: Ładunek to rzeczywiste dane, które są przesyłane, takie jak strona internetowa, wiadomość e-mail lub plik multimedialny.
 
@@ -81,7 +81,7 @@ W ** topologii pierścienia**, urządzenia są połączone w okrągły łańcuch
 
 ### Topologia hybrydowa
 
-Topologia hybrydowa** łączy w sobie wiele topologii, tworząc bardziej elastyczną i skalowalną sieć. Na przykład, połączenie topologii gwiazdy i pierścienia może zapewnić redundancję i odporność na błędy przy jednoczesnym zachowaniu skalowalności.
+**Topologia hybrydowa** łączy w sobie wiele topologii, tworząc bardziej elastyczną i skalowalną sieć. Na przykład, połączenie topologii gwiazdy i pierścienia może zapewnić redundancję i odporność na błędy przy jednoczesnym zachowaniu skalowalności.
 
 ## Typy i charakterystyka sieci
 
@@ -119,7 +119,7 @@ Sieć **klient-serwer** obejmuje klientów, którzy żądają usług lub zasobó
 
 ### Sieć kampusowa (CAN)
 
-Sieć kampusowa (CAN)** to sieć obejmująca kampus uniwersytecki lub duży kampus korporacyjny. Zapewnia ona łączność z różnymi budynkami i obiektami na terenie kampusu, ułatwiając komunikację i współdzielenie zasobów.
+**Sieć kampusowa (CAN)** to sieć obejmująca kampus uniwersytecki lub duży kampus korporacyjny. Zapewnia ona łączność z różnymi budynkami i obiektami na terenie kampusu, ułatwiając komunikację i współdzielenie zasobów.
 
 ### Sieć pamięci masowej (SAN)
 
@@ -127,7 +127,7 @@ Sieć SAN (Storage Area Network) jest wyspecjalizowaną siecią przeznaczoną do
 
 ### Sieć rozległa definiowana programowo (SDWAN)
 
-**SDWAN (Software-Defined Wide Area Network) to technologia, która upraszcza zarządzanie i konfigurację sieci WAN poprzez oddzielenie płaszczyzny kontroli sieci od sprzętu bazowego. Zapewnia scentralizowaną kontrolę i umożliwia organizacjom dynamiczne zarządzanie infrastrukturą WAN.
+**SDWAN (Software-Defined Wide Area Network)** to technologia, która upraszcza zarządzanie i konfigurację sieci WAN poprzez oddzielenie płaszczyzny kontroli sieci od sprzętu bazowego. Zapewnia scentralizowaną kontrolę i umożliwia organizacjom dynamiczne zarządzanie infrastrukturą WAN.
 
 ### Wieloprotokołowe przełączanie etykiet (MPLS)
 
@@ -157,7 +157,7 @@ Technologie wirtualizacji zrewolucjonizowały sposób projektowania i zarządzan
 
 ### Hiperwizor
 
-Hiperwizor** to warstwa oprogramowania, która umożliwia tworzenie i zarządzanie maszynami wirtualnymi. Zapewnia abstrakcję sprzętową, umożliwiając uruchamianie wielu maszyn wirtualnych na jednym serwerze fizycznym.
+**Hiperwizor** to warstwa oprogramowania, która umożliwia tworzenie i zarządzanie maszynami wirtualnymi. Zapewnia abstrakcję sprzętową, umożliwiając uruchamianie wielu maszyn wirtualnych na jednym serwerze fizycznym.
 
 ## Linki do dostawców
 
@@ -208,6 +208,6 @@ PC-A żąda strony z SRV1 przez R1. Okablowanie tworzy **gwiazdę** wokół każ
 **Rozróżnij dwie obserwacje (1.1).** Przełącznik zgłasza osiem nowych błędów FCS przy odbiorze. Oznaczają one nieudaną kontrolę integralności. Zanim ustalisz przyczynę, porównaj liczniki na obu końcach łącza i sprawdź stan łącza. Podany nagłówek UDP zawiera numery portów, długość i sumę kontrolną. Brak pola numeru sekwencyjnego jest normalny. Zanim uznasz, że wiadomości dotarły w złej kolejności, sprawdź metadane aplikacji dotyczące kolejności, jeśli są dostępne.
 
 Odniesienia:
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Model OSI według Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Jak działa Internet, Uniwersytet Stanforda](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

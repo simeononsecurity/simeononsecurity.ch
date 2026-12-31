@@ -29,7 +29,7 @@ Le modèle **OSI (Open Systems Interconnection)** est un cadre conceptuel qui d�
 
 3. **Couche 3 - Réseau** : La couche réseau facilite l'acheminement des paquets de données de la source à la destination à travers plusieurs nœuds du réseau. Elle traite les problèmes liés à la **congestion du réseau**, à l'**acheminement des paquets** et à l'**adressage IP**.
 
-4. **Couche 4 - Transport** : La couche transport assure la distribution des données de bout en bout et établit une communication fiable entre la source et la destination. Elle gère la **segmentation des données**, le **contrôle du flux** et la **récupération des erreurs**.
+4. **Couche 4 - Transport** : Les protocoles de transport acheminent les données entre les extrémités d’une application. TCP assure une livraison fiable et ordonnée grâce aux accusés de réception et aux retransmissions. UDP envoie des datagrammes sans garantie de livraison. Choisissez le transport selon les besoins de votre application. Voir [spécification UDP](https://www.rfc-editor.org/rfc/rfc768) (RFC 768).
 
 5. **Couche 5 - Session** : La couche session établit, maintient et termine les sessions de communication entre les applications. Elle gère le **contrôle du dialogue** et la **synchronisation** entre les périphériques.
 
@@ -47,13 +47,13 @@ Dans le contexte du modèle OSI, les éléments suivants contribuent à l'encaps
 
 - **En-tête Ethernet** : L’en-tête Ethernet contient les adresses MAC source et destination et un champ de type ou de longueur. La séquence de contrôle figure en fin de trame.
 
-- En-tête du protocole Internet (IP)** : L'en-tête IP comprend les adresses IP de la source et de la destination, l'identification des paquets, le temps de vie et d'autres paramètres essentiels pour la communication basée sur IP.
+- **En-tête du protocole Internet (IP)** : L'en-tête IP comprend les adresses IP de la source et de la destination, l'identification des paquets, le temps de vie et d'autres paramètres essentiels pour la communication basée sur IP.
 
 - **En-tête du protocole de contrôle de transmission (TCP)/protocole de datagramme de l'utilisateur (UDP)** : Les deux en-têtes contiennent des numéros de port et un champ de somme de contrôle. TCP inclut un numéro de séquence. UDP inclut un champ de longueur.
 
-- Drapeaux TCP** : Les drapeaux TCP indiquent des fonctions de contrôle et des options spécifiques au cours d'une session TCP. Il s'agit notamment de drapeaux permettant d'établir des connexions, d'accuser réception de données, de mettre fin à des connexions, etc.
+- **Drapeaux TCP** : Les drapeaux TCP indiquent des fonctions de contrôle et des options spécifiques au cours d'une session TCP. Il s'agit notamment de drapeaux permettant d'établir des connexions, d'accuser réception de données, de mettre fin à des connexions, etc.
 
-- Charge utile** : Les données utiles sont les données réelles qui sont transmises, telles qu'une page web, un message électronique ou un fichier multimédia.
+- **Charge utile** : Les données utiles sont les données réelles qui sont transmises, telles qu'une page web, un message électronique ou un fichier multimédia.
 
 - **Maximum Transmission Unit (MTU)** : Le MTU représente la taille maximale d'un paquet de données qui peut être transmis sur un réseau sans fragmentation.
 
@@ -208,6 +208,6 @@ PC-A demande une page à SRV1 via R1. Le câblage forme une **étoile** autour d
 **Distinguez deux observations (1.1).** Un commutateur signale huit nouvelles erreurs FCS en réception. Ces erreurs indiquent des échecs du contrôle d’intégrité. Comparez les compteurs aux deux extrémités et inspectez la liaison avant de déterminer la cause. L’en-tête UDP fourni contient les ports, la longueur et une somme de contrôle. L’absence de champ de séquence est normale. Avant de conclure que les messages sont arrivés dans le désordre, consultez les métadonnées de séquence de l’application, si elles existent.
 
 Références :
-- [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Référence Cisco sur le modèle OSI](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Comment fonctionne Internet, Université Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
