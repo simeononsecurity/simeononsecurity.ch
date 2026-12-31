@@ -85,10 +85,14 @@ Het aantal voorbeelden dat u in de prompt opneemt, bepaalt ook het antwoord:
 | Techniek | Gegeven voorbeelden |
 |-----------|----------------|
 | **Zero-shot prompting** | Geen, het model vertrouwt op eerdere training |
-| **One-shot prompting** | Eén voorbeeld om te volgen |
+| **Prompt met één voorbeeld (one-shot)** | Eén voorbeeld om te volgen |
 | **Multi-shot prompting** | Meerdere voorbeelden om het patroon vast te leggen |
 
 Prompttemplates en systeemprompts sturen gedrag. Handhaaf toegangs- en toolmachtigingen buiten het model. Test niet-vertrouwde invoer op het overschrijven van instructies.
+
+### Controleer wat het model uit voorbeelden overneemt (doelstelling 1.1)
+
+Een ticketsamenvatting vereist het veld `owner`. De systeeminstructie vraagt `unknown` als het ticket geen verantwoordelijke noemt. Gebruik voor elke vergelijking hetzelfde model, dezelfde regel en hetzelfde ongeziene ticket. In de aangeleverde resultaten geeft de prompt zonder voorbeelden `unknown` terug. Met één voorbeeld kopieert het model `NetOps` terwijl het ticket geen verantwoordelijke bevat. Met twee voorbeelden, één met en één zonder verantwoordelijke, geeft het `unknown` terug. Keur het eerste en derde resultaat goed. Test beide situaties met nieuwe tickets vóór je het sjabloon gebruikt.
 
 ## Gegevensverwerking voor AI
 

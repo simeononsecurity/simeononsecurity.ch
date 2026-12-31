@@ -90,6 +90,10 @@ The number of examples you include in the prompt also shapes the answer:
 
 Prompt templates and system prompts guide behavior. Enforce access and tool permissions outside the model. Test untrusted inputs for instruction override.
 
+### Check what the model copies from examples (objective 1.1)
+
+A ticket summary requires an `owner` field. The system prompt says to return `unknown` if the ticket names no owner. Use the same model, rule, and unseen ticket for each comparison. In the supplied outputs, the prompt with no examples returns `unknown`. With one example, the answer copies `NetOps` from the demonstration even though the ticket has no owner. Two examples, one with an owner and one without, yield `unknown` for this record. Score the first and third outputs as correct and the second as incorrect. Test both a named and an unnamed owner on new tickets before adopting the template.
+
 ## Data Processing for AI
 
 Models are only as good as their data, so you manage and verify it at every step.

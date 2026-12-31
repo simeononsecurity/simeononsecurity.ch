@@ -90,6 +90,10 @@ O número de exemplos incluído no prompt também molda a resposta:
 
 Templates de prompt e prompts de sistema orientam o comportamento. Aplique permissões de acesso e de ferramentas fora do modelo. Teste entradas não confiáveis em busca de substituição de instruções.
 
+### Verifique o que o modelo copia dos exemplos (objetivo 1.1)
+
+O resumo do chamado exige o campo `owner`. A instrução do sistema pede `unknown` quando o chamado não informa responsável. Em cada comparação use o mesmo modelo, a mesma regra e o mesmo chamado inédito. Nos resultados fornecidos, o prompt sem exemplos retorna `unknown`. Com um exemplo, o modelo copia `NetOps` embora o chamado não indique responsável. Com dois exemplos, um com responsável e outro sem, retorna `unknown` para esse registro. Considere corretos o primeiro e o terceiro resultados. Teste novos chamados com e sem responsável antes de adotar o modelo de prompt.
+
 ## Processamento de dados para IA
 
 Modelos são tão bons quanto seus dados, então você os gerencia e verifica em cada etapa.

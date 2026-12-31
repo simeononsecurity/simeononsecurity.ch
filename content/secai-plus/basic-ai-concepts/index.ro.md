@@ -90,6 +90,10 @@ Numărul de exemple incluse în prompt modelează și el răspunsul:
 
 Șabloanele de prompt și prompturile de sistem ghidează comportamentul. Impuneți permisiunile de acces și de utilizare a instrumentelor în afara modelului. Testați intrările nesigure pentru suprascrierea instrucțiunilor.
 
+### Verifică ce copiază modelul din exemple (obiectivul 1.1)
+
+Rezumatul unui tichet cere câmpul `owner`. Instrucțiunea de sistem cere `unknown` dacă tichetul nu numește un responsabil. Folosește același model, aceeași regulă și același tichet nou pentru fiecare comparație. În rezultatele oferite, cererea fără exemple întoarce `unknown`. Cu un exemplu, modelul copiază `NetOps` deși tichetul nu numește un responsabil. Cu două exemple, unul cu responsabil și unul fără, întoarce `unknown`. Notează ca rezultate corecte primul și al treilea. Testează ambele situații pe tichete noi înainte să adopți șablonul.
+
 ## Procesarea datelor pentru IA
 
 Modelele sunt la fel de bune ca datele lor, așa că gestionați și verificați datele la fiecare pas.

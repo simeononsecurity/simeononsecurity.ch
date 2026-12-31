@@ -85,10 +85,14 @@ Auch die Anzahl der Beispiele im Prompt prägt die Antwort:
 | Technik | Anzahl der Beispiele |
 |-----------|----------------|
 | **Zero-Shot-Prompting** | Keine, das Modell stützt sich auf vorheriges Training |
-| **One-Shot-Prompting** | Ein einzelnes Beispiel zum Nachahmen |
+| **Prompt mit einem Beispiel (One-Shot)** | Ein einzelnes Beispiel zum Nachahmen |
 | **Multi-Shot-Prompting** | Mehrere Beispiele, um das Muster zu zeigen |
 
 Prompt-Vorlagen und System-Prompts lenken das Verhalten. Erzwinge Zugriffs- und Werkzeugberechtigungen außerhalb des Modells. Prüfe nicht vertrauenswürdige Eingaben auf Anweisungsüberschreibung.
+
+### Prüfen, was das Modell aus Beispielen übernimmt (Ziel 1.1)
+
+Eine Ticketzusammenfassung verlangt das Feld `owner`. Der Systemprompt fordert `unknown`, wenn das Ticket niemanden als zuständig nennt. Verwenden Sie für jeden Vergleich dasselbe Modell, dieselbe Regel und dasselbe unbekannte Ticket. In den vorgegebenen Ausgaben liefert der Prompt ohne Beispiel `unknown`. Mit einem Beispiel kopiert das Modell `NetOps`, obwohl im Ticket keine Zuständigkeit steht. Mit je einem Beispiel mit und ohne Zuständigkeit liefert es für dieses Ticket `unknown`. Werten Sie die erste und dritte Ausgabe als korrekt. Testen Sie vor der Übernahme der Vorlage neue Tickets mit und ohne Zuständigkeit.
 
 ## Datenverarbeitung für KI
 

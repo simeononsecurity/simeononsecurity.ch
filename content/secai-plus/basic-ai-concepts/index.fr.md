@@ -90,6 +90,10 @@ Le nombre d'exemples que vous incluez dans l'invite façonne aussi la réponse :
 
 Les modèles d'invite et les invites système orientent le comportement. Appliquez les autorisations d'accès et d'outils en dehors du modèle. Testez les entrées non fiables pour détecter une tentative de contournement des instructions.
 
+### Vérifier ce que le modèle copie des exemples (objectif 1.1)
+
+Le résumé d’un ticket exige le champ `owner`. L’instruction système demande `unknown` si le ticket ne nomme aucun responsable. Gardez le même modèle, la même règle et le même ticket inédit pour chaque comparaison. Dans les réponses fournies, l’invite sans exemple retourne `unknown`. Avec un exemple, le modèle copie `NetOps` malgré l’absence de responsable. Deux exemples, avec et sans responsable, donnent `unknown` pour cet enregistrement. Validez la première et la troisième réponse. Testez les deux situations sur de nouveaux tickets avant de retenir le modèle d’invite.
+
 ## Traitement des données pour l'IA
 
 Les modèles valent ce que valent leurs données, alors vous les gérez et les vérifiez à chaque étape.

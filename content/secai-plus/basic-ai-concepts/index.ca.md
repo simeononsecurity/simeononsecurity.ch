@@ -90,6 +90,10 @@ El nombre d'exemples que incloeu al prompt també modela la resposta:
 
 Les plantilles de prompt i els prompts de sistema guien el comportament. Apliqueu els permisos d'accés i d'eines fora del model. Proveu les entrades no fiables per detectar la substitució d'instruccions.
 
+### Comprova què copia el model dels exemples (objectiu 1.1)
+
+El resum d’una incidència exigeix el camp `owner`. La instrucció de sistema demana `unknown` quan la incidència no identifica la persona responsable. Mantén el mateix model, la mateixa regla i la mateixa incidència nova en cada comparació. En les respostes donades, el prompt sense exemples retorna `unknown`. Amb un sol exemple, la resposta copia `NetOps` tot i que la incidència no indica cap responsable. Amb dos exemples, un amb responsable i un sense, retorna `unknown`. Dona per correctes el primer i el tercer resultats. Prova incidències noves de tots dos tipus abans d’adoptar la plantilla.
+
 ## Processament de dades per a la IA
 
 Els models només són tan bons com les seves dades, així que gestioneu-les i verifiqueu-les a cada pas.

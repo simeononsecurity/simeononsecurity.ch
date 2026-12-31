@@ -85,10 +85,14 @@ Il numero di esempi che includi nel prompt influenza anche la risposta:
 | Tecnica | Esempi forniti |
 |-----------|----------------|
 | **Zero-shot prompting** | Nessuno, il modello si basa sull'addestramento precedente |
-| **One-shot prompting** | Un solo esempio da seguire |
+| **Prompt con un esempio (one-shot)** | Un solo esempio da seguire |
 | **Multi-shot prompting** | Diversi esempi per stabilire lo schema |
 
 I template di prompt e i prompt di sistema guidano il comportamento. Applica i permessi di accesso e degli strumenti fuori dal modello. Verifica gli input non attendibili per il tentativo di sovrascrivere le istruzioni.
+
+### Verifica cosa copia il modello dagli esempi (obiettivo 1.1)
+
+Il riepilogo di un ticket richiede il campo `owner`. L’istruzione di sistema chiede `unknown` se il ticket non indica il responsabile. Usa lo stesso modello, la stessa regola e lo stesso ticket inedito in ogni confronto. Nei risultati forniti, il prompt senza esempi restituisce `unknown`. Con un solo esempio, il modello copia `NetOps` benché il ticket non indichi alcun responsabile. Con due esempi, uno con responsabile e uno senza, restituisce `unknown`. Considera corrette la prima e la terza risposta. Prova entrambi i casi su nuovi ticket prima di adottare il modello di prompt.
 
 ## Elaborazione dei dati per l'IA
 

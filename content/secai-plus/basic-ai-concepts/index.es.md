@@ -90,6 +90,10 @@ El número de ejemplos que incluyes en el prompt también moldea la respuesta:
 
 Las plantillas de prompt y los prompts de sistema guían el comportamiento. Aplica los permisos de acceso y de herramientas fuera del modelo. Prueba las entradas no confiables en busca de anulación de instrucciones.
 
+### Comprueba qué copia el modelo de los ejemplos (objetivo 1.1)
+
+El resumen de un ticket requiere el campo `owner`. La instrucción del sistema pide `unknown` si el ticket no indica un responsable. Usa el mismo modelo, la misma regla y el mismo ticket inédito en cada comparación. Entre las respuestas dadas, el prompt sin ejemplos devuelve `unknown`. Con un ejemplo el modelo copia `NetOps` aunque el ticket carece de responsable. Con dos ejemplos, uno con responsable y otro sin él, devuelve `unknown` para este registro. Da por correctas la primera y la tercera respuesta. Prueba tickets nuevos de ambos tipos antes de adoptar la plantilla.
+
 ## Procesamiento de datos para IA
 
 Los modelos son tan buenos como sus datos, así que los gestionas y verificas en cada paso.

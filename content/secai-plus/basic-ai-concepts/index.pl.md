@@ -90,6 +90,10 @@ Liczba przykładów dołączonych do promptu również kształtuje odpowiedź:
 
 Szablony promptów i prompty systemowe kierują zachowaniem. Egzekwuj uprawnienia dostępu i narzędzi poza modelem. Testuj niezaufane dane wejściowe pod kątem nadpisania instrukcji.
 
+### Sprawdź, co model kopiuje z przykładów (cel 1.1)
+
+Podsumowanie zgłoszenia musi zawierać pole `owner`. Instrukcja systemowa wymaga `unknown`, gdy zgłoszenie nie wskazuje osoby odpowiedzialnej. W każdym porównaniu użyj tego samego modelu, reguły i wcześniej niewidzianego zgłoszenia. W dostarczonych wynikach polecenie bez przykładów zwraca `unknown`. Z jednym przykładem model kopiuje `NetOps` mimo braku osoby odpowiedzialnej. Z dwoma przykładami, jednym z osobą i jednym bez, zwraca `unknown`. Uznaj pierwszy i trzeci wynik za poprawne. Przed przyjęciem szablonu sprawdź oba przypadki w nowych zgłoszeniach.
+
 ## Przetwarzanie danych dla AI
 
 Modele są tak dobre, jak ich dane, więc zarządzaj nimi i weryfikuj je na każdym etapie.
