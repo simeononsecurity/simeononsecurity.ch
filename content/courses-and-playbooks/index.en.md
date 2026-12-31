@@ -72,7 +72,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### ISC2 Courses
 
-- #### [ISC2 CISSP Course and Cases: April 2024 and April 2027](/cissp-start/) {#cissp-course}
+- #### [ISC2 CISSP Course and Continuity Exercise: 2024 and 2027](/cissp-start/) {#cissp-course}
 
 ---
 

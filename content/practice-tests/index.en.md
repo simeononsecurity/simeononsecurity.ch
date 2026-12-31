@@ -62,6 +62,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 |----------------------------------------------|------------------------|
 | [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) | One scenario for each of the 62 numbered objectives in the April 2024 outline. |
 | [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/) | One scenario for each of the 62 numbered objectives in the outline effective April 15, 2027. Find access, configuration, and release cases in the [CISSP course](/cissp-start/). |
+| [ISC2 CISSP Grant-Intake Continuity Exercise](/cissp-start/#grant-intake-continuity-exercise) | Verify recovery targets, approval roles, access tests, and business reconciliation using both ISC2 outlines. |
 | [ISC2's CISSP - Practice Test](/cissp-practice-test)           |  Practice test for ISC2's CISSP certification. |
 
 | Other                                        |  Description                      |

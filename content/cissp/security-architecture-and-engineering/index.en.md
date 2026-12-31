@@ -246,6 +246,12 @@ The outline adds **zero-day attacks** and **artificial intelligence threats**. T
 - **Zero-day alert.** A supplier reports attacks involving a previously unknown flaw. Check which installed releases the notice covers. If a fix is pending, assign an owner to review the supplier's temporary safeguards and verify the permanent update when available. [NIST enterprise patch management](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf)
 - **AI threats.** Pause automated decisions when unexpected results affect safety. Compare training changes with the approved dataset history before attributing a cause. Verify a recorded payment request through a known contact before approval. [NIST AI Risk Management Framework](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) and [FTC voice cloning guidance](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
 
+## Check independence in the continuity approval roster (3.1) {#check-independence-in-continuity-roster}
+
+The [grant-intake continuity exercise](/cissp-start/#grant-intake-continuity-exercise) requires two distinct authorized reviewers to approve the same submission revision before issuing a final decision. The roster rotates trained reviewers across shifts. At 09:43 UTC, the approval record lists two role names, both backed by the same individual following a staffing reassignment.
+
+**Decision.** Hold the final decision. The roster supports rotation of duties. The approval record still has only one independent reviewer. Assign a second authorized person and verify that the two identities approved the same submission revision under the current roles. The April 2027 outline explicitly lists both rotation of duties and two-person integrity under objective 3.1.
+
 ## Next Steps
 
 With secure design and cryptography mastered, continue to [Communication and Network Security](/cissp/communication-and-network-security/) to apply these principles to networks, then [Identity and Access Management](/cissp/identity-and-access-management/) to control who reaches your systems. Ground this domain in [Security and Risk Management](/cissp/security-and-risk-management/) and return to the [ISC2 CISSP Course](/cissp-start/). Review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/) before test day.

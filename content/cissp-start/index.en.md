@@ -1,10 +1,10 @@
 ---
-title: "ISC2 CISSP Course and Cases: April 2024 and April 2027"
+title: "ISC2 CISSP Course and Continuity Exercise: 2024 and 2027"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study eight CISSP domains and both exam outlines. Practice security labels, access enforcement, configuration review, and release decisions."
+description: "Study both April CISSP outlines and review a continuity exercise on recovery targets, independent approval, access testing, and reconciliation."
 genre: ["ISC2 CISSP Course", "Cybersecurity Certification", "Security Management", "Security Architecture", "Risk Management", "ISC2 Certification", "Information Security", "Security Operations", "Network Security", "Identity Management"]
 tags: ["ISC2 CISSP", "CISSP", "security and risk management", "asset security", "security architecture", "network security", "identity and access management", "security assessment", "security operations", "software development security", "cryptography", "risk management", "ISC2 certification"]
 course_landing: true
@@ -36,6 +36,8 @@ For an exam through April 14, 2027, use the April 2024 crosswalk and review. For
 The [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) adds one scenario for each of the 62 numbered objectives. The questions use the April 2024 outline and include a defensive incident triage example for objective 3.7.
 
 Use the [information transfer case](/cissp/security-architecture-and-engineering/#check-a-transfer-against-two-labels), [access enforcement case](/cissp/identity-and-access-management/#reconcile-an-access-decision-with-the-result), and [configuration review case](/cissp/security-operations/#reconcile-a-baseline-report) with either outline. The access case identifies where April 2027 adds explicit authorization coverage.
+
+Use the [grant-intake continuity exercise](#grant-intake-continuity-exercise) with either outline. The design review identifies the April 2027 wording for rotation of duties and two-person integrity.
 
 ## Practice Test Scope
 
@@ -221,3 +223,18 @@ Use the numbered objectives above for the lesson sequence. Keep separate records
 For examples that use supplied evidence, record your interpretation and the missing check. For a live control check, use an approved test environment and preserve the observed result.
 
 Use the [patch pilot decision](/cissp/security-operations/#decide-whether-to-expand-a-patch-pilot) and the [application test review](/cissp/software-development-security/#match-application-tests-to-a-release) to compare successful checks with an unmet rollout requirement. Both exercises apply to the April 2024 and April 2027 outlines.
+
+## Grant-intake continuity exercise {#grant-intake-continuity-exercise}
+
+A fictional university loses its online grant-intake service on a submission day. You are reviewing the response for the business owner. Use the four lesson records to write a continuity handoff before comparing your result with the worked decision.
+
+| What the handoff should cover | Lesson |
+|---|---|
+| Approved manual intake and online recovery targets, and safeguards that carry over | [Continuity requirements](/cissp/security-and-risk-management/#define-continuity-requirements-for-intake) |
+| Rotating reviewer assignments, current authority, and two independent identities for approval | [Approval roster evidence](/cissp/security-architecture-and-engineering/#check-independence-in-continuity-roster) |
+| Evidence of a permitted submission and the missing result for a denied lookup | [Access test results](/cissp/security-assessment-and-testing/#separate-recovery-and-access-test-results) |
+| Measured intake and recovery times, one unmatched receipt, and who decides to end manual intake | [Operational reconciliation](/cissp/security-operations/#decide-when-to-stop-manual-intake) |
+
+**Worked handoff.** The approved manual channel met its target at **14 minutes**. The permitted online path met its recovery target at **40 minutes**. Keep the approved manual procedure active. Assign the intake owner the unmatched receipt, have the security test owner obtain the observed denial, and obtain a second authorized reviewer for the pending decision. Ask the business owner for documented closure after those checks pass. The current record leaves the actual return-to-normal time open.
+
+Score your handoff on five items: both timing results, approval independence, the missing access test, the outstanding receipt, and the business owner's acceptance decision. You need all five. Revisit the linked evidence for each missing item before repeating the exercise.

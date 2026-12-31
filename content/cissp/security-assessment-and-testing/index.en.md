@@ -147,6 +147,12 @@ The evidence supports **two confirmed alerts and one unresolved outcome**. Ask t
 
 For the audit, compare the exercise approval, recorded results and exception decision with the written requirement. If the review identifies a supplier issue, follow the **responsible disclosure** process. Send the minimum necessary evidence through the approved private channel, track acknowledgment and agree on a follow-up date. Keep notification deadlines separate from the repair schedule.
 
+## Separate a recovered transaction from an access-control test (6.2 and 6.4) {#separate-recovery-and-access-test-results}
+
+In the [grant-intake continuity exercise](/cissp-start/#grant-intake-continuity-exercise), a reviewer sees a 09:35 UTC sign-in success and a permitted test submission with a stored receipt at 09:40. The test plan also requires a denied lookup by a reviewer from a different department. That row is labeled passed and cites a review of the approved policy. It lists no observed application decision.
+
+**Decision.** Accept the 09:40 record as evidence for the permitted submission path. Mark the cross-department test unverified. A reviewed rule establishes what the service is supposed to enforce. Record the observed authorization decision and verify that the synthetic record stays inaccessible to the other department. Retest the authorized path alongside the denied case and report the two results separately.
+
 ## Next Steps
 
 With testing and reporting mastered, continue to [Security Operations](/cissp/security-operations/) to act on findings day to day, then [Software Development Security](/cissp/software-development-security/) to build testing into the pipeline. Review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/) and return to the [ISC2 CISSP Course](/cissp-start/).

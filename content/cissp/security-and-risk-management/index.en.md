@@ -178,6 +178,12 @@ A supplier plans to move payroll processing abroad. Ask the governance committee
 
 The April 2027 investigation list covers **administrative, criminal, civil and regulatory** matters. Check industry standards separately under compliance requirements (1.4).
 
+## Define what must continue during an outage (1.7) {#define-continuity-requirements-for-intake}
+
+In the [grant-intake continuity exercise](/cissp-start/#grant-intake-continuity-exercise), the university's impact analysis identifies two deadlines. The approved manual intake channel must receive submissions within 30 minutes of the outage. The application must restore its supported online submission path within 45 minutes. Both channels must preserve receipt time and restrict access to the assigned review group.
+
+**Decision.** Ask the business owner to approve the manual channel, the staff roster, and the record retention rules before the exercise. Require evidence for each deadline and each continuing safeguard. Record the time the first manual submission was accepted separately from the time the online path passed its recovery test. The two measurements answer different business questions.
+
 ## Next Steps
 
 With the management foundation set, move to [Asset Security](/cissp/asset-security/) to classify and protect data, then [Security Architecture and Engineering](/cissp/security-architecture-and-engineering/). Compare frameworks further in the [cybersecurity certifications comparison guide](/articles/cybersecurity-certifications-comparison-guide-2026/), and return to the [ISC2 CISSP Course](/cissp-start/) for the full path.

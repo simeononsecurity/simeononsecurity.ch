@@ -244,6 +244,14 @@ In a fictional service report, two failures interrupt **300 operating hours**. T
 
 **Exercise check.** During a parallel test, a simulated outage interrupts the normal staff messaging channel. Send urgent safety instructions first through the designated alternate channel. Record the internal recovery update and assign a spokesperson to rehearse any required external notice with fictional recipients. Compare delivery times and missed acknowledgments before revising the plan.
 
+## Decide when to stop manual intake (7.12 and 7.13) {#decide-when-to-stop-manual-intake}
+
+The [grant-intake continuity exercise](/cissp-start/#grant-intake-continuity-exercise) records an outage at 09:00 UTC. Staff accept a first manual submission at 09:14. The restored application accepts a permitted test submission at 09:40. At 09:46, the reconciliation record shows two manual receipts mapped to restored submissions and one receipt awaiting reconciliation.
+
+**Decision.** The 14-minute manual result meets the 30-minute intake target. The 40-minute permitted submission result meets the 45-minute recovery target for that path. Continue the approved manual intake procedure while the unmatched receipt, reviewer independence, and cross-department access check remain open. Obtain the business owner's documented acceptance before retiring the manual process.
+
+Give the intake owner the unmatched receipt reference and have them verify the original receipt time and authorized review group. Have the business owner communicate the active intake channel while reconciliation continues. Record the technical recovery time, the unresolved continuity conditions, and the actual time of business acceptance when obtained.
+
 ## Next Steps
 
 Finish the course with [Software Development Security](/cissp/software-development-security/), then ground operations in [Security and Risk Management](/cissp/security-and-risk-management/) and verify controls with [Security Assessment and Testing](/cissp/security-assessment-and-testing/). Return to the [ISC2 CISSP Course](/cissp-start/).
