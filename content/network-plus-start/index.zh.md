@@ -65,7 +65,7 @@ coverCaption: "助力你的网络职业生涯"
 - 介绍用于安全通信的加密替代方案
 - 理解 IP 协议类型以及面向连接与无连接的区别
 
-### [网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)
+### [网络服务、DHCP 中继与 DNS 恢复](/network-plus/network-services-connectivity-options-architecture/) {#网络服务连接选项与架构}
 
 - 探讨 DHCP、DNS 与 NTP 服务及其功能
 - 理解基本的企业与数据中心网络架构

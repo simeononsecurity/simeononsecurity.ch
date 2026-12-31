@@ -65,7 +65,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 安全な通信のための暗号化された代替手段の紹介
 - IPプロトコル種別とコネクション指向およびコネクションレスの理解
 
-### [ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)
+### [ネットワークサービス、DHCPリレー、DNSの復旧](/network-plus/network-services-connectivity-options-architecture/) {#ネットワークサービス接続オプションアーキテクチャ}
 
 - DHCP、DNS、NTPサービスとその機能の検討
 - 企業ネットワークとデータセンターの基本的なアーキテクチャの理解

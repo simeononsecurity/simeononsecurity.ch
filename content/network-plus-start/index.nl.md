@@ -65,7 +65,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Versleutelde alternatieven voor veilige communicatie
 - IP-protocoltypen en verbindingsgericht versus verbindingsloos
 
-### [Netwerkdiensten, connectiviteitsopties en architectuur](/network-plus/network-services-connectivity-options-architecture/)
+### [Netwerkdiensten, DHCP-relay en DNS-herstel](/network-plus/network-services-connectivity-options-architecture/) {#netwerkdiensten-connectiviteitsopties-en-architectuur}
 
 - Verkenning van DHCP-, DNS- en NTP-diensten en hun werking
 - Basisarchitectuur van bedrijfs- en datacenternetwerken

@@ -65,7 +65,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Verschlüsselte Alternativen für sichere Kommunikation vorstellen
 - IP-Protokolltypen verstehen und verbindungsorientierte von verbindungslosen Verfahren unterscheiden
 
-### [Netzwerkdienste, Konnektivitätsoptionen und Architektur](/network-plus/network-services-connectivity-options-architecture/)
+### [Netzwerkdienste, DHCP-Relay und DNS-Wiederherstellung](/network-plus/network-services-connectivity-options-architecture/) {#netzwerkdienste-konnektivitätsoptionen-und-architektur}
 
 - DHCP-, DNS- und NTP-Dienste und ihre Funktionen erkunden
 - Grundlegende Unternehmens- und Rechenzentrumsarchitektur verstehen

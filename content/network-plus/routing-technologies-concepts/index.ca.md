@@ -156,7 +156,7 @@ Lliura **`06-routing-technologies-concepts.md`** amb la finalitat, els nodes afe
 
 **Superat.** El registre cobreix tots els punts, aporta proves del diagnòstic, confirma que el servei torna a funcionar i demostra la neteja.
 
-[Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [Etapa següent (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[Etapa anterior](/network-plus/network-services-connectivity-options-architecture/) | [Etapa següent (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### Procediment reproduïble i exemple emplenat
 

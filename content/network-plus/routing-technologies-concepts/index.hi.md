@@ -156,7 +156,7 @@ AD 1 वाला स्थिर डिफ़ॉल्ट रूट भी इ�
 
 **पास।** रिकॉर्ड में हर विषय हो, सबूत निदान का समर्थन करें, सेवा की बहाली दिखे और परीक्षण की सफ़ाई की पुष्टि हो।
 
-[पिछला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [अगला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[पिछला पड़ाव](/network-plus/network-services-connectivity-options-architecture/) | [अगला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### दोहराने योग्य तरीका और भरा हुआ उदाहरण
 

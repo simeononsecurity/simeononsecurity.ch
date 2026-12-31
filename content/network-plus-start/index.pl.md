@@ -65,7 +65,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Wprowadzenie do szyfrowanych alternatyw dla bezpiecznej komunikacji
 - Zrozumienie typów protokołu IP oraz połączeń zorientowanych na połączenie i bezpołączeniowych
 
-### [Usługi sieciowe, opcje łączności i architektura](/network-plus/network-services-connectivity-options-architecture/)
+### [Usługi sieciowe, przekaźnik DHCP i przywracanie DNS](/network-plus/network-services-connectivity-options-architecture/) {#usługi-sieciowe-opcje-łączności-i-architektura}
 
 - Poznanie usług DHCP, DNS i NTP oraz ich działania
 - Zrozumienie podstawowej architektury sieci korporacyjnej i centrów danych

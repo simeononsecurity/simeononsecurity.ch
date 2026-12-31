@@ -65,7 +65,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Introducerea alternativelor criptate pentru comunicare sigură
 - Înțelegerea tipurilor de protocol IP și a diferenței între orientat pe conexiune și fără conexiune
 
-### [Servicii de rețea, opțiuni de conectivitate și arhitectură](/network-plus/network-services-connectivity-options-architecture/)
+### [Servicii de rețea, releu DHCP și restabilirea DNS](/network-plus/network-services-connectivity-options-architecture/) {#servicii-de-rețea-opțiuni-de-conectivitate-și-arhitectură}
 
 - Explorarea serviciilor DHCP, DNS și NTP și a funcționalității lor
 - Înțelegerea arhitecturii de rețea de bază pentru companii și centre de date

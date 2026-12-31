@@ -156,7 +156,7 @@ Entregue **`06-routing-technologies-concepts.md`** com objetivo, nós afetados, 
 
 **Aprovado.** O registro cobre todos os assuntos, comprova o diagnóstico e mostra a recuperação do serviço e a limpeza.
 
-[Etapa anterior (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [Etapa seguinte (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[Etapa anterior](/network-plus/network-services-connectivity-options-architecture/) | [Etapa seguinte (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### Procedimento repetível e exemplo preenchido
 

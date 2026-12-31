@@ -156,7 +156,7 @@ AD 1 ਨਾਲ ਚੁਣਿਆ ਸਥਿਰ ਡਿਫ਼ਾਲਟ ਰੂਟ ਵ�
 
 **ਪਾਸ।** ਰਿਕਾਰਡ ਵਿੱਚ ਹਰ ਵਿਸ਼ਾ ਹੋਵੇ, ਸਬੂਤ ਕਾਰਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ, ਲੋੜੀਂਦੀ ਸੇਵਾ ਦੀ ਬਹਾਲੀ ਦਿਖੇ ਅਤੇ ਜਾਂਚ ਦੀ ਸਫ਼ਾਈ ਸਾਬਤ ਹੋਵੇ।
 
-[ਪਿਛਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [ਅਗਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[ਪਿਛਲਾ ਪੜਾਅ](/network-plus/network-services-connectivity-options-architecture/) | [ਅਗਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਵਿਧੀ ਅਤੇ ਭਰੀ ਹੋਈ ਮਿਸਾਲ
 

@@ -65,7 +65,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Presentación de alternativas cifradas para la comunicación segura
 - Comprensión de los tipos de protocolo IP y de la diferencia entre orientado a conexión y sin conexión
 
-### [Servicios de red, opciones de conectividad y arquitectura](/network-plus/network-services-connectivity-options-architecture/)
+### [Servicios de red, retransmisión DHCP y recuperación de DNS](/network-plus/network-services-connectivity-options-architecture/) {#servicios-de-red-opciones-de-conectividad-y-arquitectura}
 
 - Exploración de los servicios DHCP, DNS y NTP y sus funciones
 - Comprensión de la arquitectura básica de redes corporativas y de centro de datos

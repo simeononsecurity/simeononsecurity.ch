@@ -65,7 +65,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Présentation des alternatives chiffrées pour les communications sécurisées
 - Compréhension des types de protocoles IP et de la différence entre connecté et sans connexion
 
-### [Services réseau, options de connectivité et architecture](/network-plus/network-services-connectivity-options-architecture/)
+### [Services réseau, relais DHCP et rétablissement du DNS](/network-plus/network-services-connectivity-options-architecture/) {#services-réseau-options-de-connectivité-et-architecture}
 
 - Exploration des services DHCP, DNS et NTP et de leurs fonctionnalités
 - Compréhension de l'architecture réseau de base en entreprise et en centre de données

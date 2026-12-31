@@ -156,7 +156,7 @@ AD 1 দিয়ে একটি স্ট্যাটিক ডিফল্ট
 
 **উত্তীর্ণ।** রেকর্ডে প্রতিটি বিষয় থাকতে হবে। প্রমাণে নির্ণয়, সেবা ফেরা এবং পরীক্ষার পরিবর্তন সরানোর তথ্য থাকতে হবে।
 
-[আগের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [পরের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[আগের ধাপ](/network-plus/network-services-connectivity-options-architecture/) | [পরের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### পুনরাবৃত্তির পদ্ধতি ও পূরণ করা উদাহরণ
 

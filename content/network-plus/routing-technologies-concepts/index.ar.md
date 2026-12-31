@@ -156,7 +156,7 @@ ______
 
 **النجاح.** يغطي السجل جميع الموضوعات، ويدعم التشخيص بالأدلة، ويثبت عودة الخدمة وإزالة تغييرات الاختبار.
 
-[المرحلة السابقة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) | [المرحلة التالية (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+[المرحلة السابقة](/network-plus/network-services-connectivity-options-architecture/) | [المرحلة التالية (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
 ### خطوات قابلة لإعادة التنفيذ ومثال مكتمل
 
