@@ -206,6 +206,8 @@ For an automated high error rate alert, document the measurement, threshold, eva
 
 Antivirus contributes endpoint malware findings. DLP contributes policy matches or blocked transfers. A vulnerability scanner provides exposure and configuration findings. Orchestration tools connect those signals with asset context, ticket routing and approved follow-up.
 
+**Distinguish no errors from no data (4.4).** The application monitor receives 120 requests and zero errors from the dispatch API in the first minute. The next minute has no sample. The host agent still sends heartbeats. Keep the first minute at a 0% error rate and mark the second minute as missing. Check the application metric collector and an independent service probe. Send a monitoring-gap alert if samples remain missing. A host heartbeat gives no result for the API request path.
+
 ## Review Account Scope and Recovery (4.5)
 
 | Decision | Evidence to check |
@@ -240,6 +242,8 @@ Electronic discovery identifies and preserves potentially relevant electronic re
 Parse a working copy by extracting timestamp, actor, action, resource and result into separate fields. Document missing values, clock differences and parse errors, and check a sample against raw records. Record the acquisition scope for a memory dump, bit-level image or snapshot. For file and log integrity, compare recorded hashes after transfer and retain original source and custody records.
 
 Internet Protocol Flow Information Export (IPFIX) records flow summaries from supported network devices. Compare aggregates with timestamps, sensor location and packet capture metadata before using a flow record to draw conclusions about the traffic contents.
+
+**Separate connection evidence from an application decision (4.8).** A flow record shows traffic to the dispatch proxy during the same minute as application request R42. The application audit entry attributes R42 to `support-7` and gives the export result as denied. Use the audit entry to report the denied request. The flow record supports network activity during the interval and does not identify which request or content crossed the link. Look for an application trace ID or a time-matched proxy record before linking the two records.
 
 ## Next Steps
 

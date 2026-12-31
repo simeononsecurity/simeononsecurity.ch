@@ -159,6 +159,8 @@ Assess legal and regulatory obligations for each jurisdiction where data is host
 
 Compare the vendor's test environment with the deployment environment. Confirm whether the team has time, tooling and budget to review security reports and verify fixes after launch. A report scoped to the test environment provides only limited assurance about the deployed service.
 
+**Measure the service agreement before accepting the report (5.3).** The contract calls for 99.9% availability over a 30-day month, with no excluded periods in this exercise. Multiply 43,200 minutes by 0.001 to get 43.2 minutes of allowed downtime. If independent monitoring confirms 52 counted minutes, the service exceeds the allowance by 8.8 minutes. Ask the contract owner to check the measurement definition, incident timestamps and remedy terms. Track an internal service-level objective separately when the agreement gives it no contractual remedy.
+
 ## Follow Up on Compliance Evidence (5.4)
 
 An **acknowledgment** records receipt or acceptance of a requirement. An **attestation** asserts facts about specified controls or conduct. Compare both with operational records. During data handling training, give staff a sample record and ask them to choose the right storage location, recipient and disposal path. Review anti-money laundering and counter-terrorism financing (AML/CTF) and anti-bribery obligations with the roles responsible for them.
