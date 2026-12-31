@@ -96,6 +96,10 @@ Three rules for the IoT segment:
 | **Use the documented mute control** | Reduces capture according to the product design. Verify whether the control is electrical or software based |
 | **Review linked accounts and skills** | Third-party access follows current scopes, tokens, account links, and revocation behavior |
 
+**Trace two ways to control one lamp.** In a fictional drill, a consenting helper uses a test account to switch a spare lamp through the lamp app and a voice assistant. The owner revokes the app invitation. The assistant still lists the helper with permission to switch the lamp. Is the access review complete?
+
+Keep the review open. Record each permission separately. Ask the owner to revoke the remaining grant, then have the helper retry both routes with the same test account. Expect two access denials and a successful switch from the owner’s account. If the lamp is offline, mark the test inconclusive and repeat once the owner confirms control.
+
 **The mute design matters.** A labeled physical control might still send a software command. Check the manual, teardown, or vendor design statement before treating the control as an electrical disconnect.
 
 *Consider whether the assistant needs to exist in bedrooms or rooms where you discuss sensitive matters. A microphone in a bedroom is a different risk from one in a kitchen.*

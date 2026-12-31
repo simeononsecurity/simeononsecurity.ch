@@ -64,6 +64,10 @@ This module covers address strategy, the tracking mechanisms built into mail its
 
 **Unique aliases compartmentalize address reuse.** Subaddressing is easier where supported, but a recipient sees the base address. Alias acceptance, reply behavior, cost, and recovery differ by service.
 
+**Check the whole reply.** In a sample exchange, a test message reaches your alias. The recipient sees the alias in both From and Reply-To, but your signature lists your primary address. Did the alias meet your privacy goal?
+
+Record delivery as a pass and address privacy as a failure. Remove the primary address from the test signature. Before using the alias with anyone else, repeat the exchange between two accounts you control. Check the received headers, signature and quoted text for the primary address. Record the result without copying either address.
+
 A retired alias receiving mail is **a useful review signal**. The sender might have an old record, a forwarded message, or a leaked address. Inspect the message before labeling the sender fraudulent.
 
 *A personal domain provides address portability. Alias and catch-all support, limits, and fees depend on the registrar and mail provider. A catch-all also receives mistyped addresses and more unwanted mail.*

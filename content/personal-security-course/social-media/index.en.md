@@ -99,6 +99,10 @@ Image files might contain metadata beyond visible pixels, including GPS coordina
 
 **Check before uploading** with the local **[EXIF Viewer](/exif-viewer/)**, which reads metadata without transmitting the file. Our **[URL Parser](/url-parser/)** does the equivalent for links, exposing tracking parameters appended to a shared address.
 
+**Review a draft without posting.** A fictional photo export shows no GPS fields. A sign in the photo names the venue, and the draft caption gives your weekly meeting time. Which details still reveal where and when to find you?
+
+Mark the sign and the recurring time as two separate exposures. Crop the sign from a copy and remove the schedule from the caption. Reopen the exact file you plan to share, inspect the visible image and metadata again, then read the revised caption. Keep the draft private if either clue remains.
+
 ## Permissions and Integrations
 
 **Two review tasks belong in any social media audit.**
