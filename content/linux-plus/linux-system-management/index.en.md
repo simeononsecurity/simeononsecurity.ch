@@ -344,6 +344,18 @@ On a **Netplan** host, inspect the YAML under **`/etc/netplan`** and identify th
 
 **Dual-stack check.** In an approved lab, compare **`ping -4`** and **`ping -6`** results for the same dual-stack host. Modern iputils combines the older **`ping6`** function into **`ping`**. If only IPv6 echo fails, check the IPv6 address and route, then compare the application result before declaring an outage.
 
+#### Identify the NetworkManager selector and profile {#identify-the-networkmanager-selector-and-profile}
+
+An inventory report lists `nmconnect`. Keep that spelling when citing the [XK0-006 objective 1.4 outline](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21). For a machine record, distinguish the exact command, the saved profile, and the active connection.
+
+| Supplied record | What it identifies |
+|---|---|
+| NetworkManager manual lists `nmtui connect` and `nmtui-connect` | Two documented entry points to the same text-mode connection selector. [NetworkManager nmtui manual](https://networkmanager.dev/docs/api/latest/nmtui.html) |
+| Saved file `lab-secondary.nmconnection` | A NetworkManager keyfile for the saved profile. [Red Hat keyfile documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/network-networkmanager_connection_profiles_in_keyfile_format) |
+| Active profile report shows a different profile on the device | Evidence of the active connection at the time of collection. Compare its profile ID and device with the saved profile inventory. |
+
+**Worked disposition.** Record `lab-secondary` as saved and the other profile as active. Identify the selector by its upstream name in your notes. Request the original executable path and package ownership before attributing a local entry labeled `nmconnect`. The CompTIA objective supplies the study label without identifying an executable or a file format.
+
 ### Compare local listeners and remote service records (1.4)
 
 The inventory service should accept requests from the administration network. The guest network should have no access. Review these supplied records for one server and time window.

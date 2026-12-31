@@ -96,6 +96,8 @@ Compare [local listeners and remote service records](/linux-plus/linux-system-ma
 
 Use the [security audit case](/linux-plus/linux-security/#reconcile-three-security-audit-reports) to decide whether a patched package is running and whether a management listener respects the approved network boundary.
 
+Review [NetworkManager objective 1.4 terminology](/linux-plus/linux-system-management/#identify-the-networkmanager-selector-and-profile) before comparing a saved profile with an active connection.
+
 ## Check Your Work
 
 A reviewer should be able to follow your lab log without guessing the host, command order, or expected result. For each domain, include the initial state, task, command or UI path, observed output, one failure and its cause, verification, and rollback. Redact credentials and personal data. A successful command with no read-back does not show the final state.
