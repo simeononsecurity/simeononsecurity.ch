@@ -95,6 +95,8 @@ A certificate inspection tool such as OpenSSL shows the subject identities, issu
 
 **Check the service identity after renewal.** An internal client requests `billing.example`. The presented certificate chains to the approved issuer and is within its validity dates. Its subject alternative names list only `reports.example`. The check fails for the requested service identity. Record the expected name and presented names, then ask the service owner to install the approved billing certificate and repeat the validation with the same client trust policy.
 
+**Prove retirement after a key rotation.** In a recovery exercise, the primary TLS terminator serves the replacement certificate. The standby still presents the certificate associated with the retired private key. Mark the rotation incomplete until the standby uses the approved replacement too. Record the presented certificate identifiers, validated service name and result at each termination point. Test the approved failover path and check revocation status according to the issuer's process and your client's trust policy.
+
 ## Next Steps
 
 You have now covered all 20 CEH v13 modules. Review the previous module on [Cloud Computing Threats](/ceh/cloud-computing-threats/), practice hashing with the [hash calculator](/hash-calculator/), and test your readiness with the [EC-Council CEH Practice Test](/ceh-practice-test/). Explore more learning paths in [Courses and Playbooks](/courses-and-playbooks/) and return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).
