@@ -3,7 +3,7 @@ title: "Suggerimenti per la stesura del curriculum per i professionisti della si
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Aumentate le possibilità di ottenere il lavoro dei vostri sogni con questi consigli di esperti per la stesura del curriculum per i professionisti della cybersicurezza, dello sviluppo software e dell'IT."
 tags: ["Consigli per la stesura del curriculum", "professionisti della cybersicurezza", "sviluppo software", "Professionisti IT", "ricerca di lavoro", "consigli di carriera", "competenze tecniche", "Punti salienti del progetto", "consapevolezza della cybersicurezza", "capacità di risolvere i problemi", "tendenze del settore", "sviluppo professionale", "conformità al GDPR", "Regolamenti CCPA", "mercato del lavoro", "ottimizzazione del curriculum", "domanda di lavoro", "Suggerimenti per il curriculum", "strategie di ricerca del lavoro", "avanzamento di carriera"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Usate verbi d'azione e risultati quantificabili
 
 Per rendere il vostro curriculum più d'impatto, usate **verbi d'azione** per descrivere i vostri risultati e le vostre responsabilità. Verbi d'azione come "sviluppato", "implementato" o "gestito" danno al vostro curriculum un tono più dinamico e coinvolgente. Inoltre, quando possibile, includete **risultati quantificabili** per dimostrare l'impatto del vostro lavoro sui progetti precedenti. Ad esempio, invece di dire "Miglioramento delle prestazioni del sistema", potete dire "Miglioramento delle prestazioni del sistema del 20% grazie a tecniche di ottimizzazione". In questo modo si evidenziano i risultati tangibili del vostro lavoro.
+
+Il 20% citato sopra è illustrativo. Indica la metrica e conserva le prove del prima e del dopo per ogni percentuale dichiarata.
+
+### Verifica un risultato di progetto
+
+Un annuncio immaginario per un ruolo iniziale nelle operazioni di sicurezza richiede la valutazione degli avvisi e note chiare per il passaggio al livello superiore. Usa una copia del requisito e un foglio di laboratorio locale con quattro avvisi sintetici, da `A01` ad `A04`. Il foglio indica `A01` e `A03` come chiusi, `A02` come documentato per il passaggio al livello superiore e `A04` come in sospeso. La nota di `A02` riporta `09:12` e richiede una verifica perché l'evento è avvenuto fuori dalla finestra di modifica autorizzata del laboratorio. Non risulta inoltrato alcun avviso.
+
+1. Collega il requisito al lavoro svolto. Il foglio di esempio attesta la revisione di tre avvisi e la stesura di una nota per il passaggio al livello superiore. Escludi l'avviso in sospeso dal conteggio dei casi completati.
+2. Scrivi una voce. «Ho valutato 3 avvisi simulati in un laboratorio di sicurezza e ne ho documentato 1 per il passaggio al livello superiore, indicando orario e motivazione.»
+3. Verifica i due numeri sul foglio e controlla che la nota contenga orario e motivazione. Mantieni il contesto di laboratorio nella voce. Se manca la nota, ometti l'affermazione sul passaggio al livello superiore. Se il lavoro è documentato ma il conteggio è incerto, descrivi l'attività senza un numero.
+
+Per la tua candidatura, tieni il registro riservato e cita solo esperienze che sapresti spiegare in un colloquio. La [guida USAJOBS al curriculum per ruoli federali](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) mostra come collegare le prove ai requisiti e riportare risultati misurati.
 
 ______
 

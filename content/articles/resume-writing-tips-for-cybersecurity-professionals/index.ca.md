@@ -3,7 +3,7 @@ title: "Consells per redactar el currículum de professionals de la ciberseguret
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Millora les teves possibilitats d’aconseguir la feina que vols amb aquests consells experts per redactar currículums de professionals de la ciberseguretat, el desenvolupament de programari i les TI."
 tags: ["consells per redactar el currículum", "professionals de la ciberseguretat", "desenvolupament de programari", "professionals de les TI", "cerca de feina", "consells de carrera", "competències tècniques", "projectes destacats", "conscienciació sobre ciberseguretat", "competències per resoldre problemes", "tendències del sector", "desenvolupament professional", "compliment del RGPD", "normativa de la CCPA", "mercat laboral", "optimització del currículum", "sol·licitud de feina", "consells per al currículum", "estratègies de cerca de feina", "progrés professional"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Fes servir verbs d’acció i resultats quantificables
 
 Perquè el currículum tingui més impacte, descriu els assoliments i les responsabilitats amb **verbs d’acció**. Verbs com ara «desenvolupar», «implementar» o «gestionar» li donen un to més dinàmic i atractiu. Sempre que sigui possible, inclou **resultats quantificables** per mostrar l’impacte de la teva feina en projectes anteriors. Per exemple, en lloc d’escriure «Vaig millorar el rendiment del sistema», pots dir «Vaig millorar el rendiment del sistema un 20% amb tècniques d’optimització». Això mostra resultats concrets.
+
+El 20% anterior és il·lustratiu. Anomena la mètrica i conserva les proves d'abans i després de cada percentatge que indiquis.
+
+### Verifica una afirmació sobre un projecte
+
+Una oferta fictícia per a un lloc inicial d'operacions de seguretat demana classificar alertes i documentar amb claredat les derivacions. Fes servir una còpia del requisit i un full de laboratori local amb quatre alertes sintètiques, de `A01` a `A04`. El full marca `A01` i `A03` com a tancades, `A02` com a documentada per derivar-la i `A04` com a pendent. La nota de `A02` indica `09:12` i explica que cal revisar l'alerta perquè l'esdeveniment va quedar fora de la finestra de canvis aprovada del laboratori. No consta cap derivació enviada.
+
+1. Relaciona el requisit amb la feina que vas fer. El full de mostra acredita la revisió de tres alertes i la redacció d'una nota de derivació. Exclou l'alerta pendent del recompte de feina completada.
+2. Redacta un punt. «Vaig classificar 3 alertes simulades en un laboratori de seguretat i en vaig documentar 1 per derivar-la, amb l'hora i el motiu.»
+3. Comprova les dues xifres al full i comprova que la nota mostri l'hora i el motiu. Mantén el context de laboratori. Si falta la nota, omet l'afirmació sobre la derivació. Si tens proves de la tasca però cap recompte fiable, descriu la tasca sense xifres.
+
+Per a la teva candidatura, mantén el registre en privat i indica només experiències que puguis explicar en una entrevista. La [guia de currículums federals d'USAJOBS](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) mostra com relacionar les proves amb els requisits i fer servir resultats mesurats.
 
 ______
 

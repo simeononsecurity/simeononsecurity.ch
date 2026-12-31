@@ -3,7 +3,7 @@ title: "Dicas para escrever currículos de profissionais de cibersegurança"
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Aumente suas chances de conseguir o emprego desejado com estas dicas especializadas para currículos de profissionais de cibersegurança, desenvolvimento de software e TI."
 tags: ["dicas para escrever currículo", "profissionais de cibersegurança", "desenvolvimento de software", "profissionais de TI", "busca de emprego", "orientação profissional", "competências técnicas", "destaques de projetos", "conscientização sobre cibersegurança", "competências para resolver problemas", "tendências do setor", "desenvolvimento profissional", "conformidade com GDPR", "regulamentação CCPA", "mercado de trabalho", "otimização de currículo", "candidatura a emprego", "dicas para currículo", "estratégias de busca de emprego", "progressão na carreira"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Use verbos de ação e resultados quantificáveis
 
 Para tornar o currículo mais impactante, use **verbos de ação** ao descrever suas realizações e responsabilidades. Verbos como “desenvolvi”, “implementei” e “gerenciei” dão ao texto um tom mais dinâmico e envolvente. Sempre que possível, inclua **resultados quantificáveis** para demonstrar o impacto do seu trabalho em projetos anteriores. Por exemplo, em vez de escrever “Melhorei o desempenho do sistema”, escreva “Melhorei o desempenho do sistema em 20% com técnicas de otimização”. Assim, você apresenta resultados concretos.
+
+Os 20% acima são ilustrativos. Indica a métrica e guarda os registros de antes e depois para cada percentagem informada.
+
+### Verifique uma afirmação de projeto
+
+Uma oferta fictícia para iniciantes em operações de segurança pede triagem de alertas e notas claras para encaminhamento. Usa uma cópia do requisito e uma folha de trabalho local de laboratório com quatro alertas sintéticos, de `A01` a `A04`. A folha de trabalho marca `A01` e `A03` como encerrados, `A02` como documentado para encaminhamento e `A04` como pendente. A nota de `A02` indica `09:12` e pede revisão porque o evento ocorreu fora da janela de mudança aprovada do laboratório. A folha de trabalho não registra nenhum encaminhamento enviado.
+
+1. Relaciona o requisito ao trabalho que você fez. A folha de exemplo comprova a revisão de três alertas e a redação de uma nota de encaminhamento. Exclui o alerta pendente da contagem de concluídos.
+2. Escreve um ponto. “Fiz a triagem de 3 alertas simulados em um laboratório de segurança e documentei 1 para encaminhamento, com horário e justificativa.”
+3. Confere as duas quantidades na folha de trabalho e verifica horário e justificativa na nota. Mantém o contexto de laboratório. Se a nota estiver ausente, omite a afirmação sobre encaminhamento. Se houver evidência do trabalho, mas a contagem não for confiável, descreve a tarefa sem números.
+
+Na sua candidatura, mantém o registro de apoio em sigilo e menciona apenas experiências que consigas explicar em entrevista. O [guia de currículos para empregos federais do USAJOBS](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) mostra como relacionar evidências aos requisitos e apresentar resultados medidos.
 
 ______
 

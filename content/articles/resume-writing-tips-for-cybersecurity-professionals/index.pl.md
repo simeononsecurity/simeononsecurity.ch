@@ -3,7 +3,7 @@ title: "Wskazówki dotyczące pisania CV dla specjalistów ds. cyberbezpieczeńs
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Zwiększ swoje szanse na zdobycie wymarzonej pracy dzięki tym eksperckim wskazówkom dotyczącym pisania CV dla specjalistów ds. cyberbezpieczeństwa, rozwoju oprogramowania i IT."
 tags: ["Wskazówki dotyczące pisania CV", "specjaliści ds. cyberbezpieczeństwa", "rozwój oprogramowania", "Specjaliści IT", "poszukiwanie pracy", "porady dotyczące kariery", "umiejętności techniczne", "najważniejsze informacje o projekcie", "świadomość cyberbezpieczeństwa", "umiejętności rozwiązywania problemów", "trendy branżowe", "rozwój zawodowy", "Zgodność z RODO", "Przepisy CCPA", "rynek pracy", "optymalizacja CV", "podanie o pracę", "wskazówki dotyczące CV", "strategie poszukiwania pracy", "rozwój kariery"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Używaj czasowników akcji i wymiernych wyników
 
 Aby Twoje CV było bardziej efektowne, używaj **czasowników akcji**, aby opisać swoje osiągnięcia i obowiązki. Czasowniki akcji, takie jak "opracowany", "wdrożony" lub "zarządzany" nadają CV bardziej dynamiczny i angażujący ton. Dodatkowo, o ile to możliwe, dołącz **kwantyfikowalne wyniki**, aby zademonstrować wpływ swojej pracy na poprzednie projekty. Na przykład, zamiast mówić "Poprawiono wydajność systemu", możesz powiedzieć "Poprawiono wydajność systemu o 20% dzięki technikom optymalizacji". To pokazuje namacalne rezultaty twojej pracy.
+
+Podane wyżej 20% służy za przykład. Nazwij wskaźnik i zachowaj dane sprzed zmiany i po niej dla każdego podawanego procentu.
+
+### Sprawdź deklarację o projekcie
+
+Fikcyjne ogłoszenie o stanowisku dla początkującego pracownika operacji bezpieczeństwa wymaga wstępnej oceny alertów i jasnych notatek do eskalacji. Użyj kopii wymagania i lokalnego arkusza ćwiczenia z czterema syntetycznymi alertami od `A01` do `A04`. Arkusz oznacza `A01` i `A03` jako zamknięte, `A02` jako udokumentowany do eskalacji, a `A04` jako oczekujący. Notatka `A02` podaje godzinę `09:12` i potrzebę przeglądu, ponieważ zdarzenie wystąpiło poza zatwierdzonym oknem zmian w laboratorium. Brak zapisu o wysłaniu eskalacji.
+
+1. Powiąż wymaganie z własną pracą. Przykładowy arkusz potwierdza ocenę trzech alertów i sporządzenie jednej notatki do eskalacji. Nie wliczaj oczekującego alertu do zakończonych.
+2. Napisz jeden punkt. „Oceniłem 3 symulowane alerty w laboratorium bezpieczeństwa i udokumentowałem 1 do eskalacji wraz z godziną i uzasadnieniem”.
+3. Sprawdź obie liczby w arkuszu i poszukaj w notatce godziny oraz uzasadnienia. Zachowaj informację o laboratorium. Jeśli nie ma notatki, pomiń wzmiankę o eskalacji. Jeżeli masz dowód wykonania pracy, ale nie wiarygodną liczbę, opisz zadanie bez liczby.
+
+W rzeczywistym zgłoszeniu zachowaj dokumentację dla siebie i podawaj tylko doświadczenie, które umiesz omówić na rozmowie. [Poradnik USAJOBS dotyczący CV do pracy w administracji federalnej USA](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) pokazuje, jak powiązać dowody z wymaganiami i użyć zmierzonych wyników.
 
 ______
 

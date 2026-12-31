@@ -3,7 +3,7 @@ title: "Sfaturi de redactare a CV-urilor destinate profesioniștilor din domeniu
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Îmbunătățiți-vă șansele de a obține postul de vis cu aceste sfaturi de experți în redactarea CV-urilor pentru profesioniștii din domeniul securității cibernetice, dezvoltării de software și IT."
 tags: ["sfaturi de scriere a CV-ului", "profesioniști în domeniul securității cibernetice", "dezvoltarea de software", "Profesioniști IT", "căutarea unui loc de muncă", "sfaturi de carieră", "competențe tehnice", "proiecte remarcabile", "conștientizarea securității cibernetice", "abilități de rezolvare a problemelor", "tendințele industriei", "dezvoltare profesională", "Conformitatea GDPR", "Regulamentele CCPA", "piața muncii", "optimizarea CV-ului", "cerere de angajare", "sfaturi CV", "strategii de căutare a unui loc de muncă", "avansarea în carieră"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Folosiți verbe de acțiune și rezultate cuantificabile
 
 Pentru ca CV-ul dumneavoastră să aibă un impact mai mare, folosiți **verbe de acțiune** pentru a vă descrie realizările și responsabilitățile. Verbele de acțiune, cum ar fi "dezvoltat", "implementat" sau "gestionat", conferă CV-ului dvs. un ton mai dinamic și mai atractiv. În plus, ori de câte ori este posibil, includeți **rezultate cuantificabile** pentru a demonstra impactul muncii dvs. asupra proiectelor anterioare. De exemplu, în loc să spuneți "Ați îmbunătățit performanța sistemului", puteți spune "Ați îmbunătățit performanța sistemului cu 20% prin tehnici de optimizare". Acest lucru pune în evidență rezultatele tangibile ale muncii dumneavoastră.
+
+Procentul de 20% de mai sus este ilustrativ. Numește indicatorul și păstrează dovezile de dinainte și de după schimbare pentru fiecare procent menționat.
+
+### Verifică o afirmație despre proiect
+
+Un anunț fictiv pentru un post de debutant în operațiuni de securitate cere trierea alertelor și note clare pentru escaladare. Folosește o copie a cerinței și o fișă locală de laborator cu patru alerte sintetice, de la `A01` la `A04`. Fișa arată că `A01` și `A03` sunt închise, `A02` este documentată pentru escaladare, iar `A04` este în așteptare. Nota pentru `A02` indică ora `09:12` și cere revizuirea fiindcă evenimentul a avut loc în afara intervalului de modificări aprobat în laborator. Fișa nu arată transmiterea vreunei escaladări.
+
+1. Compară cerința cu munca ta. Fișa exemplifică evaluarea a trei alerte și redactarea unei note de escaladare. Exclude alerta în așteptare din numărul celor finalizate.
+2. Redactează un punct. „Am triat 3 alerte simulate într-un laborator de securitate și am documentat 1 pentru escaladare, cu ora și motivul.”
+3. Verifică ambele numere în fișă și confirmă ora și motivul din notă. Menționează laboratorul. Dacă nota lipsește, elimină afirmația despre escaladare. Dacă ai dovada muncii, dar nu cunoști un număr sigur, descrie sarcina fără număr.
+
+Pentru candidatura ta, păstrează evidența justificativă privată și menționează doar experiența pe care o poți explica la interviu. [Ghidul USAJOBS pentru CV-uri destinate posturilor federale](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) arată cum să legi dovezile de cerințe și să prezinți rezultate măsurate.
 
 ______
 

@@ -3,7 +3,7 @@ title: "Conseils de rédaction de CV pour les professionnels de la cybersécurit
 draft: false
 toc: true
 date: 2023-05-19
-lastmod: 2026-11-16
+lastmod: 2026-12-30
 description: "Améliorez vos chances de décrocher l'emploi de vos rêves grâce à ces conseils d'experts en rédaction de CV pour les professionnels de la cybersécurité, du développement de logiciels et de l'informatique."
 tags: ["Conseils pour la rédaction d'un curriculum vitae", "les professionnels de la cybersécurité", "développement de logiciels", "Professionnels de l'informatique", "recherche d'emploi", "conseils de carrière", "compétences techniques", "Points forts du projet", "sensibilisation à la cybersécurité", "les compétences en matière de résolution de problèmes", "tendances de l'industrie", "développement professionnel", "Conformité au RGPD", "Réglementation CCPA", "marché du travail", "optimisation du CV", "demande d'emploi", "conseils en matière de curriculum vitae", "les stratégies de recherche d'emploi", "l'avancement de la carrière"]
 cover: "/img/cover/A_cartoon-style_illustration_of_a_person_holding_a_resume.webp"
@@ -56,6 +56,18 @@ ______
 ## 7. Utilisez des verbes d'action et des résultats quantifiables
 
 Pour donner plus d'impact à votre CV, utilisez des **verbes d'action** pour décrire vos réalisations et vos responsabilités. Des verbes d'action tels que "développer", "mettre en œuvre" ou "gérer" donnent à votre CV un ton plus dynamique et plus engageant. En outre, dans la mesure du possible, incluez des **résultats quantifiables** pour démontrer l'impact de votre travail sur des projets antérieurs. Par exemple, au lieu de dire "Amélioration des performances du système", vous pouvez dire "Amélioration des performances du système de 20 % grâce à des techniques d'optimisation". Cela met en évidence les résultats tangibles de votre travail.
+
+Les 20 % ci-dessus sont un exemple. Nommez l'indicateur et conservez les preuves avant et après pour chaque pourcentage annoncé.
+
+### Vérifier une affirmation de projet
+
+Une offre fictive pour un poste débutant en opérations de sécurité demande de trier des alertes et de rédiger des notes d'escalade claires. Prenez une copie de l'exigence et une fiche de laboratoire locale avec quatre alertes synthétiques, de `A01` à `A04`. La fiche indique que `A01` et `A03` sont clôturées, `A02` est documentée pour une escalade et `A04` est en attente. La note `A02` indique `09:12` et demande un examen, car l'événement a eu lieu hors du créneau de changement autorisé dans le laboratoire. Aucun envoi d'escalade n'est enregistré.
+
+1. Reliez l'exigence à votre propre travail. La fiche d'exemple prouve l'examen de trois alertes et la rédaction d'une note d'escalade. Excluez l'alerte en attente du total des alertes traitées.
+2. Rédigez une puce. « Trié 3 alertes simulées dans un laboratoire de sécurité et documenté 1 alerte pour escalade, avec l'heure et le motif. »
+3. Vérifiez les deux chiffres dans la fiche et contrôlez l'heure et le motif dans la note. Gardez le contexte de laboratoire dans la puce. Si la note manque, supprimez la mention de l'escalade. Si l'activité est attestée mais le décompte incertain, décrivez la tâche sans chiffre.
+
+Pour votre candidature, gardez le dossier justificatif privé et ne citez que des expériences que vous pourriez expliquer en entretien. Le [guide USAJOBS du CV pour les emplois fédéraux américains](https://usajobshelp.opm.gov/hc/en-us/articles/52839989720851-How-do-I-write-a-resume-for-a-federal-job) montre comment relier les preuves aux exigences et présenter des résultats mesurés.
 
 ______
 
