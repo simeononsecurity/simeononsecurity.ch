@@ -1,7 +1,7 @@
 ---
 title: "Programmation sécurisée en Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Bonnes pratiques de programmation sécurisée en Python pour réduire les injections SQL, les scripts intersites et les autres vulnérabilités des applications."
@@ -13,7 +13,7 @@ coverCaption: "Sécurisez votre code Python et protégez vos applications contre
 ---
 ## Bonnes pratiques de programmation sécurisée en Python : assurer une sécurité robuste des applications
 
-Python est un **langage de programmation populaire**, largement utilisé pour le **développement web, l’analyse de données et l’intelligence artificielle**. À mesure que les applications Python gagnent en complexité et en usage, vous devez donner la priorité à la **sécurité des applications**. Cet article présente les **bonnes pratiques de programmation sécurisée en Python** pour renforcer cette sécurité.
+Python est un **langage de programmation populaire**, largement utilisé pour le **développement web, l’analyse de données et l’intelligence artificielle**. À mesure que les applications Python gagnent en complexité et en usage, vous devez donner la priorité à la **sécurité des applications**. Cet article présente les **bonnes pratiques de programmation sécurisée en Python** pour **renforcer cette sécurité**.
 
 ### Pourquoi la programmation sécurisée en Python est importante
 
@@ -53,9 +53,9 @@ Une application peut combiner des **pare-feu**, des **systèmes de détection d�
 
 #### Validation et assainissement des entrées
 
-La **validation** et l’**assainissement des entrées** vérifient que les données saisies sont valides et ne contiennent pas de code malveillant. Ces contrôles aident à prévenir l’**injection SQL**, les **scripts intersites (XSS)** et l’**injection de commandes**.
+La **validation des entrées** vérifie le type, la longueur et les valeurs autorisées avant traitement. Appliquez aussi la protection adaptée à la destination. Liez les valeurs SQL, encodez les sorties HTML selon le contexte et passez des listes d’arguments aux sous-processus. Consultez le [guide OWASP sur la validation des entrées](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Une application qui accepte des données de carte bancaire doit valider et assainir les entrées pour empêcher l’insertion de code destiné à voler ces données.
+Dans un formulaire de paiement, vérifiez le format et la longueur attendus. Transmettez la valeur comme donnée à l’intégration de paiement et excluez les données de carte des journaux de l’application.
 
 #### Gestion sécurisée des erreurs
 
@@ -77,9 +77,22 @@ Certaines bibliothèques peuvent présenter des vulnérabilités encore inconnue
 
 #### Éviter les pièges de sécurité courants en Python
 
-Python est un **langage dynamique** : le type d’une variable peut changer pendant l’exécution. Cette souplesse peut entraîner des problèmes tels que le **débordement de tampon** et l’**injection de chaînes**. Utilisez les fonctions intégrées de Python pour formater et concaténer les chaînes afin de limiter ces risques.
+Le typage dynamique de Python rend la validation à l’entrée importante. Évitez d’interpoler les entrées dans le SQL, même avec une chaîne f. La [liaison de paramètres de sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) transmet l’instruction SQL et ses valeurs séparément.
 
-La fonction **eval** est un autre piège. Elle permet l’exécution de code arbitraire et doit être évitée autant que possible. Préférez des solutions plus sûres, comme le **module ast** ou les **expressions régulières**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+L’exemple affiche `True` pour le nom `O'Neil` sans échapper l’apostrophe à la main. La base n’existe qu’en mémoire. Si la valeur est absente, `fetchone()` renvoie `None`.
+
+Évitez `eval()` pour les entrées non fiables. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) ne lit que les littéraux Python, mais certaines entrées épuisent la mémoire ou la pile. Pour les données structurées, limitez la taille avant d’[analyser le JSON](https://docs.python.org/3/library/json.html) et validez les champs obtenus. Une expression régulière convient à un format de texte court et bien défini.
 
 #### Sécuriser le stockage et la transmission des données
 

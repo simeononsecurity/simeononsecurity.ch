@@ -1,19 +1,19 @@
 ---
 title: "Veilig programmeren in Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Veilige programmeerpraktijken voor Python om SQL-injectie, cross-site scripting en andere kwetsbaarheden in applicaties te beperken."
 genre: ["Programmeren", "Applicatiebeveiliging", "Python-ontwikkeling", "Veilig programmeren", "Webontwikkeling", "Data-analyse", "Kunstmatige intelligentie", "Softwareontwikkeling", "Cybersecurity", "Programmeertalen"]
-tags: ["veilig programmeren", "Python", "applicatiebeveiliging", "webontwikkeling", "data-analyse", "kunstmatige intelligentie", "softwareontwikkeling", "beveiligingskwetsbaarheden", "SQL-injectie", "cross-site scripting", "bufferoverflow", "datalekken", "cyberaanvallen", "praktijken voor veilig programmeren", "gebruikerservaring", "regelgeving in de sector", "veilige authenticatie", "veilige autorisatie", "wachtwoordbeveiliging", "rolgebaseerd toegangsbeheer", "sessiebeheer", "codecontrole", "geautomatiseerde beveiligingstests", "beveiligingsupdates", "beveiligingscultuur", "programmeertalen", "applicatieontwikkeling", "best practices voor cybersecurity", "gegevensbescherming"]
+tags: ["veilig programmeren", "Python", "applicatiebeveiliging", "webontwikkeling", "data-analyse", "kunstmatige intelligentie", "softwareontwikkeling", "beveiligingskwetsbaarheden", "SQL-injectie", "cross-site scripting", "bufferoverflow", "datalekken", "cyberaanvallen", "praktijken voor veilig programmeren", "gebruikerservaring", "regelgeving in de sector", "veilige authenticatie", "veilige autorisatie", "wachtwoordbeveiliging", "rolgebaseerd toegangsbeheer", "sessiebeheer", "codecontrole", "geautomatiseerde beveiligingstests", "beveiligingsupdates", "beveiligingscultuur", "programmeertalen", "applicatieontwikkeling", "aanbevolen werkwijzen voor cybersecurity", "gegevensbescherming"]
 cover: "/img/cover/best-practices-for-secure-coding-in-python.webp"
 coverAlt: "Een softwareontwikkelaar werkt aan een hightech werkplek, omringd door holografische schermen met Python-code en beveiligingsconcepten. De levendige kleuren tegen een donkere achtergrond benadrukken veilig programmeren."
 coverCaption: "Beveilig je Python-code en bescherm je applicaties tegen cyberdreigingen."
 ---
-## Best practices voor veilig programmeren in Python: robuuste applicatiebeveiliging
+## Aanbevolen werkwijzen voor veilig programmeren in Python: robuuste applicatiebeveiliging {#best-practices-voor-veilig-programmeren-in-python-robuuste-applicatiebeveiliging}
 
-Python is een **populaire programmeertaal** voor **webontwikkeling, data-analyse en kunstmatige intelligentie**. Python-applicaties worden steeds complexer en breder ingezet. Daarom moet je **applicatiebeveiliging** prioriteit geven. Dit artikel behandelt **best practices voor veilig programmeren in Python** om **robuuste applicatiebeveiliging** te ondersteunen.
+Python is een **populaire programmeertaal** voor **webontwikkeling, data-analyse en kunstmatige intelligentie**. Python-applicaties worden steeds complexer en breder ingezet. Daarom moet je **applicatiebeveiliging** prioriteit geven. Dit artikel behandelt **aanbevolen werkwijzen voor veilig programmeren in Python** om **robuuste applicatiebeveiliging** te ondersteunen.
 
 ### Waarom veilig programmeren in Python belangrijk is
 
@@ -53,9 +53,9 @@ Een applicatie kan bijvoorbeeld **firewalls**, **inbraakdetectiesystemen** en **
 
 #### Invoer valideren en opschonen
 
-**Invoervalidatie** en **opschoning** controleren of gebruikersinvoer geldig is en geen schadelijke code bevat. Daarmee kunnen ontwikkelaars kwetsbaarheden zoals **SQL-injectie**, **cross-site scripting (XSS)** en **opdrachtinjectie** helpen voorkomen.
+**Invoervalidatie** controleert vóór verwerking het verwachte type, de lengte en toegestane waarden. Gebruik ook de bescherming die bij de bestemming hoort. Bind SQL-waarden, codeer HTML-uitvoer volgens de context en geef argumentlijsten door aan subprocessen. Zie de [OWASP-richtlijn voor invoervalidatie](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Een applicatie die creditcardgegevens accepteert, moet invoer valideren en opschonen. Zo voorkom je dat aanvallers code invoegen die de creditcardgegevens steelt.
+Controleer in een betaalformulier de verwachte vorm en lengte. Geef de waarde als gegevens door aan de betaalintegratie en houd kaartgegevens uit de toepassingslogboeken.
 
 #### Fouten veilig afhandelen
 
@@ -63,11 +63,11 @@ Bij **veilige foutafhandeling** worden fouten en uitzonderingen zo verwerkt dat 
 
 Een foutmelding met het databaseschema geeft een aanvaller bijvoorbeeld waardevolle informatie en maakt een aanval eenvoudiger. Foutmeldingen moeten gebruikers helpen het probleem te begrijpen zonder gevoelige details te onthullen.
 
-Deze principes helpen applicaties minder kwetsbaar te maken voor **cyberaanvallen**. Houd beveiliging steeds in gedachten en volg best practices om applicaties te beschermen.
+Deze principes helpen applicaties minder kwetsbaar te maken voor **cyberaanvallen**. Houd beveiliging steeds in gedachten en volg aanbevolen werkwijzen om applicaties te beschermen.
 
-### Specifieke best practices voor Python-beveiliging
+### Specifieke aanbevolen werkwijzen voor Python-beveiliging {#specifieke-best-practices-voor-python-beveiliging}
 
-De principes hierboven gelden voor elke programmeertaal. Houd bij Python ook rekening met deze specifieke best practices.
+De principes hierboven gelden voor elke programmeertaal. Houd bij Python ook rekening met deze specifieke aanbevolen werkwijzen.
 
 #### Veilige bibliotheken en modules gebruiken
 
@@ -77,23 +77,36 @@ Sommige bibliotheken bevatten kwetsbaarheden die nog niet zijn ontdekt. Volg bev
 
 #### Veelvoorkomende Python-valkuilen vermijden
 
-Python is een **dynamische taal**. Variabelen kunnen tijdens uitvoering van type veranderen. Die flexibiliteit kan tot beveiligingsproblemen leiden, zoals **bufferoverflow** en **stringinjectie**. Gebruik de ingebouwde functies van Python voor tekenreeksopmaak en -samenvoeging om deze kwetsbaarheden te helpen voorkomen.
+Door de dynamische typen van Python is invoercontrole belangrijk. Voeg invoer ook met f-strings niet rechtstreeks toe aan SQL. Met [parameterbinding in sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) geef je de SQL-opdracht en de waarden afzonderlijk door.
 
-Vermijd ook de functie **eval** waar mogelijk. Die maakt willekeurige code-uitvoering mogelijk. Kies veiligere alternatieven, zoals de **ast-module** of **reguliere expressies**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+Het voorbeeld drukt `True` af voor de achternaam `O'Neil`, zonder de apostrof handmatig te maskeren. De database staat alleen in het geheugen. Voor een afwezige waarde retourneert `fetchone()` de waarde `None`.
+
+Vermijd `eval()` bij onbetrouwbare invoer. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) leest alleen Python-literalen, maar sommige invoer put het geheugen of de stack uit. Beperk bij gestructureerde gegevens de omvang vóór het [inlezen van JSON](https://docs.python.org/3/library/json.html) en valideer de velden. Een reguliere expressie past bij een klein, duidelijk afgebakend tekstformaat.
 
 #### Gegevensopslag en -overdracht beveiligen
 
 Aanvallers richten zich vaak op gegevensopslag en -overdracht. Gebruik voor opgeslagen gegevens **sterke versleutelingsalgoritmen** en veilige opslag, zoals een **wachtwoordmanager**. Verzend gegevens altijd via een beveiligd kanaal, zoals **HTTPS**.
 
-Beoordeel ook de beveiliging van **diensten en API's van derden** die gegevens opslaan of verzenden. Onderzoek deze diensten grondig en controleer of ze best practices volgen en voldoen aan relevante regelgeving, zoals **GDPR** of **HIPAA**.
+Beoordeel ook de beveiliging van **diensten en API's van derden** die gegevens opslaan of verzenden. Onderzoek deze diensten grondig en controleer of ze aanbevolen werkwijzen volgen en voldoen aan relevante regelgeving, zoals **GDPR** of **HIPAA**.
 
-Met deze Python-specifieke best practices kunnen ontwikkelaars kwetsbaarheden in hun code helpen beperken en gevoelige gegevens tegen aanvallers beschermen.
+Met deze Python-specifieke aanbevolen werkwijzen kunnen ontwikkelaars kwetsbaarheden in hun code helpen beperken en gevoelige gegevens tegen aanvallers beschermen.
 
 ### Veilige authenticatie en autorisatie implementeren
 
-Authenticatie en autorisatie zijn essentiële onderdelen van webapplicatiebeveiliging. **Authenticatie** controleert de identiteit van een gebruiker. **Autorisatie** verleent toegang op basis van diens rechten. Dit zijn best practices voor veilige authenticatie en autorisatie in Python.
+Authenticatie en autorisatie zijn essentiële onderdelen van webapplicatiebeveiliging. **Authenticatie** controleert de identiteit van een gebruiker. **Autorisatie** verleent toegang op basis van diens rechten. Dit zijn aanbevolen werkwijzen voor veilige authenticatie en autorisatie in Python.
 
-#### Best practices voor wachtwoordbeveiliging
+#### Aanbevolen werkwijzen voor wachtwoordbeveiliging {#best-practices-voor-wachtwoordbeveiliging}
 
 Wachtwoorden zijn een gangbare authenticatiemethode. Gebruik sterk wachtwoordbeleid, zoals minimale lengtes, complexiteitsregels en vervaltermijnen. Sla wachtwoorden veilig op met **hashing** en **salting**.
 
@@ -119,7 +132,7 @@ Ook met goede veilige programmeerpraktijken kunnen kwetsbaarheden in een applica
 
 #### Codebeoordeling voor beveiliging
 
-**Codebeoordelingen** zijn een essentieel onderdeel van softwareontwikkeling. Beoordeel code met aandacht voor beveiliging om kwetsbaarheden te vinden en op te lossen. Codebeoordelingen helpen ontwikkelaars ook om **principes voor veilig programmeren** en best practices te volgen.
+**Codebeoordelingen** zijn een essentieel onderdeel van softwareontwikkeling. Beoordeel code met aandacht voor beveiliging om kwetsbaarheden te vinden en op te lossen. Codebeoordelingen helpen ontwikkelaars ook om **principes voor veilig programmeren** en aanbevolen werkwijzen te volgen.
 
 Zoek tijdens een beoordeling naar kwetsbaarheden zoals **SQL-injectie** en **cross-site scripting (XSS)**. Controleer ook of gevoelige gegevens goed versleuteld zijn en of toegangscontroles onbevoegde toegang voorkomen.
 
@@ -145,4 +158,4 @@ Regelmatige codecontroles en updates, beveiligingsgerichte codebeoordelingen, ge
 
 ### Een beveiligingscultuur in Python-ontwikkeling opbouwen
 
-**Veilige programmeerpraktijken** zijn essentieel voor applicatiebeveiliging. Volg de best practices uit dit artikel en bouw beveiliging in het ontwikkelproces in om robuuste applicatiebeveiliging te ondersteunen.
+**Veilige programmeerpraktijken** zijn essentieel voor applicatiebeveiliging. Volg de aanbevolen werkwijzen uit dit artikel en bouw beveiliging in het ontwikkelproces in om robuuste applicatiebeveiliging te ondersteunen.

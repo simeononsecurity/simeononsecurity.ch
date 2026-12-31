@@ -1,7 +1,7 @@
 ---
 title: "Bezpieczne programowanie w Pythonie"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Praktyki bezpiecznego programowania w Pythonie, które ograniczają ryzyko wstrzyknięcia SQL, cross-site scripting i innych podatności aplikacji."
@@ -53,9 +53,9 @@ Aplikacja może łączyć **zapory sieciowe**, **systemy wykrywania włamań** i
 
 #### Walidacja i oczyszczanie danych wejściowych
 
-**Walidacja** i **oczyszczanie danych wejściowych** sprawdzają, czy dane użytkownika są poprawne i wolne od złośliwego kodu. Pomaga to zapobiegać takim podatnościom jak **wstrzyknięcie SQL**, **cross-site scripting (XSS)** i **wstrzyknięcie polecenia**.
+**Walidacja danych wejściowych** sprawdza typ, długość i dozwolone wartości przed przetwarzaniem. Zastosuj również zabezpieczenie właściwe dla miejsca użycia danych. Wiąż wartości SQL, koduj dane wyjściowe HTML zależnie od kontekstu i przekazuj listy argumentów podprocesom. Zobacz [wskazówki OWASP dotyczące walidacji](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Aplikacja przyjmująca dane karty kredytowej powinna je walidować i oczyszczać, aby napastnicy nie mogli wstrzyknąć kodu kradnącego te informacje.
+W formularzu płatności sprawdź oczekiwany format i długość. Przekaż wartość jako dane do integracji płatniczej i nie zapisuj danych karty w dziennikach aplikacji.
 
 #### Bezpieczna obsługa błędów
 
@@ -77,9 +77,22 @@ Niektóre biblioteki mogą zawierać jeszcze nieodkryte podatności. Śledź kom
 
 #### Unikaj typowych pułapek bezpieczeństwa w Pythonie
 
-Python to **język dynamiczny**, w którym typ zmiennej może zmienić się w czasie działania. Ta elastyczność może prowadzić do problemów takich jak **przepełnienie bufora** i **wstrzyknięcie ciągu znaków**. Korzystaj z wbudowanych funkcji formatowania i łączenia ciągów znaków, aby ograniczyć te zagrożenia.
+Przy dynamicznych typach Pythona sprawdzaj wartości na wejściu. Nie wstawiaj danych wejściowych do SQL, nawet za pomocą f-stringów. [Wiązanie parametrów w sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) przekazuje zapytanie SQL i wartości oddzielnie.
 
-Unikaj też funkcji **eval**, która umożliwia wykonanie dowolnego kodu. Zamiast niej wybieraj bezpieczniejsze rozwiązania, takie jak **moduł ast** lub **wyrażenia regularne**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+Przykład wypisuje `True` dla nazwiska `O'Neil` bez ręcznego maskowania apostrofu. Baza istnieje wyłącznie w pamięci. Gdy nie ma wartości, `fetchone()` zwraca `None`.
+
+Unikaj `eval()` dla niezaufanych danych. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) analizuje tylko literały Pythona, ale niektóre dane wyczerpują pamięć lub stos. Dla danych strukturalnych ogranicz rozmiar danych przed [analizą JSON](https://docs.python.org/3/library/json.html) i sprawdź pola. Wyrażenie regularne sprawdza się w małym, ściśle określonym formacie tekstu.
 
 #### Zabezpiecz przechowywanie i przesyłanie danych
 

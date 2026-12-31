@@ -1,7 +1,7 @@
 ---
 title: "Pythonで安全にコーディングするためのベストプラクティス"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "SQLインジェクション、クロスサイトスクリプティングなど、アプリケーションの脆弱性を減らすPythonの安全なコーディング手法。"
@@ -53,9 +53,9 @@ Pythonでよく見られる脆弱性の一つが**SQLインジェクション**�
 
 #### 入力の検証と無害化
 
-**入力の検証**と**無害化**では、ユーザー入力が正しく、悪意あるコードを含まないことを確認します。**SQLインジェクション**、**クロスサイトスクリプティング（XSS）**、**コマンドインジェクション**などの脆弱性を防ぐのに役立ちます。
+**入力検証**では、処理する前に型、長さ、許可された値を確認します。渡す先に応じた対策も適用します。SQLでは値をバインドし、HTMLでは文脈に合う出力エンコードを行い、サブプロセスには引数のリストを渡します。[OWASP の入力検証ガイド](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)を参照してください。
 
-クレジットカード情報を受け取るアプリケーションは、入力を検証して無害化し、攻撃者が情報を盗むコードを挿入できないようにします。
+決済フォームでは入力の書式と長さを確認します。決済連携に値をデータとして渡し、カード情報をアプリケーションのログに残さないようにします。
 
 #### エラーの安全な処理
 
@@ -77,9 +77,22 @@ Pythonの利点の一つは、豊富なライブラリとモジュールです�
 
 #### Pythonでよくあるセキュリティ上の落とし穴を避ける
 
-Pythonは**動的言語**です。変数の型は実行中に変わることがあります。この柔軟性は、**バッファオーバーフロー**や**文字列インジェクション**などの問題につながる場合があります。Python組み込みの文字列書式設定や連結機能を使い、こうした脆弱性を防ぎましょう。
+Python は動的型付けのため、値を受け取る境界で検証します。f文字列でも入力を SQL に埋め込まないでください。[sqlite3 のパラメーターバインド](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries)なら SQL 文と値を分けて渡せます。
 
-もう一つの落とし穴は**eval**関数です。任意のコードを実行できるため、できる限り避けてください。代わりに**astモジュール**や**正規表現**など、安全性の高い方法を使いましょう。
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+姓 `O'Neil` を使うこの例では、アポストロフィを手作業でエスケープせずに `True` が表示されます。データベースはメモリー内だけにあります。値がなければ `fetchone()` は `None` を返します。
+
+信頼できない入力に `eval()` を使わないでください。[ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) は Python のリテラルのみを解析しますが、入力によってはメモリーやスタックを使い果たします。構造化データは [JSON の解析](https://docs.python.org/3/library/json.html)前に入力サイズを制限し、各項目を検証します。小さく明確なテキスト形式には正規表現が適しています。
 
 #### データの保存と転送を保護する
 

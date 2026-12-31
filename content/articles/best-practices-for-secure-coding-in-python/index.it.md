@@ -1,7 +1,7 @@
 ---
 title: "Programmazione sicura in Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Pratiche di programmazione sicura in Python per ridurre le iniezioni SQL, il cross-site scripting e altre vulnerabilità delle applicazioni."
@@ -53,9 +53,9 @@ Un’applicazione può combinare **firewall**, **sistemi di rilevamento delle in
 
 #### Convalida e sanificazione degli input
 
-La **convalida** e la **sanificazione degli input** verificano che i dati inseriti dagli utenti siano validi e privi di codice dannoso. Aiutano a prevenire vulnerabilità comuni come **iniezione SQL**, **cross-site scripting (XSS)** e **iniezione di comandi**.
+La **validazione degli input** controlla tipo, lunghezza e valori ammessi prima dell’elaborazione. Applica anche le difese adatte alla destinazione. Usa parametri SQL, codifica l’output HTML secondo il contesto e passa elenchi di argomenti ai sottoprocessi. Consulta la [guida OWASP alla validazione degli input](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Un’applicazione che raccoglie i dati di una carta di credito dovrebbe convalidarli e sanificarli, impedendo agli aggressori di inserire codice che li sottragga.
+In un modulo di pagamento, verifica formato e lunghezza previsti. Passa il valore come dato all’integrazione di pagamento e tieni i dati della carta fuori dai registri dell’applicazione.
 
 #### Gestione sicura degli errori
 
@@ -77,9 +77,22 @@ Alcune librerie possono avere vulnerabilità non ancora scoperte. Segui gli avvi
 
 #### Evitare le insidie di sicurezza più comuni in Python
 
-Python è un **linguaggio dinamico**: il tipo delle variabili può cambiare durante l’esecuzione. Questa flessibilità può causare problemi come **buffer overflow** e **iniezione di stringhe**. Usa le funzioni integrate di Python per formattare e concatenare le stringhe, riducendo queste vulnerabilità.
+I tipi dinamici di Python rendono importante verificare i valori in ingresso. Evita di interpolare gli input nell’SQL anche con una stringa f. Con il [collegamento dei parametri in sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries), l’istruzione SQL e i valori vengono passati separatamente.
 
-Un’altra insidia è la funzione **eval**, che consente l’esecuzione di codice arbitrario. Evitala quando possibile e preferisci alternative più sicure, come il **modulo ast** o le **espressioni regolari**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+L’esempio stampa `True` per il cognome `O'Neil` senza eseguire l’escape dell’apostrofo a mano. Il database esiste solo in memoria. Se il valore manca, `fetchone()` restituisce `None`.
+
+Evita `eval()` con input non attendibili. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) analizza solo valori letterali Python, ma alcuni input esauriscono memoria o stack. Per dati strutturati limita la dimensione prima dell’[analisi del JSON](https://docs.python.org/3/library/json.html) e convalida i campi. Un’espressione regolare è adatta a un formato testuale piccolo e ben definito.
 
 #### Proteggere l’archiviazione e la trasmissione dei dati
 

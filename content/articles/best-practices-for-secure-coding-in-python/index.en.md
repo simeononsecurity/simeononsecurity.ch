@@ -1,7 +1,7 @@
 ---
 title: "Secure Coding in Python"
 date: 2023-06-25
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Python secure-coding practices for reducing SQL injection, cross-site scripting, and other application vulnerabilities."
@@ -56,9 +56,9 @@ For instance, an application can have multiple layers of security, such as **fir
 
 #### Input Validation and Sanitization
 
-**Input validation** and **sanitization** involve checking user input to ensure that it is valid and free of malicious code. By doing so, developers can help prevent common security vulnerabilities such as **SQL injection**, **cross-site scripting (XSS)**, and **command injection**.
+**Input validation** checks the expected type, length, and allowed values before processing. Apply the defense for the destination too. Use bound values for SQL, context-appropriate output encoding for HTML, and argument lists for subprocesses. See the [OWASP input validation guidance](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-For example, an application that allows users to enter their credit card information should validate and sanitize the input to prevent attackers from injecting malicious code that can steal the credit card information.
+For a payment form, check the expected shape and length of the input. Pass the value as data through the payment integration and keep card details out of application logs.
 
 #### Secure Error Handling
 
@@ -80,9 +80,22 @@ It is also important to note that some libraries may have security vulnerabiliti
 
 #### Avoiding Common Python Security Pitfalls
 
-Python is a **dynamic language**, which means that variables can change type during runtime. This flexibility can lead to common security pitfalls such as **buffer overflow** and **string injection**. Developers should use Python's built-in string formatting and concatenation functions to avoid these security vulnerabilities.
+Python's dynamic types make it important to validate values at the boundary. Avoid interpolating input into SQL, even with an f-string. With [Python's sqlite3 parameter binding](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries), the SQL statement and its values travel separately.
 
-Another common security pitfall in Python is the use of the **eval** function. This function allows arbitrary code execution and should be avoided whenever possible. Instead, developers should use safer alternatives such as the **ast module** or **regular expressions**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+The example prints `True` for the ordinary surname `O'Neil` without escaping its apostrophe by hand. The database exists only in memory. An absent value returns `None` from `fetchone()`.
+
+Avoid `eval()` on untrusted input. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) limits parsing to Python literals but still risks exhausting memory or the stack on some inputs. For structured data, bound the input size before [JSON parsing](https://docs.python.org/3/library/json.html) and validate the resulting fields. A regular expression fits a small, well-defined text format.
 
 #### Securing Data Storage and Transmission
 

@@ -1,19 +1,19 @@
 ---
 title: "Sicher programmieren mit Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Praktiken für sicheres Programmieren mit Python, um SQL-Injection, Cross-Site-Scripting und andere Anwendungsschwachstellen zu verringern."
 genre: ["Programmierung", "Anwendungssicherheit", "Python-Entwicklung", "Sicheres Programmieren", "Webentwicklung", "Datenanalyse", "Künstliche Intelligenz", "Softwareentwicklung", "Cybersicherheit", "Programmiersprachen"]
-tags: ["sicheres Programmieren", "Python", "Anwendungssicherheit", "Webentwicklung", "Datenanalyse", "künstliche Intelligenz", "Softwareentwicklung", "Sicherheitsschwachstellen", "SQL-Injection", "Cross-Site-Scripting", "Pufferüberlauf", "Datenschutzverletzungen", "Cyberangriffe", "Praktiken für sicheres Programmieren", "Benutzererfahrung", "Branchenvorschriften", "sichere Authentifizierung", "sichere Autorisierung", "Passwortsicherheit", "rollenbasierte Zugriffskontrolle", "Sitzungsverwaltung", "Codeprüfung", "automatisierte Sicherheitstests", "Sicherheitsupdates", "Sicherheitskultur", "Programmiersprachen", "Anwendungsentwicklung", "Best Practices für Cybersicherheit", "Datenschutz"]
+tags: ["sicheres Programmieren", "Python", "Anwendungssicherheit", "Webentwicklung", "Datenanalyse", "künstliche Intelligenz", "Softwareentwicklung", "Sicherheitsschwachstellen", "SQL-Injection", "Cross-Site-Scripting", "Pufferüberlauf", "Datenschutzverletzungen", "Cyberangriffe", "Praktiken für sicheres Programmieren", "Benutzererfahrung", "Branchenvorschriften", "sichere Authentifizierung", "sichere Autorisierung", "Passwortsicherheit", "rollenbasierte Zugriffskontrolle", "Sitzungsverwaltung", "Codeprüfung", "automatisierte Sicherheitstests", "Sicherheitsupdates", "Sicherheitskultur", "Programmiersprachen", "Anwendungsentwicklung", "bewährte Verfahren für Cybersicherheit", "Datenschutz"]
 cover: "/img/cover/best-practices-for-secure-coding-in-python.webp"
 coverAlt: "Ein Softwareentwickler arbeitet an einem Hightech-Arbeitsplatz, umgeben von holografischen Anzeigen mit Python-Code und Sicherheitskonzepten. Leuchtende Farben vor dunklem Hintergrund betonen den Fokus auf sicheres Programmieren."
 coverCaption: "Sichere deinen Python-Code und schütze deine Anwendungen vor Cyberbedrohungen."
 ---
-## Best Practices für sicheres Programmieren mit Python: robuste Anwendungssicherheit
+## Bewährte verfahren für sicheres Programmieren mit Python: robuste Anwendungssicherheit {#best-practices-für-sicheres-programmieren-mit-python-robuste-anwendungssicherheit}
 
-Python ist eine **beliebte Programmiersprache** und wird häufig für **Webentwicklung, Datenanalyse und künstliche Intelligenz** eingesetzt. Da Python-Anwendungen komplexer und verbreiteter werden, muss **Anwendungssicherheit** Priorität haben. Dieser Artikel erläutert **Best Practices für sicheres Programmieren mit Python**, damit du eine **robuste Anwendungssicherheit** erreichst.
+Python ist eine **beliebte Programmiersprache** und wird häufig für **Webentwicklung, Datenanalyse und künstliche Intelligenz** eingesetzt. Da Python-Anwendungen komplexer und verbreiteter werden, muss **Anwendungssicherheit** Priorität haben. Dieser Artikel erläutert **bewährte Verfahren für sicheres Programmieren mit Python**, damit du eine **robuste Anwendungssicherheit** erreichst.
 
 ### Warum sicheres Programmieren mit Python wichtig ist
 
@@ -53,9 +53,9 @@ Eine Anwendung kann beispielsweise **Firewalls**, **Systeme zur Angriffserkennun
 
 #### Eingaben validieren und bereinigen
 
-Bei der **Validierung** und **Bereinigung von Eingaben** wird geprüft, ob Benutzereingaben gültig und frei von schädlichem Code sind. Das hilft, Schwachstellen wie **SQL-Injection**, **Cross-Site-Scripting (XSS)** und **Befehlsinjektion** zu verhindern.
+Die **Eingabevalidierung** prüft Typ, Länge und zulässige Werte vor der Verarbeitung. Wenden Sie zusätzlich die zum Ziel passende Schutzmaßnahme an. Binden Sie SQL-Werte, kodieren Sie HTML-Ausgaben ihrem Kontext entsprechend und übergeben Sie Argumentlisten an Unterprozesse. Siehe die [OWASP-Empfehlungen zur Eingabevalidierung](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Eine Anwendung, die Kreditkartendaten annimmt, sollte Eingaben validieren und bereinigen. So können Angreifer keinen Code einschleusen, der die Kartendaten stiehlt.
+Prüfen Sie in einem Zahlungsformular das erwartete Format und die Länge. Übergeben Sie den Wert als Daten an die Zahlungsintegration und halten Sie Kartendaten aus den Anwendungsprotokollen heraus.
 
 #### Fehler sicher behandeln
 
@@ -63,9 +63,9 @@ Bei der **sicheren Fehlerbehandlung** werden Fehler und Ausnahmen so verarbeitet
 
 Eine Meldung, die das Datenbankschema preisgibt, kann einem Angreifer wertvolle Hinweise für einen erfolgreichen Angriff geben. Fehlermeldungen sollten das Problem erklären, ohne vertrauliche Einzelheiten zu verraten.
 
-Diese Prinzipien helfen dabei, Anwendungen weniger anfällig für **Cyberangriffe** zu machen. Berücksichtige Sicherheit beim Programmieren und halte dich an Best Practices.
+Diese Prinzipien helfen dabei, Anwendungen weniger anfällig für **Cyberangriffe** zu machen. Berücksichtige Sicherheit beim Programmieren und halte dich an bewährte Verfahren.
 
-### Python-spezifische Best Practices für Sicherheit
+### Python-spezifische bewährte Verfahren für Sicherheit {#python-spezifische-best-practices-für-sicherheit}
 
 Die genannten Prinzipien gelten für alle Programmiersprachen. Beim Schreiben von Python-Code solltest du außerdem die folgenden Python-spezifischen Praktiken beachten.
 
@@ -77,15 +77,28 @@ Manche Bibliotheken enthalten Schwachstellen, die noch nicht entdeckt wurden. Ve
 
 #### Häufige Python-Sicherheitsfallen vermeiden
 
-Python ist eine **dynamische Sprache**. Variablen können ihren Typ zur Laufzeit ändern. Diese Flexibilität kann Sicherheitsprobleme wie **Pufferüberlauf** und **String-Injection** begünstigen. Nutze Pythons eingebaute Funktionen zur Formatierung und Verkettung von Zeichenfolgen, um diese Risiken zu senken.
+Bei dynamischen Python-Typen ist die Prüfung an der Eingabegrenze wichtig. Setzen Sie Eingaben auch mit f-Strings nicht direkt in SQL ein. Die [Parameterbindung in sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) übergibt SQL-Anweisung und Werte getrennt.
 
-Eine weitere häufige Falle ist die Funktion **eval**. Sie ermöglicht die Ausführung beliebigen Codes und sollte möglichst vermieden werden. Nutze stattdessen sicherere Alternativen wie das **ast-Modul** oder **reguläre Ausdrücke**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+Beim Nachnamen `O'Neil` gibt das Beispiel `True` aus, ohne den Apostroph von Hand zu maskieren. Die Datenbank liegt nur im Arbeitsspeicher. Fehlt der Wert, liefert `fetchone()` den Wert `None`.
+
+Vermeiden Sie `eval()` bei nicht vertrauenswürdigen Eingaben. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) liest nur Python-Literale, doch manche Eingaben erschöpfen Speicher oder Stapel. Begrenzen Sie bei strukturierten Daten die Eingabegröße vor dem [Einlesen von JSON](https://docs.python.org/3/library/json.html) und prüfen Sie die Felder. Ein regulärer Ausdruck eignet sich für ein kleines, klar definiertes Textformat.
 
 #### Speicherung und Übertragung von Daten schützen
 
 Angreifer zielen häufig auf die Speicherung und Übertragung von Daten. Schütze gespeicherte Daten mit **starken Verschlüsselungsalgorithmen** und sicheren Speicherlösungen wie einem **Passwortmanager**. Übertrage Daten immer über einen sicheren Kanal wie **HTTPS**.
 
-Prüfe auch die Sicherheit von **Drittanbieterdiensten und APIs**, die Daten übertragen oder speichern. Recherchiere diese Dienste sorgfältig und stelle sicher, dass sie Best Practices befolgen und einschlägige Vorschriften wie **GDPR** oder **HIPAA** einhalten.
+Prüfe auch die Sicherheit von **Drittanbieterdiensten und APIs**, die Daten übertragen oder speichern. Recherchiere diese Dienste sorgfältig und stelle sicher, dass sie bewährte Verfahren befolgen und einschlägige Vorschriften wie **GDPR** oder **HIPAA** einhalten.
 
 Mit diesen Python-spezifischen Praktiken können Entwickler das Risiko von Schwachstellen im Code verringern und sensible Daten vor Angreifern schützen.
 
@@ -93,7 +106,7 @@ Mit diesen Python-spezifischen Praktiken können Entwickler das Risiko von Schwa
 
 Authentifizierung und Autorisierung sind zentrale Bestandteile der Sicherheit von Webanwendungen. **Authentifizierung** überprüft die Identität eines Nutzers. **Autorisierung** gewährt Zugriff anhand seiner Berechtigungen. Die folgenden Praktiken helfen, beides in Python sicher umzusetzen.
 
-#### Best Practices für Passwortsicherheit
+#### Bewährte verfahren für Passwortsicherheit {#best-practices-für-passwortsicherheit}
 
 Passwörter sind ein gängiges Authentifizierungsverfahren. Verwende starke Passwortregeln, etwa Mindestlänge, Komplexitätsanforderungen und Ablaufzeiten. Speichere Passwörter mit **Hashing** und **Salting** sicher.
 
@@ -119,7 +132,7 @@ Auch bei guten sicheren Programmierpraktiken können Schwachstellen in eine Anwe
 
 #### Sicherheitsorientierte Codeprüfung
 
-**Codeprüfungen** gehören wesentlich zur Softwareentwicklung. Prüfe Code mit Blick auf Sicherheit, um Schwachstellen zu finden und zu beheben. Codeprüfungen helfen Entwicklern außerdem, **Prinzipien für sicheres Programmieren** und Best Practices einzuhalten.
+**Codeprüfungen** gehören wesentlich zur Softwareentwicklung. Prüfe Code mit Blick auf Sicherheit, um Schwachstellen zu finden und zu beheben. Codeprüfungen helfen Entwicklern außerdem, **Prinzipien für sicheres Programmieren** und bewährte Verfahren einzuhalten.
 
 Achte bei einer Prüfung auf häufige Schwachstellen wie **SQL-Injection** und **Cross-Site-Scripting-(XSS)-Angriffe**. Stelle außerdem sicher, dass sensible Daten korrekt verschlüsselt sind und Zugriffskontrollen unbefugten Zugriff verhindern.
 
@@ -145,4 +158,4 @@ Regelmäßige Codeprüfungen und Updates, sicherheitsorientierte Reviews, automa
 
 ### Eine Sicherheitskultur in der Python-Entwicklung aufbauen
 
-**Sichere Programmierpraktiken** sind ein wesentlicher Bestandteil der Anwendungssicherheit. Befolge die beschriebenen Best Practices und verankere Sicherheit im Entwicklungsprozess, um robuste Anwendungen zu schaffen.
+**Sichere Programmierpraktiken** sind ein wesentlicher Bestandteil der Anwendungssicherheit. Befolge die beschriebenen bewährte Verfahren und verankere Sicherheit im Entwicklungsprozess, um robuste Anwendungen zu schaffen.

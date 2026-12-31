@@ -1,7 +1,7 @@
 ---
 title: "Codare securizată în Python: Cele mai bune practici pentru securitatea robustă a aplicațiilor"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Învățați cele mai bune practici de codare securizată în Python pentru a asigura securitatea robustă a aplicațiilor și pentru a vă proteja împotriva vulnerabilităților precum injecția SQL și scriptingul cross-site."
@@ -14,7 +14,7 @@ coverCaption: "Securizați codul Python și protejați aplicațiile împotriva a
 
 ## Cele mai bune practici pentru codarea securizată în Python: Asigurarea securității robuste a aplicațiilor
 
-Python este un **limbaj de programare popular** care este utilizat pe scară largă pentru **dezvoltare web, analiză de date și inteligență artificială**. Pe măsură ce aplicațiile Python devin tot mai complexe și mai răspândite, este esențial să se acorde prioritate **securității aplicațiilor**. Acest articol prezintă cele mai bune practici de programare securizată în Python pentru a asigura o securitate robustă a aplicațiilor.
+Python este un **limbaj de programare popular** care este utilizat pe scară largă pentru **dezvoltare web, analiză de date și inteligență artificială**. Pe măsură ce aplicațiile Python devin tot mai complexe și mai răspândite, este esențial să se acorde prioritate **securității aplicațiilor**. Acest articol prezintă **cele mai bune practici de programare securizată în Python** pentru a asigura **o securitate robustă a aplicațiilor**.
 
 ### Înțelegerea importanței codificării securizate în Python
 
@@ -56,9 +56,9 @@ De exemplu, o aplicație poate avea mai multe straturi de securitate, cum ar fi 
 
 #### Validarea și igienizarea intrărilor (Input Validation and Sanitization)
 
-**Validarea intrărilor** și **sanitizarea** implică verificarea intrărilor utilizatorului pentru a se asigura că acestea sunt valide și nu conțin coduri malițioase. Procedând astfel, dezvoltatorii pot contribui la prevenirea vulnerabilităților de securitate comune, cum ar fi **Injectarea SQL**, **Scripting încrucișat pe site (XSS)** și **Injectarea de comenzi**.
+**Validarea datelor de intrare** verifică tipul, lungimea și valorile permise înainte de prelucrare. Aplică și protecția potrivită destinației. Leagă valorile SQL de parametri, codifică ieșirea HTML conform contextului și transmite liste de argumente subproceselor. Consultă [ghidul OWASP de validare a intrărilor](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-De exemplu, o aplicație care permite utilizatorilor să introducă informațiile despre cardul de credit ar trebui să valideze și să igienizeze datele de intrare pentru a împiedica atacatorii să injecteze cod malițios care poate fura informațiile despre cardul de credit.
+Într-un formular de plată, verifică formatul și lungimea așteptate. Transmite valoarea ca date integrării de plată și ține detaliile cardului în afara jurnalelor aplicației.
 
 #### Gestionarea sigură a erorilor
 
@@ -80,9 +80,22 @@ De asemenea, este important de reținut că unele biblioteci pot avea vulnerabil
 
 #### Evitarea capcanelor comune de securitate Python
 
-Python este un **limbaj dinamic**, ceea ce înseamnă că variabilele își pot schimba tipul în timpul execuției. Această flexibilitate poate duce la capcane de securitate comune, cum ar fi **buffer overflow** și **string injection**. Dezvoltatorii ar trebui să utilizeze funcțiile încorporate de formatare și concatenare a șirurilor de caractere din Python pentru a evita aceste vulnerabilități de securitate.
+Tipurile dinamice din Python fac importantă validarea valorilor la intrare. Evită interpolarea intrărilor în SQL, inclusiv prin șiruri f. Cu [legarea parametrilor în sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries), instrucțiunea SQL și valorile sunt transmise separat.
 
-O altă capcană de securitate comună în Python este utilizarea funcției **eval**. Această funcție permite executarea arbitrară a codului și ar trebui evitată ori de câte ori este posibil. În schimb, dezvoltatorii ar trebui să utilizeze alternative mai sigure, cum ar fi **modululast** sau **expresii regulate**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+Exemplul afișează `True` pentru numele `O'Neil` fără a proteja manual apostroful. Baza de date există numai în memorie. Dacă valoarea lipsește, `fetchone()` întoarce `None`.
+
+Evită `eval()` pentru intrări nefiabile. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) analizează numai literali Python, dar unele intrări epuizează memoria sau stiva. Pentru date structurate limitează dimensiunea înainte de [parsarea JSON](https://docs.python.org/3/library/json.html) și validează câmpurile rezultate. O expresie regulată se potrivește unui format de text mic și bine definit.
 
 #### Securizarea stocării și transmiterii datelor
 

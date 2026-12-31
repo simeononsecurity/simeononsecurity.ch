@@ -1,7 +1,7 @@
 ---
 title: "Programação segura em Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Práticas de programação segura em Python para reduzir injeção de SQL, cross-site scripting e outras vulnerabilidades de aplicações."
@@ -13,7 +13,7 @@ coverCaption: "Proteja seu código Python e suas aplicações contra ameaças ci
 ---
 ## Melhores práticas de programação segura em Python: garantir a segurança robusta das aplicações
 
-Python é uma **linguagem de programação popular**, usada amplamente em **desenvolvimento web, análise de dados e inteligência artificial**. À medida que as aplicações Python se tornam mais complexas e comuns, você precisa priorizar a **segurança das aplicações**. Este artigo apresenta **melhores práticas de programação segura em Python** para ajudar a manter a segurança robusta das aplicações.
+Python é uma **linguagem de programação popular**, usada amplamente em **desenvolvimento web, análise de dados e inteligência artificial**. À medida que as aplicações Python se tornam mais complexas e comuns, você precisa priorizar a **segurança das aplicações**. Este artigo apresenta **melhores práticas de programação segura em Python** para ajudar a manter a **segurança robusta das aplicações**.
 
 ### Por que a programação segura em Python é importante
 
@@ -53,9 +53,9 @@ Por exemplo, uma aplicação pode combinar **firewalls**, **sistemas de detecç�
 
 #### Validação e sanitização de entradas
 
-A **validação** e a **sanitização de entradas** verificam se os dados dos usuários são válidos e não contêm código malicioso. Isso ajuda a prevenir vulnerabilidades como **injeção de SQL**, **cross-site scripting (XSS)** e **injeção de comandos**.
+A **validação de entradas** verifica tipo, tamanho e valores permitidos antes do processamento. Use também a proteção adequada ao destino. Vincule valores em SQL, codifique a saída HTML de acordo com o contexto e passe listas de argumentos aos subprocessos. Consulte o [guia de validação de entradas da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Uma aplicação que recebe dados de cartão de crédito deve validar e sanitizar a entrada para impedir que invasores insiram código que roube essas informações.
+Em um formulário de pagamento, confira o formato e o tamanho esperados. Passe o valor como dado à integração de pagamento e mantenha os dados do cartão fora dos registros do aplicativo.
 
 #### Tratamento seguro de erros
 
@@ -77,9 +77,22 @@ Algumas bibliotecas podem ter vulnerabilidades ainda não descobertas. Acompanhe
 
 #### Evite armadilhas comuns de segurança em Python
 
-Python é uma **linguagem dinâmica**, e o tipo de uma variável pode mudar durante a execução. Essa flexibilidade pode causar problemas como **estouro de buffer** e **injeção de strings**. Use as funções integradas do Python para formatar e concatenar strings e reduzir esses riscos.
+Os tipos dinâmicos do Python tornam a validação na entrada importante. Evite interpolar entradas no SQL, inclusive com f-strings. A [vinculação de parâmetros do sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) passa a instrução SQL e os valores separadamente.
 
-Outra armadilha comum é a função **eval**, que permite executar código arbitrário. Evite-a sempre que possível e prefira alternativas mais seguras, como o **módulo ast** ou **expressões regulares**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+O exemplo imprime `True` para o sobrenome `O'Neil`, sem escapar o apóstrofo manualmente. O banco existe apenas na memória. Se o valor estiver ausente, `fetchone()` retorna `None`.
+
+Evite `eval()` com entradas não confiáveis. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) analisa apenas literais do Python, mas algumas entradas esgotam a memória ou a pilha. Para dados estruturados, limite o tamanho antes de [analisar o JSON](https://docs.python.org/3/library/json.html) e valide os campos obtidos. Uma expressão regular serve para um formato textual pequeno e bem definido.
 
 #### Proteja o armazenamento e a transmissão de dados
 

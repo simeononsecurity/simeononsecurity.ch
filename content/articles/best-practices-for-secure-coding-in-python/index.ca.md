@@ -1,7 +1,7 @@
 ---
 title: "Programació segura amb Python"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Pràctiques de programació segura amb Python per reduir la injecció SQL, l’scripting entre llocs i altres vulnerabilitats d’aplicacions."
@@ -13,7 +13,7 @@ coverCaption: "Protegiu el codi Python i les aplicacions davant les amenaces cib
 ---
 ## Bones pràctiques de programació segura amb Python: garantir una seguretat robusta de les aplicacions
 
-Python és un **llenguatge de programació popular** que s’utilitza àmpliament per al **desenvolupament web, l’anàlisi de dades i la intel·ligència artificial**. A mesura que les aplicacions Python guanyen complexitat i difusió, cal prioritzar la **seguretat de les aplicacions**. Aquest article presenta les **bones pràctiques de programació segura amb Python** per aconseguir una protecció robusta.
+Python és un **llenguatge de programació popular** que s’utilitza àmpliament per al **desenvolupament web, l’anàlisi de dades i la intel·ligència artificial**. A mesura que les aplicacions Python guanyen complexitat i difusió, cal prioritzar la **seguretat de les aplicacions**. Aquest article presenta les **bones pràctiques de programació segura amb Python** per aconseguir una **protecció robusta**.
 
 ### Per què és important programar amb seguretat en Python
 
@@ -53,9 +53,9 @@ Una aplicació pot combinar **tallafocs**, **sistemes de detecció d’intrusion
 
 #### Validació i sanejament de les entrades
 
-La **validació** i el **sanejament de les entrades** comproven que les dades dels usuaris siguin vàlides i no continguin codi maliciós. Ajuden a prevenir vulnerabilitats com la **injecció SQL**, l’**scripting entre llocs (XSS)** i la **injecció d’ordres**.
+La **validació d’entrades** comprova el tipus, la llargada i els valors permesos abans de processar-los. Apliqueu també la defensa corresponent a la destinació. Vinculeu els valors SQL, codifiqueu les sortides HTML segons el context i passeu llistes d’arguments als subprocessos. Vegeu la [guia de validació d’OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html).
 
-Una aplicació que accepta dades de targetes de crèdit ha de validar i sanejar les entrades per impedir que un atacant hi introdueixi codi que les robi.
+En un formulari de pagament, comproveu el format i la llargada de l’entrada. Passeu el valor com a dada a la integració de pagaments i manteniu les dades de la targeta fora dels registres.
 
 #### Gestió segura dels errors
 
@@ -77,9 +77,22 @@ Algunes biblioteques poden tenir vulnerabilitats encara no descobertes. Seguiu e
 
 #### Eviteu els paranys de seguretat habituals de Python
 
-Python és un **llenguatge dinàmic**: el tipus de les variables pot canviar durant l’execució. Aquesta flexibilitat pot provocar problemes com el **desbordament de memòria intermèdia** i la **injecció de cadenes**. Feu servir les funcions integrades de Python per donar format i concatenar cadenes, i reduïu aquests riscos.
+Els tipus dinàmics de Python fan important validar els valors a l’entrada. Eviteu interpolar dades en SQL, fins i tot amb una cadena f. Amb la [vinculació de paràmetres de sqlite3](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries), la instrucció SQL i els valors es transmeten per separat.
 
-Un altre parany és la funció **eval**, que permet executar codi arbitrari. Eviteu-la sempre que sigui possible i feu servir alternatives més segures, com el **mòdul ast** o les **expressions regulars**.
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+L’exemple imprimeix `True` per al cognom `O'Neil` sense escapar l’apòstrof a mà. La base de dades només és a la memòria. Si el valor no hi és, `fetchone()` retorna `None`.
+
+Eviteu `eval()` amb entrades no fiables. [ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) només analitza literals de Python, però algunes entrades poden esgotar la memòria o la pila. Amb dades estructurades, limiteu la mida abans d’[analitzar el JSON](https://docs.python.org/3/library/json.html) i valideu els camps resultants. Una expressió regular és adequada per a formats de text petits i ben definits.
 
 #### Protegiu l’emmagatzematge i la transmissió de dades
 

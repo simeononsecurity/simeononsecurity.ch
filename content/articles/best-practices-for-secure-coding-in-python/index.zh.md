@@ -1,7 +1,7 @@
 ---
 title: "Python 中的安全编码：强大应用程序安全的最佳实践"
 date: 2023-06-25
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "学习 Python 安全编码的最佳实践，以确保应用程序的稳健安全，并防止 SQL 注入和跨站脚本等漏洞。"
@@ -56,9 +56,9 @@ Python 中最常见的安全漏洞之一是 **SQL 注入**。**SQL 注入**是�
 
 #### 输入验证和净化
 
-**输入验证**和**净化**涉及检查用户输入，以确保其有效且不含恶意代码。通过这样做，开发人员可以帮助防止常见的安全漏洞，如**SQL 注入**、**跨站脚本 (XSS)** 和**命令注入**。
+**输入验证**在处理前检查类型、长度和允许的值。还要按数据流向采用相应防护：为 SQL 绑定值，按上下文编码 HTML 输出，向子进程传递参数列表。参阅 [OWASP 输入验证指南](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)。
 
-例如，一个允许用户输入信用卡信息的应用程序应验证和消毒输入，以防止攻击者注入恶意代码，从而窃取信用卡信息。
+在支付表单中检查输入格式和长度。把值作为数据传给支付集成，并确保应用日志不记录卡片详情。
 
 #### 安全错误处理
 
@@ -80,9 +80,22 @@ Python 的优点之一是它有大量的库和模块。然而，并非所有的�
 
 #### 避免常见的 Python 安全陷阱
 
-Python 是一种**动态语言**，这意味着变量可以在运行时改变类型。这种灵活性可能导致常见的安全隐患，如**缓冲区溢出**和**字符串注入**。开发人员应使用 Python 内置的字符串格式化和连接功能来避免这些安全漏洞。
+Python 采用动态类型，务必在接收数据时验证值。即使用 f 字符串，也别把输入直接拼进 SQL。通过 [sqlite3 参数绑定](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries)，SQL 语句与参数值分别传入。
 
-Python 中另一个常见的安全漏洞是 **eval** 函数的使用。该函数允许执行任意代码，应尽可能避免使用。相反，开发人员应该使用更安全的替代方法，如 **ast 模块** 或 **正则表达式**。
+```python
+from contextlib import closing
+import sqlite3
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE contacts (name TEXT)")
+    db.execute("INSERT INTO contacts VALUES (?)", ("O'Neil",))
+    result = db.execute("SELECT name FROM contacts WHERE name = ?", ("O'Neil",))
+    print(result.fetchone() == ("O'Neil",))
+```
+
+对于姓氏 `O'Neil`，示例无需手工转义撇号便会输出 `True`。数据库只存在于内存中。找不到值时，`fetchone()` 返回 `None`。
+
+避免用 `eval()` 处理不可信输入。[ast.literal_eval()](https://docs.python.org/3/library/ast.html#ast.literal_eval) 只解析 Python 字面量，但某些输入仍会耗尽内存或栈。处理结构化数据时，在[解析 JSON](https://docs.python.org/3/library/json.html) 前限制输入大小，并验证得到的字段。正则表达式适合规则明确的小型文本格式。
 
 #### 确保数据存储和传输安全
 
