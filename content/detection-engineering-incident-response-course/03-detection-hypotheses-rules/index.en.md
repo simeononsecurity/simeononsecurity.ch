@@ -1,7 +1,7 @@
 ---
 title: "Detection Engineering: Hypotheses and Rules"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Turn a behavior hypothesis into portable detection logic, positive and negative tests, tuning criteria, and an operational runbook."
@@ -102,6 +102,22 @@ python3 check_rule_cases.py rule-test-events.jsonl
 Expected result: each named case prints `PASS`, the last line is `5/5 passed`, and the process exits zero. Both positive cases match. Both negatives and the boundary case do not match. Record the output, the mapping from `ParentImage`, `Image`, and `CommandLine` to the three Sigma selections, and a false-positive count of zero among the two negative cases.
 
 If you have a SIEM translator or local Sigma test tool, run the same five cases there as an advanced check. Record its backend query, field mapping, observed results, and any difference from the offline predicate. **A valid YAML file or a passing predicate harness alone does not prove production detection behavior.**
+
+### Check for a repeated test case
+
+The checker requires **unique case names**. In the clean lab folder, create a second fixture without changing the source. This command uses only the first supplied teaching record.
+
+```bash
+python3 - <<'PY' && python3 check_rule_cases.py repeated-case-events.jsonl
+from pathlib import Path
+
+first_case = Path("rule-test-events.jsonl").read_text(encoding="utf-8").splitlines()[0]
+with Path("repeated-case-events.jsonl").open("x", encoding="utf-8") as file:
+    file.write((first_case + "\n") * 5)
+PY
+```
+
+**Expected result:** the checker rejects the second record with `line 2: case names must be nonempty and unique` and exits with status **2**. The first case might print `PASS` before the error. Treat the run as invalid. Then repeat the original fixture and expect status **0** and `5/5 passed`. Check the distinct event shapes against the test table before accepting the result.
 
 ### Evaluate a proposed alert filter
 

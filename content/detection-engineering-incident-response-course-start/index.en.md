@@ -4,7 +4,7 @@ date: 2026-10-10
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build and tune detections with synthetic identity, endpoint, and DNS evidence. Check for missed alerts, investigate an incident, and report findings."
+description: "Build and test detections with synthetic evidence. Verify test coverage, compare alert filters, investigate an incident, and report findings."
 genre: ["Cybersecurity", "Detection Engineering", "Incident Response", "Security Operations"]
 tags: ["detection engineering course", "incident response course", "MITRE ATT&CK", "Sigma rules", "security analytics", "alert triage", "incident investigation", "threat detection", "SOC training", "cybersecurity lab"]
 course_landing: true
@@ -36,6 +36,8 @@ By the end, you will produce:
 - A **response plan** with containment, recovery, and improvement checks
 
 In Lesson 3, use the [alert filter exercise](/detection-engineering-incident-response-course/03-detection-hypotheses-rules/#evaluate-a-proposed-alert-filter) to measure alert volume and investigation coverage before approving an exception.
+
+Run the [repeated-case check](/detection-engineering-incident-response-course/03-detection-hypotheses-rules/#check-for-a-repeated-test-case) to verify the checker rejects a fixture made from copies of one passing case.
 
 ## Course Order
 

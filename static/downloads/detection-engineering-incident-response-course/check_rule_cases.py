@@ -27,8 +27,14 @@ def main() -> int:
     path = Path(sys.argv[1])
     passed = 0
     total = 0
+    names: set[str] = set()
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         event = json.loads(line)
+        name = event.get("case", "")
+        if not isinstance(name, str) or not name.strip() or name.strip() in names:
+            print(f"line {number}: case names must be nonempty and unique", file=sys.stderr)
+            return 2
+        names.add(name.strip())
         expected = event["expected"]
         if not isinstance(expected, bool):
             raise ValueError(f"line {number}: expected must be true or false")
@@ -36,7 +42,7 @@ def main() -> int:
         good = observed == expected
         passed += good
         total += 1
-        print(f"{event['case']}: expected={expected} observed={observed} {'PASS' if good else 'FAIL'}")
+        print(f"{name}: expected={expected} observed={observed} {'PASS' if good else 'FAIL'}")
     print(f"{passed}/{total} passed")
     return 0 if total == 5 and passed == 5 else 1
 
