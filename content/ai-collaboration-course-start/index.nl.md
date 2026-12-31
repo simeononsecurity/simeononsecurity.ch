@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Volgende stappen
 
-**Begin met [Stichting van de pilot](/articles/ai-collaboration-pilot-foundation/)**. Beoordeel na de eindopdracht de omgang met providers, runtime-tests, secrets, implementatie en productietoegang voordat je een volgende pilot kiest. Ga terug naar [Cursussen en playbooks](/courses-and-playbooks/) voor verwante leermiddelen.
+**Begin met [Stichting van de pilot](/articles/ai-collaboration-pilot-foundation/)**. Beoordeel na de eindopdracht de omgang met providers, runtime-tests, secrets, implementatie en productietoegang voordat je een volgende pilot kiest. Ga terug naar [Cursussen en playbooks (Engelstalig)](https://simeononsecurity.com/courses-and-playbooks/) voor verwante leermiddelen.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Start de stichting van de pilot

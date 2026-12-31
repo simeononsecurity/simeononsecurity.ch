@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Próximos passos
 
-**Comece com os [Fundamentos do Piloto](/articles/ai-collaboration-pilot-foundation/)**. Depois do projeto final, revise o tratamento do provedor, os testes de runtime, os segredos, a implantação e o acesso de produção antes de escolher outro piloto. Volte para [Cursos e Guias](/courses-and-playbooks/) para estudos relacionados.
+**Comece com os [Fundamentos do Piloto](/articles/ai-collaboration-pilot-foundation/)**. Depois do projeto final, revise o tratamento do provedor, os testes de runtime, os segredos, a implantação e o acesso de produção antes de escolher outro piloto. Volte para [Cursos e Guias (em inglês)](https://simeononsecurity.com/courses-and-playbooks/) para estudos relacionados.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Iniciar os Fundamentos do Piloto

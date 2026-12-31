@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Nächste Schritte
 
-**Starte mit der [Pilotgrundlage](/articles/ai-collaboration-pilot-foundation/)**. Prüfe nach der Abschlussarbeit den Umgang der Anbieter, Laufzeittests, Secrets, Bereitstellung und Produktionszugriff, bevor du einen weiteren Piloten wählst. Kehre zu [Kurse und Playbooks](/courses-and-playbooks/) zurück, um verwandte Lerninhalte zu finden.
+**Starte mit der [Pilotgrundlage](/articles/ai-collaboration-pilot-foundation/)**. Prüfe nach der Abschlussarbeit den Umgang der Anbieter, Laufzeittests, Secrets, Bereitstellung und Produktionszugriff, bevor du einen weiteren Piloten wählst. Kehre zu [Kurse und Playbooks (auf Englisch)](https://simeononsecurity.com/courses-and-playbooks/) zurück, um verwandte Lerninhalte zu finden.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Pilotgrundlage starten

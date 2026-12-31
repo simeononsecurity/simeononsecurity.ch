@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## आगे के कदम
 
-**[पायलट आधार](/articles/ai-collaboration-pilot-foundation/) से शुरू करें**। कैपस्टोन के बाद, दूसरा पायलट चुनने से पहले प्रदाता प्रबंधन, रनटाइम परीक्षण, रहस्य, परिनियोजन और उत्पादन पहुँच की समीक्षा करें। संबंधित अध्ययन के लिए [कोर्स और प्लेबुक](/courses-and-playbooks/) पर लौटें।
+**[पायलट आधार](/articles/ai-collaboration-pilot-foundation/) से शुरू करें**। कैपस्टोन के बाद, दूसरा पायलट चुनने से पहले प्रदाता प्रबंधन, रनटाइम परीक्षण, रहस्य, परिनियोजन और उत्पादन पहुँच की समीक्षा करें। संबंधित अध्ययन के लिए [कोर्स और प्लेबुक (अंग्रेज़ी में)](https://simeononsecurity.com/courses-and-playbooks/) पर लौटें।
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   पायलट आधार शुरू करें

@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Prossimi passi
 
-**Inizia dai [Fondamenti del pilota](/articles/ai-collaboration-pilot-foundation/)**. Dopo il progetto finale, rivedi la gestione dei fornitori, i test di runtime, i segreti, il deployment e l'accesso alla produzione prima di scegliere un altro pilota. Torna a [Corsi e playbook](/courses-and-playbooks/) per altri studi correlati.
+**Inizia dai [Fondamenti del pilota](/articles/ai-collaboration-pilot-foundation/)**. Dopo il progetto finale, rivedi la gestione dei fornitori, i test di runtime, i segreti, il deployment e l'accesso alla produzione prima di scegliere un altro pilota. Torna a [Corsi e playbook (in inglese)](https://simeononsecurity.com/courses-and-playbooks/) per altri studi correlati.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Inizia i fondamenti del pilota

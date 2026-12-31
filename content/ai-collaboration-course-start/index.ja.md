@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## 次のステップ
 
-**[パイロットの基盤](/articles/ai-collaboration-pilot-foundation/)から始めてください。** 最終課題の後は、次のパイロットを選ぶ前に、プロバイダーの取り扱い、実行環境のテスト、シークレット、デプロイ、本番アクセスを確認します。関連する学習は[コースとプレイブック](/courses-and-playbooks/)に戻って探せます。
+**[パイロットの基盤](/articles/ai-collaboration-pilot-foundation/)から始めてください。** 最終課題の後は、次のパイロットを選ぶ前に、プロバイダーの取り扱い、実行環境のテスト、シークレット、デプロイ、本番アクセスを確認します。関連する学習は[コースとプレイブック（英語）](https://simeononsecurity.com/courses-and-playbooks/)に戻って探せます。
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   パイロットの基盤を始める

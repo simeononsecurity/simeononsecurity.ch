@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Następne kroki
 
-**Zacznij od [podstawy pilota](/articles/ai-collaboration-pilot-foundation/)**. Po zadaniu końcowym przejrzyj obsługę przez dostawcę, testy środowiska uruchomieniowego, sekrety, wdrożenie i dostęp produkcyjny, zanim wybierzesz kolejny pilot. Wróć do [Kursów i przewodników](/courses-and-playbooks/), aby poznać powiązane materiały.
+**Zacznij od [podstawy pilota](/articles/ai-collaboration-pilot-foundation/)**. Po zadaniu końcowym przejrzyj obsługę przez dostawcę, testy środowiska uruchomieniowego, sekrety, wdrożenie i dostęp produkcyjny, zanim wybierzesz kolejny pilot. Wróć do [Kursów i przewodników (po angielsku)](https://simeononsecurity.com/courses-and-playbooks/), aby poznać powiązane materiały.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Rozpocznij podstawę pilota

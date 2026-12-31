@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## ਅਗਲੇ ਕਦਮ
 
-**[ਪਾਇਲਟ ਬੁਨਿਆਦ](/articles/ai-collaboration-pilot-foundation/) ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ**। ਕੈਪਸਟੋਨ ਤੋਂ ਬਾਅਦ ਹੋਰ ਪਾਇਲਟ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰੋਵਾਈਡਰ ਸੰਭਾਲ, ਰਨਟਾਈਮ ਟੈਸਟ, ਰਾਜ਼, ਡਿਪਲੋਇਮੈਂਟ ਅਤੇ ਪ੍ਰੋਡਕਸ਼ਨ ਪਹੁੰਚ ਦੀ ਸਮੀਖਿਆ ਕਰੋ। ਸੰਬੰਧਿਤ ਅਧਿਐਨ ਲਈ [ਕੋਰਸ ਅਤੇ ਪਲੇਬੁੱਕ](/courses-and-playbooks/) ਉੱਤੇ ਵਾਪਸ ਜਾਓ।
+**[ਪਾਇਲਟ ਬੁਨਿਆਦ](/articles/ai-collaboration-pilot-foundation/) ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ**। ਕੈਪਸਟੋਨ ਤੋਂ ਬਾਅਦ ਹੋਰ ਪਾਇਲਟ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰੋਵਾਈਡਰ ਸੰਭਾਲ, ਰਨਟਾਈਮ ਟੈਸਟ, ਰਾਜ਼, ਡਿਪਲੋਇਮੈਂਟ ਅਤੇ ਪ੍ਰੋਡਕਸ਼ਨ ਪਹੁੰਚ ਦੀ ਸਮੀਖਿਆ ਕਰੋ। ਸੰਬੰਧਿਤ ਅਧਿਐਨ ਲਈ [ਕੋਰਸ ਅਤੇ ਪਲੇਬੁੱਕ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/courses-and-playbooks/) ਉੱਤੇ ਵਾਪਸ ਜਾਓ।
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   ਪਾਇਲਟ ਬੁਨਿਆਦ ਸ਼ੁਰੂ ਕਰੋ

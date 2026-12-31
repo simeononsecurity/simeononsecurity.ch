@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Pași următori
 
-**Începe cu [Fundamentul pilotului](/articles/ai-collaboration-pilot-foundation/)**. După proiectul final, revizuiește modul de tratare al furnizorului, testele de rulare, secretele, implementarea și accesul la producție înainte de a alege un alt pilot. Revino la [Cursuri și ghiduri](/courses-and-playbooks/) pentru studiu conex.
+**Începe cu [Fundamentul pilotului](/articles/ai-collaboration-pilot-foundation/)**. După proiectul final, revizuiește modul de tratare al furnizorului, testele de rulare, secretele, implementarea și accesul la producție înainte de a alege un alt pilot. Revino la [Cursuri și ghiduri (în engleză)](https://simeononsecurity.com/courses-and-playbooks/) pentru studiu conex.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Începe fundamentul pilotului

@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## الخطوات التالية
 
-**ابدأ بـ[أساس التجربة](/articles/ai-collaboration-pilot-foundation/)**. وبعد المشروع الختامي، راجع تعامل المزوّد واختبارات بيئة التشغيل والأسرار والنشر ووصول الإنتاج قبل اختيار تجربة أخرى. وعُد إلى [الدورات والأدلة](/courses-and-playbooks/) لدراسة ذات صلة.
+**ابدأ بـ[أساس التجربة](/articles/ai-collaboration-pilot-foundation/)**. وبعد المشروع الختامي، راجع تعامل المزوّد واختبارات بيئة التشغيل والأسرار والنشر ووصول الإنتاج قبل اختيار تجربة أخرى. وعُد إلى [الدورات والأدلة (بالإنجليزية)](https://simeononsecurity.com/courses-and-playbooks/) لدراسة ذات صلة.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   ابدأ أساس التجربة

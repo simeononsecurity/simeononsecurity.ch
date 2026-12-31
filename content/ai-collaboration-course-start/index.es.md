@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Próximos pasos
 
-**Empieza con [Fundamentos del piloto](/articles/ai-collaboration-pilot-foundation/)**. Después del proyecto final, revisa el manejo de proveedores, las pruebas de ejecución, los secretos, el despliegue y el acceso de producción antes de elegir otro piloto. Vuelve a [Cursos y guías prácticas](/courses-and-playbooks/) para estudios relacionados.
+**Empieza con [Fundamentos del piloto](/articles/ai-collaboration-pilot-foundation/)**. Después del proyecto final, revisa el manejo de proveedores, las pruebas de ejecución, los secretos, el despliegue y el acceso de producción antes de elegir otro piloto. Vuelve a [Cursos y guías prácticas (en inglés)](https://simeononsecurity.com/courses-and-playbooks/) para estudios relacionados.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Empieza los fundamentos del piloto

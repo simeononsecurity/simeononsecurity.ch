@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Étapes suivantes
 
-**Commencez par la [fondation du pilote](/articles/ai-collaboration-pilot-foundation/)**. Après le projet final, examinez le traitement par le fournisseur, les tests d'exécution, les secrets, le déploiement et l'accès en production avant de choisir un autre pilote. Revenez aux [cours et playbooks](/courses-and-playbooks/) pour des études connexes.
+**Commencez par la [fondation du pilote](/articles/ai-collaboration-pilot-foundation/)**. Après le projet final, examinez le traitement par le fournisseur, les tests d'exécution, les secrets, le déploiement et l'accès en production avant de choisir un autre pilote. Revenez aux [cours et playbooks (en anglais)](https://simeononsecurity.com/courses-and-playbooks/) pour des études connexes.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Commencer la fondation du pilote

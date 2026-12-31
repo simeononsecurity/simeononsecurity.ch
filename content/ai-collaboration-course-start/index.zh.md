@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## 后续步骤
 
-**从 [试点基础](/articles/ai-collaboration-pilot-foundation/) 开始**。完成结业项目之后，在选择下一次试点之前，先审阅供应商处理、运行时测试、密钥、部署和生产访问。返回 [课程与手册](/courses-and-playbooks/) 查看相关学习内容。
+**从 [试点基础](/articles/ai-collaboration-pilot-foundation/) 开始**。完成结业项目之后，在选择下一次试点之前，先审阅供应商处理、运行时测试、密钥、部署和生产访问。返回 [课程与手册（英文）](https://simeononsecurity.com/courses-and-playbooks/) 查看相关学习内容。
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   开始试点基础

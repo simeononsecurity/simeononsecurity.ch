@@ -125,7 +125,7 @@ coverCaption: ""
 
 ## Passos següents
 
-**Comença pels [fonaments del pilot](/articles/ai-collaboration-pilot-foundation/)**. Després del projecte final, revisa el tractament del proveïdor, les proves d'execució, els secrets, el desplegament i l'accés de producció abans de triar un altre pilot. Torna a [Cursos i guies](/courses-and-playbooks/) per a estudi relacionat.
+**Comença pels [fonaments del pilot](/articles/ai-collaboration-pilot-foundation/)**. Després del projecte final, revisa el tractament del proveïdor, les proves d'execució, els secrets, el desplegament i l'accés de producció abans de triar un altre pilot. Torna a [Cursos i guies (en anglès)](https://simeononsecurity.com/courses-and-playbooks/) per a estudi relacionat.
 
 {{< centerbutton href="/articles/ai-collaboration-pilot-foundation/" >}}
   Comença els fonaments del pilot
