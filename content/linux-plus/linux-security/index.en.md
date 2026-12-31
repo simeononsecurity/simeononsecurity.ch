@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practice Linux+ XK0-006 security with permission and policy checks, service hardening, audit evidence, and a media sanitization decision."
+description: "Practice Linux+ XK0-006 permissions and hardening. Review audit evidence for patch status, service exposure, and media sanitization."
 genre: ["CompTIA Linux+ Course", "Linux Security", "System Hardening", "Access Control", "SELinux", "Firewall Configuration", "SSH Hardening", "PKI", "Linux Certification", "Cybersecurity"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux security", "file permissions", "chmod", "ACLs", "sudo", "PAM", "SSH", "SELinux", "AppArmor", "firewalld", "nftables", "iptables", "auditd", "OpenSSL", "gpg", "hardening"]
 cover: "/img/cover/comptia-linux-security-file-permissions-access-control.webp"
@@ -391,6 +391,27 @@ A scanner flags an old package version. Record the **CVE identifier** for the vu
 4. **Plan retirement.** File overwrites with **`shred`**, block copies with **`dd`** and destructive write tests with **`badblocks`** provide no general assurance across flash remapping, snapshots or backups. Use the approved media-specific sanitization method. Cryptographic erasure requires prior encryption and control of every recoverable key copy.
 
 *Close the finding only after recording the fixed build, effective service configuration and verification evidence.*
+
+### Reconcile three security audit reports (3.6) {#reconcile-three-security-audit-reports}
+
+A change record says a Linux web service was patched. A vulnerability report still shows an old version. Use the supplied records to decide which findings to close. The records refer to the same fictional asset, and the times are UTC.
+
+| Record | Supplied evidence |
+|---|---|
+| Approved access policy SEC-41 | The management listener must accept connections from the admin network only. The public status endpoint must remain reachable from the application network. |
+| Vulnerability scanner report VA-12 | At 10:17, a banner-only check flags the upstream version and reports a CVSS base score of 8.1. The report contains no package release or process build information. |
+| Distribution advisory and package read-back PK-6 | The advisory identifies build B6 as the fixed distribution release with a backported patch. The 10:18 package read-back shows B6 installed on this asset. |
+| Running service read-back RUN-4 | At 10:19, the active worker still reports build B5. The change ticket records no reload or restart. |
+| Port scanner and protocol analyzer reports NET-11 and NET-12 | At 10:20, the port report shows the management listener reachable from the application network. A capture from the same observation point shows a completed TCP handshake to that listener. The capture contains no application authentication result. |
+
+Write two findings, one for **the active worker** and one for **management exposure**. For each, cite the controlling record, assign an owner, and specify a retest. Explain which conclusions the banner report and packet capture support.
+
+| Finding | Worked decision | Verification to close |
+|---|---|---|
+| Worker still runs the earlier build | Keep the patch finding open. PK-6 verifies installation of the backport. RUN-4 identifies B5 as the active worker, which is outside the advisory's verified fix. VA-12 gives a version clue and a technical severity score. Use the score to prioritize review and the package and worker records to verify fix status. | Have the service owner reload or restart under the change plan. Verify that every active worker reports B6 or a later release covered by the advisory. Confirm the application network still reaches the public status endpoint. |
+| Management listener is reachable from the wrong network | File a separate access-policy finding with the network owner. NET-11 and NET-12 establish TCP reachability from the application network at the stated time. They provide no evidence of a successful sign-in or what an application user did. | Require the management listener to be unreachable from the application network and reachable from the authorized admin network. Confirm the approved public status path still works. Save the observation point and retest time with each result. |
+
+Score your work by checking for two separate findings, the decisive evidence for each, and a retest that includes both a denied and an allowed path. Keep a finding open if its read-back still fails. Use the [official Linux+ objectives, version 5.0](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21) to review CVEs, CVSS, backporting, service misconfiguration, port scanners, and protocol analyzers.
 
 ### Decide whether to accept a media sanitization record (3.6)
 

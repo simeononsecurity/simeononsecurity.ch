@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Linux+ XK0-006: Administration and Automation Labs"
+title: "CompTIA Linux+ XK0-006: Admin Labs and Audit Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practice 29 Linux+ XK0-006 objectives with Ubuntu 24.04 labs and cases on permissions, recovery, service checks, Python, and media sanitization."
+description: "Study 29 Linux+ XK0-006 objectives with Ubuntu labs, Python automation, and audit cases on patches, service exposure, and media sanitization."
 genre: ["CompTIA Linux+ Course", "Linux Certification", "System Administration", "Linux Security", "Shell Scripting", "CompTIA Certification", "DevOps", "Container Technologies", "Linux Troubleshooting", "Open Source"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux", "system administration", "shell scripting", "bash", "security", "containers", "Docker", "Kubernetes", "automation", "troubleshooting", "file systems", "permissions", "networking", "CompTIA certification", "open source"]
 course_landing: true
@@ -93,6 +93,8 @@ In the [Python interpreter exercise](/linux-plus/scripting-containers-automation
 In the [media sanitization exercise](/linux-plus/linux-security/#decide-whether-to-accept-a-media-sanitization-record-36), decide whether a device retirement record proves the approved outcome for the specific drive and its retained snapshot.
 
 Compare [local listeners and remote service records](/linux-plus/linux-system-management/#compare-local-listeners-and-remote-service-records-14), then explain a [changed address mapping](/linux-plus/linux-troubleshooting/#explain-a-changed-address-mapping-53) using lease and switch records.
+
+Use the [security audit case](/linux-plus/linux-security/#reconcile-three-security-audit-reports) to decide whether a patched package is running and whether a management listener respects the approved network boundary.
 
 ## Check Your Work
 

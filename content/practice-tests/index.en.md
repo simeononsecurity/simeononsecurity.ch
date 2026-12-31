@@ -28,6 +28,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One scenario for each of the 28 numbered SY0-701 objectives. Work through [Harbor Library cases](/security-plus-start/) on access controls, backup power, and asset ownership. |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice file permissions, recovery, service diagnosis, Python compatibility, and media sanitization in the [Linux+ labs](/linux-plus-start/). |
+| [Linux+ XK0-006 Security Audit Case](/linux-plus/linux-security/#reconcile-three-security-audit-reports) | Compare a vulnerability report, active service evidence, and network observations before closing two findings. |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds an offline analyst lab spanning all four domains. |
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
