@@ -1,7 +1,7 @@
 ---
 title: "CompTIA A+ (220-1201): Hardware and Network Troubleshooting"
 date: 2025-01-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 weight: 5
 toc: true
 draft: false
@@ -224,6 +224,12 @@ A symptom does not prove a specific component failed. Capture the user's impact,
 ## Exam Scope Note
 
 CompTIA includes troubleshooting skills in its job-role description, but the 220-1201 objectives state that the seven-step troubleshooting methodology is not a formal exam objective. Keep using the sequence in this lesson as a sound support workflow. For exam study, prioritize the scenario-based symptoms and component faults in the numbered Hardware and Network Troubleshooting objectives.
+
+## Isolate the loaner display fault (5.3) {#isolate-loaner-display-fault}
+
+In the [loaner-laptop capstone](/a-plus-start/#loaner-laptop-support-capstone), the monitor displays the loaner's desktop over a verified direct video connection. Over the dock, the keyboard and charging work with cable C1, while the monitor reports no signal. Replacing only the dock-to-laptop cable with C2 restores the external picture, keyboard, and charging on the same laptop, dock, and monitor.
+
+**Decision.** Record the failure on the original dock cable path. The approved cable matches the required video capability and the supplied substitution result. Keep the existing dock, monitor, and laptop assigned to the ticket. Confirm the selected input and repeat the expected picture, keyboard, and charging checks after reconnecting.
 
 ## Next Steps
 

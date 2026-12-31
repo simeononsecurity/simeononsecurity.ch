@@ -21,6 +21,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 |----------------------------------------------|------------------------|
 | [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) | One scenario for each of the 27 numbered Core 1 objectives. See the [A+ course](/a-plus-start/) for cases on mobile device management and hardware support. |
 | [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. See the [A+ course](/a-plus-start/) for file copy, remote support, and Windows protection and recovery exercises. |
+| [CompTIA A+ V15 Loaner-Laptop Capstone](/a-plus-start/#loaner-laptop-support-capstone) | Use one ticket to verify dock functions, drive protection, file recovery, and support handoff across both cores. |
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final, supplied transcripts, and an IPv6 return-path exercise. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. Find control and evidence decisions in the [SY0-801 course](/security-plus-sy0-801-start/). |

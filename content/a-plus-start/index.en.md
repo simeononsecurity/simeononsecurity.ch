@@ -1,10 +1,10 @@
 ---
-title: "CompTIA A+ V15 Course: Core 1 and Core 2 Support Practice"
+title: "CompTIA A+ V15 Course and Loaner-Laptop Capstone"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study A+ V15 exams 220-1201 and 220-1202. Practice hardware, enrollment, and remote support cases, plus Windows protection and recovery checks."
+description: "Study A+ V15 exams 220-1201 and 220-1202. Diagnose a loaner dock and verify Windows drive protection, file recovery, and ticket closure."
 genre: ["CompTIA A+ Course", "IT Certification", "Hardware Fundamentals", "Operating Systems", "Network Troubleshooting", "CompTIA Certification", "IT Support", "Help Desk", "Computer Hardware", "Windows Administration"]
 tags: ["CompTIA A+", "220-1201", "220-1202", "Core 1", "Core 2", "hardware", "networking", "operating systems", "security", "troubleshooting", "mobile devices", "virtualization", "Windows", "macOS", "Linux", "malware", "operational procedures", "CompTIA certification", "IT support", "help desk"]
 course_landing: true
@@ -19,6 +19,8 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 **Practice with support records.** Read [mobile enrollment evidence](/a-plus/mobile-devices-laptops-smartphones-tablets/#read-an-enrollment-record-13) for Core 1. For Core 2, interpret [Windows copy results](/a-plus/operating-systems-windows-linux-macos/#interpret-copy-results-before-closing-a-ticket-15) and [check the scope of a remote support session](/a-plus/operational-procedures-documentation-communication/#verify-the-scope-of-a-remote-session-49).
 
 For Core 2 security, [check antivirus and firewall status on the active network](/a-plus/security-threats-vulnerabilities-best-practices/#verify-protection-on-the-connected-network-22) and [verify creation of a Windows Home restore point](/a-plus/security-threats-vulnerabilities-best-practices/#plan-a-safe-recovery-2628).
+
+Use the [loaner-laptop capstone](#loaner-laptop-support-capstone) to work a single support ticket across both cores.
 
 | Exam | Domain | Title | Exam Weight |
 |------|--------|-------|-------------|
@@ -203,3 +205,18 @@ Use the bullet details in the official PDFs as the final checklist within each o
 ## Practice Test Scope
 
 The linked A+ bank currently contains 92 questions and does not label questions with 220-1201 or 220-1202 objective numbers. Use it for extra recall practice, not as evidence that you covered every V15 topic. Check each numbered topic in the official Core 1 and Core 2 PDFs against the matching lesson and add a practical example to your study notes when a topic is missing.
+
+## Loaner-laptop support capstone {#loaner-laptop-support-capstone}
+
+A help desk is preparing a loaner for a user whose original device still holds a newer version of a required worksheet. The loaner's external display is blank through the dock, and its protection status needs a separate review. Use the supplied fictional records in these lessons to decide what you can close and what evidence you still need.
+
+| What to record in the ticket | Exam and lesson |
+|---|---|
+| Approved cable capability and why working charging and USB data leave video undecided | Core 1, [mobile accessories](/a-plus/mobile-devices-laptops-smartphones-tablets/#verify-loaner-dock-cable-requirements) |
+| Result of a one-variable substitution and the recheck of all three dock functions | Core 1, [display troubleshooting](/a-plus/hardware-network-troubleshooting-core1/#isolate-loaner-display-fault) |
+| The correct drive's protection status and the evidence required before issuing the notebook | Core 2, [Windows security](/a-plus/security-threats-vulnerabilities-best-practices/#verify-loaner-drive-protection) |
+| Which file version was recovered, which version the user needs, and who verifies closure | Core 2, [support and recovery procedures](/a-plus/operational-procedures-documentation-communication/#verify-current-document-before-ticket-closure) |
+
+**Check your resolution.** Mark the dock display fault resolved in the supplied test. Keep the overall ticket open for the authorized protection check and recovery of the later worksheet. The alternate-location restore proves the older version opens. Preserve the original and request confirmation of the correct version. Give the user a concise progress note with the working functions, pending checks, and next update time.
+
+Award one point for each complete ticket field in the table. Require all four fields and a clear hold or issue decision. Rework any response that equates charging with video support, recorded encryption with active protection, or a readable backup with the requested version.

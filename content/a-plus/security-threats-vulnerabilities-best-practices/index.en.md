@@ -315,6 +315,12 @@ For browser support, distinguish browser cache from cookies and browsing history
 
 **Browser check (2.11).** A payroll report opens in a separate window. A pop-up blocker controls new windows, while an ad blocker filters advertising content or requests. Confirm the approved site and test a narrowly scoped exception under policy. If the browser requests an unfamiliar plug-in from a download mirror, stop and verify the requirement with the application owner.
 
+## Verify drive protection before issuing the loaner (2.2) {#verify-loaner-drive-protection}
+
+The managed Windows 11 Pro notebook in the [loaner-laptop capstone](/a-plus-start/#loaner-laptop-support-capstone) has an earlier approved firmware maintenance record. The current report names the correct operating system volume and shows `Fully Encrypted` and `Protection Off`. The ticket still marks protection as temporarily suspended.
+
+**Decision.** Hold the handoff and refer the device to the authorized endpoint owner to resume the approved protection. Suspension and encryption status describe different properties. An encrypted volume with suspended protection is outside the release requirement. Request a fresh status report showing protection on for the correct volume. Verify that the approved recovery record belongs to the loaner and keep the recovery secret out of the ticket. [Microsoft BitLocker status guide](https://learn.microsoft.com/windows/security/operating-system-security/data-protection/bitlocker/operations-guide#check-the-bitlocker-status)
+
 ## Next Steps
 
 Continue Core 2 with [Software Troubleshooting](/a-plus/software-troubleshooting-windows-apps-malware/) for malware diagnosis, and [Operational Procedures](/a-plus/operational-procedures-documentation-communication/) for policy. Review [Operating Systems](/a-plus/operating-systems-windows-linux-macos/) for Windows security tools. Return to the [CompTIA A+ Course](/a-plus-start/).

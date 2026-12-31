@@ -171,6 +171,12 @@ A help desk expects an approved mail app on two enrolled Android phones. The **c
 
 *Record enrollment, app assignment and successful work use as separate observations.* An enrolled device still needs the approved apps and settings for its management scope.
 
+## Verify the loaner dock's cable requirements (1.2) {#verify-loaner-dock-cable-requirements}
+
+In the [loaner-laptop capstone](/a-plus-start/#loaner-laptop-support-capstone), the laptop and dock both support DisplayPort over USB-C. The dock manual requires a video-capable host cable. The supplied inventory lists cable C1 for USB 2.0 data and charging only. Cable C2 is an approved cable for this dock's display function.
+
+**Decision.** Select C2 for the display test. The connector shape and working keyboard establish physical connection and a data function. Video requires its own compatible path. Match the laptop port, dock, host cable, and display connection before choosing a replacement. [VESA DisplayPort over USB-C](https://www.displayport.org/displayport-over-usb-c/)
+
 ## Next Steps
 
 Continue Core 1 with [Networking Fundamentals](/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/) and [Hardware Components](/a-plus/hardware-components-cpu-ram-storage-motherboards/). When devices fail, apply [Hardware and Network Troubleshooting](/a-plus/hardware-network-troubleshooting-core1/). For a hardened mobile platform, read [how to install GrapheneOS](/guides/how-to-install-graphine-os/). Return to the [CompTIA A+ Course](/a-plus-start/) and review [tips for passing CompTIA exams](/articles/tips-and-tricks-for-passing-comptia-exams/).

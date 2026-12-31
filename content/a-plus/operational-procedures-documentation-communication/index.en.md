@@ -270,6 +270,14 @@ If a battery is damaged or a toner cartridge leaks, stop and check the handling 
 
 If you encounter suspected prohibited content during support, keep the affected workspace and evidence under the organization's incident procedure. Escalate to the designated manager instead of inspecting unrelated records. For a repair or replacement proposal, explain the warranty and data handling steps in plain language. Confirm the user's preferred update time, record the agreed action and follow up after they confirm the service works.
 
+## Verify the current document before closing the support ticket (4.1 and 4.3) {#verify-current-document-before-ticket-closure}
+
+In the [loaner-laptop capstone](/a-plus-start/#loaner-laptop-support-capstone), the backup report records a successful 07:00 UTC run. The user's worksheet was saved at 08:40 UTC. An alternate-location restore opens the 07:00 copy. The support request requires the later version, and the original device is still in approved custody.
+
+**Decision.** Record the restored copy as readable and 100 minutes older than the required version. Keep the data task open. Have the backup owner verify an authorized source for the 08:40 version and restore a test copy to a separate destination. Ask the user to confirm the expected version and contents before changing the working copy. Keep the original in custody until recovery and handoff are verified.
+
+In the ticket, give the resolved display issue and the open protection and recovery items their own statuses. Record the responsible owners, the next update time, and the evidence required before release. Keep private document content and credentials out of the ticket.
+
 ## Next Steps
 
 You have now completed all nine A+ modules across both exams. Test your readiness with the [CompTIA A+ Practice Test](/a-plus-practice-test/), then review weak areas in [Operating Systems](/a-plus/operating-systems-windows-linux-macos/), [Security](/a-plus/security-threats-vulnerabilities-best-practices/), and [Software Troubleshooting](/a-plus/software-troubleshooting-windows-apps-malware/). Return to the [CompTIA A+ Course](/a-plus-start/) and explore more in [Courses and Playbooks](/courses-and-playbooks/).
