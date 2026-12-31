@@ -110,6 +110,8 @@ free -h               # memory and swap usage
 sar -u 1 5            # historical CPU stats
 ```
 
+**Match the incident window.** `sar -u 1 5` takes five live CPU samples one second apart. To review a past slowdown, read the saved sysstat activity file for the relevant date with `sar -u -f FILE`, replacing `FILE` with the archive path. A missing archive leaves the earlier interval unverified. [Sysstat `sar` reference](https://github.com/sysstat/sysstat/blob/master/man/sar.in)
+
 **Load average** includes runnable tasks and tasks waiting in uninterruptible sleep. A load of 4.0 on a four-core host needs context. Compare CPU use, I/O wait, latency, and baseline before deciding whether the host is healthy. When memory is exhausted, the **OOM killer** might terminate a process and log an event in `journalctl -k`. Heavy swap use calls for memory and workload investigation.
 
 Find and stop a runaway process:
@@ -123,6 +125,8 @@ kill -9 <pid>                  # force it if needed
 
 ## Authentication and Access
 
+**Distinguish password state from account expiry.** For another local user, use approved administrator access. `passwd -S` shows password state and password aging fields. Read `chage -l` for the separate account expiration date. [Shadow account aging reference](https://github.com/shadow-maint/shadow/blob/master/man/chage.1.xml)
+
 ```bash
 passwd -S alice           # account status (locked, expired)
 sudo faillock --user alice # failed-login lockouts
@@ -132,6 +136,8 @@ ls -l ~/.ssh/authorized_keys   # must be 600
 ```
 
 *SSH refuses keys when `~/.ssh` or `authorized_keys` permissions are too open, so fix them first.* PAM misconfigurations in **/etc/pam.d/** can lock everyone out, so test changes in a second session.
+
+**Check the affected account's home directory.** The `~` in the examples refers to your current shell user. Modes `700` for `.ssh` and `600` for `authorized_keys` are conservative defaults. OpenSSH `StrictModes` checks ownership and unsafe write access along the path. [OpenSSH server reference](https://github.com/openssh/openssh-portable/blob/master/sshd.8)
 
 ## Logs
 

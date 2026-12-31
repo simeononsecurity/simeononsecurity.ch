@@ -56,6 +56,8 @@ Check the UID, primary group, home directory, shell, and account aging. A user a
 
 Locking a password is not the same as disabling every access route. SSH keys, sessions, and external identity systems need separate review. On this disposable account, compare `passwd -S labreader` before and after the following commands:
 
+**Check the password in all three states.** In the Debian lab, run `sudo passwd -S labreader` before the lock, between the two commands and after the unlock. For an account with a newly set password, expect `P`, `L`, then `P` in the status field. Keep `labreader` for the AAA exercise below. [Shadow password reference](https://github.com/shadow-maint/shadow/blob/master/man/passwd.1.xml)
+
 ```bash
 sudo passwd -l labreader
 sudo passwd -u labreader

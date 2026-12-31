@@ -308,6 +308,8 @@ ss -tulpn        # TCP/UDP listening ports with process names
 
 The XK0-006 outline lists `nmconnect` under NetworkManager. For profile checks, use the commands in the NetworkManager manual. `nmcli connection show` lists profiles held in memory or on disk. `nmcli connection show --active` limits the result to active profiles. If `lab-secondary` appears in the first list only, its presence gives no evidence of use by the interface. Use `nmcli device status` and `ip route` to check the interface and routing state. [NetworkManager manual](https://networkmanager.dev/docs/api/latest/nmcli.html)
 
+**Check before observing.** `netplan status` relies on `systemd-networkd` and tries to start the service when inactive and unmasked. If the lab permits observation only, compare `ip address` and `ip route` with the approved configuration first. [Netplan status reference](https://github.com/canonical/netplan/blob/main/doc/netplan-status.md)
+
 On a **Netplan** host, inspect the YAML under **`/etc/netplan`** and identify the renderer. Compare **`netplan status`** with the desired address and route. **`netplan apply`** activates the configuration. **`netplan try`** requests confirmation and attempts rollback on timeout. *Keep console access and verify both live and saved settings after a failed trial.*
 
 | Question | Evidence to compare |
