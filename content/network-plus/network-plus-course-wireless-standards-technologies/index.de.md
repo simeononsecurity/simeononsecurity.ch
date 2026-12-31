@@ -11,7 +11,7 @@ coverAlt: "Eine Cartoon-Illustration, die verschiedene drahtlose Netzwerkgeräte
 coverCaption: "Entfesseln Sie die Leistung von drahtlosen Netzwerken"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Zurück zum Network+-Kurs](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 Drahtlose Netzwerke spielen in unserer vernetzten Welt eine entscheidende Rolle, da sie eine nahtlose Kommunikation und den Zugang zum Internet ermöglichen. Als Teil der **CompTIA Network+ Zertifizierungsprüfung** ist es wichtig, verschiedene Wireless-Standards und -Technologien zu verstehen. In diesem Artikel befassen wir uns mit den **802.11-Standards**, Frequenzen, Reichweite, Kanalbündelung, Antennentypen, Verschlüsselungsstandards und SSID-Konfigurationen, die üblicherweise in drahtlosen Netzwerken verwendet werden.
 

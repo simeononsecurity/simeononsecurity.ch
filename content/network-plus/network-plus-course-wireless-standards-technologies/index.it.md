@@ -11,7 +11,7 @@ coverAlt: "Un'illustrazione a fumetti che mostra diversi dispositivi e segnali d
 coverCaption: "Liberate la potenza delle reti wireless"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 Le reti wireless svolgono un ruolo cruciale nel nostro mondo interconnesso, consentendo comunicazioni e accesso a Internet senza interruzioni. Nell'ambito dell'esame di certificazione **CompTIA Network+**, è essenziale comprendere i vari standard e tecnologie wireless. In questo articolo esploreremo gli **standard 802.11**, le frequenze, la portata, il channel bonding, i tipi di antenna, gli standard di crittografia e le configurazioni SSID comunemente utilizzate nelle reti wireless.
 
