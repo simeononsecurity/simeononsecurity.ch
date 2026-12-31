@@ -1,9 +1,9 @@
 ---
-title: "Network+ Cursus: ARP en Neighbor Discovery Protocol"
+title: "CompTIA Network+ N10-009: ARP en IPv6-buurdetectie"
 date: 2023-07-10
 toc: true
 draft: false
-description: Leer hoe je het Address Resolution Protocol (ARP) en Neighbor Discovery Protocol (NDP) effectief kunt gebruiken om IP-adressen naar MAC-adressen te vertalen, IPv6-netwerken te navigeren en veelvoorkomende problemen op te lossen voor geoptimaliseerde netwerkprestaties en beveiliging.
+description: "Leg ARP en IPv6-buurdetectie voor N10-009 vast. Onderzoek cachestatussen, test detectie van dubbele adressen en leg de veiligheidsgrenzen van laag 2 vast."
 genre:
 - Technologie
 - Netwerken

@@ -1,9 +1,9 @@
 ---
-title: "Corso Network+: ARP e Neighbor Discovery Protocol"
+title: "CompTIA Network+ N10-009: ARP e rilevamento dei vicini IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: Impara a utilizzare efficacemente il Address Resolution Protocol (ARP) e il Neighbor Discovery Protocol (NDP) per risolvere gli indirizzi IP in indirizzi MAC, navigare nelle reti IPv6 e risolvere problemi comuni per ottimizzare le prestazioni e la sicurezza della rete.
+description: "Osserva ARP e il rilevamento dei vicini IPv6 per N10-009. Verifica la cache, gli indirizzi duplicati e i limiti di sicurezza del livello 2."
 genre:
 - Tecnologia
 - Reti

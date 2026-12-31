@@ -1,9 +1,9 @@
 ---
-title: "Network+ Kurs: ARP und Neighbor Discovery Protocol"
+title: "CompTIA Network+ N10-009: ARP und IPv6-Nachbarerkennung"
 date: 2023-07-10
 toc: true
 draft: false
-description: Erfahren Sie, wie Sie das Address Resolution Protocol (ARP) und das Neighbor Discovery Protocol (NDP) effektiv nutzen, um IP-Adressen in MAC-Adressen aufzulösen, IPv6-Netzwerke zu navigieren und häufige Probleme zu beheben, um eine optimierte Netzwerkleistung und Sicherheit zu gewährleisten.
+description: "Untersuche ARP und IPv6-Nachbarerkennung für N10-009. Prüfe Cache-Zustände, doppelte Adressen und Sicherheitsgrenzen der Sicherungsschicht im Labor."
 genre:
 - Technologie
 - Netzwerke
