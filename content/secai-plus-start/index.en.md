@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Defensive AI and Governance Cases"
+title: "CompTIA SecAI+ CY0-001: Defensive AI and Release Lab"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Review all 15 SecAI+ CY0-001 objectives. Test AI workflow rollback, review validation data and ownership, and assess permissions and privacy."
+description: "Review 15 SecAI+ CY0-001 objectives. Verify source lineage, input permissions, workflow actions, and independent approval in an offline lab."
 genre: ["CompTIA SecAI+ Course", "CY0-001 Certification", "AI Security", "Machine Learning Security", "LLM Security", "AI Governance Risk Compliance", "CompTIA Certification", "Artificial Intelligence", "Adversarial Machine Learning", "Responsible AI"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI security", "machine learning security", "LLM security", "prompt injection", "model poisoning", "data poisoning", "AI governance", "MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "EU AI Act", "responsible AI", "AI risk management", "CompTIA certification"]
 course_landing: true
@@ -29,6 +29,8 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 **Practice with supplied records.** Read [MCP authorization decisions](/secai-plus/ai-assisted-security/#read-an-mcp-authorization-log-31), compare [source and package scans](/secai-plus/ai-assisted-security/#compare-two-scan-reports-33), and [check a privacy budget](/secai-plus/ai-governance-risk-compliance/#check-a-privacy-budget-41-and-42) before signing off on a report.
 
 Use a [rollback rehearsal](/secai-plus/ai-assisted-security/#rehearse-a-rollback-with-a-changed-record-format-33) to decide whether a previous workflow still accepts queued records. Then [assign evaluation owners](/secai-plus/ai-governance-risk-compliance/#assign-owners-for-an-independent-evaluation-41-and-42) and review overlapping source incidents in training and validation.
+
+Use the [offline release lab](#offline-release-lab) to compare a proposed AI workflow release with its policy and its retest records.
 
 ## Resources
 
@@ -117,3 +119,23 @@ Use the [official SecAI+ CY0-001 objectives PDF](https://lecbyo.files.cmp.optimi
 | 4. AI Governance, Risk, and Compliance | 4.1–4.3 | [AI Governance, Risk, and Compliance](/secai-plus/ai-governance-risk-compliance/) |
 
 For each numbered objective, write one explanation, scenario decision, or test result. Add a study note when the official bullet does not appear in the lesson or cannot be practiced there. The 480-question practice bank provides additional recall practice, but its size does not establish complete topic coverage.
+
+## Offline release lab {#offline-release-lab}
+
+[Download the SecAI+ release lab](/downloads/secai-plus-release-lab.zip) and extract a fresh copy. Use Python 3.10 or later. Open the proposed case and fill in the review table in the included README before running the checker.
+
+| What to verify | Lesson |
+|---|---|
+| Approved source and revision | [Verify the retrieved source revision](/secai-plus/basic-ai-concepts/#verify-the-retrieved-source-revision) |
+| Caller permissions and context at the model boundary | [Check access before inference](/secai-plus/securing-ai-systems/#check-access-before-model-inference) |
+| Draft versus published action | [Compare workflow actions](/secai-plus/ai-assisted-security/#compare-approved-and-recorded-workflow-action) |
+| Authorized independent approval for the specific candidate and evaluation | [Bind approval to the evaluation](/secai-plus/ai-governance-risk-compliance/#bind-independent-approval-to-the-evaluation) |
+
+Run the proposed case and the retest from the extracted `secai-plus-release-lab` folder:
+
+```text
+python3 review_release.py policy.json release-proposed.json
+python3 review_release.py policy.json release-retested.json
+```
+
+The proposed record holds at five failed checks. The retest passes the recorded checks. In your release note, name the affected request or approval, describe the evidence, and give the expected verification for all five findings. Then remove the authorized draft request from a separate retest copy. Confirm the checker reports missing coverage. The lab compares supplied records only, with no model or external services required.

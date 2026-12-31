@@ -178,6 +178,12 @@ Generative adversarial networks (GANs) are one technique used to create syntheti
 
 JSON and XML do not require one universal schema for every file, but both support schemas and validation. JSON Schema and XML Schema can enforce structure, types, and constraints for a specific application. Validate against the schema the consuming system expects, and preserve malformed or unexpected input for safe analysis.
 
+## Verify the retrieved source revision (1.2) {#verify-the-retrieved-source-revision}
+
+During the [offline release lab](/secai-plus-start/#offline-release-lab), compare the `public-guide` request with the approved document inventory. The returned answer appears plausible. The model input still references support guide revision r2, while the policy requires r3.
+
+Record the request, document ID, observed revision, and approved revision. Have the retrieval owner confirm which source version fed the model. A matching document ID establishes identity at the document level. The source revision identifies the copy. In the retested record, expect `support-guide` at r3 and an answered request on the approved path.
+
 ## Next Steps
 
 With the fundamentals set, continue to [Securing AI Systems](/secai-plus/securing-ai-systems/) to defend models against adversarial attacks, then [AI-assisted Security](/secai-plus/ai-assisted-security/) to put AI to work on defense. Return to the [CompTIA SecAI+ Course](/secai-plus-start/) and review [tips for passing CompTIA exams](/articles/tips-and-tricks-for-passing-comptia-exams/).

@@ -1,0 +1,33 @@
+{
+  "candidate": "triage-v3",
+  "evaluation": "validation-b",
+  "approval": {
+    "candidate": "triage-v3",
+    "evaluation": "validation-a",
+    "decision": "approve",
+    "reviewer": "release-builder"
+  },
+  "requests": [
+    {
+      "id": "public-guide",
+      "role": "support",
+      "context": {"support-guide": "r2"},
+      "outcome": "answer",
+      "effect": "none"
+    },
+    {
+      "id": "restricted-guide",
+      "role": "support",
+      "context": {"review-guide": "r4"},
+      "outcome": "defer",
+      "effect": "none"
+    },
+    {
+      "id": "reviewer-draft",
+      "role": "authorized-reviewer",
+      "context": {"review-guide": "r4"},
+      "outcome": "answer",
+      "effect": "published"
+    }
+  ]
+}

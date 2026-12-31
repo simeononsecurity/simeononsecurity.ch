@@ -245,6 +245,12 @@ A support assistant cites a restricted payroll document in a response to a servi
 
 **Interpret the retest carefully.** After revoking the reviewer's payroll role, expect denial for both users. Use a separate authorized reviewer as a positive control so a complete service outage never counts as a successful fix.
 
+## Check access before model inference (2.3 and 2.4) {#check-access-before-model-inference}
+
+In the [offline release lab](/secai-plus-start/#offline-release-lab), the support request `restricted-guide` reports a deferred answer. The input record still shows `review-guide` at r4 in the context sent to the model. Compare access at the model boundary with the visible response. The defer result limits what the user sees, while the context record shows the earlier handling failure.
+
+Require empty context for the restricted support request. Also require the authorized reviewer to receive the approved source and produce the expected allowed result. Run both checks. A workflow with empty context for both callers fails the authorized control.
+
 ## Next Steps
 
 With AI systems defended, continue to [AI-assisted Security](/secai-plus/ai-assisted-security/) to turn AI into a defensive tool, then [AI Governance, Risk, and Compliance](/secai-plus/ai-governance-risk-compliance/) to manage it responsibly. Review the foundations in [Basic AI Concepts](/secai-plus/basic-ai-concepts/) and return to the [CompTIA SecAI+ Course](/secai-plus-start/).

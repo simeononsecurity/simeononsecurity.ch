@@ -39,6 +39,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [SecurityX CAS-005 Claims-Service Cutover](/casp-plus-start/#claims-service-cutover) | Make a release decision from evidence across all four SecurityX domains. |
 | [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
 | [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. Find rollback, independent evaluation, authorization, dependency, and privacy cases in the [SecAI+ course](/secai-plus-start/). |
+| [SecAI+ CY0-001 Offline Release Lab](/secai-plus-start/#offline-release-lab) | Run a local policy check across source revisions, model inputs, workflow actions, and approval records. |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |
 | [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. Find recovery access, event correlation, and notice cases in the [SecOT+ course](/secot-plus-start/). |
 | [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)   |  Practice test for CompTIA's SecOT+ (SOT-001) certification. |

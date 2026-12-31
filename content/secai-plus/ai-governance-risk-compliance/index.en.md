@@ -166,6 +166,12 @@ A team wants to transcribe support calls in a dedicated vendor tenant. The contr
 
 These records support a **risk review**. A separate legal review determines which duties apply to each proposed use.
 
+## Bind independent approval to the evaluation (4.1 and 4.2) {#bind-independent-approval-to-the-evaluation}
+
+The [offline release lab](/secai-plus-start/#offline-release-lab) records candidate `triage-v3` evaluated on `validation-b`. The attached approval names `validation-a`, and the builder signed the approval. These findings need separate fixes. An authorized reviewer could still approve the wrong revision. An exact evaluation reference could still carry a self-approval.
+
+Ask the governance owner to obtain an authorized independent reviewer decision naming `triage-v3` and `validation-b`. Preserve the first approval and the replacement record. Require approval and the failed technical checks to pass before advancing the release decision.
+
 ## Next Steps
 
 You have completed the CompTIA SecAI+ course. Test your readiness with the [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/). Review any weak areas in [Basic AI Concepts](/secai-plus/basic-ai-concepts/), [Securing AI Systems](/secai-plus/securing-ai-systems/), or [AI-assisted Security](/secai-plus/ai-assisted-security/), then return to the [CompTIA SecAI+ Course](/secai-plus-start/) and review [tips for passing CompTIA exams](/articles/tips-and-tricks-for-passing-comptia-exams/).

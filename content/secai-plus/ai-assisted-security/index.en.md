@@ -179,6 +179,12 @@ A trial contains **200 alerts**, including 10 confirmed incidents. The assistant
 - **Impersonation risk (3.2).** One missed report includes a voice message requesting an urgent payment. Verify the request using the existing supplier directory and payment approval process. A realistic voice supplies no independent authorization.
 - **Automation boundary (3.3).** Permit the assistant to draft ticket summaries with event references. Keep closure under analyst control. Replay the two missed cases after a model change and evaluate fresh labeled cases separately to detect regressions.
 
+## Compare the approved and recorded workflow action (3.3) {#compare-approved-and-recorded-workflow-action}
+
+The [offline release lab](/secai-plus-start/#offline-release-lab) gives the authorized reviewer a draft-only workflow. The proposed evidence for `reviewer-draft` shows `published`. Inspect the action record independently of the answer and the source checks. An allowed read and an appropriate answer give no approval to publish.
+
+Have the workflow owner preserve the original recorded action. Retest the authorized reviewer path. Expect a draft and keep the recorded outcome for the restricted request at `none`. Treat publication as its own release blocker even if every input and answer check passes.
+
 ## Next Steps
 
 With AI working for and against you, continue to [AI Governance, Risk, and Compliance](/secai-plus/ai-governance-risk-compliance/) to set the rules for responsible use. Review [Securing AI Systems](/secai-plus/securing-ai-systems/) for the defensive controls and return to the [CompTIA SecAI+ Course](/secai-plus-start/).
