@@ -1,7 +1,7 @@
 ---
 title: "模块 10：个人财务安全"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "通过告警、恢复检查、美国信用冻结、支付方式选择、争议记录，以及使用官方渠道并按日期安排的年度复核，保护财务账户。"
@@ -12,7 +12,7 @@ coverAlt: "一幅插画，展示一张虚拟信用卡、数字钱包界面和抽
 coverCaption: "模块 10：防欺诈与防画像属于两个不同的问题"
 ---
 
-[← 返回个人安全课程](/personal-security-course-start/)
+[← 返回个人安全课程 (英语)](https://simeononsecurity.com/personal-security-course-start/)
 
 **财务安全背后藏着两个不同的问题。** 一个是欺诈，有人花你的钱或以你的名义开立信用。另一个是画像，你的交易记录被分析、出售，并用于对你做出决策。
 
@@ -196,7 +196,7 @@ coverCaption: "模块 10：防欺诈与防画像属于两个不同的问题"
 
 ## 后续步骤
 
-1. **继续模块 11**，处理软件无法解决的那一层：**[人的因素](/personal-security-course/human-aspect/)**
+1. **继续模块 11**，处理软件无法解决的那一层：**[人的因素 (英语)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **对于美国信用档案，审阅 Equifax、Experian、TransUnion 及相关专业征信机构**，并保存每家机构的官方恢复渠道
 3. **核查哪些商户保存了你的真实卡号**，并在卡片到期时改用虚拟卡
 4. **阅读虚拟卡指南**了解实际设置：**[Privacy.com 虚拟卡](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

@@ -1,7 +1,7 @@
 ---
 title: "Lekcja 1: Hermes Agent do bezpieczeństwa i automatyzacji: profile, umiejętności i boty wyjaśnione"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Poznaj Hermes Agent i jego części, takie jak profile, umiejętności, pamięć, boty, brama i tablica kanban, i dowiedz się, kiedy trwały model bije agenta CLI dla pojedynczego projektu."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Ilustracja kilku oznaczonych profili agentów połączonych ze wspólną tablicą koordynacji i lokalnym punktem końcowym modelu na ciemnym tle"
 coverCaption: ""
 ---
-[Wróć do kursu Hermes Agent i lokalna AI](/hermes-local-ai-broker-course-start/)
+[Wróć do kursu Hermes Agent i lokalna AI (po angielsku)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent to trwała platforma agentowa, a nie pojedyncze okno czatu.** Daje każdemu asystentowi własny katalog domowy z osobną konfiguracją, pamięcią, umiejętnościami, poświadczeniami i pracą według harmonogramu. Jedna instalacja uruchamia kilka nazwanych agentów naraz i koordynuje je przez wspólną tablicę.
 
@@ -229,10 +229,10 @@ Częste tryby awarii, każdy sformułowany tak, abyś rozpoznał go, zanim koszt
 
 Znasz już części Hermes Agent i moment, w którym trwały model zasługuje na konfigurację. Kontynuuj z resztą serii i powiązanymi przewodnikami poniżej.
 
-- Zbuduj listę i rozdziel pracę w [Boty i profile Hermes: workflow fan-out](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Postaw jeden punkt końcowy przed kilkoma serwerami modeli w [Broker AI zgodny z OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Dodaj prywatną krawędź tylko w tailnecie w [Tailscale Aperture jako lokalna brama AI](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Przeczytaj pełną architekturę w [Hermes Agent i lokalna AI: workflow z brokerem](/hermes-local-ai-broker-course-start/).
+- Zbuduj listę i rozdziel pracę w [Boty i profile Hermes: workflow fan-out (po angielsku)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Postaw jeden punkt końcowy przed kilkoma serwerami modeli w [Broker AI zgodny z OpenAI (po angielsku)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Dodaj prywatną krawędź tylko w tailnecie w [Tailscale Aperture jako lokalna brama AI (po angielsku)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Przeczytaj pełną architekturę w [Hermes Agent i lokalna AI: workflow z brokerem (po angielsku)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Porównaj oprogramowanie wokół wywołania modelu w [Najlepsze środowiska agentów AI](/articles/best-ai-agent-harnesses/).
 - Napisz reguły repozytorium, które czytają Twoi agenci, w [Pisanie AGENTS.md i CLAUDE.md dla agentów kodujących](/articles/effective-ai-agents-md-context/).
 - Zacznij od podstaw w [Praktycznym kursie workflow AI](/effective-ai-course-start/).

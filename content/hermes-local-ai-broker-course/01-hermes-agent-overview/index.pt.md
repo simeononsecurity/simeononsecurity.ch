@@ -1,7 +1,7 @@
 ---
 title: "Lição 1: Hermes Agent para segurança e automação: perfis, skills e bots explicados"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Entenda o Hermes Agent e suas partes, perfis, skills, memória, bots, o gateway e o quadro kanban, e aprenda quando o modelo persistente supera um agente de codificação CLI por projeto."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Ilustração de vários perfis de agente rotulados ligados a um quadro de coordenação compartilhado e a um endpoint de modelo local, sobre um fundo escuro"
 coverCaption: ""
 ---
-[Voltar ao curso Hermes Agent e IA Local](/hermes-local-ai-broker-course-start/)
+[Voltar ao curso Hermes Agent e IA Local (em inglês)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **O Hermes Agent é uma plataforma de agentes persistente, não uma janela de chat única.** Ele dá a cada assistente seu próprio diretório inicial, com configuração, memória, skills, credenciais e trabalho agendado separados. Uma instalação executa vários agentes nomeados ao mesmo tempo e os coordena por um quadro compartilhado.
 
@@ -229,10 +229,10 @@ Modos de falha comuns, cada um formulado para que você o reconheça antes que c
 
 Agora você conhece as partes do Hermes Agent e o ponto em que o modelo persistente justifica sua configuração. Continue com o restante da série e os guias relacionados abaixo.
 
-- Monte uma lista de agentes e distribua trabalho em [Bots e perfis do Hermes: um fluxo de trabalho de distribuição](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Coloque um endpoint na frente de vários servidores de modelo em [O broker de IA compatível com OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Adicione o edge privado somente de tailnet em [Tailscale Aperture como gateway de IA local](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Leia a arquitetura completa em [Hermes Agent e IA local: um fluxo de trabalho com broker](/hermes-local-ai-broker-course-start/).
+- Monte uma lista de agentes e distribua trabalho em [Bots e perfis do Hermes: um fluxo de trabalho de distribuição (em inglês)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Coloque um endpoint na frente de vários servidores de modelo em [O broker de IA compatível com OpenAI (em inglês)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Adicione o edge privado somente de tailnet em [Tailscale Aperture como gateway de IA local (em inglês)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Leia a arquitetura completa em [Hermes Agent e IA local: um fluxo de trabalho com broker (em inglês)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Compare o software em torno de uma chamada de modelo em [Melhores harnesses de agente de IA](/articles/best-ai-agent-harnesses/).
 - Escreva as regras de repositório que seus agentes leem em [Escreva AGENTS.md e CLAUDE.md para agentes de codificação](/articles/effective-ai-agents-md-context/).
 - Comece pelo básico no [Curso prático de fluxo de trabalho de IA](/effective-ai-course-start/).

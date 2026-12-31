@@ -1,7 +1,7 @@
 ---
 title: "Modul 10: Sicherheit der persönlichen Finanzen"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Schützen Sie Finanzkonten mit Warnungen, Prüfungen der Wiederherstellung, US-Kreditsperren, Zahlungsmitteln, Unterlagen zu Streitfällen und einer datierten jährlichen Überprüfung über offizielle Wege."
@@ -12,7 +12,7 @@ coverAlt: "Eine Illustration mit einer virtuellen Kreditkarte, einer Oberfläche
 coverCaption: "Modul 10: Betrugsprävention und Profilbildung sind verschiedene Probleme"
 ---
 
-[← Zurück zum Kurs für persönliche Sicherheit](/personal-security-course-start/)
+[← Zurück zum Kurs für persönliche Sicherheit (auf Englisch)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Unter finanzieller Sicherheit verbergen sich zwei verschiedene Probleme.** Das eine ist Betrug, bei dem jemand Ihr Geld ausgibt oder Kredite in Ihrem Namen aufnimmt. Das andere ist Profilbildung, bei der Ihr Transaktionsverlauf ausgewertet, verkauft und für Entscheidungen über Sie genutzt wird.
 
@@ -196,7 +196,7 @@ Weg bei Identitätsdiebstahl: IdentityTheft.gov
 
 ## Nächste Schritte
 
-1. **Gehen Sie weiter zu Modul 11** und behandeln Sie die Ebene, die Software nicht beheben kann: **[Der menschliche Faktor](/personal-security-course/human-aspect/)**
+1. **Gehen Sie weiter zu Modul 11** und behandeln Sie die Ebene, die Software nicht beheben kann: **[Der menschliche Faktor (auf Englisch)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Prüfen Sie für US-Kreditakten Equifax, Experian, TransUnion und jede relevante spezialisierte Auskunftei** und speichern Sie jeden offiziellen Weg zur Wiederherstellung
 3. **Prüfen Sie, welche Händler Ihre echte Kartennummer speichern**, und ersetzen Sie diese mit dem Ablauf durch virtuelle Karten
 4. **Lesen Sie den Leitfaden zu virtuellen Karten** für die praktische Einrichtung: **[Virtuelle Karten von Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

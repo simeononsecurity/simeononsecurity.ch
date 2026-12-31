@@ -1,7 +1,7 @@
 ---
 title: "Lektion 1: Hermes Agent für Sicherheit und Automatisierung: Profile, Skills und Bots erklärt"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Verstehe Hermes Agent und seine Teile, also Profile, Skills, Speicher, Bots, das Gateway und das Kanban-Board, und lerne, wann das persistente Modell einen projektbezogenen CLI-Coding-Agenten schlägt."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Illustration mehrerer beschrifteter Agent-Profile, die mit einem gemeinsamen Koordinationsboard und einem lokalen Modellendpunkt vor dunklem Hintergrund verbunden sind"
 coverCaption: ""
 ---
-[Zurück zum Kurs zu Hermes Agent und lokaler KI](/hermes-local-ai-broker-course-start/)
+[Zurück zum Kurs zu Hermes Agent und lokaler KI (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent ist eine persistente Agentenplattform, kein einzelnes Chatfenster.** Jeder Assistent bekommt ein eigenes Home-Verzeichnis mit eigener Konfiguration, eigenem Speicher, eigenen Skills, eigenen Anmeldedaten und eigener geplanter Arbeit. Eine Installation betreibt mehrere benannte Agenten gleichzeitig und koordiniert sie über ein gemeinsames Board.
 
@@ -229,10 +229,10 @@ Häufige Fehlermodi, jeder so formuliert, dass du ihn erkennst, bevor er eine St
 
 Du kennst jetzt die Teile von Hermes Agent und den Punkt, an dem das persistente Modell seine Einrichtung verdient. Mach mit dem Rest der Reihe und den verwandten Leitfäden unten weiter.
 
-- Baue ein Verzeichnis und verteile Arbeit in [Hermes-Bots und Profile: ein Fan-Out-Workflow](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Setze einen Endpunkt vor mehrere Modellserver in [Der OpenAI-kompatible KI-Broker](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Ergänze die private Edge nur im Tailnet in [Tailscale Aperture als lokales KI-Gateway](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Lies die vollständige Architektur in [Hermes Agent und lokale KI: ein brokerisierter Workflow](/hermes-local-ai-broker-course-start/).
+- Baue ein Verzeichnis und verteile Arbeit in [Hermes-Bots und Profile: ein Fan-Out-Workflow (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Setze einen Endpunkt vor mehrere Modellserver in [Der OpenAI-kompatible KI-Broker (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Ergänze die private Edge nur im Tailnet in [Tailscale Aperture als lokales KI-Gateway (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Lies die vollständige Architektur in [Hermes Agent und lokale KI: ein brokerisierter Workflow (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Vergleiche die Software rund um einen Modellaufruf in [Die besten KI-Agent-Harnesses](/articles/best-ai-agent-harnesses/).
 - Schreibe die Repository-Regeln, die deine Agenten lesen, in [AGENTS.md und CLAUDE.md für Coding-Agenten schreiben](/articles/effective-ai-agents-md-context/).
 - Beginne mit den Grundlagen im [Kurs für praktische KI-Workflows](/effective-ai-course-start/).

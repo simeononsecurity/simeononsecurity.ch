@@ -1,7 +1,7 @@
 ---
 title: "Урок 1: Hermes Agent для безопасности и автоматизации: разбор профилей, навыков и ботов"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Разберитесь в Hermes Agent и его частях: профилях, навыках, памяти, ботах, шлюзе и канбан-доске, и узнайте, когда постоянная модель лучше агента CLI для отдельного проекта."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Иллюстрация нескольких подписанных профилей агентов, связанных с общей координационной доской и локальной конечной точкой модели на тёмном фоне"
 coverCaption: ""
 ---
-[Вернуться к курсу Hermes Agent и локальный ИИ](/hermes-local-ai-broker-course-start/)
+[Вернуться к курсу Hermes Agent и локальный ИИ (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent представляет собой постоянную агентную платформу, а не одно окно чата.** Она даёт каждому помощнику собственный домашний каталог с отдельной конфигурацией, памятью, навыками, учётными данными и работой по расписанию. Одна установка запускает несколько именованных агентов сразу и координирует их через общую доску.
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 Теперь вы знаете части Hermes Agent и момент, когда постоянная модель оправдывает настройку. Продолжайте с остальной серией и связанными руководствами ниже.
 
-- Создайте состав агентов и распределите работу в разделе [Боты и профили Hermes: схема распределения](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Поставьте одну конечную точку перед несколькими серверами моделей в разделе [Брокер ИИ, совместимый с OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Добавьте частный край только через tailnet в разделе [Tailscale Aperture как локальный шлюз ИИ](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Прочитайте полную архитектуру в разделе [Hermes Agent и локальный ИИ: брокеризованный рабочий процесс](/hermes-local-ai-broker-course-start/).
+- Создайте состав агентов и распределите работу в разделе [Боты и профили Hermes: схема распределения (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Поставьте одну конечную точку перед несколькими серверами моделей в разделе [Брокер ИИ, совместимый с OpenAI (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Добавьте частный край только через tailnet в разделе [Tailscale Aperture как локальный шлюз ИИ (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Прочитайте полную архитектуру в разделе [Hermes Agent и локальный ИИ: брокеризованный рабочий процесс (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Сравните программное обеспечение вокруг вызова модели в статье [Лучшие обвязки для агентов ИИ](/articles/best-ai-agent-harnesses/).
 - Напишите правила репозитория, которые читают ваши агенты, в статье [Пишем AGENTS.md и CLAUDE.md для агентов программирования](/articles/effective-ai-agents-md-context/).
 - Начните с основ на [практическом курсе по рабочим процессам ИИ](/effective-ai-course-start/).

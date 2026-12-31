@@ -1,7 +1,7 @@
 ---
 title: "Module 10 : sécurité des finances personnelles"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Protégez les comptes financiers avec des alertes, des vérifications de récupération, des gels de crédit américains, des choix de paiement, des dossiers de litige et une revue annuelle datée via les circuits officiels."
@@ -12,7 +12,7 @@ coverAlt: "Une illustration montrant une carte de crédit virtuelle, une interfa
 coverCaption: "Module 10 : la prévention de la fraude et le profilage sont deux problèmes différents"
 ---
 
-[← Retour au cours de sécurité personnelle](/personal-security-course-start/)
+[← Retour au cours de sécurité personnelle (en anglais)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Deux problèmes différents se cachent derrière la sécurité financière.** Le premier est la fraude, où quelqu'un dépense votre argent ou ouvre un crédit en votre nom. Le second est le profilage, où votre historique de transactions est analysé, vendu et utilisé pour prendre des décisions à votre sujet.
 
@@ -196,7 +196,7 @@ Circuit vol d'identité : IdentityTheft.gov
 
 ## Étapes suivantes
 
-1. **Passez au module 11** et traitez la couche que le logiciel ne peut pas corriger : **[L'aspect humain](/personal-security-course/human-aspect/)**
+1. **Passez au module 11** et traitez la couche que le logiciel ne peut pas corriger : **[L'aspect humain (en anglais)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Pour les dossiers de crédit américains, consultez Equifax, Experian, TransUnion et tout bureau spécialisé pertinent** et enregistrez chaque circuit officiel de récupération
 3. **Vérifiez quels marchands stockent votre vrai numéro de carte**, et remplacez-les par des cartes virtuelles à leur expiration
 4. **Lisez le guide des cartes virtuelles** pour la mise en place pratique : **[Cartes virtuelles Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

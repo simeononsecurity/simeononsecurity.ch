@@ -1,7 +1,7 @@
 ---
 title: "Modulo 10: Sicurezza delle finanze personali"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Proteggi i conti finanziari con avvisi, controlli di ripristino, blocchi del credito negli Stati Uniti, scelte di pagamento, registri delle contestazioni e una verifica annuale datata tramite canali ufficiali."
@@ -12,7 +12,7 @@ coverAlt: "Un'illustrazione che mostra una carta di credito virtuale, l'interfac
 coverCaption: "Modulo 10: prevenzione delle frodi e profilazione sono problemi diversi"
 ---
 
-[← Torna al Corso di sicurezza personale](/personal-security-course-start/)
+[← Torna al Corso di sicurezza personale (in inglese)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Sotto la sicurezza finanziaria si nascondono due problemi diversi.** Uno è la frode, quando qualcuno spende i tuoi soldi o apre un credito a tuo nome. L'altro è la profilazione, quando la tua cronologia delle transazioni viene analizzata, venduta e usata per prendere decisioni su di te.
 
@@ -196,7 +196,7 @@ Canale per furto d'identità: IdentityTheft.gov
 
 ## Prossimi passi
 
-1. **Passa al Modulo 11** e affronta lo strato che il software non può correggere: **[L'aspetto umano](/personal-security-course/human-aspect/)**
+1. **Passa al Modulo 11** e affronta lo strato che il software non può correggere: **[L'aspetto umano (in inglese)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Per i fascicoli di credito statunitensi, esamina Equifax, Experian, TransUnion e ogni agenzia specializzata pertinente** e conserva ogni canale di ripristino ufficiale
 3. **Verifica quali esercenti conservano il numero reale della tua carta** e sostituiscili con carte virtuali alla scadenza
 4. **Leggi la guida alle carte virtuali** per la configurazione pratica: **[Carte virtuali Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

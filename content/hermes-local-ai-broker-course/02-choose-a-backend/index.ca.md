@@ -1,7 +1,7 @@
 ---
 title: "Lliçó 2: Ollama vs vLLM vs llama.cpp vs Strata: triar un backend d'inferència local el 2026"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compareu Ollama, vLLM, llama.cpp i Strata com a backend d'inferència darrere d'un broker compatible amb OpenAI. Cicle de vida de càrrega, comprovacions de salut, multi-GPU i una taula de decisió per al 2026."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Una il·lustració que compara quatre backends d'inferència local que alimenten un broker compatible amb OpenAI sobre un fons fosc."
 coverCaption: ""
 ---
-[Torneu al curs Hermes Agent i IA local](/hermes-local-ai-broker-course-start/)
+[Torneu al curs Hermes Agent i IA local (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **El backend és l'entorn d'execució que carrega els pesos del model i respon amb tokens.** En una configuració amb broker, els vostres agents no hi parlen directament. Arriben a un broker compatible amb OpenAI, i el broker reenvia cada sol·licitud a un dels diversos backends d'un amfitrió amb GPU. Aquesta pàgina compara els quatre backends que val la pena executar-hi el 2026: **Ollama**, **vLLM**, **llama.cpp** i **Strata**.
 
@@ -157,7 +157,7 @@ No torneu a derivar pressupostos complets aquí. Les guies de maquinari ja fan l
 
 - [N'hi ha prou amb 16 GB de VRAM per a un LLM local?](/articles/is-16gb-vram-enough-local-llm/) per al cas de 16 GiB.
 - [Guia de models, GPU i context d'IA local](/articles/local-ai-model-gpu-context-guide/) per aparellar la mida del model amb la targeta i el context.
-- [Curs de servidor segur d'IA local](/local-ai-secure-server-course-start/) per a la construcció de punta a punta.
+- [Curs de servidor segur d'IA local (en anglès)](https://simeononsecurity.com/local-ai-secure-server-course-start/) per a la construcció de punta a punta.
 
 ### Calcula l’espai que queda
 
@@ -199,9 +199,9 @@ Aquí és on el broker guanya el seu lloc. L'agent manté un punt final i un nom
 
 ## Passos següents
 
-- Llegiu [Un punt final per a cada model: construir un broker d'IA compatible amb OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) per a la capa que encamina cap a aquests backends.
-- Llegiu [Encaminament automàtic d'IA local i al núvol en una sola barreja](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) per barrejar backends locals amb models allotjats.
-- Llegiu el mestre de la sèrie, [Hermes Agent i IA local: un flux de treball agentic amb broker](/hermes-local-ai-broker-course-start/), per a la pila completa.
+- Llegiu [Un punt final per a cada model: construir un broker d'IA compatible amb OpenAI (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) per a la capa que encamina cap a aquests backends.
+- Llegiu [Encaminament automàtic d'IA local i al núvol en una sola barreja (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) per barrejar backends locals amb models allotjats.
+- Llegiu el mestre de la sèrie, [Hermes Agent i IA local: un flux de treball agentic amb broker (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), per a la pila completa.
 - Dimensioneu el maquinari amb la [Guia de models, GPU i context d'IA local](/articles/local-ai-model-gpu-context-guide/) abans de comprometre-us amb un model.
 
-Continueu amb [Lliçó 3: el broker compatible amb OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+Continueu amb [Lliçó 3: el broker compatible amb OpenAI (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

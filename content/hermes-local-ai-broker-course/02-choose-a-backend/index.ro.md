@@ -1,7 +1,7 @@
 ---
 title: "Lecția 2: Ollama vs vLLM vs llama.cpp vs Strata: alegerea unui backend local de inferență în 2026"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Comparați Ollama, vLLM, llama.cpp și Strata ca backend de inferență în spatele unui broker compatibil OpenAI. Ciclul de încărcare, verificările de sănătate, multi-GPU și un tabel de decizie pentru 2026."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "O ilustrație care compară patru backenduri locale de inferență care alimentează un broker compatibil OpenAI, pe un fundal întunecat."
 coverCaption: ""
 ---
-[Reveniți la cursul Hermes Agent și IA locală](/hermes-local-ai-broker-course-start/)
+[Reveniți la cursul Hermes Agent și IA locală (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Backendul este runtime-ul care încarcă ponderile modelului și răspunde cu tokeni.** Într-o configurație brokerizată, agenții nu vorbesc niciodată direct cu el. Ei ajung la un broker compatibil OpenAI, iar brokerul redirecționează fiecare cerere către unul dintre mai multe backenduri de pe un host GPU. Această pagină compară cele patru backenduri care merită rulate acolo în 2026: **Ollama**, **vLLM**, **llama.cpp** și **Strata**.
 
@@ -157,7 +157,7 @@ Nu rederivați bugetele complete aici. Ghidurile hardware fac deja aritmetica:
 
 - [Sunt 16 GB de VRAM suficienți pentru un LLM local?](/articles/is-16gb-vram-enough-local-llm/) pentru cazul de 16 GiB.
 - [Ghid de modele, GPU și context pentru IA locală](/articles/local-ai-model-gpu-context-guide/) pentru potrivirea dimensiunii modelului cu placa și contextul.
-- [Cursul de server securizat pentru IA locală](/local-ai-secure-server-course-start/) pentru construcția de la un capăt la altul.
+- [Cursul de server securizat pentru IA locală (în engleză)](https://simeononsecurity.com/local-ai-secure-server-course-start/) pentru construcția de la un capăt la altul.
 
 ### Calculează spațiul rămas
 
@@ -199,9 +199,9 @@ Aici brokerul își merită locul. Agentul păstrează un endpoint și un nume d
 
 ## Pașii următori
 
-- Citiți [Un endpoint pentru fiecare model: construirea unui broker de IA compatibil OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) pentru stratul care rutează către aceste backenduri.
-- Citiți [Rutarea automată a IA locale și cloud într-un singur mix](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) pentru combinarea backendurilor locale cu modele găzduite.
-- Citiți documentul principal al seriei, [Hermes Agent plus IA locală: un flux de lucru agentic brokerizat](/hermes-local-ai-broker-course-start/), pentru stiva completă.
+- Citiți [Un endpoint pentru fiecare model: construirea unui broker de IA compatibil OpenAI (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) pentru stratul care rutează către aceste backenduri.
+- Citiți [Rutarea automată a IA locale și cloud într-un singur mix (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) pentru combinarea backendurilor locale cu modele găzduite.
+- Citiți documentul principal al seriei, [Hermes Agent plus IA locală: un flux de lucru agentic brokerizat (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), pentru stiva completă.
 - Dimensionați-vă hardware-ul cu [Ghidul de modele, GPU și context pentru IA locală](/articles/local-ai-model-gpu-context-guide/) înainte de a alege un model.
 
-Continuați cu [Lecția 3: Brokerul compatibil OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+Continuați cu [Lecția 3: Brokerul compatibil OpenAI (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

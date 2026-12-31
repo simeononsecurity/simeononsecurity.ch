@@ -1,7 +1,7 @@
 ---
 title: "Les 1: Hermes Agent voor beveiliging en automatisering: profielen, skills en bots uitgelegd"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Begrijp Hermes Agent en zijn onderdelen: profielen, skills, geheugen, bots, de gateway en het kanbanbord. Leer wanneer het persistente model beter werkt dan een CLI-codeeragent per project."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Illustratie van verschillende gelabelde agentprofielen die zijn gekoppeld aan een gedeeld coördinatiebord en een lokaal modeleindpunt op een donkere achtergrond"
 coverCaption: ""
 ---
-[Terug naar de cursus Hermes Agent en lokale AI](/hermes-local-ai-broker-course-start/)
+[Terug naar de cursus Hermes Agent en lokale AI (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent is een persistent agentplatform, niet één chatvenster.** Het geeft elke assistent een eigen thuismap met afzonderlijke configuratie, geheugen, skills, inloggegevens en gepland werk. Eén installatie draait meerdere benoemde agents tegelijk en coördineert ze via een gedeeld bord.
 
@@ -229,10 +229,10 @@ Veelvoorkomende faalmodi, elk zo geformuleerd dat u ze herkent voordat ze een uu
 
 U kent nu de onderdelen van Hermes Agent en het punt waarop het persistente model zijn installatie waard is. Ga verder met de rest van de reeks en de gerelateerde gidsen hieronder.
 
-- Bouw een rooster en waai werk uit in [Hermes Bots en profielen: een fan-out-workflow](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Zet één eindpunt voor meerdere modelservers in [De OpenAI-compatibele AI-broker](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Voeg de private edge toe die alleen via het tailnet loopt in [Tailscale Aperture als lokale AI-gateway](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Lees de volledige architectuur in [Hermes Agent en lokale AI: een gebrokerde workflow](/hermes-local-ai-broker-course-start/).
+- Bouw een rooster en waai werk uit in [Hermes Bots en profielen: een fan-out-workflow (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Zet één eindpunt voor meerdere modelservers in [De OpenAI-compatibele AI-broker (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Voeg de private edge toe die alleen via het tailnet loopt in [Tailscale Aperture als lokale AI-gateway (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Lees de volledige architectuur in [Hermes Agent en lokale AI: een gebrokerde workflow (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Vergelijk de software rond een modelaanroep in [Beste AI-agent-harnassen](/articles/best-ai-agent-harnesses/).
 - Schrijf de repositoryregels die uw agents lezen in [AGENTS.md en CLAUDE.md schrijven voor codeeragents](/articles/effective-ai-agents-md-context/).
 - Begin bij de basis in de [cursus Praktische AI-workflow](/effective-ai-course-start/).

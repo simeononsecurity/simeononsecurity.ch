@@ -1,7 +1,7 @@
 ---
 title: "Módulo 10: Segurança em finanças pessoais"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Proteja contas financeiras com alertas, verificações de recuperação, bloqueios de crédito nos EUA, escolhas de pagamento, registros de disputa e uma revisão anual com data usando canais oficiais."
@@ -12,7 +12,7 @@ coverAlt: "Uma ilustração mostrando um cartão de crédito virtual, uma interf
 coverCaption: "Módulo 10: prevenção de fraude e perfilamento são problemas diferentes"
 ---
 
-[← Voltar ao Curso de Segurança Pessoal](/personal-security-course-start/)
+[← Voltar ao Curso de Segurança Pessoal (em inglês)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Dois problemas diferentes se escondem sob a segurança financeira.** Um é a fraude, em que alguém gasta seu dinheiro ou abre crédito em seu nome. O outro é o perfilamento, em que seu histórico de transações é analisado, vendido e usado para tomar decisões sobre você.
 
@@ -196,7 +196,7 @@ Canal de roubo de identidade: IdentityTheft.gov
 
 ## Próximos passos
 
-1. **Siga para o Módulo 11** e trate a camada que o software não corrige: **[O aspecto humano](/personal-security-course/human-aspect/)**
+1. **Siga para o Módulo 11** e trate a camada que o software não corrige: **[O aspecto humano (em inglês)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Para arquivos de crédito nos EUA, revise Equifax, Experian, TransUnion e qualquer birô especializado relevante** e guarde cada canal oficial de recuperação
 3. **Revise quais comerciantes armazenam o número real do seu cartão** e substitua por cartões virtuais conforme eles expiram
 4. **Leia o guia de cartões virtuais** para a configuração prática: **[Cartões virtuais da Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

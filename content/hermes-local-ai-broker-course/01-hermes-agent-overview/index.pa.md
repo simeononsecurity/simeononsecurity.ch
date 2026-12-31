@@ -1,7 +1,7 @@
 ---
 title: "ਸਬਕ 1: ਸੁਰੱਖਿਆ ਅਤੇ ਆਟੋਮੇਸ਼ਨ ਲਈ Hermes Agent: ਪ੍ਰੋਫ਼ਾਈਲ, ਹੁਨਰ ਅਤੇ ਬੋਟਸ ਦੀ ਵਿਆਖਿਆ"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Hermes Agent ਅਤੇ ਇਸਦੇ ਹਿੱਸੇ ਸਮਝੋ, ਜਿਵੇਂ ਪ੍ਰੋਫ਼ਾਈਲ, ਹੁਨਰ, ਯਾਦ, ਬੋਟ, ਗੇਟਵੇ ਅਤੇ kanban ਬੋਰਡ, ਅਤੇ ਜਾਣੋ ਕਿ ਸਥਾਈ ਮਾਡਲ ਕਦੋਂ ਪ੍ਰਤੀ-ਪ੍ਰੋਜੈਕਟ CLI ਕੋਡਿੰਗ ਏਜੰਟ ਨਾਲੋਂ ਬਿਹਤਰ ਹੈ।"
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "ਕਈ ਲੇਬਲ ਵਾਲੇ ਏਜੰਟ ਪ੍ਰੋਫ਼ਾਈਲਾਂ ਦੀ ਤਸਵੀਰ ਜੋ ਸਾਂਝੇ ਤਾਲਮੇਲ ਬੋਰਡ ਅਤੇ ਲੋਕਲ ਮਾਡਲ ਐਂਡਪੌਇੰਟ ਨਾਲ ਜੁੜੇ ਹਨ, ਗੂੜ੍ਹੇ ਪਿਛੋਕੜ 'ਤੇ"
 coverCaption: ""
 ---
-[Hermes Agent ਅਤੇ ਲੋਕਲ AI ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ](/hermes-local-ai-broker-course-start/)
+[Hermes Agent ਅਤੇ ਲੋਕਲ AI ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent ਇੱਕ ਸਥਾਈ ਏਜੰਟ ਪਲੇਟਫਾਰਮ ਹੈ, ਸਿਰਫ਼ ਇੱਕ ਚੈਟ ਵਿੰਡੋ ਨਹੀਂ।** ਇਹ ਹਰ ਸਹਾਇਕ ਨੂੰ ਆਪਣੀ ਹੋਮ ਡਾਇਰੈਕਟਰੀ ਦਿੰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਵੱਖਰੀ ਕਨਫ਼ਿਗਰੇਸ਼ਨ, ਯਾਦ, ਹੁਨਰ, ਪ੍ਰਮਾਣ ਪੱਤਰ ਅਤੇ ਸਮਾਂ-ਤਹਿ ਕੰਮ ਹੁੰਦੇ ਹਨ। ਇੱਕ ਇੰਸਟਾਲ ਕਈ ਨਾਮ ਵਾਲੇ ਏਜੰਟ ਇੱਕੋ ਸਮੇਂ ਚਲਾਉਂਦਾ ਹੈ ਅਤੇ ਸਾਂਝੇ ਬੋਰਡ ਰਾਹੀਂ ਉਨ੍ਹਾਂ ਦਾ ਤਾਲਮੇਲ ਕਰਦਾ ਹੈ।
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 ਹੁਣ ਤੁਸੀਂ Hermes Agent ਦੇ ਹਿੱਸੇ ਅਤੇ ਉਹ ਬਿੰਦੂ ਜਾਣਦੇ ਹੋ ਜਿੱਥੇ ਸਥਾਈ ਮਾਡਲ ਆਪਣੇ ਸੈੱਟਅੱਪ ਦਾ ਹੱਕਦਾਰ ਹੈ। ਲੜੀ ਦੇ ਬਾਕੀ ਹਿੱਸਿਆਂ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੀਆਂ ਸੰਬੰਧਿਤ ਗਾਈਡਾਂ ਨਾਲ ਜਾਰੀ ਰੱਖੋ।
 
-- [Hermes ਬੋਟ ਅਤੇ ਪ੍ਰੋਫ਼ਾਈਲ: ਫੈਨ-ਆਊਟ ਵਰਕਫ਼ਲੋ](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/) ਵਿੱਚ ਰੋਸਟਰ ਬਣਾਓ ਅਤੇ ਕੰਮ ਵੰਡੋ।
-- [OpenAI-ਅਨੁਕੂਲ AI ਬ੍ਰੋਕਰ](/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਵਿੱਚ ਕਈ ਮਾਡਲ ਸਰਵਰਾਂ ਦੇ ਅੱਗੇ ਇੱਕ ਐਂਡਪੌਇੰਟ ਲਗਾਓ।
-- [ਲੋਕਲ AI ਗੇਟਵੇ ਵਜੋਂ Tailscale Aperture](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/) ਵਿੱਚ ਸਿਰਫ਼-ਟੇਲਨੈੱਟ ਨਿੱਜੀ ਐਜ ਜੋੜੋ।
-- [Hermes Agent ਅਤੇ ਲੋਕਲ AI: ਬ੍ਰੋਕਰ ਵਾਲਾ ਵਰਕਫ਼ਲੋ](/hermes-local-ai-broker-course-start/) ਵਿੱਚ ਪੂਰਾ ਢਾਂਚਾ ਪੜ੍ਹੋ।
+- [Hermes ਬੋਟ ਅਤੇ ਪ੍ਰੋਫ਼ਾਈਲ: ਫੈਨ-ਆਊਟ ਵਰਕਫ਼ਲੋ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/) ਵਿੱਚ ਰੋਸਟਰ ਬਣਾਓ ਅਤੇ ਕੰਮ ਵੰਡੋ।
+- [OpenAI-ਅਨੁਕੂਲ AI ਬ੍ਰੋਕਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਵਿੱਚ ਕਈ ਮਾਡਲ ਸਰਵਰਾਂ ਦੇ ਅੱਗੇ ਇੱਕ ਐਂਡਪੌਇੰਟ ਲਗਾਓ।
+- [ਲੋਕਲ AI ਗੇਟਵੇ ਵਜੋਂ Tailscale Aperture (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/) ਵਿੱਚ ਸਿਰਫ਼-ਟੇਲਨੈੱਟ ਨਿੱਜੀ ਐਜ ਜੋੜੋ।
+- [Hermes Agent ਅਤੇ ਲੋਕਲ AI: ਬ੍ਰੋਕਰ ਵਾਲਾ ਵਰਕਫ਼ਲੋ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/) ਵਿੱਚ ਪੂਰਾ ਢਾਂਚਾ ਪੜ੍ਹੋ।
 - [ਸਭ ਤੋਂ ਵਧੀਆ AI ਏਜੰਟ ਹਾਰਨੈਸ](/articles/best-ai-agent-harnesses/) ਵਿੱਚ ਮਾਡਲ ਕਾਲ ਦੁਆਲੇ ਦੇ ਸੌਫ਼ਟਵੇਅਰ ਦੀ ਤੁਲਨਾ ਕਰੋ।
 - [ਕੋਡਿੰਗ ਏਜੰਟਾਂ ਲਈ AGENTS.md ਅਤੇ CLAUDE.md ਲਿਖੋ](/articles/effective-ai-agents-md-context/) ਵਿੱਚ ਉਹ ਰਿਪੋ ਨਿਯਮ ਲਿਖੋ ਜੋ ਤੁਹਾਡੇ ਏਜੰਟ ਪੜ੍ਹਦੇ ਹਨ।
 - [ਵਿਹਾਰਕ AI ਵਰਕਫ਼ਲੋ ਕੋਰਸ](/effective-ai-course-start/) ਵਿੱਚ ਬੁਨਿਆਦਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।

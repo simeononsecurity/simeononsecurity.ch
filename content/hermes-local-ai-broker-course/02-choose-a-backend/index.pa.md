@@ -1,7 +1,7 @@
 ---
 title: "ਸਬਕ 2: Ollama vs vLLM vs llama.cpp vs Strata: 2026 ਵਿੱਚ ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ ਕਿਵੇਂ ਚੁਣੀਏ"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ ਪਿੱਛੇ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ ਵਜੋਂ Ollama, vLLM, llama.cpp ਅਤੇ Strata ਦੀ ਤੁਲਨਾ ਕਰੋ। ਲੋਡ ਜੀਵਨ ਚੱਕਰ, ਹੈਲਥ ਚੈੱਕ, ਮਲਟੀ-GPU ਅਤੇ 2026 ਲਈ ਫੈਸਲਾ ਸਾਰਣੀ।"
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "ਚਾਰ ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਤਸਵੀਰ ਜੋ ਗੂੜ੍ਹੇ ਪਿਛੋਕੜ 'ਤੇ ਇੱਕ OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ ਨੂੰ ਡਾਟਾ ਦਿੰਦੇ ਹਨ।"
 coverCaption: ""
 ---
-[Hermes Agent ਅਤੇ ਲੋਕਲ AI ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ](/hermes-local-ai-broker-course-start/)
+[Hermes Agent ਅਤੇ ਲੋਕਲ AI ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **ਬੈਕਐਂਡ ਉਹ ਰਨਟਾਈਮ ਹੈ ਜੋ ਤੁਹਾਡੇ ਮਾਡਲ ਭਾਰ ਲੋਡ ਕਰਦਾ ਹੈ ਅਤੇ ਟੋਕਨਾਂ ਦੇ ਜਵਾਬ ਦਿੰਦਾ ਹੈ।** ਬ੍ਰੋਕਰ ਵਾਲੇ ਸੈੱਟਅੱਪ ਵਿੱਚ ਤੁਹਾਡੇ ਏਜੰਟ ਇਸ ਨਾਲ ਸਿੱਧਾ ਗੱਲ ਨਹੀਂ ਕਰਦੇ। ਉਹ OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ ਤੱਕ ਪਹੁੰਚਦੇ ਹਨ, ਅਤੇ ਬ੍ਰੋਕਰ ਹਰ ਬੇਨਤੀ GPU ਹੋਸਟ 'ਤੇ ਕਈ ਬੈਕਐਂਡਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਭੇਜਦਾ ਹੈ। ਇਹ ਪੇਜ 2026 ਵਿੱਚ ਉੱਥੇ ਚਲਾਉਣ ਯੋਗ ਚਾਰ ਬੈਕਐਂਡਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ: **Ollama**, **vLLM**, **llama.cpp** ਅਤੇ **Strata**।
 
@@ -157,7 +157,7 @@ ______
 
 - 16 GiB ਮਾਮਲੇ ਲਈ [ਕੀ 16GB VRAM ਲੋਕਲ LLM ਲਈ ਕਾਫ਼ੀ ਹੈ?](/articles/is-16gb-vram-enough-local-llm/)
 - ਮਾਡਲ ਆਕਾਰ ਨੂੰ ਕਾਰਡ ਅਤੇ ਸੰਦਰਭ ਨਾਲ ਮਿਲਾਉਣ ਲਈ [ਲੋਕਲ AI ਮਾਡਲ, GPU ਅਤੇ ਸੰਦਰਭ ਗਾਈਡ](/articles/local-ai-model-gpu-context-guide/)
-- ਸ਼ੁਰੂ ਤੋਂ ਅੰਤ ਤੱਕ ਬਿਲਡ ਲਈ [ਲੋਕਲ AI ਸੁਰੱਖਿਅਤ ਸਰਵਰ ਕੋਰਸ](/local-ai-secure-server-course-start/)
+- ਸ਼ੁਰੂ ਤੋਂ ਅੰਤ ਤੱਕ ਬਿਲਡ ਲਈ [ਲੋਕਲ AI ਸੁਰੱਖਿਅਤ ਸਰਵਰ ਕੋਰਸ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/local-ai-secure-server-course-start/)
 
 ### ਬਚੀ ਮੈਮਰੀ ਦਾ ਹਿਸਾਬ ਲਗਾਓ
 
@@ -199,9 +199,9 @@ ______
 
 ## ਅਗਲੇ ਕਦਮ
 
-- ਇਨ੍ਹਾਂ ਬੈਕਐਂਡਾਂ ਵੱਲ ਰਾਊਟ ਕਰਨ ਵਾਲੀ ਪਰਤ ਲਈ [ਹਰ ਮਾਡਲ ਲਈ ਇੱਕ ਐਂਡਪੌਇੰਟ: OpenAI-ਅਨੁਕੂਲ AI ਬ੍ਰੋਕਰ ਬਣਾਉਣਾ](/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਪੜ੍ਹੋ।
-- ਲੋਕਲ ਬੈਕਐਂਡਾਂ ਨੂੰ ਹੋਸਟਿਡ ਮਾਡਲਾਂ ਨਾਲ ਮਿਲਾਉਣ ਲਈ [ਇੱਕ ਮਿਸ਼ਰਣ ਵਿੱਚ ਲੋਕਲ ਅਤੇ ਕਲਾਉਡ AI ਦੀ ਆਟੋ-ਰਾਊਟਿੰਗ](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) ਪੜ੍ਹੋ।
-- ਪੂਰੇ ਸਟੈਕ ਲਈ ਲੜੀ ਦਾ ਮਾਸਟਰ [Hermes Agent ਅਤੇ ਲੋਕਲ AI: ਬ੍ਰੋਕਰ ਵਾਲਾ ਏਜੰਟਿਕ ਵਰਕਫ਼ਲੋ](/hermes-local-ai-broker-course-start/) ਪੜ੍ਹੋ।
+- ਇਨ੍ਹਾਂ ਬੈਕਐਂਡਾਂ ਵੱਲ ਰਾਊਟ ਕਰਨ ਵਾਲੀ ਪਰਤ ਲਈ [ਹਰ ਮਾਡਲ ਲਈ ਇੱਕ ਐਂਡਪੌਇੰਟ: OpenAI-ਅਨੁਕੂਲ AI ਬ੍ਰੋਕਰ ਬਣਾਉਣਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਪੜ੍ਹੋ।
+- ਲੋਕਲ ਬੈਕਐਂਡਾਂ ਨੂੰ ਹੋਸਟਿਡ ਮਾਡਲਾਂ ਨਾਲ ਮਿਲਾਉਣ ਲਈ [ਇੱਕ ਮਿਸ਼ਰਣ ਵਿੱਚ ਲੋਕਲ ਅਤੇ ਕਲਾਉਡ AI ਦੀ ਆਟੋ-ਰਾਊਟਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) ਪੜ੍ਹੋ।
+- ਪੂਰੇ ਸਟੈਕ ਲਈ ਲੜੀ ਦਾ ਮਾਸਟਰ [Hermes Agent ਅਤੇ ਲੋਕਲ AI: ਬ੍ਰੋਕਰ ਵਾਲਾ ਏਜੰਟਿਕ ਵਰਕਫ਼ਲੋ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/) ਪੜ੍ਹੋ।
 - ਮਾਡਲ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ [ਲੋਕਲ AI ਮਾਡਲ, GPU ਅਤੇ ਸੰਦਰਭ ਗਾਈਡ](/articles/local-ai-model-gpu-context-guide/) ਨਾਲ ਆਪਣੇ ਹਾਰਡਵੇਅਰ ਦਾ ਆਕਾਰ ਲਓ।
 
-[ਸਬਕ 3: OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ](/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਨਾਲ ਜਾਰੀ ਰੱਖੋ।
+[ਸਬਕ 3: OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) ਨਾਲ ਜਾਰੀ ਰੱਖੋ।

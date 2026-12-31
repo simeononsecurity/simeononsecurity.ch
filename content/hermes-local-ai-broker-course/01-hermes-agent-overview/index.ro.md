@@ -1,7 +1,7 @@
 ---
 title: "Lecția 1: Hermes Agent pentru securitate și automatizare: profiluri, skilluri și boți explicați"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Înțelegeți Hermes Agent și componentele sale: profiluri, skilluri, memorie, boți, gateway-ul și board-ul kanban. Aflați când modelul persistent depășește un agent CLI de codare per proiect."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Ilustrație cu mai multe profiluri de agent etichetate, legate la un board comun de coordonare și la un endpoint de model local, pe fundal întunecat"
 coverCaption: ""
 ---
-[Reveniți la cursul Hermes Agent și IA locală](/hermes-local-ai-broker-course-start/)
+[Reveniți la cursul Hermes Agent și IA locală (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent este o platformă de agenți persistentă, nu o singură fereastră de chat.** Oferă fiecărui asistent propriul director home cu configurație, memorie, skilluri, credențiale și lucrări programate separate. O singură instalare rulează mai mulți agenți numiți simultan și îi coordonează printr-un board comun.
 
@@ -229,10 +229,10 @@ Moduri frecvente de eșec, fiecare formulat astfel încât să îl recunoașteț
 
 Acum cunoașteți componentele Hermes Agent și punctul în care modelul persistent merită configurarea. Continuați cu restul seriei și cu ghidurile conexe de mai jos.
 
-- Construiți o listă și distribuiți lucrul în [Boții și profilurile Hermes: un flux de lucru fan-out](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Puneți un endpoint în fața mai multor servere de modele în [Brokerul de IA compatibil OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Adăugați marginea privată doar în tailnet în [Tailscale Aperture ca gateway de IA local](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Citiți arhitectura completă în [Hermes Agent și IA locală: un flux de lucru brokerizat](/hermes-local-ai-broker-course-start/).
+- Construiți o listă și distribuiți lucrul în [Boții și profilurile Hermes: un flux de lucru fan-out (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Puneți un endpoint în fața mai multor servere de modele în [Brokerul de IA compatibil OpenAI (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Adăugați marginea privată doar în tailnet în [Tailscale Aperture ca gateway de IA local (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Citiți arhitectura completă în [Hermes Agent și IA locală: un flux de lucru brokerizat (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Comparați software-ul din jurul unui apel de model în [Cele mai bune harness-uri de agenți IA](/articles/best-ai-agent-harnesses/).
 - Scrieți regulile depozitului pe care le citesc agenții în [Scrieți AGENTS.md și CLAUDE.md pentru agenții de codare](/articles/effective-ai-agents-md-context/).
 - Începeți de la elementele de bază în [Cursul practic de fluxuri de lucru cu IA](/effective-ai-course-start/).

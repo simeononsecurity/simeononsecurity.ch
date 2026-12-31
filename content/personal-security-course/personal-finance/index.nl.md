@@ -1,7 +1,7 @@
 ---
 title: "Module 10: Beveiliging van persoonlijke financiën"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Bescherm financiële accounts met meldingen, herstelcontroles, Amerikaanse kredietblokkades, betaalkeuzes, geschildossiers en een gedateerde jaarlijkse review via officiële routes."
@@ -12,7 +12,7 @@ coverAlt: "Een illustratie met een virtuele creditcard, een interface van een di
 coverCaption: "Module 10: fraudepreventie en profilering zijn verschillende problemen"
 ---
 
-[← Terug naar de Cursus persoonlijke veiligheid](/personal-security-course-start/)
+[← Terug naar de Cursus persoonlijke veiligheid (in het Engels)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Onder financiële veiligheid schuilen twee verschillende problemen.** Het ene is fraude, waarbij iemand jouw geld uitgeeft of krediet op jouw naam opent. Het andere is profilering, waarbij je transactiegeschiedenis wordt geanalyseerd, verkocht en gebruikt om beslissingen over je te nemen.
 
@@ -196,7 +196,7 @@ Route identiteitsdiefstal: IdentityTheft.gov
 
 ## Volgende stappen
 
-1. **Ga verder naar module 11** en pak de laag aan die software niet kan oplossen: **[Het menselijke aspect](/personal-security-course/human-aspect/)**
+1. **Ga verder naar module 11** en pak de laag aan die software niet kan oplossen: **[Het menselijke aspect (in het Engels)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Beoordeel voor Amerikaanse kredietdossiers Equifax, Experian, TransUnion en elk relevant gespecialiseerd bureau** en bewaar elke officiële herstelroute
 3. **Beoordeel welke handelaars je echte kaartnummer bewaren** en vervang die door virtuele kaarten wanneer ze verlopen
 4. **Lees de gids over virtuele kaarten** voor de praktische opzet: **[Virtuele kaarten van Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

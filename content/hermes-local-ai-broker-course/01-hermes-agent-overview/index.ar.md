@@ -1,7 +1,7 @@
 ---
 title: "الدرس 1: Hermes Agent للأمن والأتمتة: شرح ملفات التعريف والمهارات والبوتات"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "افهم Hermes Agent وأجزاءه، ملفات التعريف والمهارات والذاكرة والبوتات والبوابة ولوحة كانبان، وتعلم متى يتفوق النموذج الدائم على وكيل برمجة سطري مخصص لمشروع واحد."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "رسم توضيحي لعدة ملفات تعريف وكلاء موسومة مرتبطة بلوحة تنسيق مشتركة ونقطة نهاية نموذج محلي على خلفية داكنة"
 coverCaption: ""
 ---
-[عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي](/hermes-local-ai-broker-course-start/)
+[عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent منصة وكلاء دائمة، لا نافذة محادثة واحدة.** فهو يمنح كل مساعد دليل منزله الخاص بإعدادات وذاكرة ومهارات وبيانات اعتماد وعمل مجدول منفصلة. وتشغيل واحد يدير عدة وكلاء مسمين في الوقت نفسه وينسق بينهم عبر لوحة مشتركة.
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 تعرف الآن أجزاء Hermes Agent والنقطة التي يستحق فيها النموذج الدائم إعداده. تابع بقية السلسلة والأدلة ذات الصلة أدناه.
 
-- ابنِ قائمة ووزّع العمل في [بوتات وملفات تعريف Hermes: سير عمل توزيع](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- ضع نقطة نهاية واحدة أمام عدة خوادم نماذج في [وسيط الذكاء الاصطناعي المتوافق مع OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- أضف الحافة الخاصة المحصورة في tailnet في [Tailscale Aperture كبوابة ذكاء اصطناعي محلية](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- اقرأ المعمارية الكاملة في [Hermes Agent والذكاء الاصطناعي المحلي: سير عمل عبر وسيط](/hermes-local-ai-broker-course-start/).
+- ابنِ قائمة ووزّع العمل في [بوتات وملفات تعريف Hermes: سير عمل توزيع (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- ضع نقطة نهاية واحدة أمام عدة خوادم نماذج في [وسيط الذكاء الاصطناعي المتوافق مع OpenAI (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- أضف الحافة الخاصة المحصورة في tailnet في [Tailscale Aperture كبوابة ذكاء اصطناعي محلية (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- اقرأ المعمارية الكاملة في [Hermes Agent والذكاء الاصطناعي المحلي: سير عمل عبر وسيط (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - قارن البرمجيات حول استدعاء النموذج في [أفضل أطر وكلاء الذكاء الاصطناعي](/articles/best-ai-agent-harnesses/).
 - اكتب قواعد المستودع التي يقرأها وكلاؤك في [كتابة AGENTS.md و CLAUDE.md لوكلاء البرمجة](/articles/effective-ai-agents-md-context/).
 - ابدأ من الأساسيات في [دورة سير عمل الذكاء الاصطناعي العملية](/effective-ai-course-start/).

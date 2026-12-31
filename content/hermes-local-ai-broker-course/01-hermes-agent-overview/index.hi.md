@@ -1,7 +1,7 @@
 ---
 title: "पाठ 1: सुरक्षा और ऑटोमेशन के लिए Hermes Agent: प्रोफ़ाइल, स्किल और बॉट समझाए गए"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Hermes Agent और उसके भागों को समझें, यानी प्रोफ़ाइल, स्किल, मेमोरी, बॉट, गेटवे और कानबन बोर्ड, और जानें कि स्थायी मॉडल प्रति-परियोजना CLI कोडिंग एजेंट से कब बेहतर है।"
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "गहरे बैकग्राउंड पर साझा समन्वय बोर्ड और स्थानीय मॉडल एंडपॉइंट से जुड़े कई लेबल वाले एजेंट प्रोफ़ाइल का चित्रण"
 coverCaption: ""
 ---
-[Hermes Agent और स्थानीय AI कोर्स पर लौटें](/hermes-local-ai-broker-course-start/)
+[Hermes Agent और स्थानीय AI कोर्स पर लौटें (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent एक स्थायी एजेंट प्लेटफ़ॉर्म है, केवल एक चैट विंडो नहीं।** यह हर सहायक को अपनी होम डायरेक्टरी देता है, जिसमें अलग कॉन्फ़िगरेशन, मेमोरी, स्किल, क्रेडेंशियल और अनुसूचित कार्य होते हैं। एक इंस्टॉल कई नामित एजेंट एक साथ चलाता है और उन्हें साझा बोर्ड पर समन्वित करता है।
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 अब आप Hermes Agent के भाग जानते हैं और वह बिंदु भी जहां स्थायी मॉडल अपना सेटअप वाजिब ठहराता है। श्रृंखला के बाकी हिस्से और नीचे दी संबंधित गाइड के साथ आगे बढ़ें।
 
-- [Hermes बॉट और प्रोफ़ाइल: फैन-आउट वर्कफ़्लो](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/) में रोस्टर बनाएं और काम बांटें।
-- [OpenAI-संगत AI ब्रोकर](/hermes-local-ai-broker-course/03-openai-compatible-broker/) में कई मॉडल सर्वरों के सामने एक एंडपॉइंट रखें।
-- [स्थानीय AI गेटवे के रूप में Tailscale Aperture](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/) में केवल-टेलनेट निजी एज जोड़ें।
-- [Hermes Agent और स्थानीय AI: ब्रोकरयुक्त वर्कफ़्लो](/hermes-local-ai-broker-course-start/) में पूरा आर्किटेक्चर पढ़ें।
+- [Hermes बॉट और प्रोफ़ाइल: फैन-आउट वर्कफ़्लो (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/) में रोस्टर बनाएं और काम बांटें।
+- [OpenAI-संगत AI ब्रोकर (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) में कई मॉडल सर्वरों के सामने एक एंडपॉइंट रखें।
+- [स्थानीय AI गेटवे के रूप में Tailscale Aperture (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/) में केवल-टेलनेट निजी एज जोड़ें।
+- [Hermes Agent और स्थानीय AI: ब्रोकरयुक्त वर्कफ़्लो (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/) में पूरा आर्किटेक्चर पढ़ें।
 - [सर्वश्रेष्ठ AI एजेंट हार्नेस](/articles/best-ai-agent-harnesses/) में मॉडल कॉल के आसपास के सॉफ़्टवेयर की तुलना करें।
 - [कोडिंग एजेंट के लिए AGENTS.md और CLAUDE.md लिखें](/articles/effective-ai-agents-md-context/) में वे रिपॉज़िटरी नियम लिखें जो आपके एजेंट पढ़ते हैं।
 - [व्यावहारिक AI वर्कफ़्लो कोर्स](/effective-ai-course-start/) में बुनियादी बातों से शुरू करें।

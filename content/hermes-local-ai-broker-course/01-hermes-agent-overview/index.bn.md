@@ -1,7 +1,7 @@
 ---
 title: "পাঠ ১: নিরাপত্তা ও অটোমেশনের জন্য Hermes Agent: প্রোফাইল, স্কিল ও বট ব্যাখ্যা"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Hermes Agent ও তার অংশগুলো বুঝুন, যেমন প্রোফাইল, স্কিল, মেমরি, বট, গেটওয়ে ও কানবান বোর্ড, এবং জানুন কখন স্থায়ী মডেল প্রতি-প্রকল্প CLI কোডিং এজেন্টের চেয়ে ভালো।"
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "গাঢ় পটভূমিতে একটি শেয়ার্ড সমন্বয় বোর্ড ও স্থানীয় মডেল এন্ডপয়েন্টের সঙ্গে যুক্ত কয়েকটি লেবেলযুক্ত এজেন্ট প্রোফাইলের চিত্র"
 coverCaption: ""
 ---
-[Hermes Agent ও স্থানীয় AI কোর্সে ফিরে যান](/hermes-local-ai-broker-course-start/)
+[Hermes Agent ও স্থানীয় AI কোর্সে ফিরে যান (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent একটি স্থায়ী এজেন্ট প্ল্যাটফর্ম, শুধু একটি চ্যাট উইন্ডো নয়।** এটি প্রতিটি সহকারীকে আলাদা কনফিগারেশন, মেমরি, স্কিল, শংসাপত্র ও সময়সূচিভিত্তিক কাজসহ নিজস্ব হোম ডিরেক্টরি দেয়। একটি ইনস্টল একসঙ্গে কয়েকটি নামযুক্ত এজেন্ট চালায় এবং শেয়ার্ড বোর্ডের মাধ্যমে তাদের সমন্বয় করে।
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 এখন আপনি Hermes Agent-এর অংশগুলো এবং স্থায়ী মডেল যেখানে তার সেটআপের মূল্য দেয় তা জানেন। সিরিজের বাকি অংশ ও নিচের সংশ্লিষ্ট নির্দেশিকা দিয়ে এগিয়ে যান।
 
-- [Hermes বট ও প্রোফাইল: একটি ফ্যান-আউট ওয়ার্কফ্লো](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)-তে তালিকা তৈরি করে কাজ ভাগ করুন।
-- [OpenAI-সামঞ্জস্যপূর্ণ AI ব্রোকার](/hermes-local-ai-broker-course/03-openai-compatible-broker/)-এ কয়েকটি মডেল সার্ভারের সামনে একটি এন্ডপয়েন্ট বসান।
-- [স্থানীয় AI গেটওয়ে হিসেবে Tailscale Aperture](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)-এ কেবল-টেইলনেট ব্যক্তিগত এজ যোগ করুন।
-- [Hermes Agent ও স্থানীয় AI: একটি ব্রোকারাইজড ওয়ার্কফ্লো](/hermes-local-ai-broker-course-start/)-তে পূর্ণ আর্কিটেকচার পড়ুন।
+- [Hermes বট ও প্রোফাইল: একটি ফ্যান-আউট ওয়ার্কফ্লো (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)-তে তালিকা তৈরি করে কাজ ভাগ করুন।
+- [OpenAI-সামঞ্জস্যপূর্ণ AI ব্রোকার (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)-এ কয়েকটি মডেল সার্ভারের সামনে একটি এন্ডপয়েন্ট বসান।
+- [স্থানীয় AI গেটওয়ে হিসেবে Tailscale Aperture (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)-এ কেবল-টেইলনেট ব্যক্তিগত এজ যোগ করুন।
+- [Hermes Agent ও স্থানীয় AI: একটি ব্রোকারাইজড ওয়ার্কফ্লো (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)-তে পূর্ণ আর্কিটেকচার পড়ুন।
 - [সেরা AI এজেন্ট হারনেস](/articles/best-ai-agent-harnesses/)-এ মডেল কলের আশপাশের সফটওয়্যার তুলনা করুন।
 - [কোডিং এজেন্টের জন্য AGENTS.md ও CLAUDE.md লিখুন](/articles/effective-ai-agents-md-context/)-এ আপনার এজেন্টদের পড়া রিপোজিটরি নিয়ম লিখুন।
 - [ব্যবহারিক AI ওয়ার্কফ্লো কোর্স](/effective-ai-course-start/)-এ মৌলিক বিষয় থেকে শুরু করুন।

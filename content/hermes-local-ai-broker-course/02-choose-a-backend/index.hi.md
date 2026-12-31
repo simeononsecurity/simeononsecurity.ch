@@ -1,7 +1,7 @@
 ---
 title: "पाठ 2: Ollama बनाम vLLM बनाम llama.cpp बनाम Strata: 2026 में स्थानीय इन्फ़रेंस बैकएंड चुनना"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "OpenAI-संगत ब्रोकर के पीछे इन्फ़रेंस बैकएंड के रूप में Ollama, vLLM, llama.cpp और Strata की तुलना करें। लोड जीवनचक्र, स्वास्थ्य जांच, मल्टी-GPU, और 2026 के लिए निर्णय तालिका।"
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "गहरे बैकग्राउंड पर एक OpenAI-संगत ब्रोकर को फ़ीड करते चार स्थानीय इन्फ़रेंस बैकएंड की तुलना करता चित्रण।"
 coverCaption: ""
 ---
-[Hermes Agent और स्थानीय AI कोर्स पर लौटें](/hermes-local-ai-broker-course-start/)
+[Hermes Agent और स्थानीय AI कोर्स पर लौटें (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **बैकएंड वह रनटाइम है जो आपके मॉडल भार लोड करता है और टोकन का उत्तर देता है।** ब्रोकरयुक्त सेटअप में आपके एजेंट सीधे उससे बात नहीं करते। वे OpenAI-संगत ब्रोकर तक पहुंचते हैं, और ब्रोकर हर अनुरोध GPU होस्ट पर कई बैकएंड में से एक को भेजता है। यह पेज उन चार बैकएंड की तुलना करता है जिन्हें 2026 में वहां चलाना उचित है: **Ollama**, **vLLM**, **llama.cpp**, और **Strata**।
 
@@ -157,7 +157,7 @@ ______
 
 - 16 GiB मामले के लिए [क्या 16GB VRAM स्थानीय LLM के लिए पर्याप्त है?](/articles/is-16gb-vram-enough-local-llm/)
 - मॉडल आकार को कार्ड और संदर्भ से मिलाने के लिए [स्थानीय AI मॉडल, GPU और संदर्भ गाइड](/articles/local-ai-model-gpu-context-guide/)
-- शुरू से अंत तक बिल्ड के लिए [स्थानीय AI सुरक्षित सर्वर कोर्स](/local-ai-secure-server-course-start/)
+- शुरू से अंत तक बिल्ड के लिए [स्थानीय AI सुरक्षित सर्वर कोर्स (अंग्रेज़ी में)](https://simeononsecurity.com/local-ai-secure-server-course-start/)
 
 ### बची हुई मेमोरी का हिसाब लगाएँ
 
@@ -199,9 +199,9 @@ ______
 
 ## आगे के कदम
 
-- इन बैकएंड तक रूट करने वाली परत के लिए [हर मॉडल के लिए एक एंडपॉइंट: OpenAI-संगत AI ब्रोकर बनाना](/hermes-local-ai-broker-course/03-openai-compatible-broker/) पढ़ें।
-- स्थानीय बैकएंड को होस्टेड मॉडल के साथ मिलाने के लिए [एक मिश्रण में स्थानीय और क्लाउड AI का स्वतः-रूटिंग](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) पढ़ें।
-- पूरे स्टैक के लिए श्रृंखला का मुख्य पेज, [Hermes Agent और स्थानीय AI: ब्रोकरयुक्त एजेंटिक वर्कफ़्लो](/hermes-local-ai-broker-course-start/), पढ़ें।
+- इन बैकएंड तक रूट करने वाली परत के लिए [हर मॉडल के लिए एक एंडपॉइंट: OpenAI-संगत AI ब्रोकर बनाना (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) पढ़ें।
+- स्थानीय बैकएंड को होस्टेड मॉडल के साथ मिलाने के लिए [एक मिश्रण में स्थानीय और क्लाउड AI का स्वतः-रूटिंग (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) पढ़ें।
+- पूरे स्टैक के लिए श्रृंखला का मुख्य पेज, [Hermes Agent और स्थानीय AI: ब्रोकरयुक्त एजेंटिक वर्कफ़्लो (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), पढ़ें।
 - मॉडल चुनने से पहले [स्थानीय AI मॉडल, GPU और संदर्भ गाइड](/articles/local-ai-model-gpu-context-guide/) से अपना हार्डवेयर आकार तय करें।
 
-[पाठ 3: OpenAI-संगत ब्रोकर](/hermes-local-ai-broker-course/03-openai-compatible-broker/) के साथ आगे बढ़ें।
+[पाठ 3: OpenAI-संगत ब्रोकर (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) के साथ आगे बढ़ें।

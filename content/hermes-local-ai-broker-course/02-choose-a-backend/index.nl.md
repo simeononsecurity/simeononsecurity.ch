@@ -1,7 +1,7 @@
 ---
 title: "Les 2: Ollama vs vLLM vs llama.cpp vs Strata: een lokale inferentiebackend kiezen in 2026"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Vergelijk Ollama, vLLM, llama.cpp en Strata als de inferentiebackend achter een OpenAI-compatibele broker. Laadlevenscyclus, gezondheidscontroles, multi-GPU en een beslissingstabel voor 2026."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Een illustratie die vier lokale inferentiebackends vergelijkt die één OpenAI-compatibele broker voeden op een donkere achtergrond."
 coverCaption: ""
 ---
-[Terug naar de cursus Hermes Agent en lokale AI](/hermes-local-ai-broker-course-start/)
+[Terug naar de cursus Hermes Agent en lokale AI (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **De backend is de runtime die uw modelgewichten laadt en tokens beantwoordt.** In een gebrokerde opstelling praten uw agents er nooit rechtstreeks mee. Ze bereiken een OpenAI-compatibele broker, en de broker stuurt elk verzoek door naar een van meerdere backends op een GPU-host. Deze pagina vergelijkt de vier backends die in 2026 de moeite waard zijn om daar te draaien: **Ollama**, **vLLM**, **llama.cpp** en **Strata**.
 
@@ -157,7 +157,7 @@ Herleid hier geen volledige budgetten. De hardwaregidsen doen het rekenwerk al:
 
 - [Is 16GB VRAM genoeg voor een lokaal LLM?](/articles/is-16gb-vram-enough-local-llm/) voor het geval van 16 GiB.
 - [Gids voor lokaal AI-model, GPU en context](/articles/local-ai-model-gpu-context-guide/) voor het afstemmen van modelgrootte op kaart en context.
-- [Cursus lokale AI-veilige server](/local-ai-secure-server-course-start/) voor de end-to-end build.
+- [Cursus lokale AI-veilige server (in het Engels)](https://simeononsecurity.com/local-ai-secure-server-course-start/) voor de end-to-end build.
 
 ### Bereken de resterende ruimte
 
@@ -199,9 +199,9 @@ Hier verdient de broker zijn plaats. De agent houdt één eindpunt en één mode
 
 ## Volgende stappen
 
-- Lees [Eén eindpunt voor elk model: een OpenAI-compatibele AI-broker bouwen](/hermes-local-ai-broker-course/03-openai-compatible-broker/) voor de laag die naar deze backends routeert.
-- Lees [Lokale en cloud-AI automatisch routeren in één mix](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) voor het mengen van lokale backends met gehoste modellen.
-- Lees de reekshoofdpagina, [Hermes Agent plus lokale AI: een gebrokerde agentic workflow](/hermes-local-ai-broker-course-start/), voor de volledige stack.
+- Lees [Eén eindpunt voor elk model: een OpenAI-compatibele AI-broker bouwen (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) voor de laag die naar deze backends routeert.
+- Lees [Lokale en cloud-AI automatisch routeren in één mix (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) voor het mengen van lokale backends met gehoste modellen.
+- Lees de reekshoofdpagina, [Hermes Agent plus lokale AI: een gebrokerde agentic workflow (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), voor de volledige stack.
 - Stem uw hardware af met de [gids voor lokaal AI-model, GPU en context](/articles/local-ai-model-gpu-context-guide/) voordat u zich aan een model vastlegt.
 
-Ga verder met [Les 3: De OpenAI-compatibele broker](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+Ga verder met [Les 3: De OpenAI-compatibele broker (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

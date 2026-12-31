@@ -1,7 +1,7 @@
 ---
 title: "Leçon 2 : Ollama vs vLLM vs llama.cpp vs Strata : choisir un backend d'inférence local en 2026"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Comparez Ollama, vLLM, llama.cpp et Strata comme backend d'inférence derrière un courtier compatible OpenAI. Cycle de chargement, contrôles de santé, multi-GPU et un tableau de décision pour 2026."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Une illustration comparant quatre backends d'inférence locaux alimentant un seul courtier compatible OpenAI sur fond sombre."
 coverCaption: ""
 ---
-[Retour au cours Hermes Agent et IA locale](/hermes-local-ai-broker-course-start/)
+[Retour au cours Hermes Agent et IA locale (en anglais)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Le backend est le runtime qui charge les poids de votre modèle et produit les jetons.** Dans une configuration intermédiée, vos agents ne lui parlent jamais directement. Ils atteignent un courtier compatible OpenAI, et le courtier transmet chaque requête à l'un des plusieurs backends sur un hôte GPU. Cette page compare les quatre backends qui valent la peine d'être exécutés là en 2026 : **Ollama**, **vLLM**, **llama.cpp** et **Strata**.
 
@@ -157,7 +157,7 @@ Ne refaites pas les budgets complets ici. Les guides matériels font déjà l'ar
 
 - [16 Go de VRAM suffisent-ils pour un LLM local ?](/articles/is-16gb-vram-enough-local-llm/) pour le cas des 16 GiB.
 - [Guide des modèles, GPU et contexte pour l'IA locale](/articles/local-ai-model-gpu-context-guide/) pour faire correspondre la taille du modèle à la carte et au contexte.
-- [Cours de serveur IA local sécurisé](/local-ai-secure-server-course-start/) pour la construction de bout en bout.
+- [Cours de serveur IA local sécurisé (en anglais)](https://simeononsecurity.com/local-ai-secure-server-course-start/) pour la construction de bout en bout.
 
 ### Calcule l’espace restant
 
@@ -199,9 +199,9 @@ C'est ici que le courtier gagne sa place. L'agent garde un point de terminaison 
 
 ## Étapes suivantes
 
-- Lisez [Un point de terminaison pour chaque modèle : construire un courtier IA compatible OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) pour la couche qui achemine vers ces backends.
-- Lisez [Routage automatique de l'IA locale et cloud dans un seul mélange](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) pour mélanger des backends locaux et des modèles hébergés.
-- Lisez le maître de la série, [Hermes Agent et IA locale : un flux de travail agentique intermédié](/hermes-local-ai-broker-course-start/), pour la pile complète.
+- Lisez [Un point de terminaison pour chaque modèle : construire un courtier IA compatible OpenAI (en anglais)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) pour la couche qui achemine vers ces backends.
+- Lisez [Routage automatique de l'IA locale et cloud dans un seul mélange (en anglais)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) pour mélanger des backends locaux et des modèles hébergés.
+- Lisez le maître de la série, [Hermes Agent et IA locale : un flux de travail agentique intermédié (en anglais)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), pour la pile complète.
 - Dimensionnez votre matériel avec le [guide des modèles, GPU et contexte pour l'IA locale](/articles/local-ai-model-gpu-context-guide/) avant de vous engager sur un modèle.
 
-Poursuivez avec [Leçon 3 : le courtier compatible OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+Poursuivez avec [Leçon 3 : le courtier compatible OpenAI (en anglais)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

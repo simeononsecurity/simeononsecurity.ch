@@ -1,7 +1,7 @@
 ---
 title: "第 1 课：面向安全与自动化的 Hermes Agent：配置文件、技能和机器人详解"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。"
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "多组带标签的代理配置文件连接到共享协调板和本地模型端点的示意图，背景深色"
 coverCaption: ""
 ---
-[返回 Hermes Agent 与本地 AI 课程](/hermes-local-ai-broker-course-start/)
+[返回 Hermes Agent 与本地 AI 课程 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent 是持久化代理平台，而不是单一聊天窗口。** 它给每个助手独立的 home 目录，各自拥有配置、记忆、技能、凭据和定时工作。一次安装可同时运行多个命名代理，并通过共享看板协调它们。
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 你现在了解了 Hermes Agent 的各个部分，以及持久化模式何时值得配置。继续阅读本系列其余内容和下面的相关指南。
 
-- 在 [Hermes 机器人与配置文件：分发工作流](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)中构建名册并分发工作。
-- 在 [OpenAI 兼容 AI 代理服务](/hermes-local-ai-broker-course/03-openai-compatible-broker/)中把一个端点放在多个模型服务器之前。
-- 在 [Tailscale Aperture 作为本地 AI 网关](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)中添加仅限 tailnet 的私有边缘。
-- 在 [Hermes Agent 与本地 AI：代理化工作流](/hermes-local-ai-broker-course-start/)中阅读完整架构。
+- 在 [Hermes 机器人与配置文件：分发工作流 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)中构建名册并分发工作。
+- 在 [OpenAI 兼容 AI 代理服务 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)中把一个端点放在多个模型服务器之前。
+- 在 [Tailscale Aperture 作为本地 AI 网关 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)中添加仅限 tailnet 的私有边缘。
+- 在 [Hermes Agent 与本地 AI：代理化工作流 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)中阅读完整架构。
 - 在[最佳 AI 代理 harness](/articles/best-ai-agent-harnesses/)中比较模型调用周围的软件。
 - 在[为编码代理编写 AGENTS.md 和 CLAUDE.md](/articles/effective-ai-agents-md-context/)中编写代理读取的仓库规则。
 - 从[实用 AI 工作流课程](/effective-ai-course-start/)的基础开始。

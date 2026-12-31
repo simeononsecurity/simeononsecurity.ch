@@ -1,7 +1,7 @@
 ---
 title: "الدرس 2: Ollama مقابل vLLM مقابل llama.cpp مقابل Strata: اختيار خلفية استدلال محلية في 2026"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "قارن بين Ollama و vLLM و llama.cpp و Strata كخلفية استدلال خلف وسيط متوافق مع OpenAI. دورة حياة التحميل وفحوص السلامة وتعدد وحدات GPU وجدول قرار لعام 2026."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "رسم توضيحي يقارن أربع خلفيات استدلال محلية تغذي وسيطا واحدا متوافقا مع OpenAI على خلفية داكنة."
 coverCaption: ""
 ---
-[عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي](/hermes-local-ai-broker-course-start/)
+[عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **الخلفية هي بيئة التشغيل التي تحمل أوزان نموذجك وتجيب بالرموز.** في إعداد عبر وسيط لا يتحدث وكلاؤك معها مباشرة. بل يصلون إلى وسيط متوافق مع OpenAI، ويمرر الوسيط كل طلب إلى إحدى خلفيات عدة على مضيف GPU. تقارن هذه الصفحة الخلفيات الأربع التي تستحق التشغيل هناك في 2026: **Ollama** و**vLLM** و**llama.cpp** و**Strata**.
 
@@ -157,7 +157,7 @@ ______
 
 - [هل تكفي ذاكرة VRAM بسعة 16GB لنموذج لغوي محلي؟](/articles/is-16gb-vram-enough-local-llm/) لحالة 16 GiB.
 - [دليل نموذج وGPU وسياق الذكاء الاصطناعي المحلي](/articles/local-ai-model-gpu-context-guide/) لمطابقة حجم النموذج مع البطاقة والسياق.
-- [دورة خادم الذكاء الاصطناعي المحلي الآمن](/local-ai-secure-server-course-start/) للبناء من طرف إلى طرف.
+- [دورة خادم الذكاء الاصطناعي المحلي الآمن (بالإنجليزية)](https://simeononsecurity.com/local-ai-secure-server-course-start/) للبناء من طرف إلى طرف.
 
 ### احسب المساحة المتبقية
 
@@ -199,9 +199,9 @@ ______
 
 ## الخطوات التالية
 
-- اقرأ [نقطة نهاية واحدة لكل نموذج: بناء وسيط ذكاء اصطناعي متوافق مع OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) للطبقة التي توجه إلى هذه الخلفيات.
-- اقرأ [التوجيه التلقائي للذكاء الاصطناعي المحلي والسحابي في مزيج واحد](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) لدمج الخلفيات المحلية مع النماذج المستضافة.
-- اقرأ سيد السلسلة، [Hermes Agent مع الذكاء الاصطناعي المحلي: سير عمل وكيلي عبر وسيط](/hermes-local-ai-broker-course-start/)، للحزمة الكاملة.
+- اقرأ [نقطة نهاية واحدة لكل نموذج: بناء وسيط ذكاء اصطناعي متوافق مع OpenAI (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) للطبقة التي توجه إلى هذه الخلفيات.
+- اقرأ [التوجيه التلقائي للذكاء الاصطناعي المحلي والسحابي في مزيج واحد (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) لدمج الخلفيات المحلية مع النماذج المستضافة.
+- اقرأ سيد السلسلة، [Hermes Agent مع الذكاء الاصطناعي المحلي: سير عمل وكيلي عبر وسيط (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)، للحزمة الكاملة.
 - قدّر أجهزتك مع [دليل نموذج وGPU وسياق الذكاء الاصطناعي المحلي](/articles/local-ai-model-gpu-context-guide/) قبل الالتزام بنموذج.
 
-تابع إلى [الدرس 3: الوسيط المتوافق مع OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+تابع إلى [الدرس 3: الوسيط المتوافق مع OpenAI (بالإنجليزية)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

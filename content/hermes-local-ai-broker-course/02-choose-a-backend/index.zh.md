@@ -1,7 +1,7 @@
 ---
 title: "第 2 课：Ollama vs vLLM vs llama.cpp vs Strata：2026 年如何选择本地推理后端"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。"
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "比较四个本地推理后端接入同一个 OpenAI 兼容代理服务的示意图，背景深色。"
 coverCaption: ""
 ---
-[返回 Hermes Agent 与本地 AI 课程](/hermes-local-ai-broker-course-start/)
+[返回 Hermes Agent 与本地 AI 课程 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **后端是加载模型权重并生成令牌的运行时。** 在代理化设置中，你的代理从不直接与它通信。代理访问 OpenAI 兼容的代理服务，代理服务把每个请求转发到 GPU 主机上的多个后端之一。本页比较 2026 年值得在该位置运行的四个后端：**Ollama**、**vLLM**、**llama.cpp** 和 **Strata**。
 
@@ -157,7 +157,7 @@ ______
 
 - [16GB 显存够运行本地 LLM 吗？](/articles/is-16gb-vram-enough-local-llm/)讨论 16 GiB 情况。
 - [本地 AI 模型、GPU 与上下文指南](/articles/local-ai-model-gpu-context-guide/)帮助把模型大小匹配到显卡和上下文。
-- [本地 AI 安全服务器课程](/local-ai-secure-server-course-start/)提供端到端搭建。
+- [本地 AI 安全服务器课程 (英语)](https://simeononsecurity.com/local-ai-secure-server-course-start/)提供端到端搭建。
 
 ### 算出剩余空间
 
@@ -199,9 +199,9 @@ ______
 
 ## 下一步
 
-- 阅读[每个模型一个端点：构建 OpenAI 兼容 AI 代理服务](/hermes-local-ai-broker-course/03-openai-compatible-broker/)，了解路由到这些后端的那一层。
-- 阅读[在一个组合中自动路由本地与云端 AI](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/)，了解本地后端与托管模型的混合。
-- 阅读系列总览 [Hermes Agent 与本地 AI：代理化智能工作流](/hermes-local-ai-broker-course-start/)，了解完整技术栈。
+- 阅读[每个模型一个端点：构建 OpenAI 兼容 AI 代理服务 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)，了解路由到这些后端的那一层。
+- 阅读[在一个组合中自动路由本地与云端 AI (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/)，了解本地后端与托管模型的混合。
+- 阅读系列总览 [Hermes Agent 与本地 AI：代理化智能工作流 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)，了解完整技术栈。
 - 在确定模型前用[本地 AI 模型、GPU 与上下文指南](/articles/local-ai-model-gpu-context-guide/)选型硬件。
 
-继续学习[第 3 课：OpenAI 兼容代理服务](/hermes-local-ai-broker-course/03-openai-compatible-broker/)。
+继续学习[第 3 课：OpenAI 兼容代理服务 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)。

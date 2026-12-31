@@ -1,7 +1,7 @@
 ---
 title: "レッスン1: セキュリティと自動化のためのHermes Agent: プロファイル、スキル、ボットの解説"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "プロファイル、スキル、メモリ、ボット、ゲートウェイ、カンバンボードといったHermes Agentの各部分を理解し、永続型モデルがプロジェクト単位のCLIコーディングエージェントより優れる場面を学びます。"
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "共有の調整ボードとローカルモデルのエンドポイントに接続された、ラベル付きの複数のエージェントプロファイルのイラスト。暗い背景に描かれています。"
 coverCaption: ""
 ---
-[Hermes AgentとローカルAIコースに戻る](/hermes-local-ai-broker-course-start/)
+[Hermes AgentとローカルAIコースに戻る (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agentは永続型のエージェントプラットフォームであり、単一のチャットウィンドウではありません。** 各アシスタントに独自のホームディレクトリを与え、設定、メモリ、スキル、認証情報、スケジュールされた作業を分離します。1回のインストールで複数の名前付きエージェントを同時に動かし、共有ボード上で連携させます。
 
@@ -229,10 +229,10 @@ hermes kanban watch
 
 これでHermes Agentの各部分と、永続型モデルがセットアップに見合う地点が分かりました。シリーズの残りと、以下の関連ガイドに進んでください。
 
-- [Hermesのボットとプロファイル: ファンアウトワークフロー](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)で一覧を作り、作業を展開します。
-- [OpenAI互換のAIブローカー](/hermes-local-ai-broker-course/03-openai-compatible-broker/)で、複数のモデルサーバーの前に1つのエンドポイントを置きます。
-- [ローカルAIゲートウェイとしてのTailscale Aperture](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)で、テールネット限定のプライベートエッジを追加します。
-- [Hermes AgentとローカルAI: ブローカー化されたワークフロー](/hermes-local-ai-broker-course-start/)で全体のアーキテクチャを読みます。
+- [Hermesのボットとプロファイル: ファンアウトワークフロー (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/)で一覧を作り、作業を展開します。
+- [OpenAI互換のAIブローカー (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)で、複数のモデルサーバーの前に1つのエンドポイントを置きます。
+- [ローカルAIゲートウェイとしてのTailscale Aperture (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/)で、テールネット限定のプライベートエッジを追加します。
+- [Hermes AgentとローカルAI: ブローカー化されたワークフロー (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)で全体のアーキテクチャを読みます。
 - [最高のAIエージェントハーネス](/articles/best-ai-agent-harnesses/)で、モデル呼び出しを取り巻くソフトウェアを比較します。
 - [コーディングエージェント向けのAGENTS.mdとCLAUDE.mdの書き方](/articles/effective-ai-agents-md-context/)で、エージェントが読むリポジトリのルールを書きます。
 - [実践AIワークフローコース](/effective-ai-course-start/)で基礎から始めます。

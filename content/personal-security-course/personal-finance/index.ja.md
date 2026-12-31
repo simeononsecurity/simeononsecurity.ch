@@ -1,7 +1,7 @@
 ---
 title: "モジュール10：個人財務のセキュリティ"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "アラート、復旧の確認、米国の信用情報の凍結、支払い方法の選択、紛争の記録、公式ルートを使った日付入りの年次レビューで、金融アカウントを保護します。"
@@ -12,7 +12,7 @@ coverAlt: "バーチャルクレジットカード、デジタルウォレット
 coverCaption: "モジュール10：詐欺防止とプロファイリングは別の問題です"
 ---
 
-[← パーソナルセキュリティコースに戻る](/personal-security-course-start/)
+[← パーソナルセキュリティコースに戻る (英語)](https://simeononsecurity.com/personal-security-course-start/)
 
 **財務のセキュリティには、2つの異なる問題が隠れています。** 1つは詐欺で、誰かがあなたのお金を使ったり、あなたの名義で信用を開いたりします。もう1つはプロファイリングで、あなたの取引履歴が分析され、販売され、あなたに関する判断に使われます。
 
@@ -196,7 +196,7 @@ coverCaption: "モジュール10：詐欺防止とプロファイリングは別
 
 ## 次のステップ
 
-1. **モジュール11に進み**、ソフトウェアでは直せない層に対処します。**[人的側面](/personal-security-course/human-aspect/)**
+1. **モジュール11に進み**、ソフトウェアでは直せない層に対処します。**[人的側面 (英語)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **米国の信用情報ファイルについては、Equifax、Experian、TransUnion、および関連する専門機関を確認し**、各公式の復旧ルートを保存します
 3. **実際のカード番号を保存している加盟店を確認し**、有効期限が切れるのに合わせてバーチャルカードに置き換えます
 4. **実践的な設定のためにバーチャルカードガイドを読みます。** **[Privacy.comのバーチャルカード](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

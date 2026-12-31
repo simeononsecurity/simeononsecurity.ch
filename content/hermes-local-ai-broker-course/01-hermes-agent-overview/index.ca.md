@@ -1,7 +1,7 @@
 ---
 title: "Lliçó 1: Hermes Agent per a seguretat i automatització: perfils, skills i bots explicats"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Enteneu Hermes Agent i les seves parts, perfils, skills, memòria, bots, la passarel·la i el tauler kanban, i apreneu quan el model persistent supera un agent de codi CLI per projecte."
@@ -11,7 +11,7 @@ cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Il·lustració de diversos perfils d'agent etiquetats enllaçats a un tauler de coordinació compartit i a un punt final de model local sobre un fons fosc"
 coverCaption: ""
 ---
-[Torneu al curs Hermes Agent i IA local](/hermes-local-ai-broker-course-start/)
+[Torneu al curs Hermes Agent i IA local (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Hermes Agent és una plataforma d'agents persistent, no una sola finestra de xat.** Doneu a cada assistent el seu propi directori d'inici amb configuració, memòria, skills, credencials i treball programat separats. Una sola instal·lació executa diversos agents amb nom alhora i els coordina mitjançant un tauler compartit.
 
@@ -229,10 +229,10 @@ Models de fallada habituals, cadascun redactat perquè el reconegueu abans que u
 
 Ja coneixeu les parts de Hermes Agent i el punt en què el model persistent justifica la seva configuració. Continueu amb la resta de la sèrie i les guies relacionades següents.
 
-- Creeu un llistat i repartiu treball a [Bots i perfils de Hermes: un flux de treball de repartiment](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
-- Poseu un punt final davant de diversos servidors de models a [El broker d'IA compatible amb OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
-- Afegiu la vora privada només de tailnet a [Tailscale Aperture com a passarel·la d'IA local](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
-- Llegiu l'arquitectura completa a [Hermes Agent i IA local: un flux de treball amb broker](/hermes-local-ai-broker-course-start/).
+- Creeu un llistat i repartiu treball a [Bots i perfils de Hermes: un flux de treball de repartiment (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
+- Poseu un punt final davant de diversos servidors de models a [El broker d'IA compatible amb OpenAI (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+- Afegiu la vora privada només de tailnet a [Tailscale Aperture com a passarel·la d'IA local (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
+- Llegiu l'arquitectura completa a [Hermes Agent i IA local: un flux de treball amb broker (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/).
 - Compareu el programari al voltant d'una crida al model a [Els millors arnesos d'agents d'IA](/articles/best-ai-agent-harnesses/).
 - Escriviu les regles del repositori que llegeixen els vostres agents a [Escriure AGENTS.md i CLAUDE.md per a agents de codi](/articles/effective-ai-agents-md-context/).
 - Comenceu pels fonaments al [Curs pràctic de fluxos de treball d'IA](/effective-ai-course-start/).

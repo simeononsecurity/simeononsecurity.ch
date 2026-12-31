@@ -1,7 +1,7 @@
 ---
 title: "Moduł 10: Bezpieczeństwo finansów osobistych"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Chroń konta finansowe alertami, kontrolą odzyskiwania, blokadami kredytowymi w USA, wyborem płatności, dokumentacją sporów i corocznym przeglądem z datą, korzystając z oficjalnych kanałów."
@@ -12,7 +12,7 @@ coverAlt: "Ilustracja przedstawiająca wirtualną kartę kredytową, interfejs c
 coverCaption: "Moduł 10: zapobieganie oszustwom i profilowanie to różne problemy"
 ---
 
-[← Wróć do kursu bezpieczeństwa osobistego](/personal-security-course-start/)
+[← Wróć do kursu bezpieczeństwa osobistego (po angielsku)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Dwa różne problemy kryją się pod bezpieczeństwem finansowym.** Pierwszy to oszustwo, gdy ktoś wydaje twoje pieniądze albo zaciąga kredyt w twoim imieniu. Drugi to profilowanie, gdy historia twoich transakcji jest analizowana, sprzedawana i wykorzystywana do podejmowania decyzji o tobie.
 
@@ -196,7 +196,7 @@ Data corocznego przeglądu: 10 października
 
 ## Następne kroki
 
-1. **Przejdź do modułu 11** i zajmij się warstwą, której nie naprawi oprogramowanie: **[Aspekt ludzki](/personal-security-course/human-aspect/)**
+1. **Przejdź do modułu 11** i zajmij się warstwą, której nie naprawi oprogramowanie: **[Aspekt ludzki (po angielsku)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **W przypadku plików kredytowych w USA przejrzyj Equifax, Experian, TransUnion i każde istotne wyspecjalizowane biuro** i zapisz oficjalną ścieżkę odzyskiwania każdego z nich
 3. **Sprawdź, którzy sprzedawcy przechowują twój prawdziwy numer karty** i zastępuj ich karty wirtualnymi, gdy wygasną
 4. **Przeczytaj przewodnik po kartach wirtualnych**, aby poznać praktyczną konfigurację: **[Karty wirtualne Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

@@ -1,7 +1,7 @@
 ---
 title: "পাঠ ২: Ollama বনাম vLLM বনাম llama.cpp বনাম Strata: ২০২৬ সালে স্থানীয় ইনফারেন্স ব্যাকএন্ড বেছে নেওয়া"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "OpenAI-সামঞ্জস্যপূর্ণ ব্রোকারের পেছনে ইনফারেন্স ব্যাকএন্ড হিসেবে Ollama, vLLM, llama.cpp ও Strata তুলনা করুন। লোড জীবনচক্র, হেলথ চেক, মাল্টি-GPU এবং ২০২৬ সালের জন্য একটি সিদ্ধান্ত টেবিল।"
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "গাঢ় পটভূমিতে একটি OpenAI-সামঞ্জস্যপূর্ণ ব্রোকারে খাদ্য জোগানো চারটি স্থানীয় ইনফারেন্স ব্যাকএন্ড তুলনা করা একটি চিত্র।"
 coverCaption: ""
 ---
-[Hermes Agent ও স্থানীয় AI কোর্সে ফিরে যান](/hermes-local-ai-broker-course-start/)
+[Hermes Agent ও স্থানীয় AI কোর্সে ফিরে যান (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **ব্যাকএন্ড হলো সেই রানটাইম, যা আপনার মডেল ওজন লোড করে এবং টোকেনের উত্তর দেয়।** ব্রোকারাইজড সেটআপে আপনার এজেন্টরা সরাসরি এর সঙ্গে কথা বলে না। তারা একটি OpenAI-সামঞ্জস্যপূর্ণ ব্রোকারে পৌঁছায়, আর ব্রোকার প্রতিটি অনুরোধ GPU হোস্টের কয়েকটি ব্যাকএন্ডের একটিতে পাঠায়। এই পৃষ্ঠা ২০২৬ সালে সেখানে চালানোর যোগ্য চারটি ব্যাকএন্ড তুলনা করে: **Ollama**, **vLLM**, **llama.cpp** ও **Strata**।
 
@@ -157,7 +157,7 @@ ______
 
 - ১৬ GiB ক্ষেত্রের জন্য [একটি স্থানীয় LLM-এর জন্য ১৬GB VRAM যথেষ্ট কি?](/articles/is-16gb-vram-enough-local-llm/)।
 - কার্ড ও প্রসঙ্গের সঙ্গে মডেলের আকার মেলাতে [স্থানীয় AI মডেল, GPU ও প্রসঙ্গ নির্দেশিকা](/articles/local-ai-model-gpu-context-guide/)।
-- শুরু থেকে শেষ পর্যন্ত নির্মাণের জন্য [স্থানীয় AI নিরাপদ সার্ভার কোর্স](/local-ai-secure-server-course-start/)।
+- শুরু থেকে শেষ পর্যন্ত নির্মাণের জন্য [স্থানীয় AI নিরাপদ সার্ভার কোর্স (ইংরেজিতে)](https://simeononsecurity.com/local-ai-secure-server-course-start/)।
 
 ### অবশিষ্ট মেমরি হিসাব করুন
 
@@ -199,9 +199,9 @@ ______
 
 ## পরবর্তী ধাপ
 
-- এই ব্যাকএন্ডে রাউটিং স্তরের জন্য [প্রতিটি মডেলের জন্য একটি এন্ডপয়েন্ট: OpenAI-সামঞ্জস্যপূর্ণ AI ব্রোকার তৈরি করা](/hermes-local-ai-broker-course/03-openai-compatible-broker/) পড়ুন।
-- স্থানীয় ব্যাকএন্ডের সঙ্গে হোস্টেড মডেল মেশাতে [এক মিশ্রণে স্থানীয় ও ক্লাউড AI স্বয়ংক্রিয় রাউটিং](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) পড়ুন।
-- পূর্ণ স্ট্যাকের জন্য সিরিজের প্রধান পৃষ্ঠা [Hermes Agent ও স্থানীয় AI: একটি ব্রোকারাইজড এজেন্টিক ওয়ার্কফ্লো](/hermes-local-ai-broker-course-start/) পড়ুন।
+- এই ব্যাকএন্ডে রাউটিং স্তরের জন্য [প্রতিটি মডেলের জন্য একটি এন্ডপয়েন্ট: OpenAI-সামঞ্জস্যপূর্ণ AI ব্রোকার তৈরি করা (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) পড়ুন।
+- স্থানীয় ব্যাকএন্ডের সঙ্গে হোস্টেড মডেল মেশাতে [এক মিশ্রণে স্থানীয় ও ক্লাউড AI স্বয়ংক্রিয় রাউটিং (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) পড়ুন।
+- পূর্ণ স্ট্যাকের জন্য সিরিজের প্রধান পৃষ্ঠা [Hermes Agent ও স্থানীয় AI: একটি ব্রোকারাইজড এজেন্টিক ওয়ার্কফ্লো (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/) পড়ুন।
 - মডেলে প্রতিশ্রুতি দেওয়ার আগে [স্থানীয় AI মডেল, GPU ও প্রসঙ্গ নির্দেশিকা](/articles/local-ai-model-gpu-context-guide/) দিয়ে আপনার হার্ডওয়্যার মাপুন।
 
-[পাঠ ৩: OpenAI-সামঞ্জস্যপূর্ণ ব্রোকার](/hermes-local-ai-broker-course/03-openai-compatible-broker/) দিয়ে এগিয়ে যান।
+[পাঠ ৩: OpenAI-সামঞ্জস্যপূর্ণ ব্রোকার (ইংরেজিতে)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) দিয়ে এগিয়ে যান।

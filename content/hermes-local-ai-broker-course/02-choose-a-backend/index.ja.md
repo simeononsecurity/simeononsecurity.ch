@@ -1,7 +1,7 @@
 ---
 title: "レッスン2: Ollama vs vLLM vs llama.cpp vs Strata: 2026年にローカル推論バックエンドを選ぶ"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "OpenAI互換ブローカーの背後にある推論バックエンドとして、Ollama、vLLM、llama.cpp、Strataを比較します。読み込みライフサイクル、ヘルスチェック、マルチGPU、そして2026年向けの判断表を扱います。"
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "4つのローカル推論バックエンドが1つのOpenAI互換ブローカーに接続する様子を比較したイラスト。暗い背景に描かれています。"
 coverCaption: ""
 ---
-[Hermes AgentとローカルAIコースに戻る](/hermes-local-ai-broker-course-start/)
+[Hermes AgentとローカルAIコースに戻る (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **バックエンドは、モデルの重みを読み込み、トークンに応答するランタイムです。** ブローカー化された構成では、エージェントがバックエンドと直接話すことはありません。エージェントはOpenAI互換のブローカーに到達し、ブローカーが各リクエストをGPUホスト上の複数のバックエンドの1つへ転送します。このページでは、2026年にそこで動かす価値のある4つのバックエンド、**Ollama**、**vLLM**、**llama.cpp**、**Strata**を比較します。
 
@@ -157,7 +157,7 @@ ______
 
 - 16 GiBの場合の[ローカルLLMに16GBのVRAMで足りるか?](/articles/is-16gb-vram-enough-local-llm/)。
 - モデルサイズをカードとコンテキストに合わせる[ローカルAIモデル、GPU、コンテキストガイド](/articles/local-ai-model-gpu-context-guide/)。
-- エンドツーエンドの構築の[ローカルAIセキュアサーバーコース](/local-ai-secure-server-course-start/)。
+- エンドツーエンドの構築の[ローカルAIセキュアサーバーコース (英語)](https://simeononsecurity.com/local-ai-secure-server-course-start/)。
 
 ### 残りのメモリを計算する
 
@@ -199,9 +199,9 @@ ______
 
 ## 次のステップ
 
-- これらのバックエンドへの層のルーティングについては、[すべてのモデルに1つのエンドポイント: OpenAI互換AIブローカーの構築](/hermes-local-ai-broker-course/03-openai-compatible-broker/)を読んでください。
-- ローカルバックエンドとホスト型モデルの混在については、[ローカルAIとクラウドAIを1つのミックスで自動ルーティング](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/)を読んでください。
-- スタック全体については、シリーズの総まとめである[Hermes AgentとローカルAI: ブローカー化されたエージェントワークフロー](/hermes-local-ai-broker-course-start/)を読んでください。
+- これらのバックエンドへの層のルーティングについては、[すべてのモデルに1つのエンドポイント: OpenAI互換AIブローカーの構築 (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)を読んでください。
+- ローカルバックエンドとホスト型モデルの混在については、[ローカルAIとクラウドAIを1つのミックスで自動ルーティング (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/)を読んでください。
+- スタック全体については、シリーズの総まとめである[Hermes AgentとローカルAI: ブローカー化されたエージェントワークフロー (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)を読んでください。
 - モデルを決める前に、[ローカルAIモデル、GPU、コンテキストガイド](/articles/local-ai-model-gpu-context-guide/)でハードウェアをサイジングしてください。
 
-[レッスン3: OpenAI互換ブローカー](/hermes-local-ai-broker-course/03-openai-compatible-broker/)に進んでください。
+[レッスン3: OpenAI互換ブローカー (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/)に進んでください。

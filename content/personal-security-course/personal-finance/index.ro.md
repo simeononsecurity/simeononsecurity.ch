@@ -1,7 +1,7 @@
 ---
 title: "Modulul 10: Securitatea finanțelor personale"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Protejează conturile financiare cu alerte, verificări de recuperare, înghețarea creditului în SUA, alegeri de plată, înregistrări de contestare și o revizuire anuală datată folosind rutele oficiale."
@@ -12,7 +12,7 @@ coverAlt: "O ilustrație care arată un card de credit virtual, o interfață de
 coverCaption: "Modulul 10: prevenirea fraudei și profilarea sunt probleme diferite"
 ---
 
-[← Revenire la Cursul de securitate personală](/personal-security-course-start/)
+[← Revenire la Cursul de securitate personală (în engleză)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Două probleme diferite se ascund sub securitatea financiară.** Una este frauda, când cineva îți cheltuie banii sau deschide credit pe numele tău. Cealaltă este profilarea, când istoricul tău de tranzacții este analizat, vândut și folosit pentru a lua decizii despre tine.
 
@@ -196,7 +196,7 @@ Rută furt de identitate: IdentityTheft.gov
 
 ## Pașii următori
 
-1. **Continuă cu Modulul 11** și adresează stratul pe care software-ul nu îl poate repara: **[Aspectul uman](/personal-security-course/human-aspect/)**
+1. **Continuă cu Modulul 11** și adresează stratul pe care software-ul nu îl poate repara: **[Aspectul uman (în engleză)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Pentru dosarele de credit din SUA, verifică Equifax, Experian, TransUnion și orice birou specializat relevant** și stochează fiecare rută oficială de recuperare
 3. **Verifică ce comercianți îți stochează numărul real al cardului** și înlocuiește-le cu carduri virtuale pe măsură ce expiră
 4. **Citește ghidul cardurilor virtuale** pentru configurarea practică: **[Carduri virtuale Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**

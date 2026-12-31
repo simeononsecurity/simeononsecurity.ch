@@ -1,7 +1,7 @@
 ---
 title: "Урок 2: Ollama против vLLM против llama.cpp против Strata: выбор локального бэкенда инференса в 2026 году"
 date: 2026-10-21
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Сравните Ollama, vLLM, llama.cpp и Strata как бэкенды инференса за брокером, совместимым с OpenAI. Жизненный цикл загрузки, проверки состояния, несколько GPU и таблица решений на 2026 год."
@@ -11,7 +11,7 @@ cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Иллюстрация сравнения четырёх локальных бэкендов инференса, которые питают один брокер, совместимый с OpenAI, на тёмном фоне."
 coverCaption: ""
 ---
-[Вернуться к курсу Hermes Agent и локальный ИИ](/hermes-local-ai-broker-course-start/)
+[Вернуться к курсу Hermes Agent и локальный ИИ (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 
 **Бэкенд представляет собой среду выполнения, которая загружает веса модели и выдаёт токены.** В брокеризованной схеме агенты никогда не обращаются к нему напрямую. Они идут к брокеру, совместимому с OpenAI, а брокер передаёт каждый запрос одному из нескольких бэкендов на хосте с GPU. Эта страница сравнивает четыре бэкенда, которые стоит запускать там в 2026 году: **Ollama**, **vLLM**, **llama.cpp** и **Strata**.
 
@@ -157,7 +157,7 @@ ______
 
 - [Хватит ли 16 ГБ VRAM для локальной LLM?](/articles/is-16gb-vram-enough-local-llm/) для случая 16 GiB.
 - [Руководство по локальной модели ИИ, GPU и контексту](/articles/local-ai-model-gpu-context-guide/) для подбора размера модели под карту и контекст.
-- [Курс по защищённому локальному серверу ИИ](/local-ai-secure-server-course-start/) для сборки от начала до конца.
+- [Курс по защищённому локальному серверу ИИ (на английском)](https://simeononsecurity.com/local-ai-secure-server-course-start/) для сборки от начала до конца.
 
 ### Рассчитайте оставшуюся память
 
@@ -199,9 +199,9 @@ ______
 
 ## Дальнейшие шаги
 
-- Прочитайте [Одна конечная точка для каждой модели: строим брокер ИИ, совместимый с OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) о слое маршрутизации к этим бэкендам.
-- Прочитайте [Автоматическая маршрутизация локального и облачного ИИ в одной смеси](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) о сочетании локальных бэкендов с облачными моделями.
-- Прочитайте главную статью серии, [Hermes Agent и локальный ИИ: брокеризованный агентный рабочий процесс](/hermes-local-ai-broker-course-start/), ради полного стека.
+- Прочитайте [Одна конечная точка для каждой модели: строим брокер ИИ, совместимый с OpenAI (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/) о слое маршрутизации к этим бэкендам.
+- Прочитайте [Автоматическая маршрутизация локального и облачного ИИ в одной смеси (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) о сочетании локальных бэкендов с облачными моделями.
+- Прочитайте главную статью серии, [Hermes Agent и локальный ИИ: брокеризованный агентный рабочий процесс (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/), ради полного стека.
 - Подберите оборудование по [руководству по локальной модели ИИ, GPU и контексту](/articles/local-ai-model-gpu-context-guide/) до выбора модели.
 
-Продолжайте с [уроком 3: брокер, совместимый с OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).
+Продолжайте с [уроком 3: брокер, совместимый с OpenAI (на английском)](https://simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/).

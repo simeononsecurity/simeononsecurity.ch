@@ -1,7 +1,7 @@
 ---
 title: "Mòdul 10: Seguretat en les finances personals"
 date: 2026-09-30
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Protegeix els comptes financers amb alertes, comprovacions de recuperació, congelacions de crèdit dels EUA, opcions de pagament, registres de disputa i una revisió anual datada amb vies oficials."
@@ -12,7 +12,7 @@ coverAlt: "Una il·lustració que mostra una targeta de crèdit virtual, una int
 coverCaption: "Mòdul 10: la prevenció del frau i el perfilat són problemes diferents"
 ---
 
-[← Torna al curs de seguretat personal](/personal-security-course-start/)
+[← Torna al curs de seguretat personal (en anglès)](https://simeononsecurity.com/personal-security-course-start/)
 
 **Dos problemes diferents s'amaguen sota la seguretat financera.** Un és el frau, quan algú gasta els teus diners o obre crèdit en el teu nom. L'altre és el perfilat, quan el teu historial de transaccions s'analitza, es ven i s'utilitza per prendre decisions sobre tu.
 
@@ -196,7 +196,7 @@ Via de robatori d'identitat:   IdentityTheft.gov
 
 ## Propers passos
 
-1. **Continua al mòdul 11** i aborda la capa que el programari no pot corregir: **[L'aspecte humà](/personal-security-course/human-aspect/)**
+1. **Continua al mòdul 11** i aborda la capa que el programari no pot corregir: **[L'aspecte humà (en anglès)](https://simeononsecurity.com/personal-security-course/human-aspect/)**
 2. **Per als expedients de crèdit dels EUA, revisa Equifax, Experian, TransUnion i qualsevol oficina especialitzada rellevant** i desa cada via oficial de recuperació
 3. **Revisa quins comerciants guarden el teu número de targeta real** i substitueix-los per targetes virtuals a mesura que caduquin
 4. **Llegeix la guia de targetes virtuals** per a la configuració pràctica: **[Targetes virtuals de Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
