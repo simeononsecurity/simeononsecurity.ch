@@ -95,7 +95,7 @@ coverCaption: ""
 
 **本课程讲授在一个小仓库中的初级操作。** [AI 协作实施课程](/ai-collaboration-course-start/) 涵盖跨 GitHub、Confluence 和 Jira 的团队权限与发布。它的留存期实验、权限与恢复工作在你掌握这里的工作流程之后开始。[AI 协作框架](/articles/one-source-many-tools-ai-collaboration-framework/) 解释更广泛的来源归属。
 
-**从 [课程环境搭建](/articles/effective-ai-course-setup/) 开始**。返回 [课程与手册](/courses-and-playbooks/) 查看其他学习路径。
+**从 [课程环境搭建](/articles/effective-ai-course-setup/) 开始**。返回 [课程与手册（英文）](https://simeononsecurity.com/courses-and-playbooks/) 查看其他学习路径。
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   开始课程环境搭建

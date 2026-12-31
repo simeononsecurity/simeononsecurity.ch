@@ -95,7 +95,7 @@ coverCaption: ""
 
 **এই কোর্স একটি ছোট রিপোজিটরিতে শুরুর স্তরের কাজ শেখায়।** [AI সহযোগিতা বাস্তবায়ন কোর্স](/ai-collaboration-course-start/) GitHub, Confluence ও Jira জুড়ে দলের কর্তৃত্ব ও প্রকাশ নিয়ে আলোচনা করে। তার ধারণ-পরীক্ষা ল্যাব, অনুমতি ও পুনরুদ্ধারের কাজ শুরু হয় এখানকার ওয়ার্কফ্লো জানার পরে। [AI সহযোগিতা ফ্রেমওয়ার্ক](/articles/one-source-many-tools-ai-collaboration-framework/) সূত্রের মালিকানার বিস্তৃত বিষয় ব্যাখ্যা করে।
 
-**শুরু করুন [কোর্স সেটআপ](/articles/effective-ai-course-setup/) দিয়ে**। অন্য পড়ার পথের জন্য [কোর্স ও প্লেবুক](/courses-and-playbooks/) এ ফিরে যান।
+**শুরু করুন [কোর্স সেটআপ](/articles/effective-ai-course-setup/) দিয়ে**। অন্য পড়ার পথের জন্য [কোর্স ও প্লেবুক (ইংরেজিতে)](https://simeononsecurity.com/courses-and-playbooks/) এ ফিরে যান।
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   কোর্স সেটআপ শুরু করুন

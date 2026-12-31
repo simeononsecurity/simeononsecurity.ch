@@ -95,7 +95,7 @@ Vraag bij de overdracht aan de nieuwe sessie om het labbestand en de eis te noem
 
 **Deze cursus leert je werken als beginner in één kleine repository.** De [cursus AI-samenwerking implementeren](/ai-collaboration-course-start/) behandelt teambevoegdheid en publicatie via GitHub, Confluence en Jira. Het lab over bewaartermijnen, de machtigingen en het herstelwerk beginnen nadat je de workflow hier kent. Het [kader voor AI-samenwerking](/articles/one-source-many-tools-ai-collaboration-framework/) legt breder eigenaarschap van bronnen uit.
 
-**Begin met [Cursuslab inrichten](/articles/effective-ai-course-setup/)**. Ga terug naar [Cursussen en playbooks](/courses-and-playbooks/) voor andere leerroutes.
+**Begin met [Cursuslab inrichten](/articles/effective-ai-course-setup/)**. Ga terug naar [Cursussen en playbooks (Engelstalig)](https://simeononsecurity.com/courses-and-playbooks/) voor andere leerroutes.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Start de cursusinrichting

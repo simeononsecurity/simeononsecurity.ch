@@ -95,7 +95,7 @@ coverCaption: ""
 
 **ਇਹ ਕੋਰਸ ਇੱਕ ਛੋਟੀ ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਸ਼ੁਰੂਆਤੀ ਸੰਚਾਲਨ ਸਿਖਾਉਂਦਾ ਹੈ।** [AI ਸਹਿਯੋਗ ਲਾਗੂ ਕਰਨ ਵਾਲਾ ਕੋਰਸ](/ai-collaboration-course-start/) GitHub, Confluence ਅਤੇ Jira ਉੱਤੇ ਟੀਮ ਅਧਿਕਾਰ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਕਵਰ ਕਰਦਾ ਹੈ। ਇਸ ਦੀ ਰੀਟੈਂਸ਼ਨ ਲੈਬ, ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਰਿਕਵਰੀ ਦਾ ਕੰਮ ਉਦੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਇੱਥੋਂ ਦਾ ਵਰਕਫਲੋ ਜਾਣ ਲੈਂਦੇ ਹੋ। [AI ਸਹਿਯੋਗ ਫਰੇਮਵਰਕ](/articles/one-source-many-tools-ai-collaboration-framework/) ਵਿਆਪਕ ਸਰੋਤ ਮਾਲਕੀ ਸਮਝਾਉਂਦਾ ਹੈ।
 
-**[ਕੋਰਸ ਸੈੱਟਅੱਪ](/articles/effective-ai-course-setup/) ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।** ਹੋਰ ਅਧਿਐਨ ਮਾਰਗਾਂ ਲਈ [ਕੋਰਸ ਅਤੇ ਪਲੇਬੁੱਕ](/courses-and-playbooks/) ਉੱਤੇ ਵਾਪਸ ਜਾਓ।
+**[ਕੋਰਸ ਸੈੱਟਅੱਪ](/articles/effective-ai-course-setup/) ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।** ਹੋਰ ਅਧਿਐਨ ਮਾਰਗਾਂ ਲਈ [ਕੋਰਸ ਅਤੇ ਪਲੇਬੁੱਕ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/courses-and-playbooks/) ਉੱਤੇ ਵਾਪਸ ਜਾਓ।
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   ਕੋਰਸ ਸੈੱਟਅੱਪ ਸ਼ੁਰੂ ਕਰੋ

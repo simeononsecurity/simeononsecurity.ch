@@ -95,7 +95,7 @@ Lors du passage de relais à une nouvelle session, demandez-lui de nommer le fic
 
 **Ce cours enseigne l'usage débutant dans un petit dépôt.** Le [cours de mise en œuvre de la collaboration IA](/ai-collaboration-course-start/) couvre l'autorité d'équipe et la publication sur GitHub, Confluence et Jira. Son laboratoire de rétention, ses permissions et son travail de reprise commencent après la maîtrise du workflow présenté ici. Le [cadre de collaboration IA](/articles/one-source-many-tools-ai-collaboration-framework/) explique la propriété des sources au sens large.
 
-**Commencez par la [configuration du cours](/articles/effective-ai-course-setup/)**. Revenez aux [cours et playbooks](/courses-and-playbooks/) pour d'autres parcours d'étude.
+**Commencez par la [configuration du cours](/articles/effective-ai-course-setup/)**. Revenez aux [cours et playbooks (en anglais)](https://simeononsecurity.com/courses-and-playbooks/) pour d'autres parcours d'étude.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Commencer la configuration du cours

@@ -95,7 +95,7 @@ coverCaption: ""
 
 **تعلّم هذه الدورة التشغيل المبتدئ في مستودع صغير واحد.** وتغطي [دورة تنفيذ التعاون بالذكاء الاصطناعي](/ai-collaboration-course-start/) سلطة الفريق والنشر عبر GitHub وConfluence وJira. وتبدأ أعمال مختبر الاحتفاظ والأذونات والاستعادة بعد أن تعرف سير العمل هنا. ويشرح [إطار التعاون بالذكاء الاصطناعي](/articles/one-source-many-tools-ai-collaboration-framework/) ملكية المصادر على نطاق أوسع.
 
-**ابدأ بـ[إعداد الدورة](/articles/effective-ai-course-setup/)**. وعُد إلى [الدورات والأدلة](/courses-and-playbooks/) لمسارات دراسة أخرى.
+**ابدأ بـ[إعداد الدورة](/articles/effective-ai-course-setup/)**. وعُد إلى [الدورات والأدلة (بالإنجليزية)](https://simeononsecurity.com/courses-and-playbooks/) لمسارات دراسة أخرى.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   ابدأ إعداد الدورة

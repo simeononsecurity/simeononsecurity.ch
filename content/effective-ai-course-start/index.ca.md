@@ -95,7 +95,7 @@ Quan passis la feina a una sessió nova, demana-li que identifiqui el fitxer del
 
 **Aquest curs ensenya l'operació inicial en un repositori petit.** El [curs d'implementació de la col·laboració amb IA](/ai-collaboration-course-start/) cobreix l'autoritat d'equip i la publicació a GitHub, Confluence i Jira. El seu laboratori de retenció, els permisos i el treball de recuperació comencen després de conèixer el flux de treball d'aquí. El [marc de col·laboració amb IA](/articles/one-source-many-tools-ai-collaboration-framework/) explica la propietat de les fonts amb més amplitud.
 
-**Comença per la [configuració del curs](/articles/effective-ai-course-setup/)**. Torna a [Cursos i guies](/courses-and-playbooks/) per a altres itineraris d'estudi.
+**Comença per la [configuració del curs](/articles/effective-ai-course-setup/)**. Torna a [Cursos i guies (en anglès)](https://simeononsecurity.com/courses-and-playbooks/) per a altres itineraris d'estudi.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Comença la configuració del curs

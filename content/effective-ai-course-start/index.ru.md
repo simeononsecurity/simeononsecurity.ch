@@ -95,7 +95,7 @@ coverCaption: ""
 
 **Этот курс учит начальной работе в одном небольшом репозитории.** [Курс по внедрению совместной работы с ИИ](/ai-collaboration-course-start/) охватывает командные полномочия и публикацию в GitHub, Confluence и Jira. Его лаборатория политики хранения, разрешения и работа с восстановлением начинаются после того, как вы освоили здешний процесс. [Основы совместной работы с ИИ](/articles/one-source-many-tools-ai-collaboration-framework/) объясняют более широкое владение источниками.
 
-**Начните с [настройки курса](/articles/effective-ai-course-setup/)**. Вернитесь в раздел [Курсы и руководства](/courses-and-playbooks/), чтобы выбрать другие учебные пути.
+**Начните с [настройки курса](/articles/effective-ai-course-setup/)**. Вернитесь в раздел [Курсы и руководства (на английском)](https://simeononsecurity.com/courses-and-playbooks/), чтобы выбрать другие учебные пути.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Начать настройку курса

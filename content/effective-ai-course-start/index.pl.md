@@ -95,7 +95,7 @@ Przekazując pracę do nowej sesji, poproś o wskazanie pliku z laboratorium i w
 
 **Ten kurs uczy początkującej obsługi w jednym małym repozytorium.** [Kurs wdrażania współpracy z AI](/ai-collaboration-course-start/) omawia uprawnienia zespołu i publikację w GitHub, Confluence i Jira. Jego laboratorium retencji, uprawnienia i prace nad odzyskiwaniem zaczynają się po poznaniu tutejszego przepływu pracy. [Framework współpracy z AI](/articles/one-source-many-tools-ai-collaboration-framework/) wyjaśnia szerszą własność źródeł.
 
-**Zacznij od [konfiguracji kursu](/articles/effective-ai-course-setup/)**. Wróć do [Kursów i przewodników](/courses-and-playbooks/), aby poznać inne ścieżki nauki.
+**Zacznij od [konfiguracji kursu](/articles/effective-ai-course-setup/)**. Wróć do [Kursów i przewodników (po angielsku)](https://simeononsecurity.com/courses-and-playbooks/), aby poznać inne ścieżki nauki.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Rozpocznij konfigurację kursu

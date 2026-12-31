@@ -95,7 +95,7 @@ Na passagem de trabalho para uma nova sessão, peça que ela identifique o arqui
 
 **Este curso ensina a operação iniciante em um único repositório pequeno.** O [Curso de Implementação de Colaboração com IA](/ai-collaboration-course-start/) aborda autoridade de equipe e publicação no GitHub, Confluence e Jira. O laboratório de retenção, as permissões e o trabalho de recuperação começam depois que você conhece o fluxo de trabalho daqui. O [framework de colaboração com IA](/articles/one-source-many-tools-ai-collaboration-framework/) explica a propriedade de fontes de forma mais ampla.
 
-**Comece com a [Configuração do Curso](/articles/effective-ai-course-setup/)**. Volte para [Cursos e Guias](/courses-and-playbooks/) para outros caminhos de estudo.
+**Comece com a [Configuração do Curso](/articles/effective-ai-course-setup/)**. Volte para [Cursos e Guias (em inglês)](https://simeononsecurity.com/courses-and-playbooks/) para outros caminhos de estudo.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Iniciar a Configuração do Curso

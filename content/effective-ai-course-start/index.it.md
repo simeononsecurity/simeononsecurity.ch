@@ -95,7 +95,7 @@ Al passaggio di consegne, chiedi alla nuova sessione di indicare il file del lab
 
 **Questo corso insegna l'uso base in un solo piccolo repository.** Il [Corso di implementazione della collaborazione AI](/ai-collaboration-course-start/) tratta l'autorità di team e la pubblicazione su GitHub, Confluence e Jira. Il laboratorio sulla conservazione, i permessi e il lavoro di ripristino iniziano dopo che conosci il flusso di lavoro di questo corso. Il [framework di collaborazione AI](/articles/one-source-many-tools-ai-collaboration-framework/) spiega la proprietà delle fonti in senso più ampio.
 
-**Inizia dalla [Configurazione del corso](/articles/effective-ai-course-setup/)**. Torna a [Corsi e playbook](/courses-and-playbooks/) per altri percorsi di studio.
+**Inizia dalla [Configurazione del corso](/articles/effective-ai-course-setup/)**. Torna a [Corsi e playbook (in inglese)](https://simeononsecurity.com/courses-and-playbooks/) per altri percorsi di studio.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Inizia la configurazione del corso

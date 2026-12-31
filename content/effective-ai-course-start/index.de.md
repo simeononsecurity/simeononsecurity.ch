@@ -95,7 +95,7 @@ Bitte bei der Übergabe die neue Sitzung, vor dem Öffnen der Änderung die Labo
 
 **Dieser Kurs vermittelt den Einstieg in einem kleinen Repository.** Der [Kurs zur Umsetzung von KI-Zusammenarbeit](/ai-collaboration-course-start/) behandelt Teamverantwortung und Veröffentlichung über GitHub, Confluence und Jira. Sein Aufbewahrungslabor, seine Berechtigungen und seine Wiederherstellungsarbeit beginnen, nachdem du den Workflow hier kennst. Das [Rahmenwerk für KI-Zusammenarbeit](/articles/one-source-many-tools-ai-collaboration-framework/) erklärt die übergeordnete Zuständigkeit für Quellen.
 
-**Starte mit [Kurseinrichtung](/articles/effective-ai-course-setup/)**. Kehre zu [Kurse und Playbooks](/courses-and-playbooks/) zurück, um weitere Lernpfade zu finden.
+**Starte mit [Kurseinrichtung](/articles/effective-ai-course-setup/)**. Kehre zu [Kurse und Playbooks (auf Englisch)](https://simeononsecurity.com/courses-and-playbooks/) zurück, um weitere Lernpfade zu finden.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Kurs einrichten

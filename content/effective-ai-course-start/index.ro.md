@@ -95,7 +95,7 @@ La predarea lucrării către o sesiune nouă, cere-i să identifice fișierul de
 
 **Acest curs predă operarea de nivel începător într-un singur depozit mic.** [Cursul de implementare a colaborării cu AI](/ai-collaboration-course-start/) acoperă autoritatea echipei și publicarea în GitHub, Confluence și Jira. Laboratorul său de retenție, permisiunile și munca de recuperare încep după ce cunoști fluxul de lucru de aici. [Cadrul de colaborare cu AI](/articles/one-source-many-tools-ai-collaboration-framework/) explică proprietatea mai largă asupra surselor.
 
-**Începe cu [Configurarea cursului](/articles/effective-ai-course-setup/)**. Revino la [Cursuri și ghiduri](/courses-and-playbooks/) pentru alte trasee de studiu.
+**Începe cu [Configurarea cursului](/articles/effective-ai-course-setup/)**. Revino la [Cursuri și ghiduri (în engleză)](https://simeononsecurity.com/courses-and-playbooks/) pentru alte trasee de studiu.
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   Începe configurarea cursului

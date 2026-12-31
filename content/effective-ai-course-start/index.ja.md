@@ -95,7 +95,7 @@ coverCaption: ""
 
 **このコースでは、小さなリポジトリ1つで初級の操作を学びます。**[AIコラボレーション実装コース](/ai-collaboration-course-start/)では、GitHub、Confluence、Jiraにまたがるチームの権限と公開を扱います。その保存期間ラボ、権限、復旧の作業は、ここで学ぶワークフローを理解した後で始まります。[AIコラボレーションのフレームワーク](/articles/one-source-many-tools-ai-collaboration-framework/)では、情報源の所有権をより広く説明しています。
 
-**まずは[コースの準備](/articles/effective-ai-course-setup/)から始めてください。** 他の学習ルートは[コースとプレイブック](/courses-and-playbooks/)に戻って探せます。
+**まずは[コースの準備](/articles/effective-ai-course-setup/)から始めてください。** 他の学習ルートは[コースとプレイブック（英語）](https://simeononsecurity.com/courses-and-playbooks/)に戻って探せます。
 
 {{< centerbutton href="/articles/effective-ai-course-setup/" >}}
   コースの準備を始める
