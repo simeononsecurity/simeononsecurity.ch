@@ -238,7 +238,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="network-troubleshooting-technician.webp" alt="صورة تعرض فنياً لشبكات يستخدم أدوات تشخيص، مثل اختبار الكابلات وحاسوب محمول بأدوات برمجية للشبكة، لاستكشاف مشكلات اتصال الشبكة وإصلاحها. يحيط بالفني رف شبكة وكابلات." caption="استكشاف أعطال الشبكة في العمل: الفني يحل مشكلات الاتصال." >}}
 
-### [منهجية استكشاف أعطال الشبكات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#منهجية-استكشاف-أعطال-الشبكات-وإصلاحها}
+### [منهجية استكشاف أعطال الشبكات وإصلاحها](/network-plus/network-troubleshooting-methodology/) {#منهجية-استكشاف-أعطال-الشبكات-وإصلاحها}
 
 - مقدمة في استكشاف أعطال الشبكات وإصلاحها
 - تحديد المشكلة: جمع المعلومات واستجواب المستخدمين وتحديد الأعراض
@@ -247,7 +247,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - وضع خطة عمل: حل المشكلة وتحديد الآثار المحتملة
 - تنفيذ الحل أو التصعيد: إصلاح المشكلة أو التصعيد حسب الحاجة
 - التحقق من عمل النظام بالكامل: ضمان حل المشكلة وتطبيق تدابير وقائية
-- توثيق النتائج والإجراءات والمخرجات والدروس المستفادة
+- توثيق النتائج والإجراءات والمخرجات والدروس المستفادة. تحقق من إتمام المستخدم مهمته الأصلية قبل إغلاق البلاغ.
 
 ### [استكشاف مشكلات اتصال الكابلات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#استكشاف-مشكلات-اتصال-الكابلات-وإصلاحها}
 - اعتبارات الكابلات الشائعة: الإنتاجية والسرعة والمسافة
@@ -653,11 +653,11 @@ PC-A> tracert 198.51.100.1
 | 4.1 مفاهيم أمن الشبكات الأساسية | [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)، [الأمن المادي وأهميته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 هجمات الشبكات وأثرها | [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/)، [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)، [استكشاف مشكلات الشبكات العامة وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 ميزات أمن الشبكات ووسائل الدفاع | [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)، [إدارة التصحيحات والبرامج الثابتة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/)، [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 منهجية استكشاف الأعطال وإصلاحها | [منهجية استكشاف أعطال الشبكات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 منهجية استكشاف الأعطال وإصلاحها | [منهجية استكشاف أعطال الشبكات وإصلاحها](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 مشكلات الكابلات والواجهات المادية | [استكشاف مشكلات اتصال الكابلات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)، [أدوات الشبكة البرمجية وأوامرها](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 مشكلات خدمات الشبكة | [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/)، [استكشاف مشكلات الشبكات العامة وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 مشكلات الأداء | [مراقبة الأداء وإدارته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)، [استكشاف مشكلات الشبكات العامة وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 الأدوات أو البروتوكولات المناسبة | [أدوات الشبكة البرمجية وأوامرها](/network-plus/network-plus-course-network-software-tools-commands/)، [منهجية استكشاف أعطال الشبكات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 الأدوات أو البروتوكولات المناسبة | [أدوات الشبكة البرمجية وأوامرها](/network-plus/network-plus-course-network-software-tools-commands/)، [منهجية استكشاف أعطال الشبكات وإصلاحها](/network-plus/network-troubleshooting-methodology/) |
 
 ### ربط موضوعات فرعية إضافية من الإصدار 6.0 بالدروس
 

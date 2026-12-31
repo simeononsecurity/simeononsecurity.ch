@@ -247,7 +247,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Establecer un plan de acción: resolver el problema e identificar los posibles efectos
 - Implementar la solución o escalar: corregir el problema o escalarlo según sea necesario
 - Verificar la funcionalidad completa del sistema: asegurar que el problema esté resuelto e implementar medidas preventivas
-- Documentar los hallazgos, las acciones, los resultados y las lecciones aprendidas
+- Documentar los hallazgos, las acciones, los resultados y las lecciones aprendidas. Comprueba que el usuario completa la tarea original antes de cerrar la incidencia.
 
 ### [Solución de problemas de conectividad de cables (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#solución-de-problemas-de-conectividad-de-cables}
 - Consideraciones comunes de los cables: rendimiento, velocidad y distancia

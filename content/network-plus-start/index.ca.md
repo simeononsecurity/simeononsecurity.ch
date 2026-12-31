@@ -238,7 +238,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 {{< figure src="network-troubleshooting-technician.webp" alt="Una imatge que mostra un tècnic de xarxa fent servir eines de diagnòstic, com un comprovador de cables i un portàtil amb eines de programari de xarxa, per diagnosticar i resoldre problemes de connectivitat de xarxa. El tècnic està envoltat d'un rack de xarxa i de cables." caption="Resolució de problemes de xarxa en acció: el tècnic resol problemes de connectivitat." >}}
 
-### [Metodologia de resolució de problemes de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#metodologia-de-resolució-de-problemes-de-xarxa}
+### [Metodologia de resolució de problemes de xarxa](/network-plus/network-troubleshooting-methodology/) {#metodologia-de-resolució-de-problemes-de-xarxa}
 
 - Introducció a la resolució de problemes de xarxa
 - Identificar el problema: recollir informació, preguntar als usuaris i determinar els símptomes
@@ -247,7 +247,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Establir un pla d'acció: resoldre el problema i identificar els efectes potencials
 - Implementar la solució o escalar: arreglar el problema o escalar-lo si cal
 - Verificar la funcionalitat completa del sistema: assegurar que el problema està resolt i implementar mesures preventives
-- Documentar les troballes, les accions, els resultats i les lliçons apreses
+- Documentar les troballes, les accions, els resultats i les lliçons apreses. Verifica que l’usuari completa l’operació original abans de tancar la incidència.
 
 ### [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#resolució-de-problemes-de-connectivitat-de-cables}
 - Consideracions habituals sobre cables: rendiment, velocitat i distància
@@ -649,11 +649,11 @@ Consulta aquesta taula juntament amb el PDF de la versió 6.0 a «Abast actual d
 | 4.1 Conceptes bàsics de seguretat de xarxa | [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Seguretat física i la seva importància (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 Atacs de xarxa i impacte | [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/), [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Resolució de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 Funcions de seguretat i defenses de xarxa | [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Gestió de pedaços i de firmware (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 Metodologia de resolució de problemes | [Metodologia de resolució de problemes de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 Metodologia de resolució de problemes | [Metodologia de resolució de problemes de xarxa](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 Problemes de cablejat i interfícies físiques | [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/), [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 Problemes de serveis de xarxa | [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Resolució de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 Problemes de rendiment | [Monitoratge i gestió del rendiment (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Resolució de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 Eines o protocols adequats | [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/), [Metodologia de resolució de problemes de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 Eines o protocols adequats | [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/), [Metodologia de resolució de problemes de xarxa](/network-plus/network-troubleshooting-methodology/) |
 
 ### Correspondències addicionals dels subtemes de la versió 6.0
 

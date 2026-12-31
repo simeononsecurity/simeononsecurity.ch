@@ -247,7 +247,7 @@ coverCaption: "助力你的网络职业生涯"
 - 制定行动计划：解决问题并识别潜在影响
 - 实施解决方案或升级处理：修复问题，必要时上报
 - 验证系统整体功能：确认问题已解决并落实预防措施
-- 记录发现、操作、结果与经验教训
+- 记录发现、操作、结果与经验教训。关闭工单前确认用户完成了原来的任务。
 
 ### [排查线缆连接问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#排查线缆连接问题}
 - 常见线缆考量：吞吐量、速度与距离

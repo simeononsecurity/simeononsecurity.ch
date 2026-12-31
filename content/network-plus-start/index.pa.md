@@ -238,7 +238,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="network-troubleshooting-technician.webp" alt="ਇੱਕ ਚਿੱਤਰ ਜੋ ਇੱਕ ਨੈੱਟਵਰਕ ਟੈਕਨੀਸ਼ੀਅਨ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਨੈੱਟਵਰਕ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਨਿਪਟਾਰਾ ਕਰਨ ਲਈ ਕੇਬਲ ਟੈਸਟਰ ਅਤੇ ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦਾਂ ਵਾਲਾ ਲੈਪਟਾਪ ਵਰਗੇ ਨਿਦਾਨ ਸੰਦ ਵਰਤ ਰਿਹਾ ਹੈ। ਟੈਕਨੀਸ਼ੀਅਨ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨੈੱਟਵਰਕ ਰੈਕ ਅਤੇ ਕੇਬਲ ਹਨ।" caption="ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਕਾਰਜ ਵਿੱਚ: ਟੈਕਨੀਸ਼ੀਅਨ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ ਕਰ ਰਿਹਾ ਹੈ।" >}}
 
-### [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#ਨਟਵਰਕ-ਟਰਬਲਸਟਗ-ਵਧ}
+### [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ](/network-plus/network-troubleshooting-methodology/) {#ਨਟਵਰਕ-ਟਰਬਲਸਟਗ-ਵਧ}
 
 - ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਦਾ ਪਰਿਚੈ
 - ਸਮੱਸਿਆ ਦੀ ਪਛਾਣ: ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਕਰਨਾ, ਵਰਤੋਂਕਾਰਾਂ ਤੋਂ ਪੁੱਛਣਾ ਅਤੇ ਲੱਛਣ ਨਿਰਧਾਰਤ ਕਰਨਾ
@@ -247,7 +247,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਕਾਰਜ ਯੋਜਨਾ ਬਣਾਉਣਾ: ਸਮੱਸਿਆ ਦਾ ਨਿਪਟਾਰਾ ਅਤੇ ਸੰਭਾਵੀ ਪ੍ਰਭਾਵਾਂ ਦੀ ਪਛਾਣ
 - ਹੱਲ ਲਾਗੂ ਕਰਨਾ ਜਾਂ ਅੱਗੇ ਭੇਜਣਾ: ਸਮੱਸਿਆ ਠੀਕ ਕਰਨਾ ਜਾਂ ਲੋੜ ਅਨੁਸਾਰ ਅੱਗੇ ਭੇਜਣਾ
 - ਪੂਰੀ ਸਿਸਟਮ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੀ ਪੁਸ਼ਟੀ: ਸਮੱਸਿਆ ਦੇ ਹੱਲ ਅਤੇ ਰੋਕਥਾਮ ਉਪਾਵਾਂ ਦਾ ਲਾਗੂਕਰਨ ਯਕੀਨੀ ਬਣਾਉਣਾ
-- ਖੋਜਾਂ, ਕਾਰਵਾਈਆਂ, ਨਤੀਜਿਆਂ ਅਤੇ ਸਿੱਖੇ ਪਾਠਾਂ ਦਾ ਦਸਤਾਵੇਜ਼
+- ਖੋਜਾਂ, ਕਾਰਵਾਈਆਂ, ਨਤੀਜਿਆਂ ਅਤੇ ਸਿੱਖੇ ਪਾਠਾਂ ਦਾ ਦਸਤਾਵੇਜ਼। ਟਿਕਟ ਬੰਦ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਵਰਤੋਂਕਾਰ ਨੇ ਅਸਲ ਕੰਮ ਪੂਰਾ ਕੀਤਾ ਹੈ।
 
 ### [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#ਕਬਲ-ਕਨਕਟਵਟ-ਸਮਸਆਵ-ਦ-ਨਪਟਰ}
 - ਆਮ ਕੇਬਲ ਵਿਚਾਰ: ਥ੍ਰੂਪੁੱਟ, ਗਤੀ ਅਤੇ ਦੂਰੀ
@@ -653,11 +653,11 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 | 4.1 ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਦੇ ਮੂਲ ਸੰਕਲਪ | [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 ਨੈੱਟਵਰਕ ਹਮਲੇ ਅਤੇ ਅਸਰ | [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/), [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਬਚਾਅ ਦੇ ਉਪਾਅ | [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 ਸਮੱਸਿਆ ਹੱਲ ਕਰਨ ਦੀ ਵਿਧੀ | [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 ਸਮੱਸਿਆ ਹੱਲ ਕਰਨ ਦੀ ਵਿਧੀ | [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 ਕੇਬਲ ਅਤੇ ਭੌਤਿਕ ਇੰਟਰਫੇਸ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ | [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/), [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ | [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 ਕਾਰਗੁਜ਼ਾਰੀ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ | [ਪ੍ਰਦਰਸ਼ਨ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 ਢੁੱਕਵੇਂ ਸੰਦ ਜਾਂ ਪ੍ਰੋਟੋਕੋਲ | [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/), [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 ਢੁੱਕਵੇਂ ਸੰਦ ਜਾਂ ਪ੍ਰੋਟੋਕੋਲ | [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/), [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ](/network-plus/network-troubleshooting-methodology/) |
 
 ### ਸੰਸਕਰਣ 6.0 ਦੇ ਵਾਧੂ ਉਪਵਿਸ਼ੇ ਅਤੇ ਸੰਬੰਧਿਤ ਪਾਠ
 

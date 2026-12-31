@@ -247,7 +247,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Stabilește un plan de acțiune: rezolvarea problemei și identificarea efectelor posibile
 - Implementează soluția sau escaladează: remedierea problemei ori escaladarea după nevoie
 - Verifică funcționalitatea completă a sistemului: confirmarea rezolvării și implementarea măsurilor preventive
-- Documentează constatările, acțiunile, rezultatele și lecțiile învățate
+- Documentează constatările, acțiunile, rezultatele și lecțiile învățate. Verifică dacă utilizatorul își finalizează sarcina inițială înainte de închiderea tichetului.
 
 ### [Depanarea problemelor de conectivitate prin cablu (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#depanarea-problemelor-de-conectivitate-prin-cablu}
 - Considerații comune despre cabluri: debit, viteză și distanță

@@ -247,7 +247,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Aktionsplan aufstellen: Problem lösen und mögliche Auswirkungen bestimmen
 - Lösung umsetzen oder eskalieren: Problem beheben oder bei Bedarf eskalieren
 - Volle Systemfunktion prüfen: sicherstellen, dass das Problem behoben ist, und vorbeugende Maßnahmen umsetzen
-- Erkenntnisse, Maßnahmen, Ergebnisse und Lektionen dokumentieren
+- Erkenntnisse, Maßnahmen, Ergebnisse und Lektionen dokumentieren. Prüfe vor dem Abschluss des Tickets, ob der Nutzer die ursprüngliche Aufgabe erledigen kann.
 
 ### [Fehlerbehebung bei Kabelverbindungsproblemen (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#fehlerbehebung-bei-kabelverbindungsproblemen}
 - Übliche Kabelaspekte: Durchsatz, Geschwindigkeit und Entfernung

@@ -247,7 +247,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Ustal plan działania: rozwiąż problem i wskaż możliwe skutki
 - Wdróż rozwiązanie lub eskaluj: napraw problem albo eskaluj według potrzeb
 - Zweryfikuj pełne działanie systemu: upewnij się, że problem zniknął, i wdróż środki zapobiegawcze
-- Udokumentuj ustalenia, działania, wyniki i wnioski
+- Udokumentuj ustalenia, działania, wyniki i wnioski. Przed zamknięciem zgłoszenia sprawdź, czy użytkownik ukończył pierwotne zadanie.
 
 ### [Rozwiązywanie problemów z łącznością kablową (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#rozwiązywanie-problemów-z-łącznością-kablową}
 - Typowe zagadnienia kabli: przepustowość, szybkość i odległość

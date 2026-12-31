@@ -238,7 +238,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 {{< figure src="network-troubleshooting-technician.webp" alt="Imagem que mostra um técnico de rede usando ferramentas de diagnóstico, como um testador de cabo e um notebook com ferramentas de software de rede, para solucionar e resolver problemas de conectividade da rede. O técnico está cercado por um rack de rede e cabos." caption="Solução de problemas de rede em ação: técnico resolvendo problemas de conectividade." >}}
 
-### [Metodologia de solução de problemas de rede (em inglês)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#metodologia-de-solução-de-problemas-de-rede}
+### [Metodologia de solução de problemas de rede](/network-plus/network-troubleshooting-methodology/) {#metodologia-de-solução-de-problemas-de-rede}
 
 - Introdução à solução de problemas de rede
 - Identifique o problema: coletar informações, questionar usuários e determinar sintomas
@@ -247,7 +247,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Estabeleça um plano de ação: resolver o problema e identificar possíveis efeitos
 - Implemente a solução ou escale: corrigir o problema ou escalar conforme necessário
 - Verifique a funcionalidade completa do sistema: garantir que o problema foi resolvido e implementar medidas preventivas
-- Documente descobertas, ações, resultados e lições aprendidas
+- Documente descobertas, ações, resultados e lições aprendidas. Confirme que o usuário concluiu a tarefa original antes de fechar o chamado.
 
 ### [Solução de problemas de conectividade de cabos (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#solução-de-problemas-de-conectividade-de-cabos}
 - Considerações comuns sobre cabos: taxa de transferência, velocidade e distância
@@ -649,11 +649,11 @@ Use esta tabela com o PDF da versão 6.0 em «Escopo Atual do Exame». Cada link
 | 4.1 Conceitos básicos de segurança de redes | [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Segurança física e sua importância (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 Ataques de rede e impacto | [Segurança sem fio e acesso de IoT](/network-plus/network-plus-course-wireless-security-iot-access/), [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Solução de problemas gerais de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 Recursos de segurança e defesas de rede | [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Gerenciamento de patches e firmware (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), [Segurança sem fio e acesso de IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 Metodologia de solução de problemas | [Metodologia de solução de problemas de rede (em inglês)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 Metodologia de solução de problemas | [Metodologia de solução de problemas de rede](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 Problemas de cabeamento e interfaces físicas | [Solução de problemas de conectividade de cabos (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/), [Ferramentas e comandos de software de rede](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 Problemas em serviços de rede | [Serviços de rede, opções de conectividade e arquitetura (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Solução de problemas gerais de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 Problemas de desempenho | [Monitoramento e gerenciamento de desempenho (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Solução de problemas gerais de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 Ferramentas ou protocolos adequados | [Ferramentas e comandos de software de rede](/network-plus/network-plus-course-network-software-tools-commands/), [Metodologia de solução de problemas de rede (em inglês)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 Ferramentas ou protocolos adequados | [Ferramentas e comandos de software de rede](/network-plus/network-plus-course-network-software-tools-commands/), [Metodologia de solução de problemas de rede](/network-plus/network-troubleshooting-methodology/) |
 
 ### Mapeamento adicional dos subtópicos da versão 6.0
 

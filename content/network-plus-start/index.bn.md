@@ -238,7 +238,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="network-troubleshooting-technician.webp" alt="একজন নেটওয়ার্ক টেকনিশিয়ান কেবল টেস্টার ও নেটওয়ার্ক সফটওয়্যার টুলসহ ল্যাপটপের মতো ডায়াগনস্টিক টুল ব্যবহার করে নেটওয়ার্ক সংযোগের সমস্যা সমাধান করছেন। তাঁর চারপাশে নেটওয়ার্ক র‍্যাক ও কেবল।" caption="নেটওয়ার্ক সমস্যা সমাধান কার্যে: টেকনিশিয়ান সংযোগ সমস্যা সমাধান করছেন।" >}}
 
-### [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#নটওযরক-সমসয-সমধনর-পদধত}
+### [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি](/network-plus/network-troubleshooting-methodology/) {#নটওযরক-সমসয-সমধনর-পদধত}
 
 - নেটওয়ার্ক সমস্যা সমাধানের ভূমিকা
 - সমস্যা চিহ্নিত করা: তথ্য সংগ্রহ, ব্যবহারকারীদের প্রশ্ন করা ও লক্ষণ নির্ধারণ
@@ -247,7 +247,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - কর্মপরিকল্পনা স্থির করা: সমস্যা সমাধান ও সম্ভাব্য প্রভাব চিহ্নিত করা
 - সমাধান প্রয়োগ বা এস্কেলেট করা: সমস্যা ঠিক করা বা প্রয়োজন অনুযায়ী এস্কেলেট করা
 - সম্পূর্ণ সিস্টেম কার্যকারিতা যাচাই: সমস্যা সমাধান নিশ্চিত ও প্রতিরোধমূলক ব্যবস্থা প্রয়োগ
-- ফলাফল, ব্যবস্থা, পরিণতি ও শিক্ষা নথিভুক্ত করা
+- ফলাফল, ব্যবস্থা, পরিণতি ও শিক্ষা নথিভুক্ত করা। টিকিট বন্ধের আগে ব্যবহারকারী আগের কাজটি শেষ করেছেন কি না যাচাই করুন।
 
 ### [কেবল সংযোগের সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#কবল-সযগর-সমসয-সমধন}
 - সাধারণ কেবল বিবেচনা: থ্রুপুট, গতি ও দূরত্ব
@@ -653,11 +653,11 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 | 4.1 নেটওয়ার্ক নিরাপত্তার মৌলিক ধারণা | [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [ভৌত নিরাপত্তা ও তার গুরুত্ব (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 নেটওয়ার্ক আক্রমণ ও প্রভাব | [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/), [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [সাধারণ নেটওয়ার্কিং সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 নেটওয়ার্ক নিরাপত্তার বৈশিষ্ট্য ও প্রতিরক্ষা | [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [প্যাচ ও ফার্মওয়্যার ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 সমস্যা সমাধানের পদ্ধতি | [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 সমস্যা সমাধানের পদ্ধতি | [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 কেবল ও ভৌত ইন্টারফেসের সমস্যা | [কেবল সংযোগের সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/), [নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 নেটওয়ার্ক সেবার সমস্যা | [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [সাধারণ নেটওয়ার্কিং সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 কার্যক্ষমতার সমস্যা | [কার্যক্ষমতা মনিটরিং ও ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [সাধারণ নেটওয়ার্কিং সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 উপযুক্ত সরঞ্জাম বা প্রোটোকল | [নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড](/network-plus/network-plus-course-network-software-tools-commands/), [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 উপযুক্ত সরঞ্জাম বা প্রোটোকল | [নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড](/network-plus/network-plus-course-network-software-tools-commands/), [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি](/network-plus/network-troubleshooting-methodology/) |
 
 ### 6.0 সংস্করণের অতিরিক্ত উপবিষয় ও সংশ্লিষ্ট পাঠ
 

@@ -238,7 +238,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="network-troubleshooting-technician.webp" alt="एक नेटवर्क तकनीशियन को केबल टेस्टर और नेटवर्क सॉफ़्टवेयर टूल वाले लैपटॉप जैसे नैदानिक उपकरणों से नेटवर्क कनेक्टिविटी समस्याओं का निदान और समाधान करते दिखाने वाली छवि। तकनीशियन के चारों ओर नेटवर्क रैक और केबल हैं।" caption="नेटवर्क समस्या निवारण अमल में: कनेक्टिविटी समस्याएँ सुलझाता तकनीशियन।" >}}
 
-### [नेटवर्क समस्या निवारण पद्धति (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#नटवरक-समसय-नवरण-पदधत}
+### [नेटवर्क समस्या निवारण पद्धति](/network-plus/network-troubleshooting-methodology/) {#नटवरक-समसय-नवरण-पदधत}
 
 - नेटवर्क समस्या निवारण का परिचय
 - समस्या पहचानें: जानकारी जुटाना, उपयोगकर्ताओं से पूछना और लक्षण तय करना
@@ -247,7 +247,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - कार्य योजना बनाएँ: समस्या हल करें और संभावित प्रभाव पहचानें
 - समाधान लागू करें या आगे बढ़ाएँ: समस्या ठीक करें या ज़रूरत के अनुसार आगे बढ़ाएँ
 - पूर्ण सिस्टम कार्यक्षमता सत्यापित करें: समस्या हल होना सुनिश्चित करें और निवारक उपाय लागू करें
-- निष्कर्ष, कार्रवाइयाँ, परिणाम और सीख दर्ज करें
+- निष्कर्ष, कार्रवाइयाँ, परिणाम और सीख दर्ज करें। टिकट बंद करने से पहले जाँचें कि उपयोगकर्ता ने मूल काम पूरा किया।
 
 ### [केबल कनेक्टिविटी समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#कबल-कनकटवट-समसयओ-क-नवरण}
 - सामान्य केबल विचार: थ्रूपुट, गति और दूरी
@@ -653,11 +653,11 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 | 4.1 नेटवर्क सुरक्षा की बुनियादी अवधारणाएँ | [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [भौतिक सुरक्षा और उसका महत्व (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 4.2 नेटवर्क हमले और उनके प्रभाव | [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/), [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [सामान्य नेटवर्किंग समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 4.3 नेटवर्क सुरक्षा की सुविधाएँ और बचाव के उपाय | [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [पैच और फ़र्मवेयर प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/) |
-| 5.1 समस्या निवारण की विधि | [नेटवर्क समस्या निवारण पद्धति (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.1 समस्या निवारण की विधि | [नेटवर्क समस्या निवारण पद्धति](/network-plus/network-troubleshooting-methodology/) |
 | 5.2 केबल और भौतिक इंटरफ़ेस की समस्याएँ | [केबल कनेक्टिविटी समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/), [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 5.3 नेटवर्क सेवाओं की समस्याएँ | [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [सामान्य नेटवर्किंग समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
 | 5.4 प्रदर्शन की समस्याएँ | [प्रदर्शन निगरानी और प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [सामान्य नेटवर्किंग समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
-| 5.5 उपयुक्त टूल या प्रोटोकॉल | [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/), [नेटवर्क समस्या निवारण पद्धति (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) |
+| 5.5 उपयुक्त टूल या प्रोटोकॉल | [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/), [नेटवर्क समस्या निवारण पद्धति](/network-plus/network-troubleshooting-methodology/) |
 
 ### संस्करण 6.0 के अतिरिक्त उपविषय और संबंधित पाठ
 
