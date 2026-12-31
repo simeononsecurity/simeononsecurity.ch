@@ -56,7 +56,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [CompTIA Security+ SY0-801 Course and Control Cases](/security-plus-sy0-801-start/) {#comptia-security-course-sy0-801}
 - #### [CompTIA Security+ SY0-701 Course and Harbor Library Cases](/security-plus-start/) {#comptia-security-course-sy0-701}
 - #### [CompTIA Linux+ XK0-006: Administration and Automation Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
-- #### [CompTIA CySA+ CS0-004 V4 Course and Analyst Cases](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
+- #### [CompTIA CySA+ CS0-004 V4 Course and Offline Analyst Lab](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ PT0-003 Course and Defensive Cases](/pentest-plus-start/) {#comptia-pentest-course-pt0-003}
 - #### [CompTIA SecurityX CAS-005 Course and Control Cases](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
 - #### [CompTIA SecAI+ CY0-001: Defensive AI and Governance Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}

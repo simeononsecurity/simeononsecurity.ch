@@ -28,7 +28,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice file permissions, recovery, service diagnosis, Python compatibility, and media sanitization in the [Linux+ labs](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
-| [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds log triage, evidence preservation, and supplier deadline cases. |
+| [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds an offline analyst lab spanning all four domains. |
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario for each of the 26 numbered PT0-003 objectives. Find retest and cleanup cases in the [PenTest+ course](/pentest-plus-start/). |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
