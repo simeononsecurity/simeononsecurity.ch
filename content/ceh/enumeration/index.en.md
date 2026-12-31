@@ -84,6 +84,12 @@ A **DNS zone transfer** copies records from one zone and view. Delegated child z
 
 Enumeration topics include IPsec security associations, VoIP signaling and media services, RPC endpoints, Unix/Linux services, and legacy Telnet, FTP, TFTP, and BGP management or routing surfaces. Confirm the service owner, approved method, and impact before querying. Use encrypted management alternatives such as SSH or SFTP where supported. Do not send credentials over clear-text protocols, and do not assume that observing a port proves a service is safe to access.
 
+## Resolve a legacy device name before closure {#resolve-a-legacy-device-name}
+
+A supplied report lists the same NetBIOS name first on a retired office workstation and then on a managed replacement. The asset register records different asset IDs. A remediation ticket verifies restrictions on the retired device only.
+
+**Worked decision.** Keep the replacement's finding open. A NetBIOS name helps identify the reported announcement. The managed asset ID and observation time identify the device whose service policy needs verification. Ask the owner for a current service inventory and evidence of the intended network restrictions on the replacement. Record either an approved legacy dependency or its verified removal.
+
 ## Next Steps
 
 Turn this detail into a list of weaknesses in [Vulnerability Analysis](/ceh/vulnerability-analysis/). Revisit port discovery in [Scanning Networks](/ceh/scanning-networks/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

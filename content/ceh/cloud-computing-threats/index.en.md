@@ -101,6 +101,12 @@ A container image packages the application and its dependencies. A running conta
 
 **Verify a rollout with three replicas.** The registry lists an approved patched digest. An inventory export shows two running replicas use that digest and one still runs the previous digest. Keep the finding open for the third replica. Ask the workload owner to verify the rollout and record the digest, workload identity and timestamp for each running replica. Check whether an attached volume or runtime configuration changes the result of the original finding.
 
+## Verify the affected cloud access decision {#verify-affected-cloud-access-decision}
+
+A review report shows a cloud configuration changed successfully. The change ticket names a storage account in the test environment. The original access finding names a production resource. The production audit records an expired access grant and gives no application transaction result for the disputed request.
+
+**Worked decision.** Keep the production finding open. Match the resource, environment, grant, and observed data-plane decision before accepting remediation. Ask the production service owner to verify the current effective access and record both the intended denial and an approved access result. Retain the test change as evidence for its own environment.
+
 ## Next Steps
 
 Continue with [Cryptography and PKI](/ceh/cryptography-and-pki/). Review the previous module on [IoT and OT Hacking](/ceh/iot-ot-hacking/), compare providers in [AWS vs Azure vs Google Cloud Platform](/articles/aws-vs-azure-vs-google-cloud-platform/), and study isolation in [Docker vs VMs](/articles/docker-vs-vms/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

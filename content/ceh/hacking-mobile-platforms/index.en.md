@@ -86,6 +86,12 @@ Revoke work sessions and access to corporate services. **Track the wipe separate
 
 **Reconcile removable media at return.** The handoff record shows a company phone reset and a removable card issued with it. The intake log accounts only for the phone. Keep disposal signoff open. Ask the asset owner to reconcile the card and record its authorized disposition. [NIST mobile device security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf)
 
+## Review two mobile integrity results {#review-two-mobile-integrity-results}
+
+A device report labels one Android device and one iOS device as compromised. The Android management record shows an unapproved app and a denied sensitive permission request. The iOS record shows a stale integrity result. Neither record documents a successful data transfer.
+
+**Worked decision.** Refer the unapproved installation to the mobile owner. Preserve the denied permission decision without claiming a disclosure. Request a current iOS integrity result and an approved app inventory for both devices. Record supported findings and separate them from unknown rooting, jailbreaking, or application data access.
+
 ## Next Steps
 
 Continue with [IoT and OT Hacking](/ceh/iot-ot-hacking/). Review the previous module on [Hacking Wireless Networks](/ceh/hacking-wireless-networks/) and harden your own device with the [GrapheneOS install guide](/guides/how-to-install-graphine-os/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

@@ -87,6 +87,12 @@ Hidden files are not automatically malicious, and visible files are not automati
 
 A process creation event shows an application started at noon. A startup entry shows a configured trigger for future execution. Compare the executable path, account and time in both records. **Execution** alone leaves persistence unproven. A startup entry pointing to a missing file also leaves successful execution unproven.
 
+## Separate account and host findings in a response record {#separate-account-and-host-findings}
+
+A fictional incident summary merges a credential-exposure finding, an account sign-in, and a host change. The identity provider denied one sign-in for a training account. A different record shows a successful sign-in on an approved service account. The host audit shows an elevated change during a maintenance window, and the next shift sees an unexpected program start after the window.
+
+**Worked decision.** Refer the credential-exposure claim to the identity owner for corroboration and approved remediation. Keep the denied sign-in separate from the service account's successful activity. Match the elevated action to its change approval before calling it unauthorized. Preserve the later program event and compare its identity and recorded start reason with the approved baseline. Review separate evidence before attributing entry, an exploited weakness, additional privileges, or continued access.
+
 ## Next Steps
 
 Study the malicious code attackers plant in [Malware Threats](/ceh/malware-threats/). Revisit weakness selection in [Vulnerability Analysis](/ceh/vulnerability-analysis/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

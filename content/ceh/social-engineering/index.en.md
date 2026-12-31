@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Social Engineering"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master social engineering for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn phishing, vishing, smishing, pretexting, impersonation, GoPhish, and awareness defenses."
@@ -74,6 +75,12 @@ Preserve the impersonating profile URL, timestamps, messages, and screenshots wi
 ## Investigate a trusted account without assuming intent
 
 An employee’s account exports records outside their assigned duties. Compare the approved role, session history, managed device logs and recent work requests. An insider incident might involve intentional misuse, accidental disclosure, or an external party using a trusted account. Limit affected access through the incident process and give the assigned investigator the evidence needed to distinguish these possibilities.
+
+## Review a reported request to change a sign-in factor {#review-a-factor-change-request}
+
+A service desk ticket attributes a request for a new sign-in factor to a supervisor. The sender display name matches the directory, and a call note says the request was urgent. The account audit has no factor change in the stated time window.
+
+**Worked decision.** Preserve the request and compare it with the approved identity verification procedure. Contact the account holder through the existing directory channel. Record the request separately from confirmed account changes. Ask the identity owner to check the full affected period for successful enrollment and retain the verification result.
 
 ## Next Steps
 

@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Sniffing"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master sniffing for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn passive and active sniffing, ARP poisoning, MAC flooding, Wireshark, tcpdump, and sniffing countermeasures."
@@ -81,6 +82,12 @@ A lease names the correct resolver, yet several clients receive the same stale a
 ## Check whether an observed identity was spoofed
 
 Spoofing presents a false identity or network address. An unexpected address association might also follow an authorized gateway failover. Compare the observation time with switch, routing and change records. Document the sensor’s position before deciding which traffic the capture represents. Report any unexplained identity change alongside the evidence from the affected endpoint.
+
+## Check the limits of a capture report {#check-the-limits-of-a-capture-report}
+
+A network report cites a saved packet capture and a gateway flow export from different parts of a test network. The capture summary lists the capture point and time, and says it retained headers only. A handoff claims a private message was read because the flow export shows a connection during the same minute.
+
+**Worked decision.** The flow export supports the connection observation. The header-only capture leaves message content unobserved. Preserve the report and acquisition metadata under the approved evidence policy. Request the application owner's audit result for the affected transaction before reporting disclosure. Keep any content-bearing record out of routine tickets.
 
 ## Next Steps
 

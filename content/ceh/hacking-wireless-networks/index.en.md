@@ -81,6 +81,12 @@ The **WPA2** passphrase example above applies to WPA2-Personal with a shared sec
 
 A **wireless intrusion detection system (WIDS)** flags an unfamiliar access point advertising the office network name. Compare the radio identifier, location, and enrollment record with the controller inventory. *A recently replaced access point and an unauthorized device both warrant investigation until the owner reconciles the records.*
 
+## Reconcile a wireless incident report with policy {#reconcile-wireless-incident-with-policy}
+
+A wireless alert summary combines an observed Wi-Fi association, a Bluetooth device notification, and a failed sign-in. The access point record identifies an approved test radio. The identity record rejects the sign-in before access. The Bluetooth notification summary omits a sender reference.
+
+**Worked decision.** Record the association and denied identity decision separately. Ask the wireless owner to compare the access point and identity records with the approved profile. Leave the Bluetooth sender unverified and request the managed device's event record. Neither the association nor the notification establishes access to an application.
+
 ## Next Steps
 
 Move to handheld targets in [Hacking Mobile Platforms](/ceh/hacking-mobile-platforms/). Revisit injection attacks in [SQL Injection](/ceh/sql-injection/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

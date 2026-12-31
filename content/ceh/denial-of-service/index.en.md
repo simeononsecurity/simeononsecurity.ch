@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Denial-of-Service"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master denial-of-service for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn DoS vs DDoS, volumetric, protocol, and application attacks, amplification, botnets, and defenses."
@@ -75,6 +76,12 @@ You absorb and filter attack traffic with layered controls.
 In this fictional **DDoS incident**, the transit provider confirms a distributed flood against a ticketing service. Inbound traffic reaches the circuit limit, and 40 of 100 independent checkout checks succeed. The application servers show spare capacity. The incident lead requests upstream filtering because the link fills before traffic reaches the servers.
 
 After the provider activates **traffic scrubbing**, 99 of the next 100 checks succeed. The service target is 99% over a full hour. *The second sample meets the numerical threshold, but the team needs the complete hour and a review of legitimate requests blocked by the filter before declaring recovery.*
+
+## Compare availability and demand records {#compare-availability-and-demand-records}
+
+A fictional service reports increased inbound demand and failing transactions. At 11:10 UTC, measured request volume returns to its normal range. The service error rate remains elevated until 11:18, when the dependency owner's capacity record returns to normal.
+
+**Worked decision.** Record the service impact until the transaction check recovers. Demand and transaction failure end at different times. Investigate dependency limits with the owner and compare the affected interval with service and provider records before assigning a cause. Confirm a successful representative transaction before closing the availability incident.
 
 ## Next Steps
 

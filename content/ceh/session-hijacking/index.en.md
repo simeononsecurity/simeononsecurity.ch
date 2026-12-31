@@ -69,6 +69,12 @@ The [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/ch
 
 A network-level session hijacking finding concerns unauthorized control or use of an established communication path. An application session finding concerns reuse of an authenticated web session. Compare network path and transport records with server-side session issuance, use and revocation. A new source address alone gives no proof of either finding, especially during an approved failover.
 
+## Verify the session effect in the application audit {#verify-the-session-effect}
+
+A supplied tool summary labels an event as session hijacking. The application audit shows that an earlier session was revoked. After revocation, the gateway recorded a request from that account. The application denied the request and recorded no protected read for its correlation ID.
+
+**Worked decision.** Report the post-revocation request and denial. Keep unauthorized access unconfirmed for this request. Compare original application and identity records across the full incident window before attributing other activity. Use the correlation ID, timestamps, and source label in the ticket. Keep session secrets out of the evidence handoff.
+
 ## Next Steps
 
 Learn to slip past defenses in [Evading IDS, Firewalls, and Honeypots](/ceh/evading-ids-firewalls-honeypots/). Revisit availability attacks in [Denial-of-Service](/ceh/denial-of-service/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

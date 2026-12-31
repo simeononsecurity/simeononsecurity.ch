@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Footprinting and Reconnaissance"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master footprinting and reconnaissance for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn passive and active recon, OSINT, Google dorking, WHOIS, DNS, and tools like Maltego, theHarvester, and Shodan."
@@ -82,6 +83,12 @@ Before a staff member shares information, verify the requester's identity, role,
 ## Compare a website with a web service
 
 A company website lists office locations for visitors. A partner web service describes fields for automated order updates. For **website footprinting**, review the owner’s archived pages for outdated contact details. For **web-service footprinting**, compare published interface documentation with the approved service inventory. A retired interface still listed in a manual needs a documentation check before anyone reports an active service.
+
+## Reconcile a public exposure inventory {#reconcile-public-exposure-inventory}
+
+A defensive review packet has four supplied records. A search result lists a support microsite as current. A registrar export names a privacy service as the contact. The organization's current DNS inventory places the site on a managed provider. The service register says the organization approved the provider for hosting only.
+
+**Worked decision.** Keep the four observations separate. The search result might be stale. The registration contact gives no confirmation of the service owner. DNS documents the current routing relationship, and the service register defines the supplier's role. Ask the service owner to confirm who controls the site and who is allowed to review it. Retain the source and date for each record before updating the inventory or reporting an exposure.
 
 ## Next Steps
 

@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Scanning Networks"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master scanning networks for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn host discovery, Nmap port scanning, TCP scan types, OS fingerprinting, and banner grabbing."
@@ -76,6 +77,12 @@ Keep the printer listed as **status unknown** until the owner reconciles the job
 Define the narrowest approved targets, ports, rate, window, and stop conditions before a scan. Start with low-impact discovery, confirm the owner and maintenance window, and log source, target, tool settings, and result. Centralize logs with access controls and retention. A successful scan does not authorize follow-up checks on newly discovered systems.
 
 For defender-side hardening, expose only services required by documented business flows. Bind management listeners to approved interfaces, restrict source addresses and protocols with host and network controls, disable unused services, and require authentication and current patches. Test from an intended client and an unauthorized segment to confirm both the required access and the boundary.
+
+## Check coverage in an approved inventory report {#check-approved-inventory-report-coverage}
+
+An approved review lists 12 expected test systems. Its supplied report accounts for nine, including one with a reachable service and an inferred operating system. A separate monitoring record shows an alert from the same authorized window. The device owner's current inventory identifies a different operating system for the reported asset.
+
+**Worked decision.** Report nine observed systems out of 12, or 75% coverage. Keep the three unobserved assets open. A reported reachable service applies to the observation point and time in the report. Resolve the operating system conflict against current owner-controlled evidence. Check the monitoring record against the approved test identifier and acknowledge the alert separately. The report's silence about the other assets leaves their state unknown.
 
 ## Next Steps
 

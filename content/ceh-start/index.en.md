@@ -1,9 +1,9 @@
 ---
-title: "EC-Council CEH v13 Course and Defensive Blueprint Review"
+title: "EC-Council CEH v13 Course and Defensive Evidence Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Practice defensive decisions from authorization records, incident evidence, and control checks."
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Review supplied incident records, check control results, and verify remediation."
 lastmod: 2026-12-31
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -40,6 +40,8 @@ The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-r
 
 The module lists summarize **vendor curriculum topics**. For worked practice in this guide, use the linked lesson decisions and the defensive review. In Domain 5, [compare origin and cache records](/ceh/hacking-web-applications/#check-whether-a-shared-cache-preserves-account-boundaries) before closing a report about exposure across accounts.
 
+The [defensive evidence cases](#defensive-evidence-cases) give you supplied reports to interpret across seven of the blueprint domains.
+
 ### Review a missed defensive decision
 
 Match the domain number in your answer explanation to its lesson section. Use the full table above to continue through the remaining modules for that domain.
@@ -55,6 +57,22 @@ Match the domain number in your answer explanation to its lesson section. Use th
 | 7 | [What evidence shows the state of the physical process?](/ceh/iot-ot-hacking/#compare-unexpected-device-activity-with-process-evidence) |
 | 8 | [What shows a cloud access correction reached production?](/ceh/cloud-computing-threats/#separate-cspm-findings-from-automated-remediation) |
 | 9 | [Which protection follows an attachment across services?](/ceh/cryptography-and-pki/#choose-protection-for-a-traveling-employee) |
+
+### Defensive evidence cases {#defensive-evidence-cases}
+
+For each supplied record, name the affected asset or identity, the observation the record supports, the evidence still needed, and the person who owns the next check. Use the worked answers to check whether the evidence supports each conclusion.
+
+| Blueprint domain | Evidence cases |
+|---|---|
+| 2. Reconnaissance Techniques | [Public exposure](/ceh/footprinting-and-reconnaissance/#reconcile-public-exposure-inventory), [inventory coverage](/ceh/scanning-networks/#check-approved-inventory-report-coverage), [legacy device identity](/ceh/enumeration/#resolve-a-legacy-device-name) |
+| 3. System Hacking Phases and Attack Techniques | [Account and host records](/ceh/system-hacking/#separate-account-and-host-findings) |
+| 4. Network and Perimeter Hacking | [Capture evidence](/ceh/sniffing/#check-the-limits-of-a-capture-report), [factor-change request](/ceh/social-engineering/#review-a-factor-change-request), [availability records](/ceh/denial-of-service/#compare-availability-and-demand-records), [session audit](/ceh/session-hijacking/#verify-the-session-effect), [control verdicts](/ceh/evading-ids-firewalls-honeypots/#reconcile-a-missing-control-verdict) |
+| 5. Web Application Hacking | [Deployed service](/ceh/hacking-web-servers/#trace-finding-to-deployed-web-service), [application controls](/ceh/hacking-web-applications/#review-six-application-control-results), [database fix coverage](/ceh/sql-injection/#decide-database-fix-report-coverage) |
+| 6. Wireless Network Hacking | [Wireless incident observations](/ceh/hacking-wireless-networks/#reconcile-wireless-incident-with-policy) |
+| 7. Mobile Platform, IoT, and OT Hacking | [Mobile integrity](/ceh/hacking-mobile-platforms/#review-two-mobile-integrity-results), [device and process evidence](/ceh/iot-ot-hacking/#escalate-device-identity-and-process-visibility) |
+| 8. Cloud Computing | [Cloud access verification](/ceh/cloud-computing-threats/#verify-affected-cloud-access-decision) |
+
+Record these results as defensive evidence practice. Use the official blueprint to track remaining exam topics and the kind of assessment each requires.
 
 ## Resources
 

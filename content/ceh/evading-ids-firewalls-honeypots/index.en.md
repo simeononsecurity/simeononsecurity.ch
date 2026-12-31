@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Evading IDS, Firewalls, and Honeypots"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master evading IDS, firewalls, and honeypots for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn IDS/IPS detection, packet fragmentation, firewall bypass, tunneling, and honeypot identification."
@@ -74,6 +75,12 @@ Unexpected banners, slow responses, unusual naming, or sparse traffic do not pro
 A gateway records one request and an application records a different interpretation of the same request ID. Review the **protocol normalization** rules at both boundaries. Reject ambiguous input at the gateway and confirm the application and detection system agree on the accepted representation. A shared request ID helps correlate records across layers.
 
 For **egress filtering**, match each approved outbound service to a business owner, destination, and purpose. *Review exceptions against connection logs. An allowed connection alone provides no assurance about the application data inside the session.*
+
+## Reconcile a missing control verdict {#reconcile-a-missing-control-verdict}
+
+A tabletop report claims four controls failed because the reviewer received one consolidated alert. The approved validation ledger names separate expected records for the network gateway, intrusion detector, network admission service, and endpoint agent. The report covers three of those outputs. The expected-result register also assigns one synthetic event to a managed decoy.
+
+**Worked decision.** Give each control its own disposition. Compare the three received records with their intended tests. Mark the fourth control unverified and ask its owner for the original result. Confirm the decoy's expected record with the authorized service owner. A consolidated alert count leaves both missing evidence and decoy attribution unresolved.
 
 ## Next Steps
 

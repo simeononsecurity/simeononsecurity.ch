@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Hacking Web Applications"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master hacking web applications for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn the OWASP Top 10, Burp Suite, broken access control, injection, LFI/RFI, XXE, and secure coding defenses."
@@ -87,6 +88,21 @@ The application team reviews an incident report for a portal with separate custo
 **Treat the second delivery as an exposure.** A correct origin decision for A gives no evidence that the cached copy was safe to reuse. Ask the service owner to stop caching private exports and remove stored copies through the approved cache procedure. Preserve the request IDs, response policy, and affected account references in the incident record. [RFC 9111, caching sensitive information](https://www.rfc-editor.org/rfc/rfc9111.html#section-7.3)
 
 **Check the repair report.** For synthetic accounts, expect each authorized user to receive only their own export, with no private export stored by the shared cache. Confirm public help pages still use their approved cache policy. Check the origin and intermediary records together before closing the finding.
+
+## Review six application control results {#review-six-application-control-results}
+
+A service owner receives the following results from an isolated training run. Each row has its own test identifier and named owner. Decide which controls passed and which require retest using the recorded results.
+
+| Supplied record | Worked decision |
+|---|---|
+| W1: The browser hid the export button for a support role. The authorized service test recorded an access denial for the same role. | Confirm enforcement at the service boundary for this test. Keep the browser display and the server response as separate evidence. |
+| W2: A test user signed in successfully. After sign-out, the identity provider reported successful revocation. A later protected application request still succeeded under the earlier session. | Keep session closure open. Have the application owner verify the application session invalidation and check both denied and authorized paths. |
+| W3: The release log shows an unexpected input value was rejected. The database audit shows a business record changed under the same request reference. | Keep input handling open. Verify the rejected request leaves stored business state intact, then confirm ordinary accepted input still works. |
+| W4: The portal recorded one approved test claim. The transaction ledger shows two committed adjustments for that same claim. | Open a business logic finding. Verify the service maintains one committed adjustment and retains an audit record for each delivery. |
+| W5: A service inventory identifies the route and workload identity. A database audit records a write by that identity against a dataset its policy lists as read-only. | Assign the finding to the database and application owners. Check the effective workload permissions against the approved scope and verify permitted reads and denied writes. |
+| W6: The service response contains a display label. The browser test records it as text. The same API's second consumer returned an extra field outside its approved response schema. | Keep the API data exposure finding open for the second consumer. Verify safe rendering and allowed fields for each consumer. |
+
+Preserve the application, browser, and database records with their test references. Review each failed control with the responsible owner. The six records support distinct decisions about endpoint ownership, identity, authorization, input handling, stored state, and output. A pass in one row covers that row's observation.
 
 ## Next Steps
 

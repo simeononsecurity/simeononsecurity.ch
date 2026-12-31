@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Hacking Web Servers"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master hacking web servers for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn web server enumeration, misconfigurations, directory traversal, common attacks, and hardening with Nikto and dirb."
@@ -61,6 +62,12 @@ Compare each node’s **running build** with the approved release and check serv
 ## Classify a web server alert by affected component
 
 An unexpected request path, a server process change and an exposed directory listing show different evidence. Compare reverse proxy logs, the application route and the deployed server configuration. Confirm the affected owner before assigning remediation. Server hardening addresses server configuration and exposed services. Application authorization and safe input handling require separate application fixes.
+
+## Trace a web finding to the deployed service {#trace-finding-to-deployed-web-service}
+
+A defensive report assigns a web finding to the application team. The gateway audit lists the public site, while the service inventory maps its route to a separate file service. The application's release record is current. The file service has no corresponding verification result.
+
+**Worked decision.** Match the gateway request reference to the service actually responsible for the response. Ask the file service owner for its active build, configuration, and approved access checks. Keep the finding open on that service until the live record supports closure. A current application build does not verify a separate process behind the same gateway.
 
 ## Next Steps
 

@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: SQL Injection"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master SQL injection for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn in-band, blind, and out-of-band injection, SQLMap, authentication bypass, and parameterized query defenses."
@@ -74,6 +75,12 @@ A web application firewall and a database parser sometimes interpret the same in
 ## Interpret the SQL injection category in a finding
 
 An in-band finding reports database-influenced output on the application channel. A blind finding describes an indirect behavior difference with no direct database output. An out-of-band finding describes evidence on a separate channel. Those labels describe how the evidence appeared. For each category, review the data flow from input to query and verify parameter binding at the database boundary. Treat timing or traffic anomalies alone as inconclusive.
+
+## Decide what a database fix report covers {#decide-database-fix-report-coverage}
+
+A defensive review package includes a database-risk finding, a build review showing parameter binding on a corrected search path, and a passing test result for a different build. The exported report path has no corresponding review or test record.
+
+**Worked decision.** Keep the application finding open. Match the affected feature, deployed build, corrected query handling, and test result before accepting the search fix. Ask the owner to verify the report path separately and preserve both results. A filter alert or a scanner conclusion on its own leaves the application's query behavior unverified.
 
 ## Next Steps
 

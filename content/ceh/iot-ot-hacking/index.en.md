@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: IoT and OT Hacking"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master IoT and OT hacking for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn IoT enumeration with Shodan, SCADA and ICS architecture, Modbus, DNP3, default credentials, and OT defenses."
@@ -98,6 +99,12 @@ Apply least exposure to OT services. Permit only required source systems, destin
 An IoT gateway contacts an unapproved service after a maintenance window. Check firmware provenance, approved destinations and the device’s assigned credentials. An OT controller reports an unplanned setting change. Ask the operations owner to compare the independent sensor readings, controller history and safety limits before changing network or equipment state.
 
 An IoT incident might expose device data. An OT incident also requires a review of physical effects and safe operation. Confirm what the specific system controls before deciding which response procedures apply.
+
+## Escalate an IoT identity finding and an OT visibility finding {#escalate-device-identity-and-process-visibility}
+
+In a fictional exercise, an environmental sensor appears under an unknown inventory identity. A related incident summary says an industrial display stopped updating during the same minute. The approved independent process record shows no unexpected change during its observation window.
+
+**Worked decision.** Ask the sensor owner to reconcile device identity, enrollment, and permitted reporting. Ask the designated operations owner to verify current process conditions through the approved independent source. Preserve the display, inventory, and process records with their time ranges. Keep an unverified sensor identity, a loss of view, and a physical change as separate findings.
 
 ## Next Steps
 
