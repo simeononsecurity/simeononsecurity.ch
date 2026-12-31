@@ -38,7 +38,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Um gráfico informativo que mostra nós de rede interconectados e ilustra as camadas do modelo OSI e suas funções. Cada camada tem código de cor e rótulo, formando um guia visual para entender as camadas e suas interações." caption="Navegando pelas camadas de rede: um guia visual dos fundamentos do modelo OSI." >}}
 
-### [Introdução aos fundamentos de redes (em inglês)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introdução-aos-fundamentos-de-redes}
+### [Rastreamento de pacotes no modelo OSI e projeto de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introdução-aos-fundamentos-de-redes}
 
 - Introdução à importância dos fundamentos de redes
 - Visão geral do modelo OSI e dos conceitos de encapsulamento
@@ -629,12 +629,12 @@ Use esta tabela com o PDF da versão 6.0 em «Escopo Atual do Exame». Cada link
 
 | Objetivo | Aulas e conteúdo |
 |---|---|
-| 1.1 Modelo de referência OSI | [Introdução aos fundamentos de redes (em inglês)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 Modelo de referência OSI | [Introdução aos fundamentos de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 Dispositivos, aplicações e funções | [Introdução aos dispositivos de rede (em inglês)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [Serviços de rede, opções de conectividade e arquitetura](/network-plus/network-services-connectivity-options-architecture/), [Gerenciamento de largura de banda e QoS (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 Conceitos e conectividade em nuvem | [Computação em nuvem e conceitos de infraestrutura (em inglês)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serviços de rede, opções de conectividade e arquitetura](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 Portas, protocolos, serviços e tipos de tráfego | [Portas, protocolos e serviços de rede (em inglês)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 Meios de transmissão e transceptores | [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), [Solução de problemas de conectividade de cabos (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 Topologias, arquiteturas e tipos de rede | [Introdução aos fundamentos de redes (em inglês)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serviços de rede, opções de conectividade e arquitetura](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 Topologias, arquiteturas e tipos de rede | [Introdução aos fundamentos de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serviços de rede, opções de conectividade e arquitetura](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 Endereçamento de rede IPv4 | [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 Ambientes de rede modernos | [Computação em nuvem e conceitos de infraestrutura (em inglês)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serviços de rede, opções de conectividade e arquitetura](/network-plus/network-services-connectivity-options-architecture/), [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 Tecnologias de roteamento | [Tecnologias e conceitos de roteamento](/network-plus/routing-technologies-concepts/) |

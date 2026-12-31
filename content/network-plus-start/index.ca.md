@@ -38,7 +38,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un gràfic informatiu que mostra nodes de xarxa interconnectats i il·lustra les capes del model OSI i les seves funcions. Cada capa té un codi de color i una etiqueta, cosa que crea una guia visual per entendre les capes i les seves interaccions." caption="Recórrer les capes de xarxa: una guia visual dels fonaments del model OSI." >}}
 
-### [Introducció als fonaments de xarxes (en anglès)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducció-als-fonaments-de-xarxes}
+### [Seguiment de paquets OSI i disseny de xarxa](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducció-als-fonaments-de-xarxes}
 
 - Introducció a la importància dels fonaments de xarxes
 - Visió general del model OSI i dels conceptes d'encapsulació
@@ -629,12 +629,12 @@ Consulta aquesta taula juntament amb el PDF de la versió 6.0 a «Abast actual d
 
 | Objectiu | Lliçons i continguts |
 |---|---|
-| 1.1 Model de referència OSI | [Introducció als fonaments de xarxes (en anglès)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 Model de referència OSI | [Introducció als fonaments de xarxes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 Dispositius, aplicacions i funcions | [Introducció als dispositius de xarxa (en anglès)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/), [Gestió de l'amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 Conceptes i connectivitat al núvol | [Conceptes de computació en núvol i d'infraestructura (en anglès)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 Ports, protocols, serveis i tipus de trànsit | [Ports, protocols i serveis de xarxa (en anglès)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 Mitjans de transmissió i transceptors | [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 Topologies, arquitectures i tipus de xarxa | [Introducció als fonaments de xarxes (en anglès)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 Topologies, arquitectures i tipus de xarxa | [Introducció als fonaments de xarxes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 Adreçament de xarxa IPv4 | [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 Entorns de xarxa moderns | [Conceptes de computació en núvol i d'infraestructura (en anglès)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/), [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 Tecnologies d’encaminament | [Tecnologies i conceptes d'encaminament](/network-plus/routing-technologies-concepts/) |
