@@ -51,6 +51,8 @@ A full **/boot** stops kernel updates, so clear old kernels. *A filesystem that 
 
 ### Separate write failures (5.2)
 
+**Compare directory usage with filesystem usage.** The `*` in `/var/*` normally skips hidden names. On Linux with GNU `du`, `du -axh --max-depth=1 /var` includes hidden entries and stays on one filesystem. The `/var` total includes its descendants. Check access errors and compare the same filesystem in `df`. After a file's last directory link is removed, an open reference still keeps its storage allocated. A directory scan misses that file. [GNU `du` reference](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html) and [Linux file unlink behavior](https://man7.org/linux/man-pages/man2/unlink.2.html)
+
 | Symptom | Evidence before repair |
 |---|---|
 | **Only one user fails** | Compare user and group quotas with free blocks and inodes |

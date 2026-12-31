@@ -70,6 +70,8 @@ chgrp staff report.txt
 umask 027    # group loses write, others lose everything
 ```
 
+**Calculate from the requested mode (3.3).** Without a parent directory default ACL, a `0027` mask yields `0640` from a file request of `0666`, `0750` from a directory request of `0777` and `0600` from a private file request of `0600`. The calculation clears masked bits and leaves unrequested permissions clear. With a Linux parent default ACL, the inherited ACL takes the place of the umask and the requested mode still limits the result. [Linux `umask` reference](https://man7.org/linux/man-pages/man2/umask.2.html)
+
 ## Special Permissions: SUID, SGID, Sticky Bit
 
 Three special bits change how files and directories behave.
@@ -101,6 +103,8 @@ setfacl -x u:bob report.txt          # remove bob's entry
 ```
 
 A `+` at the end of `ls -l` permissions means an ACL is present.
+
+**Read the effective permissions (3.3).** In a separate example, the supplied ACL lists `user:bob:rw-` and `mask::r--`. Bob is a named user other than the owner, so the mask limits his effective access to `r--`. In a directory, a named group with `r--` as its effective access receives permission to list names. Searching the directory and reaching an entry by path also requires `x` on the directory. Check each path component before assigning the cause of an access failure. [Linux ACL reference](https://man7.org/linux/man-pages/man5/acl.5.html) and [path resolution](https://man7.org/linux/man-pages/man7/path_resolution.7.html)
 
 ## sudo and /etc/sudoers
 

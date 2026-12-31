@@ -46,6 +46,8 @@ else
 fi
 ```
 
+**Read what the file test establishes.** `-f` checks for a regular file. A missing or inaccessible configuration path leaves the installation status open. Check the package inventory and configured path before deciding whether nginx is installed.
+
 **Loops** repeat work:
 
 ```bash
@@ -105,11 +107,44 @@ A service check receives a **retry limit** as its first argument. Decide whether
 
 **Trace the syntax test.** In Bash, **`[[ $value =~ ^[123456789][0123456789]*$ ]]`** requires a nonzero first digit followed by zero or more digits. The anchors require a match across the entire value. Both **`3`** and **`10`** pass syntax, while **`03`** fails. For this single-digit limit, reject values longer than one digit before arithmetic to avoid integer overflow on oversized inputs. Then check the upper bound.
 
+**Distinguish a missing argument from an empty one.** Save this check as `check-input.sh`. Bash with `set -u` treats an absent `$1` as an error. Check the count before reading the value. Run `bash check-input.sh`, `bash check-input.sh ""` and `bash check-input.sh 3`. Expect `missing` and `empty` with status `2`, then `supplied: 3` with status `0`.
+
+```bash
+set -u
+if (( $# == 0 )); then
+  printf '%s\n' missing
+  exit 2
+fi
+if [[ -z $1 ]]; then
+  printf '%s\n' empty
+  exit 2
+fi
+printf 'supplied: %s\n' "$1"
+```
+
 **Command substitution** uses **`$(...)`** or legacy backticks to capture output. A **subshell** in parentheses isolates changes to shell state. **`IFS`** controls field splitting in Bash. In awk, **`OFS`** separates fields printed with commas.
 
 - **`local`** limits a variable to a function’s dynamic scope. **`export`** passes a variable to child processes.
 - **`set`** adjusts shell options or positional arguments. **`unset`** removes a variable and **`unalias`** removes a shortcut.
 - **Exit status** changes after each command. Test the backup call directly in a conditional when handling failure under **`set -e`**. Otherwise the shell risks exiting before your error message.
+
+**Carry failures out of a function.** Bash suspends `set -e` for commands inside a function tested by `if`. Use an explicit failure check around each step that must pass. Run this harmless example in a fresh Bash process. Expect `rejected` and no `finished` line. The final status is `1`.
+
+```bash
+set -e
+check_copy() {
+  false || return 1
+  printf '%s\n' finished
+}
+if check_copy; then
+  printf '%s\n' accepted
+else
+  printf '%s\n' rejected
+  exit 1
+fi
+```
+
+The example represents a failed prerequisite with `false`. Without the explicit `return`, the later successful `printf` would become the function's result. [GNU Bash `set` reference](https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html)
 
 ## Environment and Shell Initialization
 
@@ -120,6 +155,8 @@ export PATH="$HOME/bin:$PATH"
 export EDITOR=vim
 alias ll='ls -lh'
 ```
+
+**Find the profile Bash actually reads.** A login shell tries `~/.bash_profile`, `~/.bash_login` and `~/.profile` in order after `/etc/profile`. Bash reads the first readable personal file. An interactive non-login shell reads `~/.bashrc`; a login profile might explicitly source it. Before debugging a missing variable, record the shell mode and which file sets the value. [GNU Bash startup files](https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html)
 
 ## Text Processing and Regular Expressions
 
@@ -133,6 +170,20 @@ sed -i '/^#/d' config.txt                   # delete comment lines in place
 awk '{print $1, $4}' access.log             # print fields 1 and 4
 awk -F: '$3 >= 1000 {print $1}' /etc/passwd # regular user accounts
 ```
+
+**Check the evidence behind the label.** The `awk` filter reports local `/etc/passwd` entries with UID values at least 1000. A service identity assigned UID 1500 meets the filter. Inspect the distribution's UID allocation settings and account purpose before counting interactive users. [Linux UID allocation defaults](https://man7.org/linux/man-pages/man5/login.defs.5.html)
+
+**Distinguish no match from a failed search (1.5 and 4.2).** Run the following in a fresh Bash process. Read the status of each stage before another command changes it. GNU `grep` returns `0` for a match, `1` for no match and `2` for a search error. `wc` prints zero for the last two cases. With `pipefail`, the pipeline preserves the nonzero search status. In a script that enables `set -e`, test the pipeline in a conditional if your handler needs to inspect a nonzero result. [GNU grep exit status](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html)
+
+```bash
+set -o pipefail
+for pattern in ok missing '['; do
+  printf '%s\n' ok | grep -E "$pattern" | wc -l
+  printf 'pipeline=%s stages=%s\n' "$?" "${PIPESTATUS[*]}"
+done
+```
+
+Expect counts `1`, `0` and `0`, pipeline statuses `0`, `1` and `2`, and one diagnostic for the invalid expression.
 
 A real example that counts requests per IP in a web log:
 
