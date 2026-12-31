@@ -29,6 +29,8 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 
 ## Resources
 
+Use the two version 4.0 PDFs for the Core 1 and Core 2 objective lists. The CompTIA partner links open the general resource catalog.
+
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
 - [Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
