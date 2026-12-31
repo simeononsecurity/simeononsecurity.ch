@@ -104,7 +104,8 @@
 {{- with .Site.Params.Social.facebook_admin }}<meta property="fb:admins" content="{{ . }}" />{{ end }}
 
 
-<base href="{{ $.Permalink }}">
+{{/* Error pages can be served at arbitrary directory depths. */}}
+{{ if eq .Kind "404" }}<base href="{{ $.Permalink }}">{{ end }}
 
 <meta itemprop="description" content="{{ $desc }}" />
 <meta itemprop="name" content="{{ .Site.Title }}" />

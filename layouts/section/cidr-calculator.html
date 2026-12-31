@@ -23,6 +23,7 @@
       <button onclick="calculateCidr()" class="cc-button">Calculate</button>
       <button onclick="ccExample()" class="cc-button cc-secondary">Load Example</button>
     </div>
+    <p id="ccStatus" role="status" class="cc-status"></p>
 
     <h2 class="cc-heading">Results</h2>
     <table class="cc-table">
@@ -113,8 +114,20 @@
     }
 
     function ccError(message) {
-      ccRender([['Error', '<span class="cc-error">' + message + '</span>']]);
-      document.getElementById('ccBinary').innerHTML = '<span class="cc-error">' + message + '</span>';
+      var input = document.getElementById('ccInput');
+      input.setAttribute('aria-invalid', 'true');
+      input.setAttribute('aria-describedby', 'ccStatus');
+      document.getElementById('ccStatus').textContent = message;
+      ccRender([['Error', 'Correct the address and press Calculate.']]);
+      document.getElementById('ccBinary').textContent = 'Enter a valid address to see the binary view.';
+    }
+
+    function ccClearError() {
+      var input = document.getElementById('ccInput');
+      if (!input.hasAttribute('aria-invalid')) { return; }
+      input.removeAttribute('aria-invalid');
+      input.removeAttribute('aria-describedby');
+      document.getElementById('ccStatus').textContent = '';
     }
 
     function ccBinaryLine(label, value, prefix) {
@@ -136,7 +149,7 @@
       calculateCidr();
     }
 
-    function calculateCidr() {
+    function calculateCidr(activated) {
       var raw = document.getElementById('ccInput').value.trim();
       if (!raw) { ccError('Enter an IPv4 address such as 192.168.1.10/24.'); return; }
 
@@ -175,9 +188,11 @@
 
       var a = (network >>> 24) & 255;
       var b = (network >>> 16) & 255;
+      var notation = ccIntToIp(network) + '/' + prefix;
 
+      ccClearError();
       ccRender([
-        ['CIDR notation', '<code>' + ccIntToIp(network) + '/' + prefix + '</code>'],
+        ['CIDR notation', '<code>' + notation + '</code>'],
         ['Network address', '<code>' + ccIntToIp(network) + '</code>'],
         ['Broadcast address', '<code>' + ccIntToIp(broadcast) + '</code>'],
         ['Subnet mask', '<code>' + ccIntToIp(mask) + '</code>'],
@@ -198,6 +213,9 @@
         ccBinaryLine('Broadcast', broadcast, prefix) +
         '<p class="cc-bin-legend">Blue digits are network bits. Grey digits are host bits.</p>';
 
+      if (activated === false) { return; }
+      document.getElementById('ccStatus').textContent = 'Calculated ' + notation + '. See the results below.';
+
       function sendTrackingEvent() {
         try {
           gtag('event', 'conversion', {
@@ -212,7 +230,9 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-      if (document.getElementById('ccInput').value) { calculateCidr(); }
+      var input = document.getElementById('ccInput');
+      input.addEventListener('input', ccClearError);
+      if (input.value) { calculateCidr(false); }
     });
   </script>
 
@@ -257,7 +277,8 @@
     .cc-net-bit { color: #1d4ed8; }
     .cc-host-bit { color: #6b7280; }
     .cc-bin-legend { font-style: italic; margin-top: 8px; }
-    .cc-error { color: #b00020; font-weight: bold; }
+    .cc-status:empty { margin: 0; }
+    .cc-input[aria-invalid="true"] ~ .cc-status { color: var(--error); font-weight: bold; }
     .cc-list { margin-left: 0; padding-left: 20px; }
     .cc-list li { margin: 6px 0; }
   </style>

@@ -42,9 +42,14 @@ For image-only links, describe the link purpose in the alternative.
 
 ### Shared layouts
 
-- `layouts/_default/baseof.html` owns the homepage main landmark. Match skip link
-  and focusable target. Before sharing this wrapper across page kinds, check tool
-  and quiz layouts already supplying `<main>`.
+- `layouts/_default/baseof.html` provides the localized skip link and focusable
+  `#main-content` target. It owns `<main>` on the homepage, single pages and
+  the article, guide and writeup lists. Verify exactly one main landmark on
+  sampled pages. Tools, quizzes and search supply their own `<main>` inside
+  the focusable content wrapper.
+- Test the skip link on page two of a list and on an article URL with a query.
+  A `<base>` set to the permalink drops the page number or query when resolving
+  `#main-content`. Let page fragments resolve against the document URL.
 - Check `layouts/partials/header.html` and fingerprinted `assets/js/site-header.js`.
   Test Tab order, Enter or Space, Escape and focus restoration for More, mobile
   navigation and language selector. Distinguish the localized logo home name from byline links.
