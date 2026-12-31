@@ -1,7 +1,7 @@
 ---
 title: "Lesson 3: Measure and Tune Local AI Inference"
 date: 2026-10-10
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Measure prompt and generation speed, memory use, context cost, and concurrency with repeatable local tests."
@@ -113,6 +113,42 @@ ollama ps
 ```
 
 > **Expected Result:** Each JSON file ends with **`"done":true`** and includes timing and token counts. The **`CONTEXT`** column from **`ollama ps`** reports the allocated context. The 4,096-token trial usually uses at least as much memory as the 2,048-token trial. Record the observed values instead of assuming a fixed increase.
+
+### Check the saved response before timing it
+
+In Bash, run `set -o pipefail` before the curl pipelines. Check each pipeline's status before running `ollama ps`. A successful `tee` only establishes that it wrote its input. Use the script below to check that each saved response is a completed JSON object. Ollama reports the stage durations in nanoseconds. A missing or zero duration leaves the corresponding rate unavailable. [Ollama generate response fields](https://docs.ollama.com/api/generate)
+
+Save as `check-trial.py` and run `python3 check-trial.py context-2048.json context-4096.json` after the two trials.
+
+```python
+import json
+import sys
+from pathlib import Path
+
+
+def rate(response, count_field, duration_field):
+    count = response.get(count_field)
+    duration = response.get(duration_field)
+    if type(count) is not int or count < 0 or type(duration) is not int or duration <= 0:
+        return "unavailable"
+    return f"{count * 1_000_000_000 / duration:.2f} tok/s"
+
+
+if len(sys.argv) < 2:
+    raise SystemExit("Usage: python3 check-trial.py RESPONSE.json [RESPONSE.json ...]")
+for filename in sys.argv[1:]:
+    try:
+        response = json.loads(Path(filename).read_text(encoding="utf-8"))
+        if not isinstance(response, dict) or response.get("done") is not True or "error" in response:
+            raise ValueError("expected one completed response without an error field")
+    except (OSError, ValueError) as error:
+        raise SystemExit(f"{filename}: {error}") from error
+    prompt = rate(response, "prompt_eval_count", "prompt_eval_duration")
+    generation = rate(response, "eval_count", "eval_duration")
+    print(f"{filename}: prompt {prompt}, generation {generation}")
+```
+
+**Check the result.** A complete response with 600 prompt tokens over `3000000000` nanoseconds and 90 generated tokens over `6000000000` prints 200.00 and 15.00 tok/s. An incomplete or malformed response exits with an error. Keep it as a failed trial. Question fit, answer quality and memory placement still need separate checks.
 
 ### Sample Peak RAM
 

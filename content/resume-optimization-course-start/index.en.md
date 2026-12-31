@@ -1,10 +1,10 @@
 ---
 title: "Resume Optimization Course"
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "A practical course for writing a clear, truthful resume, checking file readability, tailoring examples to a posting, and preparing a submission."
+description: "Write a truthful resume, inspect PDF and Word files, and rehearse a submission with a fictional application packet."
 genre: ["Career Development", "Resume Writing", "Job Search", "Professional Development", "Productivity"]
 tags: ["resume optimization", "ATS resume", "resume writing course", "beat ATS", "keyword optimization", "resume formatting", "cover letter", "job search course", "career development", "resume tips", "applicant tracking system", "resume course", "AI resume", "ATS Resume Improver", "resume keywords", "resume bullet points", "cover letter writing", "tailoring resume", "resume checklist", "interview preparation"]
 course_landing: true
@@ -47,14 +47,14 @@ ______
 | # | Module | What You Learn |
 |---|--------|---------------|
 | 1 | [How ATS Systems Work](/resume-optimization-course/ats-how-it-works/) | How application intake, parsing, and employer settings differ |
-| 2 | [Resume Formatting](/resume-optimization-course/resume-formatting/) | Readable layout and file checks |
+| 2 | [Resume Formatting](/resume-optimization-course/resume-formatting/) | Readable layout, PDF export, and [Word document inspection](/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Writing Your Summary](/resume-optimization-course/writing-your-summary/) | A brief, optional overview of role fit |
 | 4 | [Bullet Points and Accomplishments](/resume-optimization-course/bullet-points-and-accomplishments/) | How to write evidence, not job descriptions |
 | 5 | [Keywords and the Skills Section](/resume-optimization-course/keywords-and-skills-section/) | Where keywords go and how to find them |
 | 6 | [Experience, Projects, and Education](/resume-optimization-course/experience-projects-education/) | Section-by-section guide |
 | 7 | [Tailoring Your Resume](/resume-optimization-course/tailoring-your-resume/) | Targeting a job without rewriting everything |
 | 8 | [Cover Letters](/resume-optimization-course/cover-letters/) | When you need one and how to write it |
-| 9 | [Final Checklist and Submission](/resume-optimization-course/final-checklist-and-submission/) | Pre-send verification and file format rules |
+| 9 | [Final Checklist and Submission](/resume-optimization-course/final-checklist-and-submission/) | File format, claim verification, and a [fictional application rehearsal](/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 

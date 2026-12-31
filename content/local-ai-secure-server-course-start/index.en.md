@@ -1,10 +1,10 @@
 ---
 title: "Local AI Course: From First Model to Secure Server"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Run your first local model, measure fit and speed, then expose a controlled API through a secure server design."
+description: "Run a local model, validate saved benchmarks, compare speed and memory, and design a controlled server API."
 genre: ["Artificial Intelligence", "Self-Hosted", "Cybersecurity"]
 tags: ["local AI course", "Ollama course", "llama.cpp", "vLLM", "local LLM server", "secure AI server", "GGUF", "GPU inference", "self-hosted AI"]
 course_landing: true
@@ -63,7 +63,7 @@ After the course, you will:
 |---|---|---|---|
 | **1** | [Choose Hardware and a Model](/local-ai-secure-server-course/01-hardware-model-fit/) | Fit worksheet | Capacity envelope |
 | **2** | [Run Your First Local Model](/local-ai-secure-server-course/02-first-local-model/) | CLI and API proof | Service and artifact record |
-| **3** | [Measure and Tune Inference](/local-ai-secure-server-course/03-measure-tune/) | Repeatable timing record | Context and concurrency profile |
+| **3** | [Measure and Tune Inference](/local-ai-secure-server-course/03-measure-tune/) | [Validate a saved response](/local-ai-secure-server-course/03-measure-tune/#check-the-saved-response-before-timing-it), then record timing | Context and concurrency profile |
 | **4** | [Design a Secure Local AI Server](/local-ai-secure-server-course/04-secure-server/) | Loopback hardening plan | Private multi-user design |
 | **5** | [Run the Secure Exposure Lab](/local-ai-secure-server-course/05-secure-exposure-lab/) | Local access tests | Proxy and boundary tests |
 | **6** | [Check Your Knowledge](/local-ai-secure-server-course/06-knowledge-check/) | Quiz record | Quiz plus repair notes |

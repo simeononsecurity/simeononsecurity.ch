@@ -1,6 +1,6 @@
 ---
 title: "Module 9: Final Checklist and Submission"
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
@@ -65,6 +65,8 @@ ______
 Suppose the form times out after you select Submit. Check the employer portal for the role title, requisition number and application status. Look for a receipt in your inbox and spam folder. A saved draft still needs submission. If the portal shows a submitted application, record the confirmation number. If the status stays unclear, contact the recruiting team through the employer's listed channel before sending a duplicate.
 
 ## Final Exercise
+
+**Rehearse with the fictional packet.** For requisition `NSL-IT-204`, the [course packet](/resume-optimization-course-start/#synthetic-practice-packet) supports “logged 140 tickets,” “escalated 12 network incidents,” and “completed A+ coursework.” Replace a claim of resolving 140 tickets, independently fixing all 12 incidents, or earning A+ with the supported wording. Record the selected PDF or DOCX filename and match the mock confirmation to the requisition and `Submitted` status. This route uses a practice record without contacting an employer.
 
 Choose one posting. Save its instructions, export your resume in an accepted format, and complete the checklist above. Ask another reader to compare your top three claims against the evidence in your resume. Fix each mismatch, then save the submitted version and application date.
 

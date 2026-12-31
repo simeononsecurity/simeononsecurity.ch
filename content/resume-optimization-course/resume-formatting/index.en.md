@@ -1,7 +1,7 @@
 ---
 title: "Resume Formatting and File Readability"
 date: 2026-07-22
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Build a readable resume file with clear sections, consistent dates, legible type, and a text extraction check before submission."
@@ -41,6 +41,10 @@ A creative heading is a style choice, but a plain heading gives both people and 
 5. Ask another person to find your most relevant result and the supporting evidence in under a minute. Improve the document if they cannot.
 
 A local parser or [resume comparison tool](https://atsresumeimprover.netlify.app/) can expose extraction problems. Its text view and match score describe that tool's processing, not the employer's configured system. Use synthetic personal details when testing a third-party service unless you have checked its data handling.
+
+### Check what travels with the Word file
+
+A DOCX looks clean in the editor, but the inspection reports one reviewer comment and unresolved tracked changes. Inspect a submission copy so the master retains editing history. Resolve edits, remove comments from the submission copy, then reopen it and repeat the text-order check. Keep the approved contact fields in the visible resume. [Microsoft Document Inspector guidance](https://support.microsoft.com/en-us/office/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks-356b7b5d-77af-44fe-a07f-9aa4d085966f)
 
 ### Check a Page Break
 
