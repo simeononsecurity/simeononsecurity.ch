@@ -1,5 +1,5 @@
 ---
-title: "ਸਬਕ 2: Ollama vs vLLM vs llama.cpp vs Strata: 2026 ਵਿੱਚ ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ ਕਿਵੇਂ ਚੁਣੀਏ"
+title: "ਸਬਕ 2: Ollama, vLLM, llama.cpp ਅਤੇ Strata: 2026 ਵਿੱਚ ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ ਕਿਵੇਂ ਚੁਣੀਏ"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "レッスン2: Ollama vs vLLM vs llama.cpp vs Strata: 2026年にローカル推論バックエンドを選ぶ"
+title: "レッスン2: Ollama、vLLM、llama.cpp、Strata: 2026年にローカル推論バックエンドを選ぶ"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true

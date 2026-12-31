@@ -1,5 +1,5 @@
 ---
-title: "Les 2: Ollama vs vLLM vs llama.cpp vs Strata: een lokale inferentiebackend kiezen in 2026"
+title: "Les 2: Ollama, vLLM, llama.cpp en Strata: een lokale inferentiebackend kiezen in 2026"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true

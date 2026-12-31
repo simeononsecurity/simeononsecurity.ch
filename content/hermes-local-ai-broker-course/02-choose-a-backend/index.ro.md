@@ -1,5 +1,5 @@
 ---
-title: "Lecția 2: Ollama vs vLLM vs llama.cpp vs Strata: alegerea unui backend local de inferență în 2026"
+title: "Lecția 2: Ollama, vLLM, llama.cpp și Strata: alegerea unui backend local de inferență în 2026"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true

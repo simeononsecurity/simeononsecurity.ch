@@ -1,5 +1,5 @@
 ---
-title: "第 2 课：Ollama vs vLLM vs llama.cpp vs Strata：2026 年如何选择本地推理后端"
+title: "第 2 课：Ollama、vLLM、llama.cpp 和 Strata：2026 年如何选择本地推理后端"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true

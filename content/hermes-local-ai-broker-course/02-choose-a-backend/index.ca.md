@@ -1,5 +1,5 @@
 ---
-title: "Lliçó 2: Ollama vs vLLM vs llama.cpp vs Strata: triar un backend d'inferència local el 2026"
+title: "Lliçó 2: Ollama, vLLM, llama.cpp i Strata: triar un backend d'inferència local el 2026"
 date: 2026-10-21
 lastmod: 2026-12-31
 toc: true
