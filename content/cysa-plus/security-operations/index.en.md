@@ -133,7 +133,11 @@ Most intrusions start with email. Read the **headers** to trace the true sender 
 
 **DMARC alignment clarification:** A DMARC pass requires at least one passing SPF or DKIM result aligned with the visible `From` domain. A message fails DMARC when neither authentication method passes with the required alignment. An SPF or DKIM pass for a different domain alone does not establish DMARC alignment.
 
+**Separate sender evidence from intent (1.2 and 1.3).** A genuine staff bulletin forwarded by a mailing list fails DMARC. Check the original delivery record before calling the bulletin fraudulent. A passing result supports use of the author domain. The individual writer and their authority still need verification. Estimate email's share of incidents from a defined incident set and time period. [DMARC security and forwarding considerations](https://www.rfc-editor.org/rfc/rfc9989.html#section-4.1)
+
 Track ingestion delay, event-time versus collection-time, clock synchronization source, and retention window before making a timeline claim. A missing event might reflect source loss, delayed ingestion, expired retention, or a parser issue. Distinguish model poisoning, which alters or corrupts model behavior through training or feedback data, from prompt injection, which supplies hostile instructions at inference time.
+
+**Check clock uncertainty (1.1).** A sign-in shows 09:00:12 UTC on a clock measured ten seconds fast. A mailbox change shows 09:00:06 UTC on a clock measured three seconds fast. Subtract the offsets on working copies. The corrected times are 09:00:02 and 09:00:03. With two seconds of uncertainty on either side of each reading, the intervals overlap. Preserve both originals and report the event order as unresolved. [NIST log management guide](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-92.pdf)
 
 ## Threat Hunting
 

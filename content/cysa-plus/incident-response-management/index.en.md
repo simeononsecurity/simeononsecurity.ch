@@ -84,9 +84,13 @@ Remove the threat, then restore safely:
 
 *Restore from a backup taken before the compromise, since a recent backup may already contain the malware.*
 
+**Choose a restore point (3.3).** A Monday backup predates the first alert on Tuesday. The start of the incident is unknown. Check the backup for signs of compromise and corruption before use. If Monday's copy fails, assess the previous copy and report the additional data gap. Validate the restored service and reconcile missing work with its owner before reopening. [NIST incident response recovery guidance](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
+
 ## Coordination and Review
 
 Coordinate with **legal**, **HR**, and **executives** during response, and meet **breach notification** obligations on time. After recovery, run a **post-incident review** that captures what worked, what failed, and which controls to add. Apply threat hunting to confirm the attacker is fully evicted.
+
+**Check whether the evidence supports release (3.2 and 3.3).** The mailbox review finds no further unauthorized changes in the records examined. One endpoint stopped reporting during the incident. Document the missing interval and assign the endpoint review to its owner. Keep release pending if the required monitoring evidence is missing. A clean search covers the records examined. [NIST incident response recovery guidance](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
 
 ## Exam objective expansion: evidence acquisition and incident closure
 
