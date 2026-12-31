@@ -12,7 +12,7 @@ coverAlt: "Een illustratie van een beveiligd AI-systeem met beschermingslagen ro
 coverCaption: "Verdedig AI-systemen tegen adversariële aanvallen voor het CY0-001-examen"
 ---
 
-[Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina](/secai-plus-start/)
+[Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina (in het Engels)](https://simeononsecurity.com/secai-plus-start/)
 
 **AI-systemen beveiligen** vormt **40%** van het **CompTIA SecAI+ (CY0-001)**-examen en is daarmee veruit het zwaarst wegende domein. Dit domein behandelt hoe u AI-systemen modelleert op dreigingen, beheerst en monitort, en daarna hoe u aanvallen onderzoekt en compenserende controles kiest. *Besteed het grootste deel van uw studietijd hier. Beheers de namen van de dreigingen en de ene controle die elke dreiging stopt.*
 
@@ -220,7 +220,7 @@ Wanneer u het bewijs van een aanval analyseert, kiest u compenserende controles 
 
 Bescherm gegevens tijdens verwerking, opslag en overdracht. Vertrouwelijke verwerking en beveiligde enclaves beschermen bepaalde werklasten afhankelijk van platform en inrichting. Behoud toegangscontrole, sleutelbeheer, veilige invoerverwerking en verificatie van de beheerder. Documenteer welke gegevens binnenkomen, waar verwerking plaatsvindt, wie sleutels beheert en hoe uitvoer en logboeken bewaard blijven.
 
-Rangschik bevindingen naar getroffen bedrijfsmiddel, bereikbare interface, gevoeligheid, uitbuitbaarheid, bedrijfsimpact en bestaande beveiliging. Een CVE-score helpt bij de beoordeling van een kwetsbaar onderdeel. De score alleen beoordeelt geen promptinjectieroute, modelgedrag of latere bedrijfsschade. Noteer bewijs en onzekerheid per ernstniveau en toets de specifieke route opnieuw na maatregelen. Vergelijk met het [overzicht van examendoelen CY0-001](/secai-plus-start/) en de openbare beveiligingsdocumentatie van het platform.
+Rangschik bevindingen naar getroffen bedrijfsmiddel, bereikbare interface, gevoeligheid, uitbuitbaarheid, bedrijfsimpact en bestaande beveiliging. Een CVE-score helpt bij de beoordeling van een kwetsbaar onderdeel. De score alleen beoordeelt geen promptinjectieroute, modelgedrag of latere bedrijfsschade. Noteer bewijs en onzekerheid per ernstniveau en toets de specifieke route opnieuw na maatregelen. Vergelijk met het [overzicht van examendoelen CY0-001 (in het Engels)](https://simeononsecurity.com/secai-plus-start/) en de openbare beveiligingsdocumentatie van het platform.
 
 ## Grenzen van maatregelen en bewijskwaliteit
 
@@ -247,4 +247,4 @@ Een assistent citeert een afgeschermd salarisdocument in een antwoord aan een se
 
 ## Volgende stappen
 
-Nu AI-systemen zijn verdedigd, gaat u verder naar [AI-ondersteunde beveiliging](/secai-plus/ai-assisted-security/) om AI tot een verdedigingsinstrument te maken, en daarna naar [AI-bestuur, risico en naleving](/secai-plus/ai-governance-risk-compliance/) om het verantwoord te beheren. Bekijk de grondbeginselen in [Basisconcepten van AI](/secai-plus/basic-ai-concepts/) en ga terug naar de [CompTIA SecAI+ cursus](/secai-plus-start/).
+Nu AI-systemen zijn verdedigd, gaat u verder naar [AI-ondersteunde beveiliging (in het Engels)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) om AI tot een verdedigingsinstrument te maken, en daarna naar [AI-bestuur, risico en naleving (in het Engels)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/) om het verantwoord te beheren. Bekijk de grondbeginselen in [Basisconcepten van AI](/secai-plus/basic-ai-concepts/) en ga terug naar de [CompTIA SecAI+ cursus (in het Engels)](https://simeononsecurity.com/secai-plus-start/).

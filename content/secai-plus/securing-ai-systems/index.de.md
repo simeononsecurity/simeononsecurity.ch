@@ -12,7 +12,7 @@ coverAlt: "Eine Illustration eines sicheren KI-Systems mit Schutzschichten um ei
 coverCaption: "Verteidige KI-Systeme gegen gegnerische Angriffe für die Prüfung CY0-001"
 ---
 
-[Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren](/secai-plus-start/)
+[Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren (auf Englisch)](https://simeononsecurity.com/secai-plus-start/)
 
 **KI-Systeme absichern** macht **40 %** der Prüfung **CompTIA SecAI+ (CY0-001)** aus und ist damit der mit Abstand am stärksten gewichtete Bereich. Dieser Bereich behandelt, wie du KI-Systeme mit Bedrohungsmodellen analysierst, kontrollierst und überwachst und wie du Angriffe untersuchst und kompensierende Kontrollen auswählst. *Verbringe den größten Teil deiner Lernzeit hier. Beherrsche die Namen der Bedrohungen und die eine Kontrolle, die jede davon stoppt.*
 
@@ -220,7 +220,7 @@ Wenn du die Beweise eines Angriffs auswertest, wählst du kompensierende Kontrol
 
 Schütze Daten bei Verarbeitung, Speicherung und Übertragung. Vertrauliches Rechnen und sichere Enklaven schützen ausgewählte Arbeitslasten je nach Plattform und Bereitstellung. Behalte Zugriffskontrolle, Schlüsselverwaltung, sichere Eingabeverarbeitung und Betreiberprüfung bei. Dokumentiere Eingabedaten, Verarbeitungsort, Kontrolle über Schlüssel und Aufbewahrung von Ausgaben und Protokollen.
 
-Priorisiere Befunde nach betroffenem Schutzgut, erreichbarer Schnittstelle, Datenempfindlichkeit, Ausnutzbarkeit, Geschäftsfolgen und bestehenden Schutzmaßnahmen. Eine CVE-Bewertung hilft beim Einschätzen anfälliger Komponenten. Sie bewertet allein weder einen Pfad zur Prompt-Injektion noch Modellverhalten oder Folgeschäden. Halte Belege und Unsicherheit pro Schweregrad fest und prüfe den konkreten Pfad nach der Abhilfe erneut. Vergleiche mit der [Lernzielübersicht für CY0-001](/secai-plus-start/) und den veröffentlichten Sicherheitsunterlagen der Plattform.
+Priorisiere Befunde nach betroffenem Schutzgut, erreichbarer Schnittstelle, Datenempfindlichkeit, Ausnutzbarkeit, Geschäftsfolgen und bestehenden Schutzmaßnahmen. Eine CVE-Bewertung hilft beim Einschätzen anfälliger Komponenten. Sie bewertet allein weder einen Pfad zur Prompt-Injektion noch Modellverhalten oder Folgeschäden. Halte Belege und Unsicherheit pro Schweregrad fest und prüfe den konkreten Pfad nach der Abhilfe erneut. Vergleiche mit der [Lernzielübersicht für CY0-001 (auf Englisch)](https://simeononsecurity.com/secai-plus-start/) und den veröffentlichten Sicherheitsunterlagen der Plattform.
 
 ## Grenzen der Kontrollen und Aussagekraft der Belege
 
@@ -247,4 +247,4 @@ Ein Assistent zitiert in einer Antwort an einen Helpdesk-Nutzer ein geschütztes
 
 ## Nächste Schritte
 
-Mit verteidigten KI-Systemen geht es weiter zu [KI-gestützter Sicherheit](/secai-plus/ai-assisted-security/), um KI zum Verteidigungswerkzeug zu machen, dann zu [KI-Governance, Risiko und Compliance](/secai-plus/ai-governance-risk-compliance/), um sie verantwortungsvoll zu steuern. Wiederhole die Grundlagen in [Grundlegende KI-Konzepte](/secai-plus/basic-ai-concepts/) und kehre zum [CompTIA SecAI+ Kurs](/secai-plus-start/) zurück.
+Mit verteidigten KI-Systemen geht es weiter zu [KI-gestützter Sicherheit (auf Englisch)](https://simeononsecurity.com/secai-plus/ai-assisted-security/), um KI zum Verteidigungswerkzeug zu machen, dann zu [KI-Governance, Risiko und Compliance (auf Englisch)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/), um sie verantwortungsvoll zu steuern. Wiederhole die Grundlagen in [Grundlegende KI-Konzepte](/secai-plus/basic-ai-concepts/) und kehre zum [CompTIA SecAI+ Kurs (auf Englisch)](https://simeononsecurity.com/secai-plus-start/) zurück.

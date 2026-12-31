@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Beheers de basisconcepten van AI voor het CompTIA SecAI+ CY0-001-examen. Leer machine learning, deep learning, transformers, taalmodellen, prompt engineering, modeloptimalisatie, gegevensbeveiliging, RAG en de veilige AI-levenscyclus."
@@ -12,7 +12,7 @@ coverAlt: "Een futuristisch datacenter gevuld met rijen gloeiende serverracks en
 coverCaption: "Beheers de AI-grondbeginselen achter het CY0-001-examen"
 ---
 
-[Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina](/secai-plus-start/)
+[Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina (in het Engels)](https://simeononsecurity.com/secai-plus-start/)
 
 **Basisconcepten van AI voor cyberbeveiliging** vormt **17%** van het **CompTIA SecAI+ (CY0-001)**-examen. Dit domein bouwt de gedeelde woordenschat op die u nodig hebt voordat u AI kunt beveiligen of inzetten om een netwerk te verdedigen. *U kunt een systeem niet beschermen dat u niet begrijpt, dus beheers eerst deze begrippen. Elk later domein gaat ervan uit.*
 
@@ -180,4 +180,4 @@ JSON en XML ondersteunen schema’s en validatie zonder één universeel schema 
 
 ## Volgende stappen
 
-Nu de grondbeginselen staan, gaat u verder naar [AI-systemen beveiligen](/secai-plus/securing-ai-systems/) om modellen tegen adversariële aanvallen te verdedigen, en daarna naar [AI-ondersteunde beveiliging](/secai-plus/ai-assisted-security/) om AI in te zetten voor verdediging. Ga terug naar de [CompTIA SecAI+ cursus](/secai-plus-start/) en bekijk [tips om CompTIA-examens te halen](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Nu de grondbeginselen staan, gaat u verder naar [AI-systemen beveiligen](/secai-plus/securing-ai-systems/) om modellen tegen adversariële aanvallen te verdedigen, en daarna naar [AI-ondersteunde beveiliging (in het Engels)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) om AI in te zetten voor verdediging. Ga terug naar de [CompTIA SecAI+ cursus (in het Engels)](https://simeononsecurity.com/secai-plus-start/) en bekijk [tips om CompTIA-examens te halen](/articles/tips-and-tricks-for-passing-comptia-exams/).

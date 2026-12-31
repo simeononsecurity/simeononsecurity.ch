@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Stăpâniți conceptele de bază ale IA pentru examenul CompTIA SecAI+ CY0-001. Învățați învățarea automată, învățarea profundă, transformerele, modelele de limbaj, ingineria prompturilor, optimizarea modelelor, securitatea datelor, RAG și ciclul de viață securizat al IA."
@@ -12,7 +12,7 @@ coverAlt: "Un centru de date futurist plin cu rânduri de rackuri de servere str
 coverCaption: "Stăpâniți fundamentele IA din spatele examenului CY0-001"
 ---
 
-[Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+](/secai-plus-start/)
+[Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/)
 
 **Conceptele de bază ale IA legate de securitatea cibernetică** reprezintă **17%** din examenul **CompTIA SecAI+ (CY0-001)**. Acest domeniu construiește vocabularul comun de care aveți nevoie înainte de a putea securiza IA sau de a o folosi pentru a apăra o rețea. *Nu puteți proteja un sistem pe care nu îl înțelegeți, așa că stăpâniți mai întâi acești termeni. Fiecare domeniu ulterior îi presupune.*
 
@@ -180,4 +180,4 @@ JSON și XML acceptă scheme și validare fără să impună o schemă universal
 
 ## Pașii următori
 
-Cu fundamentele stabilite, continuați cu [Securizarea sistemelor de IA](/secai-plus/securing-ai-systems/) pentru a apăra modelele împotriva atacurilor adversariale, apoi cu [Securitatea asistată de IA](/secai-plus/ai-assisted-security/) pentru a pune IA la lucru în apărare. Reveniți la [Cursul CompTIA SecAI+](/secai-plus-start/) și recapitulați [sfaturi pentru promovarea examenelor CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Cu fundamentele stabilite, continuați cu [Securizarea sistemelor de IA](/secai-plus/securing-ai-systems/) pentru a apăra modelele împotriva atacurilor adversariale, apoi cu [Securitatea asistată de IA (în engleză)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) pentru a pune IA la lucru în apărare. Reveniți la [Cursul CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/) și recapitulați [sfaturi pentru promovarea examenelor CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

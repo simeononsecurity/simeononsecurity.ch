@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Meistere die grundlegenden KI-Konzepte für die Prüfung CompTIA SecAI+ CY0-001. Lerne maschinelles Lernen, Deep Learning, Transformer, Sprachmodelle, Prompt-Engineering, Modelloptimierung, Datensicherheit, RAG und den sicheren KI-Lebenszyklus."
@@ -12,7 +12,7 @@ coverAlt: "Ein futuristisches Rechenzentrum mit Reihen leuchtender Serverracks u
 coverCaption: "Meistere die KI-Grundlagen hinter der Prüfung CY0-001"
 ---
 
-[Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren](/secai-plus-start/)
+[Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren (auf Englisch)](https://simeononsecurity.com/secai-plus-start/)
 
 **Grundlegende KI-Konzepte für die Cybersicherheit** machen **17 %** der Prüfung **CompTIA SecAI+ (CY0-001)** aus. Dieser Bereich legt das gemeinsame Vokabular fest, das du brauchst, bevor du KI absichern oder zur Verteidigung eines Netzwerks einsetzen kannst. *Ein System, das du nicht verstehst, kannst du nicht schützen. Beherrsche diese Begriffe zuerst. Jeder spätere Bereich setzt sie voraus.*
 
@@ -180,4 +180,4 @@ JSON und XML erlauben Schemata und Validierung ohne universelles Pflichtschema. 
 
 ## Nächste Schritte
 
-Mit den Grundlagen im Rücken geht es weiter zu [KI-Systeme absichern](/secai-plus/securing-ai-systems/), um Modelle gegen gegnerische Angriffe zu verteidigen, dann zu [KI-gestützter Sicherheit](/secai-plus/ai-assisted-security/), um KI für die Verteidigung einzusetzen. Kehre zum [CompTIA SecAI+ Kurs](/secai-plus-start/) zurück und lies die [Tipps zum Bestehen von CompTIA-Prüfungen](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Mit den Grundlagen im Rücken geht es weiter zu [KI-Systeme absichern](/secai-plus/securing-ai-systems/), um Modelle gegen gegnerische Angriffe zu verteidigen, dann zu [KI-gestützter Sicherheit (auf Englisch)](https://simeononsecurity.com/secai-plus/ai-assisted-security/), um KI für die Verteidigung einzusetzen. Kehre zum [CompTIA SecAI+ Kurs (auf Englisch)](https://simeononsecurity.com/secai-plus-start/) zurück und lies die [Tipps zum Bestehen von CompTIA-Prüfungen](/articles/tips-and-tricks-for-passing-comptia-exams/).

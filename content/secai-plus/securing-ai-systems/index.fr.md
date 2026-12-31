@@ -12,7 +12,7 @@ coverAlt: "Une illustration d'un système d'IA sécurisé avec des couches de pr
 coverCaption: "Défendez les systèmes d'IA contre les attaques adverses pour l'examen CY0-001"
 ---
 
-[Cliquez ici pour revenir à la page du cours CompTIA SecAI+](/secai-plus-start/)
+[Cliquez ici pour revenir à la page du cours CompTIA SecAI+ (en anglais)](https://simeononsecurity.com/secai-plus-start/)
 
 **Sécuriser les systèmes d'IA** représente **40 %** de l'examen **CompTIA SecAI+ (CY0-001)**, ce qui en fait de loin le domaine le plus pondéré. Ce domaine couvre la modélisation des menaces, le contrôle et la surveillance des systèmes d'IA, puis l'investigation des attaques et le choix des contrôles compensatoires. *Consacrez l'essentiel de votre temps d'étude ici. Maîtrisez les noms des menaces et le contrôle unique qui neutralise chacune d'elles.*
 
@@ -220,7 +220,7 @@ Quand vous analysez les preuves d'une attaque, vous choisissez des contrôles co
 
 Protégez les données pendant le traitement, le stockage et le transfert. L’informatique confidentielle et les enclaves sécurisées protègent certaines charges selon la plateforme et le déploiement. Conservez contrôles d’accès, gestion des clés, traitement sécurisé des entrées et vérification de l’exploitant. Documentez les données fournies, le lieu de traitement, le responsable des clés et la conservation des sorties et journaux.
 
-Classez les constats selon l’actif touché, l’interface accessible, la sensibilité, la facilité d’exploitation, les conséquences métier et les protections existantes. La note d’une CVE éclaire l’évaluation du composant vulnérable. Elle ne suffit pas à évaluer une voie d’injection d’invites, le comportement du modèle ou les dommages métier ultérieurs. Consignez preuves et incertitudes pour chaque gravité et revérifiez le parcours précis après correction. Comparez avec la [carte des objectifs CY0-001](/secai-plus-start/) et la documentation publique de sécurité de la plateforme.
+Classez les constats selon l’actif touché, l’interface accessible, la sensibilité, la facilité d’exploitation, les conséquences métier et les protections existantes. La note d’une CVE éclaire l’évaluation du composant vulnérable. Elle ne suffit pas à évaluer une voie d’injection d’invites, le comportement du modèle ou les dommages métier ultérieurs. Consignez preuves et incertitudes pour chaque gravité et revérifiez le parcours précis après correction. Comparez avec la [carte des objectifs CY0-001 (en anglais)](https://simeononsecurity.com/secai-plus-start/) et la documentation publique de sécurité de la plateforme.
 
 ## Limites des contrôles et qualité des preuves
 
@@ -247,4 +247,4 @@ Un assistant cite un document de paie restreint en répondant à un utilisateur 
 
 ## Étapes suivantes
 
-Avec les systèmes d'IA défendus, poursuivez avec [Sécurité assistée par l'IA](/secai-plus/ai-assisted-security/) pour transformer l'IA en outil défensif, puis [Gouvernance, risque et conformité de l'IA](/secai-plus/ai-governance-risk-compliance/) pour la gérer de façon responsable. Révisez les fondements dans [Concepts de base de l'IA](/secai-plus/basic-ai-concepts/) et revenez au [cours CompTIA SecAI+](/secai-plus-start/).
+Avec les systèmes d'IA défendus, poursuivez avec [Sécurité assistée par l'IA (en anglais)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) pour transformer l'IA en outil défensif, puis [Gouvernance, risque et conformité de l'IA (en anglais)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/) pour la gérer de façon responsable. Révisez les fondements dans [Concepts de base de l'IA](/secai-plus/basic-ai-concepts/) et revenez au [cours CompTIA SecAI+ (en anglais)](https://simeononsecurity.com/secai-plus-start/).

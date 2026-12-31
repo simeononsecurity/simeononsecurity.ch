@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "CompTIA SecAI+ CY0-001 পরীক্ষার জন্য মৌলিক AI ধারণা আয়ত্ত করুন। মেশিন লার্নিং, ডিপ লার্নিং, ট্রান্সফরমার, ভাষা মডেল, প্রম্পট ইঞ্জিনিয়ারিং, মডেল অপ্টিমাইজেশন, ডেটা নিরাপত্তা, RAG এবং নিরাপদ AI জীবনচক্র শিখুন।"
@@ -12,7 +12,7 @@ coverAlt: "জ্বলজ্বলে সার্ভার র‍্যাক 
 coverCaption: "CY0-001 পরীক্ষার পেছনের AI মৌলিক বিষয় আয়ত্ত করুন"
 ---
 
-[CompTIA SecAI+ কোর্স পেজে ফিরতে এখানে ক্লিক করুন](/secai-plus-start/)
+[CompTIA SecAI+ কোর্স পেজে ফিরতে এখানে ক্লিক করুন (ইংরেজিতে)](https://simeononsecurity.com/secai-plus-start/)
 
 **সাইবার নিরাপত্তার সঙ্গে সম্পর্কিত মৌলিক AI ধারণা** হলো **CompTIA SecAI+ (CY0-001)** পরীক্ষার **১৭%**। এই ডোমেইন সেই সাধারণ শব্দভান্ডার গড়ে তোলে, যা AI সুরক্ষিত করতে বা নেটওয়ার্ক প্রতিরক্ষায় AI ব্যবহার করতে আপনার আগে দরকার। *যে সিস্টেম আপনি বোঝেন না, তাকে আপনি রক্ষা করতে পারেন না, তাই আগে এই পরিভাষাগুলো আয়ত্ত করুন। পরের প্রতিটি ডোমেইন এগুলো ধরে নেয়।*
 
@@ -180,4 +180,4 @@ JSON ও XML সব ফাইলের জন্য একটিমাত্র 
 
 ## পরবর্তী ধাপ
 
-ভিত্তি তৈরি হয়ে গেলে প্রতিকূল আক্রমণ থেকে মডেল রক্ষা করতে [AI সিস্টেম সুরক্ষিত করা](/secai-plus/securing-ai-systems/) পড়ুন, তারপর প্রতিরক্ষায় AI কাজে লাগাতে [AI-সহায়ক নিরাপত্তা](/secai-plus/ai-assisted-security/) পড়ুন। [CompTIA SecAI+ কোর্সে](/secai-plus-start/) ফিরে গিয়ে [CompTIA পরীক্ষায় পাসের টিপস](/articles/tips-and-tricks-for-passing-comptia-exams/) দেখুন।
+ভিত্তি তৈরি হয়ে গেলে প্রতিকূল আক্রমণ থেকে মডেল রক্ষা করতে [AI সিস্টেম সুরক্ষিত করা](/secai-plus/securing-ai-systems/) পড়ুন, তারপর প্রতিরক্ষায় AI কাজে লাগাতে [AI-সহায়ক নিরাপত্তা (ইংরেজিতে)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) পড়ুন। [CompTIA SecAI+ কোর্সে (ইংরেজিতে)](https://simeononsecurity.com/secai-plus-start/) ফিরে গিয়ে [CompTIA পরীক্ষায় পাসের টিপস](/articles/tips-and-tricks-for-passing-comptia-exams/) দেখুন।

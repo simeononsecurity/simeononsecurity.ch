@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Opanuj podstawowe pojęcia AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj uczenie maszynowe, głębokie uczenie, transformery, modele językowe, inżynierię promptów, optymalizację modeli, bezpieczeństwo danych, RAG i bezpieczny cykl życia AI."
@@ -12,7 +12,7 @@ coverAlt: "Futurystyczne centrum danych wypełnione rzędami świecących szaf s
 coverCaption: "Opanuj podstawy AI kryjące się za egzaminem CY0-001"
 ---
 
-[Kliknij tutaj, aby wrócić do strony kursu CompTIA SecAI+](/secai-plus-start/)
+[Kliknij tutaj, aby wrócić do strony kursu CompTIA SecAI+ (po angielsku)](https://simeononsecurity.com/secai-plus-start/)
 
 **Podstawowe pojęcia AI związane z cyberbezpieczeństwem** to **17%** egzaminu **CompTIA SecAI+ (CY0-001)**. Ta dziedzina buduje wspólne słownictwo potrzebne, zanim zaczniesz zabezpieczać AI lub wykorzystywać ją do obrony sieci. *Nie możesz chronić systemu, którego nie rozumiesz, więc najpierw opanuj te terminy. Każda późniejsza dziedzina je zakłada.*
 
@@ -180,4 +180,4 @@ JSON i XML obsługują schematy i walidację bez wymogu jednego uniwersalnego sc
 
 ## Następne kroki
 
-Gdy podstawy są gotowe, przejdź do [Zabezpieczanie systemów AI](/secai-plus/securing-ai-systems/), aby bronić modeli przed atakami przeciwstawnymi, a następnie do [Bezpieczeństwo wspomagane przez AI](/secai-plus/ai-assisted-security/), aby wykorzystać AI do obrony. Wróć do [kursu CompTIA SecAI+](/secai-plus-start/) i przejrzyj [wskazówki dotyczące zdania egzaminów CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Gdy podstawy są gotowe, przejdź do [Zabezpieczanie systemów AI](/secai-plus/securing-ai-systems/), aby bronić modeli przed atakami przeciwstawnymi, a następnie do [Bezpieczeństwo wspomagane przez AI (po angielsku)](https://simeononsecurity.com/secai-plus/ai-assisted-security/), aby wykorzystać AI do obrony. Wróć do [kursu CompTIA SecAI+ (po angielsku)](https://simeononsecurity.com/secai-plus-start/) i przejrzyj [wskazówki dotyczące zdania egzaminów CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

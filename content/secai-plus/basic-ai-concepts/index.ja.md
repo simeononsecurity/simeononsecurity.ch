@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "CompTIA SecAI+ CY0-001試験に向けてAIの基本概念を習得します。機械学習、深層学習、トランスフォーマー、言語モデル、プロンプトエンジニアリング、モデル最適化、データセキュリティ、RAG、安全なAIライフサイクルを学びます。"
@@ -12,7 +12,7 @@ coverAlt: "光るサーバーラックの列とホログラムディスプレイ
 coverCaption: "CY0-001試験の土台となるAIの基礎を習得する"
 ---
 
-[CompTIA SecAI+コースページに戻るにはここをクリック](/secai-plus-start/)
+[CompTIA SecAI+コースページに戻るにはここをクリック (英語)](https://simeononsecurity.com/secai-plus-start/)
 
 **サイバーセキュリティに関連するAIの基本概念**は**CompTIA SecAI+ (CY0-001)**試験の**17%**を占めます。この領域は、AIを保護したり、AIを使ってネットワークを防御したりする前に必要な共通語彙を築きます。*理解していないシステムは守れないため、まずこれらの用語を習得してください。以降の領域はすべてこれを前提とします。*
 
@@ -180,4 +180,4 @@ JSONとXMLは全ファイル共通のスキーマを必須とせず、どちら�
 
 ## 次のステップ
 
-基礎が整ったら、[AIシステムの保護](/secai-plus/securing-ai-systems/)に進み、敵対的攻撃からモデルを守り、次に[AI支援セキュリティ](/secai-plus/ai-assisted-security/)でAIを防御に活用します。[CompTIA SecAI+コース](/secai-plus-start/)に戻り、[CompTIA試験に合格するためのヒント](/articles/tips-and-tricks-for-passing-comptia-exams/)を復習してください。
+基礎が整ったら、[AIシステムの保護](/secai-plus/securing-ai-systems/)に進み、敵対的攻撃からモデルを守り、次に[AI支援セキュリティ (英語)](https://simeononsecurity.com/secai-plus/ai-assisted-security/)でAIを防御に活用します。[CompTIA SecAI+コース (英語)](https://simeononsecurity.com/secai-plus-start/)に戻り、[CompTIA試験に合格するためのヒント](/articles/tips-and-tricks-for-passing-comptia-exams/)を復習してください。

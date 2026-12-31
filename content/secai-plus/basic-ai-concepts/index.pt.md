@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Domine os conceitos básicos de IA para o exame CompTIA SecAI+ CY0-001. Aprenda aprendizado de máquina, aprendizado profundo, transformers, modelos de linguagem, engenharia de prompt, otimização de modelo, segurança de dados, RAG e o ciclo de vida seguro da IA."
@@ -12,7 +12,7 @@ coverAlt: "Um data center futurista repleto de fileiras de racks de servidores b
 coverCaption: "Domine os fundamentos de IA por trás do exame CY0-001"
 ---
 
-[Clique aqui para voltar à página do curso CompTIA SecAI+](/secai-plus-start/)
+[Clique aqui para voltar à página do curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/)
 
 **Conceitos básicos de IA relacionados à segurança cibernética** representam **17%** do exame **CompTIA SecAI+ (CY0-001)**. Este domínio constrói o vocabulário comum que você precisa antes de proteger a IA ou usá-la para defender uma rede. *Você não protege um sistema que não entende, então domine estes termos primeiro. Todos os domínios seguintes dependem deles.*
 
@@ -180,4 +180,4 @@ JSON e XML admitem esquemas e validação sem exigir um esquema universal. JSON 
 
 ## Próximos passos
 
-Com os fundamentos estabelecidos, continue para [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/) para defender modelos contra ataques adversariais, depois [Segurança assistida por IA](/secai-plus/ai-assisted-security/) para colocar a IA a serviço da defesa. Volte ao [Curso CompTIA SecAI+](/secai-plus-start/) e reveja as [dicas para passar nos exames CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Com os fundamentos estabelecidos, continue para [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/) para defender modelos contra ataques adversariais, depois [Segurança assistida por IA (em inglês)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) para colocar a IA a serviço da defesa. Volte ao [Curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/) e reveja as [dicas para passar nos exames CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

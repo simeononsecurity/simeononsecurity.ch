@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Domineu els conceptes bàsics de la IA per a l'examen CompTIA SecAI+ CY0-001. Apreneu aprenentatge automàtic, aprenentatge profund, transformadors, models de llenguatge, enginyeria de prompts, optimització de models, seguretat de dades, RAG i el cicle de vida segur de la IA."
@@ -12,7 +12,7 @@ coverAlt: "Un centre de dades futurista ple de fileres de bastidors de servidors
 coverCaption: "Domineu els fonaments de la IA darrere l'examen CY0-001"
 ---
 
-[Feu clic aquí per tornar a la pàgina del curs CompTIA SecAI+](/secai-plus-start/)
+[Feu clic aquí per tornar a la pàgina del curs CompTIA SecAI+ (en anglès)](https://simeononsecurity.com/secai-plus-start/)
 
 **Els conceptes bàsics de IA relacionats amb la ciberseguretat** representen el **17%** de l'examen **CompTIA SecAI+ (CY0-001)**. Aquest domini estableix el vocabulari comú que necessiteu abans de poder protegir la IA o fer-la servir per defensar una xarxa. *No podeu protegir un sistema que no enteneu, així que domineu primer aquests termes. Tots els dominis posteriors els donen per sabuts.*
 
@@ -180,4 +180,4 @@ JSON i XML admeten esquemes i validació sense exigir un esquema universal. JSON
 
 ## Passos següents
 
-Amb els fonaments establerts, continueu amb [Protegir els sistemes d'IA](/secai-plus/securing-ai-systems/) per defensar els models contra atacs adversaris, i després amb [Seguretat assistida per IA](/secai-plus/ai-assisted-security/) per posar la IA a treballar en la defensa. Torneu al [Curs CompTIA SecAI+](/secai-plus-start/) i reviseu els [consells per aprovar els exàmens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).
+Amb els fonaments establerts, continueu amb [Protegir els sistemes d'IA](/secai-plus/securing-ai-systems/) per defensar els models contra atacs adversaris, i després amb [Seguretat assistida per IA (en anglès)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) per posar la IA a treballar en la defensa. Torneu al [Curs CompTIA SecAI+ (en anglès)](https://simeononsecurity.com/secai-plus-start/) i reviseu els [consells per aprovar els exàmens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

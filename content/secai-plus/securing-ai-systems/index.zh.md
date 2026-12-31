@@ -12,7 +12,7 @@ coverAlt: "一幅安全 AI 系统示意图，AI 模型周围环绕多层防护�
 coverCaption: "为 CY0-001 考试防御 AI 系统免受对抗性攻击"
 ---
 
-[点击此处返回 CompTIA SecAI+ 课程页面](/secai-plus-start/)
+[点击此处返回 CompTIA SecAI+ 课程页面 (英语)](https://simeononsecurity.com/secai-plus-start/)
 
 **保护 AI 系统**占 **CompTIA SecAI+ (CY0-001)** 考试的 **40%**，是权重最高的领域。本领域涵盖如何对 AI 系统进行威胁建模、控制和监控，以及如何调查攻击并选择补偿控制。*把大部分学习时间用在这里。掌握威胁名称以及阻止每种威胁的那项控制。*
 
@@ -220,7 +220,7 @@ AI 系统扩大了攻击面。模型、训练数据、提示、输出、对输�
 
 存储、传输和模型处理数据时都要加以保护。机密计算和安全飞地能保护部分运行中的工作负载，具体取决于平台和部署设计。仍需执行访问控制、密钥管理、安全输入处理和运营方核验。记录模型接收哪些数据、处理地点、密钥控制方，以及输出和日志的保留方式。
 
-按受影响资产、可访问接口、数据敏感度、利用难度、业务影响及现有防护安排优先级。软件 CVE 评分有助于评估存在漏洞的组件，单凭该分数无法评估提示注入路径、模型行为或后续业务损失。记录各严重等级的证据和不确定性，缓解后复查具体路径。与 [CY0-001 考试目标对照表](/secai-plus-start/) 和平台公开的安全文档核对。
+按受影响资产、可访问接口、数据敏感度、利用难度、业务影响及现有防护安排优先级。软件 CVE 评分有助于评估存在漏洞的组件，单凭该分数无法评估提示注入路径、模型行为或后续业务损失。记录各严重等级的证据和不确定性，缓解后复查具体路径。与 [CY0-001 考试目标对照表 (英语)](https://simeononsecurity.com/secai-plus-start/) 和平台公开的安全文档核对。
 
 ## 控制措施的局限与证据质量
 
@@ -247,4 +247,4 @@ AI 系统扩大了攻击面。模型、训练数据、提示、输出、对输�
 
 ## 下一步
 
-AI 系统已有防御，继续学习[AI 辅助安全](/secai-plus/ai-assisted-security/)把 AI 变成防御工具，然后学习[AI 治理、风险与合规](/secai-plus/ai-governance-risk-compliance/)以负责任地管理它。在[基础 AI 概念](/secai-plus/basic-ai-concepts/)中复习基础，并返回 [CompTIA SecAI+ 课程](/secai-plus-start/)。
+AI 系统已有防御，继续学习[AI 辅助安全 (英语)](https://simeononsecurity.com/secai-plus/ai-assisted-security/)把 AI 变成防御工具，然后学习[AI 治理、风险与合规 (英语)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/)以负责任地管理它。在[基础 AI 概念](/secai-plus/basic-ai-concepts/)中复习基础，并返回 [CompTIA SecAI+ 课程 (英语)](https://simeononsecurity.com/secai-plus-start/)。

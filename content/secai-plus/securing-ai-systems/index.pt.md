@@ -12,7 +12,7 @@ coverAlt: "Uma ilustração de um sistema de IA seguro com camadas de proteção
 coverCaption: "Defenda sistemas de IA contra ataques adversariais para o exame CY0-001"
 ---
 
-[Clique aqui para voltar à página do curso CompTIA SecAI+](/secai-plus-start/)
+[Clique aqui para voltar à página do curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/)
 
 **Protegendo sistemas de IA** representa **40%** do exame **CompTIA SecAI+ (CY0-001)**, o domínio com o maior peso, de longe. Este domínio cobre como você faz modelagem de ameaças, controla e monitora sistemas de IA, e depois como investiga ataques e escolhe controles compensatórios. *Dedique a maior parte do seu tempo de estudo aqui. Domine os nomes das ameaças e o único controle que detém cada uma.*
 
@@ -220,7 +220,7 @@ Quando você analisa as evidências de um ataque, escolhe controles compensatór
 
 Proteja os dados durante processamento, armazenamento e transmissão. A computação confidencial e os enclaves seguros protegem certas cargas conforme a plataforma e a implantação. Mantenha controles de acesso, gestão de chaves, tratamento seguro de entradas e verificação do operador. Documente quais dados entram, onde ocorre o processamento, quem controla as chaves e como são mantidos os resultados e registros.
 
-Priorize achados por ativo afetado, interface acessível, sensibilidade, facilidade de exploração, impacto empresarial e defesas existentes. A pontuação de uma CVE orienta a avaliação do componente vulnerável. Sozinha não mede uma via de injeção de prompts, o comportamento do modelo ou o prejuízo comercial posterior. Registre evidências e incerteza de cada nível de gravidade e reavalie a via específica após a mitigação. Compare com o [mapa de objetivos da CY0-001](/secai-plus-start/) e a documentação pública de segurança da plataforma.
+Priorize achados por ativo afetado, interface acessível, sensibilidade, facilidade de exploração, impacto empresarial e defesas existentes. A pontuação de uma CVE orienta a avaliação do componente vulnerável. Sozinha não mede uma via de injeção de prompts, o comportamento do modelo ou o prejuízo comercial posterior. Registre evidências e incerteza de cada nível de gravidade e reavalie a via específica após a mitigação. Compare com o [mapa de objetivos da CY0-001 (em inglês)](https://simeononsecurity.com/secai-plus-start/) e a documentação pública de segurança da plataforma.
 
 ## Limites dos controles e qualidade das evidências
 
@@ -247,4 +247,4 @@ Um assistente cita um documento salarial restrito ao responder a um usuário da 
 
 ## Próximos passos
 
-Com os sistemas de IA defendidos, continue para [Segurança assistida por IA](/secai-plus/ai-assisted-security/) para transformar a IA em ferramenta de defesa, depois [Governança, risco e conformidade de IA](/secai-plus/ai-governance-risk-compliance/) para gerenciá-la com responsabilidade. Revise os fundamentos em [Conceitos básicos de IA](/secai-plus/basic-ai-concepts/) e volte ao [Curso CompTIA SecAI+](/secai-plus-start/).
+Com os sistemas de IA defendidos, continue para [Segurança assistida por IA (em inglês)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) para transformar a IA em ferramenta de defesa, depois [Governança, risco e conformidade de IA (em inglês)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/) para gerenciá-la com responsabilidade. Revise os fundamentos em [Conceitos básicos de IA](/secai-plus/basic-ai-concepts/) e volte ao [Curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/).

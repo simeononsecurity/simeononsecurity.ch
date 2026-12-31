@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "为 CompTIA SecAI+ CY0-001 考试掌握基础 AI 概念。学习机器学习、深度学习、Transformer、语言模型、提示工程、模型优化、数据安全、RAG 以及安全 AI 生命周期。"
@@ -12,7 +12,7 @@ coverAlt: "一座充满成排发光服务器机架和全息显示屏的未来数
 coverCaption: "掌握 CY0-001 考试背后的 AI 基础"
 ---
 
-[点击此处返回 CompTIA SecAI+ 课程页面](/secai-plus-start/)
+[点击此处返回 CompTIA SecAI+ 课程页面 (英语)](https://simeononsecurity.com/secai-plus-start/)
 
 **与网络安全相关的基础 AI 概念**占 **CompTIA SecAI+ (CY0-001)** 考试的 **17%**。这个领域构建了保护 AI 或用 AI 防御网络所需的共同词汇。*你无法保护一个不理解的系统，所以先掌握这些术语。后续每个领域都以它们为基础。*
 
@@ -180,4 +180,4 @@ JSON 和 XML 都支持模式定义和验证，无需所有文件共用同一模�
 
 ## 下一步
 
-基础已经打好，继续学习[保护 AI 系统](/secai-plus/securing-ai-systems/)以防御模型的对抗性攻击，然后学习[AI 辅助安全](/secai-plus/ai-assisted-security/)让 AI 服务于防御。返回 [CompTIA SecAI+ 课程](/secai-plus-start/)并复习[通过 CompTIA 考试的技巧](/articles/tips-and-tricks-for-passing-comptia-exams/)。
+基础已经打好，继续学习[保护 AI 系统](/secai-plus/securing-ai-systems/)以防御模型的对抗性攻击，然后学习[AI 辅助安全 (英语)](https://simeononsecurity.com/secai-plus/ai-assisted-security/)让 AI 服务于防御。返回 [CompTIA SecAI+ 课程 (英语)](https://simeononsecurity.com/secai-plus-start/)并复习[通过 CompTIA 考试的技巧](/articles/tips-and-tricks-for-passing-comptia-exams/)。

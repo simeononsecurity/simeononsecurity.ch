@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "CompTIA SecAI+ CY0-001 ਪ੍ਰੀਖਿਆ ਲਈ ਬੁਨਿਆਦੀ AI ਧਾਰਨਾਵਾਂ ਸਿੱਖੋ। ਮਸ਼ੀਨ ਲਰਨਿੰਗ, ਡੀਪ ਲਰਨਿੰਗ, ਟ੍ਰਾਂਸਫਾਰਮਰ, ਭਾਸ਼ਾ ਮਾਡਲ, ਪ੍ਰੌਂਪਟ ਇੰਜੀਨੀਅਰਿੰਗ, ਮਾਡਲ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ, ਡਾਟਾ ਸੁਰੱਖਿਆ, RAG ਅਤੇ ਸੁਰੱਖਿਅਤ AI ਜੀਵਨ ਚੱਕਰ ਸਿੱਖੋ।"
@@ -12,7 +12,7 @@ coverAlt: "ਭਵਿੱਖਵਾਦੀ ਡਾਟਾ ਸੈਂਟਰ ਜਿਸ �
 coverCaption: "CY0-001 ਪ੍ਰੀਖਿਆ ਪਿੱਛੇ ਦੀਆਂ AI ਬੁਨਿਆਦਾਂ ਵਿੱਚ ਮਹਾਰਤ ਹਾਸਲ ਕਰੋ"
 ---
 
-[CompTIA SecAI+ ਕੋਰਸ ਪੇਜ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ](/secai-plus-start/)
+[CompTIA SecAI+ ਕੋਰਸ ਪੇਜ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/secai-plus-start/)
 
 **ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਨਾਲ ਜੁੜੀਆਂ ਬੁਨਿਆਦੀ AI ਧਾਰਨਾਵਾਂ** **CompTIA SecAI+ (CY0-001)** ਪ੍ਰੀਖਿਆ ਦਾ **17%** ਹਨ। ਇਹ ਡੋਮੇਨ ਉਹ ਸਾਂਝੀ ਸ਼ਬਦਾਵਲੀ ਬਣਾਉਂਦਾ ਹੈ ਜੋ AI ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਜਾਂ ਨੈੱਟਵਰਕ ਦੀ ਰੱਖਿਆ ਲਈ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਲੋੜੀਂਦੀ ਹੈ। *ਜਿਸ ਸਿਸਟਮ ਨੂੰ ਤੁਸੀਂ ਸਮਝਦੇ ਨਹੀਂ, ਉਸਦੀ ਰੱਖਿਆ ਨਹੀਂ ਕਰ ਸਕਦੇ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਇਹ ਸ਼ਬਦ ਸਿੱਖੋ। ਹਰ ਅਗਲਾ ਡੋਮੇਨ ਇਨ੍ਹਾਂ ਨੂੰ ਮੰਨ ਕੇ ਚੱਲਦਾ ਹੈ।*
 
@@ -180,4 +180,4 @@ JSON ਅਤੇ XML ਇੱਕ ਸਾਂਝਾ ਸਕੀਮਾ ਲਾਜ਼ਮੀ 
 
 ## ਅਗਲੇ ਕਦਮ
 
-ਬੁਨਿਆਦਾਂ ਤਿਆਰ ਹੋਣ 'ਤੇ ਮਾਡਲਾਂ ਨੂੰ ਵਿਰੋਧੀ ਹਮਲਿਆਂ ਤੋਂ ਬਚਾਉਣ ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](/secai-plus/securing-ai-systems/) 'ਤੇ ਜਾਰੀ ਰੱਖੋ, ਫਿਰ ਰੱਖਿਆ ਲਈ AI ਵਰਤਣ ਲਈ [AI-ਸਹਾਇਕ ਸੁਰੱਖਿਆ](/secai-plus/ai-assisted-security/) 'ਤੇ ਜਾਓ। [CompTIA SecAI+ ਕੋਰਸ](/secai-plus-start/) 'ਤੇ ਵਾਪਸ ਜਾਓ ਅਤੇ [CompTIA ਪ੍ਰੀਖਿਆਵਾਂ ਪਾਸ ਕਰਨ ਦੇ ਸੁਝਾਅ](/articles/tips-and-tricks-for-passing-comptia-exams/) ਵੇਖੋ।
+ਬੁਨਿਆਦਾਂ ਤਿਆਰ ਹੋਣ 'ਤੇ ਮਾਡਲਾਂ ਨੂੰ ਵਿਰੋਧੀ ਹਮਲਿਆਂ ਤੋਂ ਬਚਾਉਣ ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](/secai-plus/securing-ai-systems/) 'ਤੇ ਜਾਰੀ ਰੱਖੋ, ਫਿਰ ਰੱਖਿਆ ਲਈ AI ਵਰਤਣ ਲਈ [AI-ਸਹਾਇਕ ਸੁਰੱਖਿਆ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) 'ਤੇ ਜਾਓ। [CompTIA SecAI+ ਕੋਰਸ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/secai-plus-start/) 'ਤੇ ਵਾਪਸ ਜਾਓ ਅਤੇ [CompTIA ਪ੍ਰੀਖਿਆਵਾਂ ਪਾਸ ਕਰਨ ਦੇ ਸੁਝਾਅ](/articles/tips-and-tricks-for-passing-comptia-exams/) ਵੇਖੋ।

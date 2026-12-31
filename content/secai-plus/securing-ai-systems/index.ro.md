@@ -12,7 +12,7 @@ coverAlt: "O ilustrație a unui sistem de IA securizat cu straturi de protecție
 coverCaption: "Apărați sistemele de IA împotriva atacurilor adversariale pentru examenul CY0-001"
 ---
 
-[Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+](/secai-plus-start/)
+[Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/)
 
 **Securizarea sistemelor de IA** reprezintă **40%** din examenul **CompTIA SecAI+ (CY0-001)**, ceea ce îl face de departe cel mai ponderat domeniu. Acest domeniu acoperă modul în care modelați amenințările, controlați și monitorizați sistemele de IA, apoi modul în care investigați atacurile și alegeți controale compensatorii. *Petreceți cea mai mare parte a timpului de studiu aici. Stăpâniți numele amenințărilor și singurul control care oprește fiecare dintre ele.*
 
@@ -220,7 +220,7 @@ Când analizați dovezile unui atac, alegeți controale compensatorii care contr
 
 Protejează datele la procesare, stocare și transmitere. Calculul confidențial și enclavele sigure protejează anumite sarcini în funcție de platformă și implementare. Menține controlul accesului, gestiunea cheilor, procesarea sigură a intrărilor și verificarea operatorului. Documentează datele primite, locul procesării, cine controlează cheile și cum se păstrează rezultatele și jurnalele.
 
-Prioritizează constatările după activul afectat, interfața accesibilă, sensibilitate, ușurința exploatării, impact economic și protecții existente. Scorul unei CVE ajută la evaluarea componentei vulnerabile. Singur nu măsoară o cale de injectare de instrucțiuni, comportamentul modelului sau daunele comerciale ulterioare. Notează dovezile și incertitudinea fiecărui nivel de gravitate și reverifică traseul concret după remediere. Compară cu [harta obiectivelor CY0-001](/secai-plus-start/) și documentația publică de securitate a platformei.
+Prioritizează constatările după activul afectat, interfața accesibilă, sensibilitate, ușurința exploatării, impact economic și protecții existente. Scorul unei CVE ajută la evaluarea componentei vulnerabile. Singur nu măsoară o cale de injectare de instrucțiuni, comportamentul modelului sau daunele comerciale ulterioare. Notează dovezile și incertitudinea fiecărui nivel de gravitate și reverifică traseul concret după remediere. Compară cu [harta obiectivelor CY0-001 (în engleză)](https://simeononsecurity.com/secai-plus-start/) și documentația publică de securitate a platformei.
 
 ## Limitele controalelor și calitatea dovezilor
 
@@ -247,4 +247,4 @@ Un asistent citează un document salarial restricționat într-un răspuns cătr
 
 ## Pașii următori
 
-Cu sistemele de IA apărate, continuați cu [Securitatea asistată de IA](/secai-plus/ai-assisted-security/) pentru a transforma IA într-un instrument defensiv, apoi cu [Guvernanța, riscul și conformitatea IA](/secai-plus/ai-governance-risk-compliance/) pentru a o gestiona responsabil. Recapitulați fundamentele în [Concepte de bază ale IA](/secai-plus/basic-ai-concepts/) și reveniți la [Cursul CompTIA SecAI+](/secai-plus-start/).
+Cu sistemele de IA apărate, continuați cu [Securitatea asistată de IA (în engleză)](https://simeononsecurity.com/secai-plus/ai-assisted-security/) pentru a transforma IA într-un instrument defensiv, apoi cu [Guvernanța, riscul și conformitatea IA (în engleză)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/) pentru a o gestiona responsabil. Recapitulați fundamentele în [Concepte de bază ale IA](/secai-plus/basic-ai-concepts/) și reveniți la [Cursul CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/).

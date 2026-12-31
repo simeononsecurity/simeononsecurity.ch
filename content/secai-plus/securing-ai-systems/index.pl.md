@@ -12,7 +12,7 @@ coverAlt: "Ilustracja bezpiecznego systemu AI z warstwami ochrony wokół modelu
 coverCaption: "Broń systemów AI przed atakami przeciwstawnymi na egzaminie CY0-001"
 ---
 
-[Kliknij tutaj, aby wrócić do strony kursu CompTIA SecAI+](/secai-plus-start/)
+[Kliknij tutaj, aby wrócić do strony kursu CompTIA SecAI+ (po angielsku)](https://simeononsecurity.com/secai-plus-start/)
 
 **Zabezpieczanie systemów AI** to **40%** egzaminu **CompTIA SecAI+ (CY0-001)**, co czyni je zdecydowanie najważniejszą dziedziną. Ta dziedzina obejmuje modelowanie zagrożeń, kontrolę i monitorowanie systemów AI, a następnie badanie ataków i wybór kontroli kompensujących. *Poświęć większość czasu na naukę tutaj. Opanuj nazwy zagrożeń i pojedynczą kontrolę, która zatrzymuje każde z nich.*
 
@@ -220,7 +220,7 @@ Analizując dowody ataku, wybierasz kontrole kompensujące, które bezpośrednio
 
 Chroń dane podczas przetwarzania, przechowywania i przesyłania. Poufne przetwarzanie i bezpieczne enklawy chronią wybrane obciążenia zależnie od platformy i wdrożenia. Zachowaj kontrolę dostępu, zarządzanie kluczami, bezpieczną obsługę wejścia i weryfikację operatora. Opisz dane wejściowe, miejsce przetwarzania, kontrolę nad kluczami i przechowywanie wyników oraz dzienników.
 
-Ustal priorytety według zasobu, dostępnego interfejsu, wrażliwości danych, łatwości wykorzystania, skutków biznesowych i istniejących zabezpieczeń. Ocena CVE pomaga ocenić podatny komponent. Sama nie określa ryzyka ścieżki wstrzyknięcia poleceń, zachowania modelu ani późniejszych szkód biznesowych. Zapisz dowody i niepewność każdej oceny i ponownie sprawdź konkretną ścieżkę po naprawie. Porównaj z [mapą celów CY0-001](/secai-plus-start/) i publiczną dokumentacją bezpieczeństwa platformy.
+Ustal priorytety według zasobu, dostępnego interfejsu, wrażliwości danych, łatwości wykorzystania, skutków biznesowych i istniejących zabezpieczeń. Ocena CVE pomaga ocenić podatny komponent. Sama nie określa ryzyka ścieżki wstrzyknięcia poleceń, zachowania modelu ani późniejszych szkód biznesowych. Zapisz dowody i niepewność każdej oceny i ponownie sprawdź konkretną ścieżkę po naprawie. Porównaj z [mapą celów CY0-001 (po angielsku)](https://simeononsecurity.com/secai-plus-start/) i publiczną dokumentacją bezpieczeństwa platformy.
 
 ## Granice zabezpieczeń i jakość dowodów
 
@@ -247,4 +247,4 @@ Asystent cytuje chroniony dokument płacowy w odpowiedzi użytkownikowi pomocy t
 
 ## Następne kroki
 
-Gdy systemy AI są obronione, przejdź do [Bezpieczeństwo wspomagane przez AI](/secai-plus/ai-assisted-security/), aby zamienić AI w narzędzie obronne, a następnie do [Zarządzanie AI, ryzyko i zgodność](/secai-plus/ai-governance-risk-compliance/), aby zarządzać nią odpowiedzialnie. Przejrzyj podstawy w [Podstawowe pojęcia AI](/secai-plus/basic-ai-concepts/) i wróć do [kursu CompTIA SecAI+](/secai-plus-start/).
+Gdy systemy AI są obronione, przejdź do [Bezpieczeństwo wspomagane przez AI (po angielsku)](https://simeononsecurity.com/secai-plus/ai-assisted-security/), aby zamienić AI w narzędzie obronne, a następnie do [Zarządzanie AI, ryzyko i zgodność (po angielsku)](https://simeononsecurity.com/secai-plus/ai-governance-risk-compliance/), aby zarządzać nią odpowiedzialnie. Przejrzyj podstawy w [Podstawowe pojęcia AI](/secai-plus/basic-ai-concepts/) i wróć do [kursu CompTIA SecAI+ (po angielsku)](https://simeononsecurity.com/secai-plus-start/).
