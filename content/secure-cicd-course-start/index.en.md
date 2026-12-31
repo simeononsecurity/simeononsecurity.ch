@@ -1,10 +1,10 @@
 ---
-title: "Secure CI/CD and Software Supply Chains Course"
+title: "Secure CI/CD and Software Supply Chains: Release Verification Course"
 date: 2026-10-10
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build a safer release path with dependency review, SBOMs, limited pipeline permissions, Scorecard, SLSA provenance, attestations, and release verification."
+description: "Review dependencies, SBOMs, pipeline permissions, and SLSA provenance. Use attestation evidence and release policy to make a release decision."
 genre: ["Software Engineering", "Cybersecurity", "DevOps"]
 tags: ["secure CI/CD course", "software supply chain", "SBOM", "SLSA provenance", "artifact attestation", "OpenSSF Scorecard"]
 course_landing: true
@@ -34,6 +34,8 @@ After the course, you will:
 - **Interpret a Scorecard finding** and make a review decision.
 - **Read SLSA provenance fields** and compare an artifact with an expected source and builder. The hosted path adds signed attestation verification.
 - **Reject a changed release** in a controlled local investigation.
+
+In Lesson 3, [compare two provenance statements](/secure-cicd-course/03-provenance-attestations/#evaluate-two-claims-about-the-same-release) and decide whether either statement satisfies the complete release policy.
 
 ## Lesson Order
 

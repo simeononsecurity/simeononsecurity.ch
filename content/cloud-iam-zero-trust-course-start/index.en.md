@@ -1,10 +1,10 @@
 ---
-title: "Cloud IAM and Zero Trust Lab Course"
+title: "Cloud IAM and Zero Trust Course with Access and Revocation Labs"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Compare IAM across AWS, Azure, and Google Cloud, then test and close one disposable provider lab or offline simulator."
+description: "Compare IAM across AWS, Azure, and Google Cloud. Evaluate session revocation and test permissions in a provider lab or offline simulator."
 genre: ["Cloud Security", "Identity and Access Management", "Zero Trust", "Security Lab"]
 tags: ["cloud IAM course", "zero trust course", "AWS IAM lab", "Azure RBAC lab", "Google Cloud IAM lab", "least privilege", "workload identity", "access review"]
 course_landing: true
@@ -35,6 +35,8 @@ By the end, you will produce:
 - A **zero trust access policy** using identity, device, resource, context, and telemetry
 - A **disposable lab record** matched to the chosen route. The offline simulator records synthetic allow, deny, revocation, local cleanup, and absence results. A provider sandbox records the grant and teardown checks. The AWS track also records simulated policy decisions. Mark unrun live authorization and revocation checks `not run`.
 - An **access review decision log** and remediation plan
+
+In Lesson 5, use the [session deadline worksheet](/cloud-iam-zero-trust-course/05-zero-trust-policy/#verify-an-existing-session-against-a-revocation-deadline) to score new token denials and existing-session revocation separately.
 
 ## Course Order
 

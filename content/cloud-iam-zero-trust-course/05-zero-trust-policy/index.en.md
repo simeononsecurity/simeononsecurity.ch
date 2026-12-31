@@ -83,6 +83,25 @@ For each test, save request context, decision, audit event, and cleanup state.
 
 > **Expected Result:** required work succeeds, policy administration fails, unapproved context fails, and revoked trust stops new sessions.
 
+### Verify an existing session against a revocation deadline
+
+The payroll owner requires the build to stop receiving new sessions when trust changes. The owner also gives the identity team five minutes to end the existing session. Use the fictional records below to score each requirement separately. All times are UTC.
+
+| Time | Enforcement point | Recorded event |
+|---|---|---|
+| 09:00 | Token service | Issues session `S1` with a 10:00 expiry |
+| 09:14 | Storage | Allows `S1` to read the payroll input |
+| 09:15 | Trust policy | Removes the build subject |
+| 09:16 | Token service | Denies a fresh exchange for the removed subject |
+| 09:16 | Storage | Allows `S1` to read the same input |
+| 10:01 | Storage | Rejects `S1` as expired |
+
+**Did the team meet the 09:20 deadline?** The fresh exchange failed as expected. Storage still accepted the earlier session at 09:16, inside the grace period. The expiry event at 10:01 leaves the 09:20 result **unknown**. A denial after scheduled expiry gives no timing evidence for early revocation.
+
+**Compare two possible follow-ups.** In the first record, the identity service confirms invalidation of `S1` at 09:19 and storage rejects the same read at 09:20 because the session is invalid. Record a pass for this session. In the second record, storage allows the same read at 09:21. Record a missed deadline and refer the active session to the identity owner.
+
+Save the session identifier, enforcement point, decision time and reason in your worksheet. A denial for a different object might reflect an unrelated permission boundary. The Lesson 6 simulator removes a local read grant. Keep live session invalidation marked `not run` on the offline path.
+
 ## Troubleshooting
 
 | Problem | Fix |

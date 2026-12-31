@@ -103,6 +103,26 @@ Expected result: each named case prints `PASS`, the last line is `5/5 passed`, a
 
 If you have a SIEM translator or local Sigma test tool, run the same five cases there as an advanced check. Record its backend query, field mapping, observed results, and any difference from the offline predicate. **A valid YAML file or a passing predicate harness alone does not prove production detection behavior.**
 
+### Evaluate a proposed alert filter
+
+The five test events check whether the rule matches the intended fields. To judge a proposed exception, you also need analyst decisions about real work. Use these **fictional review records** separately from the five test events and the incident timeline.
+
+An application owner confirms eight routine jobs. Analysts flag four other alerts for investigation. The team proposes suppressing every alert from the automation account. The original five checker cases still pass.
+
+| Reviewed activity | Alerts before filtering | Alerts after filtering |
+|---|---:|---:|
+| Approved jobs linked to verified run records | 8 | 0 |
+| Same account, no matching approved run | 1 | 0 |
+| Other accounts requiring investigation | 3 | 3 |
+
+**Would you keep the filter?** Calculate the drop in alert volume and the share of investigation cases still visible. Use separate denominators. A case requiring review counts as an investigation case even when the analyst has yet to confirm an incident.
+
+**Expected decision.** Reject the account-wide exception. Volume falls from 12 to 3, a 75% reduction. Analysts still see 3 of 4 investigation cases, or 75%. The missing case shares an account with the approved jobs but lacks evidence of an approved run.
+
+**Retest a narrower exception.** Require a verified job identifier, approved workflow and matching run interval before suppressing a routine alert. If the run record is missing, keep the alert visible. Assign the exception to the rule owner and record a review date.
+
+With complete records for all eight approved jobs, expect **four alerts** on replay. Now remove one approved job’s run record from the fictional review packet. Expect **five alerts**, including the job awaiting verification. Record the unmatched case separately from confirmed incidents.
+
 ## Define Operations
 
 Every alert needs a short runbook:

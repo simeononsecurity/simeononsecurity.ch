@@ -1,10 +1,10 @@
 ---
-title: "Detection Engineering and Incident Response Course"
+title: "Detection Engineering and Incident Response Course with Alert Tuning"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build and test detections with synthetic identity, endpoint, and DNS evidence. Investigate an incident and report your findings."
+description: "Build and tune detections with synthetic identity, endpoint, and DNS evidence. Check for missed alerts, investigate an incident, and report findings."
 genre: ["Cybersecurity", "Detection Engineering", "Incident Response", "Security Operations"]
 tags: ["detection engineering course", "incident response course", "MITRE ATT&CK", "Sigma rules", "security analytics", "alert triage", "incident investigation", "threat detection", "SOC training", "cybersecurity lab"]
 course_landing: true
@@ -34,6 +34,8 @@ By the end, you will produce:
 - A **full incident timeline** built from three synthetic log sources
 - A **scope statement** separating confirmed impact, likely impact, and unknowns
 - A **response plan** with containment, recovery, and improvement checks
+
+In Lesson 3, use the [alert filter exercise](/detection-engineering-incident-response-course/03-detection-hypotheses-rules/#evaluate-a-proposed-alert-filter) to measure alert volume and investigation coverage before approving an exception.
 
 ## Course Order
 

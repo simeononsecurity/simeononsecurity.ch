@@ -50,6 +50,22 @@ Compare the `gitCommit` value in the first resolved dependency with the fields i
 
 For a release review, obtain the approved commit from the protected review record. Compare the full identifier with the revision in verified provenance. Hold the release if the identifiers differ or the review record is missing.
 
+### Evaluate two claims about the same release
+
+Suppose the release owner requires **one verified statement** to match the artifact, source revision, tag, workflow and builder together. Two statements pass signature verification and name the same artifact digest, approved repository, commit and tag. Use the fictional records below for a paper review. The local checker reads one unsigned fixture at a time.
+
+| Record | Builder | Workflow |
+|---|---|---|
+| Approved policy | `https://build.example.invalid/runner` | `.github/workflows/release.yml` |
+| Statement A | `https://build.example.invalid/runner` | `.github/workflows/test.yml` |
+| Statement B | `https://build.example.invalid/preview` | `.github/workflows/release.yml` |
+
+**Which statement satisfies the policy?** Record a decision for each statement before deciding whether to clear the release. Even after verifying the signer’s identity, you still need to compare the stated build path with the release owner’s policy.
+
+**Expected decision.** Hold the release. A fails the workflow check. B fails the builder check. Matching the builder from A with the workflow from B would describe a build neither statement documents.
+
+**Recheck a replacement.** Statement C passes signature verification and matches the approved source, builder and workflow, but names the digest of a different package. Keep the hold on the original package. A verified statement matching the original bytes and all required fields together clears this provenance check. Record the statement identifier and the artifact digest together for the next reviewer.
+
 ## Create a Hosted Attestation
 
 **For the optional hosted path, use a disposable GitHub repository.** Copy `release-good.txt` to the repository root and save this full workflow as `.github/workflows/release.yml`. Trigger it manually from Actions after checking repository settings. Read GitHub's current [artifact attestation guide](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations) for feature availability and syntax:
