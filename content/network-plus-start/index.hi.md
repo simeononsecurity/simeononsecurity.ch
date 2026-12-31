@@ -93,7 +93,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - लेयर 2 स्विच, राउटर, हब, एक्सेस पॉइंट आदि की व्याख्या
 - विभिन्न नेटवर्किंग उपकरणों और उनकी विशेषताओं की तुलना
 
-### [रूटिंग तकनीक और अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#रटग-तकनक-और-अवधरणए}
+### [रूटिंग तकनीक और अवधारणाएँ](/network-plus/routing-technologies-concepts/) {#रटग-तकनक-और-अवधरणए}
 
 - गतिशील रूटिंग प्रोटोकॉल की समझ: RIP, OSPF, EIGRP, BGP
 - लिंक स्टेट, डिस्टेंस वेक्टर और हाइब्रिड रूटिंग प्रोटोकॉल की व्याख्या
@@ -641,7 +641,7 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 | 1.6 टोपोलॉजी, संरचनाएँ और नेटवर्क के प्रकार | [नेटवर्किंग मूल बातों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 नेटवर्क एड्रेसिंग | [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 आधुनिक नेटवर्क परिवेश | [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 रूटिंग तकनीकें | [रूटिंग तकनीक और अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 रूटिंग तकनीकें | [रूटिंग तकनीक और अवधारणाएँ](/network-plus/routing-technologies-concepts/) |
 | 2.2 स्विचिंग तकनीकें और सुविधाएँ | [ईथरनेट स्विचिंग सुविधाएँ और कॉन्फ़िगरेशन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 वायरलेस उपकरण और तकनीकें | [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/), [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 भौतिक स्थापना | [पर्यावरणीय कारक और सेंसर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [भौतिक सुरक्षा और उसका महत्व (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

@@ -93,7 +93,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - Layer 2 সুইচ, রাউটার, হাব, অ্যাক্সেস পয়েন্ট ইত্যাদির ব্যাখ্যা
 - বিভিন্ন নেটওয়ার্কিং ডিভাইস ও তাদের বৈশিষ্ট্যের তুলনা
 
-### [রাউটিং প্রযুক্তি ও ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#রউট-পরযকত-ও-ধরণ}
+### [রাউটিং প্রযুক্তি ও ধারণা](/network-plus/routing-technologies-concepts/) {#রউট-পরযকত-ও-ধরণ}
 
 - ডাইনামিক রাউটিং প্রোটোকল বোঝা: RIP, OSPF, EIGRP, BGP
 - লিংক স্টেট, ডিসট্যান্স ভেক্টর ও হাইব্রিড রাউটিং প্রোটোকল ব্যাখ্যা
@@ -641,7 +641,7 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 | 1.6 টপোলজি, স্থাপত্য ও নেটওয়ার্কের ধরন | [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 নেটওয়ার্কে ঠিকানা নির্ধারণ | [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 আধুনিক নেটওয়ার্ক পরিবেশ | [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 রাউটিং প্রযুক্তি | [রাউটিং প্রযুক্তি ও ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 রাউটিং প্রযুক্তি | [রাউটিং প্রযুক্তি ও ধারণা](/network-plus/routing-technologies-concepts/) |
 | 2.2 সুইচিং প্রযুক্তি ও বৈশিষ্ট্য | [ইথারনেট সুইচিং বৈশিষ্ট্য ও কনফিগারেশন (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 বেতার যন্ত্র ও প্রযুক্তি | [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/), [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 ভৌত স্থাপনা | [পরিবেশগত কারণ ও সেন্সর (ইংরেজিতে)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [ভৌত নিরাপত্তা ও তার গুরুত্ব (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

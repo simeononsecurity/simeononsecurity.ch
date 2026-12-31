@@ -93,7 +93,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació dels commutadors de capa 2, encaminadors, concentradors, punts d'accés, etc.
 - Comparació de diversos dispositius de xarxa i de les seves característiques
 
-### [Tecnologies i conceptes d'encaminament (en anglès)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#tecnologies-i-conceptes-d}
+### [Tecnologies i conceptes d'encaminament](/network-plus/routing-technologies-concepts/) {#tecnologies-i-conceptes-d}
 
 - Comprensió dels protocols d'encaminament dinàmic: RIP, OSPF, EIGRP, BGP
 - Explicació dels protocols d'encaminament d'estat d'enllaç, de vector de distància i híbrids
@@ -637,7 +637,7 @@ Consulta aquesta taula juntament amb el PDF de la versió 6.0 a «Abast actual d
 | 1.6 Topologies, arquitectures i tipus de xarxa | [Introducció als fonaments de xarxes (en anglès)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 Adreçament de xarxa IPv4 | [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 Entorns de xarxa moderns | [Conceptes de computació en núvol i d'infraestructura (en anglès)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 Tecnologies d’encaminament | [Tecnologies i conceptes d'encaminament (en anglès)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 Tecnologies d’encaminament | [Tecnologies i conceptes d'encaminament](/network-plus/routing-technologies-concepts/) |
 | 2.2 Tecnologies i funcions de commutació | [Característiques i configuracions de la commutació Ethernet (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 Dispositius i tecnologies sense fil | [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/), [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Instal·lacions físiques | [Factors ambientals i sensors (en anglès)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Seguretat física i la seva importància (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

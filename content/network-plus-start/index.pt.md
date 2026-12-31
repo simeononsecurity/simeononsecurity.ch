@@ -93,7 +93,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Explicação de switches de camada 2, roteadores, hubs, pontos de acesso e outros
 - Comparação de vários dispositivos de rede e de suas características
 
-### [Tecnologias e conceitos de roteamento (em inglês)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#tecnologias-e-conceitos-de-roteamento}
+### [Tecnologias e conceitos de roteamento](/network-plus/routing-technologies-concepts/) {#tecnologias-e-conceitos-de-roteamento}
 
 - Entendimento dos protocolos de roteamento dinâmico: RIP, OSPF, EIGRP, BGP
 - Explicação dos protocolos de roteamento de estado de enlace, vetor de distância e híbridos
@@ -637,7 +637,7 @@ Use esta tabela com o PDF da versão 6.0 em «Escopo Atual do Exame». Cada link
 | 1.6 Topologias, arquiteturas e tipos de rede | [Introdução aos fundamentos de redes (em inglês)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [Serviços de rede, opções de conectividade e arquitetura (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 Endereçamento de rede IPv4 | [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 Ambientes de rede modernos | [Computação em nuvem e conceitos de infraestrutura (em inglês)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serviços de rede, opções de conectividade e arquitetura (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 Tecnologias de roteamento | [Tecnologias e conceitos de roteamento (em inglês)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 Tecnologias de roteamento | [Tecnologias e conceitos de roteamento](/network-plus/routing-technologies-concepts/) |
 | 2.2 Tecnologias e recursos de comutação | [Recursos e configurações de comutação Ethernet (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 Dispositivos e tecnologias sem fio | [Padrões e tecnologias sem fio](/network-plus/network-plus-course-wireless-standards-technologies/), [Segurança sem fio e acesso de IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Instalações físicas | [Fatores ambientais e sensores (em inglês)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Segurança física e sua importância (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

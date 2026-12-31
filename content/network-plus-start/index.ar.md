@@ -93,7 +93,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح مبدلات الطبقة الثانية والموجهات والموزعات ونقاط الوصول وغيرها
 - مقارنة أجهزة الشبكات المختلفة وميزاتها
 
-### [تقنيات التوجيه ومفاهيمه (بالإنجليزية)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#تقنيات-التوجيه-ومفاهيمه}
+### [تقنيات التوجيه ومفاهيمه](/network-plus/routing-technologies-concepts/) {#تقنيات-التوجيه-ومفاهيمه}
 
 - فهم بروتوكولات التوجيه الديناميكي: RIP وOSPF وEIGRP وBGP
 - شرح بروتوكولات التوجيه بحالة الوصلة ومتجه المسافة والهجينة
@@ -641,7 +641,7 @@ PC-A> tracert 198.51.100.1
 | 1.6 طوبولوجيات الشبكات وبنيتها وأنواعها | [مقدمة في أساسيات الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 عنونة شبكات IPv4 | [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 بيئات الشبكات الحديثة | [مفاهيم الحوسبة السحابية والبنية التحتية (بالإنجليزية)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/)، [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 تقنيات التوجيه | [تقنيات التوجيه ومفاهيمه (بالإنجليزية)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 تقنيات التوجيه | [تقنيات التوجيه ومفاهيمه](/network-plus/routing-technologies-concepts/) |
 | 2.2 تقنيات التحويل وميزاته | [ميزات تبديل Ethernet وتهيئاته (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 الأجهزة والتقنيات اللاسلكية | [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/)، [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 التركيبات المادية | [العوامل البيئية والمستشعرات (بالإنجليزية)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/)، [الأمن المادي وأهميته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

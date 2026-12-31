@@ -93,7 +93,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਲੇਅਰ 2 ਸਵਿੱਚ, ਰਾਊਟਰ, ਹੱਬ, ਐਕਸੈਸ ਪੁਆਇੰਟ ਆਦਿ ਦੀ ਵਿਆਖਿਆ
 - ਕਈ ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਤੁਲਨਾ
 
-### [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#ਰਟਗ-ਤਕਨਕ-ਅਤ-ਸਕਲਪ}
+### [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ](/network-plus/routing-technologies-concepts/) {#ਰਟਗ-ਤਕਨਕ-ਅਤ-ਸਕਲਪ}
 
 - ਗਤੀਸ਼ੀਲ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲ ਸਮਝਣਾ: RIP, OSPF, EIGRP, BGP
 - ਲਿੰਕ ਸਟੇਟ, ਡਿਸਟੈਂਸ ਵੈਕਟਰ ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੀ ਵਿਆਖਿਆ
@@ -641,7 +641,7 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 | 1.6 ਟੋਪੋਲੋਜੀ, ਬਣਤਰ ਅਤੇ ਨੈੱਟਵਰਕ ਦੀਆਂ ਕਿਸਮਾਂ | [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 ਨੈੱਟਵਰਕ ਵਿੱਚ ਪਤੇ ਨਿਰਧਾਰਤ ਕਰਨਾ | [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 ਆਧੁਨਿਕ ਨੈੱਟਵਰਕ ਵਾਤਾਵਰਣ | [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
-| 2.1 ਰਾਊਟਿੰਗ ਤਕਨੀਕਾਂ | [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
+| 2.1 ਰਾਊਟਿੰਗ ਤਕਨੀਕਾਂ | [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ](/network-plus/routing-technologies-concepts/) |
 | 2.2 ਸਵਿੱਚਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ | [ਈਥਰਨੈੱਟ ਸਵਿੱਚਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 ਵਾਇਰਲੈੱਸ ਯੰਤਰ ਅਤੇ ਤਕਨੀਕਾਂ | [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/), [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 ਭੌਤਿਕ ਸਥਾਪਨਾਵਾਂ | [ਵਾਤਾਵਰਣਕ ਕਾਰਕ ਅਤੇ ਸੈਂਸਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
