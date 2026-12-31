@@ -38,7 +38,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="رسم معلوماتي يعرض عقد شبكة مترابطة، يوضح طبقات نموذج OSI ووظائفها. كل طبقة مرمزة بلون وموسومة، ليشكل دليلاً بصرياً لفهم الطبقات وتفاعلها." caption="التنقل بين طبقات الشبكة: دليل بصري لأساسيات نموذج OSI." >}}
 
-### [مقدمة في أساسيات الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#مقدمة-في-أساسيات-الشبكات}
+### [تتبّع الحزم عبر نموذج OSI وتصميم الشبكات](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#مقدمة-في-أساسيات-الشبكات}
 
 - مقدمة في أهمية أساسيات الشبكات
 - نظرة عامة على نموذج OSI ومفاهيم التغليف
@@ -633,12 +633,12 @@ PC-A> tracert 198.51.100.1
 
 | الهدف | الدروس والموضوعات |
 |---|---|
-| 1.1 النموذج المرجعي OSI | [مقدمة في أساسيات الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 النموذج المرجعي OSI | [مقدمة في أساسيات الشبكات](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 الأجهزة المتخصصة والتطبيقات والوظائف | [مقدمة في أجهزة الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/)، [إدارة النطاق الترددي وجودة الخدمة (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 مفاهيم الحوسبة السحابية والاتصال بها | [مفاهيم الحوسبة السحابية والبنية التحتية (بالإنجليزية)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 المنافذ والبروتوكولات والخدمات وأنواع حركة البيانات | [المنافذ والبروتوكولات وخدمات الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 وسائط النقل وأجهزة الإرسال والاستقبال | [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)، [استكشاف مشكلات اتصال الكابلات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 طوبولوجيات الشبكات وبنيتها وأنواعها | [مقدمة في أساسيات الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 طوبولوجيات الشبكات وبنيتها وأنواعها | [مقدمة في أساسيات الشبكات](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 عنونة شبكات IPv4 | [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 بيئات الشبكات الحديثة | [مفاهيم الحوسبة السحابية والبنية التحتية (بالإنجليزية)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/)، [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 تقنيات التوجيه | [تقنيات التوجيه ومفاهيمه](/network-plus/routing-technologies-concepts/) |

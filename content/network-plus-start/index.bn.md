@@ -38,7 +38,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="আন্তঃসংযুক্ত নেটওয়ার্ক নোড দেখানো একটি তথ্যবহুল গ্রাফিক, যা OSI মডেলের স্তর ও তাদের কাজ ব্যাখ্যা করে। প্রতিটি স্তর রঙে আলাদা ও লেবেলযুক্ত, যা স্তরগুলো ও তাদের পারস্পরিক ক্রিয়া বোঝার ভিজ্যুয়াল গাইড তৈরি করে।" caption="নেটওয়ার্ক স্তরগুলো বোঝা: OSI মডেলের মৌলিক বিষয়ের ভিজ্যুয়াল গাইড।" >}}
 
-### [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#নটওযরক-মলক-বষযর-ভমক}
+### [OSI প্যাকেট অনুসরণ ও নেটওয়ার্ক নকশা](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#নটওযরক-মলক-বষযর-ভমক}
 
 - নেটওয়ার্কিং মৌলিক বিষয়ের গুরুত্বের ভূমিকা
 - OSI মডেল ও এনক্যাপসুলেশন ধারণার সংক্ষিপ্ত পরিচয়
@@ -633,12 +633,12 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 
 | উদ্দেশ্য | পাঠ ও বিষয়বস্তু |
 |---|---|
-| 1.1 OSI রেফারেন্স মডেল | [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 OSI রেফারেন্স মডেল | [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 বিশেষায়িত যন্ত্র, অ্যাপ্লিকেশন ও কাজ | [নেটওয়ার্কিং ডিভাইসের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/), [ব্যান্ডউইথ ব্যবস্থাপনা ও QoS (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 ক্লাউডের ধারণা ও সংযোগ | [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 পোর্ট, প্রোটোকল, সেবা ও ট্র্যাফিকের ধরন | [পোর্ট, প্রোটোকল ও নেটওয়ার্ক সেবা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 তথ্য সঞ্চালনের মাধ্যম ও ট্রান্সসিভার | [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), [কেবল সংযোগের সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 টপোলজি, স্থাপত্য ও নেটওয়ার্কের ধরন | [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 টপোলজি, স্থাপত্য ও নেটওয়ার্কের ধরন | [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা](/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 নেটওয়ার্কে ঠিকানা নির্ধারণ | [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 আধুনিক নেটওয়ার্ক পরিবেশ | [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/), [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 রাউটিং প্রযুক্তি | [রাউটিং প্রযুক্তি ও ধারণা](/network-plus/routing-technologies-concepts/) |

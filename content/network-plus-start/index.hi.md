@@ -38,7 +38,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="परस्पर जुड़े नेटवर्क नोड्स दिखाने वाला एक जानकारीपूर्ण ग्राफ़िक, जो OSI मॉडल की परतों और उनके कार्यों को दर्शाता है। हर परत रंग-कोडित और लेबल की गई है, जिससे परतों और उनकी परस्पर क्रियाओं को समझने का दृश्य मार्गदर्शन बनता है।" caption="नेटवर्क परतों को समझना: OSI मॉडल की मूल बातों का दृश्य मार्गदर्शन।" >}}
 
-### [नेटवर्किंग मूल बातों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#नटवरकग-मल-बत-क-परचय}
+### [OSI पैकेट ट्रेसिंग और नेटवर्क डिज़ाइन](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#नटवरकग-मल-बत-क-परचय}
 
 - नेटवर्किंग मूल बातों के महत्व का परिचय
 - OSI मॉडल और एनकैप्सुलेशन अवधारणाओं का अवलोकन
@@ -633,12 +633,12 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 
 | उद्देश्य | पाठ और विषय |
 |---|---|
-| 1.1 OSI संदर्भ मॉडल | [नेटवर्किंग मूल बातों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 OSI संदर्भ मॉडल | [नेटवर्किंग मूल बातों का परिचय](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 उपकरण, ऐप्लिकेशन और कार्य | [नेटवर्किंग उपकरणों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/), [बैंडविड्थ प्रबंधन और QoS (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 क्लाउड की अवधारणाएँ और कनेक्टिविटी | [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 पोर्ट, प्रोटोकॉल, सेवाएँ और ट्रैफ़िक के प्रकार | [पोर्ट, प्रोटोकॉल और नेटवर्क सेवाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 संचरण माध्यम और ट्रांसीवर | [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), [केबल कनेक्टिविटी समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 टोपोलॉजी, संरचनाएँ और नेटवर्क के प्रकार | [नेटवर्किंग मूल बातों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 टोपोलॉजी, संरचनाएँ और नेटवर्क के प्रकार | [नेटवर्किंग मूल बातों का परिचय](/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 नेटवर्क एड्रेसिंग | [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 आधुनिक नेटवर्क परिवेश | [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/), [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 रूटिंग तकनीकें | [रूटिंग तकनीक और अवधारणाएँ](/network-plus/routing-technologies-concepts/) |

@@ -38,7 +38,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਨੈੱਟਵਰਕ ਨੋਡ ਦਿਖਾਉਂਦਾ ਇੱਕ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਗ੍ਰਾਫਿਕ, ਜੋ OSI ਮਾਡਲ ਦੀਆਂ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ। ਹਰ ਪਰਤ ਰੰਗ-ਕੋਡਿਤ ਅਤੇ ਲੇਬਲ ਕੀਤੀ ਹੋਈ ਹੈ, ਜੋ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਪਸੀ ਤਾਲਮੇਲ ਨੂੰ ਸਮਝਣ ਲਈ ਇੱਕ ਦ੍ਰਿਸ਼ ਗਾਈਡ ਬਣਾਉਂਦੀ ਹੈ।" caption="ਨੈੱਟਵਰਕ ਪਰਤਾਂ ਨੂੰ ਸਮਝਣਾ: OSI ਮਾਡਲ ਦੀਆਂ ਬੁਨਿਆਦਾਂ ਦੀ ਦ੍ਰਿਸ਼ ਗਾਈਡ।" >}}
 
-### [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ਨਟਵਰਕਗ-ਬਨਆਦ-ਦ-ਪਰਚ}
+### [OSI ਪੈਕੇਟ ਟ੍ਰੇਸਿੰਗ ਅਤੇ ਨੈੱਟਵਰਕ ਡਿਜ਼ਾਈਨ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ਨਟਵਰਕਗ-ਬਨਆਦ-ਦ-ਪਰਚ}
 
 - ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦੀ ਮਹੱਤਤਾ ਦਾ ਪਰਿਚੈ
 - OSI ਮਾਡਲ ਅਤੇ ਐਨਕੈਪਸੂਲੇਸ਼ਨ ਸੰਕਲਪਾਂ ਦਾ ਸੰਖੇਪ
@@ -633,12 +633,12 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 
 | ਉਦੇਸ਼ | ਪਾਠ ਅਤੇ ਵਿਸ਼ੇ |
 |---|---|
-| 1.1 OSI ਹਵਾਲਾ ਮਾਡਲ | [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.1 OSI ਹਵਾਲਾ ਮਾਡਲ | [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
 | 1.2 ਯੰਤਰ, ਐਪਲੀਕੇਸ਼ਨਾਂ ਅਤੇ ਕੰਮ | [ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/), [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
 | 1.3 ਕਲਾਉਡ ਦੇ ਸੰਕਲਪ ਅਤੇ ਕਨੈਕਟੀਵਿਟੀ | [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.4 ਪੋਰਟਾਂ, ਪ੍ਰੋਟੋਕੋਲ, ਸੇਵਾਵਾਂ ਅਤੇ ਟ੍ਰੈਫਿਕ ਦੀਆਂ ਕਿਸਮਾਂ | [ਪੋਰਟ, ਪ੍ਰੋਟੋਕੋਲ ਅਤੇ ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
 | 1.5 ਸੰਚਾਰ ਮਾਧਿਅਮ ਅਤੇ ਟ੍ਰਾਂਸੀਵਰ | [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
-| 1.6 ਟੋਪੋਲੋਜੀ, ਬਣਤਰ ਅਤੇ ਨੈੱਟਵਰਕ ਦੀਆਂ ਕਿਸਮਾਂ | [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.6 ਟੋਪੋਲੋਜੀ, ਬਣਤਰ ਅਤੇ ਨੈੱਟਵਰਕ ਦੀਆਂ ਕਿਸਮਾਂ | [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/) |
 | 1.7 IPv4 ਨੈੱਟਵਰਕ ਵਿੱਚ ਪਤੇ ਨਿਰਧਾਰਤ ਕਰਨਾ | [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 ਆਧੁਨਿਕ ਨੈੱਟਵਰਕ ਵਾਤਾਵਰਣ | [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/), [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 ਰਾਊਟਿੰਗ ਤਕਨੀਕਾਂ | [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ](/network-plus/routing-technologies-concepts/) |
