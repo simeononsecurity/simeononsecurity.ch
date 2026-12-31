@@ -13,7 +13,7 @@ coverCaption: ""
 
 **CompTIA A+ ਦੀਆਂ 220-1101 ਅਤੇ 220-1102 ਪ੍ਰੀਖਿਆਵਾਂ ਪਾਸ ਕਰਨਾ**
 
-CompTIA A+ ਸ਼ੁਰੂਆਤੀ ਕੰਪਿਊਟਰ ਤਕਨੀਸ਼ੀਅਨਾਂ ਲਈ ਲੋੜੀਂਦੇ ਗਿਆਨ ਅਤੇ ਹੁਨਰਾਂ ਦੀ ਜਾਂਚ ਕਰਦੀ ਹੈ। ਇਹ ਗਾਈਡ ਪੁਰਾਣੀ 220-1101 ਅਤੇ 220-1102 ਲੜੀ ਲਈ ਅਭਿਆਸ, ਪੜ੍ਹਾਈ ਅਤੇ ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ ਦੇ ਸੁਝਾਅ ਸੰਭਾਲਦੀ ਹੈ। ਮੌਜੂਦਾ ਪ੍ਰੀਖਿਆ ਲਈ [CompTIA V15 ਦੇ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) ਵੇਖੋ। ਵਾਊਚਰ ਖਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹਾਈ ਦੀ ਸਮੱਗਰੀ ਅਤੇ ਬੁਕਿੰਗ ਉੱਤੇ 220-1201 (Core 1) ਅਤੇ 220-1202 (Core 2) ਕੋਡ ਜਾਂਚੋ।
+CompTIA A+ ਸ਼ੁਰੂਆਤੀ ਕੰਪਿਊਟਰ ਤਕਨੀਸ਼ੀਅਨਾਂ ਲਈ ਲੋੜੀਂਦੇ ਗਿਆਨ ਅਤੇ ਹੁਨਰਾਂ ਦੀ ਜਾਂਚ ਕਰਦੀ ਹੈ। ਇਹ ਗਾਈਡ ਪੁਰਾਣੀ 220-1101 ਅਤੇ 220-1102 ਲੜੀ ਲਈ ਅਭਿਆਸ, ਪੜ੍ਹਾਈ ਅਤੇ ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ ਦੇ ਸੁਝਾਅ ਸੰਭਾਲਦੀ ਹੈ। ਮੌਜੂਦਾ ਪ੍ਰੀਖਿਆ ਲਈ CompTIA V15 ਦੇ [Core 1 ਪ੍ਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) ਅਤੇ [Core 2 ਪ੍ਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) ਵੇਖੋ। ਵਾਊਚਰ ਖਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹਾਈ ਦੀ ਸਮੱਗਰੀ ਅਤੇ ਬੁਕਿੰਗ ਉੱਤੇ 220-1201 (Core 1) ਅਤੇ 220-1202 (Core 2) ਕੋਡ ਜਾਂਚੋ।
 
 ## CompTIA A+ ਸਰਟੀਫਿਕੇਸ਼ਨ ਦੀ ਜਾਣ-ਪਛਾਣ
 

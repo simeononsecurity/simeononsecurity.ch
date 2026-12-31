@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Com aprovar els exàmens CompTIA A+ 220-1101 i 220-1102**
 
-CompTIA A+ avalua els coneixements i les habilitats dels tècnics informàtics de nivell inicial. Aquesta guia tracta la sèrie anterior, 220-1101 i 220-1102, i conserva els consells sobre pràctica, estudi i preparació de l’examen. Per a la sèrie actual, consulta els [objectius de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Abans de comprar un val, comprova que els materials i la reserva indiquin 220-1201 (Core 1) i 220-1202 (Core 2).
+CompTIA A+ avalua els coneixements i les habilitats dels tècnics informàtics de nivell inicial. Aquesta guia tracta la sèrie anterior, 220-1101 i 220-1102, i conserva els consells sobre pràctica, estudi i preparació de l’examen. Per a la sèrie actual, consulta els objectius de CompTIA V15 del [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) i del [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Abans de comprar un val, comprova que els materials i la reserva indiquin 220-1201 (Core 1) i 220-1202 (Core 2).
 
 ## Visió general de la certificació CompTIA A+
 

@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC : Guide de démarrage"
 date: 2023-04-02
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Découvrez la puissance de PowerShell Desired State Configuration (DSC) pour automatiser et gérer les configurations du système pour un environnement sécurisé et conforme."
@@ -88,9 +88,9 @@ ______
 
 Le National Institute of Standards and Technology (NIST) fournit des lignes directrices pour la gestion de la configuration des systèmes. En particulier, la publication [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) contient une section (CM-2) sur les configurations de base, pertinente pour l'utilisation de DSC. Ces directives soulignent l'importance de maintenir, de surveiller et de contrôler les changements apportés aux configurations du système. PowerShell DSC peut aider les organisations à se conformer à ces directives en fournissant un moyen cohérent et automatisé de gérer les configurations du système.
 
-### Loi fédérale sur la gestion de la sécurité de l'information (FISMA)
+### Loi fédérale de 2014 sur la modernisation de la sécurité de l’information (FISMA) {#loi-fédérale-sur-la-gestion-de-la-sécurité-de-linformation-fisma}
 
-La loi fédérale sur la gestion de la sécurité de l'information [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) exige des agences fédérales qu'elles mettent en œuvre un cadre complet pour garantir l'efficacité de leurs contrôles de sécurité de l'information. La gestion de la configuration est un élément clé de la conformité FISMA, et PowerShell DSC peut jouer un rôle essentiel en aidant les organisations à répondre à ces exigences.
+La [Loi fédérale de 2014 sur la modernisation de la sécurité de l’information (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) impose aux agences fédérales d’élaborer, de documenter et de mettre en œuvre un programme de sécurité de l’information à l’échelle de l’agence. Utilisez PowerShell DSC pour appliquer les paramètres système approuvés dans le cadre de la gestion des configurations.
 ______
 
 ## Conclusion
@@ -102,7 +102,7 @@ ______
 
 - [Documentation officielle de PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [Loi fédérale de 2014 sur la modernisation de la sécurité de l’information (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - framework de test pour PowerShell](https://github.com/pester/Pester)
 - [Guide du débutant pour utiliser le chiffrement afin de protéger les données](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Bonnes pratiques pour installer des correctifs de sécurité sous Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

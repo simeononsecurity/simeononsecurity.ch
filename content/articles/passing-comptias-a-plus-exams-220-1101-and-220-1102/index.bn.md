@@ -13,7 +13,7 @@ coverCaption: ""
 
 **CompTIA A+ 220-1101 ও 220-1102 পরীক্ষা পাস করা**
 
-CompTIA A+ নতুন কম্পিউটার সেবা প্রযুক্তিবিদদের প্রয়োজনীয় জ্ঞান ও দক্ষতা যাচাই করে। এই গাইডে আগের 220-1101 ও 220-1102 সিরিজের ব্যবহারিক অভিজ্ঞতা, পড়াশোনা ও পরীক্ষা দেওয়ার পরামর্শ রয়েছে। বর্তমান পরীক্ষার জন্য [CompTIA V15-এর পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) দেখুন। ভাউচার কেনার আগে পড়ার উপকরণ ও বুকিংয়ে 220-1201 (Core 1) এবং 220-1202 (Core 2) কোড মিলিয়ে নিন।
+CompTIA A+ নতুন কম্পিউটার সেবা প্রযুক্তিবিদদের প্রয়োজনীয় জ্ঞান ও দক্ষতা যাচাই করে। এই গাইডে আগের 220-1101 ও 220-1102 সিরিজের ব্যবহারিক অভিজ্ঞতা, পড়াশোনা ও পরীক্ষা দেওয়ার পরামর্শ রয়েছে। বর্তমান পরীক্ষার জন্য CompTIA V15-এর [Core 1 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) ও [Core 2 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) দেখুন। ভাউচার কেনার আগে পড়ার উপকরণ ও বুকিংয়ে 220-1201 (Core 1) এবং 220-1202 (Core 2) কোড মিলিয়ে নিন।
 
 ## CompTIA A+ সার্টিফিকেশনের পরিচিতি
 

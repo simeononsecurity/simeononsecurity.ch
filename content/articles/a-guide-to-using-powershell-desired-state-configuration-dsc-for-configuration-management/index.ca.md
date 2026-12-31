@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: Una il·lustració amb un terminal PowerShell estilitzat amb símbols abstractes al seu voltant, que representen la gestió de configuració i l'automatització, sobre un fons blau marí intens.
 coverCaption: ''
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 **Una Guia per Utilitzar PowerShell Desired State Configuration (DSC) per a la Gestió de Configuració**
@@ -108,9 +108,9 @@ ______
 
 El National Institute of Standards and Technology (NIST) proporciona directrius per a la gestió de configuració de sistemes. En particular, la publicació [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) conté una secció (CM-2) sobre Configuracions Base, que és rellevant per a l'ús de DSC. Les directrius destaquen la importància de mantenir, monitoritzar i controlar els canvis en les configuracions de sistema. PowerShell DSC pot ajudar les organitzacions a complir aquestes directrius proporcionant una manera consistent i automatitzada de gestionar configuracions de sistema.
 
-### Federal Information Security Management Act (FISMA)
+### Llei federal de modernització de la seguretat de la informació de 2014 (FISMA) {#federal-information-security-management-act-fisma}
 
-La Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) exigeix que les agències federals implementin un marc integral per assegurar l'efectivitat dels seus controls de seguretat de la informació. La gestió de configuració és un component clau per al compliment de FISMA, i PowerShell DSC pot jugar un paper essencial ajudant les organitzacions a complir aquests requisits.
+La [Llei federal de modernització de la seguretat de la informació de 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) obliga les agències federals a elaborar, documentar i implantar un programa de seguretat de la informació per a tota l’agència. Feu servir PowerShell DSC per aplicar la configuració de sistema aprovada com a part de la gestió de la configuració.
 ______
 
 ## Conclusió
@@ -122,7 +122,7 @@ ______
 
 - [Documentació oficial de PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Controls de Seguretat i Privacitat per a Sistemes i Organitzacions Federals](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [Llei federal de modernització de la seguretat de la informació de 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - Marc de Proves per PowerShell](https://github.com/pester/Pester)
 - [Guia per a Principiants sobre l'Ús de Xifrat per a la Protecció de Dades](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Millors Pràctiques per Instal·lar Pegats de Seguretat a Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

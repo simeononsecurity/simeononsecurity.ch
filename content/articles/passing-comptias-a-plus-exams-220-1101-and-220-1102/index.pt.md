@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Como passar nos exames CompTIA A+ 220-1101 e 220-1102**
 
-A certificação CompTIA A+ avalia conhecimentos e habilidades de técnicos de informática em início de carreira. Este guia aborda a série anterior 220-1101 e 220-1102 e preserva as dicas sobre prática, estudo e preparação para a prova. Para a série atual, consulte os [objetivos da CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar um voucher, confira os códigos 220-1201 (Core 1) e 220-1202 (Core 2) no material de estudo e no agendamento.
+A certificação CompTIA A+ avalia conhecimentos e habilidades de técnicos de informática em início de carreira. Este guia aborda a série anterior 220-1101 e 220-1102 e preserva as dicas sobre prática, estudo e preparação para a prova. Para a série atual, consulte os objetivos da CompTIA V15 para [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) e [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar um voucher, confira os códigos 220-1201 (Core 1) e 220-1202 (Core 2) no material de estudo e no agendamento.
 
 ## Visão geral da certificação CompTIA A+
 

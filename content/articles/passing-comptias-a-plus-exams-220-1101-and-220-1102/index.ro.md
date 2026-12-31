@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Promovarea examenelor CompTIA A+ 220-1101 și 220-1102**
 
-CompTIA A+ evaluează cunoștințele și abilitățile tehnicienilor IT la început de carieră. Ghidul descrie seria anterioară 220-1101 și 220-1102 și păstrează sfaturile privind practica, studiul și pregătirea pentru examen. Pentru seria actuală, consultă [obiectivele CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Înainte să cumperi un voucher, verifică dacă materialele și rezervarea indică 220-1201 (Core 1) și 220-1202 (Core 2).
+CompTIA A+ evaluează cunoștințele și abilitățile tehnicienilor IT la început de carieră. Ghidul descrie seria anterioară 220-1101 și 220-1102 și păstrează sfaturile privind practica, studiul și pregătirea pentru examen. Pentru seria actuală, consultă obiectivele CompTIA V15 pentru [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) și [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Înainte să cumperi un voucher, verifică dacă materialele și rezervarea indică 220-1201 (Core 1) și 220-1202 (Core 2).
 
 ## Prezentare generală a certificării CompTIA A+
 

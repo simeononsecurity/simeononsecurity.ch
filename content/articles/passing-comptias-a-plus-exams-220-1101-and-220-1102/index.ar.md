@@ -13,7 +13,7 @@ coverCaption: ""
 
 **اجتياز اختباري CompTIA A+ 220-1101 و220-1102**
 
-تقيس شهادة CompTIA A+ المهارات والمعارف المطلوبة لفنيي الحاسوب المبتدئين. يتناول هذا الدليل السلسلة السابقة 220-1101 و220-1102 ويحفظ نصائحها عن الخبرة العملية والمذاكرة وأداء الاختبار. للتحضير للاختبار الحالي، راجع [أهداف CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) وتحقق من ظهور 220-1201 (Core 1) و220-1202 (Core 2) في مواد الدراسة والحجز قبل شراء قسيمة.
+تقيس شهادة CompTIA A+ المهارات والمعارف المطلوبة لفنيي الحاسوب المبتدئين. يتناول هذا الدليل السلسلة السابقة 220-1101 و220-1102 ويحفظ نصائحها عن الخبرة العملية والمذاكرة وأداء الاختبار. للتحضير للاختبار الحالي، راجع أهداف CompTIA V15 لامتحاني [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) و[Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) وتحقق من ظهور 220-1201 (Core 1) و220-1202 (Core 2) في مواد الدراسة والحجز قبل شراء قسيمة.
 
 ## نظرة عامة على شهادة CompTIA A+
 

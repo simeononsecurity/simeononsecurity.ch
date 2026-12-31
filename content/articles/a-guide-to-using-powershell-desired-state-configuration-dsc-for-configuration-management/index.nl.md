@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC: een startgids"
 date: 2023-04-02
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ontdek de kracht van PowerShell Desired State Configuration (DSC) om systeemconfiguraties te automatiseren en te beheren voor een veilige en conforme omgeving."
@@ -88,9 +88,9 @@ ______
 
 Het National Institute of Standards and Technology (NIST) geeft richtlijnen voor systeemconfiguratiebeheer. Met name bevat de publicatie [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) een sectie (CM-2) over basisconfiguraties, die relevant is voor het gebruik van DSC. De richtlijnen benadrukken het belang van het onderhouden, bewaken en controleren van wijzigingen in systeemconfiguraties. PowerShell DSC kan organisaties helpen aan deze richtlijnen te voldoen door een consistente en geautomatiseerde manier te bieden om systeemconfiguraties te beheren.
 
-### Federal Information Security Management Act (FISMA)
+### Federale wet van 2014 tot modernisering van de informatiebeveiliging (FISMA) {#federal-information-security-management-act-fisma}
 
-De Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) vereist dat federale instanties een uitgebreid kader implementeren om de effectiviteit van hun informatiebeveiligingscontroles te waarborgen. Configuratiebeheer is een belangrijk onderdeel van FISMA-naleving en PowerShell DSC kan een essentiële rol spelen om organisaties te helpen aan deze vereisten te voldoen.
+De [Federale wet van 2014 tot modernisering van de informatiebeveiliging (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) verplicht federale instanties een informatiebeveiligingsprogramma voor de hele organisatie op te stellen, vast te leggen en uit te voeren. Gebruik PowerShell DSC om goedgekeurde systeeminstellingen toe te passen als onderdeel van het configuratiebeheer.
 ______
 
 ## Conclusie
@@ -102,7 +102,7 @@ ______
 
 - [Officiële documentatie van PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [Federale wet van 2014 tot modernisering van de informatiebeveiliging (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - testframework voor PowerShell](https://github.com/pester/Pester)
 - [Een beginnersgids voor versleuteling ter bescherming van gegevens](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Aanbevolen werkwijzen voor het installeren van beveiligingspatches op Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

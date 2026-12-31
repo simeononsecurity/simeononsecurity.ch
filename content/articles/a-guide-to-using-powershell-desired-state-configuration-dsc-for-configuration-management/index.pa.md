@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: ਇੱਕ ਚਿੱਤਰ ਜਿਸ ਵਿੱਚ ਇੱਕ ਸਟਾਈਲਾਈਜ਼ਡ PowerShell ਟਰਮੀਨਲ ਹੈ ਜਿਸਦੇ ਆਲੇ-ਦੁਆਲੇ ਅਬਸਟ੍ਰੈਕਟ ਚਿੰਨ੍ਹਾਂ ਹਨ, ਜੋ ਸੰਰਚਨਾ ਪ੍ਰਬੰਧਨ ਅਤੇ ਆਟੋਮੇਸ਼ਨ ਦਾ ਪ੍ਰਤੀਕ ਹਨ, ਅਤੇ ਇਹ ਗਹਿਰੇ ਨੈਵੀ ਪਿਛੋਕੜ ਦੇ ਖਿਲਾਫ ਸੈਟ ਕੀਤਾ ਗਿਆ ਹੈ।
 coverCaption: ''
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 **PowerShell Desired State Configuration (DSC) ਨੂੰ ਸੰਰਚਨਾ ਪ੍ਰਬੰਧਨ ਲਈ ਵਰਤਣ ਦਾ ਮਾਰਗਦਰਸ਼ਕ**
@@ -108,9 +108,9 @@ ______
 
 National Institute of Standards and Technology (NIST) ਸਿਸਟਮ ਸੰਰਚਨਾ ਪ੍ਰਬੰਧਨ ਲਈ ਮਾਰਗਦਰਸ਼ਕ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ। ਖਾਸ ਕਰਕੇ, [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) ਪ੍ਰਕਾਸ਼ਨ ਵਿੱਚ ਇੱਕ ਭਾਗ (CM-2) ਬੇਸਲਾਈਨ ਸੰਰਚਨਾਵਾਂ ਬਾਰੇ ਹੈ, ਜੋ DSC ਦੀ ਵਰਤੋਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ। ਇਹ ਮਾਰਗਦਰਸ਼ਕ ਸਿਸਟਮ ਸੰਰਚਨਾਵਾਂ ਵਿੱਚ ਬਦਲਾਵਾਂ ਨੂੰ ਬਣਾਈ ਰੱਖਣ, ਨਿਗਰਾਨੀ ਕਰਨ ਅਤੇ ਨਿਯੰਤਰਿਤ ਕਰਨ ਦੀ ਮਹੱਤਤਾ 'ਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। PowerShell DSC ਸੰਗਠਨਾਂ ਨੂੰ ਇਹ ਮਾਰਗਦਰਸ਼ਕ ਪਾਲਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਿਸਟਮ ਸੰਰਚਨਾਵਾਂ ਨੂੰ ਪ੍ਰਬੰਧਿਤ ਕਰਨ ਲਈ ਇੱਕ ਸਥਿਰ ਅਤੇ ਆਟੋਮੇਟ ਤਰੀਕਾ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।
 
-### Federal Information Security Management Act (FISMA)
+### 2014 ਦਾ ਸੰਘੀ ਸੂਚਨਾ ਸੁਰੱਖਿਆ ਆਧੁਨਿਕੀਕਰਨ ਕਾਨੂੰਨ (FISMA) {#federal-information-security-management-act-fisma}
 
-Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) ਫੈਡਰਲ ਏਜੰਸੀਆਂ ਨੂੰ ਆਪਣੀਆਂ ਜਾਣਕਾਰੀ ਸੁਰੱਖਿਆ ਨਿਯੰਤਰਣਾਂ ਦੀ ਪ੍ਰਭਾਵਸ਼ੀਲਤਾ ਯਕੀਨੀ ਬਣਾਉਣ ਲਈ ਇੱਕ ਵਿਸਤ੍ਰਿਤ ਢਾਂਚਾ ਲਾਗੂ ਕਰਨ ਦੀ ਲੋੜ ਰੱਖਦਾ ਹੈ। ਸੰਰਚਨਾ ਪ੍ਰਬੰਧਨ FISMA ਅਨੁਕੂਲਤਾ ਦਾ ਇੱਕ ਮੁੱਖ ਹਿੱਸਾ ਹੈ, ਅਤੇ PowerShell DSC ਸੰਗਠਨਾਂ ਨੂੰ ਇਹ ਲੋੜਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਿੱਚ ਅਹੰਕਾਰਪੂਰਕ ਭੂਮਿਕਾ ਨਿਭਾ ਸਕਦਾ ਹੈ।
+[2014 ਦਾ ਸੰਘੀ ਸੂਚਨਾ ਸੁਰੱਖਿਆ ਆਧੁਨਿਕੀਕਰਨ ਕਾਨੂੰਨ (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) ਅਨੁਸਾਰ ਸੰਘੀ ਏਜੰਸੀਆਂ ਲਈ ਪੂਰੀ ਏਜੰਸੀ ਵਾਸਤੇ ਸੂਚਨਾ ਸੁਰੱਖਿਆ ਪ੍ਰੋਗਰਾਮ ਬਣਾਉਣਾ, ਦਸਤਾਵੇਜ਼ਬੱਧ ਕਰਨਾ ਅਤੇ ਲਾਗੂ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ। ਸੰਰਚਨਾ ਪ੍ਰਬੰਧਨ ਦੇ ਹਿੱਸੇ ਵਜੋਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ ਲਾਗੂ ਕਰਨ ਲਈ PowerShell DSC ਵਰਤੋ।
 ______
 
 ## ਨਤੀਜਾ
@@ -122,7 +122,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) ਅਧਿਕਾਰਿਕ ਦਸਤਾਵੇਜ਼](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - ਫੈਡਰਲ ਜਾਣਕਾਰੀ ਸਿਸਟਮਾਂ ਅਤੇ ਸੰਗਠਨਾਂ ਲਈ ਸੁਰੱਖਿਆ ਅਤੇ ਗੋਪਨੀਯਤਾ ਨਿਯੰਤਰਣ](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [2014 ਦਾ ਸੰਘੀ ਸੂਚਨਾ ਸੁਰੱਖਿਆ ਆਧੁਨਿਕੀਕਰਨ ਕਾਨੂੰਨ (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell ਟੈਸਟਿੰਗ ਫਰੇਮਵਰਕ](https://github.com/pester/Pester)
 - [ਡਾਟਾ ਸੁਰੱਖਿਆ ਲਈ ਇਨਕ੍ਰਿਪਸ਼ਨ ਵਰਤਣ ਦਾ ਸ਼ੁਰੂਆਤੀ ਮਾਰਗਦਰਸ਼ਕ](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [ਵਿੰਡੋਜ਼ 'ਤੇ ਸੁਰੱਖਿਆ ਪੈਚ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਸਰਵੋਤਮ ਅਭਿਆਸ](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

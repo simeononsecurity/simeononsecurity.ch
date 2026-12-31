@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Het halen van CompTIA's A+ examens 220-1101 & 220-1102**
 
-CompTIA A+ toetst de kennis en vaardigheden van beginnende computertechnici. Deze gids behandelt de vorige reeks 220-1101 en 220-1102 en bewaart de adviezen over praktijkervaring, studie en examenvoorbereiding. Raadpleeg voor de huidige examens de [leerdoelen van CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Controleer vóór aankoop van een voucher of je studiemateriaal en reservering 220-1201 (Core 1) en 220-1202 (Core 2) vermelden.
+CompTIA A+ toetst de kennis en vaardigheden van beginnende computertechnici. Deze gids behandelt de vorige reeks 220-1101 en 220-1102 en bewaart de adviezen over praktijkervaring, studie en examenvoorbereiding. Raadpleeg voor de huidige examens de examendoelen van CompTIA V15 voor [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) en [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Controleer vóór aankoop van een voucher of je studiemateriaal en reservering 220-1201 (Core 1) en 220-1202 (Core 2) vermelden.
 
 ## Overzicht van de CompTIA A+ certificering
 

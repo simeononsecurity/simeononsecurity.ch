@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: एक चित्र जिसमें एक स्टाइलिश PowerShell टर्मिनल है, जिसके चारों ओर अमूर्त प्रतीक हैं, जो कॉन्फ़िगरेशन प्रबंधन और स्वचालन का प्रतिनिधित्व करते हैं, गहरे नौसेना रंग की पृष्ठभूमि के खिलाफ।
 coverCaption: ''
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 **कॉन्फ़िगरेशन प्रबंधन के लिए PowerShell Desired State Configuration (DSC) का उपयोग करने के लिए एक मार्गदर्शिका**
@@ -108,9 +108,9 @@ ______
 
 National Institute of Standards and Technology (NIST) सिस्टम कॉन्फ़िगरेशन प्रबंधन के लिए दिशानिर्देश प्रदान करता है। विशेष रूप से, [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) प्रकाशन में आधारभूत कॉन्फ़िगरेशन पर एक अनुभाग (CM-2) है, जो DSC के उपयोग से संबंधित है। दिशानिर्देश सिस्टम कॉन्फ़िगरेशन में परिवर्तनों को बनाए रखने, निगरानी करने और नियंत्रित करने के महत्व पर जोर देते हैं। PowerShell DSC संगठनों को इन दिशानिर्देशों का पालन करने में मदद कर सकता है क्योंकि यह सिस्टम कॉन्फ़िगरेशन को प्रबंधित करने का एक सुसंगत और स्वचालित तरीका प्रदान करता है।
 
-### Federal Information Security Management Act (FISMA)
+### 2014 का संघीय सूचना सुरक्षा आधुनिकीकरण अधिनियम (FISMA) {#federal-information-security-management-act-fisma}
 
-Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) संघीय एजेंसियों को उनके सूचना सुरक्षा नियंत्रणों की प्रभावशीलता सुनिश्चित करने के लिए एक व्यापक ढांचा लागू करने की आवश्यकता करता है। कॉन्फ़िगरेशन प्रबंधन FISMA अनुपालन का एक प्रमुख घटक है, और PowerShell DSC संगठनों को इन आवश्यकताओं को पूरा करने में महत्वपूर्ण भूमिका निभा सकता है।
+[2014 का संघीय सूचना सुरक्षा आधुनिकीकरण अधिनियम (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) के तहत संघीय एजेंसियों को पूरी एजेंसी के लिए सूचना सुरक्षा कार्यक्रम तैयार करना, दस्तावेज़ित करना और लागू करना होता है। कॉन्फ़िगरेशन प्रबंधन के तहत स्वीकृत सिस्टम सेटिंग्स लागू करने के लिए PowerShell DSC का उपयोग करें।
 ______
 
 ## निष्कर्ष
@@ -122,7 +122,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) आधिकारिक दस्तावेज़](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - संघीय सूचना प्रणालियों और संगठनों के लिए सुरक्षा और गोपनीयता नियंत्रण](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [2014 का संघीय सूचना सुरक्षा आधुनिकीकरण अधिनियम (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell परीक्षण फ्रेमवर्क](https://github.com/pester/Pester)
 - [डेटा सुरक्षा के लिए एन्क्रिप्शन का उपयोग करने के लिए शुरुआती मार्गदर्शिका](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows पर सुरक्षा पैच स्थापित करने के लिए सर्वोत्तम प्रथाएँ](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Aprobación de los exámenes A+ de CompTIA 220-1101 y 220-1102**.
 
-CompTIA A+ evalúa los conocimientos y las habilidades de los técnicos informáticos que empiezan su carrera. Esta guía aborda la serie anterior 220-1101 y 220-1102 y conserva sus consejos sobre práctica, estudio y técnicas de examen. Para preparar la serie actual, consulta los [objetivos de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar un vale, comprueba los códigos 220-1201 (Core 1) y 220-1202 (Core 2) en tus materiales y en la reserva.
+CompTIA A+ evalúa los conocimientos y las habilidades de los técnicos informáticos que empiezan su carrera. Esta guía aborda la serie anterior 220-1101 y 220-1102 y conserva sus consejos sobre práctica, estudio y técnicas de examen. Para preparar la serie actual, consulta los objetivos de CompTIA V15 para [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) y [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar un vale, comprueba los códigos 220-1201 (Core 1) y 220-1202 (Core 2) en tus materiales y en la reserva.
 
 ## Descripción general de la certificación CompTIA A+
 

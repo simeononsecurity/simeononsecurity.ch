@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC: Un ghid de pornire"
 date: 2023-04-02
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Explorați puterea PowerShell Desired State Configuration (DSC) pentru a automatiza și gestiona configurațiile de sistem pentru un mediu sigur și conform."
@@ -88,9 +88,9 @@ ______
 
 Institutul Național de Standarde și Tehnologie (NIST) oferă orientări pentru gestionarea configurației sistemului. În special, publicația [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) conține o secțiune (CM-2) despre configurațiile de bază, relevantă pentru utilizarea DSC. Orientările subliniază importanța menținerii, monitorizării și controlului modificărilor aduse configurațiilor de sistem. PowerShell DSC poate ajuta organizațiile să se conformeze acestor orientări, oferind o modalitate coerentă și automatizată de gestionare a configurațiilor de sistem.
 
-### Legea federală privind gestionarea securității informațiilor (FISMA)
+### Legea federală din 2014 privind modernizarea securității informațiilor (FISMA) {#legea-federală-privind-gestionarea-securității-informațiilor-fisma}
 
-Legea federală de gestionare a securității informațiilor [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) impune agențiilor federale să pună în aplicare un cadru cuprinzător pentru a asigura eficacitatea controalelor lor de securitate a informațiilor. Gestionarea configurației este o componentă cheie a conformității cu FISMA, iar PowerShell DSC poate juca un rol esențial pentru a ajuta organizațiile să îndeplinească aceste cerințe.
+[Legea federală din 2014 privind modernizarea securității informațiilor (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) impune agențiilor federale să elaboreze, să documenteze și să implementeze un program de securitate a informațiilor la nivelul întregii agenții. Folosiți PowerShell DSC pentru a aplica setările de sistem aprobate ca parte a gestionării configurațiilor.
 ______
 
 ## Concluzie
@@ -102,7 +102,7 @@ ______
 
 - [Documentația oficială PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [Legea federală din 2014 privind modernizarea securității informațiilor (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - cadru de testare pentru PowerShell](https://github.com/pester/Pester)
 - [Ghid pentru începători privind utilizarea criptării pentru protecția datelor](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Bune practici pentru instalarea actualizărilor de securitate în Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

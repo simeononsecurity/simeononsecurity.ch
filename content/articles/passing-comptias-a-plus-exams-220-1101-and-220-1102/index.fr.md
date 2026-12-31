@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Passer les examens A+ de CompTIA 220-1101 & 220-1102**
 
-CompTIA A+ évalue les connaissances et compétences attendues d’un technicien informatique débutant. Ce guide porte sur l’ancienne série 220-1101 et 220-1102. Il en conserve les conseils sur la pratique, l’étude et la préparation à l’examen. Pour la série actuelle, consultez les [objectifs de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Avant d’acheter un bon d’examen, vérifiez que les supports et la réservation indiquent 220-1201 (Core 1) et 220-1202 (Core 2).
+CompTIA A+ évalue les connaissances et compétences attendues d’un technicien informatique débutant. Ce guide porte sur l’ancienne série 220-1101 et 220-1102. Il en conserve les conseils sur la pratique, l’étude et la préparation à l’examen. Pour la série actuelle, consultez les objectifs de CompTIA V15 pour le [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) et le [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Avant d’acheter un bon d’examen, vérifiez que les supports et la réservation indiquent 220-1201 (Core 1) et 220-1202 (Core 2).
 
 ## Vue d'ensemble de la certification CompTIA A+
 

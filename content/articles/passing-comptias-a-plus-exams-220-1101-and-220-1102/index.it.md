@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Passare gli esami CompTIA A+ 220-1101 e 220-1102**
 
-CompTIA A+ valuta le conoscenze e le competenze richieste ai tecnici informatici alle prime armi. Questa guida tratta la serie precedente 220-1101 e 220-1102 e conserva i consigli su pratica, studio e preparazione all’esame. Per la serie attuale consulta gli [obiettivi CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Prima di acquistare un voucher, verifica che i materiali di studio e la prenotazione riportino 220-1201 (Core 1) e 220-1202 (Core 2).
+CompTIA A+ valuta le conoscenze e le competenze richieste ai tecnici informatici alle prime armi. Questa guida tratta la serie precedente 220-1101 e 220-1102 e conserva i consigli su pratica, studio e preparazione all’esame. Per la serie attuale consulta gli obiettivi CompTIA V15 per [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) e [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Prima di acquistare un voucher, verifica che i materiali di studio e la prenotazione riportino 220-1201 (Core 1) e 220-1202 (Core 2).
 
 ## Panoramica della certificazione CompTIA A+
 

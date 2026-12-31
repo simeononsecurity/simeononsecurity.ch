@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Сдача экзаменов CompTIA A+ 220-1101 и 220-1102**
 
-CompTIA A+ проверяет знания и навыки начинающих специалистов по обслуживанию компьютеров. В этом руководстве описана прежняя серия 220-1101 и 220-1102 и сохранены советы по практике, обучению и подготовке к экзамену. Для действующей серии изучите [требования CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Перед покупкой ваучера проверьте, что в материалах и записи на экзамен указаны 220-1201 (Core 1) и 220-1202 (Core 2).
+CompTIA A+ проверяет знания и навыки начинающих специалистов по обслуживанию компьютеров. В этом руководстве описана прежняя серия 220-1101 и 220-1102 и сохранены советы по практике, обучению и подготовке к экзамену. Для действующей серии изучите требования CompTIA V15 для экзаменов [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) и [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Перед покупкой ваучера проверьте, что в материалах и записи на экзамен указаны 220-1201 (Core 1) и 220-1202 (Core 2).
 
 ## Обзор сертификации CompTIA A+
 

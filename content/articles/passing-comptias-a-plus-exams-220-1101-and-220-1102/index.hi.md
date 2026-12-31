@@ -13,7 +13,7 @@ coverCaption: ""
 
 **CompTIA A+ परीक्षाएँ 220-1101 और 220-1102 पास करना**
 
-CompTIA A+ शुरुआती कंप्यूटर सेवा तकनीशियनों के ज्ञान और कौशल की जाँच करता है। इस गाइड में पुरानी 220-1101 और 220-1102 शृंखला के व्यावहारिक अनुभव, अध्ययन और परीक्षा की तैयारी के सुझाव हैं। मौजूदा परीक्षा के लिए [CompTIA V15 के उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) देखें। वाउचर खरीदने से पहले अध्ययन सामग्री और बुकिंग में 220-1201 (Core 1) और 220-1202 (Core 2) कोड जाँचें।
+CompTIA A+ शुरुआती कंप्यूटर सेवा तकनीशियनों के ज्ञान और कौशल की जाँच करता है। इस गाइड में पुरानी 220-1101 और 220-1102 शृंखला के व्यावहारिक अनुभव, अध्ययन और परीक्षा की तैयारी के सुझाव हैं। मौजूदा परीक्षा के लिए CompTIA V15 के [Core 1 परीक्षा उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) और [Core 2 परीक्षा उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) देखें। वाउचर खरीदने से पहले अध्ययन सामग्री और बुकिंग में 220-1201 (Core 1) और 220-1202 (Core 2) कोड जाँचें।
 
 ## CompTIA A+ प्रमाणन का परिचय
 

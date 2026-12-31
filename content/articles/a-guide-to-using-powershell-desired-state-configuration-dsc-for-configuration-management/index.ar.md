@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: رسم توضيحي يظهر محطة PowerShell بأسلوب مميز مع رموز مجردة حولها، تمثل إدارة التكوين والأتمتة، على خلفية زرقاء داكنة.
 coverCaption: ''
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 **دليل لاستخدام PowerShell Desired State Configuration (DSC) لإدارة التكوين**
@@ -108,9 +108,9 @@ ______
 
 يوفر المعهد الوطني للمعايير والتقنية (NIST) إرشادات لإدارة تكوين النظام. على وجه الخصوص، يحتوي منشور [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) على قسم (CM-2) حول التكوينات الأساسية، وهو ذو صلة باستخدام DSC. تؤكد الإرشادات على أهمية الحفاظ على مراقبة وضبط التغييرات في تكوينات النظام. يمكن لـ PowerShell DSC مساعدة المؤسسات على الامتثال لهذه الإرشادات من خلال توفير طريقة متسقة وآلية لإدارة تكوينات النظام.
 
-### قانون إدارة أمن المعلومات الفيدرالي (FISMA)
+### القانون الفيدرالي لتحديث أمن المعلومات لعام 2014 (FISMA) {#قانون-إدارة-أمن-المعلومات-الفيدرالي-fisma}
 
-يتطلب قانون إدارة أمن المعلومات الفيدرالي [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) من الوكالات الفيدرالية تنفيذ إطار شامل لضمان فعالية ضوابط أمن المعلومات الخاصة بها. إدارة التكوين هي مكون رئيسي للامتثال لـ FISMA، ويمكن لـ PowerShell DSC أن يلعب دورًا أساسيًا في مساعدة المؤسسات على تلبية هذه المتطلبات.
+يُلزم [القانون الفيدرالي لتحديث أمن المعلومات لعام 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) الوكالات الفيدرالية بوضع برنامج لأمن المعلومات يشمل الوكالة بأكملها وتوثيقه وتنفيذه. استخدم PowerShell DSC لتطبيق إعدادات النظام المعتمدة ضمن إدارة التكوين.
 ______
 
 ## الخاتمة
@@ -122,7 +122,7 @@ ______
 
 - [التوثيق الرسمي لـ PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - ضوابط الأمان والخصوصية للأنظمة والمعلومات الفيدرالية](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [قانون إدارة أمن المعلومات الفيدرالي (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [القانون الفيدرالي لتحديث أمن المعلومات لعام 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - إطار اختبار PowerShell](https://github.com/pester/Pester)
 - [دليل المبتدئين لاستخدام التشفير لحماية البيانات](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [أفضل الممارسات لتثبيت تصحيحات الأمان على ويندوز](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

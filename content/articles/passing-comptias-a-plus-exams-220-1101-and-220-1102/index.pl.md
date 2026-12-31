@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Jak zdać egzaminy CompTIA A+ 220-1101 i 220-1102**
 
-CompTIA A+ sprawdza wiedzę i umiejętności początkujących techników komputerowych. Ten poradnik opisuje poprzednią serię 220-1101 i 220-1102 oraz zachowuje wskazówki dotyczące praktyki, nauki i podejścia do egzaminu. Do obecnej serii użyj [zakresu egzaminów CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Przed zakupem kuponu sprawdź w materiałach i rezerwacji kody 220-1201 (Core 1) i 220-1202 (Core 2).
+CompTIA A+ sprawdza wiedzę i umiejętności początkujących techników komputerowych. Ten poradnik opisuje poprzednią serię 220-1101 i 220-1102 oraz zachowuje wskazówki dotyczące praktyki, nauki i podejścia do egzaminu. Do obecnej serii użyj zakresu egzaminów CompTIA V15 [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) i [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Przed zakupem kuponu sprawdź w materiałach i rezerwacji kody 220-1201 (Core 1) i 220-1202 (Core 2).
 
 ## Przegląd certyfikacji CompTIA A+
 

@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Passing CompTIA's A+ Exams 220-1101 & 220-1102**
 
-CompTIA A+ measures the skills and knowledge expected of entry-level computer service technicians. This guide describes the retired 220-1101 and 220-1102 series and preserves its advice on practical experience, study, and test-taking. If you are preparing for the current A+, use the [CompTIA V15 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Check for 220-1201 (Core 1) and 220-1202 (Core 2) on your study materials and booking before buying a voucher.
+CompTIA A+ measures the skills and knowledge expected of entry-level computer service technicians. This guide describes the retired 220-1101 and 220-1102 series and preserves its advice on practical experience, study, and test-taking. If you are preparing for the current A+, use the CompTIA V15 [Core 1 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) and [Core 2 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Check for 220-1201 (Core 1) and 220-1202 (Core 2) on your study materials and booking before buying a voucher.
 
 ## Overview of the CompTIA A+ Certification
 

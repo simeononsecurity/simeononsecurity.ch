@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC: A Starting Guide"
 date: 2023-04-02
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Explore the power of PowerShell Desired State Configuration (DSC) to automate and manage system configurations for a secure and compliant environment."
@@ -88,9 +88,9 @@ ______
 
 The National Institute of Standards and Technology (NIST) provides guidelines for system configuration management. In particular, the [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) publication contains a section (CM-2) on Baseline Configurations, which is relevant to the use of DSC. The guidelines emphasize the importance of maintaining, monitoring, and controlling changes to system configurations. PowerShell DSC can help organizations comply with these guidelines by providing a consistent and automated way to manage system configurations.
 
-### Federal Information Security Management Act (FISMA)
+### Federal Information Security Modernization Act of 2014 (FISMA) {#federal-information-security-management-act-fisma}
 
-The Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) requires federal agencies to implement a comprehensive framework for ensuring the effectiveness of their information security controls. Configuration management is a key component of FISMA compliance, and PowerShell DSC can play an essential role in helping organizations meet these requirements.
+The [Federal Information Security Modernization Act of 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) requires federal agencies to develop, document, and implement an agency-wide information security program. Use PowerShell DSC to apply approved system settings as part of configuration management.
 ______
 
 ## Conclusion
@@ -102,7 +102,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) official documentation](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [Federal Information Security Modernization Act of 2014 (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell Testing Framework](https://github.com/pester/Pester)
 - [A Beginner's Guide to Using Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Best Practices for Installing Security Patches on Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

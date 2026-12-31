@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC：スタートガイド"
 date: 2023-04-02
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "PowerShell Desired State Configuration (DSC)を使用して、安全でコンプライアンスに準拠した環境のためのシステム構成を自動化および管理する方法を説明します。"
@@ -88,9 +88,9 @@ ______
 
 米国国立標準技術研究所（NIST）は、システム構成管理に関するガイドラインを提供しています。特に、[NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) には、DSC の使用に関連するベースライン構成に関するセクション（CM-2）があります。このガイドラインでは、システム構成の変更を維持、監視、制御することの重要性が強調されています。PowerShell DSCは、システム構成を管理するための一貫した自動化された方法を提供することで、組織がこれらのガイドラインに準拠するのを助けることができます。
 
-### 連邦情報セキュリティ管理法(FISMA)
+### 2014年連邦情報セキュリティ近代化法（FISMA） {#連邦情報セキュリティ管理法fisma}
 
-連邦情報セキュリティ管理法 [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)は、連邦政府機関に対して、情報セキュリティ管理の有効性を確保するための包括的な枠組みを導入することを求めています。構成管理は FISMA コンプライアンスの重要な要素であり、PowerShell DSC は、組織がこれらの要件を満たすために不可欠な役割を果たすことができる。
+[2014年連邦情報セキュリティ近代化法（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)は、連邦機関に対し、機関全体を対象とする情報セキュリティプログラムの策定、文書化、実施を義務付けています。構成管理の一環として、PowerShell DSC で承認済みのシステム設定を適用します。
 ______
 
 ## 結論
@@ -102,7 +102,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) の公式ドキュメント](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [2014年連邦情報セキュリティ近代化法（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell 用テストフレームワーク](https://github.com/pester/Pester)
 - [データ保護のための暗号化入門](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows にセキュリティパッチをインストールする際のベストプラクティス](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

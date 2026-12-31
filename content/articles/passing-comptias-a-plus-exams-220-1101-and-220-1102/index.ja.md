@@ -13,7 +13,7 @@ coverCaption: ""
 
 **CompTIAのA+試験220-1101と220-1102に合格する**
 
-CompTIA A+ は、IT サポートの初級技術者に必要な知識と技能を測る資格です。このガイドは旧試験の 220-1101 と 220-1102 を対象に、実習、学習、受験の進め方を紹介します。現行試験の準備には [CompTIA V15 の出題範囲](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) を参照してください。受験バウチャーを購入する前に、教材と予約内容が 220-1201（Core 1）と 220-1202（Core 2）に対応していることを確認します。
+CompTIA A+ は、IT サポートの初級技術者に必要な知識と技能を測る資格です。このガイドは旧試験の 220-1101 と 220-1102 を対象に、実習、学習、受験の進め方を紹介します。現行試験の準備には CompTIA V15 の [Core 1 の出題範囲](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) と [Core 2 の出題範囲](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf) を参照してください。受験バウチャーを購入する前に、教材と予約内容が 220-1201（Core 1）と 220-1202（Core 2）に対応していることを確認します。
 
 ## CompTIA A+認定の概要
 

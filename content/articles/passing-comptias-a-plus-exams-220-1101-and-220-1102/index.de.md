@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Bestehen der CompTIA A+ Prüfungen 220-1101 & 220-1102**
 
-CompTIA A+ prüft die Kenntnisse und Fähigkeiten, die beim Einstieg in den Computerservice erwartet werden. Dieser Leitfaden behandelt die frühere Prüfungsreihe 220-1101 und 220-1102 und enthält ihre Hinweise zu Praxis, Lernen und Prüfungsvorbereitung. Nutze für die aktuelle Prüfung die [Lernziele von CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Prüfe vor dem Kauf eines Gutscheins, ob Lernmaterial und Buchung 220-1201 (Core 1) und 220-1202 (Core 2) nennen.
+CompTIA A+ prüft die Kenntnisse und Fähigkeiten, die beim Einstieg in den Computerservice erwartet werden. Dieser Leitfaden behandelt die frühere Prüfungsreihe 220-1101 und 220-1102 und enthält ihre Hinweise zu Praxis, Lernen und Prüfungsvorbereitung. Nutze für die aktuelle Prüfung die Prüfungsziele von CompTIA V15 für [Core 1](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf) und [Core 2](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Prüfe vor dem Kauf eines Gutscheins, ob Lernmaterial und Buchung 220-1201 (Core 1) und 220-1202 (Core 2) nennen.
 
 ## Überblick über die CompTIA A+ Zertifizierung
 

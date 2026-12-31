@@ -13,7 +13,7 @@ coverCaption: ""
 
 **通过 CompTIA A+ 考试 220-1101 和 220-1102**
 
-CompTIA A+ 考查入门级计算机服务技术人员所需的知识和技能。本指南介绍旧版 220-1101 和 220-1102 系列，保留了实践、学习和应试建议。准备现行考试时，请查阅 [CompTIA V15 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf)。购买考试券前，请核对学习资料和预约中的代码是否为 220-1201（Core 1）和 220-1202（Core 2）。
+CompTIA A+ 考查入门级计算机服务技术人员所需的知识和技能。本指南介绍旧版 220-1101 和 220-1102 系列，保留了实践、学习和应试建议。准备现行考试时，请查阅 CompTIA V15 的 [Core 1 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1201-exam-objectives.pdf)和 [Core 2 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf)。购买考试券前，请核对学习资料和预约中的代码是否为 220-1201（Core 1）和 220-1202（Core 2）。
 
 ## CompTIA A+ 认证概述
 

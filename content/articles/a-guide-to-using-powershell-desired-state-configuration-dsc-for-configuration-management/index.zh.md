@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: 一幅插图，展示了一个风格化的 PowerShell 终端，周围环绕抽象符号，象征配置管理和自动化，背景为深海军蓝色。
 coverCaption: ''
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 **使用 PowerShell 期望状态配置（DSC）进行配置管理指南**
@@ -108,9 +108,9 @@ ______
 
 美国国家标准与技术研究院（NIST）提供了系统配置管理的指南。特别是，[NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) 文档中包含了关于基线配置的章节（CM-2），与 DSC 的使用相关。该指南强调维护、监控和控制系统配置变更的重要性。PowerShell DSC 通过提供一致且自动化的配置管理方式，帮助组织遵守这些指南。
 
-### 联邦信息安全管理法案（FISMA）
+### 2014 年联邦信息安全现代化法（FISMA） {#联邦信息安全管理法案fisma}
 
-联邦信息安全管理法案 [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) 要求联邦机构实施全面框架，以确保其信息安全控制的有效性。配置管理是 FISMA 合规的关键组成部分，PowerShell DSC 在帮助组织满足这些要求方面发挥着重要作用。
+[2014 年联邦信息安全现代化法（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)要求各联邦机构制定、记录并实施覆盖整个机构的信息安全计划。在配置管理中，使用 PowerShell DSC 应用经批准的系统设置。
 ______
 
 ## 结论
@@ -122,7 +122,7 @@ ______
 
 - [PowerShell 期望状态配置（DSC）官方文档](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - 联邦信息系统和组织的安全与隐私控制](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [联邦信息安全管理法案（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
+- [2014 年联邦信息安全现代化法（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell 测试框架](https://github.com/pester/Pester)
 - [数据保护加密初学者指南](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows 安全补丁安装最佳实践](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)
