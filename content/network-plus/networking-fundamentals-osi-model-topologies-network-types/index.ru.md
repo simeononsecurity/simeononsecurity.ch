@@ -8,7 +8,7 @@ genre: ["Технология", "Работа в сети", "ИТ-инфраст
 tags: ["основы сетевых технологий", "Модель OSI", "сетевые топологии", "типы сетей", "инкапсуляция данных", "сетевые уровни", "топология сетки", "звездная топология", "топология шины", "кольцевая топология", "гибридная топология", "одноранговая сеть", "клиент-серверная сеть", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "САН", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "гипервизор", "спутниковые связи", "DSL", "кабельный интернет", "выделенная линия", "метрооптический"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Символьная иллюстрация взаимосвязанных узлов, образующих сеть."
-coverCaption: "Unleashing the Power of Networking Fundamentals."
+coverCaption: "Основы сетевых технологий"
 ---
 
 #### [Вернуться к курсу Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
