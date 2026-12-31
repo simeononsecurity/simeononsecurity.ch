@@ -1,7 +1,7 @@
 ---
 title: "Aggiornamento di sicurezza di Chrome 156: verifica la patch di ottobre"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Verifica il rilascio di sicurezza di Chrome 156 del 27 ottobre su Windows, macOS, Linux e Android. Confronta la build installata, completa un riavvio in sospeso e controlla separatamente i dispositivi gestiti."
@@ -49,6 +49,8 @@ Su **Android**, apri Play Store > icona del profilo > Gestisci app e dispositivo
 Per i browser registrati, usa il **rapporto sulle versioni di Chrome** nella Console di amministrazione Google per individuare le build meno recenti in base al sistema operativo. Apri la vista Browser Versions, seleziona l'unità organizzativa pertinente, controlla la versione secondaria completa ed esporta il CSV se ti serve un elenco operativo dei dispositivi. Google afferma che il rapporto include i browser che hanno inviato dati negli ultimi 28 giorni. Segnala possibili ritardi, soprattutto nei parchi di grandi dimensioni. ([Visualizza i dettagli delle versioni di Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separa l'inventario segnalato dalla verifica in tempo reale.** Controlla l'ora dell'ultimo rapporto e il canale di ogni dispositivo, poi conferma le eccezioni direttamente nel browser o tramite l'inventario degli endpoint gestiti. Google conta separatamente le installazioni distinte di Chrome, come Stable e Beta. I rapporti sui browser richiedono la registrazione e la [reportistica dei browser gestiti](https://support.google.com/chrome/a/answer/9301421?hl=en). L'assenza di un computer dal rapporto non dimostra che sia aggiornato.
+
+**Controlla il canale assegnato e i criteri di versione** prima di registrare un'eccezione. Nelle [impostazioni di aggiornamento di Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), verifica il canale di destinazione dell'unità organizzativa e l'eventuale versione bloccata. Se un dispositivo Windows su Extended Stable segnala una build inferiore all'obiettivo di Stable, confronta prima la versione completa con l'annuncio di Google per Extended Stable. Se dopo il riavvio è ancora indietro rispetto al proprio canale, verifica i criteri prima di chiudere la segnalazione.
 
 ## Verifica separatamente i browser derivati da Chromium
 

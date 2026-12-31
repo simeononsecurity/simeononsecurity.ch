@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156 Sicherheitsupdate: Oktober-Patch überprüfen"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Prüfe das Sicherheitsrelease von Chrome 156 vom 27. Oktober unter Windows, macOS, Linux und Android. Vergleiche den installierten Build, schließe einen ausstehenden Neustart ab und prüfe verwaltete Geräte separat."
@@ -49,6 +49,8 @@ Die [Liste der Desktop-Sicherheitskorrekturen](https://chromereleases.googleblog
 Nutze für registrierte Browser den **Chrome-Versionsbericht** in der Google Admin-Konsole, um ältere Builds nach Betriebssystem zu finden. Öffne die Ansicht Browser Versions, wähle die passende Organisationseinheit, prüfe die vollständige Nebenversion und exportiere die CSV-Datei, wenn du eine Geräteliste benötigst. Laut Google enthält der Bericht Browser, die in den vergangenen 28 Tagen einen Bericht gesendet haben. Google weist auf mögliche Verzögerungen hin, besonders bei großen Flotten. ([Details zu Chrome-Versionen ansehen](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Trenne den gemeldeten Bestand von der Live-Prüfung.** Prüfe den Zeitpunkt des letzten Berichts und den Kanal jedes Geräts. Bestätige Ausreißer anschließend direkt im Browser oder über dein verwaltetes Endpoint-Inventar. Google zählt getrennte Chrome-Installationen wie Stable und Beta separat. Browserberichte erfordern die Registrierung und [Berichte für verwaltete Browser](https://support.google.com/chrome/a/answer/9301421?hl=en). Ein Gerät, das im Bericht fehlt, ist kein Beleg für einen installierten Patch.
+
+**Prüfe den zugewiesenen Updatekanal und die Versionsrichtlinie**, bevor du eine Ausnahme erfasst. Kontrolliere in den [Updateeinstellungen von Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en) den Zielkanal und eine mögliche Versionsbindung der Organisationseinheit. Meldet ein Windows-Gerät mit Extended Stable einen Build unter deinem Stable-Ziel, vergleiche zuerst die vollständige Version mit Googles Ankündigung für Extended Stable. Liegt die Version nach dem Neustart hinter dem eigenen Kanal zurück, prüfe die Richtlinie vor dem Schließen des Tickets.
 
 ## Chromium-Abkömmlinge separat prüfen
 

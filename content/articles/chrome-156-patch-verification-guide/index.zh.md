@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156 安全更新：验证 10 月补丁"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "检查 Windows、macOS、Linux 和 Android 上 10 月 27 日发布的 Chrome 156 安全版本。对比已安装的构建版本，完成待处理的重启，并单独检查受管理设备。"
@@ -29,7 +29,7 @@ Google 于 2026 年 10 月 27 日发布了以下 Stable 渠道版本。桌面版
 
 *此表仅适用于 10 月 27 日的版本，不是永久目标版本。后续安全更新请查看当前的 [Chrome Releases 信息流](https://chromereleases.googleblog.com/)。* Google 表示，桌面版推出需要“未来几天或几周”，Android 构建版本将在接下来几天内进入 Google Play。即使更新正在分阶段推出，版本低于表中编号的设备仍需检查。([桌面版通知](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)，[Android 通知](https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html))
 
-[桌面版安全修复列表](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)将四个已报告的问题标为 **Critical**：FileSystem 内存损坏 [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306)、FileAPI 输入验证不当 CVE-2026-118331、Skia 输入验证不当 CVE-2026-118348，以及 Layout use-after-free CVE-2026-118344。同一通知还列出了其他 **High** 和 **Medium** 级 CVE。52 表示此版本包含的安全修复数量，并不表示有 52 起经独立验证的漏洞利用报告。([NVD 记录](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
+[桌面版安全修复列表](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)将四个已报告的问题标为 **Critical**：FileSystem 内存损坏 [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306)、FileAPI 输入验证不当 CVE-2026-118331、Skia 输入验证不当 CVE-2026-118348，以及 Layout 释放后使用漏洞 CVE-2026-118344。同一通知还列出了其他 **High** 和 **Medium** 级 CVE。52 表示此版本包含的安全修复数量，并不表示有 52 起经独立验证的漏洞利用报告。([NVD 记录](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
 
 **版本通知没有声称所列漏洞正遭到主动利用。**警告针对的是信息披露时间：“在大多数用户收到修复之前，问题详情和链接的访问权限可能会受到限制。”不要把问题详情访问受限当作漏洞遭到利用的证据。([桌面版通知](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html))
 
@@ -49,6 +49,8 @@ Google 于 2026 年 10 月 27 日发布了以下 Stable 渠道版本。桌面版
 对于已注册的浏览器，请使用 Google 管理控制台中的 **Chrome versions report**，按操作系统查找较旧的构建版本。打开 Browser Versions 视图，选择相关组织单位，检查完整的次版本号；如果需要逐台处理清单，请导出 CSV。Google 表示，该报告包含过去 28 天内提交过报告的浏览器。Google 还提示报告可能延迟，尤其是在大型设备群中。([查看 Chrome 版本详情](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **将报告的清单与实时验证分开。**检查每台设备的最后报告时间和渠道，然后直接在浏览器中或通过受管理终端清单确认异常情况。Google 会分别统计 Stable 和 Beta 等不同的 Chrome 安装。浏览器报告需要先注册，并启用[受管理浏览器报告](https://support.google.com/chrome/a/answer/9301421?hl=en)。设备未出现在报告中，并不能证明它已安装补丁。
+
+登记例外前，**检查分配的更新渠道和版本策略**。在 [Chrome Enterprise 更新设置](https://support.google.com/chrome/a/answer/9838774?hl=en)中，核对组织部门的目标渠道及是否锁定了版本。若使用 Extended Stable 的 Windows 设备报告的内部版本低于 Stable 目标，请先将完整版本号与 Google 的 Extended Stable 公告对照。重启后若仍落后于本渠道，请检查更新策略，再关闭工单。
 
 ## 单独检查 Chromium 衍生浏览器
 

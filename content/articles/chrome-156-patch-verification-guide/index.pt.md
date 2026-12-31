@@ -1,7 +1,7 @@
 ---
 title: "Atualização de segurança do Chrome 156: verificar a correção de outubro"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Verifique a versão de segurança do Chrome 156 de 27 de outubro em Windows, macOS, Linux e Android. Compare a compilação instalada, conclua um reinício pendente e verifique os dispositivos geridos separadamente."
@@ -49,6 +49,8 @@ No **Android**, abra Play Store > ícone do perfil > Gerir aplicações e dispos
 Para os navegadores inscritos, utilize o **relatório de versões do Chrome** na consola de administração da Google para encontrar compilações antigas por sistema operativo. Abra a vista Browser Versions, selecione a unidade organizacional relevante, verifique o número de versão secundária completo e exporte o CSV se precisar de uma lista de dispositivos para tratar. Segundo a Google, o relatório inclui navegadores que enviaram relatórios nos 28 dias anteriores. A Google também refere possíveis atrasos, sobretudo em frotas grandes. ([Consultar os detalhes da versão do Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separe o inventário comunicado da verificação em tempo real.** Analise a hora do último relatório e o canal de cada dispositivo e confirme os casos atípicos diretamente no navegador ou através do inventário de endpoints geridos. A Google conta separadamente instalações distintas do Chrome, como Stable e Beta. Os relatórios de navegador exigem inscrição e [relatórios de navegadores geridos](https://support.google.com/chrome/a/answer/9301421?hl=en). A ausência de um computador no relatório não prova que tenha a correção.
+
+**Confira o canal de atualização atribuído e a política de versão** antes de registrar uma exceção. Nas [configurações de atualização do Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), verifique o canal de destino da unidade organizacional e se há uma versão fixada. Se um dispositivo Windows no Extended Stable informar um build inferior à meta do Stable, compare primeiro a versão completa com o comunicado do Google para o Extended Stable. Se ainda estiver atrasado em relação ao próprio canal após reiniciar, revise a política antes de encerrar o chamado.
 
 ## Verificar separadamente os navegadores derivados do Chromium
 

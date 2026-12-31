@@ -1,7 +1,7 @@
 ---
 title: "Mise à jour de sécurité de Chrome 156 : vérifier le correctif d’octobre"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Vérifiez la version de sécurité de Chrome 156 du 27 octobre sur Windows, macOS, Linux et Android. Comparez la version installée, terminez un redémarrage en attente et contrôlez séparément les appareils gérés."
@@ -49,6 +49,8 @@ Sur **Android**, ouvrez Play Store > icône du profil > Gérer les applications 
 Pour les navigateurs inscrits, utilisez le **rapport sur les versions de Chrome** de la console d’administration Google pour repérer les anciens builds par système d’exploitation. Ouvrez la vue Browser Versions, sélectionnez l’unité organisationnelle concernée, examinez le numéro complet de version mineure et exportez le CSV si vous avez besoin d’une liste d’appareils à traiter. Selon Google, le rapport inclut les navigateurs ayant transmis des rapports au cours des 28 derniers jours. Google signale des retards possibles, surtout pour les grands parcs. ([Consulter les détails de version de Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Distinguez l’inventaire déclaré de la vérification en direct.** Examinez l’heure du dernier rapport et le canal de chaque appareil, puis confirmez les cas atypiques directement dans le navigateur ou via l’inventaire des terminaux gérés. Google comptabilise séparément les installations distinctes de Chrome, telles que Stable et Beta. Le reporting de navigateur exige l’inscription et l’activation du [reporting des navigateurs gérés](https://support.google.com/chrome/a/answer/9301421?hl=en). L’absence d’une machine dans un rapport ne prouve pas qu’elle dispose du correctif.
+
+**Vérifiez le canal attribué et la règle de version** avant de déclarer une exception. Dans les [paramètres de mise à jour de Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), vérifiez le canal cible de l’unité organisationnelle et la version éventuellement imposée. Si un poste Windows sur Extended Stable signale un numéro de build inférieur à l’objectif du canal Stable, comparez d’abord sa version complète avec l’avis de Google pour Extended Stable. S’il reste en retard sur son propre canal après le redémarrage, vérifiez la règle avant de clore le ticket.
 
 ## Vérifier séparément les navigateurs dérivés de Chromium
 

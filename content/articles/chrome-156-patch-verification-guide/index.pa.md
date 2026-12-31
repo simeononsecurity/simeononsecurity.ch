@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156 ਸੁਰੱਖਿਆ ਅੱਪਡੇਟ: ਅਕਤੂਬਰ ਪੈਚ ਦੀ ਜਾਂਚ"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Windows, macOS, Linux ਅਤੇ Android ਉੱਤੇ 27 ਅਕਤੂਬਰ ਦਾ Chrome 156 ਸੁਰੱਖਿਆ ਰਿਲੀਜ਼ ਜਾਂਚੋ। ਇੰਸਟਾਲ ਕੀਤੇ ਬਿਲਡ ਨਾਲ ਤੁਲਨਾ ਕਰੋ, ਬਾਕੀ ਰੀਸਟਾਰਟ ਪੂਰਾ ਕਰੋ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਡਿਵਾਈਸਾਂ ਦੀ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਜਾਂਚ ਕਰੋ।"
@@ -29,7 +29,7 @@ Google ਨੇ 27 ਅਕਤੂਬਰ 2026 ਨੂੰ Stable ਚੈਨਲ ਦੇ �
 
 *ਇਸ ਟੇਬਲ ਨੂੰ 27 ਅਕਤੂਬਰ ਦੇ ਰਿਲੀਜ਼ ਲਈ ਵਰਤੋ, ਸਥਾਈ ਟੀਚਾ ਵਰਜਨ ਵਜੋਂ ਨਹੀਂ। ਅਗਲੇ ਸੁਰੱਖਿਆ ਅੱਪਡੇਟਾਂ ਲਈ ਮੌਜੂਦਾ [Chrome Releases ਫੀਡ](https://chromereleases.googleblog.com/) ਵੇਖੋ।* Google ਨੇ ਕਿਹਾ ਕਿ ਡੈਸਕਟਾਪ ਰੋਲਆਉਟ ਵਿੱਚ “ਅਗਲੇ ਕੁਝ ਦਿਨ ਜਾਂ ਹਫ਼ਤੇ” ਲੱਗਣਗੇ ਅਤੇ Android ਬਿਲਡ ਅਗਲੇ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ Google Play ਉੱਤੇ ਪਹੁੰਚੇਗਾ। ਪੜਾਅਵਾਰ ਰੋਲਆਉਟ ਦੌਰਾਨ ਵੀ, ਟੇਬਲ ਵਿੱਚ ਦਿੱਤੇ ਬਿਲਡ ਤੋਂ ਪੁਰਾਣਾ ਵਰਜਨ ਚਲਾ ਰਹੇ ਡਿਵਾਈਸ ਦੀ ਜਾਂਚ ਕਰੋ। ([ਡੈਸਕਟਾਪ ਨੋਟਿਸ](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html), [Android ਨੋਟਿਸ](https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html))
 
-[ਡੈਸਕਟਾਪ ਸੁਰੱਖਿਆ ਸੁਧਾਰਾਂ ਦੀ ਸੂਚੀ](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html) ਚਾਰ ਰਿਪੋਰਟ ਕੀਤੀਆਂ ਖਾਮੀਆਂ ਨੂੰ **Critical** ਦਰਜਾ ਦਿੰਦੀ ਹੈ: FileSystem ਵਿੱਚ ਮੈਮੋਰੀ ਨੁਕਸਾਨ [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306), FileAPI ਵਿੱਚ ਗਲਤ ਇਨਪੁੱਟ ਜਾਂਚ CVE-2026-118331, Skia ਵਿੱਚ ਗਲਤ ਇਨਪੁੱਟ ਜਾਂਚ CVE-2026-118348, ਅਤੇ Layout ਵਿੱਚ use-after-free CVE-2026-118344। ਉਸੇ ਨੋਟਿਸ ਵਿੱਚ **High** ਅਤੇ **Medium** ਪੱਧਰ ਦੇ ਹੋਰ CVE ਵੀ ਹਨ। 52 ਦਾ ਅੰਕ ਰਿਲੀਜ਼ ਵਿੱਚ ਸੁਰੱਖਿਆ ਸੁਧਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ, ਸੁਤੰਤਰ ਤੌਰ ਉੱਤੇ ਪੁਸ਼ਟੀ ਕੀਤੀਆਂ 52 ਸ਼ੋਸ਼ਣ ਰਿਪੋਰਟਾਂ ਨਹੀਂ। ([NVD ਰਿਕਾਰਡ](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
+[ਡੈਸਕਟਾਪ ਸੁਰੱਖਿਆ ਸੁਧਾਰਾਂ ਦੀ ਸੂਚੀ](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html) ਚਾਰ ਰਿਪੋਰਟ ਕੀਤੀਆਂ ਖਾਮੀਆਂ ਨੂੰ **Critical** ਦਰਜਾ ਦਿੰਦੀ ਹੈ: FileSystem ਵਿੱਚ ਮੈਮੋਰੀ ਨੁਕਸਾਨ [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306), FileAPI ਵਿੱਚ ਗਲਤ ਇਨਪੁੱਟ ਜਾਂਚ CVE-2026-118331, Skia ਵਿੱਚ ਗਲਤ ਇਨਪੁੱਟ ਜਾਂਚ CVE-2026-118348, ਅਤੇ Layout ਵਿੱਚ ਖਾਲੀ ਕੀਤੀ ਮੈਮੋਰੀ ਵਰਤਣ ਦੀ ਖਾਮੀ CVE-2026-118344। ਉਸੇ ਨੋਟਿਸ ਵਿੱਚ **High** ਅਤੇ **Medium** ਪੱਧਰ ਦੇ ਹੋਰ CVE ਵੀ ਹਨ। 52 ਦਾ ਅੰਕ ਰਿਲੀਜ਼ ਵਿੱਚ ਸੁਰੱਖਿਆ ਸੁਧਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ, ਸੁਤੰਤਰ ਤੌਰ ਉੱਤੇ ਪੁਸ਼ਟੀ ਕੀਤੀਆਂ 52 ਸ਼ੋਸ਼ਣ ਰਿਪੋਰਟਾਂ ਨਹੀਂ। ([NVD ਰਿਕਾਰਡ](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
 
 **ਰਿਲੀਜ਼ ਨੋਟਿਸ ਇਹ ਨਹੀਂ ਕਹਿੰਦਾ ਕਿ ਸੂਚੀਬੱਧ ਕਮਜ਼ੋਰੀਆਂ ਦਾ ਸਰਗਰਮੀ ਨਾਲ ਸ਼ੋਸ਼ਣ ਹੋ ਰਿਹਾ ਹੈ।** ਚੇਤਾਵਨੀ ਜਾਣਕਾਰੀ ਜਾਰੀ ਕਰਨ ਦੇ ਸਮੇਂ ਬਾਰੇ ਹੈ: “ਜ਼ਿਆਦਾਤਰ ਵਰਤੋਂਕਾਰਾਂ ਨੂੰ ਸੁਧਾਰ ਮਿਲਣ ਤੱਕ ਬੱਗਾਂ ਦੇ ਵੇਰਵਿਆਂ ਅਤੇ ਲਿੰਕਾਂ ਤੱਕ ਪਹੁੰਚ ਸੀਮਿਤ ਰਹਿ ਸਕਦੀ ਹੈ।” ਸੀਮਿਤ ਵੇਰਵਿਆਂ ਨੂੰ ਸ਼ੋਸ਼ਣ ਦਾ ਸਬੂਤ ਨਾ ਸਮਝੋ। ([ਡੈਸਕਟਾਪ ਨੋਟਿਸ](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html))
 
@@ -50,6 +50,8 @@ Google ਨੇ 27 ਅਕਤੂਬਰ 2026 ਨੂੰ Stable ਚੈਨਲ ਦੇ �
 
 **ਰਿਪੋਰਟ ਕੀਤੇ ਇਨਵੈਂਟਰੀ ਨੂੰ ਸਿੱਧੀ ਜਾਂਚ ਤੋਂ ਵੱਖ ਰੱਖੋ।** ਹਰ ਡਿਵਾਈਸ ਦਾ ਆਖ਼ਰੀ ਰਿਪੋਰਟ ਸਮਾਂ ਅਤੇ ਚੈਨਲ ਵੇਖੋ, ਫਿਰ ਅਪਵਾਦਾਂ ਦੀ ਪੁਸ਼ਟੀ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਿੱਧੀ ਜਾਂ ਪ੍ਰਬੰਧਿਤ ਐਂਡਪੌਇੰਟ ਇਨਵੈਂਟਰੀ ਰਾਹੀਂ ਕਰੋ। Google Stable ਅਤੇ Beta ਵਰਗੀਆਂ ਵੱਖਰੀਆਂ Chrome ਇੰਸਟਾਲੇਸ਼ਨਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਗਿਣਦਾ ਹੈ। ਬ੍ਰਾਊਜ਼ਰ ਰਿਪੋਰਟਿੰਗ ਲਈ ਨਾਮ ਦਰਜ ਕਰਨਾ ਅਤੇ [ਪ੍ਰਬੰਧਿਤ ਬ੍ਰਾਊਜ਼ਰ ਰਿਪੋਰਟਿੰਗ](https://support.google.com/chrome/a/answer/9301421?hl=en) ਲਾਜ਼ਮੀ ਹੈ। ਰਿਪੋਰਟ ਵਿੱਚ ਮਸ਼ੀਨ ਨਾ ਹੋਣਾ ਇਸ ਗੱਲ ਦਾ ਸਬੂਤ ਨਹੀਂ ਕਿ ਉਸ ਉੱਤੇ ਪੈਚ ਹੈ।
 
+ਛੋਟ ਦਰਜ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ **ਨਿਰਧਾਰਤ ਅੱਪਡੇਟ ਚੈਨਲ ਅਤੇ ਵਰਜਨ ਨੀਤੀ ਦੀ ਜਾਂਚ ਕਰੋ**। [Chrome Enterprise ਦੀਆਂ ਅੱਪਡੇਟ ਸੈਟਿੰਗਾਂ](https://support.google.com/chrome/a/answer/9838774?hl=en) ਵਿੱਚ ਸੰਗਠਨਾਤਮਕ ਇਕਾਈ ਦਾ ਟੀਚਾ ਚੈਨਲ ਅਤੇ ਬੰਨ੍ਹਿਆ ਹੋਇਆ ਵਰਜਨ ਵੇਖੋ। ਜੇ Extended Stable ਵਾਲੇ Windows ਜੰਤਰ ਦਾ ਬਿਲਡ Stable ਟੀਚੇ ਤੋਂ ਘੱਟ ਹੈ, ਤਾਂ ਪਹਿਲਾਂ ਪੂਰਾ ਵਰਜਨ Google ਦੀ Extended Stable ਸੂਚਨਾ ਨਾਲ ਮਿਲਾਓ। ਮੁੜ ਚਾਲੂ ਕਰਨ ਮਗਰੋਂ ਵੀ ਜੰਤਰ ਆਪਣੇ ਚੈਨਲ ਤੋਂ ਪਿੱਛੇ ਹੈ ਤਾਂ ਟਿਕਟ ਬੰਦ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਅੱਪਡੇਟ ਨੀਤੀ ਜਾਂਚੋ।
+
 ## Chromium ਤੋਂ ਬਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵੱਖਰੇ ਜਾਂਚੋ
 
 **Chrome ਵਰਜਨ ਟੇਬਲ Google Chrome ਲਈ ਹੈ।** Microsoft Edge, Brave ਅਤੇ Chromium-ਆਧਾਰਿਤ ਹੋਰ ਬ੍ਰਾਊਜ਼ਰਾਂ ਦੇ ਆਪਣੇ ਪੈਕੇਜ, ਰਿਲੀਜ਼ ਨੰਬਰ ਅਤੇ ਅੱਪਡੇਟ ਸਮਾਂ-ਸਾਰਣੀਆਂ ਹਨ। Chrome ਦਾ ਐਲਾਨ ਉਹਨਾਂ ਦੀ ਪੈਚ ਸਥਿਤੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦਾ। ਸੰਬੰਧਿਤ Chromium ਸੁਧਾਰਾਂ ਲਈ ਹਰ ਬ੍ਰਾਊਜ਼ਰ ਦਾ ਇੰਸਟਾਲ ਵਰਜਨ ਅਤੇ ਆਪਣੀ ਸੁਰੱਖਿਆ ਸਲਾਹ ਜਾਂ ਰਿਲੀਜ਼ ਨੋਟ ਜਾਂਚੋ। Edge ਜਾਂ Brave ਦੇ ਵਰਜਨ ਦੀ Chrome 156.0.8078.73 ਨਾਲ ਸਿੱਧੀ ਤੁਲਨਾ ਕਰਕੇ ਉਸਨੂੰ ਪੈਚ ਹੋਇਆ ਨਾ ਕਹੋ।
@@ -60,7 +62,7 @@ Google ਨੇ 27 ਅਕਤੂਬਰ 2026 ਨੂੰ Stable ਚੈਨਲ ਦੇ �
 
 - [Chrome Releases: ਡੈਸਕਟਾਪ Stable Channel ਅੱਪਡੇਟ, 27 ਅਕਤੂਬਰ 2026](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)। ਡੈਸਕਟਾਪ ਬਿਲਡ, 52 ਸੁਧਾਰ, CVE ਅਤੇ ਵਿਕਰੇਤਾ ਦੀ ਜਾਣਕਾਰੀ-ਪ੍ਰਕਾਸ਼ਨਾ ਵਾਲੀ ਭਾਸ਼ਾ।
 - [Chrome Releases: Android ਲਈ Chrome ਅੱਪਡੇਟ, 27 ਅਕਤੂਬਰ 2026](https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html)। Android ਬਿਲਡ ਅਤੇ ਸੰਬੰਧਿਤ ਡੈਸਕਟਾਪ ਸੁਧਾਰਾਂ ਬਾਰੇ ਸ਼ਰਤ।
-- [Chromium issue tracker: M156 ਸੁਰੱਖਿਆ ਸੁਧਾਰ ਖੋਜ](https://issues.chromium.org/issues?q=customfield1223088:1-M156)। ਡੈਸਕਟਾਪ ਐਲਾਨ ਦਾ ਲਿੰਕ। ਵੱਖਰੇ ਮੁੱਦਿਆਂ ਦੇ ਵੇਰਵਿਆਂ ਤੱਕ ਪਹੁੰਚ ਜਾਣਕਾਰੀ ਜਾਰੀ ਕਰਨ ਦੀਆਂ ਪਾਬੰਦੀਆਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
+- [Chromium ਦਾ ਸਮੱਸਿਆ ਰਜਿਸਟਰ: M156 ਸੁਰੱਖਿਆ ਸੁਧਾਰ ਖੋਜ](https://issues.chromium.org/issues?q=customfield1223088:1-M156)। ਡੈਸਕਟਾਪ ਐਲਾਨ ਦਾ ਲਿੰਕ। ਵੱਖਰੇ ਮੁੱਦਿਆਂ ਦੇ ਵੇਰਵਿਆਂ ਤੱਕ ਪਹੁੰਚ ਜਾਣਕਾਰੀ ਜਾਰੀ ਕਰਨ ਦੀਆਂ ਪਾਬੰਦੀਆਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
 - [NVD: CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306) ਅਤੇ [CVE-2026-118331](https://nvd.nist.gov/vuln/detail/CVE-2026-118331)। ਕਮਜ਼ੋਰੀਆਂ ਦੇ ਵੇਰਵੇ ਅਤੇ ਪ੍ਰਭਾਵਿਤ Chrome ਵਰਜਨ। ਉੱਪਰ ਦਿੱਤੇ ਗੰਭੀਰਤਾ ਪੱਧਰ Google ਦੇ ਨੋਟਿਸ ਅਨੁਸਾਰ ਹਨ, NVD CVSS ਮੁਲਾਂਕਣ ਅਨੁਸਾਰ ਨਹੀਂ।
 - [Google Chrome ਮਦਦ: ਕੰਪਿਊਟਰ ਉੱਤੇ Chrome ਅੱਪਡੇਟ ਕਰੋ](https://support.google.com/chrome/answer/95414?co=GENIE.Platform%3DDesktop&hl=en) ਅਤੇ [Android ਉੱਤੇ](https://support.google.com/chrome/answer/95414?co=GENIE.Platform%3DAndroid&hl=en)। ਅੱਪਡੇਟ ਜਾਂਚ ਅਤੇ ਵਰਜਨ ਮੀਨੂ ਰਸਤੇ।
 - [Chrome Enterprise ਮਦਦ: Chrome ਵਰਜਨ ਵੇਰਵੇ ਵੇਖੋ](https://support.google.com/chrome/a/answer/10025748?hl=en) ਅਤੇ [ਪ੍ਰਬੰਧਿਤ ਬ੍ਰਾਊਜ਼ਰ ਰਿਪੋਰਟਿੰਗ ਚਾਲੂ ਕਰੋ](https://support.google.com/chrome/a/answer/9301421?hl=en)। ਫਲੀਟ ਰਿਪੋਰਟਿੰਗ ਦੀਆਂ ਲੋੜਾਂ ਅਤੇ ਸੀਮਾਵਾਂ।

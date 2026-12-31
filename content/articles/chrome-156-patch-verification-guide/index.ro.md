@@ -1,7 +1,7 @@
 ---
 title: "Actualizare de securitate Chrome 156: verifică patch-ul din octombrie"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Verifică versiunea de securitate Chrome 156 din 27 octombrie pe Windows, macOS, Linux și Android. Compară buildul instalat, finalizează repornirea în așteptare și verifică separat dispozitivele gestionate."
@@ -49,6 +49,8 @@ Pe **Android**, deschide Play Store > pictograma profilului > Gestionează aplic
 Pentru browserele înscrise, folosește **raportul versiunilor Chrome** din consola de administrare Google pentru a găsi builduri mai vechi în funcție de sistemul de operare. Deschide vizualizarea Browser Versions, selectează unitatea organizațională relevantă, inspectează versiunea minoră completă și exportă fișierul CSV dacă ai nevoie de o listă de lucru pe dispozitive. Google spune că raportul include browserele care au trimis rapoarte în ultimele 28 de zile. Menționează posibile întârzieri, mai ales în flotele mari. ([Vezi detalii despre versiunile Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separă inventarul raportat de verificarea în timp real.** Verifică ora ultimului raport și canalul fiecărui dispozitiv, apoi confirmă excepțiile direct în browser sau prin inventarul endpointurilor gestionate. Google numără separat instalările distincte de Chrome, precum Stable și Beta. Raportarea browserelor necesită înscrierea și activarea [raportării browserelor gestionate](https://support.google.com/chrome/a/answer/9301421?hl=en). Absența unui calculator din raport nu dovedește că are patch-ul instalat.
+
+**Verifică canalul de actualizare atribuit și politica de versiune** înainte de a înregistra o excepție. În [setările de actualizare Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), verifică canalul țintă al unității organizaționale și dacă versiunea a fost fixată. Dacă un dispozitiv Windows din canalul Extended Stable raportează o versiune sub ținta Stable, compară mai întâi versiunea completă cu anunțul Google pentru Extended Stable. Dacă versiunea rămâne în urma propriului canal după repornire, verifică politica înainte de a închide tichetul.
 
 ## Verifică separat browserele derivate din Chromium
 

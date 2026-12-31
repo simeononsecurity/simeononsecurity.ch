@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156 Security Update: Verify the October 2026 Patch"
 date: 2026-10-28
-lastmod: 2026-10-28
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Check the October 27 Chrome 156 security release on Windows, macOS, Linux, and Android. Compare the installed build, finish a pending relaunch, and check managed devices separately."
@@ -49,6 +49,8 @@ On **Android**, open Play Store > profile icon > Manage apps & device, then upda
 For enrolled browsers, use the Google Admin console's **Chrome versions report** to find older builds by operating system. Open the Browser Versions view, select the relevant organizational unit, inspect the full minor version, and export the CSV if you need a device-by-device worklist. Google says the report includes browsers with reports in the previous 28 days. It notes potential reporting delay, especially for large fleets. ([View Chrome version details](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separate reported inventory from live verification.** Review each device's last report time and channel, then confirm outliers directly in the browser or through your managed endpoint inventory. Google counts separate Chrome installations, such as Stable and Beta, separately. Browser reporting requires enrollment and [managed browser reporting](https://support.google.com/chrome/a/answer/9301421?hl=en). A machine missing from a report is not evidence of a patched installation.
+
+**Check the assigned update channel and version policy** before filing an exception. In [Chrome Enterprise update settings](https://support.google.com/chrome/a/answer/9838774?hl=en), check the organizational unit's target channel and any version pin. For example, when a Windows device on Extended Stable reports a build below your Stable target, compare its full version with Google's Extended Stable notice first. If it is behind its own channel after relaunch, check its update policy before closing the ticket.
 
 ## Check Chromium derivatives separately
 

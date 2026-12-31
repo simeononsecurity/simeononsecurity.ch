@@ -1,7 +1,7 @@
 ---
 title: "Actualización de seguridad de Chrome 156: verifica el parche de octubre"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Comprueba la versión de seguridad de Chrome 156 del 27 de octubre en Windows, macOS, Linux y Android. Compara la compilación instalada, completa un reinicio pendiente y revisa por separado los dispositivos administrados."
@@ -49,6 +49,8 @@ En **Android**, abre Play Store > icono del perfil > Gestionar apps y dispositiv
 Para los navegadores inscritos, usa el **informe de versiones de Chrome** de la consola de administración de Google para localizar compilaciones antiguas según el sistema operativo. Abre la vista Browser Versions, selecciona la unidad organizativa correspondiente, revisa la versión menor completa y exporta el CSV si necesitas una lista de dispositivos para trabajar. Google indica que el informe incluye navegadores que enviaron informes durante los 28 días anteriores. También advierte que puede haber demoras, sobre todo en flotas grandes. ([Consulta los detalles de las versiones de Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separa el inventario informado de la verificación en vivo.** Revisa la hora del último informe y el canal de cada dispositivo, y confirma las excepciones directamente en el navegador o mediante el inventario de dispositivos administrados. Google cuenta por separado las instalaciones distintas de Chrome, como Stable y Beta. Los informes de navegador requieren inscripción y [generación de informes de navegadores administrados](https://support.google.com/chrome/a/answer/9301421?hl=en). Que un equipo no aparezca en un informe no demuestra que tenga el parche.
+
+**Comprueba el canal asignado y la política de versiones** antes de registrar una excepción. En la [configuración de actualizaciones de Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), revisa el canal de destino de la unidad organizativa y si tiene una versión fijada. Si un equipo Windows en Extended Stable informa de una compilación inferior al objetivo de Stable, compara primero la versión completa con el anuncio de Google para Extended Stable. Si sigue por detrás de su canal tras reiniciar, revisa la política antes de cerrar la incidencia.
 
 ## Comprueba por separado los derivados de Chromium
 

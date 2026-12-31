@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156-beveiligingsupdate: controleer de patch van oktober"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Controleer de Chrome 156-beveiligingsrelease van 27 oktober op Windows, macOS, Linux en Android. Vergelijk de geïnstalleerde build, voltooi een openstaande herstart en controleer beheerde apparaten afzonderlijk."
@@ -49,6 +49,8 @@ Open op **Android** Play Store > profielpictogram > Apps en apparaat beheren. We
 Gebruik voor ingeschreven browsers het **Chrome-versierapport** in de Google Admin-console om oudere builds per besturingssysteem te vinden. Open de weergave Browser Versions, selecteer de relevante organisatie-eenheid, controleer het volledige subversienummer en exporteer het CSV-bestand als je een werklijst per apparaat nodig hebt. Volgens Google bevat het rapport browsers die in de afgelopen 28 dagen hebben gerapporteerd. Google waarschuwt voor mogelijke vertraging, vooral bij grote parken. ([Chrome-versiegegevens bekijken](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Houd gerapporteerde inventaris apart van liveverificatie.** Controleer de tijd van de laatste rapportage en het kanaal van elk apparaat. Bevestig afwijkingen daarna rechtstreeks in de browser of via je inventaris van beheerde endpoints. Google telt afzonderlijke Chrome-installaties, zoals Stable en Beta, apart. Browserrapportage vereist inschrijving en [rapportage van beheerde browsers](https://support.google.com/chrome/a/answer/9301421?hl=en). Dat een apparaat ontbreekt in het rapport bewijst niet dat het is bijgewerkt.
+
+**Controleer het toegewezen updatekanaal en versiebeleid** voordat je een uitzondering vastlegt. Kijk in de [update-instellingen van Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en) naar het doelkanaal van de organisatie-eenheid en een eventueel vastgezette versie. Meldt een Windows-apparaat op Extended Stable een build onder je Stable-doel, vergelijk dan eerst het volledige versienummer met Googles aankondiging voor Extended Stable. Loopt het apparaat ook na herstart achter op het eigen kanaal, controleer dan het updatebeleid voordat je de melding sluit.
 
 ## Chromium-afgeleiden apart controleren
 

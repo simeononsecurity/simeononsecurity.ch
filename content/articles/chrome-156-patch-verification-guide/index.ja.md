@@ -1,7 +1,7 @@
 ---
 title: "Chrome 156 セキュリティ更新: 10月の修正を確認する"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Windows、macOS、Linux、Android で10月27日の Chrome 156 セキュリティリリースを確認します。インストール済みのビルドを比較し、保留中の再起動を完了して、管理対象端末を個別に確認します。"
@@ -29,7 +29,7 @@ Google は2026年10月27日に、次の Stable チャネル版を公開しまし
 
 *この表は10月27日リリースの確認に使い、恒久的な目標バージョンとして扱わないでください。今後のセキュリティ更新は、最新の[Chrome リリースフィード](https://chromereleases.googleblog.com/)で確認してください。* Google は、デスクトップ版の展開に「今後数日から数週間」かかり、Android 版ビルドは数日以内に Google Play に届くと説明しました。段階的な展開中でも、表のバージョンより古い端末は確認が必要です。([デスクトップ版の告知](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)、[Android 版の告知](https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html))
 
-[デスクトップ版のセキュリティ修正一覧](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)では、報告された4件の不具合が **Critical** に分類されています。FileSystem のメモリ破損 [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306)、FileAPI の不適切な入力検証 CVE-2026-118331、Skia の不適切な入力検証 CVE-2026-118348、Layout の use-after-free CVE-2026-118344 です。同じ告知には **High** と **Medium** の CVE も記載されています。52という数字はリリースに含まれるセキュリティ修正数を示し、独立して検証された悪用報告が52件あるという意味ではありません。([NVD の記録](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
+[デスクトップ版のセキュリティ修正一覧](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)では、報告された4件の不具合が **Critical** に分類されています。FileSystem のメモリ破損 [CVE-2026-118306](https://nvd.nist.gov/vuln/detail/CVE-2026-118306)、FileAPI の不適切な入力検証 CVE-2026-118331、Skia の不適切な入力検証 CVE-2026-118348、Layout の 解放済みメモリの使用 CVE-2026-118344 です。同じ告知には **High** と **Medium** の CVE も記載されています。52という数字はリリースに含まれるセキュリティ修正数を示し、独立して検証された悪用報告が52件あるという意味ではありません。([NVD の記録](https://nvd.nist.gov/vuln/detail/CVE-2026-118306))
 
 **リリース告知は、列挙された脆弱性が現在悪用されているとは述べていません。**注意事項は情報公開の時期に関するものです。「大半のユーザーが修正を受け取るまで、バグの詳細やリンクへのアクセスが制限される場合があります。」詳細へのアクセス制限を悪用の証拠と見なさないでください。([デスクトップ版の告知](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html))
 
@@ -49,6 +49,8 @@ Google は2026年10月27日に、次の Stable チャネル版を公開しまし
 登録済みブラウザーについては、Google 管理コンソールの **Chrome バージョン レポート**を使い、OS ごとに古いビルドを探します。Browser Versions ビューを開き、対象の組織部門を選択して、完全なマイナーバージョンを確認します。端末ごとの作業一覧が必要な場合は CSV をエクスポートします。Google によると、このレポートには過去28日間にレポートを送信したブラウザーが含まれます。大規模な端末群では特に報告が遅れる可能性があります。([Chrome バージョンの詳細を表示](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **レポート上のインベントリと稼働中の確認を分けてください。**各端末の最終レポート時刻とチャネルを確認し、例外はブラウザーまたは管理対象エンドポイントのインベントリで直接確認します。Google は Stable や Beta など別々の Chrome インストールを個別に数えます。ブラウザーレポートには登録と[管理対象ブラウザー レポート](https://support.google.com/chrome/a/answer/9301421?hl=en)の有効化が必要です。レポートにない端末を、修正済みと判断する根拠にはできません。
+
+例外を記録する前に、**割り当てられた更新チャネルとバージョンポリシー**を確認します。[Chrome Enterprise の更新設定](https://support.google.com/chrome/a/answer/9838774?hl=en)で、組織部門の対象チャネルと固定バージョンの有無を確認してください。Extended Stable を使う Windows 端末のビルドが Stable の目標を下回る場合は、まず完全なバージョン番号を Google の Extended Stable 向け告知と照合します。再起動後も対象チャネルの最新ビルドより古い場合は、チケットを閉じる前に更新ポリシーを確認します。
 
 ## Chromium 派生ブラウザーを個別に確認する
 

@@ -1,7 +1,7 @@
 ---
 title: "Aktualizacja zabezpieczeń Chrome 156: sprawdź październikową poprawkę"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Sprawdź wydanie zabezpieczeń Chrome 156 z 27 października w systemach Windows, macOS, Linux i Android. Porównaj zainstalowaną kompilację, dokończ oczekujący restart i osobno sprawdź urządzenia zarządzane."
@@ -49,6 +49,8 @@ Na **Androidzie** otwórz Sklep Play > ikona profilu > Zarządzaj aplikacjami i 
 W przypadku zarejestrowanych przeglądarek użyj **raportu wersji Chrome** w konsoli administracyjnej Google, aby znaleźć starsze kompilacje według systemu operacyjnego. Otwórz widok Browser Versions, wybierz odpowiednią jednostkę organizacyjną, sprawdź pełny numer wersji pomocniczej i wyeksportuj plik CSV, jeśli potrzebujesz listy urządzeń do obsługi. Google podaje, że raport obejmuje przeglądarki, które przesłały raporty w ciągu poprzednich 28 dni. Wskazuje też na możliwe opóźnienia, zwłaszcza w dużych flotach. ([Wyświetlanie szczegółów wersji Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Oddziel zgłoszony wykaz od bieżącej weryfikacji.** Sprawdź czas ostatniego raportu i kanał dla każdego urządzenia, a następnie potwierdź wyjątki bezpośrednio w przeglądarce lub w inwentarzu zarządzanych punktów końcowych. Google liczy osobne instalacje Chrome, takie jak Stable i Beta, oddzielnie. Raportowanie przeglądarek wymaga rejestracji i włączenia [raportowania zarządzanych przeglądarek](https://support.google.com/chrome/a/answer/9301421?hl=en). Brak komputera w raporcie nie dowodzi, że ma on poprawkę.
+
+**Sprawdź przypisany kanał aktualizacji i zasady wersji** przed zgłoszeniem wyjątku. W [ustawieniach aktualizacji Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en) sprawdź kanał docelowy jednostki organizacyjnej i ewentualnie wymuszoną wersję. Gdy urządzenie z Windows w kanale Extended Stable zgłasza kompilację starszą od celu dla Stable, najpierw porównaj pełną wersję z komunikatem Google dla Extended Stable. Jeżeli po ponownym uruchomieniu wersja nadal odstaje od własnego kanału, sprawdź zasady przed zamknięciem zgłoszenia.
 
 ## Osobno sprawdź przeglądarki pochodne Chromium
 

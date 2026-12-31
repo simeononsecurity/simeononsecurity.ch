@@ -1,7 +1,7 @@
 ---
 title: "Actualització de seguretat de Chrome 156: verifica el pedaç d’octubre"
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Comprova la versió de seguretat de Chrome 156 del 27 d’octubre a Windows, macOS, Linux i Android. Compara la compilació instal·lada, completa un reinici pendent i revisa per separat els dispositius gestionats."
@@ -49,6 +49,8 @@ A **Android**, obre Play Store > icona del perfil > Gestiona les aplicacions i e
 Per als navegadors inscrits, fes servir l’**informe de versions de Chrome** de la consola d’administració de Google per trobar compilacions antigues per sistema operatiu. Obre la vista Browser Versions, selecciona la unitat organitzativa pertinent, inspecciona la versió menor completa i exporta el CSV si necessites una llista de dispositius per gestionar. Google diu que l’informe inclou els navegadors que han enviat informes durant els 28 dies anteriors. També adverteix que pot haver-hi retards, sobretot en flotes grans. ([Consulta els detalls de la versió de Chrome](https://support.google.com/chrome/a/answer/10025748?hl=en))
 
 **Separa l’inventari informat de la verificació en directe.** Revisa l’hora de l’últim informe i el canal de cada dispositiu, i confirma les excepcions directament al navegador o amb l’inventari dels punts finals gestionats. Google compta separadament les instal·lacions diferents de Chrome, com ara Stable i Beta. Els informes de navegador requereixen inscripció i [informes de navegadors gestionats](https://support.google.com/chrome/a/answer/9301421?hl=en). Que una màquina no aparegui a l’informe no demostra que tingui el pedaç.
+
+**Comprova el canal assignat i la política de versions** abans de registrar una excepció. Als [paràmetres d'actualització de Chrome Enterprise](https://support.google.com/chrome/a/answer/9838774?hl=en), revisa el canal de destinació i si hi ha una versió fixada per a la unitat organitzativa. Si un dispositiu Windows amb Extended Stable informa d'una compilació inferior a l'objectiu del canal Stable, compara primer la versió completa amb l'avís d'Extended Stable de Google. Si després de reiniciar continua endarrerit dins del seu canal, revisa la política abans de tancar la incidència.
 
 ## Comprova per separat els navegadors derivats de Chromium
 
