@@ -27,6 +27,8 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 
 ## Resources
 
+Use the [current SecAI+ certification page](https://www.comptia.org/en-us/certifications/secai/) for CY0-001 exam details and booking information. Use the version 4.0 PDF for the study checklist. The older `secaiplus` address returns a missing page.
+
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/) - Test your readiness
 - [Official CY0-001 Exam Objectives](https://www.comptia.org/certifications/secaiplus)

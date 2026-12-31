@@ -53,6 +53,8 @@ The [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/
 
 ## Resources
 
+Use the [published SOT-001 objective reference](#final-sot-001-objective-reference) to study the active exam. The CompTIA development catalog below documents the draft stage.
+
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/) - Test your readiness
 - [CompTIA exam objectives under development](https://www.comptia.org/en-us/resources/comptia-exam-objectives-under-development/) - Check SecOT+ status and final objectives

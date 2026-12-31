@@ -146,6 +146,8 @@ Work through all four domains, then validate your readiness with the [CompTIA Se
 
 The [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) adds one scenario for each of the 23 numbered objectives. Use the explanation and objective number to revisit the matching lesson and its worked evidence.
 
+**Check the exam code on older CASP+ material.** CASP+ V4 used CAS-004 and listed 28 objectives. SecurityX V5 uses CAS-005 and lists 23. Match an older resource to the current objective before using it as study evidence. [CompTIA's SecurityX transition explanation](https://comptia.org/en-us/blog/introducing-comptia-securityx)
+
 ## Numbered CAS-005 objective crosswalk
 
 Use the [final CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f) to compare the published examples with the linked lesson and its study evidence.

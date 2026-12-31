@@ -17,6 +17,8 @@ Cisco lists CCNA 200-301 v1.1 through February 2, 2027, with v2.0 starting Febru
 
 You need basic IP addressing and command-line familiarity. If subnet masks, gateways, or a switch port are new terms, work through [Network+ fundamentals](/network-plus-start/) first. Set aside six sessions of 60 to 90 minutes plus a final fault exercise. Work only in a simulator or equipment you own and have permission to configure.
 
+Check [Cisco's certification schedule](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) for the last v1.1 test date and the first v2.0 test date.
+
 ## Set up Cisco Packet Tracer
 
 1. Enroll in Cisco Networking Academy's free [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) course. Download Packet Tracer through that authorized route. Do not download device images or `.pkt` projects from unofficial mirrors.

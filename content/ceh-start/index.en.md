@@ -20,6 +20,8 @@ This course follows the **twenty CEH curriculum modules**. Those modules are not
 
 The CEH learning path has twenty curriculum modules. The current CEH exam blueprint groups tested material into nine domains. Use this crosswalk alongside the [EC-Council Candidate Handbook and exam blueprint](https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf). The listed percentage applies to each exam domain, not to an individual lesson. The published domain percentages total 101% because EC-Council rounds each value independently.
 
+**Check the blueprint version.** The handbook labels Blueprint 5.0 effective April 10, 2024. The table follows the displayed percentages. The handbook leaves the rounding method unspecified. Use the percentages for study planning. The v13 brochure address opens a download form. Use the [EC-Council course page](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) for the public module list.
+
 | Exam domain | Weight | Course modules |
 |---|---:|---|
 | 1. Information Security and Ethical Hacking Overview | 6% | [Introduction to Ethical Hacking](/ceh/introduction-to-ethical-hacking/) |

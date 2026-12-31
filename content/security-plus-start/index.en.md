@@ -115,4 +115,6 @@ Pass the synthetic assessment at 10 of 10. If no peer is available, use each les
 
 ## References and next step
 
+Use the [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) as the current topic checklist for this edition. The older Partner Resources address opens a catalog.
+
 Use the [official SY0-701 objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) as the scope checklist. [NIST CSF 2.0](https://www.nist.gov/cyberframework) offers a way to organize governance and security outcomes. Continue into the [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/) if you want role-specific pathways. Browse the [course index](/courses-and-playbooks/) for adjacent subjects.

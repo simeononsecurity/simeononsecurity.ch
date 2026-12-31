@@ -23,6 +23,8 @@ The [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) covers all 15 
 
 The linked practice bank and quiz title still identify CS0-003 V3. CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. Treat the current bank as legacy practice only. It does not establish readiness for CS0-004. Use the official CS0-004 objectives linked below to track coverage until a V4 bank is available.
 
+**Choose the matching practice bank.** Treat the paragraph above as the transition record. The [CS0-004 V4 bank](/cysa-plus-cs0-004-practice-test/) is available now. The general CySA+ practice links on this page open the CS0-003 V3 bank. Check localized V3 availability with [CompTIA's current exam schedule](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/).
+
 ### Current CS0-004 study checkpoints
 
 Use the fictional billing and mailbox cases from the lessons. Write your answer first, then compare with the evidence in the matching lesson and record which detail determined your choice.
