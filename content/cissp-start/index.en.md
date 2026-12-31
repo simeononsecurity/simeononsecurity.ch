@@ -180,3 +180,20 @@ Use the [ISC2 April 2024 exam outline](https://www.isc2.org/-/media/Project/ISC2
 | 8. Software Development Security | 8.1–8.5 | [Software Development Security](/cissp/software-development-security/) |
 
 For each objective, note whether you can explain the decision, identify the responsible role, and apply the concept to a scenario. ISC2 has announced a new outline effective April 15, 2027. Recheck the outline and rebuild this checklist before an exam attempt on or after that date.
+
+## Prepare for the April 2027 CISSP outline
+
+ISC2 starts using the [April 15, 2027 English outline](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2027/EXAMS-CISSP-Exam-Outline-English-RB-Revised-1016-ENU-2.pdf) on April 15, 2027. All 62 numbered objective IDs carry over. Use the revised weights and subordinate topics for an exam on or after that date. The practice review above follows the April 2024 outline.
+
+| 2027 domain | 2024 weight | 2027 weight |
+|---|---:|---:|
+| 1. Security Governance and Risk Management | 16% | 13.6% |
+| 2. Asset Security | 10% | 12% |
+| 3. Security Architecture and Engineering | 13% | 12.8% |
+| 4. Communication and Network Security | 13% | 12.8% |
+| 5. Identity and Access Management | 13% | 13.6% |
+| 6. Security Assessment and Testing | 12% | 11.2% |
+| 7. Security Operations | 13% | 12.8% |
+| 8. Software Development Security | 10% | 11.2% |
+
+Start with the added decisions on [cloud-native protection (2.6)](/cissp/asset-security/#review-cloud-native-asset-evidence-april-2027-objective-26), [passkey enrollment (5.6)](/cissp/identity-and-access-management/#verify-passkey-enrollment-april-2027-objective-56), and [SSDF and SBOM evidence (8.5)](/cissp/software-development-security/#check-secure-development-evidence-april-2027-objective-85). Compare every subordinate topic with the published outline before relying on the course for April 2027 coverage.

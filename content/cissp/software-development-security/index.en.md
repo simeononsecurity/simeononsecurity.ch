@@ -136,6 +136,12 @@ A vendor offers three ways to run an invoice export. Under **IaaS**, your team g
 
 Treat **software-defined security** rules as versioned code. For example, a policy permits the worker to write only to its assigned storage location. Require peer review and test an allowed write and a denied write with fictional records before release. Record the policy revision, decision and deployment identity. If the runtime policy differs from the reviewed version, pause the rollout and reconcile the difference.
 
+## Check secure development evidence (April 2027 objective 8.5)
+
+The Secure Software Development Framework (SSDF) organizes secure development practices across the lifecycle. A software bill of materials (SBOM) lists declared components and their relationships for a specific artifact or release. Check both the development process and the evidence attached to the build. [NIST Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
+
+**Decision check.** A release has an SBOM from the previous build. Confirm which artifact the record describes, regenerate or reconcile it for the intended build, and check the project’s required review and release approvals. An inventory alone gives no evidence that the required development practices ran.
+
 ## Next Steps
 
 You have now covered all eight CISSP domains. Test your readiness with the [ISC2 CISSP Practice Test](/cissp-practice-test/), review weak areas across [Security and Risk Management](/cissp/security-and-risk-management/) through [Security Operations](/cissp/security-operations/), and return to the [ISC2 CISSP Course](/cissp-start/). For more certification paths, visit [Courses and Playbooks](/courses-and-playbooks/) and read [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/).

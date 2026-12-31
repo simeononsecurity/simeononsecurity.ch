@@ -103,6 +103,12 @@ The employee is the **data subject**. A benefits clerk who reads the record is a
 
 Scope the applicable privacy and security requirements before selecting a control baseline. If the kiosk stores no records locally, verify the claim against caches, logs and print queues. Document the evidence for tailoring local storage controls and retain protection for the live session.
 
+## Review cloud-native asset evidence (April 2027 objective 2.6)
+
+A new payroll service runs in two cloud accounts. The Cloud-Native Application Protection Platform (CNAPP) reports only the first account. Record which assets the tool sees, which controls it checks and when the findings were collected. Compare the connected account list and asset counts with the authoritative cloud inventory.
+
+**Decision check.** One covered account has zero high-risk findings and the other account is disconnected. Record the disconnected account as an evidence gap. Confirm data classification, required controls and the assigned owner before closing the review.
+
 ## Next Steps
 
 With assets classified and protected, move to [Security Architecture and Engineering](/cissp/security-architecture-and-engineering/) to design secure systems, then [Communication and Network Security](/cissp/communication-and-network-security/). Revisit [Security and Risk Management](/cissp/security-and-risk-management/) for the governance behind classification, and return to the [ISC2 CISSP Course](/cissp-start/) for the full path.

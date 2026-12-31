@@ -128,6 +128,12 @@ Apply **authentication, authorization and accounting (AAA)** to the support sess
 
 *Who owns the nightly diagnostics job after the technician leaves?* Give the **service account** a named owner and only the permissions the job needs. Inventory dependent jobs before rotating credentials. Confirm the next scheduled run succeeds and retire unused accounts after checking dependencies.
 
+## Verify passkey enrollment (April 2027 objective 5.6)
+
+WebAuthn lets a relying party register and verify a public-key credential scoped to that relying party. A passkey is a credential used through this sign-in mechanism. Verify enrollment under the intended account and check the relying party, user-verification policy and recovery mechanism before permitting access. [W3C Web Authentication specification](https://www.w3.org/TR/webauthn-3/)
+
+**Decision check.** An employee successfully enrolls a passkey for a test portal, but the help desk still offers a weaker recovery path for the production account. Verify separate production enrollment and review the help desk identity check. Record a successful sign-in and an approved recovery test.
+
 ## Next Steps
 
 With identity controlled, continue to [Security Assessment and Testing](/cissp/security-assessment-and-testing/) to verify access controls work, then [Security Operations](/cissp/security-operations/) to run them day to day. Review the network controls in [Communication and Network Security](/cissp/communication-and-network-security/) and return to the [ISC2 CISSP Course](/cissp-start/).
