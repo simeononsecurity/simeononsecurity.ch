@@ -11,7 +11,7 @@ coverAlt: "Un'illustrazione di dispositivi di rete interconnessi con dati che sc
 coverCaption: "Navigare sull'autostrada digitale: Ottimizzare l'instradamento della rete per ottenere le massime prestazioni"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introduzione
 

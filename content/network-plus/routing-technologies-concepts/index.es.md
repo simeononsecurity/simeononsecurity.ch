@@ -11,7 +11,7 @@ coverAlt: "Ilustración de dispositivos de red interconectados con flujo de dato
 coverCaption: "Navegando por la autopista digital: Optimizar el enrutamiento de red para obtener el máximo rendimiento"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Volver al curso de Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introducción
 
