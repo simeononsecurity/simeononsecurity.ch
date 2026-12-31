@@ -33,6 +33,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds an offline analyst lab spanning all four domains. |
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario for each of the 26 numbered PT0-003 objectives. Find retest and cleanup cases in the [PenTest+ course](/pentest-plus-start/). |
+| [PenTest+ PT0-003 Specialized-System Evidence Case](/pentest-plus/attacks-and-exploits/#review-specialized-system-evidence) | Review supplied mobile, industrial, wireless, and badge records. Cite evidence and identify which claims need follow-up. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. Find recovery, cloud policy, and event validation cases in the [SecurityX course](/casp-plus-start/). |
 | [SecurityX CAS-005 Claims-Service Cutover](/casp-plus-start/#claims-service-cutover) | Make a release decision from evidence across all four SecurityX domains. |
