@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Een computertoren, een cloud en een gereedschapskist die VMware ESXi, Citrix XenServer en Hyper-V keuzes symboliseren.
 coverCaption: 'Kies Wijselijk: Uw Virtualisatiesucces Begint Hier.'
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 ---
 
 **VMware ESXi tegenover Citrix XenServer, Hyper-V, Proxmox en XCP-NG**
@@ -114,7 +114,7 @@ Laten we deze virtualisatieplatforms vergelijken op basis van belangrijke functi
 | Gebruiksvriendelijke interface | Leercurve | Gebruiksvriendelijk | Windows-integratie | Gebruiksvriendelijk | Gebruiksvriendelijk |
 | Geavanceerde beheertools | ✔️ | ✖️ | PowerShell-automatisering | Webgebaseerde interface | Webgebaseerde interface |
 | **Licenties en kosten** | | | | | |
-| Gratis versie beschikbaar | ✔️ | Open-source basis | Inbegrepen bij Windows Server | Open-source | Open-source |
+| Gratis versie beschikbaar | Buiten productie (8.0 U3e) | Open-source basis | Inbegrepen bij Windows Server | Open-source | Open-source |
 | Licentiekosten | ✔️ | Betaald (Geavanceerd) | Geen extra kosten | Geen extra kosten | Geen extra kosten |
 | **Gebruiksscenario's** | | | | | |
 | Grote ondernemingen | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -199,7 +199,7 @@ Samengevat biedt elk virtualisatieplatform zijn eigen benadering van beheer en g
 
 Inzicht in de financiële aspecten van virtualisatieplatforms is essentieel voor het nemen van weloverwogen beslissingen. Hier is een overzicht van de licenties en kosten die bij elk platform horen:
 
-- **VMware ESXi:** VMware biedt een **gratis versie van ESXi**, waardoor het toegankelijk is voor organisaties die willen starten met virtualisatie zonder directe kosten. Houd er echter rekening mee dat **geavanceerde functies** en **dedicated ondersteuning** kosten met zich meebrengen. Voor grote implementaties met complexe eisen kunnen de licentiekosten oplopen en het totale budget beïnvloeden.
+- **VMware ESXi:** De [releaseopmerkingen van ESXi 8.0 Update 3e](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) beschrijven een **gratis vSphere Hypervisor** voor gebruik buiten productie. Broadcom biedt geen ondersteuning voor deze editie. Beheer iedere host met de Host Client. De gratis editie kan niet met vCenter verbinden en ondersteunt maximaal acht vCPU’s per virtuele machine. Controleer bij behoefte aan centraal beheer, grotere virtuele machines of ondersteuning van de leverancier welke betaalde licentie nodig is en wat die kost. Geavanceerde functies en ondersteuning verhogen de kosten van grote implementaties.
 
 - **Citrix XenServer:** Citrix biedt een tweelaagse aanpak. De **open-source editie** van XenServer biedt **basisfuncties zonder kosten**, wat het een aantrekkelijke optie maakt voor gebruikers met een beperkt budget. Aan de andere kant biedt Citrix een **betaalde versie** die extra functies en toegang tot **professionele ondersteuningsdiensten** ontgrendelt. Organisaties kunnen de editie kiezen die aansluit bij hun behoeften en budgettaire beperkingen.
 

@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Una torre de servidor informático, una nube y una caja de herramientas simbolizando las opciones VMware ESXi, Citrix XenServer y Hyper-V.
 coverCaption: 'Elija con Sabiduría: Su Éxito en Virtualización Comienza Aquí.'
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 ---
 
 **VMware ESXi frente a Citrix XenServer, Hyper-V, Proxmox y XCP-NG**
@@ -114,7 +114,7 @@ Comparemos estas plataformas de virtualización basándonos en características 
 | Interfaz Amigable | Curva de Aprendizaje | Amigable | Integración con Windows | Amigable | Amigable |
 | Herramientas Avanzadas de Gestión | ✔️ | ✖️ | Automatización con PowerShell | Interfaz Web | Interfaz Web |
 | **Licencias y Costos** | | | | | |
-| Versión Gratuita Disponible | ✔️ | Básico de Código Abierto | Incluido con Windows Server | Código Abierto | Código Abierto |
+| Versión Gratuita Disponible | Fuera de producción (8.0 U3e) | Básico de Código Abierto | Incluido con Windows Server | Código Abierto | Código Abierto |
 | Costos de Licencia | ✔️ | De pago (Avanzado) | Sin costo adicional | Sin costo adicional | Sin costo adicional |
 | **Casos de Uso** | | | | | |
 | Grandes Empresas | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -199,7 +199,7 @@ En resumen, cada plataforma de virtualización ofrece su propio enfoque para la 
 
 Comprender los aspectos financieros de las plataformas de virtualización es esencial para tomar decisiones informadas. Aquí un desglose de las licencias y costos asociados con cada plataforma:
 
-- **VMware ESXi:** VMware ofrece una **versión gratuita de ESXi**, haciéndola accesible para organizaciones que desean comenzar con la virtualización sin preocupaciones inmediatas de costo. Sin embargo, tenga en cuenta que las **funciones avanzadas** y el **soporte dedicado** tienen un costo. Para despliegues grandes con requisitos complejos, los costos de licencia pueden acumularse, impactando el presupuesto general.
+- **VMware ESXi:** Las [notas de ESXi 8.0 Update 3e](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) describen un **vSphere Hypervisor gratuito** para entornos ajenos a producción. Broadcom no ofrece soporte para esta edición. Administra cada host con el Host Client. La edición gratuita no se conecta a vCenter y admite hasta ocho vCPU por máquina virtual. Si necesitas gestión centralizada, máquinas virtuales más grandes o soporte del proveedor, comprueba la licencia de pago aplicable y su precio. Las funciones avanzadas y el soporte elevan el coste de los despliegues grandes.
 
 - **Citrix XenServer:** Citrix ofrece un enfoque de dos niveles. La **edición de código abierto** de XenServer proporciona **funciones básicas sin costo**, lo que la convierte en una opción atractiva para usuarios con presupuesto limitado. Por otro lado, Citrix ofrece una **versión de pago** que desbloquea funciones adicionales y acceso a **servicios profesionales de soporte**. Las organizaciones pueden elegir la edición que se ajuste a sus requisitos y limitaciones presupuestarias.
 

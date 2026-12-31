@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: 一台计算机服务器塔、一朵云和一个工具箱，象征 VMware ESXi、Citrix XenServer 和 Hyper-V 选项。
 coverCaption: 明智选择：您的虚拟化成功从这里开始。
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 ---
 
 **VMware ESXi 与 Citrix XenServer、Hyper-V、Proxmox 和 XCP-NG 对比**
@@ -114,7 +114,7 @@ lastmod: 2026-11-29
 | 用户友好界面 | 学习曲线 | 用户友好 | Windows 集成 | 用户友好 | 用户友好 |
 | 高级管理工具 | ✔️ | ✖️ | PowerShell 自动化 | 基于网页界面 | 基于网页界面 |
 | **授权与成本** | | | | | |
-| 提供免费版本 | ✔️ | 开源基础版 | 随 Windows Server 包含 | 开源 | 开源 |
+| 提供免费版本 | 限非生产环境（8.0 U3e） | 开源基础版 | 随 Windows Server 包含 | 开源 | 开源 |
 | 授权费用 | ✔️ | 付费（高级功能） | 无额外费用 | 无额外费用 | 无额外费用 |
 | **使用场景** | | | | | |
 | 大型企业 | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -199,7 +199,7 @@ lastmod: 2026-11-29
 
 了解虚拟化平台的财务方面对于做出明智决策至关重要。以下是各平台的授权和成本概览：
 
-- **VMware ESXi：** VMware 提供了**免费的 ESXi 版本**，使组织能够无初期成本地开始虚拟化。然而，需要注意的是，**高级功能**和**专属支持**是收费的。对于需求复杂的大型部署，授权费用可能累积，影响整体预算。
+- **VMware ESXi：** [ESXi 8.0 Update 3e 发行说明](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) 介绍了用于非生产环境的 **免费 vSphere Hypervisor**。Broadcom 不为该版本提供支持。请通过 Host Client 单独管理每台主机。免费版无法连接 vCenter，每台虚拟机最多支持 8 个 vCPU。如果需要集中管理、规格更大的虚拟机或厂商支持，请确认需要购买的许可证及其价格。高级功能和支持会增加大型部署的成本。
 
 - **Citrix XenServer：** Citrix 提供了两层次的方案。XenServer 的**开源版本**提供**基础功能且免费**，对预算有限的用户非常有吸引力。另一方面，Citrix 提供了**付费版本**，解锁更多功能并提供**专业支持服务**。组织可以根据需求和预算选择合适的版本。
 

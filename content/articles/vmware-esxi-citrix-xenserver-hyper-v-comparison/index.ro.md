@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Un turn de server de calculator, un nor și o cutie de unelte simbolizând opțiunile VMware ESXi, Citrix XenServer și Hyper-V.
 coverCaption: 'Alegeți Înțelept: Succesul Virtualizării Începe Aici.'
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 ---
 
 **VMware ESXi în comparație cu Citrix XenServer, Hyper-V, Proxmox și XCP-NG**
@@ -114,7 +114,7 @@ Să comparăm aceste platforme de virtualizare pe baza caracteristicilor cheie:
 | Interfață Prietenoasă | Curba de învățare | Prietenoasă | Integrare Windows | Prietenoasă | Prietenoasă |
 | Instrumente Avansate de Management | ✔️ | ✖️ | Automatizare PowerShell | Interfață Web | Interfață Web |
 | **Licențiere și Costuri** | | | | | |
-| Versiune Gratuită Disponibilă | ✔️ | Open-Source de Bază | Inclus cu Windows Server | Open-Source | Open-Source |
+| Versiune Gratuită Disponibilă | În afara producției (8.0 U3e) | Open-Source de Bază | Inclus cu Windows Server | Open-Source | Open-Source |
 | Costuri de Licențiere | ✔️ | Plătit (Avansat) | Fără Cost Suplimentar | Fără Cost Suplimentar | Fără Cost Suplimentar |
 | **Cazuri de Utilizare** | | | | | |
 | Întreprinderi Mari | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -199,7 +199,7 @@ Managementul eficient și ușurința în utilizare joacă un rol esențial în d
 
 Înțelegerea aspectelor financiare ale platformelor de virtualizare este esențială pentru luarea unor decizii informate. Iată o prezentare a licențierii și costurilor asociate fiecărei platforme:
 
-- **VMware ESXi:** VMware oferă o **versiune gratuită de ESXi**, făcând-o accesibilă organizațiilor care doresc să înceapă cu virtualizarea fără costuri imediate. Totuși, rețineți că **funcțiile avansate** și **suportul dedicat** vin cu un cost. Pentru implementările mari cu cerințe complexe, costurile de licențiere se pot acumula, influențând bugetul total.
+- **VMware ESXi:** [Notele de lansare ESXi 8.0 Update 3e](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) descriu un **vSphere Hypervisor gratuit** pentru utilizare în afara producției. Broadcom nu oferă asistență pentru această ediție. Administrează fiecare gazdă cu Host Client. Ediția gratuită nu se conectează la vCenter și acceptă până la opt vCPU per mașină virtuală. Dacă ai nevoie de administrare centralizată, de mașini virtuale mai mari sau de asistență din partea furnizorului, verifică licența plătită aplicabilă și prețul. Funcțiile avansate și asistența măresc costul implementărilor mari.
 
 - **Citrix XenServer:** Citrix oferă o abordare în două niveluri. **Ediția open-source** a XenServer oferă **funcționalități de bază gratuit**, fiind o opțiune atractivă pentru utilizatorii cu buget restrâns. Pe de altă parte, Citrix oferă o **versiune plătită** care deblochează funcții suplimentare și acces la **servicii profesionale de suport**. Organizațiile pot alege ediția care se aliniază cerințelor și constrângerilor lor bugetare.
 

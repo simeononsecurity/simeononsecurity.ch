@@ -1,7 +1,7 @@
 ---
 title: "VMware vs Hyper-V vs Proxmox: Virtualization Compared"
 date: 2023-11-25
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Discover the effortless comparison of VMware ESXi, Citrix XenServer, Hyper-V, Proxmox VE, and XCP-NG and choose your ideal virtualization solution for business success."
@@ -75,7 +75,7 @@ Let's compare these virtualization platforms based on key features:
 | User-Friendly Interface | Learning Curve | User-Friendly | Windows Integration | User-Friendly | User-Friendly |
 | Advanced Management Tools | ✔️ | ✖️ | PowerShell Automation | Web-Based Interface | Web-Based Interface |
 | **Licensing and Costs** | | | | | |
-| Free Version Available | ✔️ | Open-Source Basic | Included with Windows Server | Open-Source | Open-Source |
+| Free Version Available | Non-production (8.0 U3e) | Open-Source Basic | Included with Windows Server | Open-Source | Open-Source |
 | Licensing Costs | ✔️ | Paid (Advanced) | No Additional Cost | No Additional Cost | No Additional Cost |
 | **Use Cases** | | | | | |
 | Large Enterprises | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -162,7 +162,7 @@ To sum up, each virtualization platform offers its own approach to management an
 
 Understanding the financial aspects of virtualization platforms is essential for making informed decisions. Here's a breakdown of the licensing and costs associated with each platform:
 
-- **VMware ESXi:** VMware offers a **free version of ESXi**, making it accessible for organizations looking to get started with virtualization without immediate cost concerns. However, note that **advanced features** and **dedicated support** come with a price tag. For large deployments with complex requirements, the licensing costs can accumulate, impacting the overall budget.
+- **VMware ESXi:** The [ESXi 8.0 Update 3e release notes](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) describe a **free vSphere Hypervisor** for non-production use. Broadcom provides no support for this edition. Manage each host with the Host Client. The free edition cannot connect to vCenter and allows up to eight vCPUs per VM. If your deployment needs centralized management, larger VMs, or vendor support, confirm the applicable paid entitlement and price before choosing. Advanced features and support add to the cost of large deployments.
 
 - **Citrix XenServer:** Citrix provides a two-tiered approach. The **open-source edition** of XenServer offers **basic features at no cost**, making it an attractive option for budget-conscious users. On the other hand, Citrix offers a **paid version** that unlocks additional features and access to **professional support services**. Organizations can choose the edition that aligns with their requirements and budget constraints.
 

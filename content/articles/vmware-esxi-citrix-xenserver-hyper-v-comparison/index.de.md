@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Ein Computer-Server-Turm, eine Wolke und ein Werkzeugkasten, die VMware ESXi, Citrix XenServer und Hyper-V Optionen symbolisieren.
 coverCaption: 'Wählen Sie mit Bedacht: Ihr Virtualisierungserfolg beginnt hier.'
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 ---
 
 **VMware ESXi im Vergleich zu Citrix XenServer, Hyper-V, Proxmox und XCP-NG**
@@ -114,7 +114,7 @@ Vergleichen wir diese Virtualisierungsplattformen anhand wichtiger Funktionen:
 | Benutzerfreundliche Oberfläche | Lernkurve | Benutzerfreundlich | Windows-Integration | Benutzerfreundlich | Benutzerfreundlich |
 | Erweiterte Verwaltungstools | ✔️ | ✖️ | PowerShell-Automatisierung | Webbasierte Oberfläche | Webbasierte Oberfläche |
 | **Lizenzierung und Kosten** | | | | | |
-| Kostenlose Version verfügbar | ✔️ | Open-Source Basis | In Windows Server enthalten | Open-Source | Open-Source |
+| Kostenlose Version verfügbar | Kein Produktivbetrieb (8.0 U3e) | Open-Source Basis | In Windows Server enthalten | Open-Source | Open-Source |
 | Lizenzkosten | ✔️ | Kostenpflichtig (Erweitert) | Keine zusätzlichen Kosten | Keine zusätzlichen Kosten | Keine zusätzlichen Kosten |
 | **Anwendungsfälle** | | | | | |
 | Große Unternehmen | ✔️ | ✖️ | ✖️ | ✔️ | ✔️ |
@@ -199,7 +199,7 @@ Zusammenfassend bietet jede Virtualisierungsplattform ihren eigenen Ansatz für 
 
 Das Verständnis der finanziellen Aspekte von Virtualisierungsplattformen ist entscheidend für fundierte Entscheidungen. Hier eine Übersicht über Lizenzierung und Kosten der einzelnen Plattformen:
 
-- **VMware ESXi:** VMware bietet eine **kostenlose Version von ESXi** an, die es Organisationen ermöglicht, ohne sofortige Kosten mit der Virtualisierung zu starten. Allerdings sind **erweiterte Funktionen** und **dedizierter Support** kostenpflichtig. Bei großen Deployments mit komplexen Anforderungen können sich die Lizenzkosten summieren und das Gesamtbudget beeinflussen.
+- **VMware ESXi:** Die [Versionshinweise zu ESXi 8.0 Update 3e](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html) beschreiben einen **kostenlosen vSphere Hypervisor** für Umgebungen außerhalb des Produktivbetriebs. Broadcom bietet für diese Edition keinen Support an. Verwalte jeden Host mit dem Host Client. Die kostenlose Edition lässt sich nicht mit vCenter verbinden und unterstützt bis zu acht vCPUs pro virtueller Maschine. Prüfe bei Bedarf an zentraler Verwaltung, größeren VMs oder Herstellersupport die passende kostenpflichtige Lizenz und ihren Preis. Erweiterte Funktionen und Support erhöhen die Kosten großer Installationen.
 
 - **Citrix XenServer:** Citrix bietet einen zweistufigen Ansatz. Die **Open-Source-Edition** von XenServer bietet **grundlegende Funktionen kostenlos** an, was sie für kostenbewusste Nutzer attraktiv macht. Andererseits bietet Citrix eine **kostenpflichtige Version** an, die zusätzliche Funktionen und Zugang zu **professionellen Supportdiensten** freischaltet. Organisationen können die Edition wählen, die ihren Anforderungen und Budgetvorgaben entspricht.
 
