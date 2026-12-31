@@ -74,6 +74,10 @@ ______
 | **Emulator de terminal** | Un emulator de terminal permite profesioniștilor în rețea să acceseze și să gestioneze dispozitivele la distanță folosind interfețe din linia de comandă (CLI). Oferă o interfață bazată pe text pentru configurarea și depanarea dispozitivelor de rețea. Emulatoare populare includ PuTTY (pentru Windows) și Terminal (integrat pentru macOS și Linux). |
 | **Scanner IP** | Un scanner IP este folosit pentru a descoperi gazdele și dispozitivele active într-o rețea. Scanează un interval de adrese IP pentru a identifica dispozitivele care sunt online în prezent. Advanced IP Scanner și Angry IP Scanner sunt unelte populare de scanare IP care oferă informații despre dispozitivele descoperite, cum ar fi adresa IP, adresa MAC și porturile deschise. |
 
+### Alege metoda de transfer pentru pregătirea dispozitivelor (obiectivul 1.4)
+
+Un punct de acces vechi citește o imagine publică de pornire prin TFTP. În captura autorizată, cererea inițială ajunge la portul UDP 69. Serverul răspunde de la un port ales pentru transfer. TFTP nu autentifică utilizatorii și nu criptează datele. Limitează excepția la citirea din rețeaua de instalare. Transferă configurațiile cu date de autentificare printr-un serviciu criptat și autentificat. Înainte de aprobare verifică imaginea și refuzul accesului din alte rețele. [Specificația TFTP, RFC 1350](https://www.rfc-editor.org/rfc/rfc1350)
+
 
 ______
 

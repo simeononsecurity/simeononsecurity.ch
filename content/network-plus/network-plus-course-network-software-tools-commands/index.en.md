@@ -35,6 +35,10 @@ ______
 | **Terminal Emulator** | A terminal emulator allows network professionals to access and manage remote devices using command line interfaces (CLI). It provides a text-based interface to configure and troubleshoot network devices. Popular terminal emulators include PuTTY (for Windows) and Terminal (built-in for macOS and Linux). |
 | **IP Scanner** | An IP scanner is used to discover active hosts and devices on a network. It scans a range of IP addresses to identify devices that are currently online. Advanced IP Scanner and Angry IP Scanner are popular IP scanning tools that provide information about the discovered devices, such as IP address, MAC address, and open ports. |
 
+### Choose a transfer method for device provisioning (objective 1.4)
+
+A legacy access point reads a public boot image over TFTP. In the approved capture, the initial request goes to UDP port 69 and the server replies from a port selected for this transfer. TFTP provides neither user authentication nor encryption. Limit this exception to read-only access from the provisioning network. Transfer any configuration containing credentials over an authenticated, encrypted service. Before approving the change, verify the expected image and confirm a client outside the provisioning network is denied. [TFTP specification, RFC 1350](https://www.rfc-editor.org/rfc/rfc1350)
+
 
 ______
 

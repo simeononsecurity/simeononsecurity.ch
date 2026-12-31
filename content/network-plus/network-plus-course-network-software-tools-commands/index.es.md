@@ -74,6 +74,10 @@ ______
 | **Emulador de Terminal** | Un emulador de terminal permite a los profesionales de redes acceder y gestionar dispositivos remotos usando interfaces de línea de comandos (CLI). Proporciona una interfaz basada en texto para configurar y solucionar problemas de dispositivos de red. Emuladores de terminal populares incluyen PuTTY (para Windows) y Terminal (integrado en macOS y Linux). |
 | **Escáner IP** | Un escáner IP se usa para descubrir hosts y dispositivos activos en una red. Escanea un rango de direcciones IP para identificar dispositivos que están actualmente en línea. Advanced IP Scanner y Angry IP Scanner son herramientas populares de escaneo IP que proporcionan información sobre los dispositivos descubiertos, como dirección IP, dirección MAC y puertos abiertos. |
 
+### Elige un método de transferencia para aprovisionar equipos (objetivo 1.4)
+
+Un punto de acceso antiguo lee una imagen pública de arranque por TFTP. En la captura autorizada, la primera petición llega al puerto UDP 69 y el servidor responde desde un puerto elegido para la transferencia. TFTP carece de autenticación de usuarios y cifrado. Restringe la excepción a lectura desde la red de aprovisionamiento. Usa un servicio cifrado y autenticado para configuraciones con credenciales. Antes de aprobar el cambio, verifica la imagen y comprueba que un cliente de otra red recibe una denegación. [Especificación TFTP, RFC 1350](https://www.rfc-editor.org/rfc/rfc1350)
+
 
 ______
 

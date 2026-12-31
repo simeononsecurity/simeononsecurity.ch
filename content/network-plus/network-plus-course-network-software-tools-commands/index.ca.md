@@ -74,6 +74,10 @@ ______
 | **Emulador de Terminal** | Un emulador de terminal permet als professionals de xarxa accedir i gestionar dispositius remots utilitzant interfícies de línia de comandes (CLI). Proporciona una interfície basada en text per configurar i resoldre problemes dels dispositius de xarxa. Emuladors de terminal populars inclouen PuTTY (per a Windows) i Terminal (integrat per a macOS i Linux). |
 | **Escàner IP** | Un escàner IP s'utilitza per descobrir hosts i dispositius actius en una xarxa. Escaneja un rang d'adreces IP per identificar dispositius que estan en línia actualment. Advanced IP Scanner i Angry IP Scanner són eines populars d'escaneig IP que proporcionen informació sobre els dispositius descoberts, com ara adreça IP, adreça MAC i ports oberts. |
 
+### Tria el mètode de transferència per preparar dispositius (objectiu 1.4)
+
+Un punt d’accés antic llegeix una imatge d’arrencada pública per TFTP. A la captura autoritzada, la petició inicial va al port UDP 69 i el servidor respon des d’un port triat per a la transferència. TFTP no autentica usuaris ni xifra dades. Limita l’excepció a lectura des de la xarxa d’aprovisionament. Transfereix les configuracions amb credencials per un servei xifrat i autenticat. Abans d’aprovar el canvi, verifica la imatge i comprova que es denega l’accés des de fora de la xarxa d’aprovisionament. [Especificació TFTP, RFC 1350](https://www.rfc-editor.org/rfc/rfc1350)
+
 
 ______
 

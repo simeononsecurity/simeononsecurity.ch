@@ -74,6 +74,10 @@ ______
 | **Emulator terminala** | Emulator terminala pozwala specjalistom sieciowym na dostęp i zarządzanie zdalnymi urządzeniami za pomocą interfejsów wiersza poleceń (CLI). Zapewnia tekstowy interfejs do konfigurowania i rozwiązywania problemów z urządzeniami sieciowymi. Popularne emulatory terminala to PuTTY (dla Windows) oraz Terminal (wbudowany w macOS i Linux). |
 | **Skaner IP** | Skaner IP służy do wykrywania aktywnych hostów i urządzeń w sieci. Skanuje zakres adresów IP, aby zidentyfikować urządzenia aktualnie online. Advanced IP Scanner i Angry IP Scanner to popularne narzędzia do skanowania IP, które dostarczają informacji o wykrytych urządzeniach, takich jak adres IP, adres MAC i otwarte porty. |
 
+### Wybierz sposób przesyłania plików do urządzeń (cel 1.4)
+
+Starszy punkt dostępowy odczytuje publiczny obraz startowy przez TFTP. W zatwierdzonym przechwyceniu pierwsze żądanie trafia na port UDP 69. Serwer odpowiada z portu wybranego dla tego transferu. TFTP nie zapewnia uwierzytelniania użytkowników ani szyfrowania. Ogranicz wyjątek do odczytu z sieci wdrożeniowej. Konfiguracje z danymi uwierzytelniającymi przesyłaj przez uwierzytelnioną i szyfrowaną usługę. Sprawdź obraz i potwierdź odmowę dostępu spoza tej sieci przed zatwierdzeniem. [Specyfikacja TFTP, RFC 1350](https://www.rfc-editor.org/rfc/rfc1350)
+
 
 ______
 
