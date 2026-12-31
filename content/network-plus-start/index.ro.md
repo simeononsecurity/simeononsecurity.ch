@@ -3,7 +3,7 @@ title: "Curs CompTIA Network+ N10-009 și laboratoare de depanare a rețelelor"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Pregătește-te pentru Network+ N10-009 cu laboratoare progresive și o probă practică finală cu trei defecțiuni. Poți analiza înregistrările furnizate despre pachete și rute."
+description: "Exersează depanarea N10-009 cu laboratoare progresive, o probă finală cu trei defecțiuni, transcrieri și un exercițiu de rutare de întoarcere IPv6."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Rețelistică", "Curs de certificare"]
 tags: ["CompTIA Network+", "N10-009", "laborator de rețea", "concepte de rețea", "implementare de rețea", "operațiuni de rețea", "securitate de rețea", "depanare rețea", "pregătire examen"]
@@ -309,6 +309,8 @@ Internet cloud
 | **R1 către R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 Blocul `2001:db8::/32` este rezervat pentru documentație. Laboratorul îl folosește pentru a evita coliziunile cu alocările IPv6 reale.
+
+Configurația de referință verifică legătura IPv4 până la R2. Configurează adresa de tranzit IPv6 rezervată pentru R2 în [exercițiul de rutare de întoarcere IPv6 (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53) opțional, într-o copie separată a proiectului.
 
 ### Obține Packet Tracer în mod legal
 

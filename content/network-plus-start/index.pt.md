@@ -3,7 +3,7 @@ title: "Curso CompTIA Network+ N10-009 com laboratórios de diagnóstico e solu�
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepare-se para o Network+ N10-009 com laboratórios progressivos e uma prova prática de três falhas, com a opção de analisar registros de pacotes e rotas fornecidos."
+description: "Pratique a solução de falhas do N10-009 com laboratórios progressivos, uma prova final com três falhas, transcrições e um exercício de retorno IPv6."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Redes", "Curso de Certificação"]
 tags: ["CompTIA Network+", "N10-009", "laboratório de redes", "conceitos de redes", "implementação de redes", "operações de rede", "segurança de redes", "solução de problemas de rede", "preparação para o exame"]
@@ -309,6 +309,8 @@ Internet cloud
 | **R1 para R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 O bloco `2001:db8::/32` é reservado para documentação. O laboratório o usa para evitar colisões com atribuições IPv6 reais.
+
+A configuração inicial verifica a conectividade IPv4 até R2. Configure o endereço IPv6 de trânsito reservado para R2 no [exercício de rota de retorno IPv6 (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53) opcional, em uma cópia separada do projeto.
 
 ### Obtenha o Packet Tracer legalmente
 

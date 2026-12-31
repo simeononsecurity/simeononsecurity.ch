@@ -3,7 +3,7 @@ title: "CompTIA Network+ N10-009-cursus met practica voor het oplossen van netwe
 date: 2023-07-28
 toc: true
 draft: false
-description: "Bereid je voor op Network+ N10-009 met stapsgewijze practica en een praktische eindopdracht met drie storingen. Je kunt ook aangeleverde pakket- en routeringsgegevens analyseren."
+description: "Oefen N10-009-probleemoplossing met opeenvolgende labs, een eindopdracht met drie storingen, aangeleverde logboeken en een IPv6-retourrouteoefening."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Netwerken", "Certificeringscursus"]
 tags: ["CompTIA Network+", "N10-009", "netwerklab", "netwerkconcepten", "netwerkimplementatie", "netwerkoperaties", "netwerkbeveiliging", "netwerkprobleemoplossing", "examentraining"]
@@ -309,6 +309,8 @@ Internetwolk
 | **R1 naar R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 Het blok `2001:db8::/32` is gereserveerd voor documentatie. Het lab gebruikt het om botsingen met echte IPv6-toewijzingen te voorkomen.
+
+De basisconfiguratie controleert de IPv4-verbinding met R2. Stel het gereserveerde IPv6-transitadres voor R2 in tijdens de optionele [oefening over de IPv6-retourroute (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53), in een aparte kopie van het project.
 
 ### Packet Tracer legaal verkrijgen
 

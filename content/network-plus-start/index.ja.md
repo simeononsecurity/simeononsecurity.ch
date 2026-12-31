@@ -3,7 +3,7 @@ title: "CompTIA Network+ N10-009 コースとトラブルシューティング�
 date: 2023-07-28
 toc: true
 draft: false
-description: "段階的な実習と3件の障害を扱う最終実技試験で Network+ N10-009 に備えます。配布されたパケットとルーティングの記録を読み解く方法も選べます。"
+description: "段階的な実習、3件の障害を扱う最終課題、配布ログ、IPv6の戻り経路演習でN10-009のトラブルシューティングを練習します。"
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "ネットワーキング", "認定コース"]
 tags: ["CompTIA Network+", "N10-009", "ネットワークラボ", "ネットワークの概念", "ネットワーク実装", "ネットワーク運用", "ネットワークセキュリティ", "ネットワークのトラブルシューティング", "試験対策"]
@@ -309,6 +309,8 @@ Internet cloud
 | **R1からR2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`、R2 `.2` |
 
 `2001:db8::/32`ブロックはドキュメント用に予約されています。ラボでは、実際のIPv6割り当てとの衝突を避けるためにこれを使います。
+
+基準構成ではR2へのIPv4接続を検証します。R2用に予約したIPv6トランジットアドレスは、プロジェクトの別コピーでオプションの[IPv6の戻り経路演習（英語）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53)を進める際に設定します。
 
 ### Packet Tracerを合法的に入手する
 

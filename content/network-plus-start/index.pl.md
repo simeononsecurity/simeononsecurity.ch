@@ -3,7 +3,7 @@ title: "Kurs CompTIA Network+ N10-009 i ćwiczenia z diagnozowania usterek sieci
 date: 2023-07-28
 toc: true
 draft: false
-description: "Przygotuj się do Network+ N10-009. Wykonaj kolejne ćwiczenia i rozpoznaj trzy usterki na egzaminie praktycznym. Możesz skorzystać z gotowych zapisów ruchu i tras."
+description: "Ćwicz diagnostykę N10-009 z kolejnymi laboratoriami, finałem z trzema usterkami, zapisami poleceń i ćwiczeniem trasy powrotnej IPv6."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
 tags: ["CompTIA Network+", "N10-009", "laboratorium sieciowe", "koncepcje sieci", "implementacja sieci", "eksploatacja sieci", "bezpieczeństwo sieci", "rozwiązywanie problemów z siecią", "przygotowanie do egzaminu"]
@@ -309,6 +309,8 @@ Chmura internetowa
 | **R1 do R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 Blok `2001:db8::/32` jest zarezerwowany do dokumentacji. Laboratorium używa go, aby uniknąć kolizji z rzeczywistymi przypisaniami IPv6.
+
+Konfiguracja bazowa sprawdza łączność IPv4 z R2. Zarezerwowany adres tranzytowy IPv6 routera R2 skonfiguruj w opcjonalnym [ćwiczeniu z trasą powrotną IPv6 (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53), korzystając z osobnej kopii projektu.
 
 ### Legalne pobranie Packet Tracer
 

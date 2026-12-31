@@ -3,7 +3,7 @@ title: "Cours CompTIA Network+ N10-009 et travaux pratiques de dépannage"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Préparez Network+ N10-009 avec des travaux pratiques progressifs et une épreuve finale de dépannage sur trois pannes. Vous pouvez aussi analyser les relevés de paquets et de routage fournis."
+description: "Préparez le dépannage N10-009 avec des ateliers progressifs, un examen final à trois pannes, des traces fournies et un exercice sur le trajet retour IPv6."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Réseaux", "Cours de certification"]
 tags: ["CompTIA Network+", "N10-009", "laboratoire réseau", "concepts réseau", "mise en œuvre réseau", "exploitation réseau", "sécurité réseau", "dépannage réseau", "préparation à l'examen"]
@@ -309,6 +309,8 @@ Internet cloud
 | **R1 vers R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 Le bloc `2001:db8::/32` est réservé à la documentation. Le laboratoire l'utilise pour éviter les collisions avec de vraies affectations IPv6.
+
+La configuration de référence vérifie la connectivité IPv4 jusqu’à R2. Configurez son adresse IPv6 de transit réservée dans cet [exercice sur le chemin de retour IPv6 (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53) facultatif, sur une copie distincte du projet.
 
 ### Obtenir Packet Tracer légalement
 

@@ -3,7 +3,7 @@ title: "CompTIA Network+ N10-009 课程与网络故障排除实验"
 date: 2023-07-28
 toc: true
 draft: false
-description: "通过循序渐进的实验和包含三项故障的实操结业考核，备考 Network+ N10-009。也可使用课程提供的数据包和路由记录完成分析。"
+description: "通过分阶段实验、三故障实操考核、给定的命令记录和 IPv6 返回路径练习，掌握 N10-009 故障排查。"
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "网络", "认证课程"]
 tags: ["CompTIA Network+", "N10-009", "网络实验", "网络概念", "网络实施", "网络运维", "网络安全", "网络故障排除", "备考"]
@@ -309,6 +309,8 @@ Internet cloud
 | **R1 至 R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`，R2 `.2` |
 
 `2001:db8::/32` 地址块保留用于文档示例。本实验使用该地址块，以避免与真实的 IPv6 分配发生冲突。
+
+基准配置验证到 R2 的 IPv4 连通性。请复制项目，在可选的[IPv6 返回路径练习（英文）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53)中为 R2 配置预留的 IPv6 中转地址。
 
 ### 合法获取 Packet Tracer
 
