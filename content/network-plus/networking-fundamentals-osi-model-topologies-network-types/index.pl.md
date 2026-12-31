@@ -131,7 +131,7 @@ Sieć SAN (Storage Area Network) jest wyspecjalizowaną siecią przeznaczoną do
 
 ### Wieloprotokołowe przełączanie etykiet (MPLS)
 
-**Multiprotocol Label Switching (MPLS)** to technika routingu, która wykorzystuje etykiety do wydajnego przesyłania pakietów danych przez sieć. Zapewnia ona wysoką wydajność, niezawodność i bezpieczeństwo komunikacji, dzięki czemu jest odpowiednia dla dostawców usług i przedsiębiorstw.
+**Komutacja etykiet wieloprotokołowych (MPLS)** przekazuje ruch na podstawie etykiet. Operatorzy używają MPLS do kierowania ruchem i świadczenia usług sieciowych. Samo MPLS nie szyfruje ani nie uwierzytelnia pakietów. Gdy potrzebna jest poufność lub integralność, dodaj odpowiednie szyfrowanie.
 
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
@@ -179,7 +179,7 @@ Technologie wirtualizacji zrewolucjonizowały sposób projektowania i zarządzan
 
 ### Linia dzierżawiona
 
-**Linia dzierżawiona** to dedykowane połączenie punkt-punkt między dwiema lokalizacjami. Zapewnia niezawodną i bezpieczną łączność, dzięki czemu jest odpowiednia dla firm o wysokich wymaganiach dotyczących przepustowości.
+**Linia dzierżawiona** to dedykowane połączenie punkt-punkt między dwiema lokalizacjami. Zapewnia przewidywalną łączność. Szyfruj poufny ruch przesyłany tym łączem.
 
 ### Metro-Optical
 

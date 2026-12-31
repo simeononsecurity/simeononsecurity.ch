@@ -131,7 +131,7 @@ Un **réseau de stockage (SAN)** est un réseau spécialisé conçu à des fins 
 
 ### Commutation multiprotocole par étiquette (MPLS)
 
-**La commutation multiprotocole par étiquette (MPLS)** est une technique de routage qui utilise des étiquettes pour acheminer efficacement les paquets de données sur un réseau. Elle permet une communication hautement performante, fiable et sécurisée, ce qui la rend adaptée aux fournisseurs de services et aux entreprises.
+**La commutation multiprotocole par étiquette (MPLS)** achemine le trafic à l’aide d’étiquettes. Les opérateurs utilisent MPLS pour diriger le trafic et fournir des services réseau. MPLS seul ne chiffre ni n’authentifie les paquets. Ajoutez un chiffrement adapté si le trafic exige confidentialité ou intégrité.
 
 ### Encapsulation de routage générique multipoint (mGRE)
 
@@ -179,7 +179,7 @@ Les liens vers les fournisseurs font référence aux différents types d'options
 
 ### Ligne louée
 
-Une **ligne louée** est une connexion point à point dédiée entre deux sites. Elle offre une connectivité fiable et sécurisée, ce qui la rend adaptée aux entreprises qui ont besoin d'une grande largeur de bande.
+Une **ligne louée** est une liaison point à point dédiée entre deux sites. Elle offre une connectivité prévisible. Chiffrez le trafic confidentiel qui transite par la liaison.
 
 ### Metro-Optical
 

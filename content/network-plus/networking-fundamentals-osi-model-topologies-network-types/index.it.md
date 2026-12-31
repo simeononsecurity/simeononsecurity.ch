@@ -131,7 +131,7 @@ La **Software-Defined Wide Area Network (SDWAN)** è una tecnologia che semplifi
 
 ### Commutazione di etichette multiprotocollo (MPLS)
 
-**Il Multiprotocol Label Switching (MPLS)** è una tecnica di routing che utilizza le etichette per inoltrare in modo efficiente i pacchetti di dati attraverso una rete. Fornisce comunicazioni ad alte prestazioni, affidabili e sicure, rendendole adatte ai service provider e alle aziende.
+**Il Multiprotocol Label Switching (MPLS)** inoltra il traffico usando etichette. I fornitori lo usano per instradare il traffico ed erogare servizi di rete. MPLS da solo non cifra né autentica i pacchetti. Aggiungi una cifratura adatta se serve riservatezza o integrità.
 
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
@@ -179,7 +179,7 @@ La **Digital Subscriber Line (DSL)** è una tecnologia che fornisce accesso a In
 
 ### Linea affittata
 
-Una **linea affittata** è una connessione dedicata punto-punto tra due sedi. Fornisce una connettività affidabile e sicura, che la rende adatta alle aziende con requisiti di larghezza di banda elevati.
+Una **linea affittata** è un collegamento punto-punto dedicato tra due sedi. Offre connettività prevedibile. Cifra il traffico riservato che attraversa il collegamento.
 
 ### Metro-ottica
 

@@ -131,7 +131,7 @@ Ein **Storage Area Network (SAN)** ist ein spezielles Netzwerk für Speicherzwec
 
 ### Multiprotocol Label Switching (MPLS)
 
-**Multiprotocol Label Switching (MPLS)** ist eine Routing-Technik, die Etiketten verwendet, um Datenpakete effizient über ein Netzwerk weiterzuleiten. Es bietet eine leistungsstarke, zuverlässige und sichere Kommunikation und eignet sich daher für Dienstanbieter und Unternehmen.
+**Multiprotocol Label Switching (MPLS)** leitet Datenverkehr anhand von Labels weiter. Anbieter nutzen MPLS zur Verkehrslenkung und für Netzwerkdienste. MPLS selbst verschlüsselt oder authentifiziert keine Pakete. Ergänze eine geeignete Verschlüsselung, wenn Vertraulichkeit oder Integrität erforderlich ist.
 
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
@@ -179,7 +179,7 @@ Das **Kabel**-Internet nutzt die gleichen Koaxialkabel, die auch für das Kabelf
 
 ### Mietleitung
 
-Eine **Mietleitung** ist eine dedizierte Punkt-zu-Punkt-Verbindung zwischen zwei Standorten. Sie bietet eine zuverlässige und sichere Verbindung und eignet sich daher für Unternehmen mit hohen Bandbreitenanforderungen.
+Eine **Mietleitung** ist eine dedizierte Punkt-zu-Punkt-Verbindung zwischen zwei Standorten. Sie bietet eine planbare Verbindung. Für vertraulichen Datenverkehr ist eine zusätzliche Verschlüsselung erforderlich.
 
 ### Metro-Optisch
 

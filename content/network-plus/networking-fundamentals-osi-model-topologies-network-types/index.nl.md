@@ -131,7 +131,7 @@ Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen 
 
 ### Multiprotocol Label Switching (MPLS)
 
-**Multiprotocol Label Switching (MPLS)** is een routeringstechniek die labels gebruikt om gegevenspakketten efficiënt door een netwerk te sturen. Het biedt krachtige, betrouwbare en veilige communicatie, waardoor het geschikt is voor serviceproviders en ondernemingen.
+**Multiprotocol Label Switching (MPLS)** stuurt verkeer door met labels. Providers gebruiken MPLS om verkeer te sturen en netwerkdiensten aan te bieden. MPLS versleutelt of authenticeert zelf geen pakketten. Voeg passende versleuteling toe als vertrouwelijkheid of integriteit vereist is.
 
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
@@ -179,7 +179,7 @@ Providerlinks verwijzen naar de verschillende soorten connectiviteitsopties die 
 
 ### Huurlijn
 
-Een **leaselijn** is een speciale punt-tot-punt-verbinding tussen twee locaties. Het biedt betrouwbare en veilige connectiviteit, waardoor het geschikt is voor bedrijven met hoge bandbreedtevereisten.
+Een **huurlijn** is een speciale punt-tot-puntverbinding tussen twee locaties. Ze biedt voorspelbare connectiviteit. Versleutel vertrouwelijk verkeer over die verbinding.
 
 ### Metro-optisch
 

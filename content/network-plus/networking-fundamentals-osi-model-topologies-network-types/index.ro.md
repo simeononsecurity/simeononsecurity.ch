@@ -131,7 +131,7 @@ O **rețea de stocare (SAN)** este o rețea specializată concepută în scopuri
 
 ### Multiprotocol Label Switching (MPLS)
 
-**Multiprotocol Label Switching (MPLS)** este o tehnică de rutare care utilizează etichete pentru a redirecționa eficient pachetele de date într-o rețea. Oferă comunicații de înaltă performanță, fiabile și sigure, ceea ce o face potrivită pentru furnizorii de servicii și întreprinderi.
+**Comutarea multiprotocol prin etichete (MPLS)** transmite traficul pe baza etichetelor. Furnizorii folosesc MPLS pentru a dirija traficul și pentru a oferi servicii de rețea. MPLS în sine nu criptează și nu autentifică pachetele. Adaugă criptare adecvată când ai nevoie de confidențialitate sau integritate.
 
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
@@ -177,9 +177,9 @@ Legăturile furnizorilor se referă la diferitele tipuri de opțiuni de conectiv
 
 **Internetul prin cablu** utilizează aceleași cabluri coaxiale folosite pentru televiziunea prin cablu pentru a oferi acces la internet de mare viteză. Este popular în zonele rezidențiale și oferă viteze mai rapide în comparație cu DSL.
 
-### Leased Line
+### Linie închiriată {#leased-line}
 
-O **linie închiriată** este o conexiune dedicată, punct-la-punct, între două locații. Oferă o conectivitate fiabilă și sigură, ceea ce o face potrivită pentru întreprinderile cu cerințe mari de lățime de bandă.
+O **linie închiriată** este o conexiune dedicată, punct la punct, între două locații. Oferă conectivitate previzibilă. Criptează traficul confidențial care trece prin acest circuit.
 
 ### Metro-Optical
 

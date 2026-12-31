@@ -131,7 +131,7 @@ Una **red de área de almacenamiento (SAN)** es una red especializada diseñada 
 
 ### Conmutación multiprotocolo de etiquetas (MPLS)
 
-**La conmutación de etiquetas multiprotocolo (MPLS)** es una técnica de enrutamiento que utiliza etiquetas para reenviar eficazmente paquetes de datos a través de una red. Proporciona una comunicación de alto rendimiento, fiable y segura, lo que la hace adecuada para proveedores de servicios y empresas.
+**La conmutación de etiquetas multiprotocolo (MPLS)** reenvía tráfico mediante etiquetas. Los proveedores la usan para dirigir el tráfico y prestar servicios de red. MPLS por sí solo no cifra ni autentica los paquetes. Añade cifrado apropiado cuando se requiera confidencialidad o integridad.
 
 ### Encapsulación de enrutamiento genérico multipunto (mGRE)
 
@@ -179,7 +179,7 @@ Los enlaces de proveedores hacen referencia a los distintos tipos de opciones de
 
 ### Línea dedicada
 
-Una **línea alquilada** es una conexión dedicada, punto a punto, entre dos ubicaciones. Proporciona una conectividad fiable y segura, por lo que es adecuada para empresas con grandes necesidades de ancho de banda.
+Una **línea alquilada** es una conexión dedicada punto a punto entre dos ubicaciones. Proporciona conectividad predecible. Cifra el tráfico confidencial que pase por el enlace.
 
 ### Metroóptica
 
