@@ -4,22 +4,22 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT incident management from draft CompTIA SecOT+ SOT-001 topics. Learn the PICERL model, ICS4ICS, response plans and playbooks, exercises, OT-specific incident effects like loss of view and control, forensics, and containment through recovery."
+description: "Study SecOT+ SOT-001 incident response. Review containment, evidence, recovery checks and notification deadlines."
 genre: ["CompTIA SecOT+ Course", "OT Incident Management", "Incident Response", "PICERL", "ICS4ICS", "Digital Forensics", "Disaster Recovery", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "incident response", "PICERL", "ICS4ICS", "Incident Command System", "tabletop exercise", "loss of view", "loss of control", "loss of safety", "chain of custody", "root cause analysis", "containment", "eradication", "recovery", "lessons learned", "mandatory reporting"]
 cover: "/img/cover/comptia-secot-incident-management-ot-response.webp"
 coverAlt: "An industrial control room scene with a central figure analyzing screens, surrounded by team members coordinating responses. Graphs and schematics are visible in vibrant colors against a dark background."
-coverCaption: "Lead OT Incident Response from Detection to Recovery from the SOT-001 Draft"
+coverCaption: "Lead OT Incident Response from Detection to Recovery"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 6 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Incident Management** is **15%** in the **draft SecOT+ (SOT-001)** objectives. This domain teaches you to respond when prevention fails. You follow a structured model, coordinate IT and OT teams, preserve evidence, and restore the process safely. *In OT, the response itself can cause harm, so every action weighs safety and physical impact, not just data recovery.*
+**OT Incident Management** accounts for **15%** of the SecOT+ (SOT-001) exam. This domain teaches you to respond when prevention fails. You follow a structured model, coordinate IT and OT teams, preserve evidence, and restore the process safely. *In OT, the response itself can cause harm, so every action weighs safety and physical impact, not just data recovery.*
 
 OT incident response is different because the stakes are physical. An incident can blind operators, take away their control, or defeat a safety system, and your job is to restore safe operation as fast as possible.
 
@@ -210,6 +210,12 @@ After the incident, you close the loop.
 **Check the restored display (6.6).** The display starts normally, but its latest sample predates the outage. Keep the return-to-service decision open. Confirm the recovery team verified the backup before use. Ask operations to compare fresh readings with an approved independent source and confirm alarm behavior against site acceptance criteria. Record the results and the authorized release decision. [NIST incident response recommendations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
 
 **Reporting clocks** start according to each obligation. Record the trigger, deadline, recipient and delivery confirmation as the incident unfolds. Emergency notifications and time-sensitive reports take priority over a complete postmortem.
+
+### Compare two fictional notice deadlines (6.6)
+
+In a tabletop exercise, an insurance policy requires notice within **two hours of incident declaration**. A customer contract requires notice within **one hour of confirmed service impact**. The team declares the incident at 23:40 UTC on Monday and confirms impact at 00:25 UTC on Tuesday. Which notice falls due first?
+
+**The customer deadline comes first.** Both deadlines fall on Tuesday. The customer notice is due by 01:25 UTC and the insurer notice by 01:40 UTC. The exercise log shows a customer receipt at 01:18 UTC and an unsent insurer draft. Mark the customer notice on time. Flag the open insurer notice to the designated sender and request delivery confirmation.
 
 ### Compare response options and reporting duties
 

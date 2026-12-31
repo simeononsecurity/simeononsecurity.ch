@@ -4,22 +4,22 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT security operations from draft CompTIA SecOT+ SOT-001 topics. Learn asset inventory and discovery, data collection with SIEM and SOAR, baselining and threat hunting, vulnerability management, patching with compensating controls, and removable media security."
+description: "Study SecOT+ SOT-001 operations. Review asset records, patch dependencies, access requests and media disposal."
 genre: ["CompTIA SecOT+ Course", "OT Security Operations", "Asset Inventory", "SIEM", "Vulnerability Management", "Threat Hunting", "Patch Management", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "asset inventory", "passive discovery", "active discovery", "configuration management database", "SIEM", "SOAR", "baselining", "threat hunting", "patch management", "compensating control", "software bill of materials", "vulnerability triage", "removable media scanning", "write blocker", "sanitization kiosk"]
 cover: "/img/cover/comptia-secot-ot-security-operations-control-room.webp"
 coverAlt: "A high-tech control room showing professionals analyzing network traffic and asset inventories on multiple screens, with a dark navy background and vibrant blue and green accents."
-coverCaption: "Run Day-to-Day OT Security Operations from the SOT-001 Draft"
+coverCaption: "Run Day-to-Day OT Security Operations"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 5 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Security Operations** is **22%** in the **draft SecOT+ (SOT-001)** objectives, making it the most heavily weighted domain. This is the daily work of keeping an OT environment secure. You discover and track assets, collect and analyze data, hunt for threats, and manage vulnerabilities in systems you often cannot simply patch. *Spend the most study time here. Visibility is the foundation, because you cannot protect an asset you do not know exists.*
+**OT Security Operations** accounts for **22%** of the SecOT+ (SOT-001) exam, making it the most heavily weighted domain. This is the daily work of keeping an OT environment secure. You discover and track assets, collect and analyze data, hunt for threats, and manage vulnerabilities in systems you often cannot simply patch. *Spend the most study time here. Visibility is the foundation, because you cannot protect an asset you do not know exists.*
 
 OT operations differ from IT operations because uptime and safety constrain everything. You cannot reboot a turbine to apply a patch, so you lean on compensating controls and carefully scheduled downtime.
 
@@ -199,6 +199,10 @@ A **third-party laptop** arrives with a calibration tool and a sealed drive. Mat
 **Procurement and authorization**. Buy serialized drives through an approved supplier. Assign each drive to a custodian and permitted purpose. A controlled kiosk separates media inspection from the destination workstation. Anti-malware software checks the contents for known threats. Hold media when the scan fails or protection data is out of date.
 
 **Retirement**. Verified sanitization removes access to prior data to the required assurance level. Destruction renders the medium unusable. Select the approved method for the medium and sensitivity, then record the result against the serial number.
+
+**Check a retirement receipt (5.5).** A sample register lists drive D17 for sanitization and D71 for destruction. The service report confirms successful sanitization of D17. A destruction receipt also lists D17. Should you close both records?
+
+**Keep D71 open.** The receipt names a different drive. Record the verified sanitization of D17 and flag the unexpected destruction entry for review. Ask the custodian to reconcile both serial numbers with the transfer log and obtain evidence for D71 before marking the drive destroyed.
 
 **Field equipment**. Confirm the calibration tool’s service status and approved interface before trusting its readings. Check camera restrictions on phones, local storage of work orders on tablets and wireless synchronization on wearables. A device without a direct plant network connection still carries a risk of unintended recording or transfer.
 

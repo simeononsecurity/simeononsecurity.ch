@@ -1,25 +1,25 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Systems and Safety Foundations"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT systems and safety foundations from draft CompTIA SecOT+ SOT-001 topics. Learn safety procedures, OT components like PLCs and HMIs, control systems such as SCADA and DCS, control logic, and industrial protocols including Modbus and DNP3."
+description: "Study SecOT+ SOT-001 safety, OT devices and protocols. Compare controller commands with sensor feedback."
 genre: ["CompTIA SecOT+ Course", "OT Systems", "Safety Foundations", "Industrial Control Systems", "SCADA", "PLC", "Industrial Protocols", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "lockout tagout", "job safety analysis", "PLC", "HMI", "SCADA", "DCS", "safety instrumented system", "historian", "ladder logic", "Modbus", "DNP3", "Profibus", "OPC UA", "IT/OT convergence", "remote terminal unit"]
 cover: "/img/cover/comptia-secot-ot-systems-safety-foundations.webp"
 coverAlt: "An illustration of a control room with a large human-machine interface displaying data. Surrounding elements represent sensors, actuators, and PLCs, all set against a dark background with vibrant colors."
-coverCaption: "Build a Safety-First Foundation in OT Systems from the SOT-001 Draft"
+coverCaption: "Build a Safety-First Foundation in OT Systems"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 1 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Systems and Safety Foundations** is **14%** in the **draft SecOT+ (SOT-001)** objectives. This domain establishes the language and safety mindset you need before you secure anything. In operational technology, a mistake can injure people or shut down critical infrastructure, so safety always comes before security. *Learn the components, the systems, the control logic, and the protocols cold, because every later domain builds on this vocabulary.*
+**OT Systems and Safety Foundations** accounts for **14%** of the SecOT+ (SOT-001) exam. This domain establishes the language and safety mindset you need before you secure anything. In operational technology, a mistake can injure people or shut down critical infrastructure, so safety always comes before security. *Learn the components, the systems, the control logic, and the protocols cold, because every later domain builds on this vocabulary.*
 
 **Operational technology (OT)** is hardware and software that monitors and controls physical processes, devices, and infrastructure. OT differs from IT in one fundamental way. IT protects data, while OT protects a physical process. Availability and safety outrank confidentiality, and a single device may run for twenty years without a reboot.
 
@@ -76,6 +76,10 @@ These are the building blocks of any control system. The exam expects you to ide
 - An **operator workstation** is the station an operator uses to run and watch the process.
 - A **historian** records time-series process data for trending and analysis.
 - A **transient or portable device** is a laptop, tablet, or USB tool that connects to OT only temporarily and is a common infection path.
+
+**Read a valve record (1.2).** In a training record, the PLC sends an open command to a valve actuator at 09:00. The HMI shows the command. The historian’s last position sensor sample reads closed at 08:59. Did the valve open?
+
+**Position unknown.** The display confirms the command and the historian preserves an earlier reading. Neither confirms movement. Ask for a valid position sample from after the command. A later open reading would support the reported position at the sample time. Keep the actual opening time unresolved.
 
 ## Industrial Control Systems
 

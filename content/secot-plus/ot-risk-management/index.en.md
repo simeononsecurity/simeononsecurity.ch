@@ -1,25 +1,25 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Risk Management"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT risk management from draft CompTIA SecOT+ SOT-001 topics. Learn risk fundamentals, frameworks like ISA/IEC 62443 and NERC CIP, qualitative and quantitative assessments, risk treatments, governance artifacts, third-party risk, and change management."
+description: "Study SecOT+ SOT-001 risk management. Audit support sessions, assess controls and review change approvals."
 genre: ["CompTIA SecOT+ Course", "OT Risk Management", "ISA/IEC 62443", "NERC CIP", "Risk Assessment", "Governance", "Supply Chain Risk", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "risk appetite", "risk register", "ISA/IEC 62443", "NERC CIP", "NIST framework", "qualitative risk assessment", "quantitative risk assessment", "residual risk", "risk treatment", "supply chain risk", "third-party risk", "RACI", "change management", "rollback plan"]
 cover: "/img/cover/comptia-secot-plus-ot-risk-management-illustration.webp"
 coverAlt: "A control room scene with engineers analyzing risk management data on screens, featuring turbine controls and safety monitoring systems, all set against a dark background."
-coverCaption: "Assess and Treat Risk in OT Environments from the SOT-001 Draft"
+coverCaption: "Assess and Treat Risk in OT Environments"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 2 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Risk Management** is **17%** in the **draft SecOT+ (SOT-001)** objectives. This domain teaches you how to find risk in an OT environment, decide how much risk the business will tolerate, and choose treatments that do not break the process. *In OT, a control that interrupts production or safety can be worse than the risk it addresses, so risk decisions must include the engineers who run the plant.*
+**OT Risk Management** accounts for **17%** of the SecOT+ (SOT-001) exam. This domain teaches you how to find risk in an OT environment, decide how much risk the business will tolerate, and choose treatments that do not break the process. *In OT, a control that interrupts production or safety can be worse than the risk it addresses, so risk decisions must include the engineers who run the plant.*
 
 Risk in OT carries physical and safety weight that IT risk does not. A breach can stop a turbine, contaminate a batch, or endanger workers, so impact ratings reach far beyond data loss.
 
@@ -187,6 +187,14 @@ You verify that controls work and keep leadership informed.
 - An **external audit** is performed by an independent third party.
 - **Reporting** communicates risk status to stakeholders in clear, prioritized terms.
 - **Escalation** raises a risk that exceeds appetite or authority to the right decision-maker.
+
+### Audit the inspection station records (2.4)
+
+An **internal auditor** samples three support sessions. Each starts under a matching approved work order for 15:00 to 16:00 UTC. Session A ends at 15:55. Session B ends at 16:04. Session C has a start record but no end record. Which sessions meet the acceptance criteria above?
+
+**Record three findings.** A passes. B exceeds the window by four minutes. C lacks evidence of timely closure. Report one verified pass, one violation and one unresolved result. Refer B to the access owner for review and request the missing record for C. Keep the sample separate from any claim about the full month.
+
+**Reconcile the missing record.** A gateway event with C’s session ID and an end time of 15:58 would support closure if the gateway clock agrees with the audit clock. A generic logout for the same technician leaves C unresolved. Record the session ID, clock and source alongside each finding.
 
 ## Change Management
 

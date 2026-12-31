@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecOT+ SOT-001 Course and Objective Review"
+title: "CompTIA SecOT+ SOT-001 Course and OT Security Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study six published SecOT+ SOT-001 domains with OT safety, risk, and recovery cases. Review all 31 numbered objectives."
+description: "Review all 31 SecOT+ SOT-001 objectives. Work through OT safety, risk, and recovery cases on audit records, response limits, and incident notices."
 genre: ["CompTIA SecOT+ Course", "SOT-001 Certification", "OT Security", "Operational Technology", "Industrial Control Systems", "SCADA Security", "ICS Security", "CompTIA Certification", "Critical Infrastructure", "OT Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "OT security", "operational technology", "industrial control systems", "SCADA", "PLC", "DCS", "safety instrumented system", "ISA/IEC 62443", "NERC CIP", "MITRE ATT&CK for ICS", "OT risk management", "OT threat intelligence", "OT incident response", "Purdue model", "CompTIA certification"]
 course_landing: true
@@ -28,6 +28,10 @@ Use the six published domains below to plan study time. In each lesson, record t
 | 6.0 | OT Incident Management | 15% |
 
 **Start with process safety.** For a controller update on a production line, identify who authorizes the outage, what evidence shows the line reached a safe state, and what condition triggers rollback. Revisit those decisions in the incident and recovery lessons.
+
+**Practice with supplied records.** Reconcile [support session records](/secot-plus/ot-risk-management/#audit-the-inspection-station-records-24), check [response times against a process deadline](/secot-plus/ot-cybersecurity-architecture-design-engineering/#check-the-response-deadline-41), and compare [insurer and customer notice deadlines](/secot-plus/ot-incident-management/#compare-two-fictional-notice-deadlines-66).
+
+Use the [field device lesson](/secot-plus/ot-systems-safety-foundations/#ot-components-and-field-devices) to distinguish a command from a position reading. Then check who may receive a [sector intelligence record](/secot-plus/ot-threat-intelligence/#final-sot-001-objective-expansion-intelligence-for-defense) and verify a [media retirement receipt](/secot-plus/ot-security-operations/#follow-a-drive-from-purchase-to-retirement).
 
 ## Current Exam Status
 

@@ -1,25 +1,25 @@
 ---
 title: "SecOT+ (SOT-001): OT Cybersecurity Architecture"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT cybersecurity architecture, design, and engineering from draft CompTIA SecOT+ SOT-001 topics. Learn design principles, physical access controls, device hardening, network segmentation, the industrial DMZ, zones and conduits, data diodes, and identity management."
+description: "Study SecOT+ SOT-001 architecture. Check response times, network segmentation, device hardening and access controls."
 genre: ["CompTIA SecOT+ Course", "OT Architecture", "Network Segmentation", "Industrial DMZ", "Zones and Conduits", "Device Hardening", "Defense in Depth", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "defense in depth", "least privilege", "industrial DMZ", "zones and conduits", "data diode", "unidirectional gateway", "network segmentation", "VLAN", "Secure Boot", "TPM", "jump box", "RBAC", "ABAC", "multifactor authentication", "privileged access management"]
 cover: "/img/cover/comptia-secot-cybersecurity-architecture-design.webp"
 coverAlt: "An illustration of a cybersecurity architecture for operational technology, featuring elements like firewalls, biometric access controls, and segmented networks, set against a dark background with vibrant colors."
-coverCaption: "Design Resilient, Segmented OT Architecture from the SOT-001 Draft"
+coverCaption: "Design Resilient, Segmented OT Architecture"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 4 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Cybersecurity Architecture, Design, and Engineering** is **18%** in the **draft SecOT+ (SOT-001)** objectives. This domain teaches you to build OT systems that resist attack and keep running through one. You apply layered controls, harden fragile devices, and segment the network so a compromise on one side cannot reach the process on the other. *Architecture is where you prevent the IT-to-OT pivot you studied in threat intelligence, so give this heavily weighted domain deep, hands-on attention.*
+**OT Cybersecurity Architecture, Design, and Engineering** accounts for **18%** of the SecOT+ (SOT-001) exam. This domain teaches you to build OT systems that resist attack and keep running through one. You apply layered controls, harden fragile devices, and segment the network so a compromise on one side cannot reach the process on the other. *Architecture is where you prevent the IT-to-OT pivot you studied in threat intelligence, so give this heavily weighted domain deep, hands-on attention.*
 
 Good OT architecture assumes a breach will happen. The goal is to contain it, keep the process safe, and keep operators in control.
 
@@ -51,6 +51,12 @@ A secure design also needs records and predictable timing. **Auditability** help
 **Design check (4.1)**. Two redundant servers share one power supply. Loss of either server leaves a spare, but loss of the supply stops both. Check common dependencies and measure failover time against the process deadline before accepting a high-availability claim.
 
 **Measure the service and data gaps separately (4.1).** A tabletop reporting-service drill records the last recoverable data at 09:42, the outage at 10:00 and verified service at 10:24, all on the same clock. A 30-minute recovery time objective passes at 24 minutes. A 15-minute recovery point objective fails because the recoverable point is 18 minutes before the outage. Record the interval for reconciliation and repeat the drill after the data protection change. [NIST OT security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
+### Check the response deadline (4.1)
+
+A simulator repeats the same decision for identical inputs and starting state. The design requires **every response within 20 milliseconds**. Four recorded times from input arrival to output delivery are 12, 13, 14 and 21 milliseconds. Should you accept the design?
+
+**Withhold approval.** The average is 15 milliseconds, but the last response misses the deadline by one millisecond. A repeatable decision alone gives no timing guarantee. Keep the late trace and its load conditions. After correction, repeat the simulator test under the same load and check each response against the deadline.
 
 ## Physical Access Control
 

@@ -4,22 +4,22 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master OT threat intelligence from draft CompTIA SecOT+ SOT-001 topics. Learn intelligence disciplines, analysis models like the Diamond Model and MITRE ATT&CK for ICS, landmark OT malware including Stuxnet and TRISIS, threat actors, attack techniques, and intelligence sharing."
+description: "Study SecOT+ SOT-001 threat intelligence. Compare sources and decide what to share with an industry group."
 genre: ["CompTIA SecOT+ Course", "OT Threat Intelligence", "MITRE ATT&CK for ICS", "ICS Malware", "Stuxnet", "Threat Actors", "Cyber Kill Chain", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "threat intelligence", "MITRE ATT&CK for ICS", "ICS Cyber Kill Chain", "Diamond Model", "Stuxnet", "TRISIS", "Industroyer", "BlackEnergy", "FrostyGoop", "Colonial Pipeline", "advanced persistent threat", "indicator of compromise", "STIX", "ISAC", "IT to OT pivot"]
 cover: "/img/cover/comptia-secot-plus-ot-threat-intelligence.webp"
 coverAlt: "A dark control room with glowing screens showing threat intelligence data. A cybersecurity analyst is focused on the screens, surrounded by colorful graphs and icons representing various attack techniques."
-coverCaption: "Understand the Adversaries Targeting OT from the SOT-001 Draft"
+coverCaption: "Understand the Adversaries Targeting OT"
 ---
 
-**Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+**CompTIA launched SecOT+ SOT-001 on December 8, 2026.** This lesson follows domain 3 of the published version 2.1 exam objectives.
 
-**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+Use the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) for current exam details. The exercises help you practice OT decisions. They do not establish exam readiness.
 
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
-**OT Threat Intelligence** is **14%** in the **draft SecOT+ (SOT-001)** objectives. This domain teaches you who attacks OT, how they operate, and how you turn raw information into intelligence that drives defense. *Real OT attacks are rare but consequential, so you study the landmark cases closely because they define the techniques you must detect.*
+**OT Threat Intelligence** accounts for **14%** of the SecOT+ (SOT-001) exam. This domain teaches you who attacks OT, how they operate, and how you turn raw information into intelligence that drives defense. *Real OT attacks are rare but consequential, so you study the landmark cases closely because they define the techniques you must detect.*
 
 Threat intelligence is the difference between guarding everything equally and guarding what an actual adversary is likely to target. You map your defenses to known behavior, not to imagination.
 
@@ -156,6 +156,10 @@ Connect a threat feed to the decision it supports. Record source, collection tim
 Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
 
 **Source confidence** depends on evidence. A bug bounty report describes a finding submitted under a disclosure program. An original equipment manufacturer (OEM) advisory identifies affected products and supported remedies. An ISAC adds sector observations. Preserve source dates and sharing restrictions when combining reports.
+
+**Review a proposed sector notice (3.4).** A manufacturer publishes an advisory for release B. A members-only ISAC bulletin adds two incident reports. Its terms prohibit redistribution outside the group. A partner outside the ISAC asks for the advisory and an incident count. Which details belong in the reply?
+
+**Use the public advisory.** Cite the manufacturer and release B. Omit the restricted count and case details. Record the source, intended audience and sharing limit for each claim. Request permission from the ISAC before using its reports outside the group.
 
 **Government advisories** provide public assessments and recommended actions. Check the issuing agency, revision date and affected products. A regional warning gives background for review. Local records establish whether the same behavior occurred at your site.
 
