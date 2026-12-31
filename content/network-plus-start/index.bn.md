@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "কেন্দ্রীভূত পাঠ, ধাপে ধাপে নেটওয়ার্ক ল্যাব, ত্রুটি পরীক্ষা, সংরক্ষিত সাক্ষ্য ও ব্যবহারিক চূড়ান্ত পরীক্ষার মাধ্যমে CompTIA Network+ N10-009-এর প্রস্তুতি নিন।"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "নেটওয়ার্কিং", "সার্টিফিকেশন কোর্স"]
 tags: ["CompTIA Network+", "N10-009", "নেটওয়ার্ক ল্যাব", "নেটওয়ার্কিং ধারণা", "নেটওয়ার্ক বাস্তবায়ন", "নেটওয়ার্ক অপারেশন", "নেটওয়ার্ক নিরাপত্তা", "নেটওয়ার্ক সমস্যা সমাধান", "পরীক্ষার প্রস্তুতি"]
 course_landing: true
@@ -36,7 +36,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="আন্তঃসংযুক্ত নেটওয়ার্ক নোড দেখানো একটি তথ্যবহুল গ্রাফিক, যা OSI মডেলের স্তর ও তাদের কাজ ব্যাখ্যা করে। প্রতিটি স্তর রঙে আলাদা ও লেবেলযুক্ত, যা স্তরগুলো ও তাদের পারস্পরিক ক্রিয়া বোঝার ভিজ্যুয়াল গাইড তৈরি করে।" caption="নেটওয়ার্ক স্তরগুলো বোঝা: OSI মডেলের মৌলিক বিষয়ের ভিজ্যুয়াল গাইড।" >}}
 
-### [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [নেটওয়ার্কিং মৌলিক বিষয়ের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#নটওযরক-মলক-বষযর-ভমক}
 
 - নেটওয়ার্কিং মৌলিক বিষয়ের গুরুত্বের ভূমিকা
 - OSI মডেল ও এনক্যাপসুলেশন ধারণার সংক্ষিপ্ত পরিচয়
@@ -51,19 +51,19 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - প্রতিটি নেটওয়ার্ক ধরনের পরিধি ও সাধারণ ব্যবহারের ক্ষেত্র বোঝা
 - ক্লায়েন্ট-সার্ভার ও পিয়ার-টু-পিয়ার নেটওয়ার্কের পার্থক্য
 
-### [কেবল, কানেক্টর ও IP ঠিকানা](/network-plus/cables-connectors-ip-addressing-guide/)
+### [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#কবল-কনকটর-ও-ip-ঠকন}
 
 - বিভিন্ন কেবল ধরন ও তাদের উপযুক্ত ব্যবহারের সংক্ষিপ্ত পরিচয়
 - কানেক্টর, টার্মিনেশন স্ট্যান্ডার্ড ও ফাইবার ধরন ব্যাখ্যা
 - সাবনেট কনফিগার করা ও IP ঠিকানা স্কিম বোঝা
 
-### [পোর্ট, প্রোটোকল ও নেটওয়ার্ক সেবা](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [পোর্ট, প্রোটোকল ও নেটওয়ার্ক সেবা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#পরট-পরটকল-ও-নটওযরক-সব}
 
 - সাধারণ পোর্ট ও প্রোটোকল এবং তাদের প্রয়োগ ব্যাখ্যা
 - নিরাপদ যোগাযোগের জন্য এনক্রিপ্টেড বিকল্পের পরিচয়
 - IP প্রোটোকল ধরন এবং কানেকশন-ওরিয়েন্টেড বনাম কানেকশনলেস বোঝা
 
-### [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার](/network-plus/network-services-connectivity-options-architecture/)
+### [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) {#নটওযরক-সব-সযগর-বকলপ-ও-আরকটকচর}
 
 - DHCP, DNS ও NTP সেবা এবং তাদের কাজ পর্যালোচনা
 - মৌলিক কর্পোরেট ও ডেটাসেন্টার নেটওয়ার্ক আর্কিটেকচার বোঝা
@@ -71,7 +71,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - স্টোরেজ এরিয়া নেটওয়ার্কে বিভিন্ন সংযোগ ধরন ব্যাখ্যা
 - Fibre Channel, FCoE ও iSCSI প্রযুক্তি আলোচনা
 
-### [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা](/network-plus/cloud-computing-infrastructure-concepts/)
+### [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#কলউড-কমপউট-ও-অবকঠম-ধরণ}
 
 - ডিপ্লয়মেন্ট মডেল বোঝা: পাবলিক, প্রাইভেট, হাইব্রিড ও কমিউনিটি
 - সেবা মডেল ব্যাখ্যা: SaaS, IaaS, PaaS ও DaaS
@@ -85,25 +85,25 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="network-devices-management.webp" alt="একজন নেটওয়ার্ক টেকনিশিয়ান বিভিন্ন নেটওয়ার্কিং ডিভাইস, যেমন রাউটার, সুইচ ও অ্যাক্সেস পয়েন্টসহ একটি কন্ট্রোল প্যানেল পরিচালনা করছেন। তিনি কেবল সংযুক্ত করছেন, সেটিংস কনফিগার করছেন এবং নেটওয়ার্ক কার্যক্ষমতা উন্নত করছেন। ডিভাইসগুলো স্পষ্টতার জন্য লেবেলযুক্ত ও রঙে আলাদা।" caption="নেটওয়ার্ক আয়ত্ত করা: নেটওয়ার্কিং ডিভাইসের দক্ষ ব্যবস্থাপনা।" >}}
 
-### [নেটওয়ার্কিং ডিভাইসের ভূমিকা](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [নেটওয়ার্কিং ডিভাইসের ভূমিকা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#নটওযরক-ডভইসর-ভমক}
 
 - নেটওয়ার্কিং ডিভাইস ও তাদের ভূমিকার সংক্ষিপ্ত পরিচয়
 - Layer 2 সুইচ, রাউটার, হাব, অ্যাক্সেস পয়েন্ট ইত্যাদির ব্যাখ্যা
 - বিভিন্ন নেটওয়ার্কিং ডিভাইস ও তাদের বৈশিষ্ট্যের তুলনা
 
-### [রাউটিং প্রযুক্তি ও ধারণা](/network-plus/routing-technologies-concepts/)
+### [রাউটিং প্রযুক্তি ও ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#রউট-পরযকত-ও-ধরণ}
 
 - ডাইনামিক রাউটিং প্রোটোকল বোঝা: RIP, OSPF, EIGRP, BGP
 - লিংক স্টেট, ডিসট্যান্স ভেক্টর ও হাইব্রিড রাউটিং প্রোটোকল ব্যাখ্যা
 - স্ট্যাটিক রাউটিং ও ডিফল্ট রুটের কনফিগারেশন ও ব্যবহার
 
-### [ব্যান্ডউইথ ব্যবস্থাপনা ও QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [ব্যান্ডউইথ ব্যবস্থাপনা ও QoS (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#বযনডউইথ-বযবসথপন-ও-qos}
 
 - ব্যান্ডউইথ ব্যবস্থাপনা ও ট্রাফিক শেপিংয়ের ভূমিকা
 - কোয়ালিটি অব সার্ভিস (QoS/) নীতি ও কৌশল ব্যাখ্যা
 - নেটওয়ার্ক ট্রাফিক অগ্রাধিকার দিতে QoS বাস্তবায়ন
 
-### [ইথারনেট সুইচিং বৈশিষ্ট্য ও কনফিগারেশন](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [ইথারনেট সুইচিং বৈশিষ্ট্য ও কনফিগারেশন (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ইথরনট-সইচ-বশষটয-ও-কনফগরশন}
 
 - VLAN ও Voice VLAN-এর কনফিগারেশন ও ডিপ্লয়মেন্ট
 - পোর্ট কনফিগারেশন, ট্যাগিং ও অ্যাগ্রিগেশন ব্যাখ্যা
@@ -115,13 +115,13 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - IPv6 নেটওয়ার্কে নেবার ডিসকভারি প্রোটোকল (NDP/) ব্যাখ্যা
 - ARP ও NDP সংশ্লিষ্ট সাধারণ সমস্যার সমাধান
 
-### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#ওযযরলস-সটযনডরড-ও-পরযকত}
 
 - বিভিন্ন 802.11 স্ট্যান্ডার্ড পর্যালোচনা: a, b, g, n, ac, ax
 - ওয়্যারলেস নেটওয়ার্কে ফ্রিকোয়েন্সি, রেঞ্জ ও চ্যানেল বন্ডিং
 - অ্যান্টেনা ধরন, এনক্রিপশন স্ট্যান্ডার্ড ও SSID কনফিগারেশনের সংক্ষিপ্ত পরিচয়
 
-### [সেলুলার প্রযুক্তি ও ওয়্যারলেস যোগাযোগ](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [সেলুলার প্রযুক্তি ও ওয়্যারলেস যোগাযোগ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#সললর-পরযকত-ও-ওযযরলস-যগযগ}
 
 - সেলুলার প্রযুক্তি বোঝা: CDMA, GSM, LTE, 3G, 4G, 5G
 - ওয়্যারলেস যোগাযোগে MIMO ও MU-MIMO ধারণা পর্যালোচনা
@@ -132,7 +132,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="network-performance-monitoring.webp" alt="একটি নেটওয়ার্ক অপারেশন সেন্টার (NOC) যেখানে একাধিক স্ক্রিনে রিয়েল-টাইম কার্যক্ষমতার মেট্রিক, লগ ও পরিবেশগত সেন্সর ডেটা দেখা যাচ্ছে। টেকনিশিয়ানরা নেটওয়ার্কের কার্যক্ষমতা মনিটর ও পরিচালনা করছেন এবং সমস্যা সমাধান করছেন। NOC সুসংগঠিত ও উন্নত মনিটরিং টুলে সজ্জিত।" caption="নেটওয়ার্ক কার্যক্ষমতা উন্নত করা: নেটওয়ার্ক অপারেশন সেন্টারের ভেতরে।" >}}
 
-### [কার্যক্ষমতা মনিটরিং ও ব্যবস্থাপনা](/network-plus/network-plus-course-performance-monitoring-management/)
+### [কার্যক্ষমতা মনিটরিং ও ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#করযকষমত-মনটর-ও-বযবসথপন}
 - কার্যক্ষমতার মেট্রিক ও সেন্সরের ভূমিকা
 - ডিভাইস ও চেসিসের কার্যক্ষমতার মেট্রিক বোঝা
 - তাপমাত্রা, CPU ব্যবহার ও মেমরি মনিটর করা
@@ -140,7 +140,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - SNMP (Simple Network Management Protocol/) এর সংক্ষিপ্ত পরিচয়
 - মনিটরিংয়ে ট্র্যাপ, OID ও MIB ব্যবহার
 
-### [নেটওয়ার্ক লগ ও লগিং](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [নেটওয়ার্ক লগ ও লগিং (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#নটওযরক-লগ-ও-লগ}
 - নেটওয়ার্ক ডিভাইস লগের গুরুত্ব
 - লগ পর্যালোচনা ও তার তাৎপর্য
 - লগের ধরন: ট্রাফিক লগ, অডিট লগ, syslog
@@ -148,35 +148,35 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - ইন্টারফেস পরিসংখ্যান ও স্ট্যাটাস এবং তার ব্যাখ্যা
 - ইন্টারফেস ত্রুটি বা সতর্কতা মনিটর করা
 
-### [পরিবেশগত কারণ ও সেন্সর](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [পরিবেশগত কারণ ও সেন্সর (ইংরেজিতে)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#পরবশগত-করণ-ও-সনসর}
 - পরিবেশগত কারণ মনিটর করা: তাপমাত্রা, আর্দ্রতা, বৈদ্যুতিক
 - বন্যা (ফ্লাডিং) মনিটরিং ও নেটওয়ার্কে তার প্রভাবের গুরুত্ব
 - বেসলাইন ও নেটওয়ার্ক মনিটরিংয়ে তার তাৎপর্য
 - নেটওয়ার্ক বিশ্লেষণের জন্য NetFlow ডেটার সংক্ষিপ্ত পরিচয়
 - নেটওয়ার্কের আপটাইম ও ডাউনটাইম অনুসরণ
 
-### [পরিকল্পনা, পদ্ধতি ও নীতি](/network-plus/network-plus-course-plans-procedures-policies/)
+### [পরিকল্পনা, পদ্ধতি ও নীতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#পরকলপন-পদধত-ও-নত}
 - নেটওয়ার্ক অপারেশনে পরিকল্পনা ও পদ্ধতির ভূমিকা
 - পরিবর্তন ব্যবস্থাপনা ও নেটওয়ার্ক স্থিতিশীলতা রক্ষায় তার ভূমিকা
 - ঘটনা প্রতিক্রিয়া পরিকল্পনা, দুর্যোগ পুনরুদ্ধার পরিকল্পনা ও ব্যবসা ধারাবাহিকতা পরিকল্পনা
 - সিস্টেম জীবনচক্র ও নেটওয়ার্ক অপারেশনে তার প্রভাব
 - নেটওয়ার্ক ব্যবস্থাপনার জন্য আদর্শ পরিচালনা পদ্ধতি (SOPs/)
 
-### [ডকুমেন্টেশন ও নীতি](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [ডকুমেন্টেশন ও নীতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#ডকমনটশন-ও-নত}
 - সাংগঠনিক নথি ও নীতির গুরুত্ব
 - সাধারণ ডকুমেন্টেশনের সংক্ষিপ্ত পরিচয়: নেটওয়ার্ক ডায়াগ্রাম, ওয়্যারিং ডায়াগ্রাম
 - সাইট সার্ভে প্রতিবেদন ও অডিট বা মূল্যায়ন প্রতিবেদন
 - বেসলাইন কনফিগারেশন ও নেটওয়ার্ক ব্যবস্থাপনায় তার ভূমিকা
 - সাধারণ চুক্তি বোঝা: NDA, SLA, MOU
 
-### [নেটওয়ার্ক প্রাপ্যতা ও সহনশীলতা](/network-plus/network-availability-resilience-enhancement/)
+### [নেটওয়ার্ক প্রাপ্যতা ও সহনশীলতা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#নটওযরক-পরপযত-ও-সহনশলত}
 - হাই অ্যাভেইলেবিলিটি (HA/) ও দুর্যোগ পুনরুদ্ধার (DR/) ধারণা ব্যাখ্যা
 - লোড ব্যালেন্সিং ও নেটওয়ার্ক প্রাপ্যতা নিশ্চিত করতে তার ভূমিকা
 - রিডান্ডেন্সির জন্য মাল্টিপাথিং ও NIC টিমিং
 - উন্নত নেটওয়ার্ক সহনশীলতার জন্য রিডান্ডেন্ট হার্ডওয়্যার ও ক্লাস্টারিং
 - নেটওয়ার্ক আপটাইমের জন্য সুবিধা ও অবকাঠামো সমর্থন
 
-### [ব্যাকআপ ও পুনরুদ্ধার](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [ব্যাকআপ ও পুনরুদ্ধার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#বযকআপ-ও-পনরদধর}
 - নেটওয়ার্ক ডিভাইস ব্যাকআপ ও পুনরুদ্ধারের গুরুত্ব
 - ডিভাইসের অবস্থা ও কনফিগারেশন ব্যাকআপ ও পুনরুদ্ধার
 - বিভিন্ন রিকভারি সাইট বোঝা: কোল্ড, ওয়ার্ম, হট ও ক্লাউড
@@ -187,7 +187,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="network-security-administration.webp" alt="একজন নেটওয়ার্ক অ্যাডমিনিস্ট্রেটর নেটওয়ার্ক ফায়ারওয়াল কনফিগার করছেন, অ্যাক্সেস কন্ট্রোল লিস্ট (ACL) প্রয়োগ করছেন এবং নেটওয়ার্ক ডিভাইসে প্যাচ ও ফার্মওয়্যার আপডেট পরিচালনা করছেন। তিনি নেটওয়ার্ক নিরাপত্তা বাড়াতে ও দুর্বলতা থেকে সুরক্ষায় মনোযোগ দিয়ে কাজ করছেন।" caption="নেটওয়ার্ক নিরাপত্তা শক্তিশালী করা: অ্যাডমিনিস্ট্রেটরের সতর্কতা কার্যে।" >}}
 
-### [নেটওয়ার্ক হার্ডেনিং কৌশল](/network-plus/network-plus-course-network-hardening-techniques/)
+### [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#নটওযরক-হরডন-কশল}
 - নেটওয়ার্ক হার্ডেনিংয়ের ভূমিকা
 - নেটওয়ার্ক হার্ডেনিংয়ের সেরা অনুশীলন
 - SNMP (Simple Network Management Protocol/) সুরক্ষিত করা
@@ -195,21 +195,21 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - পোর্ট সিকিউরিটি ও ডাইনামিক ARP ইনস্পেকশন কনফিগার
 - কন্ট্রোল প্লেন পুলিশিং ও প্রাইভেট VLAN
 
-### [ভৌত নিরাপত্তা ও তার গুরুত্ব](/network-plus/network-plus-course-importance-of-physical-security/)
+### [ভৌত নিরাপত্তা ও তার গুরুত্ব (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#ভত-নরপতত-ও-তর-গরতব}
 - ভৌত নিরাপত্তার তাৎপর্য বোঝা
 - ভৌত নিরাপত্তার সেরা অনুশীলন প্রয়োগ
 - সুইচপোর্ট সুরক্ষিত করা ও অপ্রয়োজনীয় সেবা বন্ধ করা
 - ডিফল্ট পাসওয়ার্ড বদলানো ও পাসওয়ার্ড জটিলতা প্রয়োগ
 - DHCP স্নুপিং প্রয়োগ ও ডিফল্ট VLAN বদলানো
 
-### [প্যাচ ও ফার্মওয়্যার ব্যবস্থাপনা](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [প্যাচ ও ফার্মওয়্যার ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#পযচ-ও-ফরমওযযর-বযবসথপন}
 - নেটওয়ার্ক নিরাপত্তায় প্যাচ ও ফার্মওয়্যার ব্যবস্থাপনার গুরুত্ব
 - প্যাচ ও ফার্মওয়্যার আপডেট পরিচালনার সেরা অনুশীলন
 - অ্যাক্সেস কন্ট্রোল লিস্ট ও ভূমিকা-ভিত্তিক অ্যাক্সেস কনফিগার
 - ফায়ারওয়াল নিয়ম এবং অন্তর্নিহিত ও স্পষ্ট অস্বীকৃতি বোঝা
 - ওয়্যারলেস নিরাপত্তার বিবেচনা ও সেরা অনুশীলন
 
-### [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#ওযযরলস-নরপতত-ও-iot-অযকসস}
 - MAC ফিল্টারিং ও সঠিক অ্যান্টেনা স্থাপন প্রয়োগ
 - ওয়্যারলেস নেটওয়ার্কের জন্য উপযুক্ত পাওয়ার লেভেল নির্ধারণ
 - ওয়্যারলেস ক্লায়েন্ট আইসোলেশন ও গেস্ট নেটওয়ার্ক আইসোলেশন কনফিগার
@@ -217,7 +217,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - উন্নত ওয়্যারলেস নিরাপত্তার জন্য জিওফেন্সিং ও ক্যাপটিভ পোর্টাল পর্যালোচনা
 - IoT অ্যাক্সেসের বিবেচনা ও IoT ডিভাইস সুরক্ষিত করা
 
-### [সনাক্তকরণ ও প্রতিরোধ পদ্ধতি](/network-plus/network-plus-course-detection-prevention-methods/)
+### [সনাক্তকরণ ও প্রতিরোধ পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#সনকতকরণ-ও-পরতরধ-পদধত}
 - নেটওয়ার্ক নিরাপত্তার বিভিন্ন সনাক্তকরণ পদ্ধতি পর্যালোচনা
 - ক্যামেরা-ভিত্তিক সনাক্তকরণ ও মোশন ডিটেকশন প্রয়োগ
 - অ্যাসেট ট্যাগ ও ট্যাম্পার ডিটেকশন ব্যবস্থা ব্যবহার
@@ -225,7 +225,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - ব্যাজ রিডার ও বায়োমেট্রিক্সের মতো অ্যাক্সেস কন্ট্রোল হার্ডওয়্যার প্রয়োগ
 - র‍্যাক, কেবিনেট ও অ্যাক্সেস কন্ট্রোল ভেস্টিবিউল তালাবদ্ধ রাখার গুরুত্ব
 
-### [অ্যাসেট নিষ্পত্তি ও স্যানিটাইজেশন](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [অ্যাসেট নিষ্পত্তি ও স্যানিটাইজেশন (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#অযসট-নষপতত-ও-সযনটইজশন}
 - নেটওয়ার্ক নিরাপত্তায় অ্যাসেট নিষ্পত্তির সেরা অনুশীলন
 - ফ্যাক্টরি রিসেট করা ও কনফিগারেশন মুছে ফেলা
 - ডেটা নিরাপত্তা নিশ্চিত করতে নিষ্পত্তির আগে ডিভাইস স্যানিটাইজ করা
@@ -236,7 +236,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="network-troubleshooting-technician.webp" alt="একজন নেটওয়ার্ক টেকনিশিয়ান কেবল টেস্টার ও নেটওয়ার্ক সফটওয়্যার টুলসহ ল্যাপটপের মতো ডায়াগনস্টিক টুল ব্যবহার করে নেটওয়ার্ক সংযোগের সমস্যা সমাধান করছেন। তাঁর চারপাশে নেটওয়ার্ক র‍্যাক ও কেবল।" caption="নেটওয়ার্ক সমস্যা সমাধান কার্যে: টেকনিশিয়ান সংযোগ সমস্যা সমাধান করছেন।" >}}
 
-### [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি](/network-plus/network-troubleshooting-methodology/)
+### [নেটওয়ার্ক সমস্যা সমাধানের পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#নটওযরক-সমসয-সমধনর-পদধত}
 
 - নেটওয়ার্ক সমস্যা সমাধানের ভূমিকা
 - সমস্যা চিহ্নিত করা: তথ্য সংগ্রহ, ব্যবহারকারীদের প্রশ্ন করা ও লক্ষণ নির্ধারণ
@@ -247,7 +247,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - সম্পূর্ণ সিস্টেম কার্যকারিতা যাচাই: সমস্যা সমাধান নিশ্চিত ও প্রতিরোধমূলক ব্যবস্থা প্রয়োগ
 - ফলাফল, ব্যবস্থা, পরিণতি ও শিক্ষা নথিভুক্ত করা
 
-### [কেবল সংযোগের সমস্যা সমাধান](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [কেবল সংযোগের সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#কবল-সযগর-সমসয-সমধন}
 - সাধারণ কেবল বিবেচনা: থ্রুপুট, গতি ও দূরত্ব
 - শিল্ডেড ও আনশিল্ডেড কেবল, প্লেনাম ও রাইজার-রেটেড কেবল বোঝা
 - কেবল প্রয়োগ পর্যালোচনা: রোলওভার বা কনসোল কেবল, ক্রসওভার কেবল ও পাওয়ার ওভার ইথারনেট
@@ -260,7 +260,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - সমস্যা সমাধানের মৌলিক নেটওয়ার্ক প্ল্যাটফর্ম কমান্ড: show interface, show config, show route ইত্যাদি
 - নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড ব্যবহারে বিবেচনা: ডিভাইস কনফিগারেশন পর্যালোচনা, রাউটিং টেবিল ইত্যাদি
 
-### [সাধারণ নেটওয়ার্কিং সমস্যা সমাধান](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [সাধারণ নেটওয়ার্কিং সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#সধরণ-নটওযরক-সমসয-সমধন}
 - সাধারণ নেটওয়ার্কিং সমস্যা: কোলিশন, ব্রডকাস্ট স্টর্ম, ডুপ্লিকেট MAC বা IP ঠিকানা, অসমমিত রাউটিং ইত্যাদি
 - নির্দিষ্ট সমস্যার সমাধান কৌশল: সুইচিং লুপ, রাউটিং লুপ, DHCP সার্ভার সমস্যা ইত্যাদি
 - নেটওয়ার্ক কার্যক্ষমতার বিবেচনা ও বেসলাইন

@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "ਕੇਂਦ੍ਰਿਤ ਪਾਠਾਂ, ਕ੍ਰਮਿਕ ਨੈੱਟਵਰਕ ਲੈਬ, ਖਰਾਬੀ ਟੈਸਟਾਂ, ਸੰਭਾਲੇ ਸਬੂਤਾਂ ਅਤੇ ਵਿਹਾਰਕ ਫਾਈਨਲ ਰਾਹੀਂ CompTIA Network+ N10-009 ਦੀ ਤਿਆਰੀ ਕਰੋ।"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕਿੰਗ", "ਸਰਟੀਫਿਕੇਸ਼ਨ ਕੋਰਸ"]
 tags: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕ ਲੈਬ", "ਨੈੱਟਵਰਕਿੰਗ ਸੰਕਲਪ", "ਨੈੱਟਵਰਕ ਲਾਗੂਕਰਨ", "ਨੈੱਟਵਰਕ ਕਾਰਜ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ", "ਪਰੀਖਿਆ ਤਿਆਰੀ"]
 course_landing: true
@@ -36,7 +36,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਨੈੱਟਵਰਕ ਨੋਡ ਦਿਖਾਉਂਦਾ ਇੱਕ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਗ੍ਰਾਫਿਕ, ਜੋ OSI ਮਾਡਲ ਦੀਆਂ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ। ਹਰ ਪਰਤ ਰੰਗ-ਕੋਡਿਤ ਅਤੇ ਲੇਬਲ ਕੀਤੀ ਹੋਈ ਹੈ, ਜੋ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਪਸੀ ਤਾਲਮੇਲ ਨੂੰ ਸਮਝਣ ਲਈ ਇੱਕ ਦ੍ਰਿਸ਼ ਗਾਈਡ ਬਣਾਉਂਦੀ ਹੈ।" caption="ਨੈੱਟਵਰਕ ਪਰਤਾਂ ਨੂੰ ਸਮਝਣਾ: OSI ਮਾਡਲ ਦੀਆਂ ਬੁਨਿਆਦਾਂ ਦੀ ਦ੍ਰਿਸ਼ ਗਾਈਡ।" >}}
 
-### [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ਨਟਵਰਕਗ-ਬਨਆਦ-ਦ-ਪਰਚ}
 
 - ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦੀ ਮਹੱਤਤਾ ਦਾ ਪਰਿਚੈ
 - OSI ਮਾਡਲ ਅਤੇ ਐਨਕੈਪਸੂਲੇਸ਼ਨ ਸੰਕਲਪਾਂ ਦਾ ਸੰਖੇਪ
@@ -51,19 +51,19 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਹਰ ਨੈੱਟਵਰਕ ਕਿਸਮ ਦਾ ਦਾਇਰਾ ਅਤੇ ਆਮ ਵਰਤੋਂ ਦੇ ਕੇਸ ਸਮਝਣਾ
 - ਕਲਾਇੰਟ-ਸਰਵਰ ਅਤੇ ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਫ਼ਰਕ
 
-### [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ](/network-plus/cables-connectors-ip-addressing-guide/)
+### [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ਕਬਲ-ਕਨਕਟਰ-ਅਤ-ip-ਐਡਰਸਗ}
 
 - ਵੱਖ-ਵੱਖ ਕੇਬਲ ਕਿਸਮਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਢੁਕਵੀਂ ਵਰਤੋਂ ਦਾ ਸੰਖੇਪ
 - ਕਨੈਕਟਰ, ਟਰਮੀਨੇਸ਼ਨ ਮਾਪਦੰਡ ਅਤੇ ਫਾਈਬਰ ਕਿਸਮਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਸਬਨੈੱਟ ਕਨਫਿਗਰ ਕਰਨਾ ਅਤੇ IP ਐਡਰੈਸਿੰਗ ਸਕੀਮਾਂ ਨੂੰ ਸਮਝਣਾ
 
-### [ਪੋਰਟ, ਪ੍ਰੋਟੋਕੋਲ ਅਤੇ ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [ਪੋਰਟ, ਪ੍ਰੋਟੋਕੋਲ ਅਤੇ ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#ਪਰਟ-ਪਰਟਕਲ-ਅਤ-ਨਟਵਰਕ-ਸਵਵ}
 
 - ਆਮ ਪੋਰਟਾਂ ਅਤੇ ਪ੍ਰੋਟੋਕੋਲਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਉਪਯੋਗਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਸੁਰੱਖਿਅਤ ਸੰਚਾਰ ਲਈ ਐਨਕ੍ਰਿਪਟਿਡ ਬਦਲਾਂ ਦਾ ਪਰਿਚੈ
 - IP ਪ੍ਰੋਟੋਕੋਲ ਕਿਸਮਾਂ ਅਤੇ ਕਨੈਕਸ਼ਨ-ਓਰੀਐਂਟਿਡ ਬਨਾਮ ਕਨੈਕਸ਼ਨਲੈੱਸ ਨੂੰ ਸਮਝਣਾ
 
-### [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ](/network-plus/network-services-connectivity-options-architecture/)
+### [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) {#ਨਟਵਰਕ-ਸਵਵ-ਕਨਕਟਵਟ-ਵਕਲਪ-ਅਤ-ਆਰਕਟਕਚਰ}
 
 - DHCP, DNS ਅਤੇ NTP ਸੇਵਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਦੀ ਖੋਜ
 - ਬੁਨਿਆਦੀ ਕਾਰਪੋਰੇਟ ਅਤੇ ਡੇਟਾ ਸੈਂਟਰ ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਚਰ ਨੂੰ ਸਮਝਣਾ
@@ -71,7 +71,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਸਟੋਰੇਜ ਏਰੀਆ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕਨੈਕਸ਼ਨ ਕਿਸਮਾਂ ਦੀ ਵਿਆਖਿਆ
 - Fibre Channel, FCoE ਅਤੇ iSCSI ਤਕਨੀਕਾਂ ਦੀ ਚਰਚਾ
 
-### [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ](/network-plus/cloud-computing-infrastructure-concepts/)
+### [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#ਕਲਉਡ-ਕਪਊਟਗ-ਅਤ-ਢਚ-ਦ-ਸਕਲਪ}
 
 - ਡਿਪਲਾਇਮੈਂਟ ਮਾਡਲ ਸਮਝਣਾ: ਪਬਲਿਕ, ਪ੍ਰਾਈਵੇਟ, ਹਾਈਬ੍ਰਿਡ ਅਤੇ ਕਮਿਊਨਿਟੀ
 - ਸੇਵਾ ਮਾਡਲਾਂ ਦੀ ਵਿਆਖਿਆ: SaaS, IaaS, PaaS ਅਤੇ DaaS
@@ -85,25 +85,25 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="network-devices-management.webp" alt="ਇੱਕ ਚਿੱਤਰ ਜੋ ਇੱਕ ਨੈੱਟਵਰਕ ਟੈਕਨੀਸ਼ੀਅਨ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਰਾਊਟਰ, ਸਵਿੱਚ ਅਤੇ ਐਕਸੈਸ ਪੁਆਇੰਟ ਵਰਗੇ ਕਈ ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਵਾਲਾ ਕੰਟਰੋਲ ਪੈਨਲ ਸੰਭਾਲ ਰਿਹਾ ਹੈ। ਟੈਕਨੀਸ਼ੀਅਨ ਕੇਬਲ ਜੋੜ ਰਿਹਾ ਹੈ, ਸੈਟਿੰਗਾਂ ਕਨਫਿਗਰ ਕਰ ਰਿਹਾ ਹੈ ਅਤੇ ਨੈੱਟਵਰਕ ਪ੍ਰਦਰਸ਼ਨ ਬਿਹਤਰ ਬਣਾ ਰਿਹਾ ਹੈ। ਸਪਸ਼ਟਤਾ ਲਈ ਡਿਵਾਈਸ ਲੇਬਲ ਅਤੇ ਰੰਗ-ਕੋਡਿਤ ਹਨ।" caption="ਨੈੱਟਵਰਕ ਉੱਤੇ ਮੁਹਾਰਤ: ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਦਾ ਕੁਸ਼ਲ ਪ੍ਰਬੰਧਨ।" >}}
 
-### [ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਦਾ ਪਰਿਚੈ](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਦਾ ਪਰਿਚੈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#ਨਟਵਰਕਗ-ਡਵਈਸ-ਦ-ਪਰਚ}
 
 - ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ ਦਾ ਸੰਖੇਪ
 - ਲੇਅਰ 2 ਸਵਿੱਚ, ਰਾਊਟਰ, ਹੱਬ, ਐਕਸੈਸ ਪੁਆਇੰਟ ਆਦਿ ਦੀ ਵਿਆਖਿਆ
 - ਕਈ ਨੈੱਟਵਰਕਿੰਗ ਡਿਵਾਈਸਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਤੁਲਨਾ
 
-### [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ](/network-plus/routing-technologies-concepts/)
+### [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#ਰਟਗ-ਤਕਨਕ-ਅਤ-ਸਕਲਪ}
 
 - ਗਤੀਸ਼ੀਲ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲ ਸਮਝਣਾ: RIP, OSPF, EIGRP, BGP
 - ਲਿੰਕ ਸਟੇਟ, ਡਿਸਟੈਂਸ ਵੈਕਟਰ ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਸਥਿਰ ਰੂਟਿੰਗ ਅਤੇ ਡਿਫ਼ਾਲਟ ਰੂਟਾਂ ਦਾ ਕਨਫਿਗਰੇਸ਼ਨ ਅਤੇ ਵਰਤੋਂ
 
-### [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#ਬਡਵਡਥ-ਪਰਬਧਨ-ਅਤ-qos}
 
 - ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ ਟ੍ਰੈਫਿਕ ਸ਼ੇਪਿੰਗ ਦਾ ਪਰਿਚੈ
 - ਸੇਵਾ ਦੀ ਗੁਣਵੱਤਾ (QoS) ਦੇ ਸਿਧਾਂਤਾਂ ਅਤੇ ਤਕਨੀਕਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਨੈੱਟਵਰਕ ਟ੍ਰੈਫਿਕ ਨੂੰ ਤਰਜੀਹ ਦੇਣ ਲਈ QoS ਦਾ ਲਾਗੂਕਰਨ
 
-### [ਈਥਰਨੈੱਟ ਸਵਿੱਚਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [ਈਥਰਨੈੱਟ ਸਵਿੱਚਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ਈਥਰਨਟ-ਸਵਚਗ-ਵਸਸਤਵ-ਅਤ-ਕਨਫਗਰਸਨ}
 
 - VLAN ਅਤੇ Voice VLAN ਦਾ ਕਨਫਿਗਰੇਸ਼ਨ ਅਤੇ ਡਿਪਲਾਇਮੈਂਟ
 - ਪੋਰਟ ਕਨਫਿਗਰੇਸ਼ਨ, ਟੈਗਿੰਗ ਅਤੇ ਐਗਰੀਗੇਸ਼ਨ ਦੀ ਵਿਆਖਿਆ
@@ -115,13 +115,13 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਦੀ ਵਿਆਖਿਆ
 - ARP ਅਤੇ NDP ਨਾਲ ਜੁੜੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ
 
-### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#ਵਇਰਲਸ-ਮਪਦਡ-ਅਤ-ਤਕਨਕ}
 
 - ਵੱਖ-ਵੱਖ 802.11 ਮਾਪਦੰਡਾਂ ਦੀ ਖੋਜ: a, b, g, n, ac, ax
 - ਵਾਇਰਲੈੱਸ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਫ੍ਰੀਕੁਐਂਸੀ, ਰੇਂਜ ਅਤੇ ਚੈਨਲ ਬਾਂਡਿੰਗ
 - ਐਂਟੀਨਾ ਕਿਸਮਾਂ, ਐਨਕ੍ਰਿਪਸ਼ਨ ਮਾਪਦੰਡਾਂ ਅਤੇ SSID ਕਨਫਿਗਰੇਸ਼ਨਾਂ ਦਾ ਸੰਖੇਪ
 
-### [ਸੈਲੂਲਰ ਤਕਨੀਕਾਂ ਅਤੇ ਵਾਇਰਲੈੱਸ ਸੰਚਾਰ](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [ਸੈਲੂਲਰ ਤਕਨੀਕਾਂ ਅਤੇ ਵਾਇਰਲੈੱਸ ਸੰਚਾਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#ਸਲਲਰ-ਤਕਨਕ-ਅਤ-ਵਇਰਲਸ-ਸਚਰ}
 
 - ਸੈਲੂਲਰ ਤਕਨੀਕਾਂ ਸਮਝਣਾ: CDMA, GSM, LTE, 3G, 4G, 5G
 - ਵਾਇਰਲੈੱਸ ਸੰਚਾਰ ਵਿੱਚ MIMO ਅਤੇ MU-MIMO ਦੇ ਸੰਕਲਪਾਂ ਦੀ ਖੋਜ
@@ -132,7 +132,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="network-performance-monitoring.webp" alt="ਇੱਕ ਚਿੱਤਰ ਜੋ ਨੈੱਟਵਰਕ ਓਪਰੇਸ਼ਨ ਸੈਂਟਰ (NOC) ਦਿਖਾਉਂਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਕਈ ਸਕ੍ਰੀਨਾਂ ਅਸਲ-ਸਮੇਂ ਪ੍ਰਦਰਸ਼ਨ ਮੈਟ੍ਰਿਕ, ਲੌਗ ਅਤੇ ਵਾਤਾਵਰਣ ਸੈਂਸਰ ਡੇਟਾ ਦਿਖਾ ਰਹੀਆਂ ਹਨ। ਟੈਕਨੀਸ਼ੀਅਨ ਨੈੱਟਵਰਕ ਦੇ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ ਕਰ ਰਹੇ ਹਨ ਅਤੇ ਕਿਸੇ ਵੀ ਸਮੱਸਿਆ ਦਾ ਨਿਪਟਾਰਾ ਕਰ ਰਹੇ ਹਨ। NOC ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਗਠਿਤ ਹੈ ਅਤੇ ਉੱਨਤ ਨਿਗਰਾਨੀ ਸੰਦਾਂ ਨਾਲ ਲੈਸ ਹੈ।" caption="ਨੈੱਟਵਰਕ ਪ੍ਰਦਰਸ਼ਨ ਬਿਹਤਰ ਬਣਾਉਣਾ: ਨੈੱਟਵਰਕ ਓਪਰੇਸ਼ਨ ਸੈਂਟਰ (NOC) ਦੇ ਅੰਦਰ।" >}}
 
-### [ਪ੍ਰਦਰਸ਼ਨ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ](/network-plus/network-plus-course-performance-monitoring-management/)
+### [ਪ੍ਰਦਰਸ਼ਨ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#ਪਰਦਰਸਨ-ਨਗਰਨ-ਅਤ-ਪਰਬਧਨ}
 - ਪ੍ਰਦਰਸ਼ਨ ਮੈਟ੍ਰਿਕ ਅਤੇ ਸੈਂਸਰਾਂ ਦਾ ਪਰਿਚੈ
 - ਡਿਵਾਈਸ/ਚੈਸੀ ਪ੍ਰਦਰਸ਼ਨ ਮੈਟ੍ਰਿਕ ਨੂੰ ਸਮਝਣਾ
 - ਤਾਪਮਾਨ, CPU ਵਰਤੋਂ ਅਤੇ ਮੈਮੋਰੀ ਦੀ ਨਿਗਰਾਨੀ
@@ -140,7 +140,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - SNMP (Simple Network Management Protocol) ਦਾ ਸੰਖੇਪ
 - ਨਿਗਰਾਨੀ ਲਈ ਟ੍ਰੈਪ, OID ਅਤੇ MIB ਵਰਤਣਾ
 
-### [ਨੈੱਟਵਰਕ ਲੌਗ ਅਤੇ ਲੌਗਿੰਗ](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [ਨੈੱਟਵਰਕ ਲੌਗ ਅਤੇ ਲੌਗਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#ਨਟਵਰਕ-ਲਗ-ਅਤ-ਲਗਗ}
 - ਨੈੱਟਵਰਕ ਡਿਵਾਈਸ ਲੌਗਾਂ ਦੀ ਮਹੱਤਤਾ
 - ਲੌਗ ਸਮੀਖਿਆ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਅਹਿਮੀਅਤ
 - ਲੌਗ ਕਿਸਮਾਂ: ਟ੍ਰੈਫਿਕ ਲੌਗ, ਆਡਿਟ ਲੌਗ, syslog
@@ -148,35 +148,35 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਇੰਟਰਫੇਸ ਅੰਕੜੇ/ਸਥਿਤੀ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਇੰਟਰਫੇਸ ਗਲਤੀਆਂ ਜਾਂ ਚੇਤਾਵਨੀਆਂ ਦੀ ਨਿਗਰਾਨੀ
 
-### [ਵਾਤਾਵਰਣਕ ਕਾਰਕ ਅਤੇ ਸੈਂਸਰ](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [ਵਾਤਾਵਰਣਕ ਕਾਰਕ ਅਤੇ ਸੈਂਸਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#ਵਤਵਰਣਕ-ਕਰਕ-ਅਤ-ਸਸਰ}
 - ਵਾਤਾਵਰਣਕ ਕਾਰਕਾਂ ਦੀ ਨਿਗਰਾਨੀ: ਤਾਪਮਾਨ, ਨਮੀ, ਬਿਜਲੀ
 - ਹੜ੍ਹ ਦੀ ਨਿਗਰਾਨੀ ਦੀ ਮਹੱਤਤਾ ਅਤੇ ਨੈੱਟਵਰਕ ਉੱਤੇ ਇਸ ਦਾ ਪ੍ਰਭਾਵ
 - ਬੇਸਲਾਈਨ ਅਤੇ ਨੈੱਟਵਰਕ ਨਿਗਰਾਨੀ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਅਹਿਮੀਅਤ
 - ਨੈੱਟਵਰਕ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ NetFlow ਡੇਟਾ ਦਾ ਸੰਖੇਪ
 - ਨੈੱਟਵਰਕ ਅੱਪਟਾਈਮ ਅਤੇ ਡਾਊਨਟਾਈਮ ਦੀ ਨਿਗਰਾਨੀ
 
-### [ਯੋਜਨਾਵਾਂ, ਪ੍ਰਕਿਰਿਆਵਾਂ ਅਤੇ ਨੀਤੀਆਂ](/network-plus/network-plus-course-plans-procedures-policies/)
+### [ਯੋਜਨਾਵਾਂ, ਪ੍ਰਕਿਰਿਆਵਾਂ ਅਤੇ ਨੀਤੀਆਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#ਯਜਨਵ-ਪਰਕਰਆਵ-ਅਤ-ਨਤਆ}
 - ਨੈੱਟਵਰਕ ਕਾਰਜਾਂ ਵਿੱਚ ਯੋਜਨਾਵਾਂ ਅਤੇ ਪ੍ਰਕਿਰਿਆਵਾਂ ਦਾ ਪਰਿਚੈ
 - ਤਬਦੀਲੀ ਪ੍ਰਬੰਧਨ ਅਤੇ ਨੈੱਟਵਰਕ ਸਥਿਰਤਾ ਬਣਾਈ ਰੱਖਣ ਵਿੱਚ ਇਸ ਦੀ ਭੂਮਿਕਾ
 - ਘਟਨਾ ਪ੍ਰਤੀਕਿਰਿਆ ਯੋਜਨਾ, ਆਫ਼ਤ ਰਿਕਵਰੀ ਯੋਜਨਾ ਅਤੇ ਕਾਰੋਬਾਰ ਨਿਰੰਤਰਤਾ ਯੋਜਨਾ
 - ਸਿਸਟਮ ਜੀਵਨ ਚੱਕਰ ਅਤੇ ਨੈੱਟਵਰਕ ਕਾਰਜਾਂ ਉੱਤੇ ਇਸ ਦਾ ਪ੍ਰਭਾਵ
 - ਨੈੱਟਵਰਕ ਪ੍ਰਬੰਧਨ ਲਈ ਮਿਆਰੀ ਸੰਚਾਲਨ ਪ੍ਰਕਿਰਿਆਵਾਂ (SOP)
 
-### [ਦਸਤਾਵੇਜ਼ ਅਤੇ ਨੀਤੀਆਂ](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [ਦਸਤਾਵੇਜ਼ ਅਤੇ ਨੀਤੀਆਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#ਦਸਤਵਜ-ਅਤ-ਨਤਆ}
 - ਸੰਗਠਨਾਤਮਕ ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ ਨੀਤੀਆਂ ਦੀ ਮਹੱਤਤਾ
 - ਆਮ ਦਸਤਾਵੇਜ਼ਾਂ ਦਾ ਸੰਖੇਪ: ਨੈੱਟਵਰਕ ਡਾਇਗ੍ਰਾਮ, ਵਾਇਰਿੰਗ ਡਾਇਗ੍ਰਾਮ
 - ਸਾਈਟ ਸਰਵੇ ਰਿਪੋਰਟਾਂ ਅਤੇ ਆਡਿਟ/ਮੁਲਾਂਕਣ ਰਿਪੋਰਟਾਂ
 - ਬੇਸਲਾਈਨ ਕਨਫਿਗਰੇਸ਼ਨ ਅਤੇ ਨੈੱਟਵਰਕ ਪ੍ਰਬੰਧਨ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਭੂਮਿਕਾ
 - ਆਮ ਸਮਝੌਤਿਆਂ ਨੂੰ ਸਮਝਣਾ: NDA, SLA, MOU
 
-### [ਨੈੱਟਵਰਕ ਉਪਲਬਧਤਾ ਅਤੇ ਲਚਕਤਾ](/network-plus/network-availability-resilience-enhancement/)
+### [ਨੈੱਟਵਰਕ ਉਪਲਬਧਤਾ ਅਤੇ ਲਚਕਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#ਨਟਵਰਕ-ਉਪਲਬਧਤ-ਅਤ-ਲਚਕਤ}
 - ਹਾਈ ਅਵੇਲੇਬਿਲਟੀ (HA) ਅਤੇ ਆਫ਼ਤ ਰਿਕਵਰੀ (DR) ਸੰਕਲਪਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਲੋਡ ਬੈਲੰਸਿੰਗ ਅਤੇ ਨੈੱਟਵਰਕ ਉਪਲਬਧਤਾ ਯਕੀਨੀ ਬਣਾਉਣ ਵਿੱਚ ਇਸ ਦੀ ਭੂਮਿਕਾ
 - ਰਿਡੰਡੈਂਸੀ ਲਈ ਮਲਟੀਪਾਥਿੰਗ ਅਤੇ NIC ਟੀਮਿੰਗ
 - ਬਿਹਤਰ ਨੈੱਟਵਰਕ ਲਚਕਤਾ ਲਈ ਰਿਡੰਡੈਂਟ ਹਾਰਡਵੇਅਰ ਅਤੇ ਕਲੱਸਟਰਿੰਗ
 - ਨੈੱਟਵਰਕ ਅੱਪਟਾਈਮ ਲਈ ਸੁਵਿਧਾਵਾਂ ਅਤੇ ਢਾਂਚੇ ਦਾ ਸਮਰਥਨ
 
-### [ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#ਬਕਅਪ-ਅਤ-ਰਸਟਰ}
 - ਨੈੱਟਵਰਕ ਡਿਵਾਈਸ ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ ਦੀ ਮਹੱਤਤਾ
 - ਡਿਵਾਈਸ ਸਥਿਤੀ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ ਦਾ ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ
 - ਵੱਖ-ਵੱਖ ਰਿਕਵਰੀ ਸਾਈਟਾਂ ਨੂੰ ਸਮਝਣਾ: ਕੋਲਡ, ਵਾਰਮ, ਹਾਟ ਅਤੇ ਕਲਾਉਡ
@@ -187,7 +187,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="network-security-administration.webp" alt="ਇੱਕ ਚਿੱਤਰ ਜੋ ਇੱਕ ਨੈੱਟਵਰਕ ਪ੍ਰਸ਼ਾਸਕ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਨੈੱਟਵਰਕ ਫਾਇਰਵਾਲ ਕਨਫਿਗਰ ਕਰ ਰਿਹਾ ਹੈ, ਐਕਸੈਸ ਕੰਟਰੋਲ ਸੂਚੀਆਂ (ACL) ਲਾਗੂ ਕਰ ਰਿਹਾ ਹੈ, ਅਤੇ ਨੈੱਟਵਰਕ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਅੱਪਡੇਟਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰ ਰਿਹਾ ਹੈ। ਪ੍ਰਸ਼ਾਸਕ ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਵਧਾਉਣ ਅਤੇ ਕਮਜ਼ੋਰੀਆਂ ਤੋਂ ਬਚਾਅ ਲਈ ਲਗਨ ਨਾਲ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।" caption="ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਮਜ਼ਬੂਤ ਕਰਨਾ: ਪ੍ਰਸ਼ਾਸਕ ਦੀ ਸੁਚੇਤਾ ਕਾਰਜ ਵਿੱਚ।" >}}
 
-### [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-network-hardening-techniques/)
+### [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#ਨਟਵਰਕ-ਹਰਡਨਗ-ਤਕਨਕ}
 - ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਦਾ ਪਰਿਚੈ
 - ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਲਈ ਸ੍ਰੇਸ਼ਠ ਅਭਿਆਸ
 - SNMP (Simple Network Management Protocol) ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ
@@ -195,21 +195,21 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਪੋਰਟ ਸੁਰੱਖਿਆ ਅਤੇ ਡਾਇਨਾਮਿਕ ARP ਇੰਸਪੈਕਸ਼ਨ ਕਨਫਿਗਰ ਕਰਨਾ
 - ਕੰਟਰੋਲ ਪਲੇਨ ਪੁਲਿਸਿੰਗ ਅਤੇ ਪ੍ਰਾਈਵੇਟ VLAN
 
-### [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ](/network-plus/network-plus-course-importance-of-physical-security/)
+### [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#ਭਤਕ-ਸਰਖਆ-ਅਤ-ਇਸ-ਦ-ਮਹਤਤ}
 - ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਦੀ ਅਹਿਮੀਅਤ ਨੂੰ ਸਮਝਣਾ
 - ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਲਈ ਸ੍ਰੇਸ਼ਠ ਅਭਿਆਸ ਲਾਗੂ ਕਰਨਾ
 - ਸਵਿੱਚਪੋਰਟ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਅਤੇ ਗੈਰ-ਜ਼ਰੂਰੀ ਸੇਵਾਵਾਂ ਬੰਦ ਕਰਨਾ
 - ਡਿਫ਼ਾਲਟ ਪਾਸਵਰਡ ਬਦਲਣਾ ਅਤੇ ਪਾਸਵਰਡ ਜਟਿਲਤਾ ਲਾਗੂ ਕਰਨਾ
 - DHCP ਸਨੂਪਿੰਗ ਲਾਗੂ ਕਰਨਾ ਅਤੇ ਡਿਫ਼ਾਲਟ VLAN ਬਦਲਣਾ
 
-### [ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਪ੍ਰਬੰਧਨ](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#ਪਚ-ਅਤ-ਫਰਮਵਅਰ-ਪਰਬਧਨ}
 - ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਵਿੱਚ ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਪ੍ਰਬੰਧਨ ਦੀ ਮਹੱਤਤਾ
 - ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਅੱਪਡੇਟਾਂ ਦੇ ਪ੍ਰਬੰਧਨ ਲਈ ਸ੍ਰੇਸ਼ਠ ਅਭਿਆਸ
 - ਐਕਸੈਸ ਕੰਟਰੋਲ ਸੂਚੀਆਂ ਅਤੇ ਭੂਮਿਕਾ-ਅਧਾਰਿਤ ਪਹੁੰਚ ਕਨਫਿਗਰ ਕਰਨਾ
 - ਫਾਇਰਵਾਲ ਨਿਯਮ ਅਤੇ ਅਸਿੱਧ/ਸਿੱਧ ਇਨਕਾਰ ਨੂੰ ਸਮਝਣਾ
 - ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਵਿਚਾਰ ਅਤੇ ਸ੍ਰੇਸ਼ਠ ਅਭਿਆਸ
 
-### [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#ਵਇਰਲਸ-ਸਰਖਆ-ਅਤ-iot-ਪਹਚ}
 - MAC ਫਿਲਟਰਿੰਗ ਅਤੇ ਸਹੀ ਐਂਟੀਨਾ ਸਥਾਪਨਾ ਲਾਗੂ ਕਰਨਾ
 - ਵਾਇਰਲੈੱਸ ਨੈੱਟਵਰਕਾਂ ਲਈ ਢੁਕਵੇਂ ਪਾਵਰ ਪੱਧਰ ਸੈੱਟ ਕਰਨਾ
 - ਵਾਇਰਲੈੱਸ ਕਲਾਇੰਟ ਆਇਸੋਲੇਸ਼ਨ ਅਤੇ ਗੈਸਟ ਨੈੱਟਵਰਕ ਆਇਸੋਲੇਸ਼ਨ ਕਨਫਿਗਰ ਕਰਨਾ
@@ -217,7 +217,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਵਧੀਆ ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਲਈ ਜੀਓਫੈਂਸਿੰਗ ਅਤੇ ਕੈਪਟਿਵ ਪੋਰਟਲ ਦੀ ਖੋਜ
 - IoT ਪਹੁੰਚ ਲਈ ਵਿਚਾਰ ਅਤੇ IoT ਡਿਵਾਈਸਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ
 
-### [ਖੋਜ ਅਤੇ ਰੋਕਥਾਮ ਦੇ ਤਰੀਕੇ](/network-plus/network-plus-course-detection-prevention-methods/)
+### [ਖੋਜ ਅਤੇ ਰੋਕਥਾਮ ਦੇ ਤਰੀਕੇ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#ਖਜ-ਅਤ-ਰਕਥਮ-ਦ-ਤਰਕ}
 - ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਲਈ ਵੱਖ-ਵੱਖ ਖੋਜ ਤਰੀਕਿਆਂ ਦੀ ਖੋਜ
 - ਕੈਮਰਾ-ਅਧਾਰਿਤ ਖੋਜ ਅਤੇ ਗਤੀ ਖੋਜ ਲਾਗੂ ਕਰਨਾ
 - ਐਸੈਟ ਟੈਗ ਅਤੇ ਛੇੜਛਾੜ ਖੋਜ ਵਿਧੀਆਂ ਵਰਤਣਾ
@@ -225,7 +225,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਬੈਜ ਰੀਡਰ ਅਤੇ ਬਾਇਓਮੈਟ੍ਰਿਕਸ ਵਰਗੇ ਐਕਸੈਸ ਕੰਟਰੋਲ ਹਾਰਡਵੇਅਰ ਲਾਗੂ ਕਰਨਾ
 - ਰੈਕ, ਕੈਬਿਨੈਟ ਅਤੇ ਐਕਸੈਸ ਕੰਟਰੋਲ ਵੈਸਟੀਬਿਊਲ ਤਾਲਾ ਲਾਉਣ ਦੀ ਮਹੱਤਤਾ
 
-### [ਐਸੈਟ ਨਿਪਟਾਰਾ ਅਤੇ ਸਫ਼ਾਈ](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [ਐਸੈਟ ਨਿਪਟਾਰਾ ਅਤੇ ਸਫ਼ਾਈ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#ਐਸਟ-ਨਪਟਰ-ਅਤ-ਸਫਈ}
 - ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਵਿੱਚ ਐਸੈਟ ਨਿਪਟਾਰੇ ਲਈ ਸ੍ਰੇਸ਼ਠ ਅਭਿਆਸ
 - ਫੈਕਟਰੀ ਰੀਸੈਟ ਕਰਨਾ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ ਮਿਟਾਉਣਾ
 - ਡੇਟਾ ਸੁਰੱਖਿਆ ਯਕੀਨੀ ਬਣਾਉਣ ਲਈ ਨਿਪਟਾਰੇ ਤੋਂ ਪਹਿਲਾਂ ਡਿਵਾਈਸ ਸਾਫ਼ ਕਰਨਾ
@@ -236,7 +236,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="network-troubleshooting-technician.webp" alt="ਇੱਕ ਚਿੱਤਰ ਜੋ ਇੱਕ ਨੈੱਟਵਰਕ ਟੈਕਨੀਸ਼ੀਅਨ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਨੈੱਟਵਰਕ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਨਿਪਟਾਰਾ ਕਰਨ ਲਈ ਕੇਬਲ ਟੈਸਟਰ ਅਤੇ ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦਾਂ ਵਾਲਾ ਲੈਪਟਾਪ ਵਰਗੇ ਨਿਦਾਨ ਸੰਦ ਵਰਤ ਰਿਹਾ ਹੈ। ਟੈਕਨੀਸ਼ੀਅਨ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨੈੱਟਵਰਕ ਰੈਕ ਅਤੇ ਕੇਬਲ ਹਨ।" caption="ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਕਾਰਜ ਵਿੱਚ: ਟੈਕਨੀਸ਼ੀਅਨ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ ਕਰ ਰਿਹਾ ਹੈ।" >}}
 
-### [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ](/network-plus/network-troubleshooting-methodology/)
+### [ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਵਿਧੀ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#ਨਟਵਰਕ-ਟਰਬਲਸਟਗ-ਵਧ}
 
 - ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ ਦਾ ਪਰਿਚੈ
 - ਸਮੱਸਿਆ ਦੀ ਪਛਾਣ: ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਕਰਨਾ, ਵਰਤੋਂਕਾਰਾਂ ਤੋਂ ਪੁੱਛਣਾ ਅਤੇ ਲੱਛਣ ਨਿਰਧਾਰਤ ਕਰਨਾ
@@ -247,7 +247,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਪੂਰੀ ਸਿਸਟਮ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੀ ਪੁਸ਼ਟੀ: ਸਮੱਸਿਆ ਦੇ ਹੱਲ ਅਤੇ ਰੋਕਥਾਮ ਉਪਾਵਾਂ ਦਾ ਲਾਗੂਕਰਨ ਯਕੀਨੀ ਬਣਾਉਣਾ
 - ਖੋਜਾਂ, ਕਾਰਵਾਈਆਂ, ਨਤੀਜਿਆਂ ਅਤੇ ਸਿੱਖੇ ਪਾਠਾਂ ਦਾ ਦਸਤਾਵੇਜ਼
 
-### [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#ਕਬਲ-ਕਨਕਟਵਟ-ਸਮਸਆਵ-ਦ-ਨਪਟਰ}
 - ਆਮ ਕੇਬਲ ਵਿਚਾਰ: ਥ੍ਰੂਪੁੱਟ, ਗਤੀ ਅਤੇ ਦੂਰੀ
 - ਸ਼ੀਲਡਡ ਅਤੇ ਅਨਸ਼ੀਲਡਡ ਕੇਬਲ, ਪਲੀਨਮ ਅਤੇ ਰਾਈਜ਼ਰ-ਰੇਟਿਡ ਕੇਬਲ ਨੂੰ ਸਮਝਣਾ
 - ਕੇਬਲ ਵਰਤੋਂ ਦੀ ਖੋਜ: ਰੋਲਓਵਰ/ਕੰਸੋਲ ਕੇਬਲ, ਕ੍ਰਾਸਓਵਰ ਕੇਬਲ ਅਤੇ ਪਾਵਰ ਓਵਰ ਈਥਰਨੈੱਟ
@@ -260,7 +260,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਬੁਨਿਆਦੀ ਨੈੱਟਵਰਕ ਪਲੇਟਫਾਰਮ ਕਮਾਂਡ: show interface, show config, show route ਅਤੇ ਹੋਰ
 - ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡ ਵਰਤਦੇ ਸਮੇਂ ਵਿਚਾਰ: ਡਿਵਾਈਸ ਕਨਫਿਗਰੇਸ਼ਨ ਸਮੀਖਿਆ, ਰੂਟਿੰਗ ਟੇਬਲ ਅਤੇ ਹੋਰ
 
-### [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#ਆਮ-ਨਟਵਰਕਗ-ਸਮਸਆਵ-ਦ-ਨਪਟਰ}
 - ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ: ਟਕਰਾਅ, ਬ੍ਰਾਡਕਾਸਟ ਤੂਫ਼ਾਨ, ਦੁਹਰਾਏ MAC/IP ਐਡਰੈਸ, ਅਸਮਮਿਤ ਰੂਟਿੰਗ ਅਤੇ ਹੋਰ
 - ਖਾਸ ਸਮੱਸਿਆਵਾਂ ਲਈ ਟਰਬਲਸ਼ੂਟਿੰਗ ਤਕਨੀਕਾਂ: ਸਵਿੱਚਿੰਗ ਲੂਪ, ਰੂਟਿੰਗ ਲੂਪ, DHCP ਸਰਵਰ ਸਮੱਸਿਆਵਾਂ ਅਤੇ ਹੋਰ
 - ਨੈੱਟਵਰਕ ਪ੍ਰਦਰਸ਼ਨ ਵਿਚਾਰ ਅਤੇ ਬੇਸਲਾਈਨ

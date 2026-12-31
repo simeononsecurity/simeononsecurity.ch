@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "通过专题课程、渐进式网络实验、故障测试、留存证据与实操结业考核，备考 CompTIA Network+ N10-009。"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "网络", "认证课程"]
 tags: ["CompTIA Network+", "N10-009", "网络实验", "网络概念", "网络实施", "网络运维", "网络安全", "网络故障排除", "备考"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "助力你的网络职业生涯"
 - 理解每种网络类型的范围与典型使用场景
 - 区分客户端-服务器网络与对等网络
 
-### [线缆、连接器与 IP 编址](/network-plus/cables-connectors-ip-addressing-guide/)
+### [线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#线缆连接器与-ip-编址}
 
 - 不同线缆类型及其适用场景概览
 - 讲解连接器、端接标准与光纤类型
 - 配置子网并理解 IP 编址方案
 
-### [端口、协议与网络服务](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [端口、协议与网络服务 (英语)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#端口协议与网络服务}
 
 - 讲解常见端口与协议及其应用
 - 介绍用于安全通信的加密替代方案
@@ -71,7 +71,7 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解存储区域网络中的不同连接类型
 - 讨论 Fibre Channel、FCoE 与 iSCSI 技术
 
-### [云计算与基础设施概念](/network-plus/cloud-computing-infrastructure-concepts/)
+### [云计算与基础设施概念 (英语)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#云计算与基础设施概念}
 
 - 理解部署模型：公有、私有、混合与社区
 - 讲解服务模型：SaaS、IaaS、PaaS 与 DaaS
@@ -85,7 +85,7 @@ coverCaption: "助力你的网络职业生涯"
 
 {{< figure src="network-devices-management.webp" alt="一张图片，展示网络技术员在操作带有路由器、交换机与接入点等各类网络设备的控制面板。技术员正在连接线缆、配置参数并优化网络性能。设备均加有标注与颜色区分，便于识别。" caption="掌控网络：高效管理网络设备。" >}}
 
-### [网络设备入门](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [网络设备入门 (英语)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#网络设备入门}
 
 - 网络设备及其角色概览
 - 讲解二层交换机、路由器、集线器、接入点等设备
@@ -97,13 +97,13 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解链路状态、距离矢量与混合路由协议
 - 静态路由与默认路由的配置与使用
 
-### [带宽管理与 QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [带宽管理与 QoS (英语)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#带宽管理与-qos}
 
 - 带宽管理与流量整形入门
 - 讲解服务质量（QoS）的原则与技术
 - 通过 QoS 实现网络流量的优先级划分
 
-### [以太网交换特性与配置](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [以太网交换特性与配置 (英语)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#以太网交换特性与配置}
 
 - VLAN 与语音 VLAN 的配置与部署
 - 讲解端口配置、标记与链路聚合
@@ -121,7 +121,7 @@ coverCaption: "助力你的网络职业生涯"
 - 无线网络中的频率、覆盖范围与信道绑定
 - 天线类型、加密标准与 SSID 配置概览
 
-### [蜂窝技术与无线通信](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [蜂窝技术与无线通信 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#蜂窝技术与无线通信}
 
 - 理解蜂窝技术：CDMA、GSM、LTE、3G、4G、5G
 - 探讨无线通信中的 MIMO 与 MU-MIMO 概念
@@ -132,7 +132,7 @@ coverCaption: "助力你的网络职业生涯"
 
 {{< figure src="network-performance-monitoring.webp" alt="一张图片，展示配有多个屏幕的网络运行中心（NOC），屏幕上显示实时性能指标、日志与环境传感器数据。技术人员正在监控并管理网络性能，处理各类问题。该 NOC 布局整洁，配备了先进的监控工具。" caption="优化网络性能：走进网络运行中心（NOC）。" >}}
 
-### [性能监控与管理](/network-plus/network-plus-course-performance-monitoring-management/)
+### [性能监控与管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#性能监控与管理}
 - 性能指标与传感器入门
 - 理解设备与机箱的性能指标
 - 监控温度、CPU 使用率与内存
@@ -140,7 +140,7 @@ coverCaption: "助力你的网络职业生涯"
 - SNMP（简单网络管理协议）概览
 - 使用陷阱、OID 与 MIB 进行监控
 
-### [网络日志与记录](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [网络日志与记录 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#网络日志与记录}
 - 网络设备日志的重要性
 - 日志审查及其意义
 - 日志类型：流量日志、审计日志、syslog
@@ -148,35 +148,35 @@ coverCaption: "助力你的网络职业生涯"
 - 接口统计与状态及其解读
 - 监控接口错误或告警
 
-### [环境因素与传感器](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [环境因素与传感器 (英语)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#环境因素与传感器}
 - 监控环境因素：温度、湿度与电力
 - 监控水浸及其对网络影响的重要性
 - 基线及其在网络监控中的意义
 - 用于网络分析的 NetFlow 数据概览
 - 跟踪网络的正常运行时间与停机时间
 
-### [计划、流程与策略](/network-plus/network-plus-course-plans-procedures-policies/)
+### [计划、流程与策略 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#计划流程与策略}
 - 网络运维中的计划与流程入门
 - 变更管理及其在维护网络稳定性中的作用
 - 事件响应计划、灾难恢复计划与业务连续性计划
 - 系统生命周期及其对网络运维的影响
 - 网络管理的标准操作流程（SOP）
 
-### [文档与策略](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [文档与策略 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#文档与策略}
 - 组织文档与策略的重要性
 - 常见文档概览：网络图与布线图
 - 现场勘测报告与审计评估报告
 - 基线配置及其在网络管理中的作用
 - 理解常见协议：NDA、SLA、MOU
 
-### [网络可用性与韧性](/network-plus/network-availability-resilience-enhancement/)
+### [网络可用性与韧性 (英语)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#网络可用性与韧性}
 - 讲解高可用（HA）与灾难恢复（DR）概念
 - 负载均衡及其在保障网络可用性中的作用
 - 用于冗余的多路径与网卡组合
 - 通过冗余硬件与集群提升网络韧性
 - 支撑网络正常运行时间的设施与基础设施
 
-### [备份与恢复](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [备份与恢复 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#备份与恢复}
 - 网络设备备份与恢复的重要性
 - 备份与恢复设备状态和配置
 - 理解不同的恢复站点：冷站、温站、热站与云
@@ -187,7 +187,7 @@ coverCaption: "助力你的网络职业生涯"
 
 {{< figure src="network-security-administration.webp" alt="一张图片，展示网络管理员配置网络防火墙、实施访问控制列表（ACL），并管理网络设备上的补丁与固件更新。管理员正专注工作，以加强网络安全并防范漏洞。" caption="强化网络安全：管理员的警觉与实践。" >}}
 
-### [网络加固技术](/network-plus/network-plus-course-network-hardening-techniques/)
+### [网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#网络加固技术}
 - 网络加固入门
 - 网络加固的最佳实践
 - 加固 SNMP（简单网络管理协议）
@@ -195,14 +195,14 @@ coverCaption: "助力你的网络职业生涯"
 - 配置端口安全与动态 ARP 检查
 - 控制平面限速与私有 VLAN
 
-### [物理安全及其重要性](/network-plus/network-plus-course-importance-of-physical-security/)
+### [物理安全及其重要性 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#物理安全及其重要性}
 - 理解物理安全的重要性
 - 落实物理安全的最佳实践
 - 保护交换机端口并关闭不需要的服务
 - 更改默认密码并强制密码复杂度
 - 部署 DHCP 侦听并更改默认 VLAN
 
-### [补丁与固件管理](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [补丁与固件管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#补丁与固件管理}
 - 补丁与固件管理在网络安全中的重要性
 - 管理补丁与固件更新的最佳实践
 - 配置访问控制列表与基于角色的访问
@@ -217,7 +217,7 @@ coverCaption: "助力你的网络职业生涯"
 - 探讨地理围栏与强制门户以增强无线安全
 - IoT 接入的考量与 IoT 设备保护
 
-### [检测与预防方法](/network-plus/network-plus-course-detection-prevention-methods/)
+### [检测与预防方法 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#检测与预防方法}
 - 探讨网络安全的多种检测方法
 - 部署基于摄像头的检测与移动侦测
 - 使用资产标签与防拆检测机制
@@ -225,7 +225,7 @@ coverCaption: "助力你的网络职业生涯"
 - 部署门禁读卡器与生物识别等访问控制硬件
 - 机柜上锁与门禁前室的重要性
 
-### [资产处置与数据清除](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [资产处置与数据清除 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#资产处置与数据清除}
 - 网络安全中资产处置的最佳实践
 - 执行恢复出厂设置并清除配置
 - 处置前对设备做数据清除以保障数据安全
@@ -247,7 +247,7 @@ coverCaption: "助力你的网络职业生涯"
 - 验证系统整体功能：确认问题已解决并落实预防措施
 - 记录发现、操作、结果与经验教训
 
-### [排查线缆连接问题](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [排查线缆连接问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#排查线缆连接问题}
 - 常见线缆考量：吞吐量、速度与距离
 - 理解屏蔽与非屏蔽线缆、通风管道级与竖井级线缆
 - 探讨线缆应用：翻转控制台线、交叉线与以太网供电
@@ -260,7 +260,7 @@ coverCaption: "助力你的网络职业生涯"
 - 用于排查的基础网络平台命令：show interface、show config、show route 等
 - 使用网络软件工具与命令时的注意事项：设备配置审查、路由表等
 
-### [排查通用网络问题](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [排查通用网络问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#排查通用网络问题}
 - 常见网络问题：冲突、广播风暴、MAC 或 IP 地址重复、非对称路由等
 - 针对具体问题的排查技术：交换环路、路由环路、DHCP 服务器问题等
 - 网络性能考量与基线

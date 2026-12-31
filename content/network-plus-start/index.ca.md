@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Prepara't per a CompTIA Network+ N10-009 amb lliçons centrades, un laboratori de xarxa progressiu, proves de fallades, evidència desada i una prova final pràctica."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Xarxes", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "laboratori de xarxa", "conceptes de xarxa", "implementació de xarxa", "operacions de xarxa", "seguretat de xarxa", "resolució de problemes de xarxa", "preparació de l'examen"]
 course_landing: true
@@ -36,7 +36,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un gràfic informatiu que mostra nodes de xarxa interconnectats i il·lustra les capes del model OSI i les seves funcions. Cada capa té un codi de color i una etiqueta, cosa que crea una guia visual per entendre les capes i les seves interaccions." caption="Recórrer les capes de xarxa: una guia visual dels fonaments del model OSI." >}}
 
-### [Introducció als fonaments de xarxes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [Introducció als fonaments de xarxes (en anglès)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducció-als-fonaments-de-xarxes}
 
 - Introducció a la importància dels fonaments de xarxes
 - Visió general del model OSI i dels conceptes d'encapsulació
@@ -51,19 +51,19 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Comprensió de l'abast i dels casos d'ús típics de cada tipus de xarxa
 - Diferència entre xarxes client-servidor i d'igual a igual
 
-### [Cables, connectors i adreçament IP](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-connectors-i-adreçament-ip}
 
 - Visió general dels diferents tipus de cable i del seu ús adequat
 - Explicació dels connectors, dels estàndards de terminació i dels tipus de fibra
 - Configuració de subxarxes i comprensió dels esquemes d'adreçament IP
 
-### [Ports, protocols i serveis de xarxa](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Ports, protocols i serveis de xarxa (en anglès)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#ports-protocols-i-serveis-de-xarxa}
 
 - Explicació dels ports i protocols habituals i de les seves aplicacions
 - Introducció d'alternatives xifrades per a la comunicació segura
 - Comprensió dels tipus de protocol IP i de l'orientació a connexió davant del mode sense connexió
 
-### [Serveis de xarxa, opcions de connectivitat i arquitectura](/network-plus/network-services-connectivity-options-architecture/)
+### [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) {#serveis-de-xarxa-opcions-de-connectivitat-i-arquitectura}
 
 - Exploració dels serveis DHCP, DNS i NTP i de les seves funcionalitats
 - Comprensió de l'arquitectura bàsica de xarxa corporativa i de centre de dades
@@ -71,7 +71,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Explicació dels diferents tipus de connexió a les xarxes d'emmagatzematge
 - Debat sobre les tecnologies Fibre Channel, FCoE i iSCSI
 
-### [Conceptes de computació en núvol i d'infraestructura](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Conceptes de computació en núvol i d'infraestructura (en anglès)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#conceptes-de-computació-en-núvol-i-d}
 
 - Comprensió dels models de desplegament: públic, privat, híbrid i comunitari
 - Explicació dels models de servei: SaaS, IaaS, PaaS i DaaS
@@ -85,25 +85,25 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 {{< figure src="network-devices-management.webp" alt="Una imatge que mostra un tècnic de xarxa gestionant un panell de control amb diversos dispositius de xarxa, com encaminadors, commutadors i punts d'accés. El tècnic connecta cables, configura paràmetres i optimitza el rendiment de la xarxa. Els dispositius estan etiquetats i tenen codi de color per a més claredat." caption="Dominar la xarxa: gestió eficient dels dispositius de xarxa." >}}
 
-### [Introducció als dispositius de xarxa](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Introducció als dispositius de xarxa (en anglès)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#introducció-als-dispositius-de-xarxa}
 
 - Visió general dels dispositius de xarxa i del seu paper
 - Explicació dels commutadors de capa 2, encaminadors, concentradors, punts d'accés, etc.
 - Comparació de diversos dispositius de xarxa i de les seves característiques
 
-### [Tecnologies i conceptes d'encaminament](/network-plus/routing-technologies-concepts/)
+### [Tecnologies i conceptes d'encaminament (en anglès)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#tecnologies-i-conceptes-d}
 
 - Comprensió dels protocols d'encaminament dinàmic: RIP, OSPF, EIGRP, BGP
 - Explicació dels protocols d'encaminament d'estat d'enllaç, de vector de distància i híbrids
 - Configuració i ús de l'encaminament estàtic i de les rutes per defecte
 
-### [Gestió de l'amplada de banda i QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Gestió de l'amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestió-de-l}
 
 - Introducció a la gestió de l'amplada de banda i a la formació del trànsit
 - Explicació dels principis i de les tècniques de qualitat de servei (QoS)
 - Implementació de QoS per prioritzar el trànsit de xarxa
 
-### [Característiques i configuracions de la commutació Ethernet](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Característiques i configuracions de la commutació Ethernet (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#característiques-i-configuracions-de-la-commutació-ethernet}
 
 - Configuració i desplegament de VLAN i de VLAN de veu
 - Explicació de les configuracions de port, de l'etiquetatge i de l'agregació
@@ -115,13 +115,13 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Explicació del Protocol de descobriment de veïns (NDP) en xarxes IPv6
 - Resolució de problemes habituals relacionats amb ARP i NDP
 
-### [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [Estàndards i tecnologies sense fils (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#estàndards-i-tecnologies-sense-fils}
 
 - Exploració dels diferents estàndards 802.11: a, b, g, n, ac, ax
 - Freqüències, abast i agregació de canals en xarxes sense fils
 - Visió general dels tipus d'antena, dels estàndards de xifratge i de les configuracions d'SSID
 
-### [Tecnologies cel·lulars i comunicació sense fils](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Tecnologies cel·lulars i comunicació sense fils (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tecnologies-cellulars-i-comunicació-sense-fils}
 
 - Comprensió de les tecnologies cel·lulars: CDMA, GSM, LTE, 3G, 4G, 5G
 - Exploració dels conceptes de MIMO i MU-MIMO en la comunicació sense fils
@@ -132,7 +132,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 {{< figure src="network-performance-monitoring.webp" alt="Una imatge que mostra un centre d'operacions de xarxa (NOC) amb diverses pantalles que mostren mètriques de rendiment, registres i dades de sensors ambientals en temps real. Els tècnics supervisen i gestionen el rendiment de la xarxa i atenen qualsevol incidència. El NOC està ben organitzat i equipat amb eines de monitoratge avançades." caption="Optimitzar el rendiment de la xarxa: dins del centre d'operacions de xarxa (NOC)." >}}
 
-### [Monitoratge i gestió del rendiment](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Monitoratge i gestió del rendiment (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#monitoratge-i-gestió-del-rendiment}
 - Introducció a les mètriques de rendiment i als sensors
 - Comprensió de les mètriques de rendiment del dispositiu i del xassís
 - Monitoratge de la temperatura, de l'ús de la CPU i de la memòria
@@ -140,7 +140,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Visió general d'SNMP (Protocol simple de gestió de xarxa)
 - Ús de traps, OID i MIB per al monitoratge
 
-### [Registres de xarxa i enregistrament](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Registres de xarxa i enregistrament (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#registres-de-xarxa-i-enregistrament}
 - Importància dels registres dels dispositius de xarxa
 - Revisions dels registres i la seva importància
 - Tipus de registres: registres de trànsit, registres d'auditoria, syslog
@@ -148,35 +148,35 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Estadístiques i estat de les interfícies i la seva interpretació
 - Monitoratge d'errors o d'alertes d'interfície
 
-### [Factors ambientals i sensors](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Factors ambientals i sensors (en anglès)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#factors-ambientals-i-sensors}
 - Monitoratge de factors ambientals: temperatura, humitat, electricitat
 - Importància del monitoratge d'inundacions i del seu impacte a la xarxa
 - Línies base i la seva importància en el monitoratge de xarxa
 - Visió general de les dades de NetFlow per a l'anàlisi de xarxa
 - Seguiment del temps de funcionament i d'inactivitat de la xarxa
 
-### [Plans, procediments i polítiques](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Plans, procediments i polítiques (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#plans-procediments-i-polítiques}
 - Introducció als plans i als procediments en les operacions de xarxa
 - Gestió de canvis i el seu paper en el manteniment de l'estabilitat de la xarxa
 - Pla de resposta a incidents, pla de recuperació davant de desastres i pla de continuïtat del negoci
 - Cicle de vida dels sistemes i el seu impacte en les operacions de xarxa
 - Procediments operatius estàndard (SOP) per a la gestió de xarxa
 
-### [Documentació i polítiques](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Documentació i polítiques (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentació-i-polítiques}
 - Importància dels documents i de les polítiques de l'organització
 - Visió general de la documentació habitual: diagrames de xarxa, diagrames de cablejat
 - Informes d'estudi del lloc i informes d'auditoria i d'avaluació
 - Configuracions de línia base i el seu paper en la gestió de xarxa
 - Comprensió dels acords habituals: NDA, SLA, MOU
 
-### [Disponibilitat i resiliència de la xarxa](/network-plus/network-availability-resilience-enhancement/)
+### [Disponibilitat i resiliència de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#disponibilitat-i-resiliència-de-la-xarxa}
 - Explicació dels conceptes d'alta disponibilitat (HA) i de recuperació davant de desastres (DR)
 - Equilibri de càrrega i el seu paper per garantir la disponibilitat de la xarxa
 - Multicamí i agrupació de NIC per a la redundància
 - Maquinari redundant i clústers per millorar la resiliència de la xarxa
 - Suport d'instal·lacions i d'infraestructura per al temps de funcionament de la xarxa
 
-### [Còpia de seguretat i restauració](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Còpia de seguretat i restauració (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#còpia-de-seguretat-i-restauració}
 - Importància de la còpia de seguretat i de la restauració dels dispositius de xarxa
 - Còpia de seguretat i restauració de l'estat i de la configuració del dispositiu
 - Comprensió dels diferents llocs de recuperació: fred, tebi, calent i núvol
@@ -187,7 +187,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 {{< figure src="network-security-administration.webp" alt="Una imatge que il·lustra un administrador de xarxa configurant un tallafoc de xarxa, implementant llistes de control d'accés (ACL) i gestionant actualitzacions de pedaços i de firmware als dispositius de xarxa. L'administrador treballa amb diligència per millorar la seguretat de la xarxa i protegir-la de vulnerabilitats." caption="Reforçar la seguretat de la xarxa: la vigilància de l'administrador en acció." >}}
 
-### [Tècniques d'enduriment de la xarxa](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tècniques-d}
 - Introducció a l'enduriment de la xarxa
 - Bones pràctiques per a l'enduriment de la xarxa
 - Protecció d'SNMP (Protocol simple de gestió de xarxa)
@@ -195,21 +195,21 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Configuració de la seguretat de port i de la inspecció dinàmica d'ARP
 - Limitació del trànsit del pla de control i VLAN privades
 
-### [Seguretat física i la seva importància](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Seguretat física i la seva importància (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#seguretat-física-i-la-seva-importància}
 - Comprensió de la importància de la seguretat física
 - Implementació de bones pràctiques per a la seguretat física
 - Protecció dels ports de commutador i desactivació dels serveis innecessaris
 - Canvi de les contrasenyes per defecte i aplicació de la complexitat de contrasenya
 - Implementació de DHCP snooping i canvi de la VLAN per defecte
 
-### [Gestió de pedaços i de firmware](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Gestió de pedaços i de firmware (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestió-de-pedaços-i-de-firmware}
 - Importància de la gestió de pedaços i de firmware en la seguretat de xarxa
 - Bones pràctiques per gestionar pedaços i actualitzacions de firmware
 - Configuració de llistes de control d'accés i d'accés basat en rols
 - Comprensió de les regles de tallafoc i de la denegació implícita i explícita
 - Consideracions i bones pràctiques de seguretat sense fils
 
-### [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [Seguretat sense fils i accés IoT (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#seguretat-sense-fils-i-accés-iot}
 - Implementació del filtratge MAC i d'una ubicació adequada de les antenes
 - Configuració de nivells de potència adequats per a les xarxes sense fils
 - Configuració de l'aïllament de clients sense fils i de l'aïllament de la xarxa de convidats
@@ -217,7 +217,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Exploració del geofencing i del portal captiu per millorar la seguretat sense fils
 - Consideracions per a l'accés IoT i per protegir els dispositius IoT
 
-### [Mètodes de detecció i de prevenció](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Mètodes de detecció i de prevenció (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#mètodes-de-detecció-i-de-prevenció}
 - Exploració de diversos mètodes de detecció per a la seguretat de xarxa
 - Implementació de detecció per càmera i de detecció de moviment
 - Ús d'etiquetes d'actius i de mecanismes de detecció de manipulació
@@ -225,7 +225,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Implementació de maquinari de control d'accés com lectors de targetes i biometria
 - Importància de tancar amb clau els racks, els armaris i els vestíbuls de control d'accés
 
-### [Eliminació i sanejament d'actius](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Eliminació i sanejament d'actius (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#eliminació-i-sanejament-d}
 - Bones pràctiques per a l'eliminació d'actius en la seguretat de xarxa
 - Restabliment de fàbrica i esborrat de configuracions
 - Sanejament dels dispositius abans de l'eliminació per garantir la seguretat de les dades
@@ -236,7 +236,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 {{< figure src="network-troubleshooting-technician.webp" alt="Una imatge que mostra un tècnic de xarxa fent servir eines de diagnòstic, com un comprovador de cables i un portàtil amb eines de programari de xarxa, per diagnosticar i resoldre problemes de connectivitat de xarxa. El tècnic està envoltat d'un rack de xarxa i de cables." caption="Resolució de problemes de xarxa en acció: el tècnic resol problemes de connectivitat." >}}
 
-### [Metodologia de resolució de problemes de xarxa](/network-plus/network-troubleshooting-methodology/)
+### [Metodologia de resolució de problemes de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#metodologia-de-resolució-de-problemes-de-xarxa}
 
 - Introducció a la resolució de problemes de xarxa
 - Identificar el problema: recollir informació, preguntar als usuaris i determinar els símptomes
@@ -247,7 +247,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Verificar la funcionalitat completa del sistema: assegurar que el problema està resolt i implementar mesures preventives
 - Documentar les troballes, les accions, els resultats i les lliçons apreses
 
-### [Resolució de problemes de connectivitat de cables](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#resolució-de-problemes-de-connectivitat-de-cables}
 - Consideracions habituals sobre cables: rendiment, velocitat i distància
 - Comprensió dels cables blindats i no blindats, dels cables de ple num i dels de muntant vertical
 - Exploració d'aplicacions de cable: cables rollover i de consola, cables creuats i Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Comandes bàsiques de plataformes de xarxa per diagnosticar: show interface, show config, show route i més
 - Consideracions en fer servir eines i comandes de programari de xarxa: revisió de la configuració del dispositiu, taules d'encaminament i més
 
-### [Resolució de problemes generals de xarxa](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Resolució de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#resolució-de-problemes-generals-de-xarxa}
 - Problemes habituals de xarxa: col·lisions, tempestes de difusió, adreces MAC i IP duplicades, encaminament asimètric i més
 - Tècniques de resolució per a problemes concrets: bucles de commutació, bucles d'encaminament, problemes del servidor DHCP i més
 - Consideracions de rendiment de xarxa i línies base

@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Prepárate para CompTIA Network+ N10-009 con lecciones enfocadas, un laboratorio de red progresivo, pruebas de fallas, evidencia guardada y un final práctico."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Redes", "Curso de certificación"]
 tags: ["CompTIA Network+", "N10-009", "laboratorio de red", "conceptos de red", "implementación de red", "operaciones de red", "seguridad de red", "solución de problemas de red", "preparación de examen"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "Impulsa tu carrera en redes"
 - Comprensión del alcance y los casos de uso típicos de cada tipo de red
 - Diferenciación entre redes cliente-servidor y entre pares
 
-### [Cables, conectores y direccionamiento IP](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Cables, conectores y direccionamiento IP (en inglés)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-conectores-y-direccionamiento-ip}
 
 - Panorama de los distintos tipos de cable y su uso adecuado
 - Explicación de los conectores, los estándares de terminación y los tipos de fibra
 - Configuración de subredes y comprensión de los esquemas de direccionamiento IP
 
-### [Puertos, protocolos y servicios de red](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Puertos, protocolos y servicios de red (en inglés)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#puertos-protocolos-y-servicios-de-red}
 
 - Explicación de los puertos y protocolos comunes y sus aplicaciones
 - Presentación de alternativas cifradas para la comunicación segura
@@ -71,7 +71,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Explicación de los distintos tipos de conexión en redes de área de almacenamiento
 - Análisis de las tecnologías Fibre Channel, FCoE e iSCSI
 
-### [Computación en la nube y conceptos de infraestructura](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Computación en la nube y conceptos de infraestructura (en inglés)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#computación-en-la-nube-y-conceptos-de-infraestructura}
 
 - Comprensión de los modelos de implementación: público, privado, híbrido y comunitario
 - Explicación de los modelos de servicio: SaaS, IaaS, PaaS y DaaS
@@ -85,7 +85,7 @@ coverCaption: "Impulsa tu carrera en redes"
 
 {{< figure src="network-devices-management.webp" alt="Una imagen que muestra a un técnico de redes administrando un panel de control con varios dispositivos de red, como enrutadores, conmutadores y puntos de acceso. El técnico conecta cables, configura ajustes y optimiza el rendimiento de la red. Los dispositivos tienen etiquetas y códigos de color para mayor claridad." caption="Dominar la red: gestión eficiente de los dispositivos de red." >}}
 
-### [Introducción a los dispositivos de red](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Introducción a los dispositivos de red (en inglés)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#introducción-a-los-dispositivos-de-red}
 
 - Panorama de los dispositivos de red y sus funciones
 - Explicación de los conmutadores de capa 2, enrutadores, concentradores, puntos de acceso y otros
@@ -97,13 +97,13 @@ coverCaption: "Impulsa tu carrera en redes"
 - Explicación de los protocolos de enrutamiento de estado de enlace, vector de distancia e híbridos
 - Configuración y uso del enrutamiento estático y las rutas predeterminadas
 
-### [Gestión de ancho de banda y QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Gestión de ancho de banda y QoS (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestión-de-ancho-de-banda-y-qos}
 
 - Introducción a la gestión de ancho de banda y la conformación del tráfico
 - Explicación de los principios y técnicas de la calidad de servicio (QoS)
 - Implementación de QoS para priorizar el tráfico de red
 
-### [Funciones y configuraciones de la conmutación Ethernet](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Funciones y configuraciones de la conmutación Ethernet (en inglés)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#funciones-y-configuraciones-de-la-conmutación-ethernet}
 
 - Configuración e implementación de VLAN y VLAN de voz
 - Explicación de las configuraciones de puerto, el etiquetado y la agregación
@@ -121,7 +121,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Frecuencias, alcance y agregación de canales en redes inalámbricas
 - Panorama de los tipos de antena, los estándares de cifrado y las configuraciones de SSID
 
-### [Tecnologías celulares y comunicación inalámbrica](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Tecnologías celulares y comunicación inalámbrica (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tecnologías-celulares-y-comunicación-inalámbrica}
 
 - Comprensión de las tecnologías celulares: CDMA, GSM, LTE, 3G, 4G, 5G
 - Exploración de los conceptos de MIMO y MU-MIMO en la comunicación inalámbrica
@@ -132,7 +132,7 @@ coverCaption: "Impulsa tu carrera en redes"
 
 {{< figure src="network-performance-monitoring.webp" alt="Una imagen que muestra un centro de operaciones de red (NOC) con varias pantallas que presentan métricas de rendimiento, registros y datos de sensores ambientales en tiempo real. Los técnicos monitorean y gestionan el rendimiento de la red y atienden cualquier problema. El NOC está bien organizado y equipado con herramientas de monitoreo avanzadas." caption="Optimizar el rendimiento de la red: dentro del centro de operaciones de red (NOC)." >}}
 
-### [Monitoreo y gestión del rendimiento](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Monitoreo y gestión del rendimiento (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#monitoreo-y-gestión-del-rendimiento}
 - Introducción a las métricas de rendimiento y los sensores
 - Comprensión de las métricas de rendimiento de dispositivos y chasis
 - Monitoreo de la temperatura, el uso de CPU y la memoria
@@ -140,7 +140,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Panorama de SNMP (Protocolo simple de administración de red)
 - Uso de traps, OID y MIB para el monitoreo
 
-### [Registros y registro de eventos de red](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Registros y registro de eventos de red (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#registros-y-registro-de-eventos-de-red}
 - Importancia de los registros de los dispositivos de red
 - Las revisiones de registros y su relevancia
 - Tipos de registros: registros de tráfico, registros de auditoría, syslog
@@ -148,35 +148,35 @@ coverCaption: "Impulsa tu carrera en redes"
 - Estadísticas y estado de las interfaces y su interpretación
 - Monitoreo de errores o alertas de las interfaces
 
-### [Factores ambientales y sensores](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Factores ambientales y sensores (en inglés)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#factores-ambientales-y-sensores}
 - Monitoreo de factores ambientales: temperatura, humedad, electricidad
 - Importancia de monitorear las inundaciones y su impacto en la red
 - Las líneas base y su relevancia en el monitoreo de red
 - Panorama de los datos de NetFlow para el análisis de red
 - Seguimiento del tiempo de actividad y de inactividad de la red
 
-### [Planes, procedimientos y políticas](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Planes, procedimientos y políticas (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#planes-procedimientos-y-políticas}
 - Introducción a los planes y procedimientos en las operaciones de red
 - La gestión de cambios y su papel en el mantenimiento de la estabilidad de la red
 - Plan de respuesta a incidentes, plan de recuperación ante desastres y plan de continuidad del negocio
 - El ciclo de vida de los sistemas y su impacto en las operaciones de red
 - Procedimientos operativos estándar (SOP) para la gestión de red
 
-### [Documentación y políticas](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Documentación y políticas (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentación-y-políticas}
 - Importancia de los documentos y las políticas de la organización
 - Panorama de la documentación común: diagramas de red, diagramas de cableado
 - Informes de estudios de sitio e informes de auditoría y evaluación
 - Configuraciones de línea base y su papel en la gestión de red
 - Comprensión de los acuerdos comunes: NDA, SLA, MOU
 
-### [Disponibilidad y resiliencia de la red](/network-plus/network-availability-resilience-enhancement/)
+### [Disponibilidad y resiliencia de la red (en inglés)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#disponibilidad-y-resiliencia-de-la-red}
 - Explicación de los conceptos de alta disponibilidad (HA) y recuperación ante desastres (DR)
 - El balanceo de carga y su papel para garantizar la disponibilidad de la red
 - Uso de múltiples rutas y de la formación de equipos de NIC para la redundancia
 - Hardware redundante y agrupamiento en clústeres para mejorar la resiliencia de la red
 - Soporte de instalaciones e infraestructura para el tiempo de actividad de la red
 
-### [Respaldo y restauración](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Respaldo y restauración (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#respaldo-y-restauración}
 - Importancia del respaldo y la restauración de los dispositivos de red
 - Respaldo y restauración del estado y la configuración de los dispositivos
 - Comprensión de los distintos sitios de recuperación: frío, tibio, caliente y nube
@@ -187,7 +187,7 @@ coverCaption: "Impulsa tu carrera en redes"
 
 {{< figure src="network-security-administration.webp" alt="Una imagen que ilustra a un administrador de red configurando un firewall de red, aplicando listas de control de acceso (ACL) y gestionando actualizaciones de parches y firmware en dispositivos de red. El administrador trabaja con diligencia para mejorar la seguridad de la red y protegerse contra vulnerabilidades." caption="Reforzar la seguridad de la red: la vigilancia del administrador en acción." >}}
 
-### [Técnicas de endurecimiento de red](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Técnicas de endurecimiento de red (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#técnicas-de-endurecimiento-de-red}
 - Introducción al endurecimiento de red
 - Buenas prácticas para el endurecimiento de red
 - Protección de SNMP (Protocolo simple de administración de red)
@@ -195,14 +195,14 @@ coverCaption: "Impulsa tu carrera en redes"
 - Configuración de la seguridad de puertos y la inspección dinámica de ARP
 - Vigilancia del plano de control y VLAN privadas
 
-### [Seguridad física y su importancia](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Seguridad física y su importancia (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#seguridad-física-y-su-importancia}
 - Comprensión de la relevancia de la seguridad física
 - Implementación de buenas prácticas para la seguridad física
 - Protección de los puertos de conmutador y desactivación de servicios innecesarios
 - Cambio de las contraseñas predeterminadas y aplicación de la complejidad de contraseñas
 - Implementación de DHCP snooping y cambio de la VLAN predeterminada
 
-### [Gestión de parches y firmware](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Gestión de parches y firmware (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestión-de-parches-y-firmware}
 - Importancia de la gestión de parches y firmware en la seguridad de red
 - Buenas prácticas para gestionar parches y actualizaciones de firmware
 - Configuración de listas de control de acceso y acceso basado en roles
@@ -217,7 +217,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Exploración del geofencing y el portal cautivo para reforzar la seguridad inalámbrica
 - Consideraciones para el acceso de IoT y la protección de los dispositivos IoT
 
-### [Métodos de detección y prevención](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Métodos de detección y prevención (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#métodos-de-detección-y-prevención}
 - Exploración de varios métodos de detección para la seguridad de red
 - Implementación de la detección por cámara y la detección de movimiento
 - Uso de etiquetas de activos y mecanismos de detección de manipulación
@@ -225,7 +225,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Implementación de hardware de control de acceso, como lectores de credenciales y biometría
 - Importancia de cerrar con llave los bastidores, los gabinetes y los vestíbulos de control de acceso
 
-### [Eliminación y saneamiento de activos](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Eliminación y saneamiento de activos (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#eliminación-y-saneamiento-de-activos}
 - Buenas prácticas para la eliminación de activos en la seguridad de red
 - Realización de restablecimientos de fábrica y borrado de configuraciones
 - Saneamiento de los dispositivos antes de su eliminación para garantizar la seguridad de los datos
@@ -247,7 +247,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Verificar la funcionalidad completa del sistema: asegurar que el problema esté resuelto e implementar medidas preventivas
 - Documentar los hallazgos, las acciones, los resultados y las lecciones aprendidas
 
-### [Solución de problemas de conectividad de cables](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Solución de problemas de conectividad de cables (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#solución-de-problemas-de-conectividad-de-cables}
 - Consideraciones comunes de los cables: rendimiento, velocidad y distancia
 - Comprensión de los cables blindados y sin blindaje, los cables para plenum y para montante
 - Exploración de las aplicaciones de los cables: cables de consola y de reversión, cables cruzados y Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Impulsa tu carrera en redes"
 - Comandos básicos de las plataformas de red para la solución de problemas: show interface, show config, show route y más
 - Consideraciones al usar herramientas y comandos de software de red: revisión de la configuración de los dispositivos, tablas de enrutamiento y más
 
-### [Solución de problemas generales de red](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Solución de problemas generales de red (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#solución-de-problemas-generales-de-red}
 - Problemas comunes de red: colisiones, tormentas de difusión, direcciones MAC e IP duplicadas, enrutamiento asimétrico y más
 - Técnicas de solución de problemas para casos específicos: bucles de conmutación, bucles de enrutamiento, problemas del servidor DHCP y más
 - Consideraciones sobre el rendimiento de la red y líneas base

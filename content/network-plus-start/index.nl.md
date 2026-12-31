@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Bereid je voor op CompTIA Network+ N10-009 met gerichte lessen, een opbouwend netwerklab, storingsproeven, bewaard bewijs en een praktische eindopdracht."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Netwerken", "Certificeringscursus"]
 tags: ["CompTIA Network+", "N10-009", "netwerklab", "netwerkconcepten", "netwerkimplementatie", "netwerkoperaties", "netwerkbeveiliging", "netwerkprobleemoplossing", "examentraining"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "Versterk je netwerkcarrière"
 - Reikwijdte en typische toepassingen per netwerktype
 - Het verschil tussen client-server- en peer-to-peernetwerken
 
-### [Kabels, connectoren en IP-adressering](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Kabels, connectoren en IP-adressering (in het Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabels-connectoren-en-ip-adressering}
 
 - Overzicht van kabeltypen en hun juiste gebruik
 - Connectoren, afsluitnormen en glasvezeltypen
 - Subnetten configureren en IP-adresseringsschema's begrijpen
 
-### [Poorten, protocollen en netwerkdiensten](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Poorten, protocollen en netwerkdiensten (in het Engels)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#poorten-protocollen-en-netwerkdiensten}
 
 - Veelgebruikte poorten en protocollen en hun toepassingen
 - Versleutelde alternatieven voor veilige communicatie
@@ -71,7 +71,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Verschillende verbindingstypen in storage area networks
 - Fibre Channel-, FCoE- en iSCSI-technologieën
 
-### [Cloudcomputing en infrastructuurconcepten](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Cloudcomputing en infrastructuurconcepten (in het Engels)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloudcomputing-en-infrastructuurconcepten}
 
 - Implementatiemodellen: publiek, privaat, hybride en community
 - Servicemodellen: SaaS, IaaS, PaaS en DaaS
@@ -85,7 +85,7 @@ coverCaption: "Versterk je netwerkcarrière"
 
 {{< figure src="network-devices-management.webp" alt="Een afbeelding van een netwerktechnicus die een bedieningspaneel beheert met verschillende netwerkapparaten, zoals routers, switches en access points. De technicus sluit kabels aan, configureert instellingen en optimaliseert netwerkprestaties. De apparaten hebben labels en kleuren voor de duidelijkheid." caption="Het netwerk beheersen: efficiënt beheer van netwerkapparaten." >}}
 
-### [Inleiding tot netwerkapparaten](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Inleiding tot netwerkapparaten (in het Engels)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#inleiding-tot-netwerkapparaten}
 
 - Overzicht van netwerkapparaten en hun rollen
 - Uitleg over Layer 2-switches, routers, hubs, access points en meer
@@ -97,13 +97,13 @@ coverCaption: "Versterk je netwerkcarrière"
 - Link-state-, distance-vector- en hybride routeringsprotocollen
 - Configuratie en gebruik van statische routering en standaardroutes
 
-### [Bandbreedtebeheer en QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Bandbreedtebeheer en QoS (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreedtebeheer-en-qos}
 
 - Inleiding tot bandbreedtebeheer en traffic shaping
 - Principes en technieken van quality of service (QoS)
 - QoS toepassen om netwerkverkeer prioriteit te geven
 
-### [Ethernet-switchingfuncties en -configuraties](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Ethernet-switchingfuncties en -configuraties (in het Engels)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ethernet-switchingfuncties-en--configuraties}
 
 - Configuratie en inzet van VLAN's en voice-VLAN's
 - Poortconfiguraties, tagging en aggregatie
@@ -121,7 +121,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Frequenties, bereik en channel bonding in draadloze netwerken
 - Antennetypen, versleutelingsstandaarden en SSID-configuraties
 
-### [Cellulaire technologieën en draadloze communicatie](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Cellulaire technologieën en draadloze communicatie (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#cellulaire-technologieën-en-draadloze-communicatie}
 
 - Cellulaire technologieën: CDMA, GSM, LTE, 3G, 4G, 5G
 - MIMO en MU-MIMO in draadloze communicatie
@@ -132,7 +132,7 @@ coverCaption: "Versterk je netwerkcarrière"
 
 {{< figure src="network-performance-monitoring.webp" alt="Een afbeelding van een network operations center (NOC) met meerdere schermen die realtime prestatiegegevens, logboeken en gegevens van omgevingssensoren tonen. Technici bewaken en beheren de netwerkprestaties en pakken problemen aan. Het NOC is overzichtelijk ingericht en beschikt over geavanceerde monitoringtools." caption="Netwerkprestaties optimaliseren: in het network operations center (NOC)." >}}
 
-### [Prestatiemonitoring en -beheer](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Prestatiemonitoring en -beheer (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#prestatiemonitoring-en--beheer}
 - Inleiding tot prestatiegegevens en sensoren
 - Prestatiegegevens van apparaten en chassis
 - Temperatuur, CPU-gebruik en geheugen bewaken
@@ -140,7 +140,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Overzicht van SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer
 - Traps, OID's en MIB's gebruiken voor monitoring
 
-### [Netwerklogboeken en logging](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Netwerklogboeken en logging (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netwerklogboeken-en-logging}
 - Het belang van logboeken van netwerkapparaten
 - Logboekreviews en hun betekenis
 - Soorten logboeken: verkeerslogboeken, auditlogboeken, syslog
@@ -148,35 +148,35 @@ coverCaption: "Versterk je netwerkcarrière"
 - Interfacestatistieken en hun interpretatie
 - Interfacefouten of waarschuwingen bewaken
 
-### [Omgevingsfactoren en sensoren](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Omgevingsfactoren en sensoren (in het Engels)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#omgevingsfactoren-en-sensoren}
 - Omgevingsfactoren bewaken: temperatuur, luchtvochtigheid, elektrisch
 - Het belang van wateroverlast bewaken en de invloed ervan op het netwerk
 - Baselines en hun betekenis voor netwerkmonitoring
 - Overzicht van NetFlow-gegevens voor netwerkanalyse
 - Uptime en downtime van het netwerk volgen
 
-### [Plannen, procedures en beleid](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Plannen, procedures en beleid (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#plannen-procedures-en-beleid}
 - Inleiding tot plannen en procedures in netwerkoperaties
 - Changemanagement en de rol ervan bij netwerkstabiliteit
 - Incidentresponseplan, noodherstelplan en bedrijfscontinuïteitsplan
 - Systeemlevenscyclus en de invloed ervan op netwerkoperaties
 - Standaardprocedures (SOP's) voor netwerkbeheer
 
-### [Documentatie en beleid](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Documentatie en beleid (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentatie-en-beleid}
 - Het belang van organisatiedocumenten en beleid
 - Veelvoorkomende documentatie: netwerkdiagrammen, bekabelingsdiagrammen
 - Siteonderzoeksrapporten en audit- en beoordelingsrapporten
 - Basisconfiguraties en hun rol in netwerkbeheer
 - Veelvoorkomende overeenkomsten: NDA, SLA, MOU
 
-### [Netwerkbeschikbaarheid en veerkracht](/network-plus/network-availability-resilience-enhancement/)
+### [Netwerkbeschikbaarheid en veerkracht (in het Engels)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#netwerkbeschikbaarheid-en-veerkracht}
 - Concepten voor hoge beschikbaarheid (HA) en disaster recovery (DR)
 - Loadbalancing en de rol ervan bij netwerkbeschikbaarheid
 - Multipathing en NIC-teaming voor redundantie
 - Redundante hardware en clustering voor meer netwerkveerkracht
 - Faciliteiten en infrastructuur voor netwerkuptime
 
-### [Back-up en herstel](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Back-up en herstel (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#back-up-en-herstel}
 - Het belang van back-up en herstel van netwerkapparaten
 - Apparaatstatus en configuratie back-uppen en herstellen
 - De verschillende herstelsites: koud, warm, heet en cloud
@@ -187,7 +187,7 @@ coverCaption: "Versterk je netwerkcarrière"
 
 {{< figure src="network-security-administration.webp" alt="Een afbeelding van een netwerkbeheerder die een netwerkfirewall configureert, access control lists (ACL's) toepast en patch- en firmware-updates op netwerkapparaten beheert. De beheerder werkt nauwgezet aan betere netwerkbeveiliging en bescherming tegen kwetsbaarheden." caption="Netwerkbeveiliging versterken: waakzaamheid van de beheerder in de praktijk." >}}
 
-### [Technieken voor netwerkhardening](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Technieken voor netwerkhardening (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#technieken-voor-netwerkhardening}
 - Inleiding tot netwerkhardening
 - Aanbevolen werkwijzen voor netwerkhardening
 - SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer, beveiligen
@@ -195,14 +195,14 @@ coverCaption: "Versterk je netwerkcarrière"
 - Poortbeveiliging en dynamic ARP inspection configureren
 - Control plane policing en private VLAN's
 
-### [Fysieke beveiliging en het belang ervan](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Fysieke beveiliging en het belang ervan (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#fysieke-beveiliging-en-het-belang-ervan}
 - Het belang van fysieke beveiliging
 - Aanbevolen werkwijzen voor fysieke beveiliging toepassen
 - Switchpoorten beveiligen en overbodige diensten uitschakelen
 - Standaardwachtwoorden wijzigen en wachtwoordcomplexiteit afdwingen
 - DHCP snooping toepassen en de standaard-VLAN wijzigen
 
-### [Patch- en firmwarebeheer](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Patch- en firmwarebeheer (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--en-firmwarebeheer}
 - Het belang van patch- en firmwarebeheer voor netwerkbeveiliging
 - Aanbevolen werkwijzen voor patches en firmware-updates
 - Access control lists en rolgebaseerde toegang configureren
@@ -217,7 +217,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Geofencing en captive portal voor betere draadloze beveiliging
 - Aandachtspunten voor IoT-toegang en het beveiligen van IoT-apparaten
 
-### [Detectie- en preventiemethoden](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Detectie- en preventiemethoden (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#detectie--en-preventiemethoden}
 - Detectiemethoden voor netwerkbeveiliging
 - Cameragebaseerde detectie en bewegingsdetectie toepassen
 - Assettags en manipulatiesensoren gebruiken
@@ -225,7 +225,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Toegangsbeheershardware zoals badgelezers en biometrie toepassen
 - Het belang van afgesloten racks, kasten en toegangssluiizen
 
-### [Afvoer en opschoning van assets](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Afvoer en opschoning van assets (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#afvoer-en-opschoning-van-assets}
 - Aanbevolen werkwijzen voor het afvoeren van assets in netwerkbeveiliging
 - Fabrieksinstellingen herstellen en configuraties wissen
 - Apparaten opschonen voor afvoer om gegevens te beschermen
@@ -247,7 +247,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - De volledige werking van het systeem controleren: bevestigen dat het probleem is opgelost en preventieve maatregelen nemen
 - Bevindingen, acties, resultaten en lessen documenteren
 
-### [Kabelconnectiviteitsproblemen oplossen](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Kabelconnectiviteitsproblemen oplossen (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#kabelconnectiviteitsproblemen-oplossen}
 - Veelvoorkomende kabelaspecten: doorvoer, snelheid en afstand
 - Afgeschermde en niet-afgeschermde kabels, plenum- en riserkabels
 - Kabeltoepassingen: rollover- en consolekabels, crossoverkabels en Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Basiscommando's voor netwerkplatformen bij probleemoplossing: show interface, show config, show route en meer
 - Aandachtspunten bij netwerksoftware en -commando's: configuratie van apparaten, routeringstabellen en meer
 
-### [Algemene netwerkproblemen oplossen](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Algemene netwerkproblemen oplossen (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#algemene-netwerkproblemen-oplossen}
 - Veelvoorkomende netwerkproblemen: collisies, broadcast storms, dubbele MAC- en IP-adressen, asymmetrische routering en meer
 - Technieken voor specifieke problemen: switching loops, routeringslussen, problemen met DHCP-servers en meer
 - Netwerkprestaties en baselines

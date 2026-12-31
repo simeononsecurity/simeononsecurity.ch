@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "केंद्रित पाठों, क्रमिक नेटवर्क लैब, गड़बड़ी परीक्षणों, सहेजे गए साक्ष्य और व्यावहारिक अंतिम परीक्षा के ज़रिए CompTIA Network+ N10-009 की तैयारी करें।"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "नेटवर्किंग", "प्रमाणन कोर्स"]
 tags: ["CompTIA Network+", "N10-009", "नेटवर्क लैब", "नेटवर्किंग अवधारणाएँ", "नेटवर्क कार्यान्वयन", "नेटवर्क संचालन", "नेटवर्क सुरक्षा", "नेटवर्क समस्या निवारण", "परीक्षा की तैयारी"]
 course_landing: true
@@ -36,7 +36,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="परस्पर जुड़े नेटवर्क नोड्स दिखाने वाला एक जानकारीपूर्ण ग्राफ़िक, जो OSI मॉडल की परतों और उनके कार्यों को दर्शाता है। हर परत रंग-कोडित और लेबल की गई है, जिससे परतों और उनकी परस्पर क्रियाओं को समझने का दृश्य मार्गदर्शन बनता है।" caption="नेटवर्क परतों को समझना: OSI मॉडल की मूल बातों का दृश्य मार्गदर्शन।" >}}
 
-### [नेटवर्किंग मूल बातों का परिचय](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [नेटवर्किंग मूल बातों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#नटवरकग-मल-बत-क-परचय}
 
 - नेटवर्किंग मूल बातों के महत्व का परिचय
 - OSI मॉडल और एनकैप्सुलेशन अवधारणाओं का अवलोकन
@@ -51,19 +51,19 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - हर नेटवर्क प्रकार के दायरे और सामान्य उपयोग की समझ
 - क्लाइंट-सर्वर और पीयर-टू-पीयर नेटवर्क में अंतर
 
-### [केबल, कनेक्टर और IP एड्रेसिंग](/network-plus/cables-connectors-ip-addressing-guide/)
+### [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#कबल-कनकटर-और-ip-एडरसग}
 
 - विभिन्न केबल प्रकारों और उनके उपयुक्त उपयोग का अवलोकन
 - कनेक्टर, टर्मिनेशन मानक और फ़ाइबर प्रकारों की व्याख्या
 - सबनेट कॉन्फ़िगर करना और IP एड्रेसिंग योजनाओं की समझ
 
-### [पोर्ट, प्रोटोकॉल और नेटवर्क सेवाएँ](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [पोर्ट, प्रोटोकॉल और नेटवर्क सेवाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#परट-परटकल-और-नटवरक-सवए}
 
 - सामान्य पोर्ट और प्रोटोकॉल तथा उनके अनुप्रयोगों की व्याख्या
 - सुरक्षित संचार के लिए एन्क्रिप्टेड विकल्पों का परिचय
 - IP प्रोटोकॉल प्रकार और कनेक्शन-ओरिएंटेड बनाम कनेक्शनरहित की समझ
 
-### [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर](/network-plus/network-services-connectivity-options-architecture/)
+### [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) {#नटवरक-सवए-कनकटवट-वकलप-और-आरकटकचर}
 
 - DHCP, DNS और NTP सेवाओं तथा उनके कार्यों की जाँच
 - बुनियादी कॉर्पोरेट और डेटासेंटर नेटवर्क आर्किटेक्चर की समझ
@@ -71,7 +71,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - स्टोरेज एरिया नेटवर्क में विभिन्न कनेक्शन प्रकारों की व्याख्या
 - Fibre Channel, FCoE और iSCSI तकनीकों की चर्चा
 
-### [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ](/network-plus/cloud-computing-infrastructure-concepts/)
+### [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#कलउड-कपयटग-और-अवसरचन-अवधरणए}
 
 - डिप्लॉयमेंट मॉडल की समझ: सार्वजनिक, निजी, हाइब्रिड और कम्युनिटी
 - सेवा मॉडल की व्याख्या: SaaS, IaaS, PaaS और DaaS
@@ -85,25 +85,25 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="network-devices-management.webp" alt="एक नेटवर्क तकनीशियन को राउटर, स्विच और एक्सेस पॉइंट जैसे विभिन्न नेटवर्किंग उपकरणों वाला कंट्रोल पैनल संभालते दिखाने वाली छवि। तकनीशियन केबल जोड़ रहा है, सेटिंग कॉन्फ़िगर कर रहा है और नेटवर्क प्रदर्शन बेहतर बना रहा है। स्पष्टता के लिए उपकरणों पर लेबल और रंग-कोड हैं।" caption="नेटवर्क में महारत: नेटवर्किंग उपकरणों का कुशल प्रबंधन।" >}}
 
-### [नेटवर्किंग उपकरणों का परिचय](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [नेटवर्किंग उपकरणों का परिचय (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#नटवरकग-उपकरण-क-परचय}
 
 - नेटवर्किंग उपकरणों और उनकी भूमिकाओं का अवलोकन
 - लेयर 2 स्विच, राउटर, हब, एक्सेस पॉइंट आदि की व्याख्या
 - विभिन्न नेटवर्किंग उपकरणों और उनकी विशेषताओं की तुलना
 
-### [रूटिंग तकनीक और अवधारणाएँ](/network-plus/routing-technologies-concepts/)
+### [रूटिंग तकनीक और अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#रटग-तकनक-और-अवधरणए}
 
 - गतिशील रूटिंग प्रोटोकॉल की समझ: RIP, OSPF, EIGRP, BGP
 - लिंक स्टेट, डिस्टेंस वेक्टर और हाइब्रिड रूटिंग प्रोटोकॉल की व्याख्या
 - स्टैटिक रूटिंग और डिफ़ॉल्ट रूट का कॉन्फ़िगरेशन तथा उपयोग
 
-### [बैंडविड्थ प्रबंधन और QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [बैंडविड्थ प्रबंधन और QoS (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#बडवडथ-परबधन-और-qos}
 
 - बैंडविड्थ प्रबंधन और ट्रैफ़िक शेपिंग का परिचय
 - सेवा गुणवत्ता (QoS) के सिद्धांतों और तकनीकों की व्याख्या
 - नेटवर्क ट्रैफ़िक को प्राथमिकता देने के लिए QoS का कार्यान्वयन
 
-### [ईथरनेट स्विचिंग सुविधाएँ और कॉन्फ़िगरेशन](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [ईथरनेट स्विचिंग सुविधाएँ और कॉन्फ़िगरेशन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ईथरनट-सवचग-सवधए-और-कनफगरशन}
 
 - VLAN और वॉइस VLAN का कॉन्फ़िगरेशन तथा परिनियोजन
 - पोर्ट कॉन्फ़िगरेशन, टैगिंग और एग्रीगेशन की व्याख्या
@@ -115,13 +115,13 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - IPv6 नेटवर्क में नेबर डिस्कवरी प्रोटोकॉल (NDP) की व्याख्या
 - ARP और NDP से जुड़ी सामान्य समस्याओं का निवारण
 
-### [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [वायरलेस मानक और तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#वयरलस-मनक-और-तकनक}
 
 - विभिन्न 802.11 मानकों की जाँच: a, b, g, n, ac, ax
 - वायरलेस नेटवर्क में आवृत्तियाँ, दायरा और चैनल बॉन्डिंग
 - एंटेना प्रकार, एन्क्रिप्शन मानक और SSID कॉन्फ़िगरेशन का अवलोकन
 
-### [सेलुलर तकनीक और वायरलेस संचार](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [सेलुलर तकनीक और वायरलेस संचार (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#सललर-तकनक-और-वयरलस-सचर}
 
 - सेलुलर तकनीकों की समझ: CDMA, GSM, LTE, 3G, 4G, 5G
 - वायरलेस संचार में MIMO और MU-MIMO की अवधारणाओं की जाँच
@@ -132,7 +132,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="network-performance-monitoring.webp" alt="एक नेटवर्क ऑपरेशंस सेंटर (NOC) दिखाने वाली छवि, जिसमें कई स्क्रीन पर वास्तविक समय के प्रदर्शन मेट्रिक्स, लॉग और पर्यावरणीय सेंसर डेटा दिख रहे हैं। तकनीशियन नेटवर्क के प्रदर्शन की निगरानी और प्रबंधन कर रहे हैं तथा समस्याओं का समाधान कर रहे हैं। NOC सुव्यवस्थित है और उन्नत निगरानी टूल से सुसज्जित है।" caption="नेटवर्क प्रदर्शन का अनुकूलन: नेटवर्क ऑपरेशंस सेंटर (NOC) के भीतर।" >}}
 
-### [प्रदर्शन निगरानी और प्रबंधन](/network-plus/network-plus-course-performance-monitoring-management/)
+### [प्रदर्शन निगरानी और प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#परदरशन-नगरन-और-परबधन}
 - प्रदर्शन मेट्रिक्स और सेंसर का परिचय
 - उपकरण और चेसिस प्रदर्शन मेट्रिक्स की समझ
 - तापमान, CPU उपयोग और मेमोरी की निगरानी
@@ -140,7 +140,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - SNMP (सिंपल नेटवर्क मैनेजमेंट प्रोटोकॉल) का अवलोकन
 - निगरानी के लिए ट्रैप, OID और MIB का उपयोग
 
-### [नेटवर्क लॉग और लॉगिंग](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [नेटवर्क लॉग और लॉगिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#नटवरक-लग-और-लगग}
 - नेटवर्क उपकरण लॉग का महत्व
 - लॉग समीक्षा और उसका महत्व
 - लॉग के प्रकार: ट्रैफ़िक लॉग, ऑडिट लॉग, syslog
@@ -148,35 +148,35 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - इंटरफ़ेस आँकड़े तथा स्थिति और उनकी व्याख्या
 - इंटरफ़ेस त्रुटियों या अलर्ट की निगरानी
 
-### [पर्यावरणीय कारक और सेंसर](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [पर्यावरणीय कारक और सेंसर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#परयवरणय-करक-और-ससर}
 - पर्यावरणीय कारकों की निगरानी: तापमान, आर्द्रता, विद्युत
 - बाढ़ की निगरानी और नेटवर्क पर उसके प्रभाव का महत्व
 - बेसलाइन और नेटवर्क निगरानी में उनका महत्व
 - नेटवर्क विश्लेषण के लिए NetFlow डेटा का अवलोकन
 - नेटवर्क अपटाइम और डाउनटाइम पर नज़र
 
-### [योजनाएँ, प्रक्रियाएँ और नीतियाँ](/network-plus/network-plus-course-plans-procedures-policies/)
+### [योजनाएँ, प्रक्रियाएँ और नीतियाँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#यजनए-परकरयए-और-नतय}
 - नेटवर्क संचालन में योजनाओं और प्रक्रियाओं का परिचय
 - परिवर्तन प्रबंधन और नेटवर्क स्थिरता बनाए रखने में उसकी भूमिका
 - घटना प्रतिक्रिया योजना, आपदा रिकवरी योजना और व्यवसाय निरंतरता योजना
 - सिस्टम जीवन चक्र और नेटवर्क संचालन पर उसका प्रभाव
 - नेटवर्क प्रबंधन के लिए मानक संचालन प्रक्रियाएँ (SOP)
 
-### [दस्तावेज़ीकरण और नीतियाँ](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [दस्तावेज़ीकरण और नीतियाँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#दसतवजकरण-और-नतय}
 - संगठनात्मक दस्तावेज़ों और नीतियों का महत्व
 - सामान्य दस्तावेज़ों का अवलोकन: नेटवर्क आरेख, वायरिंग आरेख
 - साइट सर्वे रिपोर्ट और ऑडिट तथा आकलन रिपोर्ट
 - बेसलाइन कॉन्फ़िगरेशन और नेटवर्क प्रबंधन में उनकी भूमिका
 - सामान्य समझौतों की समझ: NDA, SLA, MOU
 
-### [नेटवर्क उपलब्धता और लचीलापन](/network-plus/network-availability-resilience-enhancement/)
+### [नेटवर्क उपलब्धता और लचीलापन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#नटवरक-उपलबधत-और-लचलपन}
 - उच्च उपलब्धता (HA) और आपदा रिकवरी (DR) की अवधारणाओं की व्याख्या
 - लोड बैलेंसिंग और नेटवर्क उपलब्धता सुनिश्चित करने में उसकी भूमिका
 - अतिरेक के लिए मल्टीपाथिंग और NIC टीमिंग
 - बेहतर नेटवर्क लचीलेपन के लिए अतिरेकपूर्ण हार्डवेयर और क्लस्टरिंग
 - नेटवर्क अपटाइम के लिए सुविधाओं और अवसंरचना का सहयोग
 
-### [बैकअप और रिस्टोर](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [बैकअप और रिस्टोर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#बकअप-और-रसटर}
 - नेटवर्क उपकरण बैकअप और रिस्टोर का महत्व
 - उपकरण की स्थिति और कॉन्फ़िगरेशन का बैकअप लेना व बहाल करना
 - विभिन्न रिकवरी साइटों की समझ: कोल्ड, वॉर्म, हॉट और क्लाउड
@@ -187,7 +187,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="network-security-administration.webp" alt="एक नेटवर्क प्रशासक को नेटवर्क फ़ायरवॉल कॉन्फ़िगर करते, एक्सेस कंट्रोल सूचियाँ (ACL) लागू करते और नेटवर्क उपकरणों पर पैच व फ़र्मवेयर अपडेट प्रबंधित करते दिखाने वाली छवि। प्रशासक नेटवर्क सुरक्षा बढ़ाने और कमज़ोरियों से बचाव के लिए लगन से काम कर रहा है।" caption="नेटवर्क सुरक्षा मज़बूत करना: प्रशासक की सतर्कता अमल में।" >}}
 
-### [नेटवर्क हार्डनिंग तकनीक](/network-plus/network-plus-course-network-hardening-techniques/)
+### [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#नटवरक-हरडनग-तकनक}
 - नेटवर्क हार्डनिंग का परिचय
 - नेटवर्क हार्डनिंग के लिए सर्वोत्तम अभ्यास
 - SNMP (सिंपल नेटवर्क मैनेजमेंट प्रोटोकॉल) को सुरक्षित करना
@@ -195,21 +195,21 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - पोर्ट सुरक्षा और डायनेमिक ARP निरीक्षण कॉन्फ़िगर करना
 - कंट्रोल प्लेन पुलिसिंग और निजी VLAN
 
-### [भौतिक सुरक्षा और उसका महत्व](/network-plus/network-plus-course-importance-of-physical-security/)
+### [भौतिक सुरक्षा और उसका महत्व (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#भतक-सरकष-और-उसक-महतव}
 - भौतिक सुरक्षा के महत्व की समझ
 - भौतिक सुरक्षा के लिए सर्वोत्तम अभ्यास लागू करना
 - स्विचपोर्ट सुरक्षित करना और अनावश्यक सेवाएँ बंद करना
 - डिफ़ॉल्ट पासवर्ड बदलना और पासवर्ड जटिलता लागू करना
 - DHCP स्नूपिंग लागू करना और डिफ़ॉल्ट VLAN बदलना
 
-### [पैच और फ़र्मवेयर प्रबंधन](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [पैच और फ़र्मवेयर प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#पच-और-फरमवयर-परबधन}
 - नेटवर्क सुरक्षा में पैच और फ़र्मवेयर प्रबंधन का महत्व
 - पैच और फ़र्मवेयर अपडेट प्रबंधित करने के सर्वोत्तम अभ्यास
 - एक्सेस कंट्रोल सूचियाँ और भूमिका-आधारित एक्सेस कॉन्फ़िगर करना
 - फ़ायरवॉल नियमों और अंतर्निहित तथा स्पष्ट अस्वीकृति की समझ
 - वायरलेस सुरक्षा के विचार और सर्वोत्तम अभ्यास
 
-### [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [वायरलेस सुरक्षा और IoT एक्सेस (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#वयरलस-सरकष-और-iot-एकसस}
 - MAC फ़िल्टरिंग और उचित एंटेना स्थान लागू करना
 - वायरलेस नेटवर्क के लिए उपयुक्त पावर स्तर तय करना
 - वायरलेस क्लाइंट अलगाव और अतिथि नेटवर्क अलगाव कॉन्फ़िगर करना
@@ -217,7 +217,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - बेहतर वायरलेस सुरक्षा के लिए जियोफ़ेंसिंग और कैप्टिव पोर्टल की जाँच
 - IoT एक्सेस के विचार और IoT उपकरणों को सुरक्षित करना
 
-### [पहचान और रोकथाम के तरीके](/network-plus/network-plus-course-detection-prevention-methods/)
+### [पहचान और रोकथाम के तरीके (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#पहचन-और-रकथम-क-तरक}
 - नेटवर्क सुरक्षा के विभिन्न पहचान तरीकों की जाँच
 - कैमरा-आधारित पहचान और मोशन डिटेक्शन लागू करना
 - एसेट टैग और छेड़छाड़ पहचान तंत्र का उपयोग
@@ -225,7 +225,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - बैज रीडर और बायोमेट्रिक्स जैसे एक्सेस कंट्रोल हार्डवेयर लागू करना
 - रैक, कैबिनेट और एक्सेस कंट्रोल वेस्टिब्यूल को ताला लगाने का महत्व
 
-### [एसेट निपटान और सैनिटाइज़ेशन](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [एसेट निपटान और सैनिटाइज़ेशन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#एसट-नपटन-और-सनटइजशन}
 - नेटवर्क सुरक्षा में एसेट निपटान के सर्वोत्तम अभ्यास
 - फ़ैक्टरी रीसेट करना और कॉन्फ़िगरेशन मिटाना
 - डेटा सुरक्षा सुनिश्चित करने के लिए निपटान से पहले उपकरण सैनिटाइज़ करना
@@ -236,7 +236,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="network-troubleshooting-technician.webp" alt="एक नेटवर्क तकनीशियन को केबल टेस्टर और नेटवर्क सॉफ़्टवेयर टूल वाले लैपटॉप जैसे नैदानिक उपकरणों से नेटवर्क कनेक्टिविटी समस्याओं का निदान और समाधान करते दिखाने वाली छवि। तकनीशियन के चारों ओर नेटवर्क रैक और केबल हैं।" caption="नेटवर्क समस्या निवारण अमल में: कनेक्टिविटी समस्याएँ सुलझाता तकनीशियन।" >}}
 
-### [नेटवर्क समस्या निवारण पद्धति](/network-plus/network-troubleshooting-methodology/)
+### [नेटवर्क समस्या निवारण पद्धति (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#नटवरक-समसय-नवरण-पदधत}
 
 - नेटवर्क समस्या निवारण का परिचय
 - समस्या पहचानें: जानकारी जुटाना, उपयोगकर्ताओं से पूछना और लक्षण तय करना
@@ -247,7 +247,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - पूर्ण सिस्टम कार्यक्षमता सत्यापित करें: समस्या हल होना सुनिश्चित करें और निवारक उपाय लागू करें
 - निष्कर्ष, कार्रवाइयाँ, परिणाम और सीख दर्ज करें
 
-### [केबल कनेक्टिविटी समस्याओं का निवारण](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [केबल कनेक्टिविटी समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#कबल-कनकटवट-समसयओ-क-नवरण}
 - सामान्य केबल विचार: थ्रूपुट, गति और दूरी
 - शील्डेड और अनशील्डेड केबल, प्लेनम और राइज़र-रेटेड केबल की समझ
 - केबल अनुप्रयोगों की जाँच: रोलओवर तथा कंसोल केबल, क्रॉसओवर केबल और पावर ओवर ईथरनेट
@@ -260,7 +260,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - निवारण के लिए बुनियादी नेटवर्क प्लेटफ़ॉर्म कमांड: show interface, show config, show route आदि
 - नेटवर्क सॉफ़्टवेयर टूल और कमांड उपयोग करते समय विचार: उपकरण कॉन्फ़िगरेशन की समीक्षा, रूटिंग तालिकाएँ आदि
 
-### [सामान्य नेटवर्किंग समस्याओं का निवारण](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [सामान्य नेटवर्किंग समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#समनय-नटवरकग-समसयओ-क-नवरण}
 - सामान्य नेटवर्किंग समस्याएँ: टकराव, ब्रॉडकास्ट तूफ़ान, डुप्लिकेट MAC और IP एड्रेस, असममित रूटिंग आदि
 - विशिष्ट समस्याओं के लिए निवारण तकनीक: स्विचिंग लूप, रूटिंग लूप, DHCP सर्वर समस्याएँ आदि
 - नेटवर्क प्रदर्शन के विचार और बेसलाइन

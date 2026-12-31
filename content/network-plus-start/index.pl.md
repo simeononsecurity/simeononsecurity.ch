@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Przygotuj się do CompTIA Network+ N10-009 dzięki skupionym lekcjom, stopniowemu laboratorium sieciowemu, testom usterek, zapisanym dowodom i praktycznemu egzaminowi końcowemu."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
 tags: ["CompTIA Network+", "N10-009", "laboratorium sieciowe", "koncepcje sieci", "implementacja sieci", "eksploatacja sieci", "bezpieczeństwo sieci", "rozwiązywanie problemów z siecią", "przygotowanie do egzaminu"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Zrozumienie zasięgu i typowych zastosowań każdego typu sieci
 - Rozróżnienie sieci klient-serwer i sieci równorzędnych
 
-### [Kable, złącza i adresowanie IP](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Kable, złącza i adresowanie IP (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kable-złącza-i-adresowanie-ip}
 
 - Omówienie typów kabli i ich właściwego zastosowania
 - Wyjaśnienie złączy, standardów zarabiania i typów światłowodów
 - Konfiguracja podsieci i zrozumienie schematów adresowania IP
 
-### [Porty, protokoły i usługi sieciowe](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Porty, protokoły i usługi sieciowe (po angielsku)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#porty-protokoły-i-usługi-sieciowe}
 
 - Wyjaśnienie typowych portów i protokołów oraz ich zastosowań
 - Wprowadzenie do szyfrowanych alternatyw dla bezpiecznej komunikacji
@@ -71,7 +71,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Wyjaśnienie typów połączeń w sieciach pamięci masowej
 - Omówienie technologii Fibre Channel, FCoE i iSCSI
 
-### [Przetwarzanie w chmurze i koncepcje infrastruktury](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Przetwarzanie w chmurze i koncepcje infrastruktury (po angielsku)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#przetwarzanie-w-chmurze-i-koncepcje-infrastruktury}
 
 - Zrozumienie modeli wdrożenia: publiczny, prywatny, hybrydowy i wspólnotowy
 - Wyjaśnienie modeli usług: SaaS, IaaS, PaaS i DaaS
@@ -85,7 +85,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 
 {{< figure src="network-devices-management.webp" alt="Technik sieciowy obsługuje panel sterowania z różnymi urządzeniami sieciowymi, takimi jak routery, przełączniki i punkty dostępu. Podłącza kable, konfiguruje ustawienia i optymalizuje wydajność sieci. Urządzenia mają etykiety i kolory ułatwiające rozpoznanie." caption="Panowanie nad siecią: sprawne zarządzanie urządzeniami sieciowymi." >}}
 
-### [Wprowadzenie do urządzeń sieciowych](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Wprowadzenie do urządzeń sieciowych (po angielsku)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#wprowadzenie-do-urządzeń-sieciowych}
 
 - Omówienie urządzeń sieciowych i ich ról
 - Wyjaśnienie działania przełączników warstwy 2, routerów, koncentratorów, punktów dostępu i innych urządzeń
@@ -97,13 +97,13 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Wyjaśnienie protokołów stanu łącza, wektora odległości i hybrydowych
 - Konfiguracja i stosowanie routingu statycznego oraz tras domyślnych
 
-### [Zarządzanie przepustowością i QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Zarządzanie przepustowością i QoS (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#zarządzanie-przepustowością-i-qos}
 
 - Wprowadzenie do zarządzania przepustowością i kształtowania ruchu
 - Wyjaśnienie zasad i technik jakości usług (QoS)
 - Wdrożenie QoS do priorytetyzacji ruchu sieciowego
 
-### [Funkcje i konfiguracja przełączania Ethernet](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Funkcje i konfiguracja przełączania Ethernet (po angielsku)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#funkcje-i-konfiguracja-przełączania-ethernet}
 
 - Konfiguracja i wdrażanie sieci VLAN oraz Voice VLAN
 - Wyjaśnienie konfiguracji portów, tagowania i agregacji łączy
@@ -121,7 +121,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Częstotliwości, zasięg i łączenie kanałów w sieciach bezprzewodowych
 - Omówienie typów anten, standardów szyfrowania i konfiguracji SSID
 
-### [Technologie komórkowe i komunikacja bezprzewodowa](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Technologie komórkowe i komunikacja bezprzewodowa (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#technologie-komórkowe-i-komunikacja-bezprzewodowa}
 
 - Zrozumienie technologii komórkowych: CDMA, GSM, LTE, 3G, 4G, 5G
 - Poznanie koncepcji MIMO i MU-MIMO w komunikacji bezprzewodowej
@@ -132,7 +132,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 
 {{< figure src="network-performance-monitoring.webp" alt="Centrum operacji sieciowych (NOC) z wieloma ekranami pokazującymi metryki wydajności w czasie rzeczywistym, logi i dane z czujników środowiskowych. Technicy monitorują wydajność sieci i reagują na problemy. NOC jest uporządkowane i wyposażone w zaawansowane narzędzia monitorowania." caption="Optymalizacja wydajności sieci: wewnątrz centrum operacji sieciowych (NOC)." >}}
 
-### [Monitorowanie i zarządzanie wydajnością](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Monitorowanie i zarządzanie wydajnością (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#monitorowanie-i-zarządzanie-wydajnością}
 - Wprowadzenie do metryk wydajności i czujników
 - Zrozumienie metryk wydajności urządzeń i obudów
 - Monitorowanie temperatury, użycia procesora i pamięci
@@ -140,7 +140,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Omówienie SNMP (protokół zarządzania siecią)
 - Wykorzystanie trapów, OID i MIB do monitorowania
 
-### [Logi sieciowe i rejestrowanie zdarzeń](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Logi sieciowe i rejestrowanie zdarzeń (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#logi-sieciowe-i-rejestrowanie-zdarzeń}
 - Znaczenie logów urządzeń sieciowych
 - Przegląd logów i jego znaczenie
 - Typy logów: logi ruchu, logi audytu, syslog
@@ -148,35 +148,35 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Statystyki i stan interfejsów oraz ich interpretacja
 - Monitorowanie błędów i alertów interfejsów
 
-### [Czynniki środowiskowe i czujniki](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Czynniki środowiskowe i czujniki (po angielsku)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#czynniki-środowiskowe-i-czujniki}
 - Monitorowanie czynników środowiskowych: temperatury, wilgotności, zasilania
 - Znaczenie monitorowania zalania i jego wpływu na sieć
 - Wartości bazowe i ich znaczenie w monitorowaniu sieci
 - Omówienie danych NetFlow w analizie sieci
 - Śledzenie czasu działania sieci i przestojów
 
-### [Plany, procedury i polityki](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Plany, procedury i polityki (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#plany-procedury-i-polityki}
 - Wprowadzenie do planów i procedur w eksploatacji sieci
 - Zarządzanie zmianami i jego rola w utrzymaniu stabilności sieci
 - Plan reagowania na incydenty, plan odtwarzania po awarii i plan ciągłości działania
 - Cykl życia systemu i jego wpływ na eksploatację sieci
 - Standardowe procedury operacyjne (SOP) w zarządzaniu siecią
 
-### [Dokumentacja i polityki](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Dokumentacja i polityki (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#dokumentacja-i-polityki}
 - Znaczenie dokumentów i polityk organizacji
 - Omówienie typowej dokumentacji: diagramów sieci, schematów okablowania
 - Raporty z przeglądu obiektu oraz raporty z audytu i oceny
 - Konfiguracje bazowe i ich rola w zarządzaniu siecią
 - Zrozumienie typowych umów: NDA, SLA, MOU
 
-### [Dostępność i odporność sieci](/network-plus/network-availability-resilience-enhancement/)
+### [Dostępność i odporność sieci (po angielsku)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#dostępność-i-odporność-sieci}
 - Wyjaśnienie koncepcji wysokiej dostępności (HA) i odtwarzania po awarii (DR)
 - Równoważenie obciążenia i jego rola w zapewnianiu dostępności sieci
 - Wielościeżkowość i zespolenie kart sieciowych dla nadmiarowości
 - Nadmiarowy sprzęt i klastry dla większej odporności sieci
 - Wsparcie obiektów i infrastruktury dla czasu działania sieci
 
-### [Kopia zapasowa i odtwarzanie](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Kopia zapasowa i odtwarzanie (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#kopia-zapasowa-i-odtwarzanie}
 - Znaczenie kopii zapasowej i odtwarzania urządzeń sieciowych
 - Tworzenie kopii i odtwarzanie stanu oraz konfiguracji urządzeń
 - Zrozumienie typów lokalizacji odtworzeniowych: zimna, ciepła, gorąca i chmurowa
@@ -187,7 +187,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 
 {{< figure src="network-security-administration.webp" alt="Administrator sieci konfiguruje zaporę sieciową, wdraża listy kontroli dostępu (ACL) i zarządza aktualizacjami poprawek oraz oprogramowania układowego na urządzeniach sieciowych. Pracuje starannie, aby zwiększyć bezpieczeństwo sieci i chronić ją przed podatnościami." caption="Wzmacnianie bezpieczeństwa sieci: czujność administratora w działaniu." >}}
 
-### [Techniki utwardzania sieci](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Techniki utwardzania sieci (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#techniki-utwardzania-sieci}
 - Wprowadzenie do utwardzania sieci
 - Najlepsze praktyki utwardzania sieci
 - Zabezpieczanie SNMP (protokół zarządzania siecią)
@@ -195,14 +195,14 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Konfiguracja bezpieczeństwa portów i dynamicznej inspekcji ARP
 - Ograniczanie ruchu płaszczyzny sterowania i prywatne sieci VLAN
 
-### [Bezpieczeństwo fizyczne i jego znaczenie](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Bezpieczeństwo fizyczne i jego znaczenie (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#bezpieczeństwo-fizyczne-i-jego-znaczenie}
 - Zrozumienie znaczenia bezpieczeństwa fizycznego
 - Wdrażanie najlepszych praktyk bezpieczeństwa fizycznego
 - Zabezpieczanie portów przełącznika i wyłączanie niepotrzebnych usług
 - Zmiana domyślnych haseł i wymuszanie złożoności haseł
 - Wdrażanie DHCP snooping i zmiana domyślnej sieci VLAN
 
-### [Zarządzanie poprawkami i oprogramowaniem układowym](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Zarządzanie poprawkami i oprogramowaniem układowym (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#zarządzanie-poprawkami-i-oprogramowaniem-układowym}
 - Znaczenie zarządzania poprawkami i oprogramowaniem układowym w bezpieczeństwie sieci
 - Najlepsze praktyki zarządzania poprawkami i aktualizacjami oprogramowania układowego
 - Konfiguracja list kontroli dostępu i dostępu opartego na rolach
@@ -217,7 +217,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Poznanie geofencingu i portalu przechwytującego dla lepszego bezpieczeństwa sieci bezprzewodowej
 - Zagadnienia dostępu IoT i zabezpieczania urządzeń IoT
 
-### [Metody wykrywania i zapobiegania](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Metody wykrywania i zapobiegania (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#metody-wykrywania-i-zapobiegania}
 - Poznanie różnych metod wykrywania zagrożeń w bezpieczeństwie sieci
 - Wdrażanie wykrywania opartego na kamerach i wykrywania ruchu
 - Wykorzystanie tagów zasobów i mechanizmów wykrywania manipulacji
@@ -225,7 +225,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Wdrażanie sprzętu kontroli dostępu, takiego jak czytniki kart i biometria
 - Znaczenie zamykania szaf rack, szaf i przedsionków kontroli dostępu
 
-### [Utylizacja i czyszczenie zasobów](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Utylizacja i czyszczenie zasobów (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#utylizacja-i-czyszczenie-zasobów}
 - Najlepsze praktyki utylizacji zasobów w bezpieczeństwie sieci
 - Wykonywanie przywracania ustawień fabrycznych i czyszczenie konfiguracji
 - Czyszczenie urządzeń przed utylizacją w celu ochrony danych
@@ -247,7 +247,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Zweryfikuj pełne działanie systemu: upewnij się, że problem zniknął, i wdróż środki zapobiegawcze
 - Udokumentuj ustalenia, działania, wyniki i wnioski
 
-### [Rozwiązywanie problemów z łącznością kablową](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Rozwiązywanie problemów z łącznością kablową (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#rozwiązywanie-problemów-z-łącznością-kablową}
 - Typowe zagadnienia kabli: przepustowość, szybkość i odległość
 - Zrozumienie kabli ekranowanych i nieekranowanych, kabli plenum i kabli do pionów
 - Zastosowania kabli: kable rollover i konsolowe, kable krosowane oraz Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Podstawowe polecenia platform sieciowych do diagnostyki: show interface, show config, show route i inne
 - Zagadnienia przy korzystaniu z narzędzi i poleceń: przegląd konfiguracji urządzeń, tabele routingu i inne
 
-### [Rozwiązywanie ogólnych problemów sieciowych](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Rozwiązywanie ogólnych problemów sieciowych (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#rozwiązywanie-ogólnych-problemów-sieciowych}
 - Typowe problemy sieciowe: kolizje, burze rozgłoszeniowe, zduplikowane adresy MAC i IP, asymetryczny routing i inne
 - Techniki dla konkretnych problemów: pętle przełączania, pętle routingu, problemy z serwerem DHCP i inne
 - Zagadnienia wydajności sieci i wartości bazowe

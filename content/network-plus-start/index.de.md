@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Bereite dich mit gezielten Lektionen, einem aufbauenden Netzwerklabor, Fehlertests, gespeicherten Nachweisen und einer praktischen Abschlussprüfung auf CompTIA Network+ N10-009 vor."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
 tags: ["CompTIA Network+", "N10-009", "Netzwerklabor", "Netzwerkkonzepte", "Netzwerkimplementierung", "Netzwerkbetrieb", "Netzwerksicherheit", "Fehlerbehebung im Netzwerk", "Prüfungsvorbereitung"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Umfang und typische Einsatzfälle der einzelnen Netzwerktypen
 - Unterschied zwischen Client-Server- und Peer-to-Peer-Netzen
 
-### [Kabel, Steckverbinder und IP-Adressierung](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabel-steckverbinder-und-ip-adressierung}
 
 - Überblick über Kabeltypen und ihren passenden Einsatz
 - Steckverbinder, Anschlussnormen und Glasfaserarten erklären
 - Subnetze konfigurieren und IP-Adressierungsschemata verstehen
 
-### [Ports, Protokolle und Netzwerkdienste](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Ports, Protokolle und Netzwerkdienste (auf Englisch)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#ports-protokolle-und-netzwerkdienste}
 
 - Gängige Ports und Protokolle und ihre Anwendungen erklären
 - Verschlüsselte Alternativen für sichere Kommunikation vorstellen
@@ -71,7 +71,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Verschiedene Verbindungstypen in Storage Area Networks erklären
 - Fibre Channel, FCoE und iSCSI-Technologien besprechen
 
-### [Cloud-Computing und Infrastrukturkonzepte](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Cloud-Computing und Infrastrukturkonzepte (auf Englisch)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloud-computing-und-infrastrukturkonzepte}
 
 - Bereitstellungsmodelle verstehen: öffentlich, privat, hybrid und Community
 - Dienstmodelle erklären: SaaS, IaaS, PaaS und DaaS
@@ -85,7 +85,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 {{< figure src="network-devices-management.webp" alt="Ein Bild eines Netzwerktechnikers, der ein Bedienfeld mit verschiedenen Netzwerkgeräten wie Routern, Switches und Access Points verwaltet. Der Techniker verbindet Kabel, konfiguriert Einstellungen und optimiert die Netzwerkleistung. Die Geräte sind zur Übersicht beschriftet und farbcodiert." caption="Das Netzwerk beherrschen: effizientes Verwalten von Netzwerkgeräten." >}}
 
-### [Einführung in Netzwerkgeräte](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Einführung in Netzwerkgeräte (auf Englisch)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#einführung-in-netzwerkgeräte}
 
 - Überblick über Netzwerkgeräte und ihre Rollen
 - Erklärung von Layer-2-Switches, Routern, Hubs, Access Points und weiteren Geräten
@@ -97,13 +97,13 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Link-State-, Distance-Vector- und hybride Routingprotokolle erklären
 - Konfiguration und Nutzung von statischem Routing und Standardrouten
 
-### [Bandbreitenmanagement und QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Bandbreitenmanagement und QoS (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreitenmanagement-und-qos}
 
 - Einführung in Bandbreitenmanagement und Traffic Shaping
 - Prinzipien und Techniken von Quality of Service (QoS) erklären
 - QoS zur Priorisierung von Netzwerkverkehr umsetzen
 
-### [Ethernet-Switching-Funktionen und Konfigurationen](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Ethernet-Switching-Funktionen und Konfigurationen (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ethernet-switching-funktionen-und-konfigurationen}
 
 - VLANs und Voice-VLANs konfigurieren und bereitstellen
 - Portkonfigurationen, Tagging und Aggregation erklären
@@ -121,7 +121,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Frequenzen, Reichweite und Kanalebündelung in Funknetzen
 - Überblick über Antennentypen, Verschlüsselungsstandards und SSID-Konfigurationen
 
-### [Mobilfunktechnologien und drahtlose Kommunikation](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Mobilfunktechnologien und drahtlose Kommunikation (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#mobilfunktechnologien-und-drahtlose-kommunikation}
 
 - Mobilfunktechnologien verstehen: CDMA, GSM, LTE, 3G, 4G, 5G
 - Konzepte MIMO und MU-MIMO in der drahtlosen Kommunikation erkunden
@@ -132,7 +132,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 {{< figure src="network-performance-monitoring.webp" alt="Ein Bild eines Network Operations Center (NOC) mit mehreren Bildschirmen, die Leistungskennzahlen in Echtzeit, Protokolle und Daten von Umgebungssensoren zeigen. Techniker überwachen und steuern die Netzwerkleistung und bearbeiten auftretende Probleme. Das NOC ist gut organisiert und mit modernen Überwachungswerkzeugen ausgestattet." caption="Netzwerkleistung optimieren: im Network Operations Center (NOC)." >}}
 
-### [Leistungsüberwachung und -management](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Leistungsüberwachung und -management (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#leistungsüberwachung-und--management}
 - Einführung in Leistungskennzahlen und Sensoren
 - Leistungskennzahlen von Geräten und Gehäusen verstehen
 - Temperatur, CPU-Auslastung und Speicher überwachen
@@ -140,7 +140,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Überblick über SNMP (Simple Network Management Protocol)
 - Traps, OIDs und MIBs zur Überwachung nutzen
 
-### [Netzwerkprotokolle und Protokollierung](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Netzwerkprotokolle und Protokollierung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netzwerkprotokolle-und-protokollierung}
 - Bedeutung von Protokollen auf Netzwerkgeräten
 - Protokollprüfungen und ihre Bedeutung
 - Protokollarten: Verkehrsprotokolle, Audit-Protokolle, Syslog
@@ -148,35 +148,35 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Schnittstellenstatistiken und -status und ihre Interpretation
 - Überwachung von Schnittstellenfehlern oder Warnmeldungen
 
-### [Umweltfaktoren und Sensoren](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Umweltfaktoren und Sensoren (auf Englisch)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#umweltfaktoren-und-sensoren}
 - Umweltfaktoren überwachen: Temperatur, Luftfeuchtigkeit, Stromversorgung
 - Bedeutung der Überwachung von Überflutungen und ihre Auswirkung auf das Netzwerk
 - Baselines und ihre Bedeutung bei der Netzwerküberwachung
 - Überblick über NetFlow-Daten zur Netzwerkanalyse
 - Betriebszeit und Ausfallzeit des Netzwerks verfolgen
 
-### [Pläne, Verfahren und Richtlinien](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Pläne, Verfahren und Richtlinien (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#pläne-verfahren-und-richtlinien}
 - Einführung in Pläne und Verfahren im Netzwerkbetrieb
 - Änderungsmanagement und seine Rolle für die Netzwerkstabilität
 - Plan für Vorfallreaktion, Notfallwiederherstellung und Geschäftskontinuität
 - Systemlebenszyklus und seine Auswirkung auf den Netzwerkbetrieb
 - Standard Operating Procedures (SOPs) für das Netzwerkmanagement
 
-### [Dokumentation und Richtlinien](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Dokumentation und Richtlinien (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#dokumentation-und-richtlinien}
 - Bedeutung organisatorischer Dokumente und Richtlinien
 - Überblick über übliche Dokumentation: Netzwerkpläne, Verkabelungspläne
 - Standortprüfberichte und Audit- und Bewertungsberichte
 - Basiskonfigurationen und ihre Rolle im Netzwerkmanagement
 - Übliche Vereinbarungen verstehen: NDA, SLA, MOU
 
-### [Netzwerkverfügbarkeit und Ausfallsicherheit](/network-plus/network-availability-resilience-enhancement/)
+### [Netzwerkverfügbarkeit und Ausfallsicherheit (auf Englisch)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#netzwerkverfügbarkeit-und-ausfallsicherheit}
 - Konzepte für Hochverfügbarkeit (HA) und Notfallwiederherstellung (DR) erklären
 - Lastverteilung und ihre Rolle für die Netzwerkverfügbarkeit
 - Multipathing und NIC-Teaming für Redundanz
 - Redundante Hardware und Clustering für höhere Ausfallsicherheit
 - Gebäude- und Infrastrukturunterstützung für die Betriebszeit des Netzwerks
 
-### [Sicherung und Wiederherstellung](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Sicherung und Wiederherstellung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#sicherung-und-wiederherstellung}
 - Bedeutung von Sicherung und Wiederherstellung von Netzwerkgeräten
 - Gerätezustand und Konfiguration sichern und wiederherstellen
 - Verschiedene Wiederherstellungsstandorte verstehen: kalt, warm, heiß und Cloud
@@ -187,7 +187,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 {{< figure src="network-security-administration.webp" alt="Ein Bild eines Netzwerkadministrators, der eine Netzwerkfirewall konfiguriert, Zugriffskontrolllisten (ACLs) umsetzt und Patch- und Firmware-Updates auf Netzwerkgeräten verwaltet. Der Administrator arbeitet sorgfältig daran, die Netzwerksicherheit zu erhöhen und vor Schwachstellen zu schützen." caption="Netzwerksicherheit stärken: die Wachsamkeit des Administrators in Aktion." >}}
 
-### [Härtungstechniken für Netzwerke](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Härtungstechniken für Netzwerke (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#härtungstechniken-für-netzwerke}
 - Einführung in die Netzwerkhärtung
 - Bewährte Verfahren für die Netzwerkhärtung
 - SNMP (Simple Network Management Protocol) absichern
@@ -195,21 +195,21 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Portsicherheit und dynamische ARP-Prüfung konfigurieren
 - Control-Plane-Policing und private VLANs
 
-### [Physische Sicherheit und ihre Bedeutung](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Physische Sicherheit und ihre Bedeutung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#physische-sicherheit-und-ihre-bedeutung}
 - Bedeutung der physischen Sicherheit verstehen
 - Bewährte Verfahren für physische Sicherheit umsetzen
 - Switchports absichern und nicht benötigte Dienste deaktivieren
 - Standardpasswörter ändern und Passwortkomplexität erzwingen
 - DHCP Snooping umsetzen und das Standard-VLAN ändern
 
-### [Patch- und Firmware-Management](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Patch- und Firmware-Management (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--und-firmware-management}
 - Bedeutung von Patch- und Firmware-Management für die Netzwerksicherheit
 - Bewährte Verfahren für Patches und Firmware-Updates
 - Zugriffskontrolllisten und rollenbasierte Zugriffe konfigurieren
 - Firewallregeln und implizites und explizites Verweigern verstehen
 - Sicherheitsaspekte für Funknetze und bewährte Verfahren
 
-### [Funksicherheit und IoT-Zugriff](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [Funksicherheit und IoT-Zugriff (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#funksicherheit-und-iot-zugriff}
 - MAC-Filterung und passende Antennenplatzierung umsetzen
 - Geeignete Sendeleistungen für Funknetze einstellen
 - Client-Isolierung im Funknetz und Gastnetz-Isolierung konfigurieren
@@ -217,7 +217,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Geofencing und Anmeldeportal für mehr Funksicherheit erkunden
 - Aspekte für IoT-Zugriff und Absicherung von IoT-Geräten
 
-### [Erkennungs- und Präventionsmethoden](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Erkennungs- und Präventionsmethoden (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#erkennungs--und-präventionsmethoden}
 - Verschiedene Erkennungsmethoden für die Netzwerksicherheit erkunden
 - Kamerabasierte Erkennung und Bewegungsmeldung umsetzen
 - Asset-Tags und Manipulationserkennung nutzen
@@ -225,7 +225,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Zugangskontrollhardware wie Badge-Leser und Biometrie umsetzen
 - Bedeutung abgeschlossener Racks, Schränke und Zugangsschleusen
 
-### [Entsorgung und Bereinigung von Assets](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Entsorgung und Bereinigung von Assets (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#entsorgung-und-bereinigung-von-assets}
 - Bewährte Verfahren für die Entsorgung von Assets in der Netzwerksicherheit
 - Werkseinstellungen zurücksetzen und Konfigurationen löschen
 - Geräte vor der Entsorgung bereinigen, um Datensicherheit zu gewährleisten
@@ -247,7 +247,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Volle Systemfunktion prüfen: sicherstellen, dass das Problem behoben ist, und vorbeugende Maßnahmen umsetzen
 - Erkenntnisse, Maßnahmen, Ergebnisse und Lektionen dokumentieren
 
-### [Fehlerbehebung bei Kabelverbindungsproblemen](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Fehlerbehebung bei Kabelverbindungsproblemen (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#fehlerbehebung-bei-kabelverbindungsproblemen}
 - Übliche Kabelaspekte: Durchsatz, Geschwindigkeit und Entfernung
 - Geschirmte und ungeschirmte Kabel, Plenum- und Riser-Kabel verstehen
 - Kabelanwendungen erkunden: Rollover- und Konsolenkabel, Crossover-Kabel und Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Grundlegende Plattformbefehle zur Fehlerbehebung: show interface, show config, show route und mehr
 - Aspekte bei Netzwerk-Softwarewerkzeugen und Befehlen: Prüfung der Gerätekonfiguration, Routingtabellen und mehr
 
-### [Fehlerbehebung bei allgemeinen Netzwerkproblemen](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Fehlerbehebung bei allgemeinen Netzwerkproblemen (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#fehlerbehebung-bei-allgemeinen-netzwerkproblemen}
 - Häufige Netzwerkprobleme: Kollisionen, Broadcast-Stürme, doppelte MAC- und IP-Adressen, asymmetrisches Routing und mehr
 - Techniken für bestimmte Probleme: Switching-Schleifen, Routing-Schleifen, DHCP-Server-Probleme und mehr
 - Netzwerkleistung und Baselines

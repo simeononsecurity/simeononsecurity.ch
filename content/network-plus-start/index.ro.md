@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Pregătește-te pentru CompTIA Network+ N10-009 prin lecții țintite, un laborator de rețea progresiv, teste de defect, dovezi salvate și un examen final practic."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Rețelistică", "Curs de certificare"]
 tags: ["CompTIA Network+", "N10-009", "laborator de rețea", "concepte de rețea", "implementare de rețea", "operațiuni de rețea", "securitate de rețea", "depanare rețea", "pregătire examen"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Înțelegerea sferei și a cazurilor de utilizare tipice pentru fiecare tip de rețea
 - Diferențierea între rețelele client-server și peer-to-peer
 
-### [Cabluri, conectori și adresare IP](/network-plus/cables-connectors-ip-addressing-guide/)
+### [Cabluri, conectori și adresare IP (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabluri-conectori-și-adresare-ip}
 
 - Prezentare generală a tipurilor de cabluri și a utilizării lor potrivite
 - Explicarea conectorilor, a standardelor de terminare și a tipurilor de fibră
 - Configurarea subrețelelor și înțelegerea schemelor de adresare IP
 
-### [Porturi, protocoale și servicii de rețea](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [Porturi, protocoale și servicii de rețea (în engleză)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#porturi-protocoale-și-servicii-de-rețea}
 
 - Explicarea porturilor și protocoalelor comune și a aplicațiilor lor
 - Introducerea alternativelor criptate pentru comunicare sigură
@@ -71,7 +71,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Explicarea diferitelor tipuri de conexiuni în rețelele de stocare
 - Discuție despre tehnologiile Fibre Channel, FCoE și iSCSI
 
-### [Concepte de cloud computing și infrastructură](/network-plus/cloud-computing-infrastructure-concepts/)
+### [Concepte de cloud computing și infrastructură (în engleză)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#concepte-de-cloud-computing-și-infrastructură}
 
 - Înțelegerea modelelor de implementare: public, privat, hibrid și comunitar
 - Explicarea modelelor de servicii: SaaS, IaaS, PaaS și DaaS
@@ -85,7 +85,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 
 {{< figure src="network-devices-management.webp" alt="O imagine care arată un tehnician de rețea administrând un panou de control cu diverse dispozitive de rețea, precum routere, switchuri și puncte de acces. Tehnicianul conectează cabluri, configurează setări și optimizează performanța rețelei. Dispozitivele sunt etichetate și codificate cromatic pentru claritate." caption="Stăpânirea rețelei: administrarea eficientă a dispozitivelor de rețea." >}}
 
-### [Introducere în dispozitivele de rețea](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [Introducere în dispozitivele de rețea (în engleză)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#introducere-în-dispozitivele-de-rețea}
 
 - Prezentare generală a dispozitivelor de rețea și a rolurilor lor
 - Explicarea switchurilor de nivel 2, a routerelor, huburilor, punctelor de acces etc.
@@ -97,13 +97,13 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Explicarea protocoalelor de rutare link-state, distance-vector și hibride
 - Configurarea și utilizarea rutării statice și a rutelor implicite
 
-### [Gestionarea lățimii de bandă și QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [Gestionarea lățimii de bandă și QoS (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestionarea-lățimii-de-bandă-și-qos}
 
 - Introducere în gestionarea lățimii de bandă și modelarea traficului
 - Explicarea principiilor și tehnicilor de calitate a serviciului (QoS)
 - Implementarea QoS pentru prioritizarea traficului de rețea
 
-### [Funcții și configurații de comutare Ethernet](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [Funcții și configurații de comutare Ethernet (în engleză)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#funcții-și-configurații-de-comutare-ethernet}
 
 - Configurarea și implementarea VLAN-urilor și a VLAN-urilor de voce
 - Explicarea configurațiilor de port, a etichetării și a agregării
@@ -121,7 +121,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Frecvențe, rază de acoperire și agregare de canale în rețelele wireless
 - Prezentare generală a tipurilor de antene, a standardelor de criptare și a configurațiilor SSID
 
-### [Tehnologii celulare și comunicații wireless](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [Tehnologii celulare și comunicații wireless (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tehnologii-celulare-și-comunicații-wireless}
 
 - Înțelegerea tehnologiilor celulare: CDMA, GSM, LTE, 3G, 4G, 5G
 - Explorarea conceptelor MIMO și MU-MIMO în comunicațiile wireless
@@ -132,7 +132,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 
 {{< figure src="network-performance-monitoring.webp" alt="O imagine care prezintă un centru de operațiuni de rețea (NOC) cu mai multe ecrane ce afișează valori de performanță în timp real, jurnale și date de la senzori de mediu. Tehnicienii monitorizează și administrează performanța rețelei și rezolvă problemele apărute. NOC-ul este bine organizat și dotat cu instrumente avansate de monitorizare." caption="Optimizarea performanței rețelei: în interiorul centrului de operațiuni de rețea (NOC)." >}}
 
-### [Monitorizarea și gestionarea performanței](/network-plus/network-plus-course-performance-monitoring-management/)
+### [Monitorizarea și gestionarea performanței (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#monitorizarea-și-gestionarea-performanței}
 - Introducere în valorile de performanță și senzori
 - Înțelegerea valorilor de performanță ale dispozitivului și ale șasiului
 - Monitorizarea temperaturii, a utilizării CPU și a memoriei
@@ -140,7 +140,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Prezentare generală a SNMP (Simple Network Management Protocol)
 - Utilizarea trapurilor, a OID-urilor și a MIB-urilor pentru monitorizare
 
-### [Jurnale de rețea și înregistrarea în jurnal](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [Jurnale de rețea și înregistrarea în jurnal (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#jurnale-de-rețea-și-înregistrarea-în-jurnal}
 - Importanța jurnalelor dispozitivelor de rețea
 - Revizuirea jurnalelor și semnificația ei
 - Tipuri de jurnale: jurnale de trafic, jurnale de audit, syslog
@@ -148,35 +148,35 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Statisticile și starea interfețelor și interpretarea lor
 - Monitorizarea erorilor sau alertelor de interfață
 
-### [Factori de mediu și senzori](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [Factori de mediu și senzori (în engleză)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#factori-de-mediu-și-senzori}
 - Monitorizarea factorilor de mediu: temperatură, umiditate, energie electrică
 - Importanța monitorizării inundațiilor și a impactului lor asupra rețelei
 - Valorile de referință și semnificația lor în monitorizarea rețelei
 - Prezentare generală a datelor NetFlow pentru analiza rețelei
 - Urmărirea timpului de funcționare și a timpului de nefuncționare al rețelei
 
-### [Planuri, proceduri și politici](/network-plus/network-plus-course-plans-procedures-policies/)
+### [Planuri, proceduri și politici (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#planuri-proceduri-și-politici}
 - Introducere în planurile și procedurile din operațiunile de rețea
 - Managementul schimbării și rolul său în menținerea stabilității rețelei
 - Planul de răspuns la incidente, planul de recuperare după dezastru și planul de continuitate a afacerii
 - Ciclul de viață al sistemului și impactul său asupra operațiunilor de rețea
 - Proceduri standard de operare (SOP) pentru administrarea rețelei
 
-### [Documentație și politici](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [Documentație și politici (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentație-și-politici}
 - Importanța documentelor și politicilor organizaționale
 - Prezentare generală a documentației comune: diagrame de rețea, diagrame de cablare
 - Rapoarte de studiu de amplasare și rapoarte de audit și evaluare
 - Configurații de referință și rolul lor în administrarea rețelei
 - Înțelegerea acordurilor comune: NDA, SLA, MOU
 
-### [Disponibilitatea și reziliența rețelei](/network-plus/network-availability-resilience-enhancement/)
+### [Disponibilitatea și reziliența rețelei (în engleză)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#disponibilitatea-și-reziliența-rețelei}
 - Explicarea conceptelor de înaltă disponibilitate (HA) și recuperare după dezastru (DR)
 - Echilibrarea încărcării și rolul său în asigurarea disponibilității rețelei
 - Multipathing și teaming de plăci de rețea pentru redundanță
 - Hardware redundant și clustering pentru o reziliență mai bună a rețelei
 - Suportul pentru facilități și infrastructură necesar timpului de funcționare al rețelei
 
-### [Copie de rezervă și restaurare](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [Copie de rezervă și restaurare (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#copie-de-rezervă-și-restaurare}
 - Importanța copiei de rezervă și a restaurării dispozitivelor de rețea
 - Salvarea și restaurarea stării și configurației dispozitivului
 - Înțelegerea diferitelor situri de recuperare: rece, cald, fierbinte și cloud
@@ -187,7 +187,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 
 {{< figure src="network-security-administration.webp" alt="O imagine care ilustrează un administrator de rețea configurând un firewall de rețea, implementând liste de control al accesului (ACL) și administrând actualizări de patch și firmware pe dispozitivele de rețea. Administratorul lucrează cu atenție pentru a consolida securitatea rețelei și a se proteja împotriva vulnerabilităților." caption="Consolidarea securității rețelei: vigilența administratorului în acțiune." >}}
 
-### [Tehnici de întărire a rețelei](/network-plus/network-plus-course-network-hardening-techniques/)
+### [Tehnici de întărire a rețelei (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tehnici-de-întărire-a-rețelei}
 - Introducere în întărirea rețelei
 - Cele mai bune practici pentru întărirea rețelei
 - Securizarea SNMP (Simple Network Management Protocol)
@@ -195,14 +195,14 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Configurarea securității porturilor și a inspecției dinamice ARP
 - Policing pe planul de control și VLAN-uri private
 
-### [Securitatea fizică și importanța ei](/network-plus/network-plus-course-importance-of-physical-security/)
+### [Securitatea fizică și importanța ei (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#securitatea-fizică-și-importanța-ei}
 - Înțelegerea importanței securității fizice
 - Implementarea celor mai bune practici pentru securitatea fizică
 - Securizarea porturilor de switch și dezactivarea serviciilor inutile
 - Schimbarea parolelor implicite și aplicarea complexității parolelor
 - Implementarea DHCP snooping și schimbarea VLAN-ului implicit
 
-### [Administrarea patch-urilor și a firmware-ului](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [Administrarea patch-urilor și a firmware-ului (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#administrarea-patch-urilor-și-a-firmware-ului}
 - Importanța administrării patch-urilor și a firmware-ului în securitatea rețelei
 - Cele mai bune practici pentru administrarea patch-urilor și a actualizărilor de firmware
 - Configurarea listelor de control al accesului și a accesului bazat pe roluri
@@ -217,7 +217,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Explorarea geofencing-ului și a portalului captiv pentru o securitate wireless sporită
 - Considerații pentru accesul IoT și securizarea dispozitivelor IoT
 
-### [Metode de detectare și prevenire](/network-plus/network-plus-course-detection-prevention-methods/)
+### [Metode de detectare și prevenire (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#metode-de-detectare-și-prevenire}
 - Explorarea diverselor metode de detectare pentru securitatea rețelei
 - Implementarea detectării prin camere și a detectării mișcării
 - Utilizarea etichetelor de active și a mecanismelor de detectare a manipulării
@@ -225,7 +225,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Implementarea hardware-ului de control al accesului, precum cititoarele de badge-uri și biometria
 - Importanța încuiării rack-urilor, dulapurilor și vestibulelor de control al accesului
 
-### [Casarea și sanitarizarea activelor](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [Casarea și sanitarizarea activelor (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#casarea-și-sanitarizarea-activelor}
 - Cele mai bune practici pentru casarea activelor în securitatea rețelei
 - Efectuarea resetării din fabrică și ștergerea configurațiilor
 - Sanitarizarea dispozitivelor înainte de casare pentru a asigura securitatea datelor
@@ -247,7 +247,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Verifică funcționalitatea completă a sistemului: confirmarea rezolvării și implementarea măsurilor preventive
 - Documentează constatările, acțiunile, rezultatele și lecțiile învățate
 
-### [Depanarea problemelor de conectivitate prin cablu](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [Depanarea problemelor de conectivitate prin cablu (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#depanarea-problemelor-de-conectivitate-prin-cablu}
 - Considerații comune despre cabluri: debit, viteză și distanță
 - Înțelegerea cablurilor ecranate și neecranate, a celor pentru plenum și pentru riser
 - Explorarea aplicațiilor de cablare: cabluri rollover și de consolă, cabluri crossover și Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 - Comenzi de bază ale platformelor de rețea pentru depanare: show interface, show config, show route și altele
 - Considerații la folosirea instrumentelor software și a comenzilor de rețea: revizuirea configurației dispozitivului, tabele de rutare și altele
 
-### [Depanarea problemelor generale de rețea](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [Depanarea problemelor generale de rețea (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#depanarea-problemelor-generale-de-rețea}
 - Probleme comune de rețea: coliziuni, furtuni de broadcast, adrese MAC/IP duplicate, rutare asimetrică și altele
 - Tehnici de depanare pentru probleme specifice: bucle de comutare, bucle de rutare, probleme ale serverului DHCP și altele
 - Considerații despre performanța rețelei și valorile de referință

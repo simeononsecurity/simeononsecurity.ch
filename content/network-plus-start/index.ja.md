@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "焦点を絞ったレッスン、段階的なネットワークラボ、障害テスト、保存した証拠、実技の最終試験を通じて、CompTIA Network+ N10-009の試験準備を進めます。"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "ネットワーキング", "認定コース"]
 tags: ["CompTIA Network+", "N10-009", "ネットワークラボ", "ネットワークの概念", "ネットワーク実装", "ネットワーク運用", "ネットワークセキュリティ", "ネットワークのトラブルシューティング", "試験対策"]
 course_landing: true
@@ -51,13 +51,13 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 各ネットワーク種別の範囲と典型的なユースケースの理解
 - クライアントサーバー型ネットワークとピアツーピア型ネットワークの違い
 
-### [ケーブル、コネクター、IPアドレス指定](/network-plus/cables-connectors-ip-addressing-guide/)
+### [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ケーブルコネクターipアドレス指定}
 
 - さまざまなケーブル種別と適切な用途の概要
 - コネクター、終端規格、ファイバー種別の説明
 - サブネットの設定とIPアドレス指定方式の理解
 
-### [ポート、プロトコル、ネットワークサービス](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [ポート、プロトコル、ネットワークサービス (英語)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#ポートプロトコルネットワークサービス}
 
 - 一般的なポートとプロトコル、およびその用途の説明
 - 安全な通信のための暗号化された代替手段の紹介
@@ -71,7 +71,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ストレージエリアネットワークにおける各種接続方式の説明
 - Fibre Channel、FCoE、iSCSI技術の説明
 
-### [クラウドコンピューティングとインフラストラクチャの概念](/network-plus/cloud-computing-infrastructure-concepts/)
+### [クラウドコンピューティングとインフラストラクチャの概念 (英語)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#クラウドコンピューティングとインフラストラクチャの概念}
 
 - 展開モデルの理解: パブリック、プライベート、ハイブリッド、コミュニティ
 - サービスモデルの説明: SaaS、IaaS、PaaS、DaaS
@@ -85,7 +85,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 {{< figure src="network-devices-management.webp" alt="ルーター、スイッチ、アクセスポイントなど、さまざまなネットワーク機器があるコントロールパネルを管理するネットワーク技術者を描いた画像。技術者はケーブルを接続し、設定を行い、ネットワーク性能を最適化しています。機器は分かりやすいようにラベル付けと色分けがされています。" caption="ネットワークを使いこなす: ネットワーク機器の効率的な管理。" >}}
 
-### [ネットワークデバイス入門](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [ネットワークデバイス入門 (英語)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#ネットワークデバイス入門}
 
 - ネットワークデバイスの概要とその役割
 - レイヤー2スイッチ、ルーター、ハブ、アクセスポイントなどの説明
@@ -97,13 +97,13 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - リンクステート、ディスタンスベクター、ハイブリッドのルーティングプロトコルの説明
 - スタティックルーティングとデフォルトルートの設定と使用
 
-### [帯域幅管理とQoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [帯域幅管理とQoS (英語)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#帯域幅管理とqos}
 
 - 帯域幅管理とトラフィックシェーピングの紹介
 - サービス品質（QoS）の原則と技術の説明
 - ネットワークトラフィックを優先するためのQoSの実装
 
-### [イーサネットスイッチングの機能と設定](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [イーサネットスイッチングの機能と設定 (英語)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#イーサネットスイッチングの機能と設定}
 
 - VLANとVoice VLANの設定と展開
 - ポート設定、タグ付け、アグリゲーションの説明
@@ -121,7 +121,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ワイヤレスネットワークにおける周波数、到達距離、チャネルボンディング
 - アンテナ種別、暗号化標準、SSID設定の概要
 
-### [セルラー技術とワイヤレス通信](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [セルラー技術とワイヤレス通信 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#セルラー技術とワイヤレス通信}
 
 - セルラー技術の理解: CDMA、GSM、LTE、3G、4G、5G
 - ワイヤレス通信におけるMIMOとMU-MIMOの概念の検討
@@ -132,7 +132,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 {{< figure src="network-performance-monitoring.webp" alt="リアルタイムの性能指標、ログ、環境センサーのデータを表示する複数の画面を備えたネットワークオペレーションセンター（NOC）を描いた画像。技術者がネットワークの性能を監視、管理し、問題に対応しています。NOCは整理され、高度な監視ツールが備わっています。" caption="ネットワーク性能の最適化: ネットワークオペレーションセンター（NOC）の内部。" >}}
 
-### [性能の監視と管理](/network-plus/network-plus-course-performance-monitoring-management/)
+### [性能の監視と管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#性能の監視と管理}
 - 性能指標とセンサーの紹介
 - デバイスやシャーシの性能指標の理解
 - 温度、CPU使用率、メモリの監視
@@ -140,7 +140,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - SNMP（簡易ネットワーク管理プロトコル）の概要
 - トラップ、OID、MIBを使った監視
 
-### [ネットワークログとロギング](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [ネットワークログとロギング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#ネットワークログとロギング}
 - ネットワークデバイスのログの重要性
 - ログレビューとその意義
 - ログの種類: トラフィックログ、監査ログ、syslog
@@ -148,35 +148,35 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - インターフェイスの統計と状態、およびその解釈
 - インターフェイスのエラーやアラートの監視
 
-### [環境要因とセンサー](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [環境要因とセンサー (英語)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#環境要因とセンサー}
 - 環境要因の監視: 温度、湿度、電気
 - 浸水の監視と、ネットワークへの影響の重要性
 - ベースラインと、ネットワーク監視におけるその意義
 - ネットワーク分析のためのNetFlowデータの概要
 - ネットワークの稼働時間と停止時間の追跡
 
-### [計画、手順、ポリシー](/network-plus/network-plus-course-plans-procedures-policies/)
+### [計画、手順、ポリシー (英語)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#計画手順ポリシー}
 - ネットワーク運用における計画と手順の紹介
 - 変更管理と、ネットワークの安定性維持における役割
 - インシデント対応計画、災害復旧計画、事業継続計画
 - システムライフサイクルと、ネットワーク運用への影響
 - ネットワーク管理のための標準作業手順（SOP）
 
-### [文書化とポリシー](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [文書化とポリシー (英語)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#文書化とポリシー}
 - 組織の文書とポリシーの重要性
 - 一般的な文書の概要: ネットワーク図、配線図
 - サイト調査報告書と監査・評価報告書
 - ベースライン設定と、ネットワーク管理におけるその役割
 - 一般的な契約の理解: NDA、SLA、MOU
 
-### [ネットワークの可用性と回復力](/network-plus/network-availability-resilience-enhancement/)
+### [ネットワークの可用性と回復力 (英語)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#ネットワークの可用性と回復力}
 - 高可用性（HA）と災害復旧（DR）の概念の説明
 - ロードバランシングと、ネットワークの可用性確保における役割
 - 冗長化のためのマルチパスとNICチーミング
 - ネットワークの回復力を高める冗長ハードウェアとクラスタリング
 - ネットワークの稼働を支える設備とインフラストラクチャのサポート
 
-### [バックアップと復元](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [バックアップと復元 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#バックアップと復元}
 - ネットワークデバイスのバックアップと復元の重要性
 - デバイスの状態と設定のバックアップと復元
 - 各種復旧サイトの理解: コールド、ウォーム、ホット、クラウド
@@ -187,7 +187,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 {{< figure src="network-security-administration.webp" alt="ネットワーク管理者がネットワークファイアウォールを設定し、アクセス制御リスト（ACL）を実装し、ネットワークデバイスのパッチとファームウェアの更新を管理している様子を描いた画像。管理者はネットワークセキュリティを強化し、脆弱性から保護するために熱心に作業しています。" caption="ネットワークセキュリティの強化: 管理者の警戒が実を結ぶ。" >}}
 
-### [ネットワークの堅牢化技術](/network-plus/network-plus-course-network-hardening-techniques/)
+### [ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#ネットワークの堅牢化技術}
 - ネットワークの堅牢化の紹介
 - ネットワークの堅牢化のベストプラクティス
 - SNMP（簡易ネットワーク管理プロトコル）の保護
@@ -195,14 +195,14 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ポートセキュリティと動的ARPインスペクションの設定
 - コントロールプレーンポリシングとプライベートVLAN
 
-### [物理セキュリティとその重要性](/network-plus/network-plus-course-importance-of-physical-security/)
+### [物理セキュリティとその重要性 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#物理セキュリティとその重要性}
 - 物理セキュリティの意義の理解
 - 物理セキュリティのベストプラクティスの実装
 - スイッチポートの保護と不要なサービスの無効化
 - デフォルトパスワードの変更とパスワードの複雑さの強制
 - DHCPスヌーピングの実装とデフォルトVLANの変更
 
-### [パッチとファームウェアの管理](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [パッチとファームウェアの管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#パッチとファームウェアの管理}
 - ネットワークセキュリティにおけるパッチとファームウェア管理の重要性
 - パッチとファームウェア更新の管理のベストプラクティス
 - アクセス制御リストとロールベースアクセスの設定
@@ -217,7 +217,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ワイヤレスセキュリティを強化するジオフェンシングとキャプティブポータルの検討
 - IoTアクセスの考慮事項とIoTデバイスの保護
 
-### [検知と防止の手法](/network-plus/network-plus-course-detection-prevention-methods/)
+### [検知と防止の手法 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#検知と防止の手法}
 - ネットワークセキュリティの各種検知手法の検討
 - カメラベースの検知とモーション検知の実装
 - 資産タグと改ざん検知メカニズムの使用
@@ -225,7 +225,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - バッジリーダーや生体認証などのアクセス制御ハードウェアの実装
 - ラック、キャビネット、アクセス制御前室の施錠の重要性
 
-### [資産の廃棄とデータ消去](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [資産の廃棄とデータ消去 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#資産の廃棄とデータ消去}
 - ネットワークセキュリティにおける資産廃棄のベストプラクティス
 - 工場出荷時設定へのリセットと設定の消去
 - データセキュリティを確保するための廃棄前のデバイスの消去
@@ -247,7 +247,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - システム全体の機能の検証: 問題が解決したことの確認と予防策の実装
 - 調査結果、行動、結果、学んだ教訓の文書化
 
-### [ケーブル接続の問題のトラブルシューティング](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [ケーブル接続の問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#ケーブル接続の問題のトラブルシューティング}
 - 一般的なケーブルの考慮事項: スループット、速度、距離
 - シールド付きケーブルとシールドなしケーブル、プレナムケーブル、ライザー対応ケーブルの理解
 - ケーブルの用途の検討: ロールオーバー・コンソールケーブル、クロスケーブル、Power over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - トラブルシューティング向けの基本的なネットワークプラットフォームコマンド: show interface、show config、show routeなど
 - ネットワークソフトウェアツールとコマンドを使う際の考慮事項: デバイス設定の確認、ルーティングテーブルなど
 
-### [一般的なネットワーク問題のトラブルシューティング](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [一般的なネットワーク問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#一般的なネットワーク問題のトラブルシューティング}
 - 一般的なネットワーク問題: コリジョン、ブロードキャストストーム、重複したMACアドレスやIPアドレス、非対称ルーティングなど
 - 特定の問題に対するトラブルシューティング技術: スイッチングループ、ルーティングループ、DHCPサーバーの問題など
 - ネットワーク性能の考慮事項とベースライン

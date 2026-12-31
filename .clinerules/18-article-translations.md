@@ -542,8 +542,12 @@ Require a confirmed generic English phrase and a narrow regression fixture.
   link targets, shortcode parameters and heading levels with English.
 - Check internal destinations on the target domain. For English-only lessons
   use verified absolute English URLs in source and translations. Indicate the
-  language in translated link text. Inspect rendered links because relative
-  paths resolve on locale subdomains.
+  language in translated link text. A localized hub whose entire lesson outline
+  links to English may identify the language once next to the outline.
+  Preserve established heading IDs when adding a language label to a heading
+  link. Inspect rendered links because relative paths resolve on locale
+  subdomains. If the checker flags an intentional language-host difference,
+  verify the destination path and the absence of a local edition.
 
 #### Emphasis and separators
 

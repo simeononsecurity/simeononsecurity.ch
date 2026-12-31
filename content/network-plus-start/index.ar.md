@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "استعد لاختبار CompTIA Network+ N10-009 عبر دروس مركزة ومختبر شبكات تدريجي واختبارات أعطال وأدلة محفوظة واختبار نهائي عملي."
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "الشبكات", "دورة شهادة"]
 tags: ["CompTIA Network+", "N10-009", "مختبر الشبكات", "مفاهيم الشبكات", "تنفيذ الشبكات", "عمليات الشبكات", "أمن الشبكات", "استكشاف أعطال الشبكات وإصلاحها", "التحضير للاختبار"]
 course_landing: true
@@ -36,7 +36,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="رسم معلوماتي يعرض عقد شبكة مترابطة، يوضح طبقات نموذج OSI ووظائفها. كل طبقة مرمزة بلون وموسومة، ليشكل دليلاً بصرياً لفهم الطبقات وتفاعلها." caption="التنقل بين طبقات الشبكة: دليل بصري لأساسيات نموذج OSI." >}}
 
-### [مقدمة في أساسيات الشبكات](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [مقدمة في أساسيات الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#مقدمة-في-أساسيات-الشبكات}
 
 - مقدمة في أهمية أساسيات الشبكات
 - نظرة عامة على نموذج OSI ومفاهيم التغليف
@@ -51,19 +51,19 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - فهم النطاق وحالات الاستخدام النموذجية لكل نوع شبكة
 - التمييز بين شبكات الخادم والعميل وشبكات الند للند
 
-### [الكابلات والموصلات وعنونة IP](/network-plus/cables-connectors-ip-addressing-guide/)
+### [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#الكابلات-والموصلات-وعنونة-ip}
 
 - نظرة عامة على أنواع الكابلات المختلفة واستخداماتها المناسبة
 - شرح الموصلات ومعايير الإنهاء وأنواع الألياف
 - تهيئة الشبكات الفرعية وفهم مخططات عنونة IP
 
-### [المنافذ والبروتوكولات وخدمات الشبكة](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/)
+### [المنافذ والبروتوكولات وخدمات الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) {#المنافذ-والبروتوكولات-وخدمات-الشبكة}
 
 - شرح المنافذ والبروتوكولات الشائعة وتطبيقاتها
 - تقديم بدائل مشفرة للاتصال الآمن
 - فهم أنواع بروتوكول IP والفرق بين الموجه للاتصال وغير الموجه للاتصال
 
-### [خدمات الشبكة وخيارات الاتصال والبنية المعمارية](/network-plus/network-services-connectivity-options-architecture/)
+### [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/) {#خدمات-الشبكة-وخيارات-الاتصال-والبنية-المعمارية}
 
 - استكشاف خدمات DHCP وDNS وNTP ووظائفها
 - فهم البنية المعمارية الأساسية لشبكات الشركات ومراكز البيانات
@@ -71,7 +71,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح أنواع الاتصال المختلفة في شبكات مناطق التخزين
 - مناقشة تقنيات Fibre Channel وFCoE وiSCSI
 
-### [مفاهيم الحوسبة السحابية والبنية التحتية](/network-plus/cloud-computing-infrastructure-concepts/)
+### [مفاهيم الحوسبة السحابية والبنية التحتية (بالإنجليزية)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#مفاهيم-الحوسبة-السحابية-والبنية-التحتية}
 
 - فهم نماذج النشر: العامة والخاصة والهجينة والمجتمعية
 - شرح نماذج الخدمة: SaaS وIaaS وPaaS وDaaS
@@ -85,25 +85,25 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="network-devices-management.webp" alt="صورة تعرض فنياً لشبكات يدير لوحة تحكم بأجهزة شبكات متنوعة، مثل الموجهات والمبدلات ونقاط الوصول. يوصّل الفني الكابلات ويضبط الإعدادات ويحسّن أداء الشبكة. الأجهزة موسومة ومرمزة بالألوان للوضوح." caption="إتقان الشبكة: إدارة فعّالة لأجهزة الشبكات." >}}
 
-### [مقدمة في أجهزة الشبكات](/network-plus/introduction-to-networking-devices-roles-features-comparison/)
+### [مقدمة في أجهزة الشبكات (بالإنجليزية)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/) {#مقدمة-في-أجهزة-الشبكات}
 
 - نظرة عامة على أجهزة الشبكات وأدوارها
 - شرح مبدلات الطبقة الثانية والموجهات والموزعات ونقاط الوصول وغيرها
 - مقارنة أجهزة الشبكات المختلفة وميزاتها
 
-### [تقنيات التوجيه ومفاهيمه](/network-plus/routing-technologies-concepts/)
+### [تقنيات التوجيه ومفاهيمه (بالإنجليزية)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) {#تقنيات-التوجيه-ومفاهيمه}
 
 - فهم بروتوكولات التوجيه الديناميكي: RIP وOSPF وEIGRP وBGP
 - شرح بروتوكولات التوجيه بحالة الوصلة ومتجه المسافة والهجينة
 - تهيئة التوجيه الثابت والمسارات الافتراضية واستخدامها
 
-### [إدارة النطاق الترددي وجودة الخدمة](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [إدارة النطاق الترددي وجودة الخدمة (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#إدارة-النطاق-الترددي-وجودة-الخدمة}
 
 - مقدمة في إدارة النطاق الترددي وتشكيل حركة المرور
 - شرح مبادئ جودة الخدمة (QoS) وتقنياتها
 - تطبيق QoS لإعطاء أولوية لحركة مرور الشبكة
 
-### [ميزات تبديل Ethernet وتهيئاته](/network-plus/ethernet-switching-vlans-port-configurations-security/)
+### [ميزات تبديل Ethernet وتهيئاته (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ميزات-تبديل-ethernet-وتهيئاته}
 
 - تهيئة VLANs وVoice VLANs ونشرها
 - شرح تهيئات المنافذ والوسم والتجميع
@@ -115,13 +115,13 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح بروتوكول اكتشاف الجيران (NDP) في شبكات IPv6
 - استكشاف المشكلات الشائعة المتعلقة بـ ARP وNDP وإصلاحها
 
-### [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [معايير الشبكات اللاسلكية وتقنياتها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#معايير-الشبكات-اللاسلكية-وتقنياتها}
 
 - استكشاف معايير 802.11 المختلفة: a وb وg وn وac وax
 - الترددات والمدى وضم القنوات في الشبكات اللاسلكية
 - نظرة عامة على أنواع الهوائيات ومعايير التشفير وتهيئات SSID
 
-### [التقنيات الخلوية والاتصال اللاسلكي](/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+### [التقنيات الخلوية والاتصال اللاسلكي (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#التقنيات-الخلوية-والاتصال-اللاسلكي}
 
 - فهم التقنيات الخلوية: CDMA وGSM وLTE و3G و4G و5G
 - استكشاف مفاهيم MIMO وMU-MIMO في الاتصال اللاسلكي
@@ -132,7 +132,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="network-performance-monitoring.webp" alt="صورة تعرض مركز عمليات شبكة (NOC) بشاشات متعددة تعرض مقاييس أداء آنية وسجلات وبيانات مستشعرات بيئية. يراقب الفنّيون أداء الشبكة ويديرونه ويعالجون أي مشكلات. المركز منظم جيداً ومجهز بأدوات مراقبة متقدمة." caption="تحسين أداء الشبكة: داخل مركز عمليات الشبكة (NOC)." >}}
 
-### [مراقبة الأداء وإدارته](/network-plus/network-plus-course-performance-monitoring-management/)
+### [مراقبة الأداء وإدارته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#مراقبة-الأداء-وإدارته}
 - مقدمة في مقاييس الأداء والمستشعرات
 - فهم مقاييس أداء الجهاز والهيكل
 - مراقبة درجة الحرارة واستخدام المعالج والذاكرة
@@ -140,7 +140,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - نظرة عامة على بروتوكول إدارة الشبكة البسيط (SNMP)
 - استخدام الرسائل الفخية ومعرفات الكائنات وقواعد معلومات الإدارة في المراقبة
 
-### [سجلات الشبكة وتسجيلها](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
+### [سجلات الشبكة وتسجيلها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#سجلات-الشبكة-وتسجيلها}
 - أهمية سجلات أجهزة الشبكة
 - مراجعات السجلات وأهميتها
 - أنواع السجلات: سجلات حركة المرور وسجلات التدقيق وسجلات النظام
@@ -148,35 +148,35 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - إحصاءات الواجهات وحالاتها وتفسيرها
 - مراقبة أخطاء الواجهات أو تنبيهاتها
 
-### [العوامل البيئية والمستشعرات](/network-plus/environmental-factors-sensors-network-monitoring/)
+### [العوامل البيئية والمستشعرات (بالإنجليزية)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) {#العوامل-البيئية-والمستشعرات}
 - مراقبة العوامل البيئية: الحرارة والرطوبة والكهرباء
 - أهمية مراقبة الفيضان وأثره على الشبكة
 - خطوط الأساس وأهميتها في مراقبة الشبكة
 - نظرة عامة على بيانات NetFlow لتحليل الشبكة
 - تتبع زمن تشغيل الشبكة والتوقف
 
-### [الخطط والإجراءات والسياسات](/network-plus/network-plus-course-plans-procedures-policies/)
+### [الخطط والإجراءات والسياسات (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/) {#الخطط-والإجراءات-والسياسات}
 - مقدمة في الخطط والإجراءات في عمليات الشبكة
 - إدارة التغيير ودورها في الحفاظ على استقرار الشبكة
 - خطة الاستجابة للحوادث وخطة التعافي من الكوارث وخطة استمرارية العمل
 - دورة حياة النظام وأثرها على عمليات الشبكة
 - إجراءات التشغيل القياسية (SOPs) لإدارة الشبكة
 
-### [الوثائق والسياسات](/network-plus/network-plus-course-documentation-policies-network-management/)
+### [الوثائق والسياسات (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#الوثائق-والسياسات}
 - أهمية الوثائق والسياسات التنظيمية
 - نظرة عامة على الوثائق الشائعة: مخططات الشبكة ومخططات التوصيل
 - تقارير مسح المواقع وتقارير التدقيق والتقييم
 - التهيئات الأساسية ودورها في إدارة الشبكة
 - فهم الاتفاقيات الشائعة: NDA وSLA وMOU
 
-### [توافر الشبكة ومرونتها](/network-plus/network-availability-resilience-enhancement/)
+### [توافر الشبكة ومرونتها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) {#توافر-الشبكة-ومرونتها}
 - شرح مفاهيم التوافر العالي (HA) والتعافي من الكوارث (DR)
 - موازنة الحمل ودورها في ضمان توافر الشبكة
 - المسارات المتعددة وتجميع بطاقات الشبكة لتحقيق التكرار
 - العتاد المكرر والتجميع العنقودي لتحسين مرونة الشبكة
 - دعم المرافق والبنية التحتية لاستمرار تشغيل الشبكة
 
-### [النسخ الاحتياطي والاستعادة](/network-plus/network-plus-course-backup-restore-network-stability-resilience/)
+### [النسخ الاحتياطي والاستعادة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) {#النسخ-الاحتياطي-والاستعادة}
 - أهمية النسخ الاحتياطي والاستعادة لأجهزة الشبكة
 - نسخ حالة الجهاز وتهيئته احتياطياً واستعادتها
 - فهم مواقع الاستعادة المختلفة: البارد والدافئ والساخن والسحابي
@@ -187,7 +187,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="network-security-administration.webp" alt="صورة توضح مسؤول شبكة يضبط جدار حماية الشبكة ويطبق قوائم التحكم بالوصول (ACLs) ويدير تحديثات التصحيحات والبرامج الثابتة على أجهزة الشبكة. يعمل المسؤول بجد لتعزيز أمن الشبكة والحماية من الثغرات." caption="تعزيز أمن الشبكة: يقظة المسؤول في العمل." >}}
 
-### [تقنيات تحصين الشبكة](/network-plus/network-plus-course-network-hardening-techniques/)
+### [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#تقنيات-تحصين-الشبكة}
 - مقدمة في تحصين الشبكة
 - أفضل الممارسات لتحصين الشبكة
 - تأمين بروتوكول إدارة الشبكة البسيط (SNMP)
@@ -195,21 +195,21 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - تهيئة أمن المنافذ وفحص ARP الديناميكي
 - ضبط سياسات مستوى التحكم وVLANs الخاصة
 
-### [الأمن المادي وأهميته](/network-plus/network-plus-course-importance-of-physical-security/)
+### [الأمن المادي وأهميته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) {#الأمن-المادي-وأهميته}
 - فهم أهمية الأمن المادي
 - تطبيق أفضل الممارسات للأمن المادي
 - تأمين منافذ المبدل وتعطيل الخدمات غير اللازمة
 - تغيير كلمات المرور الافتراضية وفرض تعقيد كلمة المرور
 - تطبيق التنصت على DHCP وتغيير VLAN الافتراضية
 
-### [إدارة التصحيحات والبرامج الثابتة](/network-plus/network-plus-course-firmware-and-patch-management/)
+### [إدارة التصحيحات والبرامج الثابتة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#إدارة-التصحيحات-والبرامج-الثابتة}
 - أهمية إدارة التصحيحات والبرامج الثابتة في أمن الشبكة
 - أفضل الممارسات لإدارة التصحيحات وتحديثات البرامج الثابتة
 - تهيئة قوائم التحكم بالوصول والوصول المبني على الأدوار
 - فهم قواعد جدار الحماية والرفض الضمني والصريح
 - اعتبارات أمن الشبكات اللاسلكية وأفضل ممارساتها
 
-### [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [أمن الشبكات اللاسلكية والوصول إلى IoT (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/) {#أمن-الشبكات-اللاسلكية-والوصول-إلى-iot}
 - تطبيق تصفية MAC والوضع المناسب للهوائيات
 - ضبط مستويات الطاقة المناسبة للشبكات اللاسلكية
 - تهيئة عزل العملاء اللاسلكيين وعزل شبكة الضيوف
@@ -217,7 +217,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - استكشاف السياج الجغرافي وبوابة الالتقاط لتعزيز أمن الشبكات اللاسلكية
 - اعتبارات الوصول إلى IoT وتأمين أجهزته
 
-### [طرق الكشف والوقاية](/network-plus/network-plus-course-detection-prevention-methods/)
+### [طرق الكشف والوقاية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#طرق-الكشف-والوقاية}
 - استكشاف طرق الكشف المختلفة لأمن الشبكة
 - تطبيق الكشف بالكاميرات وكشف الحركة
 - استخدام وسوم الأصول وآليات كشف العبث
@@ -225,7 +225,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - تطبيق عتاد التحكم بالوصول مثل قارئات الشارات والقياسات الحيوية
 - أهمية إقفال الرفوف والخزائن ودهاليز التحكم بالوصول
 
-### [التخلص من الأصول وتعقيمها](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
+### [التخلص من الأصول وتعقيمها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#التخلص-من-الأصول-وتعقيمها}
 - أفضل الممارسات للتخلص من الأصول في أمن الشبكة
 - تنفيذ إعادة الضبط من المصنع ومحو التهيئات
 - تعقيم الأجهزة قبل التخلص منها لضمان أمن البيانات
@@ -236,7 +236,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="network-troubleshooting-technician.webp" alt="صورة تعرض فنياً لشبكات يستخدم أدوات تشخيص، مثل اختبار الكابلات وحاسوب محمول بأدوات برمجية للشبكة، لاستكشاف مشكلات اتصال الشبكة وإصلاحها. يحيط بالفني رف شبكة وكابلات." caption="استكشاف أعطال الشبكة في العمل: الفني يحل مشكلات الاتصال." >}}
 
-### [منهجية استكشاف أعطال الشبكات وإصلاحها](/network-plus/network-troubleshooting-methodology/)
+### [منهجية استكشاف أعطال الشبكات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-troubleshooting-methodology/) {#منهجية-استكشاف-أعطال-الشبكات-وإصلاحها}
 
 - مقدمة في استكشاف أعطال الشبكات وإصلاحها
 - تحديد المشكلة: جمع المعلومات واستجواب المستخدمين وتحديد الأعراض
@@ -247,7 +247,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - التحقق من عمل النظام بالكامل: ضمان حل المشكلة وتطبيق تدابير وقائية
 - توثيق النتائج والإجراءات والمخرجات والدروس المستفادة
 
-### [استكشاف مشكلات اتصال الكابلات وإصلاحها](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+### [استكشاف مشكلات اتصال الكابلات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#استكشاف-مشكلات-اتصال-الكابلات-وإصلاحها}
 - اعتبارات الكابلات الشائعة: الإنتاجية والسرعة والمسافة
 - فهم الكابلات المحمية وغير المحمية وكابلات الممرات والكابلات المصنفة للصواعد
 - استكشاف تطبيقات الكابلات: كابلات التدوير والطرفية وكابلات التقاطع وPower over Ethernet
@@ -260,7 +260,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - أوامر منصة الشبكة الأساسية لاستكشاف الأعطال: show interface وshow config وshow route وغيرها
 - اعتبارات عند استخدام أدوات الشبكة البرمجية والأوامر: مراجعة تهيئة الجهاز وجداول التوجيه وغيرها
 
-### [استكشاف مشكلات الشبكات العامة وإصلاحها](/network-plus/network-plus-course-troubleshooting-general-networking-issues/)
+### [استكشاف مشكلات الشبكات العامة وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#استكشاف-مشكلات-الشبكات-العامة-وإصلاحها}
 - مشكلات الشبكات الشائعة: التصادمات وعواصف البث وعناوين MAC وIP المكررة والتوجيه غير المتماثل وغيرها
 - تقنيات استكشاف أعطال محددة: حلقات التبديل وحلقات التوجيه ومشكلات خادم DHCP وغيرها
 - اعتبارات أداء الشبكة وخطوط الأساس
