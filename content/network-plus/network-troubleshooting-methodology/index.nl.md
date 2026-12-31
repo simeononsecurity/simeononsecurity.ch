@@ -11,7 +11,7 @@ coverAlt: "Een illustratie van een netwerktechnicus die een vergrootglas gebruik
 coverCaption: "Laat uw vaardigheden in het oplossen van netwerkproblemen de vrije loop"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Terug naar de Network+-cursus](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introductie
 

@@ -11,7 +11,7 @@ coverAlt: "Иллюстрация, изображающая сетевого и�
 coverCaption: "Раскройте свои навыки поиска и устранения неисправностей в сети"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Вернуться к курсу Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Введение
 

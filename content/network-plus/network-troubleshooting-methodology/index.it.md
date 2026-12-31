@@ -11,7 +11,7 @@ coverAlt: "Un'illustrazione che raffigura un ingegnere di rete che utilizza una 
 coverCaption: "Liberate le vostre capacità di risoluzione dei problemi di rete"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introduzione
 

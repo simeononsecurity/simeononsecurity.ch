@@ -11,7 +11,7 @@ coverAlt: "Ilustración de un ingeniero de redes utilizando una lupa para analiz
 coverCaption: "Dé rienda suelta a su destreza en la resolución de problemas de red"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Volver al curso de Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introducción
 
