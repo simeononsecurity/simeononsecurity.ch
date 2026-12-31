@@ -43,6 +43,8 @@ Draadloze netwerken maken gebruik van verschillende frequenties, elk met hun eig
 
 - **5GHz**: De 5GHz-frequentie biedt hogere gegevenssnelheden en minder interferentie vergeleken met 2,4GHz. Het bereik is echter kleiner door de hogere demping van signalen op deze frequentie.
 
+- **6 GHz**. Wi-Fi 6E gebruikt extra spectrum en kanalen waar lokale regels dit toestaan. Apparaten moeten 6 GHz ondersteunen. Bij hetzelfde vermogen en dezelfde omstandigheden reikt 6 GHz door muren doorgaans minder ver dan 2,4 GHz. Baseer de plaatsing van toegangspunten op een locatieonderzoek.
+
 ### Kanalen
 
 Draadloze netwerken zijn onderverdeeld in kanalen en de beschikbare kanalen kunnen variëren afhankelijk van het regelgevende domein.
@@ -68,6 +70,15 @@ Draadloze netwerken gebruiken verschillende soorten antennes om signalen te verz
 ### Encryptiestandaarden
 
 De beveiliging van draadloze netwerken is cruciaal. Encryptiestandaarden spelen een vitale rol in het beschermen van netwerkverkeer tegen ongeoorloofde toegang. Enkele veelgebruikte versleutelingsstandaarden zijn:
+
+Kies authenticatie en versleuteling samen. Geef bij nieuwe netwerken de voorkeur aan WPA3 als de clients het ondersteunen. Gebruik WPA2 met CCMP op basis van AES voor clients zonder WPA3. De varianten met WPA en TKIP hieronder horen bij oudere netwerken.
+
+| Modus | Gebruikelijke authenticatie | Toepassing |
+|---|---|---|
+| WPA2-Personal | Gedeelde wachtzin (PSK) | Klein netwerk met compatibele clients |
+| WPA3-Personal | SAE | Nieuw persoonlijk netwerk met WPA3-clients |
+| WPA2-Enterprise | 802.1X/EAP met een authenticatieserver | Beheerde gebruikers met individuele inloggegevens |
+| WPA3-Enterprise | 802.1X/EAP met WPA3-beveiliging | Beheerde gebruikers met compatibele apparaten en infrastructuur |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal**: Deze versleutelingsstandaarden gebruiken de Advanced Encryption Standard (AES) of Temporal Key Integrity Protocol (TKIP) om netwerkcommunicatie voor persoonlijk gebruik te beveiligen.
 

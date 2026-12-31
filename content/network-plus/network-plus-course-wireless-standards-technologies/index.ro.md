@@ -43,6 +43,8 @@ Rețelele fără fir utilizează diferite frecvențe, fiecare având caracterist
 
 - **5GHz**: Frecvența de 5GHz oferă viteze de transfer de date mai mari și interferențe reduse în comparație cu cea de 2,4GHz. Cu toate acestea, are o rază de acțiune mai scurtă din cauza atenuării mai mari a semnalelor la această frecvență.
 
+- **6 GHz**. Wi-Fi 6E folosește spectru și canale suplimentare acolo unde regulile locale permit. Dispozitivele trebuie să accepte 6 GHz. La aceeași putere și în aceleași condiții, semnalul de 6 GHz ajunge de regulă mai puțin departe prin pereți decât cel de 2,4 GHz. Planifică amplasarea punctelor de acces pe baza măsurătorilor la fața locului.
+
 ### Canale
 
 Rețelele wireless sunt împărțite în canale, iar canalele disponibile pot varia în funcție de domeniul de reglementare.
@@ -68,6 +70,15 @@ Rețelele fără fir utilizează diferite tipuri de antene pentru a transmite ș
 ### Encryption Standards
 
 Asigurarea securității rețelelor fără fir este crucială. Standardele de criptare joacă un rol vital în protejarea traficului de rețea împotriva accesului neautorizat. Unele standarde de criptare utilizate în mod obișnuit includ:
+
+Alege împreună autentificarea și criptarea. Preferă WPA3 într-o rețea nouă dacă dispozitivele client îl acceptă. Pentru clienții fără WPA3 folosește WPA2 cu CCMP bazat pe AES. Variantele cu WPA și TKIP de mai jos aparțin rețelelor vechi.
+
+| Mod | Autentificare obișnuită | Utilizare |
+|---|---|---|
+| WPA2-Personal | Parolă comună (PSK) | Rețea mică cu dispozitive client compatibile |
+| WPA3-Personal | SAE | Rețea personală nouă cu clienți WPA3 |
+| WPA2-Enterprise | 802.1X/EAP cu un server de autentificare | Utilizatori administrați cu date individuale de autentificare |
+| WPA3-Enterprise | 802.1X/EAP cu protecțiile WPA3 | Utilizatori administrați cu dispozitive și infrastructură compatibile |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal**: Aceste standarde de criptare utilizează Standardul de criptare avansată (AES) sau Protocolul de integritate a cheilor temporale (TKIP) pentru a securiza comunicațiile în rețea pentru uz personal.
 

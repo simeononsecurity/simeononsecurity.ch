@@ -43,6 +43,8 @@ Sieci bezprzewodowe wykorzystują różne częstotliwości, z których każda ma
 
 - **5GHz**: Częstotliwość 5 GHz oferuje wyższą szybkość transmisji danych i mniejsze zakłócenia w porównaniu do częstotliwości 2,4 GHz. Ma jednak krótszy zasięg ze względu na wyższe tłumienie sygnałów na tej częstotliwości.
 
+- **6 GHz**. Wi-Fi 6E używa dodatkowego pasma i kanałów tam, gdzie zezwalają na to lokalne przepisy. Urządzenia muszą obsługiwać 6 GHz. Przy tej samej mocy i w tych samych warunkach sygnał 6 GHz zwykle ma przez ściany mniejszy zasięg niż 2,4 GHz. Zaplanuj rozmieszczenie punktów dostępowych na podstawie pomiarów w obiekcie.
+
 ### Kanały
 
 Sieci bezprzewodowe są podzielone na kanały, a dostępne kanały mogą się różnić w zależności od domeny regulacyjnej.
@@ -68,6 +70,15 @@ Sieci bezprzewodowe wykorzystują różne typy anten do przesyłania i odbierani
 ### Standardy szyfrowania
 
 Zapewnienie bezpieczeństwa sieci bezprzewodowych ma kluczowe znaczenie. Standardy szyfrowania odgrywają istotną rolę w ochronie ruchu sieciowego przed nieautoryzowanym dostępem. Niektóre powszechnie stosowane standardy szyfrowania obejmują:
+
+Dobierz razem uwierzytelnianie i szyfrowanie. W nowej sieci wybierz WPA3, jeśli klienci je obsługują. Dla klientów bez WPA3 użyj WPA2 z CCMP opartym na AES. Wymienione niżej warianty WPA i TKIP dotyczą starszych sieci.
+
+| Tryb | Typowe uwierzytelnianie | Zastosowanie |
+|---|---|---|
+| WPA2-Personal | Wspólne hasło (PSK) | Mała sieć ze zgodnymi klientami |
+| WPA3-Personal | SAE | Nowa sieć osobista z klientami WPA3 |
+| WPA2-Enterprise | 802.1X/EAP z serwerem uwierzytelniania | Zarządzani użytkownicy z indywidualnymi danymi uwierzytelniającymi |
+| WPA3-Enterprise | 802.1X/EAP z zabezpieczeniami WPA3 | Zarządzani użytkownicy ze zgodnymi urządzeniami i infrastrukturą |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal**: Te standardy szyfrowania wykorzystują Advanced Encryption Standard (AES) lub Temporal Key Integrity Protocol (TKIP) do zabezpieczenia komunikacji sieciowej do użytku osobistego.
 

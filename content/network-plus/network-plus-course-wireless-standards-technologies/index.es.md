@@ -43,6 +43,8 @@ Las redes inalámbricas utilizan diferentes frecuencias, cada una con sus caract
 
 - **5GHz**: La frecuencia de 5 GHz ofrece una mayor velocidad de transmisión de datos y menos interferencias que la de 2,4 GHz. Sin embargo, tiene un alcance menor debido a la mayor atenuación de las señales en esta frecuencia.
 
+- **6 GHz**. Wi-Fi 6E usa espectro y canales adicionales donde lo permiten las normas locales. Los dispositivos deben admitir 6 GHz. A igual potencia y en las mismas condiciones, 6 GHz suele alcanzar menos distancia a través de paredes que 2,4 GHz. Planifica los puntos de acceso a partir de un estudio del lugar.
+
 ### Canales
 
 Las redes inalámbricas se dividen en canales, y los canales disponibles pueden variar en función del ámbito regulador.
@@ -68,6 +70,15 @@ Las redes inalámbricas utilizan diferentes tipos de antenas para transmitir y r
 ### Estándares de encriptación
 
 Garantizar la seguridad de las redes inalámbricas es crucial. Los estándares de encriptación juegan un papel vital en la protección del tráfico de red frente a accesos no autorizados. Algunos de los estándares de encriptación más utilizados son:
+
+Elige juntos la autenticación y el cifrado. Da preferencia a WPA3 en redes nuevas con clientes compatibles. Usa WPA2 con CCMP basado en AES si los clientes no admiten WPA3. Las variantes con WPA y TKIP que se describen abajo corresponden a redes antiguas.
+
+| Modo | Autenticación habitual | Caso de uso |
+|---|---|---|
+| WPA2-Personal | Contraseña compartida (PSK) | Red pequeña con clientes compatibles |
+| WPA3-Personal | SAE | Red personal nueva con clientes WPA3 |
+| WPA2-Enterprise | 802.1X/EAP con un servidor de autenticación | Usuarios administrados con credenciales individuales |
+| WPA3-Enterprise | 802.1X/EAP con protecciones WPA3 | Usuarios administrados con dispositivos e infraestructura compatibles |
 
 - **Acceso WiFi Protegido (WPA)/WPA2 Personal**: Estos estándares de cifrado utilizan el Estándar de Cifrado Avanzado (AES) o el Protocolo de Integridad de Clave Temporal (TKIP) para proteger las comunicaciones de red para uso personal.
 

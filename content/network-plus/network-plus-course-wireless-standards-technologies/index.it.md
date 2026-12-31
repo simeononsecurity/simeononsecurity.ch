@@ -43,6 +43,8 @@ Le reti wireless utilizzano diverse frequenze, ciascuna con caratteristiche unic
 
 - **5GHz**: La frequenza a 5GHz offre una velocità di trasmissione dati più elevata e una riduzione delle interferenze rispetto a quella a 2,4GHz. Tuttavia, ha una portata inferiore a causa della maggiore attenuazione dei segnali a questa frequenza.
 
+- **6 GHz**. Wi-Fi 6E usa spettro e canali aggiuntivi dove le norme locali lo consentono. I dispositivi devono supportare i 6 GHz. A parità di potenza e condizioni, il segnale a 6 GHz in genere attraversa le pareti con una portata inferiore rispetto a quello a 2,4 GHz. Pianifica i punti di accesso dopo un sopralluogo radio.
+
 ### Canali
 
 Le reti wireless sono suddivise in canali e i canali disponibili possono variare a seconda dell'ambito normativo.
@@ -68,6 +70,15 @@ Le reti wireless utilizzano diversi tipi di antenne per trasmettere e ricevere i
 ### Standard di crittografia
 
 Garantire la sicurezza delle reti wireless è fondamentale. Gli standard di crittografia svolgono un ruolo fondamentale nel proteggere il traffico di rete da accessi non autorizzati. Alcuni standard di crittografia comunemente utilizzati sono:
+
+Scegli insieme autenticazione e cifratura. Preferisci WPA3 per una rete nuova se i client lo supportano. Per i client senza WPA3 usa WPA2 con CCMP basato su AES. Le varianti con WPA e TKIP riportate sotto appartengono alle reti meno recenti.
+
+| Modalità | Autenticazione tipica | Caso d’uso |
+|---|---|---|
+| WPA2-Personal | Passphrase condivisa (PSK) | Rete piccola con client compatibili |
+| WPA3-Personal | SAE | Nuova rete personale con client WPA3 |
+| WPA2-Enterprise | 802.1X/EAP con un server di autenticazione | Utenti gestiti con credenziali individuali |
+| WPA3-Enterprise | 802.1X/EAP con protezioni WPA3 | Utenti gestiti con dispositivi e infrastruttura compatibili |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal**: Questi standard di crittografia utilizzano l'Advanced Encryption Standard (AES) o il Temporal Key Integrity Protocol (TKIP) per proteggere le comunicazioni di rete per uso personale.
 

@@ -43,6 +43,8 @@ Les réseaux sans fil utilisent différentes fréquences, chacune ayant ses prop
 
 - **5GHz** : La fréquence 5GHz offre des débits de données plus élevés et réduit les interférences par rapport à la fréquence 2,4GHz. Cependant, sa portée est plus courte en raison de l'atténuation plus importante des signaux à cette fréquence.
 
+- **6 GHz**. Wi-Fi 6E exploite une bande et des canaux supplémentaires selon les règles locales. Les appareils doivent prendre en charge le 6 GHz. À puissance et conditions identiques, le 6 GHz porte généralement moins loin à travers les murs que le 2,4 GHz. Choisissez l’emplacement des points d’accès après une étude de couverture.
+
 ### Canaux
 
 Les réseaux sans fil sont divisés en canaux, et les canaux disponibles peuvent varier en fonction du domaine réglementaire.
@@ -68,6 +70,15 @@ Les réseaux sans fil utilisent différents types d'antennes pour transmettre et
 ### Normes de cryptage
 
 Il est essentiel de garantir la sécurité des réseaux sans fil. Les normes de cryptage jouent un rôle essentiel dans la protection du trafic réseau contre les accès non autorisés. Les normes de cryptage les plus couramment utilisées sont les suivantes
+
+Choisissez ensemble l’authentification et le chiffrement. Privilégiez WPA3 pour un nouveau réseau si les clients le prennent en charge. Pour les clients dépourvus de WPA3, utilisez WPA2 avec CCMP fondé sur AES. Les variantes WPA et TKIP citées ci-dessous correspondent aux réseaux anciens.
+
+| Mode | Authentification courante | Cas d’usage |
+|---|---|---|
+| WPA2-Personal | Phrase secrète partagée (PSK) | Petit réseau avec des clients compatibles |
+| WPA3-Personal | SAE | Nouveau réseau personnel avec des clients WPA3 |
+| WPA2-Enterprise | 802.1X/EAP avec un serveur d’authentification | Utilisateurs gérés avec des identifiants individuels |
+| WPA3-Enterprise | 802.1X/EAP avec les protections WPA3 | Utilisateurs gérés avec des appareils et une infrastructure compatibles |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal** : Ces normes de cryptage utilisent l'Advanced Encryption Standard (AES) ou le Temporal Key Integrity Protocol (TKIP) pour sécuriser les communications réseau à usage personnel.
 

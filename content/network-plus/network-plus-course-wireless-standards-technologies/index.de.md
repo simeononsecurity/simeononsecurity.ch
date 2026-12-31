@@ -43,6 +43,8 @@ In drahtlosen Netzwerken werden verschiedene Frequenzen verwendet, von denen jed
 
 - **5GHz**: Die 5-GHz-Frequenz bietet im Vergleich zur 2,4-GHz-Frequenz höhere Datenraten und weniger Störungen. Die Reichweite ist jedoch geringer, da die Signale bei dieser Frequenz stärker gedämpft werden.
 
+- **6 GHz**: Wi-Fi 6E nutzt zusätzliches Spektrum und weitere Kanäle, soweit örtliche Vorschriften sie erlauben. Die Geräte müssen 6 GHz unterstützen. Bei gleicher Sendeleistung und gleichem Aufbau reicht 6 GHz durch Wände meist weniger weit als 2,4 GHz. Plane die Standorte der Access Points anhand einer Funkmessung.
+
 ### Kanäle
 
 Drahtlose Netzwerke sind in Kanäle unterteilt, und die verfügbaren Kanäle können je nach Regulierungsbereich variieren.
@@ -68,6 +70,15 @@ Drahtlose Netzwerke verwenden verschiedene Antennentypen zum Senden und Empfange
 ### Verschlüsselungsstandards
 
 Die Gewährleistung der Sicherheit drahtloser Netzwerke ist von entscheidender Bedeutung. Verschlüsselungsstandards spielen eine wichtige Rolle beim Schutz des Netzwerkverkehrs vor unberechtigtem Zugriff. Einige häufig verwendete Verschlüsselungsstandards sind:
+
+Wähle Authentifizierung und Verschlüsselung gemeinsam. Bevorzuge WPA3 für neue Netze, wenn die Geräte es unterstützen. Nutze WPA2 mit AES-basiertem CCMP für Geräte ohne WPA3-Unterstützung. Die unten aufgeführten Varianten mit WPA und TKIP dienen der Einordnung älterer Netze.
+
+| Modus | Typische Authentifizierung | Einsatz |
+|---|---|---|
+| WPA2-Personal | Ein gemeinsames Passwort (PSK) | Kleines Netz mit kompatiblen Geräten |
+| WPA3-Personal | SAE | Neues privates Netz mit WPA3-fähigen Geräten |
+| WPA2-Enterprise | 802.1X/EAP mit Authentifizierungsserver | Verwaltete Nutzer mit eigenen Zugangsdaten |
+| WPA3-Enterprise | 802.1X/EAP mit WPA3-Schutz | Verwaltete Nutzer mit kompatiblen Geräten und kompatibler Infrastruktur |
 
 - **WiFi Protected Access (WPA)/WPA2 Personal**: Diese Verschlüsselungsstandards verwenden den Advanced Encryption Standard (AES) oder das Temporal Key Integrity Protocol (TKIP), um die Netzwerkkommunikation für den persönlichen Gebrauch zu sichern.
 
