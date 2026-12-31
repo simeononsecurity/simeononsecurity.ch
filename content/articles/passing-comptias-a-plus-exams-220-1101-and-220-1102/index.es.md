@@ -1,7 +1,7 @@
 ---
 title: "Aprobar los exámenes A+ de CompTIA: Consejos y estrategias"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Obtenga consejos y estrategias de expertos para aprobar los exámenes A+ de CompTIA, incluidos acrónimos esenciales, conocimiento de equipos y procedimientos comunes de solución de problemas."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Aprobación de los exámenes A+ de CompTIA 220-1101 y 220-1102**.
 
-La certificación A+ de CompTIA es una de las certificaciones de TI más populares y mejor consideradas de la industria. Está diseñada para certificar las habilidades y conocimientos requeridos de los técnicos de servicios informáticos de nivel básico. Aprobar los exámenes 220-1101 y 220-1102 de CompTIA A+ requiere una combinación de experiencia práctica, estudio y habilidades para rendir exámenes. En este artículo, proporcionaremos una descripción general de la certificación CompTIA A+ y sus exámenes, así como consejos y recursos para aprobar los exámenes.
+CompTIA A+ evalúa los conocimientos y las habilidades de los técnicos informáticos que empiezan su carrera. Esta guía aborda la serie anterior 220-1101 y 220-1102 y conserva sus consejos sobre práctica, estudio y técnicas de examen. Para preparar la serie actual, consulta los [objetivos de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar un vale, comprueba los códigos 220-1201 (Core 1) y 220-1202 (Core 2) en tus materiales y en la reserva.
 
 ## Descripción general de la certificación CompTIA A+
 
-La certificación CompTIA A+ es una certificación independiente del proveedor que cubre una amplia gama de temas relacionados con el soporte y la solución de problemas de TI. Está diseñado para validar las habilidades y conocimientos de las personas que buscan entrar en el campo de TI como técnicos de nivel de entrada o personal de apoyo. La certificación se divide en dos exámenes, 220-1101 y 220-1102, cada uno de los cuales cubre diferentes temas relacionados con el soporte de TI.
+La certificación A+, independiente del fabricante, cubre el soporte informático y la resolución de problemas para personal técnico principiante. En la serie anterior 220-1100, el examen 220-1101 cubría hardware y redes. El 220-1102 cubría sistemas operativos, seguridad, resolución de problemas de software y procedimientos operativos. Usa los objetivos de la serie que vas a presentar para preparar tu lista de estudio.
 
 ### Examen 220-1101
 

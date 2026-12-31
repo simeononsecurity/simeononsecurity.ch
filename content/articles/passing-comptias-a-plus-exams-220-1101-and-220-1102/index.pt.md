@@ -1,7 +1,7 @@
 ---
 title: "Como passar nos exames A+ da CompTIA: dicas e estratégias"
 date: 2023-02-24
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Veja dicas e estratégias para passar nos exames A+ da CompTIA, com siglas essenciais, conhecimentos sobre equipamentos e procedimentos comuns de solução de problemas."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Como passar nos exames CompTIA A+ 220-1101 e 220-1102**
 
-A certificação CompTIA A+ está entre as certificações de TI mais populares e respeitadas do setor. Ela valida as habilidades e os conhecimentos necessários para técnicos iniciantes de manutenção de computadores. Passar nos exames CompTIA A+ 220-1101 e 220-1102 exige experiência prática, estudo e boas técnicas para fazer provas. Este artigo apresenta a certificação e seus exames, além de dicas e recursos de preparação.
+A certificação CompTIA A+ avalia conhecimentos e habilidades de técnicos de informática em início de carreira. Este guia aborda a série anterior 220-1101 e 220-1102 e preserva as dicas sobre prática, estudo e preparação para a prova. Para a série atual, consulte os [objetivos da CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Antes de comprar um voucher, confira os códigos 220-1201 (Core 1) e 220-1202 (Core 2) no material de estudo e no agendamento.
 
 ## Visão geral da certificação CompTIA A+
 
-A CompTIA A+ é uma certificação independente de fornecedores que abrange vários temas de suporte e solução de problemas de TI. Ela valida os conhecimentos de quem pretende começar na área como técnico ou profissional de suporte. A certificação tem dois exames, 220-1101 e 220-1102, cada um sobre diferentes temas de suporte de TI.
+A certificação A+, independente de fornecedores, abrange suporte de TI e solução de problemas para técnicos iniciantes. Na série anterior 220-1100, o exame 220-1101 cobria hardware e redes. O 220-1102 cobria sistemas operacionais, segurança, solução de problemas de software e procedimentos operacionais. Monte sua lista de estudos com os objetivos da série que pretende fazer.
 
 ### Exame 220-1101
 

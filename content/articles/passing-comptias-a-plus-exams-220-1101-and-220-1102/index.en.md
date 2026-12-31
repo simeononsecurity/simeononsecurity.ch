@@ -1,7 +1,7 @@
 ---
 title: "Passing CompTIA's A+ Exams: Tips and Strategies"
 date: 2023-02-24
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Get expert tips and strategies for passing CompTIA's A+ exams, including essential acronyms, equipment knowledge, and common troubleshooting procedures."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Passing CompTIA's A+ Exams 220-1101 & 220-1102**
 
-CompTIA's A+ certification is one of the most popular and highly-regarded IT certifications in the industry. It is designed to certify the skills and knowledge required of entry-level computer service technicians. Passing the CompTIA A+ Exams 220-1101 and 220-1102 requires a combination of practical experience, study, and test-taking skills. In this article, we will provide an overview of the CompTIA A+ certification and its exams, as well as tips and resources for passing the exams.
+CompTIA A+ measures the skills and knowledge expected of entry-level computer service technicians. This guide describes the retired 220-1101 and 220-1102 series and preserves its advice on practical experience, study, and test-taking. If you are preparing for the current A+, use the [CompTIA V15 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Check for 220-1201 (Core 1) and 220-1202 (Core 2) on your study materials and booking before buying a voucher.
 
 ## Overview of the CompTIA A+ Certification
 
-The CompTIA A+ certification is a vendor-neutral certification that covers many topics related to IT support and troubleshooting. It is designed to validate the skills and knowledge of individuals seeking to enter the IT field as entry-level technicians or support personnel. The certification is divided into two exams, 220-1101 and 220-1102, each of which covers different topics related to IT support.
+The vendor-neutral A+ certification covers IT support and troubleshooting for entry-level technicians and support staff. In the 220-1100 series covered below, 220-1101 focused on hardware and networking, and 220-1102 focused on operating systems, security, software troubleshooting, and operational procedures. Use the exam objectives for the series you plan to take when you build your checklist.
 
 ### Exam 220-1101
 

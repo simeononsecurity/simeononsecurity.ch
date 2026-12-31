@@ -1,7 +1,7 @@
 ---
 title: "Promovarea examenelor CompTIA A+: Sfaturi și strategii"
 date: 2023-02-24
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Obțineți sfaturi și strategii de specialitate pentru a trece examenele CompTIA A+, inclusiv acronimele esențiale, cunoștințe despre echipamente și proceduri comune de depanare."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Promovarea examenelor CompTIA A+ 220-1101 și 220-1102**
 
-Certificarea A+ de la CompTIA este una dintre cele mai populare și mai apreciate certificări IT din industrie. Aceasta este concepută pentru a certifica abilitățile și cunoștințele necesare tehnicienilor de service pentru calculatoare la nivel începător. Promovarea examenelor CompTIA A+ 220-1101 și 220-1102 necesită o combinație de experiență practică, studiu și abilități de testare. În acest articol, vom oferi o prezentare generală a certificării CompTIA A+ și a examenelor sale, precum și sfaturi și resurse pentru promovarea examenelor.
+CompTIA A+ evaluează cunoștințele și abilitățile tehnicienilor IT la început de carieră. Ghidul descrie seria anterioară 220-1101 și 220-1102 și păstrează sfaturile privind practica, studiul și pregătirea pentru examen. Pentru seria actuală, consultă [obiectivele CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Înainte să cumperi un voucher, verifică dacă materialele și rezervarea indică 220-1201 (Core 1) și 220-1202 (Core 2).
 
 ## Prezentare generală a certificării CompTIA A+
 
-Certificarea CompTIA A+ este o certificare neutră din punct de vedere al furnizorului, care acoperă o gamă largă de subiecte legate de suportul IT și depanare. Este concepută pentru a valida abilitățile și cunoștințele persoanelor care doresc să intre în domeniul IT ca tehnicieni sau personal de asistență de nivel începător. Certificarea este împărțită în două examene, 220-1101 și 220-1102, fiecare dintre acestea acoperind subiecte diferite legate de asistența IT.
+Certificarea A+, independentă de furnizori, acoperă asistența IT și depanarea pentru tehnicienii aflați la început. În seria anterioară 220-1100, examenul 220-1101 acoperea echipamentele și rețelele. Examenul 220-1102 acoperea sistemele de operare, securitatea, depanarea programelor și procedurile operaționale. Alcătuiește lista de studiu folosind obiectivele seriei pe care o vei susține.
 
 ### Examen 220-1101
 

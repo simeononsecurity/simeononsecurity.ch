@@ -1,7 +1,7 @@
 ---
 title: "Réussir les examens A+ de CompTIA : Conseils et stratégies"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Obtenez des conseils d'experts et des stratégies pour réussir les examens A+ de CompTIA, y compris les acronymes essentiels, la connaissance de l'équipement et les procédures de dépannage courantes."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Passer les examens A+ de CompTIA 220-1101 & 220-1102**
 
-La certification A+ de CompTIA est l'une des certifications informatiques les plus populaires et les plus appréciées du secteur. Elle est conçue pour certifier les compétences et les connaissances requises des techniciens de maintenance informatique débutants. La réussite aux examens CompTIA A+ 220-1101 et 220-1102 nécessite une combinaison d'expérience pratique, d'étude et de compétences en matière d'examen. Dans cet article, nous présentons une vue d'ensemble de la certification CompTIA A+ et de ses examens, ainsi que des conseils et des ressources pour réussir les examens.
+CompTIA A+ évalue les connaissances et compétences attendues d’un technicien informatique débutant. Ce guide porte sur l’ancienne série 220-1101 et 220-1102. Il en conserve les conseils sur la pratique, l’étude et la préparation à l’examen. Pour la série actuelle, consultez les [objectifs de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Avant d’acheter un bon d’examen, vérifiez que les supports et la réservation indiquent 220-1201 (Core 1) et 220-1202 (Core 2).
 
 ## Vue d'ensemble de la certification CompTIA A+
 
-La certification CompTIA A+ est une certification neutre qui couvre un large éventail de sujets liés à l'assistance informatique et au dépannage. Elle est conçue pour valider les compétences et les connaissances des personnes qui souhaitent entrer dans le domaine des technologies de l'information en tant que techniciens débutants ou personnel d'assistance. La certification est divisée en deux examens, 220-1101 et 220-1102, qui couvrent chacun différents sujets liés à l'assistance informatique.
+La certification A+, indépendante des fournisseurs, porte sur l’assistance informatique et le dépannage. Dans l’ancienne série 220-1100, le 220-1101 couvrait le matériel et les réseaux. Le 220-1102 portait sur les systèmes d’exploitation, la sécurité, le dépannage logiciel et les procédures opérationnelles. Préparez votre liste de révision à partir des objectifs de la série que vous comptez passer.
 
 ### Examen 220-1101
 

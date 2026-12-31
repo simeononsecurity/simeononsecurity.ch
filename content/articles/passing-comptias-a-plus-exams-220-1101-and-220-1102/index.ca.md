@@ -1,7 +1,7 @@
 ---
 title: "Com aprovar els exàmens A+ de CompTIA: consells i estratègies"
 date: 2023-02-24
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Consells i estratègies per aprovar els exàmens A+ de CompTIA, amb sigles essencials, coneixements d'equipament i procediments habituals de resolució de problemes."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Com aprovar els exàmens CompTIA A+ 220-1101 i 220-1102**
 
-La certificació CompTIA A+ és una de les certificacions de TI més populars i reconegudes del sector. Valida les competències i els coneixements necessaris per treballar com a tècnic de servei informàtic de nivell inicial. Aprovar els exàmens CompTIA A+ 220-1101 i 220-1102 requereix experiència pràctica, estudi i bones tècniques per fer exàmens. Aquest article presenta la certificació i els seus exàmens, juntament amb consells i recursos per preparar-los.
+CompTIA A+ avalua els coneixements i les habilitats dels tècnics informàtics de nivell inicial. Aquesta guia tracta la sèrie anterior, 220-1101 i 220-1102, i conserva els consells sobre pràctica, estudi i preparació de l’examen. Per a la sèrie actual, consulta els [objectius de CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Abans de comprar un val, comprova que els materials i la reserva indiquin 220-1201 (Core 1) i 220-1202 (Core 2).
 
 ## Visió general de la certificació CompTIA A+
 
-CompTIA A+ és una certificació independent dels proveïdors que tracta molts temes de suport i resolució de problemes de TI. Valida els coneixements de les persones que volen començar al sector com a tècnics o personal de suport. La certificació consta de dos exàmens, 220-1101 i 220-1102, cadascun amb temes diferents de suport informàtic.
+La certificació A+, independent del fabricant, abasta el suport informàtic i la resolució de problemes. A la sèrie anterior 220-1100, el 220-1101 tractava el maquinari i les xarxes. El 220-1102 tractava sistemes operatius, seguretat, resolució de problemes de programari i procediments operatius. Fes la llista d’estudi amb els objectius de la sèrie que cursaràs.
 
 ### Examen 220-1101
 

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA's A+ examens halen: Tips en strategieën"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Krijg deskundige tips en strategieën voor het slagen voor CompTIA's A+ examens, inclusief essentiële acroniemen, kennis van apparatuur en gemeenschappelijke procedures voor probleemoplossing."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Het halen van CompTIA's A+ examens 220-1101 & 220-1102**
 
-CompTIA's A+ certificering is een van de meest populaire en hoogst gewaardeerde IT certificeringen in de industrie. Het is ontworpen om de vereiste vaardigheden en kennis van beginnende computertechnici te certificeren. Het slagen voor de CompTIA A+ examens 220-1101 en 220-1102 vereist een combinatie van praktische ervaring, studie en testvaardigheden. In dit artikel geven we een overzicht van de CompTIA A+ certificering en de bijbehorende examens, evenals tips en hulpmiddelen voor het slagen voor de examens.
+CompTIA A+ toetst de kennis en vaardigheden van beginnende computertechnici. Deze gids behandelt de vorige reeks 220-1101 en 220-1102 en bewaart de adviezen over praktijkervaring, studie en examenvoorbereiding. Raadpleeg voor de huidige examens de [leerdoelen van CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Controleer vóór aankoop van een voucher of je studiemateriaal en reservering 220-1201 (Core 1) en 220-1202 (Core 2) vermelden.
 
 ## Overzicht van de CompTIA A+ certificering
 
-De CompTIA A+ certificering is een leverancier-neutrale certificering die een breed scala aan onderwerpen met betrekking tot IT-ondersteuning en probleemoplossing omvat. Het is ontworpen om de vaardigheden en kennis te valideren van personen die het IT-gebied willen betreden als beginnende technici of ondersteunend personeel. De certificering is verdeeld in twee examens, 220-1101 en 220-1102, die elk verschillende onderwerpen met betrekking tot IT-ondersteuning behandelen.
+Het leveranciersonafhankelijke A+-certificaat dekt IT-ondersteuning en probleemoplossing voor beginnende technici. In de vorige reeks 220-1100 ging 220-1101 over hardware en netwerken. 220-1102 ging over besturingssystemen, beveiliging, softwareproblemen en operationele procedures. Maak je studielijst aan de hand van de leerdoelen van de reeks die je gaat afleggen.
 
 ### Examen 220-1101
 

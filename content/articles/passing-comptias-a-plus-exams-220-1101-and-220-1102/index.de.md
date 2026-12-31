@@ -1,7 +1,7 @@
 ---
 title: "Die A+-Prüfungen von CompTIA bestehen: Tipps und Strategien"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Holen Sie sich Tipps und Strategien von Experten, um die A+-Prüfungen von CompTIA zu bestehen, einschließlich wichtiger Akronyme, Gerätekenntnisse und gängiger Verfahren zur Fehlerbehebung."
@@ -13,11 +13,11 @@ coverCaption: ""
 
 **Bestehen der CompTIA A+ Prüfungen 220-1101 & 220-1102**
 
-Die A+-Zertifizierung von CompTIA ist eine der beliebtesten und angesehensten IT-Zertifizierungen in der Branche. Sie wurde entwickelt, um die Fähigkeiten und Kenntnisse zu zertifizieren, die für Computer-Service-Techniker der Einstiegsebene erforderlich sind. Das Bestehen der CompTIA A+-Prüfungen 220-1101 und 220-1102 erfordert eine Kombination aus praktischer Erfahrung, Studium und Prüfungsfertigkeiten. In diesem Artikel geben wir Ihnen einen Überblick über die CompTIA A+ Zertifizierung und ihre Prüfungen sowie Tipps und Ressourcen für das Bestehen der Prüfungen.
+CompTIA A+ prüft die Kenntnisse und Fähigkeiten, die beim Einstieg in den Computerservice erwartet werden. Dieser Leitfaden behandelt die frühere Prüfungsreihe 220-1101 und 220-1102 und enthält ihre Hinweise zu Praxis, Lernen und Prüfungsvorbereitung. Nutze für die aktuelle Prüfung die [Lernziele von CompTIA V15](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-a-220-1202-exam-objectives.pdf). Prüfe vor dem Kauf eines Gutscheins, ob Lernmaterial und Buchung 220-1201 (Core 1) und 220-1202 (Core 2) nennen.
 
 ## Überblick über die CompTIA A+ Zertifizierung
 
-Die CompTIA A+-Zertifizierung ist eine herstellerunabhängige Zertifizierung, die ein breites Spektrum an Themen im Zusammenhang mit IT-Support und Fehlerbehebung abdeckt. Sie wurde entwickelt, um die Fähigkeiten und Kenntnisse von Personen zu überprüfen, die als Techniker oder Support-Mitarbeiter in den IT-Bereich einsteigen möchten. Die Zertifizierung ist in zwei Prüfungen unterteilt, 220-1101 und 220-1102, die jeweils verschiedene Themen im Zusammenhang mit dem IT-Support abdecken.
+Die herstellerunabhängige A+-Zertifizierung deckt IT-Support und Fehlerbehebung für Berufseinsteiger ab. In der früheren Reihe 220-1100 behandelte 220-1101 Hardware und Netzwerke. 220-1102 behandelte Betriebssysteme, Sicherheit, Softwarefehler und betriebliche Abläufe. Erstelle deine Lernliste anhand der Lernziele der Prüfungsreihe, die du ablegen willst.
 
 ### Prüfung 220-1101
 
