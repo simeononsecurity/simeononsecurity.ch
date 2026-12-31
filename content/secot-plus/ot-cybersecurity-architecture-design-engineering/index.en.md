@@ -234,6 +234,12 @@ Include auditability and interoperability in architecture decisions alongside sa
 
 Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
 
+## Verify backup identity before accepting a restore (4.3) {#verify-recovery-backup-identity}
+
+In the [recovery tabletop](/secot-plus-start/#return-to-service-tabletop), the team evaluates backup B17 for the contingency spare. B17 passes its integrity check. Its signed manifest identifies a different simulator gateway. The 09:25 handoff also lacks a compatibility result for the intended spare.
+
+**Decision.** Hold backup acceptance. The integrity check supports the recorded artifact. The manifest identifies a different restore target from the intended unit. Ask engineering for a known-good backup with matching asset and configuration identity, a supported spare revision, and an isolated restore result. Require the site process checks after technical validation.
+
 ## Next Steps
 
 With the architecture designed, continue to [OT Security Operations](/secot-plus/ot-security-operations/) to run and monitor it day to day. Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).

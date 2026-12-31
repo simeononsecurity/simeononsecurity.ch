@@ -218,6 +218,12 @@ Keep one risk registry with the asset or process, scenario, likelihood, conseque
 
 Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
 
+## Match the recovery decision to the approval scope (2.5) {#match-recovery-to-approval-scope}
+
+In the [recovery tabletop](/secot-plus-start/#return-to-service-tabletop), approved change RCV-9 covers restoring the display and collecting test evidence. A 09:25 shift note says release is approved. The note contains no approval reference or authorized signers. The exercise procedure gives the process owner and the designated safety representative joint authority for the separate return-to-service decision.
+
+**Decision.** Keep RCV-9 open through its validation steps. Record the shift note as an unverified claim. Obtain the actual release record with the scope, signers, time, and required evidence. If either designated authority is unavailable, contact the documented alternate and preserve the hold until approval is recorded.
+
 ## Next Steps
 
 With risk under control, continue to [OT Threat Intelligence](/secot-plus/ot-threat-intelligence/) to study the adversaries you defend against. Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).

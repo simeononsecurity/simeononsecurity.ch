@@ -249,6 +249,12 @@ Classic OPC Data Access (DA) commonly uses Microsoft COM/DCOM. OPC Unified Archi
 
 Modbus and DNP3 deployments vary. Legacy Modbus/TCP often lacks built-in authentication, while Modbus Security adds TLS and certificate-based authentication. DNP3 Secure Authentication adds authentication mechanisms to supported deployments. Verify the protocol variant, device capability, configuration, and actual security settings before making a blanket claim about protection.
 
+## Verify the safety observation for the current stage (1.1) {#verify-the-current-safety-observation}
+
+In the [recovery tabletop](/secot-plus-start/#return-to-service-tabletop), a fictional training-cell display stops updating at 09:00 UTC. At 09:12, an authorized local observer records the exercise hold condition. At 09:21, the display is available again. The recovery packet has no new local safety observation by the 09:25 review.
+
+**Decision.** Keep the return-to-service decision open. The 09:12 observation describes an earlier stage of the exercise. Ask the designated operations and safety representatives to verify current conditions under the approved exercise plan. Record their observation time, role, and result. Treat this as a tabletop decision using the supplied records.
+
 ## Next Steps
 
 With the foundations set, continue to [OT Risk Management](/secot-plus/ot-risk-management/) to learn how to assess and treat risk in these environments. Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecOT+ SOT-001: Safety and Operational Security Cases"
+title: "CompTIA SecOT+ SOT-001 Course and Recovery Tabletop"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Review all 31 SecOT+ SOT-001 objectives. Work through safety, risk, and recovery cases on access decisions and OT event evidence."
+description: "Review 31 SecOT+ SOT-001 objectives. Use a six-domain recovery tabletop to verify safety, backup identity, and release approval."
 genre: ["CompTIA SecOT+ Course", "SOT-001 Certification", "OT Security", "Operational Technology", "Industrial Control Systems", "SCADA Security", "ICS Security", "CompTIA Certification", "Critical Infrastructure", "OT Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "OT security", "operational technology", "industrial control systems", "SCADA", "PLC", "DCS", "safety instrumented system", "ISA/IEC 62443", "NERC CIP", "MITRE ATT&CK for ICS", "OT risk management", "OT threat intelligence", "OT incident response", "Purdue model", "CompTIA certification"]
 course_landing: true
@@ -34,6 +34,8 @@ Use the six published domains below to plan study time. In each lesson, record t
 Use the [field device lesson](/secot-plus/ot-systems-safety-foundations/#ot-components-and-field-devices) to distinguish a command from a position reading. Then check who may receive a [sector intelligence record](/secot-plus/ot-threat-intelligence/#final-sot-001-objective-expansion-intelligence-for-defense) and verify a [media retirement receipt](/secot-plus/ot-security-operations/#follow-a-drive-from-purchase-to-retirement).
 
 Review [recovery account evidence](/secot-plus/ot-cybersecurity-architecture-design-engineering/#review-the-recovery-account-after-a-directory-outage-46) and [align an OT event timeline](/secot-plus/ot-security-operations/#align-an-ot-event-timeline-52) before closing the access and monitoring checks.
+
+Complete the [return-to-service tabletop](#return-to-service-tabletop) to turn the six lessons into one shift handoff.
 
 ## Current Exam Status
 
@@ -156,3 +158,20 @@ Use the [published SOT-001 objective reference](#final-sot-001-objective-referen
 -----
 
 Work through all six domains, then test your readiness with the [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/) before exam day. *SecOT+ pairs well with Security+ and CySA+, so review those foundations if you need them.* For more certification courses and hands-on playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
+
+## Return-to-service tabletop {#return-to-service-tabletop}
+
+You are taking over the shift in a fictional training-cell exercise. The operator display lost fresh data at 09:00 UTC and was available again at 09:21. The recovery team asks for a decision at 09:25. Read the six supplied records. Write a handoff for the process owner with the current status, evidence behind each decision, and the next verification and owner.
+
+| What the handoff must cover | Lesson |
+|---|---|
+| Current safety evidence and the earlier hold observation | [Safety foundations](/secot-plus/ot-systems-safety-foundations/#verify-the-current-safety-observation) |
+| Scope of the restoration approval and the separate release authority | [Risk management](/secot-plus/ot-risk-management/#match-recovery-to-approval-scope) |
+| Advisory applicability to the operating gateway and the spare | [Threat intelligence](/secot-plus/ot-threat-intelligence/#match-supplier-advisory-to-revision) |
+| Backup identity and spare compatibility | [Architecture and engineering](/secot-plus/ot-cybersecurity-architecture-design-engineering/#verify-recovery-backup-identity) |
+| Whether two displays supply two independent observations | [Security operations](/secot-plus/ot-security-operations/#count-independent-recovery-observations) |
+| Technical recovery, process validation, and release time | [Incident management](/secot-plus/ot-incident-management/#time-recovery-and-operational-release) |
+
+**Check your handoff.** Keep the 09:25 decision on hold. The reported display recovery is a technical milestone. The owner still needs current safety evidence, verified recovery artifacts, independent process evidence, and the defined signers' approval. The follow-up package supports a signed tabletop release at 09:38. Record the **21-minute technical restoration**, **38-minute operational release**, and **three-minute miss against target** separately. Leave the cause of the display interruption open unless other evidence supports a finding.
+
+Give your handoff one point per domain when it states the decision, cites the decisive record, and names who owns the next check or sign-off. Require all six points. Rewrite any row that treats repeated display values as independent evidence or uses a technical recovery time as the operational release time.

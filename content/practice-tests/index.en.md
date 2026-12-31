@@ -42,6 +42,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [SecAI+ CY0-001 Offline Release Lab](/secai-plus-start/#offline-release-lab) | Run a local policy check across source revisions, model inputs, workflow actions, and approval records. |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |
 | [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. Find recovery access, event correlation, and notice cases in the [SecOT+ course](/secot-plus-start/). |
+| [SecOT+ SOT-001 Recovery Tabletop](/secot-plus-start/#return-to-service-tabletop) | Write a six-domain shift handoff and verify the evidence required before release. |
 | [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)   |  Practice test for CompTIA's SecOT+ (SOT-001) certification. |
 
 | Cisco Certification Practice Tests           | Description                       |

@@ -234,6 +234,12 @@ For unsupported equipment, include the panel, enclosure, wiring, power, environm
 
 For portable or mobile devices, inventory approved accessories and interfaces as well as the device. Confirm that adapters, removable media, chargers, and diagnostic attachments meet site safety, isolation, and malware-control requirements. Record who approved each accessory and the work area where it is allowed.
 
+## Count independent observations during recovery (5.2) {#count-independent-recovery-observations}
+
+In the [recovery tabletop](/secot-plus-start/#return-to-service-tabletop), the restored display and an analyst dashboard both show a fresh process value at 09:24 UTC. Their audit details cite observation P17 from the same feed. The exercise plan requires a fresh comparison from an approved independent source before release.
+
+**Decision.** Record one underlying observation and two views. Preserve the source ID and timestamps. Ask operations for a current observation from the approved independent source and a comparison with the display. Keep the comparison open if the time interval, source lineage, or result is missing.
+
 ## Next Steps
 
 With operations running, continue to [OT Incident Management](/secot-plus/ot-incident-management/) to prepare for when prevention fails. Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).

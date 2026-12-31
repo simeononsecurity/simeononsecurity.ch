@@ -237,6 +237,14 @@ An incident response retainer (IRR) reserves access to agreed support. A **third
 
 Before an outage, record who activates each agreement, expected response times and limits on sharing process data. During an incident, route proposed equipment changes through the site’s operations and safety authority.
 
+## Time technical recovery and operational release separately (6.6) {#time-recovery-and-operational-release}
+
+The [recovery tabletop](/secot-plus-start/#return-to-service-tabletop) starts at 09:00 UTC. The exercise sets a 35-minute target for documented operational release. The display is technically available at 09:21. The 09:25 review still lacks the required backup, independent process, and release evidence.
+
+At 09:33, the exercise follow-up records a current safety observation by the designated representatives, an independently corroborated display check, and a passed simulated alarm check. At 09:34, engineering verifies that backup B19 matches the intended gateway and documents the approved restore result on the E5 spare. At 09:38, the process owner and safety representative authorize release. These records satisfy the exercise's documented release conditions.
+
+**Decision.** At 09:25, hold. At 09:38, record the signed tabletop release. The display took **21 minutes** to return. Verified operational release took **38 minutes**, missing the exercise's 35-minute target by **three minutes**. Preserve both times. Assign a corrective action to the owner of the validation sequence and rehearse the checks again without reducing coverage.
+
 ## Next Steps
 
 You have completed all six SecOT+ domains. Review any that need reinforcement, starting with [OT Systems and Safety Foundations](/secot-plus/ot-systems-safety-foundations/), then test your readiness with the [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/). Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).

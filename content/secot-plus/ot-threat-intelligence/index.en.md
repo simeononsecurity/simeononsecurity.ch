@@ -184,6 +184,12 @@ A **volunteer report** on social media names a suspicious domain. A private feed
 
 - **Registry modification**. Compare the changed setting and time with the approved installation record. Investigate an unexplained change alongside abnormal processes and unusual log entries, such as a service starting outside its maintenance window.
 
+## Match a supplier advisory to the affected revision (3.4) {#match-supplier-advisory-to-revision}
+
+In the [recovery tabletop](/secot-plus-start/#return-to-service-tabletop), a fictional equipment manufacturer advisory ties a known reporting interruption to gateway firmware E4. The operating asset record shows firmware E5 on the affected gateway. The spare's firmware field is blank in the 09:25 inventory.
+
+**Decision.** Record the advisory with its revision and the two asset records. The operating asset falls outside the stated E4 scope. The spare stays unassessed until its revision is confirmed. Focus the site investigation on its own event and recovery evidence. Keep the cause of the interruption open while collecting corroboration.
+
 ## Next Steps
 
 With the adversary understood, continue to [OT Cybersecurity Architecture, Design, and Engineering](/secot-plus/ot-cybersecurity-architecture-design-engineering/) to build defenses against these threats. Return anytime to the [CompTIA SecOT+ Course](/secot-plus-start/).
