@@ -1,10 +1,10 @@
 ---
 title: "রিজিউমে অপটিমাইজেশন কোর্স"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "পরিষ্কার ও সত্যবাদী রিজিউমে লেখা, ফাইলের পঠনযোগ্যতা যাচাই, বিজ্ঞাপন অনুযায়ী উদাহরণ সাজানো এবং আবেদন জমা দেওয়ার প্রস্তুতির ব্যবহারিক কোর্স।"
+description: "সঠিক তথ্য দিয়ে রিজিউমে লিখুন, PDF ও Word ফাইল পরীক্ষা করুন এবং কাল্পনিক আবেদনের নথিপত্র দিয়ে আবেদন জমা দেওয়ার অনুশীলন করুন।"
 genre: ["কর্মজীবন উন্নয়ন", "রিজিউমে লেখা", "চাকরি খোঁজা", "পেশাগত উন্নয়ন", "উৎপাদনশীলতা"]
 tags: ["রিজিউমে অপটিমাইজেশন", "ATS রিজিউমে", "রিজিউমে লেখার কোর্স", "ATS অতিক্রম", "কিওয়ার্ড অপটিমাইজেশন", "রিজিউমে বিন্যাস", "কভার লেটার", "চাকরি খোঁজার কোর্স", "কর্মজীবন উন্নয়ন", "রিজিউমে টিপস", "অ্যাপ্লিক্যান্ট ট্র্যাকিং সিস্টেম", "রিজিউমে কোর্স", "AI রিজিউমে", "ATS Resume Improver", "রিজিউমে কিওয়ার্ড", "রিজিউমে বুলেট পয়েন্ট", "কভার লেটার লেখা", "রিজিউমে সাজানো", "রিজিউমে চেকলিস্ট", "সাক্ষাতের প্রস্তুতি"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## কোর্সের মডিউল
 
+পাঠগুলো ইংরেজিতে। মডিউল 2-এ Word ফাইলের একটি কপিতে লুকানো মন্তব্য আছে কি না দেখুন এবং নথির বৈশিষ্ট্য পরীক্ষা করুন। এক্সপোর্ট করা PDF সহজে পড়া যায় কি না যাচাই করুন। মডিউল 9-এ কাল্পনিক আবেদনের নথিপত্র দিয়ে আবেদন জমা দেওয়ার অনুশীলন করুন। নমুনা প্রাপ্তিস্বীকারপত্রে পদের রেফারেন্স নম্বর ও আবেদন জমার অবস্থা প্রত্যাশিত তথ্যের সঙ্গে মিলিয়ে দেখুন।
+
 | # | মডিউল | আপনি কী শিখবেন |
 |---|--------|---------------|
-| 1 | [ATS ব্যবস্থা কীভাবে কাজ করে](/resume-optimization-course/ats-how-it-works/) | আবেদন গ্রহণ, পার্সিং ও নিয়োগকর্তার সেটিংস কীভাবে আলাদা হয় |
-| 2 | [রিজিউমে বিন্যাস](/resume-optimization-course/resume-formatting/) | পঠনযোগ্য লেআউট ও ফাইল যাচাই |
-| 3 | [আপনার সারসংক্ষেপ লেখা](/resume-optimization-course/writing-your-summary/) | ভূমিকার উপযুক্ততা নিয়ে সংক্ষিপ্ত, ঐচ্ছিক পরিচিতি |
-| 4 | [বুলেট পয়েন্ট ও অর্জন](/resume-optimization-course/bullet-points-and-accomplishments/) | চাকরির বর্ণনা নয়, প্রমাণ কীভাবে লিখবেন |
-| 5 | [কিওয়ার্ড ও দক্ষতা অংশ](/resume-optimization-course/keywords-and-skills-section/) | কিওয়ার্ড কোথায় বসবে এবং কীভাবে খুঁজবেন |
-| 6 | [অভিজ্ঞতা, প্রকল্প ও শিক্ষা](/resume-optimization-course/experience-projects-education/) | অংশভিত্তিক নির্দেশিকা |
-| 7 | [রিজিউমে সাজানো](/resume-optimization-course/tailoring-your-resume/) | সবকিছু নতুন করে না লিখে একটি চাকরিকে লক্ষ্য করা |
-| 8 | [কভার লেটার](/resume-optimization-course/cover-letters/) | কখন একটি দরকার এবং কীভাবে লিখবেন |
-| 9 | [চূড়ান্ত চেকলিস্ট ও জমাদান](/resume-optimization-course/final-checklist-and-submission/) | পাঠানোর আগের যাচাই ও ফাইল ফরম্যাটের নিয়ম |
+| 1 | [ATS ব্যবস্থা কীভাবে কাজ করে](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | আবেদন গ্রহণ, পার্সিং ও নিয়োগকর্তার সেটিংস কীভাবে আলাদা হয় |
+| 2 | [রিজিউমে বিন্যাস](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | পঠনযোগ্য লেআউট ও ফাইল যাচাই |
+| 3 | [আপনার সারসংক্ষেপ লেখা](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | ভূমিকার উপযুক্ততা নিয়ে সংক্ষিপ্ত, ঐচ্ছিক পরিচিতি |
+| 4 | [বুলেট পয়েন্ট ও অর্জন](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | চাকরির বর্ণনা নয়, প্রমাণ কীভাবে লিখবেন |
+| 5 | [কিওয়ার্ড ও দক্ষতা অংশ](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | কিওয়ার্ড কোথায় বসবে এবং কীভাবে খুঁজবেন |
+| 6 | [অভিজ্ঞতা, প্রকল্প ও শিক্ষা](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | অংশভিত্তিক নির্দেশিকা |
+| 7 | [রিজিউমে সাজানো](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | সবকিছু নতুন করে না লিখে একটি চাকরিকে লক্ষ্য করা |
+| 8 | [কভার লেটার](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | কখন একটি দরকার এবং কীভাবে লিখবেন |
+| 9 | [চূড়ান্ত চেকলিস্ট ও জমাদান](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | পাঠানোর আগের যাচাই ও ফাইল ফরম্যাটের নিয়ম |
 
 ______
 
 ## মডিউল 1: ATS ব্যবস্থা কীভাবে কাজ করে
 
-**[→ মডিউল 1-এ যান](/resume-optimization-course/ats-how-it-works/)**
+**[→ মডিউল 1-এ যান](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 নিয়োগকর্তারা আবেদন ব্যবস্থা ভিন্নভাবে ব্যবহার করেন। কেউ বাধ্যতামূলক উত্তরের নিয়ম প্রয়োগ করেন, কেউ অনুসন্ধান বা মিলকরণ সুবিধা ব্যবহার করেন, আবার কেউ ম্যানুয়াল পর্যালোচনার ওপর নির্ভর করেন। পঠনযোগ্য ফাইল ও সৎ ভূমিকা মিল প্রতিটি ক্ষেত্রেই সাহায্য করে।
 
@@ -76,7 +78,7 @@ ______
 
 ## মডিউল 2: রিজিউমে বিন্যাস
 
-**[→ মডিউল 2-এ যান](/resume-optimization-course/resume-formatting/)**
+**[→ মডিউল 2-এ যান](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 জটিল লেআউট কখনও টেক্সট নিষ্কাশনে ব্যাঘাত ঘটায়। দৃশ্যমান ফাইলের সঙ্গে কপি করা টেক্সট মিলিয়ে দেখুন এবং নিয়োগকর্তার ব্যবস্থা পরীক্ষা করতে না পারলে সরল লেআউট ব্যবহার করুন।
 
@@ -90,7 +92,7 @@ ______
 
 ## মডিউল 3: আপনার সারসংক্ষেপ লেখা
 
-**[→ মডিউল 3-এ যান](/resume-optimization-course/writing-your-summary/)**
+**[→ মডিউল 3-এ যান](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 সারসংক্ষেপ পাঠককে আপনার প্রাসঙ্গিক কাজের দ্রুত চিত্র দেয়। বিজ্ঞাপনের ভাষায় ভূমিকা, অভিজ্ঞতা ও প্রমাণ উল্লেখ করুন।
 
@@ -104,7 +106,7 @@ ______
 
 ## মডিউল 4: বুলেট পয়েন্ট ও অর্জন
 
-**[→ মডিউল 4-এ যান](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ মডিউল 4-এ যান](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 সাধারণ দায়িত্বের তালিকা পাঠককে আপনার অবদানের সামান্য প্রমাণ দেয়। **আপনি** কী করেছেন, প্রেক্ষাপট এবং ব্যাখ্যা করতে পারা একটি ফলাফল দেখান।
 
@@ -118,7 +120,7 @@ ______
 
 ## মডিউল 5: কিওয়ার্ড ও দক্ষতা অংশ
 
-**[→ মডিউল 5-এ যান](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ মডিউল 5-এ যান](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 বিজ্ঞাপনের শব্দ আপনার প্রকৃত অভিজ্ঞতার সঙ্গে মিলিয়ে দেখুন। কোনো নির্দিষ্ট শব্দ তখনই যোগ করুন যখন তা আপনার করা কাজ সঠিকভাবে বর্ণনা করে। আপনি কখনও ব্যবহার করেননি এমন সরঞ্জাম যোগ করবেন না।
 
@@ -132,7 +134,7 @@ ______
 
 ## মডিউল 6: অভিজ্ঞতা, প্রকল্প ও শিক্ষা
 
-**[→ মডিউল 6-এ যান](/resume-optimization-course/experience-projects-education/)**
+**[→ মডিউল 6-এ যান](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 প্রতিটি অংশে কনটেন্ট, ক্রম ও গভীরতা নিয়ে সিদ্ধান্ত লাগে। এই মডিউলে প্রতিটি অংশে কী রাখবেন, বিরতি ও চুক্তিভিত্তিক কাজ কীভাবে সামলাবেন এবং কখন প্রকল্পকে অভিজ্ঞতার ওপরে তুলবেন তা আলোচনা করা হয়েছে।
 
@@ -145,7 +147,7 @@ ______
 
 ## মডিউল 7: রিজিউমে সাজানো
 
-**[→ মডিউল 7-এ যান](/resume-optimization-course/tailoring-your-resume/)**
+**[→ মডিউল 7-এ যান](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 সাজানো পাঠককে দেখাতে সাহায্য করে কেন আপনার অভিজ্ঞতা নির্দিষ্ট একটি ভূমিকার সঙ্গে মেলে। দাবি সত্য রাখুন এবং পুনরায় ব্যবহারযোগ্য মূল রিজিউমে সংরক্ষণ করুন।
 
@@ -159,7 +161,7 @@ ______
 
 ## মডিউল 8: কভার লেটার
 
-**[→ মডিউল 8-এ যান](/resume-optimization-course/cover-letters/)**
+**[→ মডিউল 8-এ যান](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 বিজ্ঞাপনের কভার লেটার নির্দেশনা অনুসরণ করুন। লেটার ঐচ্ছিক হলে, সময় বনাম ব্যাখ্যা করার প্রয়োজনীয় প্রাসঙ্গিক বিষয়ের পরিমাণ ভেবে দেখুন। আপনার অভিজ্ঞতাকে ভূমিকার সঙ্গে যুক্ত করতে লেটারটি ব্যবহার করুন।
 
@@ -173,7 +175,7 @@ ______
 
 ## মডিউল 9: চূড়ান্ত চেকলিস্ট ও জমাদান
 
-**[→ মডিউল 9-এ যান](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ মডিউল 9-এ যান](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 জমা দেওয়ার আগে পাঠানোর-পূর্ব চেকলিস্ট চালান। এই মডিউলে রিজিউমের দৈর্ঘ্য, বিজ্ঞাপনে গৃহীত ফরম্যাট কীভাবে অনুসরণ করবেন এবং বিবেচনার যোগ্য সাধারণ সংশোধনও আলোচনা করা হয়েছে।
 
@@ -196,6 +198,6 @@ ______
 
 ## কোর্স শুরু করুন
 
-**[মডিউল 1: ATS ব্যবস্থা কীভাবে কাজ করে](/resume-optimization-course/ats-how-it-works/)** দিয়ে শুরু করুন এবং ক্রমে প্রতিটি মডিউল শেষ করুন, অথবা উপরের তালিকা দেখে আপনার সবচেয়ে প্রয়োজনীয় অংশে যান।
+**[মডিউল 1: ATS ব্যবস্থা কীভাবে কাজ করে](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** দিয়ে শুরু করুন এবং ক্রমে প্রতিটি মডিউল শেষ করুন, অথবা উপরের তালিকা দেখে আপনার সবচেয়ে প্রয়োজনীয় অংশে যান।
 
 প্রতিটি মডিউল পড়তে 5 থেকে 15 মিনিট লাগে এবং এতে ব্যবহারিক উদাহরণ ও সঙ্গে সঙ্গে প্রয়োগযোগ্য চেকলিস্ট রয়েছে।

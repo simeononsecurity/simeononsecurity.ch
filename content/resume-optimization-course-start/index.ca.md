@@ -1,10 +1,10 @@
 ---
 title: "Curs d'optimització del currículum"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Un curs pràctic per escriure un currículum clar i veraç, comprovar la legibilitat del fitxer, adaptar els exemples a una oferta i preparar l'enviament."
+description: "Escriu un currículum fidel a la teva experiència, revisa els fitxers PDF i Word i assaja l’enviament amb la documentació d’una candidatura fictícia."
 genre: ["Desenvolupament de carrera", "Redacció de currículums", "Cerca de feina", "Desenvolupament professional", "Productivitat"]
 tags: ["optimització del currículum", "currículum ATS", "curs de redacció de currículums", "superar l'ATS", "optimització de paraules clau", "format del currículum", "carta de presentació", "curs de cerca de feina", "desenvolupament de carrera", "consells per al currículum", "sistema de seguiment de candidats", "curs de currículum", "currículum amb IA", "ATS Resume Improver", "paraules clau del currículum", "vinyetes del currículum", "redacció de cartes de presentació", "adaptació del currículum", "llista de comprovació del currículum", "preparació d'entrevistes"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## Mòduls del curs
 
+Les lliçons són en anglès. Al mòdul 2, busca comentaris ocults i revisa les propietats del document en una còpia del fitxer de Word. Comprova que el PDF exportat es llegeixi bé. Al mòdul 9, assaja l’enviament amb la documentació d’una candidatura fictícia. Compara el número de referència de la vacant i l’estat de l’enviament del justificant simulat amb les dades previstes.
+
 | # | Mòdul | Què aprendràs |
 |---|--------|---------------|
-| 1 | [Com funcionen els sistemes ATS](/resume-optimization-course/ats-how-it-works/) | Com difereixen l'entrada de candidatures, l'anàlisi i la configuració de l'ocupador |
-| 2 | [Format del currículum](/resume-optimization-course/resume-formatting/) | Disseny llegible i comprovacions del fitxer |
-| 3 | [Escriure el teu resum](/resume-optimization-course/writing-your-summary/) | Una visió general breu i opcional de l'encaix amb el lloc |
-| 4 | [Vinyetes i assoliments](/resume-optimization-course/bullet-points-and-accomplishments/) | Com escriure proves, no descripcions de feina |
-| 5 | [Paraules clau i la secció d'habilitats](/resume-optimization-course/keywords-and-skills-section/) | On van les paraules clau i com trobar-les |
-| 6 | [Experiència, projectes i formació](/resume-optimization-course/experience-projects-education/) | Guia secció per secció |
-| 7 | [Adaptar el currículum](/resume-optimization-course/tailoring-your-resume/) | Orientar-lo a una feina sense reescriure-ho tot |
-| 8 | [Cartes de presentació](/resume-optimization-course/cover-letters/) | Quan en necessites una i com escriure-la |
-| 9 | [Llista de comprovació final i enviament](/resume-optimization-course/final-checklist-and-submission/) | Verificació abans d'enviar i normes de format de fitxer |
+| 1 | [Com funcionen els sistemes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Com difereixen l'entrada de candidatures, l'anàlisi i la configuració de l'ocupador |
+| 2 | [Format del currículum](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Disseny llegible i comprovacions del fitxer |
+| 3 | [Escriure el teu resum](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Una visió general breu i opcional de l'encaix amb el lloc |
+| 4 | [Vinyetes i assoliments](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Com escriure proves, no descripcions de feina |
+| 5 | [Paraules clau i la secció d'habilitats](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | On van les paraules clau i com trobar-les |
+| 6 | [Experiència, projectes i formació](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Guia secció per secció |
+| 7 | [Adaptar el currículum](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Orientar-lo a una feina sense reescriure-ho tot |
+| 8 | [Cartes de presentació](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Quan en necessites una i com escriure-la |
+| 9 | [Llista de comprovació final i enviament](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificació abans d'enviar i normes de format de fitxer |
 
 ______
 
 ## Mòdul 1: Com funcionen els sistemes ATS
 
-**[→ Ves al mòdul 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ Ves al mòdul 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 Els ocupadors fan servir els sistemes de candidatures de maneres diferents. Alguns apliquen normes de respostes obligatòries, alguns fan servir funcions de cerca o coincidència, i alguns es basen en la revisió manual. Un fitxer llegible i un encaix honest amb el lloc ajuden en cada cas.
 
@@ -76,7 +78,7 @@ ______
 
 ## Mòdul 2: Format del currículum
 
-**[→ Ves al mòdul 2](/resume-optimization-course/resume-formatting/)**
+**[→ Ves al mòdul 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 Els dissenys complexos de vegades alteren l'extracció de text. Compara el fitxer visible amb el text copiat i fes servir un disseny simple quan no puguis provar el sistema de l'ocupador.
 
@@ -90,7 +92,7 @@ ______
 
 ## Mòdul 3: Escriure el teu resum
 
-**[→ Ves al mòdul 3](/resume-optimization-course/writing-your-summary/)**
+**[→ Ves al mòdul 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 Un resum dona al lector una visió ràpida de la teva feina rellevant. Indica el lloc, l'experiència i les proves amb els termes de l'oferta.
 
@@ -104,7 +106,7 @@ ______
 
 ## Mòdul 4: Vinyetes i assoliments
 
-**[→ Ves al mòdul 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ Ves al mòdul 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 Les llistes genèriques de tasques donen al lector poques proves de la teva contribució. Mostra què vas fer **tu**, el context i un resultat que puguis explicar.
 
@@ -118,7 +120,7 @@ ______
 
 ## Mòdul 5: Paraules clau i la secció d'habilitats
 
-**[→ Ves al mòdul 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ Ves al mòdul 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 Compara els termes de l'oferta amb la teva experiència real. Afegeix un terme concret quan descrigui amb precisió una feina que vas fer. No afegeixis una eina que no has fet servir mai.
 
@@ -132,7 +134,7 @@ ______
 
 ## Mòdul 6: Experiència, projectes i formació
 
-**[→ Ves al mòdul 6](/resume-optimization-course/experience-projects-education/)**
+**[→ Ves al mòdul 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 Cada secció implica decisions sobre contingut, ordre i profunditat. Aquest mòdul cobreix què incloure a cada secció, com gestionar els buits i el treball per contracte, i quan elevar els projectes per sobre de l'experiència.
 
@@ -145,7 +147,7 @@ ______
 
 ## Mòdul 7: Adaptar el currículum
 
-**[→ Ves al mòdul 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ Ves al mòdul 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 L'adaptació ajuda el lector a veure per què la teva experiència encaixa en un lloc concret. Mantén les afirmacions veraç i conserva un currículum mestre reutilitzable.
 
@@ -159,7 +161,7 @@ ______
 
 ## Mòdul 8: Cartes de presentació
 
-**[→ Ves al mòdul 8](/resume-optimization-course/cover-letters/)**
+**[→ Ves al mòdul 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 Segueix les instruccions de carta de presentació de l'oferta. Quan una carta és opcional, valora el temps enfront de quant context rellevant necessites explicar. Fes servir la carta per connectar la teva experiència amb el lloc.
 
@@ -173,7 +175,7 @@ ______
 
 ## Mòdul 9: Llista de comprovació final i enviament
 
-**[→ Ves al mòdul 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ Ves al mòdul 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 Abans d'enviar, passa la llista de comprovació prèvia a l'enviament. Aquest mòdul també cobreix la longitud del currículum, com seguir els formats acceptats de l'oferta i revisions habituals que cal considerar.
 
@@ -196,6 +198,6 @@ ______
 
 ## Comença el curs
 
-Comença amb el **[Mòdul 1: Com funcionen els sistemes ATS](/resume-optimization-course/ats-how-it-works/)** i treballa cada mòdul per ordre, o salta a qualsevol secció que necessitis més amb la taula de dalt.
+Comença amb el **[Mòdul 1: Com funcionen els sistemes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** i treballa cada mòdul per ordre, o salta a qualsevol secció que necessitis més amb la taula de dalt.
 
 Cada mòdul es llegeix en 5–15 minuts i inclou exemples pràctics i llistes de comprovació que pots aplicar de seguida.

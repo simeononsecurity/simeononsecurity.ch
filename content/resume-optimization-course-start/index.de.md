@@ -1,10 +1,10 @@
 ---
 title: "Kurs zur Optimierung des Lebenslaufs"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Ein praktischer Kurs zum Schreiben eines klaren und wahrheitsgemäßen Lebenslaufs, zum Prüfen der Dateilesbarkeit, zum Anpassen von Beispielen an eine Stellenanzeige und zum Vorbereiten einer Bewerbung."
+description: "Schreiben Sie einen wahrheitsgemäßen Lebenslauf, prüfen Sie PDF- und Word-Dateien und üben Sie das Einreichen einer Bewerbung mit fiktiven Unterlagen."
 genre: ["Berufliche Entwicklung", "Lebenslauf schreiben", "Jobsuche", "Professionelle Entwicklung", "Produktivität"]
 tags: ["Lebenslauf optimieren", "ATS-Lebenslauf", "Kurs zum Lebenslauf schreiben", "ATS bestehen", "Keyword-Optimierung", "Lebenslauf formatieren", "Anschreiben", "Kurs zur Jobsuche", "berufliche Entwicklung", "Lebenslauf-Tipps", "Bewerbermanagement-System", "Lebenslauf-Kurs", "KI-Lebenslauf", "ATS Resume Improver", "Lebenslauf-Keywords", "Lebenslauf-Stichpunkte", "Anschreiben verfassen", "Lebenslauf anpassen", "Lebenslauf-Checkliste", "Interviewvorbereitung"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## Kursmodule
 
+Die Lektionen sind auf Englisch. Suchen Sie in Modul 2 in einer Kopie der Word-Datei nach ausgeblendeten Kommentaren und prüfen Sie die Dokumenteigenschaften. Prüfen Sie auch die Lesbarkeit der exportierten PDF-Datei. Üben Sie in Modul 9 die Einreichung mit den fiktiven Bewerbungsunterlagen. Vergleichen Sie die Stellenkennziffer und den Einreichungsstatus in der simulierten Bestätigung mit den erwarteten Angaben.
+
 | # | Modul | Was Sie lernen |
 |---|--------|---------------|
-| 1 | [So funktionieren ATS-Systeme](/resume-optimization-course/ats-how-it-works/) | Wie sich Bewerbungseingang, Einlesen und Arbeitgebereinstellungen unterscheiden |
-| 2 | [Lebenslauf formatieren](/resume-optimization-course/resume-formatting/) | Lesbares Layout und Dateiprüfungen |
-| 3 | [Zusammenfassung schreiben](/resume-optimization-course/writing-your-summary/) | Ein kurzer, optionaler Überblick über die Passung zur Stelle |
-| 4 | [Stichpunkte und Erfolge](/resume-optimization-course/bullet-points-and-accomplishments/) | Wie Sie Belege schreiben, keine Stellenbeschreibungen |
-| 5 | [Keywords und der Abschnitt zu Fähigkeiten](/resume-optimization-course/keywords-and-skills-section/) | Wohin Keywords gehören und wie Sie sie finden |
-| 6 | [Berufserfahrung, Projekte und Ausbildung](/resume-optimization-course/experience-projects-education/) | Leitfaden Abschnitt für Abschnitt |
-| 7 | [Lebenslauf anpassen](/resume-optimization-course/tailoring-your-resume/) | Auf eine Stelle zielen, ohne alles neu zu schreiben |
-| 8 | [Anschreiben](/resume-optimization-course/cover-letters/) | Wann Sie eines brauchen und wie Sie es schreiben |
-| 9 | [Abschlusscheckliste und Einreichung](/resume-optimization-course/final-checklist-and-submission/) | Prüfung vor dem Versand und Regeln zum Dateiformat |
+| 1 | [So funktionieren ATS-Systeme](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Wie sich Bewerbungseingang, Einlesen und Arbeitgebereinstellungen unterscheiden |
+| 2 | [Lebenslauf formatieren](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Lesbares Layout und Dateiprüfungen |
+| 3 | [Zusammenfassung schreiben](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Ein kurzer, optionaler Überblick über die Passung zur Stelle |
+| 4 | [Stichpunkte und Erfolge](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Wie Sie Belege schreiben, keine Stellenbeschreibungen |
+| 5 | [Keywords und der Abschnitt zu Fähigkeiten](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Wohin Keywords gehören und wie Sie sie finden |
+| 6 | [Berufserfahrung, Projekte und Ausbildung](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Leitfaden Abschnitt für Abschnitt |
+| 7 | [Lebenslauf anpassen](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Auf eine Stelle zielen, ohne alles neu zu schreiben |
+| 8 | [Anschreiben](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Wann Sie eines brauchen und wie Sie es schreiben |
+| 9 | [Abschlusscheckliste und Einreichung](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Prüfung vor dem Versand und Regeln zum Dateiformat |
 
 ______
 
 ## Modul 1: So funktionieren ATS-Systeme
 
-**[→ Zu Modul 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ Zu Modul 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 Arbeitgeber nutzen Bewerbungssysteme unterschiedlich. Manche setzen Regeln für Pflichtantworten durch, manche nutzen Such- oder Vergleichsfunktionen, manche verlassen sich auf die manuelle Prüfung. Eine lesbare Datei und eine ehrliche Passung zur Stelle helfen in jedem Fall.
 
@@ -76,7 +78,7 @@ ______
 
 ## Modul 2: Lebenslauf formatieren
 
-**[→ Zu Modul 2](/resume-optimization-course/resume-formatting/)**
+**[→ Zu Modul 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 Komplexe Layouts stören die Textextraktion manchmal. Vergleichen Sie die sichtbare Datei mit dem kopierten Text und nutzen Sie ein einfaches Layout, wenn Sie das System des Arbeitgebers nicht testen können.
 
@@ -90,7 +92,7 @@ ______
 
 ## Modul 3: Zusammenfassung schreiben
 
-**[→ Zu Modul 3](/resume-optimization-course/writing-your-summary/)**
+**[→ Zu Modul 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 Eine Zusammenfassung gibt dem Leser einen schnellen Überblick über Ihre relevante Arbeit. Nennen Sie Rolle, Erfahrung und Belege mit den Begriffen der Stellenanzeige.
 
@@ -104,7 +106,7 @@ ______
 
 ## Modul 4: Stichpunkte und Erfolge
 
-**[→ Zu Modul 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ Zu Modul 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 Allgemeine Aufgabenlisten geben dem Leser wenig Beleg für Ihren Beitrag. Zeigen Sie, was **Sie** getan haben, den Kontext und ein Ergebnis, das Sie erklären können.
 
@@ -118,7 +120,7 @@ ______
 
 ## Modul 5: Keywords und der Abschnitt zu Fähigkeiten
 
-**[→ Zu Modul 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ Zu Modul 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 Vergleichen Sie die Begriffe der Stellenanzeige mit Ihrer tatsächlichen Erfahrung. Ergänzen Sie einen konkreten Begriff, wenn er die Arbeit beschreibt, die Sie geleistet haben. Fügen Sie kein Werkzeug hinzu, das Sie nie genutzt haben.
 
@@ -132,7 +134,7 @@ ______
 
 ## Modul 6: Berufserfahrung, Projekte und Ausbildung
 
-**[→ Zu Modul 6](/resume-optimization-course/experience-projects-education/)**
+**[→ Zu Modul 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 Jeder Abschnitt verlangt Entscheidungen zu Inhalt, Reihenfolge und Tiefe. Dieses Modul behandelt, was in jeden Abschnitt gehört, wie Sie Lücken und Vertragsarbeit behandeln und wann Sie Projekte über die Berufserfahrung stellen.
 
@@ -145,7 +147,7 @@ ______
 
 ## Modul 7: Lebenslauf anpassen
 
-**[→ Zu Modul 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ Zu Modul 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 Anpassen hilft dem Leser zu erkennen, warum Ihre Erfahrung zu einer bestimmten Rolle passt. Bleiben Sie bei Ihren Aussagen wahrheitsgemäß und behalten Sie einen wiederverwendbaren Hauptlebenslauf.
 
@@ -159,7 +161,7 @@ ______
 
 ## Modul 8: Anschreiben
 
-**[→ Zu Modul 8](/resume-optimization-course/cover-letters/)**
+**[→ Zu Modul 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 Folgen Sie den Vorgaben der Stellenanzeige zum Anschreiben. Wenn ein Anschreiben optional ist, wägen Sie den Aufwand dagegen ab, wie viel relevanter Kontext zu erklären ist. Nutzen Sie das Anschreiben, um Ihre Erfahrung mit der Rolle zu verbinden.
 
@@ -173,7 +175,7 @@ ______
 
 ## Modul 9: Abschlusscheckliste und Einreichung
 
-**[→ Zu Modul 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ Zu Modul 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 Bevor Sie einreichen, arbeiten Sie die Checkliste vor dem Versand ab. Dieses Modul behandelt außerdem die Länge des Lebenslaufs, den Umgang mit den akzeptierten Formaten der Stellenanzeige und häufige Überarbeitungen.
 
@@ -196,6 +198,6 @@ ______
 
 ## Kurs starten
 
-Beginnen Sie mit **[Modul 1: So funktionieren ATS-Systeme](/resume-optimization-course/ats-how-it-works/)** und arbeiten Sie die Module der Reihe nach durch, oder springen Sie mit der Tabelle oben zu dem Abschnitt, den Sie am meisten brauchen.
+Beginnen Sie mit **[Modul 1: So funktionieren ATS-Systeme](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** und arbeiten Sie die Module der Reihe nach durch, oder springen Sie mit der Tabelle oben zu dem Abschnitt, den Sie am meisten brauchen.
 
 Jedes Modul dauert 5 bis 15 Minuten Lesezeit und enthält praktische Beispiele und Checklisten, die Sie sofort anwenden können.

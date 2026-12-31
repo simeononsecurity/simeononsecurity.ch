@@ -1,10 +1,10 @@
 ---
 title: "履歴書最適化コース"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "明確で正直な履歴書を書き、ファイルの読みやすさを確認し、募集要項に合わせて事例を調整し、提出の準備をするための実践コースです。"
+description: "事実に基づいて履歴書を作成し、PDF と Word のファイルを点検して、架空の応募書類一式を使って提出の練習をします。"
 genre: ["キャリア開発", "履歴書作成", "求職活動", "プロフェッショナル開発", "生産性"]
 tags: ["履歴書最適化", "ATS対応履歴書", "履歴書作成コース", "ATS対策", "キーワード最適化", "履歴書の書式", "カバーレター", "求職コース", "キャリア開発", "履歴書のヒント", "応募者追跡システム", "履歴書コース", "AI履歴書", "ATS Resume Improver", "履歴書キーワード", "履歴書の箇条書き", "カバーレターの書き方", "履歴書の調整", "履歴書チェックリスト", "面接準備"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## コースのモジュール
 
+レッスンは英語です。モジュール 2 では、Word ファイルのコピーで非表示のコメントや文書のプロパティを調べ、書き出した PDF が読みやすいか確認します。モジュール 9 では、架空の応募書類一式を使って提出の練習をします。受付票の求人番号を募集要項と照合し、応募状況が提出済みになっているか確認します。
+
 | # | モジュール | 学ぶ内容 |
 |---|--------|---------------|
-| 1 | [ATSの仕組み](/resume-optimization-course/ats-how-it-works/) | 応募の受け付け、解析、採用側の設定がどう異なるか |
-| 2 | [履歴書の書式](/resume-optimization-course/resume-formatting/) | 読みやすいレイアウトとファイルの確認 |
-| 3 | [要約を書く](/resume-optimization-course/writing-your-summary/) | 職務適合を簡潔に伝える任意の概要 |
-| 4 | [箇条書きと実績](/resume-optimization-course/bullet-points-and-accomplishments/) | 職務記述ではなく根拠を書く方法 |
-| 5 | [キーワードとスキル欄](/resume-optimization-course/keywords-and-skills-section/) | キーワードを置く場所と見つけ方 |
-| 6 | [職務経歴、プロジェクト、学歴](/resume-optimization-course/experience-projects-education/) | セクション別のガイド |
-| 7 | [履歴書を調整する](/resume-optimization-course/tailoring-your-resume/) | すべてを書き直さずに職種に合わせる |
-| 8 | [カバーレター](/resume-optimization-course/cover-letters/) | 必要な場合と書き方 |
-| 9 | [最終チェックリストと提出](/resume-optimization-course/final-checklist-and-submission/) | 送信前の確認とファイル形式のルール |
+| 1 | [ATSの仕組み](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | 応募の受け付け、解析、採用側の設定がどう異なるか |
+| 2 | [履歴書の書式](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 読みやすいレイアウトとファイルの確認 |
+| 3 | [要約を書く](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | 職務適合を簡潔に伝える任意の概要 |
+| 4 | [箇条書きと実績](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | 職務記述ではなく根拠を書く方法 |
+| 5 | [キーワードとスキル欄](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | キーワードを置く場所と見つけ方 |
+| 6 | [職務経歴、プロジェクト、学歴](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | セクション別のガイド |
+| 7 | [履歴書を調整する](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | すべてを書き直さずに職種に合わせる |
+| 8 | [カバーレター](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | 必要な場合と書き方 |
+| 9 | [最終チェックリストと提出](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 送信前の確認とファイル形式のルール |
 
 ______
 
 ## モジュール1：ATSの仕組み
 
-**[→ モジュール1へ進む](/resume-optimization-course/ats-how-it-works/)**
+**[→ モジュール1へ進む](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 採用側は応募システムをさまざまな形で使います。必須回答のルールを適用する場合もあれば、検索やマッチングの機能を使う場合もあり、目視レビューに頼る場合もあります。どの場合でも、読み取れるファイルと正直な職務適合が助けになります。
 
@@ -76,7 +78,7 @@ ______
 
 ## モジュール2：履歴書の書式
 
-**[→ モジュール2へ進む](/resume-optimization-course/resume-formatting/)**
+**[→ モジュール2へ進む](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 複雑なレイアウトはテキスト抽出を妨げることがあります。表示されるファイルとコピーしたテキストを比較し、採用側のシステムを試せない場合はシンプルなレイアウトを使ってください。
 
@@ -90,7 +92,7 @@ ______
 
 ## モジュール3：要約を書く
 
-**[→ モジュール3へ進む](/resume-optimization-course/writing-your-summary/)**
+**[→ モジュール3へ進む](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 要約は、関連する実務を読者にすばやく示します。職種、経験、根拠を募集要項の言葉で述べてください。
 
@@ -104,7 +106,7 @@ ______
 
 ## モジュール4：箇条書きと実績
 
-**[→ モジュール4へ進む](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ モジュール4へ進む](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 ありふれた業務一覧では、あなたの貢献の根拠がほとんど伝わりません。**あなた**が何をしたか、その状況、説明できる成果を示してください。
 
@@ -118,7 +120,7 @@ ______
 
 ## モジュール5：キーワードとスキル欄
 
-**[→ モジュール5へ進む](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ モジュール5へ進む](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 募集要項の用語を自分の実際の経験と比較してください。実際に行った仕事を正確に表す場合に限り、具体的な用語を追加します。使ったことのないツールは追加しないでください。
 
@@ -132,7 +134,7 @@ ______
 
 ## モジュール6：職務経歴、プロジェクト、学歴
 
-**[→ モジュール6へ進む](/resume-optimization-course/experience-projects-education/)**
+**[→ モジュール6へ進む](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 各セクションには、内容、順序、深さの選択が伴います。このモジュールでは、各セクションに含める内容、空白期間や契約業務への対処、プロジェクトを職務経歴より上に置くべき場合を扱います。
 
@@ -145,7 +147,7 @@ ______
 
 ## モジュール7：履歴書を調整する
 
-**[→ モジュール7へ進む](/resume-optimization-course/tailoring-your-resume/)**
+**[→ モジュール7へ進む](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 調整は、あなたの経験が特定の職種に合う理由を読者に伝える助けになります。主張は正直に保ち、再利用できるマスター履歴書を維持してください。
 
@@ -159,7 +161,7 @@ ______
 
 ## モジュール8：カバーレター
 
-**[→ モジュール8へ進む](/resume-optimization-course/cover-letters/)**
+**[→ モジュール8へ進む](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 募集要項のカバーレターの指示に従ってください。レターが任意の場合は、必要な関連する文脈を説明する手間に見合うかどうかを判断します。レターは、自分の経験と職種を結びつけるために使ってください。
 
@@ -173,7 +175,7 @@ ______
 
 ## モジュール9：最終チェックリストと提出
 
-**[→ モジュール9へ進む](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ モジュール9へ進む](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 提出前に、送信前チェックリストを実行してください。このモジュールでは、履歴書の長さ、募集要項が受け付ける形式への従い方、検討すべき一般的な修正も扱います。
 
@@ -196,6 +198,6 @@ ______
 
 ## コースを始める
 
-まず**[モジュール1：ATSの仕組み](/resume-optimization-course/ats-how-it-works/)**から始め、各モジュールを順番に進めるか、上の表を使って最も必要とするセクションに進んでください。
+まず**[モジュール1：ATSの仕組み](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**から始め、各モジュールを順番に進めるか、上の表を使って最も必要とするセクションに進んでください。
 
 各モジュールは読むのに5〜15分かかり、すぐに応用できる実践的な例とチェックリストが含まれます。

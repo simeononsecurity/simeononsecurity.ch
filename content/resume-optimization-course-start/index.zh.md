@@ -1,10 +1,10 @@
 ---
 title: "简历优化课程"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "一门实用课程，教你写出清晰真实的简历、检查文件可读性、针对招聘信息调整示例，并做好投递准备。"
+description: "如实撰写简历，检查 PDF 和 Word 文件，并使用一套虚构的求职材料练习提交申请。"
 genre: ["职业发展", "简历写作", "求职", "职业成长", "生产力"]
 tags: ["简历优化", "ATS 简历", "简历写作课程", "通过 ATS", "关键词优化", "简历格式", "求职信", "求职课程", "职业发展", "简历技巧", "申请人跟踪系统", "简历课程", "AI 简历", "ATS Resume Improver", "简历关键词", "简历要点", "求职信写作", "简历定制", "简历清单", "面试准备"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## 课程模块
 
+课程内容为英文。在模块 2 中，请在 Word 文件的副本中检查隐藏的批注和文档属性，并确认导出的 PDF 是否易于阅读。在模块 9 中，请使用虚构的求职材料练习提交申请。核对回执上的职位编号是否与招聘公告一致，并确认申请状态是否为已提交。
+
 | # | 模块 | 你将学到 |
 |---|--------|---------------|
-| 1 | [ATS 系统如何运作](/resume-optimization-course/ats-how-it-works/) | 申请接收、解析与雇主设置之间的差异 |
-| 2 | [简历排版](/resume-optimization-course/resume-formatting/) | 可读的布局与文件检查 |
-| 3 | [撰写个人简介](/resume-optimization-course/writing-your-summary/) | 一段简短、可选的角色匹配概述 |
-| 4 | [要点与业绩](/resume-optimization-course/bullet-points-and-accomplishments/) | 如何写出证据，而不是岗位描述 |
-| 5 | [关键词与技能部分](/resume-optimization-course/keywords-and-skills-section/) | 关键词放在哪里，以及如何找到它们 |
-| 6 | [经历、项目与教育](/resume-optimization-course/experience-projects-education/) | 逐节指南 |
-| 7 | [为岗位定制简历](/resume-optimization-course/tailoring-your-resume/) | 针对岗位调整，而不重写全部内容 |
-| 8 | [求职信](/resume-optimization-course/cover-letters/) | 何时需要求职信，以及如何撰写 |
-| 9 | [最终清单与投递](/resume-optimization-course/final-checklist-and-submission/) | 发送前核对与文件格式规则 |
+| 1 | [ATS 系统如何运作](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | 申请接收、解析与雇主设置之间的差异 |
+| 2 | [简历排版](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 可读的布局与文件检查 |
+| 3 | [撰写个人简介](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | 一段简短、可选的角色匹配概述 |
+| 4 | [要点与业绩](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | 如何写出证据，而不是岗位描述 |
+| 5 | [关键词与技能部分](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | 关键词放在哪里，以及如何找到它们 |
+| 6 | [经历、项目与教育](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | 逐节指南 |
+| 7 | [为岗位定制简历](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | 针对岗位调整，而不重写全部内容 |
+| 8 | [求职信](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | 何时需要求职信，以及如何撰写 |
+| 9 | [最终清单与投递](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 发送前核对与文件格式规则 |
 
 ______
 
 ## 模块 1：ATS 系统如何运作
 
-**[→ 前往模块 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ 前往模块 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 雇主使用申请系统的方式各不相同。有些执行必答规则，有些使用搜索或匹配功能，还有些依靠人工审核。可读的文件和诚实的岗位匹配在每种情况下都有帮助。
 
@@ -76,7 +78,7 @@ ______
 
 ## 模块 2：简历排版
 
-**[→ 前往模块 2](/resume-optimization-course/resume-formatting/)**
+**[→ 前往模块 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 复杂的布局有时会干扰文本提取。把可见的文件与复制出的文本作对比，在无法测试雇主系统时使用简单的布局。
 
@@ -90,7 +92,7 @@ ______
 
 ## 模块 3：撰写个人简介
 
-**[→ 前往模块 3](/resume-optimization-course/writing-your-summary/)**
+**[→ 前往模块 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 个人简介让读者快速了解你的相关工作。用招聘信息的措辞说明角色、经验和证据。
 
@@ -104,7 +106,7 @@ ______
 
 ## 模块 4：要点与业绩
 
-**[→ 前往模块 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ 前往模块 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 笼统的职责清单几乎无法向读者展示你的贡献。写清**你**做了什么、当时的背景，以及你能解释的结果。
 
@@ -118,7 +120,7 @@ ______
 
 ## 模块 5：关键词与技能部分
 
-**[→ 前往模块 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ 前往模块 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 把招聘信息中的术语与你的真实经历作对比。当某个具体术语准确描述了你做过的工作时，就把它加入。不要加入从未使用过的工具。
 
@@ -132,7 +134,7 @@ ______
 
 ## 模块 6：经历、项目与教育
 
-**[→ 前往模块 6](/resume-optimization-course/experience-projects-education/)**
+**[→ 前往模块 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 每一节都涉及内容、顺序和深度的取舍。本模块介绍每一节应包含什么、如何处理空档期与合同工作，以及何时把项目放在经历之前。
 
@@ -145,7 +147,7 @@ ______
 
 ## 模块 7：为岗位定制简历
 
-**[→ 前往模块 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ 前往模块 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 定制能帮助读者看到你的经历为何适合某个具体岗位。保持说法真实，并保留一份可复用的简历母版。
 
@@ -159,7 +161,7 @@ ______
 
 ## 模块 8：求职信
 
-**[→ 前往模块 8](/resume-optimization-course/cover-letters/)**
+**[→ 前往模块 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 遵循招聘信息中的求职信说明。当求职信是可选项时，权衡投入的时间与你需要解释的相关背景。用求职信把你的经历与岗位联系起来。
 
@@ -173,7 +175,7 @@ ______
 
 ## 模块 9：最终清单与投递
 
-**[→ 前往模块 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ 前往模块 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 提交之前，先执行发送前清单。本模块还介绍简历长度、如何遵循招聘信息接受的格式，以及值得考虑的常见修改。
 
@@ -196,6 +198,6 @@ ______
 
 ## 开始课程
 
-从 **[模块 1：ATS 系统如何运作](/resume-optimization-course/ats-how-it-works/)** 开始，按顺序学完每个模块，或用上表跳转到你最需要的部分。
+从 **[模块 1：ATS 系统如何运作](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** 开始，按顺序学完每个模块，或用上表跳转到你最需要的部分。
 
 每个模块阅读需 5 到 15 分钟，包含可立即应用的实用示例和清单。

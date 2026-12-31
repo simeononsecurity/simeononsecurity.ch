@@ -15,6 +15,9 @@ Apply to new project courses outside certification prep and Practical AI Workflo
 - **Course pages**. Keep lessons, labs, quizzes, capstones and keys together under
   `content/<course-slug>/<lesson-slug>/index.en.md`. Keep pages out of `content/articles/` to match
   other non-certification source layouts and rendered paths.
+- **Localized hubs**. When a lesson is available only in English, link to its
+  absolute English URL and identify the lesson language in the hub. Verify the
+  destination in the English build and the outgoing link in the locale build.
 - **Published moves**. Update every course link. Redirect both former URL forms.
   Check old and new URLs and the article listing in rendered output.
 

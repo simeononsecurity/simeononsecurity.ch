@@ -1,10 +1,10 @@
 ---
 title: "Cursus cv-optimalisatie"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Een praktische cursus voor het schrijven van een helder en waarheidsgetrouw cv, het controleren van de leesbaarheid van bestanden, het afstemmen van voorbeelden op een vacature en het voorbereiden van een sollicitatie."
+description: "Schrijf een waarheidsgetrouw cv, controleer je pdf- en Word-bestanden en oefen het indienen van een sollicitatie met een fictief sollicitatiedossier."
 genre: ["Loopbaanontwikkeling", "Cv schrijven", "Werk zoeken", "Professionele ontwikkeling", "Productiviteit"]
 tags: ["cv-optimalisatie", "ATS-cv", "cursus cv schrijven", "ATS verslaan", "keyword-optimalisatie", "cv-opmaak", "sollicitatiebrief", "cursus werk zoeken", "loopbaanontwikkeling", "cv-tips", "sollicitatievolgsysteem", "cv-cursus", "AI-cv", "ATS Resume Improver", "cv-keywords", "cv-bullets", "sollicitatiebrief schrijven", "cv afstemmen", "cv-checklist", "sollicitatiegesprek voorbereiden"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## Cursusmodules
 
+De lessen zijn in het Engels. Controleer in module 2 een kopie van het Word-bestand op verborgen opmerkingen en documenteigenschappen. Kijk of de geëxporteerde pdf goed leesbaar is. Oefen in module 9 met het indienen van het fictieve sollicitatiedossier. Vergelijk het vacaturenummer op de ontvangstbevestiging met het nummer in de vacature en controleer of de status aangeeft dat de sollicitatie is ingediend.
+
 | # | Module | Wat je leert |
 |---|--------|---------------|
-| 1 | [Hoe ATS-systemen werken](/resume-optimization-course/ats-how-it-works/) | Hoe sollicitatie-intake, parsing en werkgeversinstellingen verschillen |
-| 2 | [Cv-opmaak](/resume-optimization-course/resume-formatting/) | Leesbare lay-out en bestandscontroles |
-| 3 | [Je samenvatting schrijven](/resume-optimization-course/writing-your-summary/) | Een kort, optioneel overzicht van de rolfit |
-| 4 | [Bullets en prestaties](/resume-optimization-course/bullet-points-and-accomplishments/) | Hoe je bewijs schrijft, geen functiebeschrijving |
-| 5 | [Keywords en de vaardighedensectie](/resume-optimization-course/keywords-and-skills-section/) | Waar keywords horen en hoe je ze vindt |
-| 6 | [Ervaring, projecten en opleiding](/resume-optimization-course/experience-projects-education/) | Handleiding per sectie |
-| 7 | [Je cv afstemmen](/resume-optimization-course/tailoring-your-resume/) | Op een baan richten zonder alles te herschrijven |
-| 8 | [Sollicitatiebrieven](/resume-optimization-course/cover-letters/) | Wanneer je er een nodig hebt en hoe je die schrijft |
-| 9 | [Eindchecklist en indienen](/resume-optimization-course/final-checklist-and-submission/) | Verificatie voor het verzenden en regels voor bestandsformaat |
+| 1 | [Hoe ATS-systemen werken](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Hoe sollicitatie-intake, parsing en werkgeversinstellingen verschillen |
+| 2 | [Cv-opmaak](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Leesbare lay-out en bestandscontroles |
+| 3 | [Je samenvatting schrijven](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Een kort, optioneel overzicht van de rolfit |
+| 4 | [Bullets en prestaties](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Hoe je bewijs schrijft, geen functiebeschrijving |
+| 5 | [Keywords en de vaardighedensectie](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Waar keywords horen en hoe je ze vindt |
+| 6 | [Ervaring, projecten en opleiding](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Handleiding per sectie |
+| 7 | [Je cv afstemmen](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Op een baan richten zonder alles te herschrijven |
+| 8 | [Sollicitatiebrieven](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Wanneer je er een nodig hebt en hoe je die schrijft |
+| 9 | [Eindchecklist en indienen](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificatie voor het verzenden en regels voor bestandsformaat |
 
 ______
 
 ## Module 1: Hoe ATS-systemen werken
 
-**[→ Ga naar module 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ Ga naar module 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 Werkgevers gebruiken sollicitatiesystemen op verschillende manieren. Sommige passen regels voor verplichte antwoorden toe, sommige gebruiken zoek- of matchingfuncties en sommige vertrouwen op handmatige beoordeling. Een leesbaar bestand en een eerlijke rolfit helpen in elk geval.
 
@@ -76,7 +78,7 @@ ______
 
 ## Module 2: Cv-opmaak
 
-**[→ Ga naar module 2](/resume-optimization-course/resume-formatting/)**
+**[→ Ga naar module 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 Complexe lay-outs verstoren soms tekstextractie. Vergelijk het zichtbare bestand met gekopieerde tekst en gebruik een eenvoudige lay-out wanneer je het systeem van de werkgever niet kunt testen.
 
@@ -90,7 +92,7 @@ ______
 
 ## Module 3: Je samenvatting schrijven
 
-**[→ Ga naar module 3](/resume-optimization-course/writing-your-summary/)**
+**[→ Ga naar module 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 Een samenvatting geeft de lezer snel zicht op je relevante werk. Noem de rol, ervaring en het bewijs in de termen van de vacature.
 
@@ -104,7 +106,7 @@ ______
 
 ## Module 4: Bullets en prestaties
 
-**[→ Ga naar module 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ Ga naar module 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 Algemene takenlijsten geven lezers weinig bewijs van jouw bijdrage. Laat zien wat **jij** deed, de context en een resultaat dat je kunt uitleggen.
 
@@ -118,7 +120,7 @@ ______
 
 ## Module 5: Keywords en de vaardighedensectie
 
-**[→ Ga naar module 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ Ga naar module 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 Vergelijk de termen uit de vacature met je echte ervaring. Voeg een specifieke term toe wanneer die je werk nauwkeurig beschrijft. Voeg geen tool toe die je nooit hebt gebruikt.
 
@@ -132,7 +134,7 @@ ______
 
 ## Module 6: Ervaring, projecten en opleiding
 
-**[→ Ga naar module 6](/resume-optimization-course/experience-projects-education/)**
+**[→ Ga naar module 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 Elke sectie vraagt keuzes over inhoud, volgorde en diepgang. Deze module behandelt wat je per sectie opneemt, hoe je omgaat met gaten en contractwerk en wanneer je projecten boven ervaring plaatst.
 
@@ -145,7 +147,7 @@ ______
 
 ## Module 7: Je cv afstemmen
 
-**[→ Ga naar module 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ Ga naar module 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 Afstemmen helpt een lezer te zien waarom je ervaring bij een specifieke rol past. Houd claims waarheidsgetrouw en bewaar een herbruikbaar basiscv.
 
@@ -159,7 +161,7 @@ ______
 
 ## Module 8: Sollicitatiebrieven
 
-**[→ Ga naar module 8](/resume-optimization-course/cover-letters/)**
+**[→ Ga naar module 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 Volg de instructies voor de sollicitatiebrief in de vacature. Wanneer een brief optioneel is, weeg de tijd af tegen hoeveel relevante context je moet uitleggen. Gebruik de brief om je ervaring aan de rol te koppelen.
 
@@ -173,7 +175,7 @@ ______
 
 ## Module 9: Eindchecklist en indienen
 
-**[→ Ga naar module 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ Ga naar module 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 Voer de checklist voor verzending uit voordat je indient. Deze module behandelt ook cv-lengte, hoe je de geaccepteerde formaten uit de vacature volgt en veelvoorkomende herzieningen om te overwegen.
 
@@ -196,6 +198,6 @@ ______
 
 ## Start de cursus
 
-Begin met **[Module 1: Hoe ATS-systemen werken](/resume-optimization-course/ats-how-it-works/)** en werk elke module op volgorde door, of spring naar de sectie die je het meest nodig hebt met de tabel hierboven.
+Begin met **[Module 1: Hoe ATS-systemen werken](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** en werk elke module op volgorde door, of spring naar de sectie die je het meest nodig hebt met de tabel hierboven.
 
 Elke module kost 5 tot 15 minuten leestijd en bevat praktische voorbeelden en checklists die je direct kunt toepassen.

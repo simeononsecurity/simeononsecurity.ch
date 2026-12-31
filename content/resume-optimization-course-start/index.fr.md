@@ -1,10 +1,10 @@
 ---
 title: "Cours d'optimisation de CV"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Un cours pratique pour rédiger un CV clair et véridique, vérifier la lisibilité du fichier, adapter les exemples à une offre et préparer une candidature."
+description: "Rédigez un CV fidèle à votre parcours, vérifiez les fichiers PDF et Word et entraînez-vous à envoyer un dossier de candidature fictif."
 genre: ["Développement de carrière", "Rédaction de CV", "Recherche d'emploi", "Développement professionnel", "Productivité"]
 tags: ["optimisation de CV", "CV pour ATS", "cours de rédaction de CV", "passer les ATS", "optimisation des mots-clés", "mise en forme du CV", "lettre de motivation", "cours de recherche d'emploi", "développement de carrière", "conseils de CV", "système de suivi des candidatures", "cours de CV", "CV et IA", "ATS Resume Improver", "mots-clés du CV", "puces du CV", "rédaction de lettre de motivation", "adaptation du CV", "liste de vérification du CV", "préparation à l'entretien"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## Modules du cours
 
+Les leçons sont en anglais. Dans le module 2, recherchez les commentaires masqués et vérifiez les propriétés du document sur une copie du fichier Word. Vérifiez la lisibilité du PDF exporté. Dans le module 9, simulez l’envoi du dossier de candidature fictif. Comparez la référence du poste et le statut de l’envoi figurant sur l’accusé de réception fictif aux valeurs attendues.
+
 | # | Module | Ce que vous apprenez |
 |---|--------|---------------|
-| 1 | [Fonctionnement des systèmes ATS](/resume-optimization-course/ats-how-it-works/) | En quoi l'accueil des candidatures, l'analyse et les réglages des employeurs diffèrent |
-| 2 | [Mise en forme du CV](/resume-optimization-course/resume-formatting/) | Mise en page lisible et vérification du fichier |
-| 3 | [Rédaction de votre résumé](/resume-optimization-course/writing-your-summary/) | Un aperçu bref et facultatif de l'adéquation au poste |
-| 4 | [Puces et réalisations](/resume-optimization-course/bullet-points-and-accomplishments/) | Comment écrire des preuves, pas des descriptions de poste |
-| 5 | [Mots-clés et section compétences](/resume-optimization-course/keywords-and-skills-section/) | Où placer les mots-clés et comment les trouver |
-| 6 | [Expérience, projets et formation](/resume-optimization-course/experience-projects-education/) | Guide section par section |
-| 7 | [Adapter votre CV](/resume-optimization-course/tailoring-your-resume/) | Cibler un emploi sans tout réécrire |
-| 8 | [Lettres de motivation](/resume-optimization-course/cover-letters/) | Quand en écrire une et comment la rédiger |
-| 9 | [Liste de vérification finale et envoi](/resume-optimization-course/final-checklist-and-submission/) | Vérification avant envoi et règles de format de fichier |
+| 1 | [Fonctionnement des systèmes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | En quoi l'accueil des candidatures, l'analyse et les réglages des employeurs diffèrent |
+| 2 | [Mise en forme du CV](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Mise en page lisible et vérification du fichier |
+| 3 | [Rédaction de votre résumé](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Un aperçu bref et facultatif de l'adéquation au poste |
+| 4 | [Puces et réalisations](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Comment écrire des preuves, pas des descriptions de poste |
+| 5 | [Mots-clés et section compétences](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Où placer les mots-clés et comment les trouver |
+| 6 | [Expérience, projets et formation](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Guide section par section |
+| 7 | [Adapter votre CV](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Cibler un emploi sans tout réécrire |
+| 8 | [Lettres de motivation](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Quand en écrire une et comment la rédiger |
+| 9 | [Liste de vérification finale et envoi](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Vérification avant envoi et règles de format de fichier |
 
 ______
 
 ## Module 1 : fonctionnement des systèmes ATS
 
-**[→ Aller au module 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ Aller au module 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 Les employeurs utilisent les systèmes de candidature de façons différentes. Certains appliquent des règles de réponse obligatoire, d'autres utilisent des fonctions de recherche ou de correspondance, et d'autres s'appuient sur une revue manuelle. Un fichier lisible et une adéquation honnête au poste aident dans chaque cas.
 
@@ -76,7 +78,7 @@ ______
 
 ## Module 2 : mise en forme du CV
 
-**[→ Aller au module 2](/resume-optimization-course/resume-formatting/)**
+**[→ Aller au module 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 Les mises en page complexes perturbent parfois l'extraction du texte. Comparez le fichier visible avec le texte copié et utilisez une mise en page simple lorsque vous ne pouvez pas tester le système de l'employeur.
 
@@ -90,7 +92,7 @@ ______
 
 ## Module 3 : rédaction de votre résumé
 
-**[→ Aller au module 3](/resume-optimization-course/writing-your-summary/)**
+**[→ Aller au module 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 Un résumé donne au lecteur une vue rapide de votre travail pertinent. Indiquez le poste, l'expérience et les preuves avec les termes de l'offre.
 
@@ -104,7 +106,7 @@ ______
 
 ## Module 4 : puces et réalisations
 
-**[→ Aller au module 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ Aller au module 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 Les listes de tâches génériques donnent peu de preuves de votre contribution. Montrez ce que **vous** avez fait, le contexte et un résultat que vous savez expliquer.
 
@@ -118,7 +120,7 @@ ______
 
 ## Module 5 : mots-clés et section compétences
 
-**[→ Aller au module 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ Aller au module 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 Comparez les termes de l'offre avec votre expérience réelle. Ajoutez un terme précis lorsqu'il décrit exactement un travail que vous avez réalisé. N'ajoutez pas un outil que vous n'avez jamais utilisé.
 
@@ -132,7 +134,7 @@ ______
 
 ## Module 6 : expérience, projets et formation
 
-**[→ Aller au module 6](/resume-optimization-course/experience-projects-education/)**
+**[→ Aller au module 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 Chaque section implique des choix de contenu, d'ordre et de profondeur. Ce module couvre ce qu'il faut inclure dans chaque section, comment traiter les interruptions et le travail en mission, et quand placer les projets avant l'expérience.
 
@@ -145,7 +147,7 @@ ______
 
 ## Module 7 : adapter votre CV
 
-**[→ Aller au module 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ Aller au module 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 L'adaptation aide un lecteur à voir pourquoi votre expérience correspond à un poste précis. Gardez des affirmations véridiques et conservez un CV maître réutilisable.
 
@@ -159,7 +161,7 @@ ______
 
 ## Module 8 : lettres de motivation
 
-**[→ Aller au module 8](/resume-optimization-course/cover-letters/)**
+**[→ Aller au module 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 Suivez les instructions de l'offre sur la lettre de motivation. Lorsqu'une lettre est facultative, pesez le temps nécessaire contre le contexte pertinent que vous devez expliquer. Utilisez la lettre pour relier votre expérience au poste.
 
@@ -173,7 +175,7 @@ ______
 
 ## Module 9 : liste de vérification finale et envoi
 
-**[→ Aller au module 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ Aller au module 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 Avant d'envoyer votre candidature, parcourez la liste de vérification avant envoi. Ce module couvre aussi la longueur du CV, comment respecter les formats acceptés par l'offre et les révisions courantes à envisager.
 
@@ -196,6 +198,6 @@ ______
 
 ## Commencer le cours
 
-Commencez par le **[module 1 : fonctionnement des systèmes ATS](/resume-optimization-course/ats-how-it-works/)** et suivez chaque module dans l'ordre, ou passez directement à la section dont vous avez le plus besoin grâce au tableau ci-dessus.
+Commencez par le **[module 1 : fonctionnement des systèmes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** et suivez chaque module dans l'ordre, ou passez directement à la section dont vous avez le plus besoin grâce au tableau ci-dessus.
 
 Chaque module demande 5 à 15 minutes de lecture et contient des exemples pratiques et des listes de vérification que vous pouvez appliquer immédiatement.

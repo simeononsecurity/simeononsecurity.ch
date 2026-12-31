@@ -1,10 +1,10 @@
 ---
 title: "Curs de optimizare a CV-ului"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Un curs practic pentru a scrie un CV clar și adevărat, pentru a verifica lizibilitatea fișierului, pentru a adapta exemplele la un anunț de angajare și pentru a pregăti o candidatură."
+description: "Scrie un CV care reflectă fidel experiența ta, verifică fișierele PDF și Word și simulează trimiterea unui dosar de candidatură fictiv."
 genre: ["Dezvoltare profesională", "Scrierea CV-ului", "Căutarea unui loc de muncă", "Dezvoltare personală", "Productivitate"]
 tags: ["optimizarea CV-ului", "CV pentru ATS", "curs de scriere a CV-ului", "trecerea de ATS", "optimizarea cuvintelor cheie", "formatarea CV-ului", "scrisoare de intenție", "curs de căutare a unui loc de muncă", "dezvoltare profesională", "sfaturi pentru CV", "sistem de urmărire a candidaților", "curs de CV", "CV cu AI", "ATS Resume Improver", "cuvinte cheie în CV", "puncte cheie în CV", "scrierea scrisorii de intenție", "adaptarea CV-ului", "listă de verificare pentru CV", "pregătirea interviului"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## Modulele cursului
 
+Lecțiile sunt în limba engleză. În modulul 2, verifică într-o copie a fișierului Word comentariile ascunse și proprietățile documentului. Verifică dacă fișierul PDF exportat este ușor de citit. În modulul 9, simulează trimiterea dosarului fictiv de candidatură. Compară codul postului din confirmare cu cel din anunț și verifică dacă starea candidaturii indică trimiterea acesteia.
+
 | # | Modul | Ce vei învăța |
 |---|--------|---------------|
-| 1 | [Cum funcționează sistemele ATS](/resume-optimization-course/ats-how-it-works/) | Cum diferă recepția candidaturilor, analiza și setările angajatorilor |
-| 2 | [Formatarea CV-ului](/resume-optimization-course/resume-formatting/) | Aspect lizibil și verificări ale fișierului |
-| 3 | [Scrierea rezumatului](/resume-optimization-course/writing-your-summary/) | O prezentare scurtă și opțională a potrivirii cu rolul |
-| 4 | [Puncte cheie și realizări](/resume-optimization-course/bullet-points-and-accomplishments/) | Cum să scrii dovezi, nu descrieri de post |
-| 5 | [Cuvinte cheie și secțiunea de competențe](/resume-optimization-course/keywords-and-skills-section/) | Unde ajung cuvintele cheie și cum să le găsești |
-| 6 | [Experiență, proiecte și educație](/resume-optimization-course/experience-projects-education/) | Ghid secțiune cu secțiune |
-| 7 | [Adaptarea CV-ului](/resume-optimization-course/tailoring-your-resume/) | Țintirea unui job fără a rescrie totul |
-| 8 | [Scrisori de intenție](/resume-optimization-course/cover-letters/) | Când ai nevoie de una și cum să o scrii |
-| 9 | [Lista finală de verificare și trimiterea](/resume-optimization-course/final-checklist-and-submission/) | Verificarea înainte de trimitere și regulile de format |
+| 1 | [Cum funcționează sistemele ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Cum diferă recepția candidaturilor, analiza și setările angajatorilor |
+| 2 | [Formatarea CV-ului](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Aspect lizibil și verificări ale fișierului |
+| 3 | [Scrierea rezumatului](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | O prezentare scurtă și opțională a potrivirii cu rolul |
+| 4 | [Puncte cheie și realizări](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Cum să scrii dovezi, nu descrieri de post |
+| 5 | [Cuvinte cheie și secțiunea de competențe](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Unde ajung cuvintele cheie și cum să le găsești |
+| 6 | [Experiență, proiecte și educație](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Ghid secțiune cu secțiune |
+| 7 | [Adaptarea CV-ului](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Țintirea unui job fără a rescrie totul |
+| 8 | [Scrisori de intenție](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Când ai nevoie de una și cum să o scrii |
+| 9 | [Lista finală de verificare și trimiterea](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificarea înainte de trimitere și regulile de format |
 
 ______
 
 ## Modulul 1: Cum funcționează sistemele ATS
 
-**[→ Mergi la Modulul 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ Mergi la Modulul 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 Angajatorii folosesc sistemele de candidatură în moduri diferite. Unele aplică reguli pentru răspunsurile obligatorii, altele folosesc funcții de căutare sau de potrivire, iar altele se bazează pe revizuire manuală. Un fișier lizibil și o potrivire onestă cu rolul ajută în fiecare caz.
 
@@ -76,7 +78,7 @@ ______
 
 ## Modulul 2: Formatarea CV-ului
 
-**[→ Mergi la Modulul 2](/resume-optimization-course/resume-formatting/)**
+**[→ Mergi la Modulul 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 Aspectele complexe perturbă uneori extragerea textului. Compară fișierul vizibil cu textul copiat și folosește un aspect simplu atunci când nu poți testa sistemul angajatorului.
 
@@ -90,7 +92,7 @@ ______
 
 ## Modulul 3: Scrierea rezumatului
 
-**[→ Mergi la Modulul 3](/resume-optimization-course/writing-your-summary/)**
+**[→ Mergi la Modulul 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 Un rezumat îi oferă cititorului o imagine rapidă a muncii tale relevante. Enunță rolul, experiența și dovezile în termenii anunțului.
 
@@ -104,7 +106,7 @@ ______
 
 ## Modulul 4: Puncte cheie și realizări
 
-**[→ Mergi la Modulul 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ Mergi la Modulul 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 Listele generice de atribuții le oferă cititorilor puține dovezi ale contribuției tale. Arată ce ai făcut **tu**, contextul și un rezultat pe care îl poți explica.
 
@@ -118,7 +120,7 @@ ______
 
 ## Modulul 5: Cuvinte cheie și secțiunea de competențe
 
-**[→ Mergi la Modulul 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ Mergi la Modulul 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 Compară termenii din anunț cu experiența ta reală. Adaugă un termen specific atunci când descrie cu acuratețe o muncă pe care ai făcut-o. Nu adăuga un instrument pe care nu l-ai folosit niciodată.
 
@@ -132,7 +134,7 @@ ______
 
 ## Modulul 6: Experiență, proiecte și educație
 
-**[→ Mergi la Modulul 6](/resume-optimization-course/experience-projects-education/)**
+**[→ Mergi la Modulul 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 Fiecare secțiune implică alegeri privind conținutul, ordinea și profunzimea. Acest modul acoperă ce să incluzi în fiecare secțiune, cum să tratezi pauzele și munca pe contract și când să ridici proiectele deasupra experienței.
 
@@ -145,7 +147,7 @@ ______
 
 ## Modulul 7: Adaptarea CV-ului
 
-**[→ Mergi la Modulul 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ Mergi la Modulul 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 Adaptarea îl ajută pe cititor să vadă de ce experiența ta se potrivește unui rol specific. Păstrează afirmațiile adevărate și păstrează un CV principal reutilizabil.
 
@@ -159,7 +161,7 @@ ______
 
 ## Modulul 8: Scrisori de intenție
 
-**[→ Mergi la Modulul 8](/resume-optimization-course/cover-letters/)**
+**[→ Mergi la Modulul 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 Urmează instrucțiunile anunțului privind scrisoarea de intenție. Când scrisoarea este opțională, cântărește timpul necesar față de cât context relevant trebuie să explici. Folosește scrisoarea pentru a lega experiența ta de rol.
 
@@ -173,7 +175,7 @@ ______
 
 ## Modulul 9: Lista finală de verificare și trimiterea
 
-**[→ Mergi la Modulul 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ Mergi la Modulul 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 Înainte să trimiți, parcurge lista de verificare înainte de trimitere. Acest modul acoperă și lungimea CV-ului, cum să respecți formatele acceptate de anunț și revizuirile obișnuite de luat în considerare.
 
@@ -196,6 +198,6 @@ ______
 
 ## Începe cursul
 
-Începe cu **[Modulul 1: Cum funcționează sistemele ATS](/resume-optimization-course/ats-how-it-works/)** și parcurge fiecare modul în ordine, sau sari la orice secțiune de care ai nevoie cel mai mult folosind tabelul de mai sus.
+Începe cu **[Modulul 1: Cum funcționează sistemele ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** și parcurge fiecare modul în ordine, sau sari la orice secțiune de care ai nevoie cel mai mult folosind tabelul de mai sus.
 
 Fiecare modul durează 5 până la 15 minute de citit și include exemple practice și liste de verificare pe care le poți aplica imediat.

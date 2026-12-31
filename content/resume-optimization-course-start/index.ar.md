@@ -1,10 +1,10 @@
 ---
 title: "دورة تحسين السيرة الذاتية"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "دورة عملية لكتابة سيرة ذاتية واضحة وصادقة، وفحص قابلية قراءة الملف، وتخصيص الأمثلة لإعلان وظيفة، والاستعداد للتقديم."
+description: "اكتب سيرة ذاتية تعكس خبرتك بصدق، وافحص ملفات PDF وWord، وتدرّب على تقديم طلب توظيف باستخدام مستندات افتراضية."
 genre: ["تطوير المسار المهني", "كتابة السيرة الذاتية", "البحث عن عمل", "التطوير المهني", "الإنتاجية"]
 tags: ["تحسين السيرة الذاتية", "سيرة ذاتية لأنظمة تتبع المتقدمين", "دورة كتابة السيرة الذاتية", "تجاوز أنظمة تتبع المتقدمين", "تحسين الكلمات المفتاحية", "تنسيق السيرة الذاتية", "خطاب التقديم", "دورة البحث عن عمل", "تطوير المسار المهني", "نصائح السيرة الذاتية", "نظام تتبع المتقدمين", "دورة السيرة الذاتية", "سيرة ذاتية بالذكاء الاصطناعي", "محسّن السيرة الذاتية لأنظمة التتبع", "كلمات مفتاحية للسيرة الذاتية", "نقاط السيرة الذاتية", "كتابة خطاب التقديم", "تخصيص السيرة الذاتية", "قائمة تحقق السيرة الذاتية", "الاستعداد للمقابلة"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## وحدات الدورة
 
+الدروس باللغة الإنجليزية. في الوحدة 2، افحص نسخة من ملف Word بحثًا عن التعليقات المخفية وراجع خصائص المستند. تأكد من سهولة قراءة ملف PDF بعد تصديره. في الوحدة 9، تدرّب على التقديم باستخدام مستندات الطلب الافتراضي. طابق رقم الوظيفة وحالة تقديم الطلب في إشعار التأكيد التجريبي مع البيانات المتوقعة.
+
 | # | الوحدة | ما تتعلمه |
 |---|--------|---------------|
-| 1 | [كيف تعمل أنظمة تتبع المتقدمين](/resume-optimization-course/ats-how-it-works/) | كيف تختلف استقبال الطلبات وتحليلها وإعدادات صاحب العمل |
-| 2 | [تنسيق السيرة الذاتية](/resume-optimization-course/resume-formatting/) | تخطيط مقروء وفحوص الملف |
-| 3 | [كتابة ملخصك](/resume-optimization-course/writing-your-summary/) | نظرة موجزة واختيارية عن التوافق مع الدور |
-| 4 | [النقاط والإنجازات](/resume-optimization-course/bullet-points-and-accomplishments/) | كيف تكتب أدلة لا أوصافاً وظيفية |
-| 5 | [الكلمات المفتاحية وقسم المهارات](/resume-optimization-course/keywords-and-skills-section/) | أين توضع الكلمات المفتاحية وكيف تجدها |
-| 6 | [الخبرة والمشاريع والتعليم](/resume-optimization-course/experience-projects-education/) | دليل قسماً بقسم |
-| 7 | [تخصيص سيرتك الذاتية](/resume-optimization-course/tailoring-your-resume/) | استهداف وظيفة دون إعادة كتابة كل شيء |
-| 8 | [خطابات التقديم](/resume-optimization-course/cover-letters/) | متى تحتاج إليها وكيف تكتبها |
-| 9 | [قائمة التحقق النهائية والتقديم](/resume-optimization-course/final-checklist-and-submission/) | التحقق قبل الإرسال وقواعد صيغة الملف |
+| 1 | [كيف تعمل أنظمة تتبع المتقدمين](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | كيف تختلف استقبال الطلبات وتحليلها وإعدادات صاحب العمل |
+| 2 | [تنسيق السيرة الذاتية](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | تخطيط مقروء وفحوص الملف |
+| 3 | [كتابة ملخصك](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | نظرة موجزة واختيارية عن التوافق مع الدور |
+| 4 | [النقاط والإنجازات](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | كيف تكتب أدلة لا أوصافاً وظيفية |
+| 5 | [الكلمات المفتاحية وقسم المهارات](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | أين توضع الكلمات المفتاحية وكيف تجدها |
+| 6 | [الخبرة والمشاريع والتعليم](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | دليل قسماً بقسم |
+| 7 | [تخصيص سيرتك الذاتية](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | استهداف وظيفة دون إعادة كتابة كل شيء |
+| 8 | [خطابات التقديم](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | متى تحتاج إليها وكيف تكتبها |
+| 9 | [قائمة التحقق النهائية والتقديم](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | التحقق قبل الإرسال وقواعد صيغة الملف |
 
 ______
 
 ## الوحدة 1: كيف تعمل أنظمة تتبع المتقدمين
 
-**[→ انتقل إلى الوحدة 1](/resume-optimization-course/ats-how-it-works/)**
+**[→ انتقل إلى الوحدة 1](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 يستخدم أصحاب العمل أنظمة التقديم بطرق مختلفة. بعضها يطبّق قواعد الإجابات المطلوبة، وبعضها يستخدم ميزات البحث أو المطابقة، وبعضها يعتمد على المراجعة اليدوية. يساعد الملف المقروء والتوافق الصادق مع الدور في كل حالة.
 
@@ -76,7 +78,7 @@ ______
 
 ## الوحدة 2: تنسيق السيرة الذاتية
 
-**[→ انتقل إلى الوحدة 2](/resume-optimization-course/resume-formatting/)**
+**[→ انتقل إلى الوحدة 2](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 قد تعطّل التخطيطات المعقدة استخراج النص أحياناً. قارن الملف المرئي بالنص المنسوخ واستخدم تخطيطاً بسيطاً عندما لا تستطيع اختبار نظام صاحب العمل.
 
@@ -90,7 +92,7 @@ ______
 
 ## الوحدة 3: كتابة ملخصك
 
-**[→ انتقل إلى الوحدة 3](/resume-optimization-course/writing-your-summary/)**
+**[→ انتقل إلى الوحدة 3](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 يمنح الملخص القارئ نظرة سريعة على عملك ذي الصلة. اذكر الدور والخبرة والدليل بمصطلحات الإعلان.
 
@@ -104,7 +106,7 @@ ______
 
 ## الوحدة 4: النقاط والإنجازات
 
-**[→ انتقل إلى الوحدة 4](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ انتقل إلى الوحدة 4](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 تمنح قوائم المهام العامة القراء دليلاً ضعيفاً على مساهمتك. أظهر ما فعلته **أنت**، والسياق، ونتيجة تستطيع شرحها.
 
@@ -118,7 +120,7 @@ ______
 
 ## الوحدة 5: الكلمات المفتاحية وقسم المهارات
 
-**[→ انتقل إلى الوحدة 5](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ انتقل إلى الوحدة 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 قارن مصطلحات الإعلان بخبرتك الحقيقية. أضف مصطلحاً محدداً عندما يصف بدقة عملاً قمت به. لا تضف أداة لم تستخدمها قط.
 
@@ -132,7 +134,7 @@ ______
 
 ## الوحدة 6: الخبرة والمشاريع والتعليم
 
-**[→ انتقل إلى الوحدة 6](/resume-optimization-course/experience-projects-education/)**
+**[→ انتقل إلى الوحدة 6](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 ينطوي كل قسم على خيارات بشأن المحتوى والترتيب والعمق. تغطي هذه الوحدة ما يجب تضمينه في كل قسم، وكيفية التعامل مع الفجوات والعمل التعاقدي، ومتى ترفع المشاريع فوق الخبرة.
 
@@ -145,7 +147,7 @@ ______
 
 ## الوحدة 7: تخصيص سيرتك الذاتية
 
-**[→ انتقل إلى الوحدة 7](/resume-optimization-course/tailoring-your-resume/)**
+**[→ انتقل إلى الوحدة 7](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 يساعد التخصيص القارئ على رؤية سبب توافق خبرتك مع دور محدد. حافظ على صدق الادعاءات واحتفظ بسيرة ذاتية رئيسية قابلة لإعادة الاستخدام.
 
@@ -159,7 +161,7 @@ ______
 
 ## الوحدة 8: خطابات التقديم
 
-**[→ انتقل إلى الوحدة 8](/resume-optimization-course/cover-letters/)**
+**[→ انتقل إلى الوحدة 8](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 اتبع تعليمات خطاب التقديم في الإعلان. عندما يكون الخطاب اختيارياً، وازن الوقت مقابل مقدار السياق ذي الصلة الذي تحتاج إلى شرحه. استخدم الخطاب لربط خبرتك بالدور.
 
@@ -173,7 +175,7 @@ ______
 
 ## الوحدة 9: قائمة التحقق النهائية والتقديم
 
-**[→ انتقل إلى الوحدة 9](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ انتقل إلى الوحدة 9](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 قبل أن تقدّم، شغّل قائمة التحقق قبل الإرسال. تغطي هذه الوحدة أيضاً طول السيرة الذاتية، وكيفية اتباع الصيغ المقبولة في الإعلان، والمراجعات الشائعة التي تستحق النظر.
 
@@ -196,6 +198,6 @@ ______
 
 ## ابدأ الدورة
 
-ابدأ بـ **[الوحدة 1: كيف تعمل أنظمة تتبع المتقدمين](/resume-optimization-course/ats-how-it-works/)** وتابع كل وحدة بالترتيب، أو انتقل إلى أي قسم تحتاجه أكثر باستخدام الجدول أعلاه.
+ابدأ بـ **[الوحدة 1: كيف تعمل أنظمة تتبع المتقدمين](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** وتابع كل وحدة بالترتيب، أو انتقل إلى أي قسم تحتاجه أكثر باستخدام الجدول أعلاه.
 
 تستغرق كل وحدة من 5 إلى 15 دقيقة للقراءة وتتضمن أمثلة عملية وقوائم تحقق يمكنك تطبيقها فوراً.

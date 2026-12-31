@@ -1,10 +1,10 @@
 ---
 title: "ਰਿਜ਼ਿਊਮ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ ਕੋਰਸ"
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "ਸਪਸ਼ਟ ਅਤੇ ਸੱਚਾ ਰਿਜ਼ਿਊਮ ਲਿਖਣ, ਫਾਈਲ ਦੀ ਪੜ੍ਹਨਯੋਗਤਾ ਜਾਂਚਣ, ਉਦਾਹਰਨਾਂ ਨੂੰ ਨੌਕਰੀ ਦੀ ਇਸ਼ਤਿਹਾਰ ਨਾਲ ਮਿਲਾਉਣ ਅਤੇ ਅਰਜ਼ੀ ਭੇਜਣ ਦੀ ਤਿਆਰੀ ਲਈ ਇੱਕ ਵਿਹਾਰਕ ਕੋਰਸ।"
+description: "ਆਪਣੇ ਤਜਰਬੇ ਦਾ ਸਹੀ ਵੇਰਵਾ ਦਿੰਦਿਆਂ ਰਿਜ਼ਿਊਮੇ ਲਿਖੋ, PDF ਅਤੇ Word ਫਾਈਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਕਾਲਪਨਿਕ ਅਰਜ਼ੀ ਦੇ ਦਸਤਾਵੇਜ਼ਾਂ ਨਾਲ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਾਉਣ ਦਾ ਅਭਿਆਸ ਕਰੋ।"
 genre: ["ਕਰੀਅਰ ਵਿਕਾਸ", "ਰਿਜ਼ਿਊਮ ਲਿਖਣਾ", "ਨੌਕਰੀ ਦੀ ਖੋਜ", "ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ", "ਉਤਪਾਦਕਤਾ"]
 tags: ["ਰਿਜ਼ਿਊਮ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ", "ATS ਰਿਜ਼ਿਊਮ", "ਰਿਜ਼ਿਊਮ ਲਿਖਣ ਦਾ ਕੋਰਸ", "ATS ਤੋਂ ਅੱਗੇ ਨਿਕਲੋ", "ਕੀਵਰਡ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ", "ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ", "ਕਵਰ ਲੈਟਰ", "ਨੌਕਰੀ ਖੋਜ ਕੋਰਸ", "ਕਰੀਅਰ ਵਿਕਾਸ", "ਰਿਜ਼ਿਊਮ ਸੁਝਾਅ", "ਅਪਲੀਕੈਂਟ ਟ੍ਰੈਕਿੰਗ ਸਿਸਟਮ", "ਰਿਜ਼ਿਊਮ ਕੋਰਸ", "AI ਰਿਜ਼ਿਊਮ", "ATS Resume Improver", "ਰਿਜ਼ਿਊਮ ਕੀਵਰਡ", "ਰਿਜ਼ਿਊਮ ਬੁਲੇਟ ਪੁਆਇੰਟ", "ਕਵਰ ਲੈਟਰ ਲਿਖਣਾ", "ਰਿਜ਼ਿਊਮ ਢਾਲਣਾ", "ਰਿਜ਼ਿਊਮ ਚੈੱਕਲਿਸਟ", "ਇੰਟਰਵਿਊ ਦੀ ਤਿਆਰੀ"]
 course_landing: true
@@ -44,23 +44,25 @@ ______
 
 ## ਕੋਰਸ ਦੇ ਮਾਡਿਊਲ
 
+ਪਾਠ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ। ਮਾਡਿਊਲ 2 ਵਿੱਚ Word ਫਾਈਲ ਦੀ ਇੱਕ ਕਾਪੀ ਵਿੱਚ ਲੁਕੀਆਂ ਟਿੱਪਣੀਆਂ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਜਾਂਚ ਕਰੋ। ਦੇਖੋ ਕਿ ਨਿਰਯਾਤ ਕੀਤੀ PDF ਪੜ੍ਹਨੀ ਸੌਖੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਮਾਡਿਊਲ 9 ਵਿੱਚ ਕਾਲਪਨਿਕ ਦਸਤਾਵੇਜ਼ਾਂ ਨਾਲ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਾਉਣ ਦਾ ਅਭਿਆਸ ਕਰੋ। ਰਸੀਦ ਉੱਤੇ ਦਿੱਤਾ ਅਸਾਮੀ ਨੰਬਰ ਇਸ਼ਤਿਹਾਰ ਦੇ ਨੰਬਰ ਨਾਲ ਮਿਲਾਓ ਅਤੇ ਜਾਂਚੋ ਕਿ ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ ਜਮ੍ਹਾਂ ਹੋ ਚੁੱਕੀ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ ਜਾਂ ਨਹੀਂ।
+
 | # | ਮਾਡਿਊਲ | ਤੁਸੀਂ ਕੀ ਸਿੱਖੋਗੇ |
 |---|--------|---------------|
-| 1 | [ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ](/resume-optimization-course/ats-how-it-works/) | ਅਰਜ਼ੀ ਦਾਖਲਾ, ਪਾਰਸਿੰਗ ਅਤੇ ਰੁਜ਼ਗਾਰ ਦੇਣ ਵਾਲਿਆਂ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਕਿਵੇਂ ਵੱਖਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ |
-| 2 | [ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ](/resume-optimization-course/resume-formatting/) | ਪੜ੍ਹਨ ਯੋਗ ਲੇਆਉਟ ਅਤੇ ਫਾਈਲ ਜਾਂਚਾਂ |
-| 3 | [ਆਪਣਾ ਸਾਰ ਲਿਖਣਾ](/resume-optimization-course/writing-your-summary/) | ਭੂਮਿਕਾ ਦੇ ਮੇਲ ਦਾ ਸੰਖੇਪ, ਚੋਣਵਾਂ ਜਾਇਜ਼ਾ |
-| 4 | [ਬੁਲੇਟ ਪੁਆਇੰਟ ਅਤੇ ਪ੍ਰਾਪਤੀਆਂ](/resume-optimization-course/bullet-points-and-accomplishments/) | ਕੰਮ ਦੇ ਵੇਰਵੇ ਨਹੀਂ, ਸਬੂਤ ਕਿਵੇਂ ਲਿਖਣੇ ਹਨ |
-| 5 | [ਕੀਵਰਡ ਅਤੇ ਹੁਨਰ ਭਾਗ](/resume-optimization-course/keywords-and-skills-section/) | ਕੀਵਰਡ ਕਿੱਥੇ ਰੱਖਣੇ ਹਨ ਅਤੇ ਕਿਵੇਂ ਲੱਭਣੇ ਹਨ |
-| 6 | [ਤਜਰਬਾ, ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਸਿੱਖਿਆ](/resume-optimization-course/experience-projects-education/) | ਹਰ ਭਾਗ ਲਈ ਵੱਖਰੀ ਗਾਈਡ |
-| 7 | [ਆਪਣਾ ਰਿਜ਼ਿਊਮ ਢਾਲਣਾ](/resume-optimization-course/tailoring-your-resume/) | ਸਭ ਕੁਝ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ ਕਿਸੇ ਨੌਕਰੀ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣਾ |
-| 8 | [ਕਵਰ ਲੈਟਰ](/resume-optimization-course/cover-letters/) | ਕਦੋਂ ਲੋੜੀਂਦਾ ਹੈ ਅਤੇ ਕਿਵੇਂ ਲਿਖਣਾ ਹੈ |
-| 9 | [ਅੰਤਿਮ ਚੈੱਕਲਿਸਟ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਨਾ](/resume-optimization-course/final-checklist-and-submission/) | ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਅਤੇ ਫਾਈਲ ਫਾਰਮੈਟ ਦੇ ਨਿਯਮ |
+| 1 | [ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | ਅਰਜ਼ੀ ਦਾਖਲਾ, ਪਾਰਸਿੰਗ ਅਤੇ ਰੁਜ਼ਗਾਰ ਦੇਣ ਵਾਲਿਆਂ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਕਿਵੇਂ ਵੱਖਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ |
+| 2 | [ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | ਪੜ੍ਹਨ ਯੋਗ ਲੇਆਉਟ ਅਤੇ ਫਾਈਲ ਜਾਂਚਾਂ |
+| 3 | [ਆਪਣਾ ਸਾਰ ਲਿਖਣਾ](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | ਭੂਮਿਕਾ ਦੇ ਮੇਲ ਦਾ ਸੰਖੇਪ, ਚੋਣਵਾਂ ਜਾਇਜ਼ਾ |
+| 4 | [ਬੁਲੇਟ ਪੁਆਇੰਟ ਅਤੇ ਪ੍ਰਾਪਤੀਆਂ](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | ਕੰਮ ਦੇ ਵੇਰਵੇ ਨਹੀਂ, ਸਬੂਤ ਕਿਵੇਂ ਲਿਖਣੇ ਹਨ |
+| 5 | [ਕੀਵਰਡ ਅਤੇ ਹੁਨਰ ਭਾਗ](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | ਕੀਵਰਡ ਕਿੱਥੇ ਰੱਖਣੇ ਹਨ ਅਤੇ ਕਿਵੇਂ ਲੱਭਣੇ ਹਨ |
+| 6 | [ਤਜਰਬਾ, ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਸਿੱਖਿਆ](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | ਹਰ ਭਾਗ ਲਈ ਵੱਖਰੀ ਗਾਈਡ |
+| 7 | [ਆਪਣਾ ਰਿਜ਼ਿਊਮ ਢਾਲਣਾ](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | ਸਭ ਕੁਝ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ ਕਿਸੇ ਨੌਕਰੀ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣਾ |
+| 8 | [ਕਵਰ ਲੈਟਰ](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | ਕਦੋਂ ਲੋੜੀਂਦਾ ਹੈ ਅਤੇ ਕਿਵੇਂ ਲਿਖਣਾ ਹੈ |
+| 9 | [ਅੰਤਿਮ ਚੈੱਕਲਿਸਟ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਨਾ](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਅਤੇ ਫਾਈਲ ਫਾਰਮੈਟ ਦੇ ਨਿਯਮ |
 
 ______
 
 ## ਮਾਡਿਊਲ 1: ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ
 
-**[→ ਮਾਡਿਊਲ 1 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/ats-how-it-works/)**
+**[→ ਮਾਡਿਊਲ 1 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)**
 
 ਰੁਜ਼ਗਾਰ ਦੇਣ ਵਾਲੇ ਅਰਜ਼ੀ ਸਿਸਟਮ ਵੱਖ-ਵੱਖ ਤਰੀਕਿਆਂ ਨਾਲ ਵਰਤਦੇ ਹਨ। ਕੁਝ ਲਾਜ਼ਮੀ ਜਵਾਬ ਦੇ ਨਿਯਮ ਲਾਗੂ ਕਰਦੇ ਹਨ, ਕੁਝ ਖੋਜ ਜਾਂ ਮਿਲਾਨ ਦੀਆਂ ਸੁਵਿਧਾਵਾਂ ਵਰਤਦੇ ਹਨ, ਅਤੇ ਕੁਝ ਹੱਥੀ ਸਮੀਖਿਆ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਨ। ਪੜ੍ਹਨ ਯੋਗ ਫਾਈਲ ਅਤੇ ਇਮਾਨਦਾਰ ਭੂਮਿਕਾ ਮੇਲ ਹਰ ਹਾਲ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।
 
@@ -76,7 +78,7 @@ ______
 
 ## ਮਾਡਿਊਲ 2: ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ
 
-**[→ ਮਾਡਿਊਲ 2 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/resume-formatting/)**
+**[→ ਮਾਡਿਊਲ 2 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/resume-formatting/)**
 
 ਗੁੰਝਲਦਾਰ ਲੇਆਉਟ ਕਈ ਵਾਰ ਟੈਕਸਟ ਦੀ ਕਢਾਈ ਵਿੱਚ ਰੁਕਾਵਟ ਪਾਉਂਦੇ ਹਨ। ਦਿਖਣ ਵਾਲੀ ਫਾਈਲ ਦੀ ਕਾਪੀ ਕੀਤੇ ਟੈਕਸਟ ਨਾਲ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਜਦੋਂ ਰੁਜ਼ਗਾਰ ਦੇਣ ਵਾਲੇ ਦਾ ਸਿਸਟਮ ਜਾਂਚ ਨਾ ਸਕੋ ਤਾਂ ਸਧਾਰਨ ਲੇਆਉਟ ਵਰਤੋ।
 
@@ -90,7 +92,7 @@ ______
 
 ## ਮਾਡਿਊਲ 3: ਆਪਣਾ ਸਾਰ ਲਿਖਣਾ
 
-**[→ ਮਾਡਿਊਲ 3 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/writing-your-summary/)**
+**[→ ਮਾਡਿਊਲ 3 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/)**
 
 ਸਾਰ ਪਾਠਕ ਨੂੰ ਤੁਹਾਡੇ ਸੰਬੰਧਿਤ ਕੰਮ ਦੀ ਛੇਤੀ ਝਲਕ ਦਿੰਦਾ ਹੈ। ਭੂਮਿਕਾ, ਤਜਰਬਾ ਅਤੇ ਸਬੂਤ ਇਸ਼ਤਿਹਾਰ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਦੱਸੋ।
 
@@ -104,7 +106,7 @@ ______
 
 ## ਮਾਡਿਊਲ 4: ਬੁਲੇਟ ਪੁਆਇੰਟ ਅਤੇ ਪ੍ਰਾਪਤੀਆਂ
 
-**[→ ਮਾਡਿਊਲ 4 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/bullet-points-and-accomplishments/)**
+**[→ ਮਾਡਿਊਲ 4 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/)**
 
 ਆਮ ਡਿਊਟੀ ਸੂਚੀਆਂ ਪਾਠਕ ਨੂੰ ਤੁਹਾਡੇ ਯੋਗਦਾਨ ਦਾ ਘੱਟ ਸਬੂਤ ਦਿੰਦੀਆਂ ਹਨ। ਦਿਖਾਓ ਕਿ **ਤੁਸੀਂ** ਕੀ ਕੀਤਾ, ਕੀ ਸੰਦਰਭ ਸੀ, ਅਤੇ ਕੀ ਨਤੀਜਾ ਨਿੱਕਲਿਆ ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਸਮਝਾ ਸਕਦੇ ਹੋ।
 
@@ -118,7 +120,7 @@ ______
 
 ## ਮਾਡਿਊਲ 5: ਕੀਵਰਡ ਅਤੇ ਹੁਨਰ ਭਾਗ
 
-**[→ ਮਾਡਿਊਲ 5 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/keywords-and-skills-section/)**
+**[→ ਮਾਡਿਊਲ 5 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
 ਇਸ਼ਤਿਹਾਰ ਦੇ ਸ਼ਬਦਾਂ ਦੀ ਤੁਲਨਾ ਆਪਣੇ ਅਸਲ ਤਜਰਬੇ ਨਾਲ ਕਰੋ। ਜਦੋਂ ਕੋਈ ਖਾਸ ਸ਼ਬਦ ਉਸ ਕੰਮ ਦਾ ਸਹੀ ਵਰਣਨ ਕਰਦਾ ਹੈ ਜੋ ਤੁਸੀਂ ਕੀਤਾ, ਤਾਂ ਉਹ ਸ਼ਬਦ ਜੋੜੋ। ਅਜਿਹਾ ਟੂਲ ਨਾ ਜੋੜੋ ਜੋ ਤੁਸੀਂ ਕਦੇ ਵਰਤਿਆ ਨਹੀਂ।
 
@@ -132,7 +134,7 @@ ______
 
 ## ਮਾਡਿਊਲ 6: ਤਜਰਬਾ, ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਸਿੱਖਿਆ
 
-**[→ ਮਾਡਿਊਲ 6 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/experience-projects-education/)**
+**[→ ਮਾਡਿਊਲ 6 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/)**
 
 ਹਰ ਭਾਗ ਵਿੱਚ ਸਮੱਗਰੀ, ਕ੍ਰਮ ਅਤੇ ਡੂੰਘਾਈ ਦੀਆਂ ਚੋਣਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਇਹ ਮਾਡਿਊਲ ਦੱਸਦਾ ਹੈ ਕਿ ਹਰ ਭਾਗ ਵਿੱਚ ਕੀ ਰੱਖਣਾ ਹੈ, ਵਿਰਾਮ ਅਤੇ ਠੇਕੇ ਦੇ ਕੰਮ ਨਾਲ ਕਿਵੇਂ ਨਜਿੱਠਣਾ ਹੈ, ਅਤੇ ਕਦੋਂ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਤਜਰਬੇ ਤੋਂ ਉੱਪਰ ਰੱਖਣਾ ਹੈ।
 
@@ -145,7 +147,7 @@ ______
 
 ## ਮਾਡਿਊਲ 7: ਆਪਣਾ ਰਿਜ਼ਿਊਮ ਢਾਲਣਾ
 
-**[→ ਮਾਡਿਊਲ 7 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/tailoring-your-resume/)**
+**[→ ਮਾਡਿਊਲ 7 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/)**
 
 ਢਾਲਣਾ ਪਾਠਕ ਨੂੰ ਦਿਖਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ ਕਿ ਤੁਹਾਡਾ ਤਜਰਬਾ ਖਾਸ ਭੂਮਿਕਾ ਲਈ ਕਿਉਂ ਢੁੱਕਦਾ ਹੈ। ਦਾਅਵੇ ਸੱਚੇ ਰੱਖੋ ਅਤੇ ਦੁਬਾਰਾ ਵਰਤਣ ਯੋਗ ਮੁੱਖ ਰਿਜ਼ਿਊਮ ਸੰਭਾਲ ਕੇ ਰੱਖੋ।
 
@@ -159,7 +161,7 @@ ______
 
 ## ਮਾਡਿਊਲ 8: ਕਵਰ ਲੈਟਰ
 
-**[→ ਮਾਡਿਊਲ 8 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/cover-letters/)**
+**[→ ਮਾਡਿਊਲ 8 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/cover-letters/)**
 
 ਇਸ਼ਤਿਹਾਰ ਦੀਆਂ ਕਵਰ ਲੈਟਰ ਹਦਾਇਤਾਂ ਮੰਨੋ। ਜਦੋਂ ਲੈਟਰ ਚੋਣਵਾਂ ਹੋਵੇ, ਤਾਂ ਸਮੇਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ ਕਿ ਤੁਹਾਨੂੰ ਕਿੰਨਾ ਸੰਬੰਧਿਤ ਸੰਦਰਭ ਸਮਝਾਉਣਾ ਹੈ। ਲੈਟਰ ਦੀ ਵਰਤੋਂ ਆਪਣੇ ਤਜਰਬੇ ਨੂੰ ਭੂਮਿਕਾ ਨਾਲ ਜੋੜਨ ਲਈ ਕਰੋ।
 
@@ -173,7 +175,7 @@ ______
 
 ## ਮਾਡਿਊਲ 9: ਅੰਤਿਮ ਚੈੱਕਲਿਸਟ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਨਾ
 
-**[→ ਮਾਡਿਊਲ 9 ਉੱਤੇ ਜਾਓ](/resume-optimization-course/final-checklist-and-submission/)**
+**[→ ਮਾਡਿਊਲ 9 ਉੱਤੇ ਜਾਓ](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/)**
 
 ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਭੇਜਣ-ਪੂਰਵ ਚੈੱਕਲਿਸਟ ਚਲਾਓ। ਇਹ ਮਾਡਿਊਲ ਰਿਜ਼ਿਊਮ ਦੀ ਲੰਬਾਈ, ਇਸ਼ਤਿਹਾਰ ਦੁਆਰਾ ਸਵੀਕਾਰ ਕੀਤੇ ਫਾਰਮੈਟ ਕਿਵੇਂ ਮੰਨਣੇ ਹਨ, ਅਤੇ ਵਿਚਾਰਨ ਯੋਗ ਆਮ ਸੋਧਾਂ ਵੀ ਕਵਰ ਕਰਦਾ ਹੈ।
 
@@ -196,6 +198,6 @@ ______
 
 ## ਕੋਰਸ ਸ਼ੁਰੂ ਕਰੋ
 
-**[ਮਾਡਿਊਲ 1: ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ](/resume-optimization-course/ats-how-it-works/)** ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ ਹਰ ਮਾਡਿਊਲ ਕ੍ਰਮ ਨਾਲ ਪੂਰਾ ਕਰੋ, ਜਾਂ ਉੱਪਰ ਦਿੱਤੀ ਸਾਰਣੀ ਵਰਤ ਕੇ ਸਿੱਧਾ ਉਸ ਭਾਗ ਉੱਤੇ ਜਾਓ ਜਿਸ ਦੀ ਤੁਹਾਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਲੋੜ ਹੈ।
+**[ਮਾਡਿਊਲ 1: ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/)** ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ ਹਰ ਮਾਡਿਊਲ ਕ੍ਰਮ ਨਾਲ ਪੂਰਾ ਕਰੋ, ਜਾਂ ਉੱਪਰ ਦਿੱਤੀ ਸਾਰਣੀ ਵਰਤ ਕੇ ਸਿੱਧਾ ਉਸ ਭਾਗ ਉੱਤੇ ਜਾਓ ਜਿਸ ਦੀ ਤੁਹਾਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਲੋੜ ਹੈ।
 
 ਹਰ ਮਾਡਿਊਲ ਪੜ੍ਹਨ ਵਿੱਚ 5–15 ਮਿੰਟ ਲੈਂਦਾ ਹੈ ਅਤੇ ਵਿਹਾਰਕ ਉਦਾਹਰਨਾਂ ਤੇ ਚੈੱਕਲਿਸਟ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ ਜੋ ਤੁਸੀਂ ਤੁਰੰਤ ਵਰਤ ਸਕਦੇ ਹੋ।
