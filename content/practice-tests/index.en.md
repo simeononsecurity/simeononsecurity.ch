@@ -34,6 +34,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)   |  Practice test for CompTIA's SecurityX (CAS-005) certification. |
 | [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |
+| [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. |
 | [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)   |  Practice test for CompTIA's SecOT+ (SOT-001) certification. |
 
 | Cisco Certification Practice Tests           | Description                       |
@@ -74,6 +75,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 ### [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)
 ### [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/)
 ### [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)
+### [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/)
 ### [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)
 
 ## Cisco Certification Practice Tests

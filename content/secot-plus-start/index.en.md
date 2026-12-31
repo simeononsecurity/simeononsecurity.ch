@@ -49,6 +49,8 @@ The mapping follows the final objective titles at the numbered-topic level. Chec
 
 The practice bank contains 765 questions. The 45 final-outline additions cover 15 concepts, including control acceptance criteria, auditability and incident data collection. Use the bank to check recall, and use the lesson cases to check whether you select and verify controls under operational constraints.
 
+The [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) adds one scenario for each of the 31 numbered objectives. Use supplied records to practice safety, authorization, verification and recovery decisions.
+
 ## Resources
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
