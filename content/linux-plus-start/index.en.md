@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Linux+ XK0-006 Course and Lab Path"
+title: "CompTIA Linux+ V8 (XK0-006) Course and Labs"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build a disposable Ubuntu 24.04 Linux+ XK0-006 lab. Practice system management, services, security, scripting, and fault recovery with evidence."
+description: "Build an Ubuntu 24.04 lab, interpret storage and recovery reports, and practice all 29 Linux+ XK0-006 objectives."
 genre: ["CompTIA Linux+ Course", "Linux Certification", "System Administration", "Linux Security", "Shell Scripting", "CompTIA Certification", "DevOps", "Container Technologies", "Linux Troubleshooting", "Open Source"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux", "system administration", "shell scripting", "bash", "security", "containers", "Docker", "Kubernetes", "automation", "troubleshooting", "file systems", "permissions", "networking", "CompTIA certification", "open source"]
 course_landing: true
@@ -81,6 +81,8 @@ Start from a clean snapshot named `linuxplus-base`. Create a private evidence di
 3. **Security:** set file ownership and permissions on a disposable directory. Test allowed and denied access from two lab identities. Check host firewall status before a rule change. Maintain console access and a rollback route.
 4. **Automation:** write a shell script that checks a named service and records a timestamp. Run it twice against the same state, capture output and exit codes, and verify it does not duplicate or overwrite unrelated data.
 5. **Troubleshooting:** inject a safe fault on a disposable service, such as an invalid path in a lab unit. Record the symptom, gather status and logs, repair the path, and demonstrate a successful restart. Restore the baseline snapshot when done.
+
+Use the [storage performance worksheet](/linux-plus/linux-system-management/#compare-storage-latency-and-throughput-13) and [XFS recovery report](/linux-plus/linux-system-management/#interpret-an-xfs-recovery-report-13) before working with storage tools. Both use supplied records. Keep your worksheet decisions separate from tests you run in the VM.
 
 ## Check Your Work
 

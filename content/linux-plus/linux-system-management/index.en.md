@@ -1,6 +1,7 @@
 ---
 title: "Linux+ XK0-006 System Management"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Linux system management for the CompTIA Linux+ XK0-006 exam. Learn file management, storage and LVM, networking, processes, systemd services, package management, users, cron, and boot loaders with real command examples."
@@ -220,6 +221,23 @@ A virtual disk grew by 20 GiB, but the application sees no extra space. **Compar
 
 **Filesystem choice** affects recovery. Btrfs supports copy-on-write snapshots. A tmpfs mount holds temporary data in virtual memory and loses contents on unmount. For software RAID, compare **`/proc/mdstat`** with the expected members. Reserve **`fio`** workload tests for scratch storage. Run filesystem-specific repairs such as **`xfs_repair`** only on a verified, unmounted recovery target with a backup.
 
+### Compare storage latency and throughput (1.3)
+
+Two fictional `fio` read reports use the same scratch workload, I/O size, queue depth, cache settings and duration. The acceptance criteria are at least 100 MiB/s and a 99th-percentile completion latency at or below 8 ms.
+
+| Report | Read bandwidth | 99th-percentile completion latency |
+|---|---:|---:|
+| Before | 112 MiB/s | 6,000 μs |
+| After | 144 MiB/s | 11,000 μs |
+
+Divide the reported microseconds by 1,000 to compare with the millisecond target. The newer run meets the bandwidth target and misses the latency target by 3 ms. Hold the change and repeat the same workload while checking queue depth and background I/O. Record the reported `clat` percentile separately from total latency, which includes submission time. [fio output documentation](https://fio.readthedocs.io/en/latest/fio_doc.html#interpreting-the-output)
+
+### Interpret an XFS recovery report (1.3)
+
+A recovery ticket names an XFS volume. The mount inventory still lists the production filesystem as mounted, and the backup custodian has verified a separate offline copy. Leave the production mount alone. Confirm the recovery copy's device identity and mount state before requesting a no-modify assessment with `xfs_repair -n` on that unmounted copy.
+
+If the report stops with a dirty log, mark the assessment incomplete. Preserve its output and hand the copy to the recovery owner for an approved log replay plan. A dirty log assessment gives no evidence that the filesystem is clean. [XFS repair manual](https://man7.org/linux/man-pages/man8/xfs_repair.8.html)
+
 ## Mounting and /etc/fstab
 
 **mount** attaches a filesystem to a directory, and **umount** detaches it:
@@ -305,6 +323,8 @@ ss -tulpn        # TCP/UDP listening ports with process names
 ### Verify a network change (1.4)
 
 **Read `nmconnect` as an exam-outline label.** The outline supplies the label alone. Use the documented `nmcli` profile and device checks below.
+
+NetworkManager documents `nmtui connect` and `nmtui-connect` as entry points to its text-mode connection selector. CompTIA's PDF leaves the intended meaning of `nmconnect` unspecified. In a supplied profile inventory, a stored `lab-secondary` record without a matching active connection is evidence of a saved profile only. Use the selector for profile activation in a disposable lab, then verify the active state with `nmcli`. [NetworkManager nmtui manual](https://networkmanager.dev/docs/api/latest/nmtui.html)
 
 The XK0-006 outline lists `nmconnect` under NetworkManager. For profile checks, use the commands in the NetworkManager manual. `nmcli connection show` lists profiles held in memory or on disk. `nmcli connection show --active` limits the result to active profiles. If `lab-secondary` appears in the first list only, its presence gives no evidence of use by the interface. Use `nmcli device status` and `ip route` to check the interface and routing state. [NetworkManager manual](https://networkmanager.dev/docs/api/latest/nmcli.html)
 
