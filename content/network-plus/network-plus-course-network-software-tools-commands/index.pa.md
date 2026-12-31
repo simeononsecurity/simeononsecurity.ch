@@ -140,6 +140,17 @@ ______
 4. ਰਸਤਾ ਟ੍ਰੇਸ ਕਰੋ ਅਤੇ ਸਥਾਨਕ ਪੋਰਟਾਂ ਉੱਤੇ ਸੁਣਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਵੇਖੋ। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. ਪੈਕੇਟ ਕੈਪਚਰ ਤੋਂ ਪਹਿਲਾਂ ਸਵਾਲ ਅਤੇ ਦਾਇਰਾ ਤੈਅ ਕਰੋ। (Wireshark, `tcpdump`)
 
+## ਸਵਾਲ ਅਨੁਸਾਰ ਟੂਲ ਚੁਣੋ
+
+| ਸਵਾਲ | ਪਹਿਲਾ ਟੂਲ | ਅਗਲੀ ਜਾਂਚ |
+|---|---|---|
+| **ਕੀ ਹੋਸਟ ਦੀਆਂ ਸਥਾਨਕ ਸੈਟਿੰਗਾਂ ਸਹੀ ਹਨ?** | `ipconfig`, `ip`, `ifconfig` | ਪਤਾ, ਪ੍ਰੀਫਿਕਸ, ਗੇਟਵੇ ਅਤੇ DNS ਨੂੰ ਨੈੱਟਵਰਕ ਯੋਜਨਾ ਨਾਲ ਮਿਲਾਓ। |
+| **ਕੀ ਮੰਜ਼ਿਲ ਲਈ ਰੂਟ ਹੈ?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | ਮੇਲ ਖਾਂਦਾ ਪ੍ਰੀਫਿਕਸ ਅਤੇ ਅਗਲਾ ਹੌਪ ਵੇਖੋ। ਮਾਰਗ ਦੀ ਜਾਂਚ ਕਰ ਕੇ ਵੇਖੋ ਕਿ ਕਿਹੜੇ ਹੌਪ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। |
+| **ਕੀ DNS ਜਵਾਬ ਦਿੰਦਾ ਹੈ?** | `nslookup`, `dig` | ਕਿਸੇ ਜਾਣੇ-ਪਛਾਣੇ ਰਿਜ਼ਾਲਵਰ ਨੂੰ ਪੁੱਛੋ ਅਤੇ ਅਧਿਕਾਰਤ ਸਰਵਰ ਦੇ ਜਵਾਬ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। |
+| **ਸਥਾਨਕ ਪੋਰਟ ਉੱਤੇ ਕਿਹੜੀ ਸੇਵਾ ਕੁਨੈਕਸ਼ਨ ਦੀ ਉਡੀਕ ਕਰ ਰਹੀ ਹੈ?** | `netstat`, `ss` | ਪੋਰਟ ਨਾਲ ਜੁੜੀ ਪ੍ਰਕਿਰਿਆ ਲੱਭੋ ਅਤੇ ਸੇਵਾ ਦੇ ਜ਼ਿੰਮੇਵਾਰ ਵਿਅਕਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ। |
+| **ਇੰਟਰਫੇਸ ਵਿੱਚੋਂ ਕੀ ਲੰਘਿਆ?** | Wireshark, `tcpdump` | ਛੋਟਾ ਕੈਪਚਰ pcapng ਫਾਰਮੈਟ ਵਿੱਚ ਸੰਭਾਲੋ ਅਤੇ ਫਿਲਟਰ ਦਰਜ ਕਰੋ। |
+| **ਕਿਹੜੇ ਹੋਸਟ ਸੇਵਾ ਦਿੰਦੇ ਹਨ?** | Nmap | ਜਾਂਚ ਨੂੰ ਸਿਰਫ਼ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਸਿਸਟਮਾਂ ਤੱਕ ਸੀਮਤ ਰੱਖੋ। |
+
 ਤੀਜਾ ਹੌਪ ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ। ਚੌਥਾ ਹੌਪ ਤੇ ਮੰਜ਼ਿਲ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਇਸ ਰਿਕਾਰਡ ਵਿੱਚ ਪੈਕੇਟ ਅੱਗੇ ਗਏ। ਕੁਝ ਰਾਊਟਰ ICMP ਜਵਾਬ ਸੀਮਤ ਕਰਦੇ ਹਨ। ਖ਼ਰਾਬੀ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਸੇਵਾ ਪਰਖੋ। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

@@ -140,6 +140,17 @@ ______
 4. تتبّع المسار وحدد العمليات التي تستمع على المنافذ المحلية. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. حدّد السؤال ونطاق الالتقاط قبل حفظ الحزم. (Wireshark, `tcpdump`)
 
+## اختيار الأداة حسب السؤال
+
+| السؤال | الأداة الأولى | التحقق التالي |
+|---|---|---|
+| **هل إعدادات المضيف المحلية صحيحة؟** | `ipconfig`, `ip`, `ifconfig` | قارن العنوان والبادئة والبوابة وإعدادات DNS بمخطط الشبكة. |
+| **هل يوجد مسار إلى الوجهة؟** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | تحقق من البادئة المطابقة والقفزة التالية. استخدم تتبع المسار لرصد القفزات التي تستجيب. |
+| **هل يجيب DNS؟** | `nslookup`, `dig` | استعلم من محلّل معروف وقارن الإجابة بإجابة الخادم الموثوق للنطاق. |
+| **أي خدمة تستمع محليًا؟** | `netstat`, `ss` | اربط المنفذ بالعملية وتحقق من مسؤول الخدمة. |
+| **ما الذي عبر الواجهة؟** | Wireshark, `tcpdump` | احفظ التقاطًا قصيرًا بتنسيق pcapng وسجّل المرشّح. |
+| **ما المضيفون الذين يتيحون الخدمة؟** | Nmap | اقتصر على الأنظمة المصرّح بفحصها. |
+
 لا ترد القفزة الثالثة، بينما ترد الرابعة والوجهة. استمر تمرير الحركة في هذا السجل. تحد بعض الموجّهات من إجابات ICMP. اختبر الخدمة نفسها قبل إعلان انقطاع. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

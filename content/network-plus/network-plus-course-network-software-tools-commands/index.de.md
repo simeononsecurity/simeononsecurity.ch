@@ -140,6 +140,17 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme verfügen oft über um
 4. Verfolgen Sie den Pfad und ordnen Sie lokale Ports den lauschenden Prozessen zu. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Legen Sie Frage und Umfang vor dem Paketmitschnitt fest. (Wireshark, `tcpdump`)
 
+## Werkzeug nach Fragestellung wählen
+
+| Frage | Erstes Werkzeug | Nächste Prüfung |
+|---|---|---|
+| **Stimmen die lokalen Einstellungen des Hosts?** | `ipconfig`, `ip`, `ifconfig` | Vergleiche Adresse, Präfix, Gateway und DNS mit dem Netzplan. |
+| **Gibt es eine Route zum Ziel?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Prüfe das passende Präfix und den nächsten Hop. Eine Pfadverfolgung zeigt, welche Hops antworten. |
+| **Antwortet DNS?** | `nslookup`, `dig` | Frage einen bekannten Resolver ab und vergleiche die Antwort mit der des autoritativen Servers. |
+| **Welcher Dienst lauscht lokal?** | `netstat`, `ss` | Ordne den Port einem Prozess zu und bestätige, wer für den Dienst zuständig ist. |
+| **Welche Pakete liefen über die Schnittstelle?** | Wireshark, `tcpdump` | Speichere einen kurzen Mitschnitt im Format pcapng und dokumentiere den Filter. |
+| **Welche Hosts bieten den Dienst an?** | Nmap | Beschränke die Prüfung auf freigegebene Systeme. |
+
 Hop drei antwortet nicht, Hop vier und das Ziel antworten. Im Beispiel wurden Pakete weitergeleitet. Router können ICMP-Antworten begrenzen. Prüfen Sie den Dienst selbst, bevor Sie einen Ausfall melden. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

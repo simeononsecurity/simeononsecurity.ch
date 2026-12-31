@@ -140,6 +140,17 @@ Las herramientas de software de red y las utilidades de línea de comandos suele
 4. Traza el camino e identifica qué procesos escuchan en los puertos locales. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Define la pregunta y el alcance antes de capturar paquetes. (Wireshark, `tcpdump`)
 
+## Elegir la herramienta según la pregunta
+
+| Pregunta | Primera herramienta | Verificación posterior |
+|---|---|---|
+| **¿Es válida la configuración local del equipo?** | `ipconfig`, `ip`, `ifconfig` | Compara la dirección, el prefijo, la puerta de enlace y el DNS con el plan de red. |
+| **¿Hay una ruta al destino?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Comprueba el prefijo coincidente y el siguiente salto. Traza el recorrido para observar qué saltos responden. |
+| **¿Responde el DNS?** | `nslookup`, `dig` | Consulta un resolvedor conocido y compara la respuesta con la del servidor autoritativo. |
+| **¿Qué servicio escucha localmente?** | `netstat`, `ss` | Asocia el puerto con un proceso y confirma quién se encarga del servicio. |
+| **¿Qué cruzó la interfaz?** | Wireshark, `tcpdump` | Guarda una captura breve en formato pcapng y anota el filtro. |
+| **¿Qué equipos exponen el servicio?** | Nmap | Limita la comprobación a los sistemas autorizados. |
+
 El salto tres no responde. El cuatro y el destino sí lo hacen. Los paquetes del registro avanzaron. Algunos routers limitan respuestas ICMP. Prueba el servicio antes de declarar un fallo. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

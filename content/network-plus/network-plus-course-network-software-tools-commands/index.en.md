@@ -112,7 +112,7 @@ Interpret each result narrowly. A successful ping proves a reply to ICMP from on
 | Question | First tool | Follow-up |
 |---|---|---|
 | **Does the host have valid local settings?** | `ipconfig`, `ip`, or `ifconfig` | Compare address, prefix, gateway, and DNS with the intended network. |
-| **Does the route exist?** | `route`, `ip route`, or `tracert` | Check the first failing hop and test from another network. |
+| **Does a route match the destination?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Check the matching prefix and next hop. Trace the path to see which hops respond. |
 | **Does DNS answer?** | `nslookup` or `dig` | Query a known resolver and compare an authoritative answer. |
 | **Which service listens locally?** | `netstat` or `ss` | Map the port to a process and confirm the service owner. |
 | **What crossed the interface?** | Wireshark or `tcpdump` | Save a short pcapng capture with a documented filter. |

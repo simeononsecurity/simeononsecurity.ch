@@ -140,6 +140,17 @@ ______
 4. रास्ता ट्रेस करें और स्थानीय पोर्ट पर सुन रहे प्रोसेस देखें। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. पैकेट कैप्चर से पहले सवाल और दायरा तय करें। (Wireshark, `tcpdump`)
 
+## सवाल के अनुसार उपकरण चुनें
+
+| सवाल | पहला उपकरण | अगली जाँच |
+|---|---|---|
+| **क्या होस्ट की स्थानीय सेटिंग सही हैं?** | `ipconfig`, `ip`, `ifconfig` | पते, प्रीफ़िक्स, गेटवे और DNS को नेटवर्क योजना से मिलाएँ। |
+| **क्या गंतव्य तक रूट है?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | मेल खाने वाला प्रीफ़िक्स और अगला हॉप जाँचें। पथ का पता लगाकर देखें कि कौन से हॉप जवाब देते हैं। |
+| **क्या DNS जवाब देता है?** | `nslookup`, `dig` | किसी ज्ञात रिज़ॉल्वर से पूछें और प्रामाणिक सर्वर के उत्तर से तुलना करें। |
+| **स्थानीय पोर्ट पर कौन सी सेवा सुन रही है?** | `netstat`, `ss` | पोर्ट से जुड़ी प्रक्रिया ढूँढें और सेवा के उत्तरदायी व्यक्ति की पुष्टि करें। |
+| **इंटरफ़ेस से क्या गुज़रा?** | Wireshark, `tcpdump` | pcapng प्रारूप में छोटा कैप्चर सहेजें और फ़िल्टर लिखें। |
+| **कौन से होस्ट सेवा उपलब्ध कराते हैं?** | Nmap | जाँच केवल अधिकृत सिस्टम तक सीमित रखें। |
+
 तीसरा हॉप जवाब नहीं देता, लेकिन चौथा हॉप और गंतव्य जवाब देते हैं। इस रिकॉर्ड का ट्रैफ़िक आगे गया। कुछ राउटर ICMP जवाब सीमित करते हैं। आउटेज बताने से पहले सेवा जाँचें। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

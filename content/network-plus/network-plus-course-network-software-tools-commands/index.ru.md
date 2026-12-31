@@ -140,6 +140,17 @@ ______
 4. Проследите путь и сопоставьте локальные порты с процессами. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. До захвата пакетов сформулируйте вопрос и ограничьте область. (Wireshark, `tcpdump`)
 
+## Выбор инструмента по задаче
+
+| Вопрос | Первый инструмент | Следующая проверка |
+|---|---|---|
+| **Верны ли локальные параметры узла?** | `ipconfig`, `ip`, `ifconfig` | Сверьте адрес, префикс, шлюз и настройки DNS со схемой сети. |
+| **Есть ли маршрут до назначения?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Проверьте подходящий префикс и следующий узел. Трассировка покажет, какие узлы отвечают. |
+| **Отвечает ли DNS?** | `nslookup`, `dig` | Опросите известный резолвер и сравните ответ с ответом авторитетного сервера. |
+| **Какая служба прослушивает локальный порт?** | `netstat`, `ss` | Сопоставьте порт с процессом и подтвердите, кто отвечает за службу. |
+| **Какие пакеты прошли через интерфейс?** | Wireshark, `tcpdump` | Сохраните короткий захват в формате pcapng и запишите фильтр. |
+| **Какие узлы предоставляют доступ к службе?** | Nmap | Проверяйте только разрешённые системы. |
+
 Третий узел не отвечает. Четвёртый и конечный узлы отвечают. Трафик этой трассировки был переслан дальше. Маршрутизаторы иногда ограничивают ответы ICMP. Проверьте работу службы, прежде чем сообщать об отказе. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

@@ -140,6 +140,17 @@ ______
 4. পথ অনুসরণ করুন ও স্থানীয় পোর্টে কোন প্রক্রিয়া শুনছে দেখুন। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. প্যাকেট ক্যাপচারের আগে প্রশ্ন ও কাজের সীমা ঠিক করুন। (Wireshark, `tcpdump`)
 
+## প্রশ্ন অনুযায়ী টুল বাছাই
+
+| প্রশ্ন | প্রথম টুল | পরবর্তী যাচাই |
+|---|---|---|
+| **হোস্টের স্থানীয় সেটিংস সঠিক কি?** | `ipconfig`, `ip`, `ifconfig` | ঠিকানা, প্রিফিক্স, গেটওয়ে ও DNS নেটওয়ার্ক পরিকল্পনার সঙ্গে মিলিয়ে দেখুন। |
+| **গন্তব্যের জন্য রুট আছে কি?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | মিলে যাওয়া প্রিফিক্স ও পরবর্তী হপ দেখুন। পথ অনুসরণ করে কোন হপ উত্তর দেয় তা দেখুন। |
+| **DNS উত্তর দেয় কি?** | `nslookup`, `dig` | পরিচিত রিজলভারকে জিজ্ঞাসা করুন এবং প্রামাণিক DNS উত্তরের সঙ্গে মিলিয়ে দেখুন। |
+| **স্থানীয়ভাবে কোন সার্ভিস সংযোগের অপেক্ষায় আছে?** | `netstat`, `ss` | পোর্টের সঙ্গে প্রসেসটি মিলিয়ে সার্ভিসের মালিক যাচাই করুন। |
+| **ইন্টারফেস দিয়ে কী গেছে?** | Wireshark, `tcpdump` | pcapng ফরম্যাটে সংক্ষিপ্ত ক্যাপচার সংরক্ষণ করুন এবং ফিল্টারটি লিখে রাখুন। |
+| **কোন হোস্টে সার্ভিসটি খোলা?** | Nmap | শুধু অনুমোদিত সিস্টেম পরীক্ষা করুন। |
+
 তৃতীয় হপ উত্তর দেয় না, কিন্তু চতুর্থ হপ ও গন্তব্য উত্তর দেয়। এই রেকর্ডে প্যাকেট সামনে গেছে। কিছু রাউটার ICMP উত্তর সীমিত করে। বিভ্রাট বলার আগে সেবাটি পরীক্ষা করুন। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

@@ -140,6 +140,17 @@ ______
 4. 追踪路径并找到监听本地端口的进程。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. 捕获数据包前先确定问题和范围。 (Wireshark, `tcpdump`)
 
+## 按问题选择工具
+
+| 要回答的问题 | 首选工具 | 后续核对 |
+|---|---|---|
+| **主机的本地设置是否正确？** | `ipconfig`, `ip`, `ifconfig` | 将地址、前缀、网关和 DNS 与网络规划核对。 |
+| **是否有通往目的地的路由？** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | 检查匹配的前缀和下一跳。跟踪路径以观察哪些跳点有响应。 |
+| **DNS 是否响应？** | `nslookup`, `dig` | 查询已知的解析器，并与权威服务器的应答比较。 |
+| **哪个服务正在本地监听？** | `netstat`, `ss` | 将端口与进程对应起来，并确认服务负责人。 |
+| **哪些数据包通过了接口？** | Wireshark, `tcpdump` | 将简短的抓包保存为 pcapng 格式，并记录过滤条件。 |
+| **哪些主机对外提供该服务？** | Nmap | 仅检查已获授权的系统。 |
+
 第三跳没有响应，第四跳和目的端却有响应。本记录中的转发继续进行。部分路由器会限制 ICMP 响应。报告故障前先验证服务本身。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

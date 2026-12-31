@@ -140,6 +140,17 @@ Uneltele software de rețea și utilitarele din linia de comandă dispun adesea 
 4. Urmărește traseul și asociază porturile locale cu procesele în ascultare. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Stabilește întrebarea și limitele înainte de capturarea pachetelor. (Wireshark, `tcpdump`)
 
+## Alege instrumentul potrivit întrebării
+
+| Întrebare | Primul instrument | Verificarea următoare |
+|---|---|---|
+| **Setările locale ale gazdei sunt corecte?** | `ipconfig`, `ip`, `ifconfig` | Compară adresa, prefixul, gateway-ul și DNS-ul cu planul rețelei. |
+| **Există o rută către destinație?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Verifică prefixul care se potrivește și următorul salt. Urmărește traseul pentru a vedea ce salturi răspund. |
+| **Răspunde DNS-ul?** | `nslookup`, `dig` | Interoghează un rezolvator cunoscut și compară răspunsul cu cel al serverului autoritativ. |
+| **Ce serviciu ascultă local?** | `netstat`, `ss` | Asociază portul cu procesul și confirmă cine răspunde de serviciu. |
+| **Ce a trecut prin interfață?** | Wireshark, `tcpdump` | Salvează o captură scurtă în format pcapng și notează filtrul. |
+| **Ce gazde expun serviciul?** | Nmap | Limitează verificarea la sistemele autorizate. |
+
 Al treilea salt tace. Al patrulea și destinația răspund. Traficul din acest exemplu a mers mai departe. Routerele limitează uneori răspunsurile ICMP. Testează serviciul înainte să declari o întrerupere. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

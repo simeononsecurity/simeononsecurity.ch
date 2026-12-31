@@ -140,6 +140,17 @@ Les eines de programari de xarxa i les utilitats de línia de comandes sovint di
 4. Traça el camí i comprova quins processos escolten als ports locals. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Defineix una pregunta i l’abast abans de capturar paquets. (Wireshark, `tcpdump`)
 
+## Tria de l’eina segons la pregunta
+
+| Pregunta | Primera eina | Comprovació posterior |
+|---|---|---|
+| **La configuració local de l’equip és correcta?** | `ipconfig`, `ip`, `ifconfig` | Compara l’adreça, el prefix, la passarel·la i el DNS amb el pla de xarxa. |
+| **Hi ha una ruta cap a la destinació?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Comprova el prefix coincident i el salt següent. Fes una traça per veure quins salts responen. |
+| **El DNS respon?** | `nslookup`, `dig` | Consulta un resolutor conegut i compara la resposta amb la del servidor autoritatiu. |
+| **Quin servei escolta localment?** | `netstat`, `ss` | Associa el port amb el procés i confirma qui és responsable del servei. |
+| **Què ha passat per la interfície?** | Wireshark, `tcpdump` | Desa una captura breu en format pcapng i anota el filtre. |
+| **Quins equips exposen el servei?** | Nmap | Limita la comprovació als sistemes autoritzats. |
+
 El salt tres no respon, però el quatre i la destinació sí. El trànsit d’aquest registre va continuar. Alguns encaminadors limiten respostes ICMP. Verifica el servei amb una petició pròpia abans d’informar d’una avaria. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

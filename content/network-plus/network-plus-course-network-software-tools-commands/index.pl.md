@@ -140,6 +140,17 @@ Narzędzia programowe i polecenia wiersza poleceń często mają obszerną dokum
 4. Prześledź trasę i sprawdź procesy nasłuchujące na portach lokalnych. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Określ pytanie i zakres przed rejestracją pakietów. (Wireshark, `tcpdump`)
 
+## Dobór narzędzia do pytania
+
+| Pytanie | Pierwsze narzędzie | Kolejna kontrola |
+|---|---|---|
+| **Czy ustawienia lokalne hosta są poprawne?** | `ipconfig`, `ip`, `ifconfig` | Porównaj adres, prefiks, bramę i ustawienia DNS z planem sieci. |
+| **Czy istnieje trasa do celu?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Sprawdź pasujący prefiks i następny skok. Prześledź ścieżkę, aby ustalić, które skoki odpowiadają. |
+| **Czy DNS odpowiada?** | `nslookup`, `dig` | Odpytaj znany serwer rozwiązujący nazwy i porównaj odpowiedź z odpowiedzią serwera autorytatywnego. |
+| **Która usługa nasłuchuje lokalnie?** | `netstat`, `ss` | Powiąż port z procesem i potwierdź właściciela usługi. |
+| **Co przeszło przez interfejs?** | Wireshark, `tcpdump` | Zapisz krótki przechwyt w formacie pcapng i zanotuj filtr. |
+| **Które hosty udostępniają usługę?** | Nmap | Sprawdzaj wyłącznie systemy objęte zgodą. |
+
 Trzeci skok nie odpowiada, lecz czwarty i cel odpowiadają. Ruch z tego śladu był przekazywany dalej. Routery czasem ograniczają odpowiedzi ICMP. Przetestuj usługę przed zgłoszeniem awarii. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

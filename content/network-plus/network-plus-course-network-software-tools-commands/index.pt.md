@@ -140,6 +140,17 @@ Ferramentas de software de rede e utilitários de linha de comando frequentement
 4. Trace o caminho e relacione as portas locais aos processos em escuta. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Defina a pergunta e o escopo antes de capturar pacotes. (Wireshark, `tcpdump`)
 
+## Escolher a ferramenta conforme a pergunta
+
+| Pergunta | Primeira ferramenta | Próxima verificação |
+|---|---|---|
+| **As configurações locais do host são válidas?** | `ipconfig`, `ip`, `ifconfig` | Compare endereço, prefixo, gateway e DNS com o plano da rede. |
+| **Existe uma rota até o destino?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Confira o prefixo correspondente e o próximo salto. Trace o caminho para observar quais saltos respondem. |
+| **O DNS responde?** | `nslookup`, `dig` | Consulte um resolvedor conhecido e compare a resposta com a do servidor autoritativo. |
+| **Qual serviço escuta localmente?** | `netstat`, `ss` | Associe a porta ao processo e confirme quem responde pelo serviço. |
+| **O que passou pela interface?** | Wireshark, `tcpdump` | Salve uma captura curta em formato pcapng e registre o filtro. |
+| **Quais hosts expõem o serviço?** | Nmap | Limite a verificação aos sistemas autorizados. |
+
 O terceiro salto não responde. O quarto e o destino respondem. O tráfego desse registro continuou. Roteadores às vezes limitam respostas ICMP. Teste o serviço antes de declarar uma falha. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

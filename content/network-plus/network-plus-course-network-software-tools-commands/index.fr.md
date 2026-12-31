@@ -140,6 +140,17 @@ Les outils logiciels réseau et les utilitaires en ligne de commande disposent s
 4. Suivez le trajet et repérez les processus à l’écoute sur les ports locaux. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Définissez la question et le périmètre avant la capture de paquets. (Wireshark, `tcpdump`)
 
+## Choisir l’outil selon la question
+
+| Question à examiner | Premier outil | Vérification suivante |
+|---|---|---|
+| **Les paramètres locaux du poste sont-ils valides ?** | `ipconfig`, `ip`, `ifconfig` | Comparez l’adresse, le préfixe, la passerelle et le DNS au plan réseau. |
+| **Existe-t-il une route vers la destination ?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Vérifiez le préfixe correspondant et le saut suivant. Tracez le trajet pour relever les sauts qui répondent. |
+| **Le DNS répond-il ?** | `nslookup`, `dig` | Interrogez un résolveur connu et comparez la réponse à celle du serveur faisant autorité. |
+| **Quel service écoute localement ?** | `netstat`, `ss` | Associez le port au processus et confirmez qui gère le service. |
+| **Qu’est-ce qui a traversé l’interface ?** | Wireshark, `tcpdump` | Enregistrez une courte capture au format pcapng et consignez le filtre. |
+| **Quels hôtes exposent le service ?** | Nmap | Limitez la vérification aux systèmes autorisés. |
+
 Le troisième saut reste silencieux. Le quatrième et la destination répondent. Le trafic de cette trace a continué. Certains routeurs limitent les réponses ICMP. Testez le service demandé avant de signaler une panne. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

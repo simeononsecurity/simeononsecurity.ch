@@ -140,6 +140,17 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's hebben vaak uitgebreide 
 4. Volg het pad en koppel luisterende poorten aan lokale processen. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. Stel de vraag en grenzen vast vóór de pakketopname. (Wireshark, `tcpdump`)
 
+## Kies het hulpmiddel dat bij de vraag past
+
+| Vraag | Eerste hulpmiddel | Volgende controle |
+|---|---|---|
+| **Kloppen de lokale instellingen van de host?** | `ipconfig`, `ip`, `ifconfig` | Vergelijk adres, prefix, gateway en DNS met het netwerkplan. |
+| **Is er een route naar de bestemming?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Controleer de passende prefix en de volgende hop. Volg het pad om te zien welke hops antwoorden. |
+| **Antwoordt DNS?** | `nslookup`, `dig` | Bevraag een bekende resolver en vergelijk het antwoord met dat van de gezaghebbende server. |
+| **Welke dienst luistert lokaal?** | `netstat`, `ss` | Koppel de poort aan een proces en bevestig wie de dienst beheert. |
+| **Wat passeerde de interface?** | Wireshark, `tcpdump` | Bewaar een korte opname in pcapng-formaat en noteer het filter. |
+| **Welke hosts stellen de dienst beschikbaar?** | Nmap | Beperk de controle tot systemen waarvoor je toestemming hebt. |
+
 De derde hop antwoordt niet. De vierde hop en de bestemming wel. In dit voorbeeld werden pakketten verder doorgestuurd. Routers beperken soms ICMP-antwoorden. Controleer de dienst zelf vóór je een storing meldt. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)

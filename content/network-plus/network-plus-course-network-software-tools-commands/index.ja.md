@@ -140,6 +140,17 @@ ______
 4. 経路を追跡し、ローカルポートで待ち受けるプロセスを確認します。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
 5. キャプチャ前に調べる項目と対象範囲を決めます。 (Wireshark, `tcpdump`)
 
+## 質問に合ったツールの選び方
+
+| 確認したいこと | 最初に使うツール | 次に確認すること |
+|---|---|---|
+| **端末のローカル設定は正しいか** | `ipconfig`, `ip`, `ifconfig` | アドレス、プレフィックス、ゲートウェイ、DNS をネットワーク設計と照合します。 |
+| **宛先への経路はあるか** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | 一致するプレフィックスと次ホップを確認します。経路をトレースして、どのホップが応答するかを調べます。 |
+| **DNS は応答するか** | `nslookup`, `dig` | 既知のリゾルバーに問い合わせ、権威 DNS サーバーの応答と比較します。 |
+| **ローカルで待ち受けているサービスは何か** | `netstat`, `ss` | ポートとプロセスを対応付け、サービスの管理者を確認します。 |
+| **インターフェースを通過したパケットは何か** | Wireshark, `tcpdump` | 短いキャプチャを pcapng 形式で保存し、フィルターを記録します。 |
+| **サービスを公開しているホストはどれか** | Nmap | 確認対象を許可済みのシステムに限定します。 |
+
 第3ホップは応答せず、第4ホップと宛先には応答があります。この記録では転送が続きました。一部のルーターはICMP応答を制限します。障害と判断する前にサービスを試験します。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
