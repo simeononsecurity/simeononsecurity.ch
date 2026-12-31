@@ -117,7 +117,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - IPv6 নেটওয়ার্কে নেবার ডিসকভারি প্রোটোকল (NDP/) ব্যাখ্যা
 - ARP ও NDP সংশ্লিষ্ট সাধারণ সমস্যার সমাধান
 
-### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#ওযযরলস-সটযনডরড-ও-পরযকত}
+### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/) {#ওযযরলস-সটযনডরড-ও-পরযকত}
 
 - বিভিন্ন 802.11 স্ট্যান্ডার্ড পর্যালোচনা: a, b, g, n, ac, ax
 - ওয়্যারলেস নেটওয়ার্কে ফ্রিকোয়েন্সি, রেঞ্জ ও চ্যানেল বন্ডিং
@@ -643,7 +643,7 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 | 1.8 আধুনিক নেটওয়ার্ক পরিবেশ | [ক্লাউড কম্পিউটিং ও অবকাঠামো ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [নেটওয়ার্ক হার্ডেনিং কৌশল (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 রাউটিং প্রযুক্তি | [রাউটিং প্রযুক্তি ও ধারণা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 সুইচিং প্রযুক্তি ও বৈশিষ্ট্য | [ইথারনেট সুইচিং বৈশিষ্ট্য ও কনফিগারেশন (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 বেতার যন্ত্র ও প্রযুক্তি | [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/), [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 বেতার যন্ত্র ও প্রযুক্তি | [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/), [ওয়্যারলেস নিরাপত্তা ও IoT অ্যাক্সেস](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 ভৌত স্থাপনা | [পরিবেশগত কারণ ও সেন্সর (ইংরেজিতে)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [ভৌত নিরাপত্তা ও তার গুরুত্ব (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 প্রতিষ্ঠানের প্রক্রিয়া ও কার্যপদ্ধতি | [পরিকল্পনা, পদ্ধতি ও নীতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [ডকুমেন্টেশন ও নীতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [প্যাচ ও ফার্মওয়্যার ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 নেটওয়ার্ক পর্যবেক্ষণ প্রযুক্তি | [কার্যক্ষমতা মনিটরিং ও ব্যবস্থাপনা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [নেটওয়ার্ক লগ ও লগিং (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -669,7 +669,7 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 | 3.5 ক্লায়েন্টবিহীন, বিভক্ত টানেল ও পূর্ণ টানেলের VPN, জাম্প হোস্ট এবং ইন-ব্যান্ড বা আউট-অব-ব্যান্ড ব্যবস্থাপনা | [নেটওয়ার্ক সেবা, সংযোগের বিকল্প ও আর্কিটেকচার (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 হানিপট ও ডেটার অবস্থান | [সনাক্তকরণ ও প্রতিরোধ পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [ডকুমেন্টেশন ও নীতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 VLAN হপিং, আবর্জনায় তথ্য খোঁজা ও কাঁধের ওপর দিয়ে উঁকি দেওয়া | [সনাক্তকরণ ও প্রতিরোধ পদ্ধতি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [ভৌত নিরাপত্তা ও তার গুরুত্ব (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 বেতার রোমিং | [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 বেতার রোমিং | [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 টোন জেনারেটর ও দৃশ্যমান আলো দিয়ে ত্রুটি শনাক্ত করার যন্ত্র | [কেবল সংযোগের সমস্যা সমাধান (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## অনুশীলন পরীক্ষার পরিধি

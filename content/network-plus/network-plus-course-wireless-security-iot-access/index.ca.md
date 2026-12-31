@@ -116,7 +116,7 @@ Lliura **`10-network-plus-course-wireless-security-iot-access.md`** amb la final
 
 **Superat:** el document cobreix els temes indicats, justifica el diagnòstic, acredita la recuperació del servei requerit i confirma la neteja.
 
-[Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [Etapa següent (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[Etapa anterior](/network-plus/network-plus-course-wireless-standards-technologies/) | [Etapa següent (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### Recorregut reproduïble i exemple complet
 

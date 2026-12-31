@@ -116,7 +116,7 @@ ______
 
 **النجاح:** يغطي الملف كل موضوع مطلوب، ويسند التشخيص بالأدلة، ويثبت عودة الخدمة المطلوبة وإزالة إعدادات الاختبار.
 
-[المرحلة السابقة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [المرحلة التالية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[المرحلة السابقة](/network-plus/network-plus-course-wireless-standards-technologies/) | [المرحلة التالية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### مسار قابل للتكرار ومثال مكتمل
 

@@ -116,7 +116,7 @@ IOT1 ਨੂੰ ਸਟਾਫ਼ VLAN ਉੱਤੇ ਰੱਖੋ ਜਾਂ ਜਾ�
 
 **ਪਾਸ:** ਰਿਕਾਰਡ ਵਿੱਚ ਹਰ ਦਿੱਤਾ ਵਿਸ਼ਾ ਹੋਵੇ, ਸਬੂਤ ਨਿਦਾਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ, ਲੋੜੀਂਦੀ ਸੇਵਾ ਦੀ ਬਹਾਲੀ ਦਿਖੇ ਅਤੇ ਜਾਂਚ ਦੀ ਸਫ਼ਾਈ ਸਾਬਤ ਹੋਵੇ।
 
-[ਪਿਛਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [ਅਗਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[ਪਿਛਲਾ ਪੜਾਅ](/network-plus/network-plus-course-wireless-standards-technologies/) | [ਅਗਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਵਿਧੀ ਅਤੇ ਭਰੀ ਹੋਈ ਮਿਸਾਲ
 

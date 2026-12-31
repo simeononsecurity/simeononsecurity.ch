@@ -116,7 +116,7 @@ Wi-Fi ও IoT ডিভাইসের সেটিং নিয়মিত য
 
 **পাস:** রেকর্ডে সব নির্ধারিত বিষয় থাকে, প্রমাণে নির্ণয় সমর্থিত হয়, প্রয়োজনীয় সেবা ফেরার প্রমাণ থাকে এবং পরীক্ষার সেটিং সরানো নিশ্চিত করা হয়।
 
-[আগের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [পরের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[আগের ধাপ](/network-plus/network-plus-course-wireless-standards-technologies/) | [পরের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### পুনরাবৃত্তিযোগ্য ধাপ ও পূরণ করা উদাহরণ
 

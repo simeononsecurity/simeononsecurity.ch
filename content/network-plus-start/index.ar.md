@@ -117,7 +117,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح بروتوكول اكتشاف الجيران (NDP) في شبكات IPv6
 - استكشاف المشكلات الشائعة المتعلقة بـ ARP وNDP وإصلاحها
 
-### [معايير الشبكات اللاسلكية وتقنياتها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#معايير-الشبكات-اللاسلكية-وتقنياتها}
+### [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/) {#معايير-الشبكات-اللاسلكية-وتقنياتها}
 
 - استكشاف معايير 802.11 المختلفة: a وb وg وn وac وax
 - الترددات والمدى وضم القنوات في الشبكات اللاسلكية
@@ -643,7 +643,7 @@ PC-A> tracert 198.51.100.1
 | 1.8 بيئات الشبكات الحديثة | [مفاهيم الحوسبة السحابية والبنية التحتية (بالإنجليزية)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)، [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/)، [تقنيات تحصين الشبكة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 تقنيات التوجيه | [تقنيات التوجيه ومفاهيمه (بالإنجليزية)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 تقنيات التحويل وميزاته | [ميزات تبديل Ethernet وتهيئاته (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 الأجهزة والتقنيات اللاسلكية | [معايير الشبكات اللاسلكية وتقنياتها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/)، [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 الأجهزة والتقنيات اللاسلكية | [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/)، [أمن الشبكات اللاسلكية والوصول إلى IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 التركيبات المادية | [العوامل البيئية والمستشعرات (بالإنجليزية)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/)، [الأمن المادي وأهميته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 العمليات والإجراءات التنظيمية | [الخطط والإجراءات والسياسات (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/)، [الوثائق والسياسات (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/)، [إدارة التصحيحات والبرامج الثابتة (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 تقنيات مراقبة الشبكة | [مراقبة الأداء وإدارته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)، [سجلات الشبكة وتسجيلها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/)، [أدوات الشبكة البرمجية وأوامرها](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -669,7 +669,7 @@ PC-A> tracert 198.51.100.1
 | 3.5 شبكات VPN دون عميل وبنفق منقسم وبنفق كامل، والمضيفات الوسيطة، والإدارة داخل النطاق أو خارجه | [خدمات الشبكة وخيارات الاتصال والبنية المعمارية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/)، [أدوات الشبكة البرمجية وأوامرها](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 الأنظمة الخادعة وموقع البيانات | [طرق الكشف والوقاية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)، [الوثائق والسياسات (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 القفز بين شبكات VLAN والبحث في النفايات والتلصص من فوق الكتف | [طرق الكشف والوقاية (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)، [الأمن المادي وأهميته (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 التجوال اللاسلكي | [معايير الشبكات اللاسلكية وتقنياتها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 التجوال اللاسلكي | [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 مولّد النغمات وجهاز تحديد الأعطال بالضوء المرئي | [استكشاف مشكلات اتصال الكابلات وإصلاحها (بالإنجليزية)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## نطاق الاختبار التجريبي

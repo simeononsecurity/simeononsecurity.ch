@@ -117,7 +117,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Explicação do Protocolo de Descoberta de Vizinhos (NDP) em redes IPv6
 - Solução de problemas comuns relacionados ao ARP e ao NDP
 
-### [Padrões e tecnologias sem fio (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#padrões-e-tecnologias-sem-fio}
+### [Padrões e tecnologias sem fio](/network-plus/network-plus-course-wireless-standards-technologies/) {#padrões-e-tecnologias-sem-fio}
 
 - Exploração dos diferentes padrões 802.11: a, b, g, n, ac, ax
 - Frequências, alcance e agregação de canais em redes sem fio
@@ -639,7 +639,7 @@ Use esta tabela com o PDF da versão 6.0 em «Escopo Atual do Exame». Cada link
 | 1.8 Ambientes de rede modernos | [Computação em nuvem e conceitos de infraestrutura (em inglês)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serviços de rede, opções de conectividade e arquitetura (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Técnicas de fortalecimento de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 Tecnologias de roteamento | [Tecnologias e conceitos de roteamento (em inglês)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 Tecnologias e recursos de comutação | [Recursos e configurações de comutação Ethernet (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 Dispositivos e tecnologias sem fio | [Padrões e tecnologias sem fio (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/), [Segurança sem fio e acesso de IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 Dispositivos e tecnologias sem fio | [Padrões e tecnologias sem fio](/network-plus/network-plus-course-wireless-standards-technologies/), [Segurança sem fio e acesso de IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Instalações físicas | [Fatores ambientais e sensores (em inglês)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Segurança física e sua importância (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 Processos e procedimentos organizacionais | [Planos, procedimentos e políticas (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Documentação e políticas (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [Gerenciamento de patches e firmware (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 Tecnologias de monitoramento de redes | [Monitoramento e gerenciamento de desempenho (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Registros e registro de logs de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [Ferramentas e comandos de software de rede](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -665,7 +665,7 @@ Consulte também estas aulas ao conferir os itens indicados no documento oficial
 | 3.5 VPNs sem cliente, com túnel dividido e com túnel completo, servidores de salto e gerenciamento em banda ou fora de banda | [Serviços de rede, opções de conectividade e arquitetura (em inglês)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Ferramentas e comandos de software de rede](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 Sistemas de engodo e localização dos dados | [Métodos de detecção e prevenção (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Documentação e políticas (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 Salto entre VLANs, busca de informações no lixo e observação por cima do ombro | [Métodos de detecção e prevenção (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Segurança física e sua importância (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 Roaming sem fio | [Padrões e tecnologias sem fio (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 Roaming sem fio | [Padrões e tecnologias sem fio](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 Gerador de tons e localizador visual de falhas | [Solução de problemas de conectividade de cabos (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## Escopo do simulado

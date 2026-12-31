@@ -116,7 +116,7 @@ IOT1 को कर्मचारियों की VLAN पर रखें �
 
 **पास:** रिकॉर्ड में सभी विषय शामिल हों, निदान के सबूत हों, आवश्यक सेवा की बहाली दिखे और परीक्षण की सफ़ाई की पुष्टि हो।
 
-[पिछला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [अगला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[पिछला पड़ाव](/network-plus/network-plus-course-wireless-standards-technologies/) | [अगला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### दोहराने योग्य तरीका और भरा हुआ उदाहरण
 

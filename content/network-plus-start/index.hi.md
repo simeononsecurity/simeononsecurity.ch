@@ -117,7 +117,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - IPv6 नेटवर्क में नेबर डिस्कवरी प्रोटोकॉल (NDP) की व्याख्या
 - ARP और NDP से जुड़ी सामान्य समस्याओं का निवारण
 
-### [वायरलेस मानक और तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#वयरलस-मनक-और-तकनक}
+### [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/) {#वयरलस-मनक-और-तकनक}
 
 - विभिन्न 802.11 मानकों की जाँच: a, b, g, n, ac, ax
 - वायरलेस नेटवर्क में आवृत्तियाँ, दायरा और चैनल बॉन्डिंग
@@ -643,7 +643,7 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 | 1.8 आधुनिक नेटवर्क परिवेश | [क्लाउड कंप्यूटिंग और अवसंरचना अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [नेटवर्क हार्डनिंग तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 रूटिंग तकनीकें | [रूटिंग तकनीक और अवधारणाएँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 स्विचिंग तकनीकें और सुविधाएँ | [ईथरनेट स्विचिंग सुविधाएँ और कॉन्फ़िगरेशन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 वायरलेस उपकरण और तकनीकें | [वायरलेस मानक और तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/), [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 वायरलेस उपकरण और तकनीकें | [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/), [वायरलेस सुरक्षा और IoT एक्सेस](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 भौतिक स्थापना | [पर्यावरणीय कारक और सेंसर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [भौतिक सुरक्षा और उसका महत्व (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 संगठन की प्रक्रियाएँ और कार्यविधियाँ | [योजनाएँ, प्रक्रियाएँ और नीतियाँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [दस्तावेज़ीकरण और नीतियाँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [पैच और फ़र्मवेयर प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 नेटवर्क निगरानी तकनीकें | [प्रदर्शन निगरानी और प्रबंधन (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [नेटवर्क लॉग और लॉगिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -669,7 +669,7 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 | 3.5 बिना क्लाइंट वाले, स्प्लिट टनल और फुल टनल VPN, जंप होस्ट और इन-बैंड या आउट-ऑफ़-बैंड प्रबंधन | [नेटवर्क सेवाएँ, कनेक्टिविटी विकल्प और आर्किटेक्चर (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 हनीपॉट और डेटा का स्थान | [पहचान और रोकथाम के तरीके (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [दस्तावेज़ीकरण और नीतियाँ (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 VLAN हॉपिंग, कचरे में जानकारी तलाशना और कंधे के ऊपर से झाँकना | [पहचान और रोकथाम के तरीके (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [भौतिक सुरक्षा और उसका महत्व (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 वायरलेस रोमिंग | [वायरलेस मानक और तकनीक (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 वायरलेस रोमिंग | [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 टोन जनरेटर और दृश्य प्रकाश से खराबी का स्थान बताने वाला उपकरण | [केबल कनेक्टिविटी समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## अभ्यास परीक्षा का दायरा

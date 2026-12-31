@@ -116,7 +116,7 @@ Entregue **`10-network-plus-course-wireless-security-iot-access.md`** com a fina
 
 **Aprovação:** o arquivo aborda todos os temas pedidos, sustenta o diagnóstico com evidências, comprova o restabelecimento do serviço e confirma a limpeza.
 
-[Etapa anterior (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) | [Etapa seguinte (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+[Etapa anterior](/network-plus/network-plus-course-wireless-standards-technologies/) | [Etapa seguinte (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
 
 ### Roteiro reproduzível e exemplo preenchido
 

@@ -117,7 +117,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació del Protocol de descobriment de veïns (NDP) en xarxes IPv6
 - Resolució de problemes habituals relacionats amb ARP i NDP
 
-### [Estàndards i tecnologies sense fils (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#estàndards-i-tecnologies-sense-fils}
+### [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/) {#estàndards-i-tecnologies-sense-fils}
 
 - Exploració dels diferents estàndards 802.11: a, b, g, n, ac, ax
 - Freqüències, abast i agregació de canals en xarxes sense fils
@@ -639,7 +639,7 @@ Consulta aquesta taula juntament amb el PDF de la versió 6.0 a «Abast actual d
 | 1.8 Entorns de xarxa moderns | [Conceptes de computació en núvol i d'infraestructura (en anglès)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Tècniques d'enduriment de la xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 Tecnologies d’encaminament | [Tecnologies i conceptes d'encaminament (en anglès)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 Tecnologies i funcions de commutació | [Característiques i configuracions de la commutació Ethernet (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 Dispositius i tecnologies sense fil | [Estàndards i tecnologies sense fils (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/), [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 Dispositius i tecnologies sense fil | [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/), [Seguretat sense fils i accés IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Instal·lacions físiques | [Factors ambientals i sensors (en anglès)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Seguretat física i la seva importància (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 Processos i procediments de l’organització | [Plans, procediments i polítiques (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Documentació i polítiques (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [Gestió de pedaços i de firmware (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 Tecnologies de monitoratge de xarxes | [Monitoratge i gestió del rendiment (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Registres de xarxa i enregistrament (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -665,7 +665,7 @@ Consulta també aquestes lliçons quan revisis els punts indicats al document of
 | 3.5 VPN sense client, de túnel dividit i de túnel complet, servidors de salt i gestió dins o fora de banda | [Serveis de xarxa, opcions de connectivitat i arquitectura (en anglès)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 Sistemes esquer i ubicació de les dades | [Mètodes de detecció i de prevenció (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Documentació i polítiques (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 Salt entre VLAN, cerca d’informació a les escombraries i observació per damunt de l’espatlla | [Mètodes de detecció i de prevenció (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Seguretat física i la seva importància (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 Itinerància sense fil | [Estàndards i tecnologies sense fils (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 Itinerància sense fil | [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 Generador de tons i localitzador visual d’avaries | [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## Abast de l’examen de pràctica

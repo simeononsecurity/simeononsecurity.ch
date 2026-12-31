@@ -117,7 +117,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਦੀ ਵਿਆਖਿਆ
 - ARP ਅਤੇ NDP ਨਾਲ ਜੁੜੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ
 
-### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) {#ਵਇਰਲਸ-ਮਪਦਡ-ਅਤ-ਤਕਨਕ}
+### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/) {#ਵਇਰਲਸ-ਮਪਦਡ-ਅਤ-ਤਕਨਕ}
 
 - ਵੱਖ-ਵੱਖ 802.11 ਮਾਪਦੰਡਾਂ ਦੀ ਖੋਜ: a, b, g, n, ac, ax
 - ਵਾਇਰਲੈੱਸ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਫ੍ਰੀਕੁਐਂਸੀ, ਰੇਂਜ ਅਤੇ ਚੈਨਲ ਬਾਂਡਿੰਗ
@@ -643,7 +643,7 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 | 1.8 ਆਧੁਨਿਕ ਨੈੱਟਵਰਕ ਵਾਤਾਵਰਣ | [ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਅਤੇ ਢਾਂਚੇ ਦੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [ਨੈੱਟਵਰਕ ਹਾਰਡਨਿੰਗ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 ਰਾਊਟਿੰਗ ਤਕਨੀਕਾਂ | [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/routing-technologies-concepts/) |
 | 2.2 ਸਵਿੱਚਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ | [ਈਥਰਨੈੱਟ ਸਵਿੱਚਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਕਨਫਿਗਰੇਸ਼ਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
-| 2.3 ਵਾਇਰਲੈੱਸ ਯੰਤਰ ਅਤੇ ਤਕਨੀਕਾਂ | [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/), [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.3 ਵਾਇਰਲੈੱਸ ਯੰਤਰ ਅਤੇ ਤਕਨੀਕਾਂ | [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/), [ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ ਅਤੇ IoT ਪਹੁੰਚ](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 ਭੌਤਿਕ ਸਥਾਪਨਾਵਾਂ | [ਵਾਤਾਵਰਣਕ ਕਾਰਕ ਅਤੇ ਸੈਂਸਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 ਸੰਗਠਨ ਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਅਤੇ ਕਾਰਜਵਿਧੀਆਂ | [ਯੋਜਨਾਵਾਂ, ਪ੍ਰਕਿਰਿਆਵਾਂ ਅਤੇ ਨੀਤੀਆਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [ਦਸਤਾਵੇਜ਼ ਅਤੇ ਨੀਤੀਆਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [ਪੈਚ ਅਤੇ ਫਰਮਵੇਅਰ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 ਨੈੱਟਵਰਕ ਨਿਗਰਾਨੀ ਤਕਨੀਕਾਂ | [ਪ੍ਰਦਰਸ਼ਨ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [ਨੈੱਟਵਰਕ ਲੌਗ ਅਤੇ ਲੌਗਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/) |
@@ -669,7 +669,7 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 | 3.5 ਬਿਨਾਂ ਕਲਾਇੰਟ ਵਾਲੇ, ਵੰਡੀ ਸੁਰੰਗ ਅਤੇ ਪੂਰੀ ਸੁਰੰਗ ਵਾਲੇ VPN, ਜੰਪ ਹੋਸਟ ਅਤੇ ਇਨ-ਬੈਂਡ ਜਾਂ ਆਊਟ-ਆਫ਼-ਬੈਂਡ ਪ੍ਰਬੰਧਨ | [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪ ਅਤੇ ਆਰਕੀਟੈਕਚਰ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/), [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 ਹਨੀਪੌਟ ਅਤੇ ਡਾਟੇ ਦੀ ਥਾਂ | [ਖੋਜ ਅਤੇ ਰੋਕਥਾਮ ਦੇ ਤਰੀਕੇ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [ਦਸਤਾਵੇਜ਼ ਅਤੇ ਨੀਤੀਆਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 VLAN ਹੌਪਿੰਗ, ਕੂੜੇ ਵਿੱਚ ਜਾਣਕਾਰੀ ਲੱਭਣਾ ਅਤੇ ਮੋਢੇ ਉੱਤੋਂ ਝਾਤ ਮਾਰਨਾ | [ਖੋਜ ਅਤੇ ਰੋਕਥਾਮ ਦੇ ਤਰੀਕੇ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਅਤੇ ਇਸ ਦੀ ਮਹੱਤਤਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 5.4 ਵਾਇਰਲੈੱਸ ਰੋਮਿੰਗ | [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.4 ਵਾਇਰਲੈੱਸ ਰੋਮਿੰਗ | [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 ਟੋਨ ਜਨਰੇਟਰ ਅਤੇ ਦਿਸਦੀ ਰੌਸ਼ਨੀ ਨਾਲ ਨੁਕਸ ਦੀ ਥਾਂ ਲੱਭਣ ਵਾਲਾ ਯੰਤਰ | [ਕੇਬਲ ਕਨੈਕਟੀਵਿਟੀ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
 
 ## ਅਭਿਆਸ ਪ੍ਰੀਖਿਆ ਦਾ ਦਾਇਰਾ
