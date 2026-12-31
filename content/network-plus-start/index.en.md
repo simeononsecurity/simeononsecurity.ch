@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 Course and Labs"
+title: "CompTIA Network+ N10-009 Course and Troubleshooting Labs"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepare for CompTIA Network+ N10-009 through focused lessons, a progressive network lab, fault tests, saved evidence, and a practical final."
-lastmod: 2026-10-10
+description: "Prepare for Network+ N10-009 with progressive labs, a three-fault practical final, and a supplied-evidence path for reading packet and routing records."
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "network lab", "networking concepts", "network implementation", "network operations", "network security", "network troubleshooting", "exam prep"]
 course_landing: true
@@ -596,6 +596,22 @@ Apply one fault at a time without reading the repair steps below. Save each faul
 **Repair check:** Restore the SW2 allowed list to `10,20,30,40,99`, PC-A gateway to `10.10.10.1`, remove the R2 Null0 route, and restore `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Repeat the baseline commands and compare the output with `00-connectivity.txt`.
 
 **Pass gate:** Identify all three faults, avoid unrelated changes, preserve before and after evidence, restore every required service, explain each packet path, and return to the exact baseline state.
+
+### Practical final with supplied evidence
+
+Use this **transcript route** for the three-fault final when a simulator or packet capture is unavailable. Each row represents a separate run from the clean baseline. PCs A and B use VLAN 10. SRV1 uses VLAN 30, and R2 owns the loopback. Apply objectives 2.1, 2.2, 5.1, 5.3 and 5.5. Record a likely fault, a competing theory and one check for each row before opening the expected diagnoses above.
+
+| Run | Observations during the fault |
+|---|---|
+| **A** | PC-A reaches PC-B and its own gateway but cannot reach SRV1. The SW1 trunk lists VLAN 30 as allowed. The SW2 trunk lists VLANs 10, 20, 40 and 99 as allowed. The SRV1 access port is up in VLAN 30. |
+| **B** | PC-A reaches PC-B and the baseline gateway by address. Its configured gateway differs from the baseline. The local segment shows unanswered ARP requests for the configured gateway. PC-A fails to reach SRV1 by address, while PC-B succeeds. |
+| **C** | PC-A reaches SRV1 and R1 reaches the R2 loopback. R2 records an echo request arriving from PC-A. Its matching route for PC-A is the summary route via `Null0`. PC-A receives no reply. |
+
+**Compare the evidence.** A supports a trunk restriction, even though the same trunk carries VLAN 10. B supports a bad host gateway, even though PC-A reaches the correct router as a local peer. C shows the request reached R2. The return lookup discards the reply, which rules out a missing forward path in this run.
+
+**Verify each repair.** For A, expect VLAN 30 in both allowed lists and successful PC-A and PC-B tests to SRV1. For B, expect the configured gateway to match the baseline and PC-A to reach SRV1 by address. For C, expect R2 to select R1’s transit interface as the next hop to PC-A and PC-A to receive a loopback reply. A successful address test establishes reachability. If the named service still fails, test DNS and the service separately.
+
+**Submit transcript evidence.** For a run without capture export, use **`final-packet-evidence.txt`** in place of **`final-captures.pcapng`**. Label each excerpt `supplied` or `observed` and record the collection point, direction, result and reporting limit. On the supplied-only route, use a drawn topology and expected post-repair and configuration records. Pass the transcript exercise by explaining all three faults and writing the expected repair checks. Mark restored service and snapshot cleanup as untested until you observe both in the simulator.
 
 ## Current Exam Scope
 

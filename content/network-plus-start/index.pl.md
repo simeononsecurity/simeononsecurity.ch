@@ -1,9 +1,9 @@
 ---
-title: "Kurs i laboratoria CompTIA Network+ N10-009"
+title: "Kurs CompTIA Network+ N10-009 i ćwiczenia z diagnozowania usterek sieci"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Przygotuj się do CompTIA Network+ N10-009 dzięki skupionym lekcjom, stopniowemu laboratorium sieciowemu, testom usterek, zapisanym dowodom i praktycznemu egzaminowi końcowemu."
+description: "Przygotuj się do Network+ N10-009. Wykonaj kolejne ćwiczenia i rozpoznaj trzy usterki na egzaminie praktycznym. Możesz skorzystać z gotowych zapisów ruchu i tras."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
 tags: ["CompTIA Network+", "N10-009", "laboratorium sieciowe", "koncepcje sieci", "implementacja sieci", "eksploatacja sieci", "bezpieczeństwo sieci", "rozwiązywanie problemów z siecią", "przygotowanie do egzaminu"]
@@ -594,6 +594,22 @@ Wprowadzaj jedną usterkę naraz, nie czytając kroków naprawy poniżej. Zapisz
 **Kontrola naprawy:** Przywróć na SW2 listę dozwolonych sieci `10,20,30,40,99`, bramę PC-A do `10.10.10.1`, usuń trasę Null0 na R2 i przywróć `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Powtórz polecenia bazowe i porównaj wynik z `00-connectivity.txt`.
 
 **Warunek zaliczenia:** Zidentyfikuj wszystkie trzy usterki, unikaj niepowiązanych zmian, zachowaj dowody przed i po, przywróć każdą wymaganą usługę, wyjaśnij każdą ścieżkę pakietu i wróć do dokładnego stanu bazowego.
+
+### Praktyczny egzamin końcowy z gotowymi zapisami
+
+Jeśli nie masz dostępu do symulatora lub nie możesz przechwycić pakietów, rozwiąż trzy zadania na podstawie **dostarczonych zapisów**. Każdy wiersz opisuje osobną próbę rozpoczętą od sprawnej konfiguracji bazowej. PC-A i PC-B należą do VLAN 10, a SRV1 do VLAN 30. Interfejs pętli zwrotnej znajduje się na R2. Zastosuj wiedzę z celów 2.1, 2.2, 5.1, 5.3 i 5.5. Zanim zajrzysz do diagnoz powyżej, zapisz dla każdej próby prawdopodobną usterkę, alternatywną hipotezę i jeden sposób weryfikacji.
+
+| Próba | Obserwacje podczas awarii |
+|---|---|
+| **Próba A** | PC-A ma łączność z PC-B i własną bramą, ale nie z SRV1. Na SW1 lista dozwolonych sieci VLAN na łączu magistralnym obejmuje VLAN 30. Na SW2 lista obejmuje VLAN 10, 20, 40 i 99. Port dostępowy SRV1 jest aktywny w VLAN 30. |
+| **Próba B** | PC-A ma łączność z PC-B i z bramą z konfiguracji bazowej po adresie IP. Na PC-A ustawiono inną bramę. W segmencie lokalnym widać zapytania ARP o skonfigurowaną bramę bez odpowiedzi. Próba połączenia z SRV1 po adresie IP kończy się niepowodzeniem na PC-A, a na PC-B się udaje. |
+| **Próba C** | PC-A ma łączność z SRV1, a R1 z interfejsem pętli zwrotnej R2. R2 rejestruje żądanie echa z PC-A. Dla adresu PC-A router R2 wybiera trasę sumaryczną przez `Null0`. PC-A nie otrzymuje odpowiedzi. |
+
+**Porównaj dane.** W próbie A wyniki wskazują na ograniczenie na łączu magistralnym, mimo że przenosi ono ruch VLAN 10. W próbie B prawdopodobną przyczyną jest błędna brama na PC-A. Prawidłowy router jest osiągalny bezpośrednio w sieci lokalnej. W próbie C żądanie dotarło do R2. Wybór trasy powrotnej powoduje odrzucenie odpowiedzi, więc w tej próbie problemem nie jest brak trasy do celu.
+
+**Zweryfikuj każdą naprawę.** W próbie A oczekuj VLAN 30 na obu listach dozwolonych sieci oraz łączności PC-A i PC-B z SRV1. W próbie B brama na PC-A powinna odpowiadać konfiguracji bazowej, a SRV1 powinien być osiągalny z PC-A po adresie IP. W próbie C R2 powinien wybrać interfejs tranzytowy R1 jako następny skok do PC-A, a PC-A powinien odebrać odpowiedź z interfejsu pętli zwrotnej. Udany test po adresie IP potwierdza osiągalność celu. Jeśli dostęp do usługi po nazwie nadal nie działa, sprawdź osobno DNS i samą usługę.
+
+**Prześlij zapisy.** Jeśli nie możesz wyeksportować przechwyconych pakietów, użyj pliku **`final-packet-evidence.txt`** zamiast **`final-captures.pcapng`**. Oznacz każdy fragment jako `supplied` (dostarczony) lub `observed` (zaobserwowany). Podaj punkt zbierania danych, kierunek ruchu, wynik i ograniczenia wnioskowania. Jeśli korzystasz wyłącznie z dostarczonych danych, narysuj topologię i zapisz oczekiwane wyniki po naprawie oraz przewidywaną konfigurację. Aby zaliczyć ćwiczenie, wyjaśnij wszystkie trzy usterki i opisz sposób sprawdzenia każdej naprawy wraz z oczekiwanym wynikiem. Oznacz przywrócenie usług i uporządkowanie migawek jako niesprawdzone, dopóki nie potwierdzisz obu czynności w symulatorze.
 
 ## Aktualny zakres egzaminu
 

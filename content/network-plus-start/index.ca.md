@@ -1,9 +1,9 @@
 ---
-title: "Curs i laboratoris de CompTIA Network+ N10-009"
+title: "Curs de CompTIA Network+ N10-009 i laboratoris de resolució de problemes"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepara't per a CompTIA Network+ N10-009 amb lliçons centrades, un laboratori de xarxa progressiu, proves de fallades, evidència desada i una prova final pràctica."
+description: "Prepara’t per a Network+ N10-009 amb laboratoris progressius i una prova final pràctica amb tres fallades i l’opció d’analitzar registres de paquets i d’encaminament proporcionats."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Xarxes", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "laboratori de xarxa", "conceptes de xarxa", "implementació de xarxa", "operacions de xarxa", "seguretat de xarxa", "resolució de problemes de xarxa", "preparació de l'examen"]
@@ -594,6 +594,22 @@ Aplica una fallada alhora sense llegir els passos de reparació que hi ha a cont
 **Comprovació de la reparació:** restaura la llista permesa de SW2 a `10,20,30,40,99`, la porta d'enllaç de PC-A a `10.10.10.1`, elimina la ruta Null0 de R2 i restaura `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Repeteix les comandes de la línia base i compara la sortida amb `00-connectivity.txt`.
 
 **Criteri de superació:** identifica les tres fallades, evita canvis no relacionats, conserva l'evidència d'abans i de després, restaura tots els serveis requerits, explica el camí de cada paquet i torna a l'estat exacte de la línia base.
+
+### Prova final pràctica amb evidències proporcionades
+
+Tria aquesta **via d’anàlisi de registres** per a la prova de tres fallades si no disposes d’un simulador o d’una captura de paquets. Cada fila representa una prova independent que parteix de l’estat de referència sense errors. PC-A i PC-B fan servir la VLAN 10. SRV1 utilitza la VLAN 30 i la interfície de bucle local pertany a R2. Aplica els objectius 2.1, 2.2, 5.1, 5.3 i 5.5. Abans de consultar els diagnòstics esperats de més amunt, anota una fallada probable, una hipòtesi alternativa i una comprovació per a cada fila.
+
+| Prova | Observacions durant la fallada |
+|---|---|
+| **A** | PC-A arriba a PC-B i a la seva porta d’enllaç, però no a SRV1. L’enllaç troncal de SW1 permet la VLAN 30. La llista de VLAN permeses de l’enllaç troncal de SW2 inclou les VLAN 10, 20, 40 i 99. El port d’accés de SRV1 està actiu a la VLAN 30. |
+| **B** | PC-A arriba a PC-B i a la porta d’enllaç de referència per adreça. La porta d’enllaç configurada a PC-A difereix de la de referència. Al segment local hi ha sol·licituds ARP sense resposta per a la porta d’enllaç configurada. PC-A no arriba a SRV1 per adreça, però PC-B sí. |
+| **C** | PC-A arriba a SRV1 i R1 arriba a la interfície de bucle local de R2. R2 registra una sol·licitud d’eco de PC-A. La ruta que R2 selecciona per a PC-A és la ruta agregada a través de `Null0`. PC-A no rep cap resposta. |
+
+**Compara les evidències.** A apunta a una restricció de l’enllaç troncal, tot i que la VLAN 10 hi circula. B apunta a una porta d’enllaç incorrecta a PC-A, tot i que l’equip arriba a l’encaminador correcte dins del segment local. C demostra que la sol·licitud ha arribat a R2. La ruta de retorn seleccionada descarta la resposta, fet que exclou la manca de camí d’anada en aquesta prova.
+
+**Verifica cada reparació.** A la prova A, espera trobar la VLAN 30 en totes dues llistes i obtenir resultats satisfactoris des de PC-A i PC-B fins a SRV1. A B, la porta d’enllaç configurada ha de coincidir amb la de referència i PC-A ha d’arribar a SRV1 per adreça. A C, R2 ha de triar la interfície de trànsit de R1 com a salt següent cap a PC-A i PC-A ha de rebre una resposta de la interfície de bucle local. L’èxit de la prova per adreça confirma que la destinació és accessible. Si l’accés al servei pel nom encara falla, comprova el DNS i el servei per separat.
+
+**Lliura les evidències dels registres.** Si no exportes cap captura, utilitza **`final-packet-evidence.txt`** en lloc de **`final-captures.pcapng`**. Marca cada fragment amb `supplied` si te l’han proporcionat o amb `observed` si l’has observat directament. Anota el punt de recollida, la direcció, el resultat i els límits de les conclusions. Si només utilitzes les dades proporcionades, dibuixa la topologia i documenta els resultats i les configuracions que esperes després de la reparació. Per superar l’exercici, explica les tres fallades i escriu les comprovacions previstes per a cada reparació. Marca la restauració del servei i la neteja de les instantànies com a pendents de prova fins que les observis al simulador.
 
 ## Abast actual de l'examen
 

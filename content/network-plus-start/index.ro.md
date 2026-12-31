@@ -1,9 +1,9 @@
 ---
-title: "Curs și laboratoare CompTIA Network+ N10-009"
+title: "Curs CompTIA Network+ N10-009 și laboratoare de depanare a rețelelor"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Pregătește-te pentru CompTIA Network+ N10-009 prin lecții țintite, un laborator de rețea progresiv, teste de defect, dovezi salvate și un examen final practic."
+description: "Pregătește-te pentru Network+ N10-009 cu laboratoare progresive și o probă practică finală cu trei defecțiuni. Poți analiza înregistrările furnizate despre pachete și rute."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Rețelistică", "Curs de certificare"]
 tags: ["CompTIA Network+", "N10-009", "laborator de rețea", "concepte de rețea", "implementare de rețea", "operațiuni de rețea", "securitate de rețea", "depanare rețea", "pregătire examen"]
@@ -594,6 +594,22 @@ Aplică un singur defect odată, fără a citi pașii de reparare de mai jos. Sa
 **Verificarea reparației:** Restaurează lista permisă a SW2 la `10,20,30,40,99`, poarta de acces a PC-A la `10.10.10.1`, elimină ruta Null0 din R2 și restaurează `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Repetă comenzile de bază și compară rezultatul cu `00-connectivity.txt`.
 
 **Criteriu de promovare:** Identifică toate cele trei defecte, evită schimbările nelegate, păstrează dovezile de dinainte și de după, restaurează fiecare serviciu cerut, explică traseul fiecărui pachet și revino la starea exactă de bază.
+
+### Proba practică finală pe baza datelor furnizate
+
+Dacă nu ai acces la un simulator sau nu poți captura pachete, folosește **înregistrările furnizate** pentru proba cu trei defecțiuni. Fiecare rând descrie un test separat, pornit de la configurația de referință fără defecțiuni. PC-A și PC-B folosesc VLAN 10. SRV1 folosește VLAN 30, iar interfața de buclă locală aparține routerului R2. Aplică obiectivele 2.1, 2.2, 5.1, 5.3 și 5.5. Înainte de a consulta diagnosticele de mai sus, notează pentru fiecare rând o defecțiune probabilă, o ipoteză alternativă și o verificare.
+
+| Test | Observații în timpul defecțiunii |
+|---|---|
+| **Test A** | PC-A comunică cu PC-B și cu propria poartă de acces, dar nu și cu SRV1. Lista de VLAN-uri permise pe legătura trunk a comutatorului SW1 include VLAN 30. Pe SW2, lista include VLAN-urile 10, 20, 40 și 99. Portul de acces al serverului SRV1 este activ în VLAN 30. |
+| **Test B** | PC-A comunică cu PC-B și cu poarta de acces din configurația de referință folosind adresa IP. Poarta de acces configurată pe PC-A diferă de cea de referință. Pe segmentul local apar cereri ARP fără răspuns pentru poarta configurată. PC-A nu ajunge la SRV1 prin adresa IP, dar PC-B reușește. |
+| **Test C** | PC-A ajunge la SRV1, iar R1 ajunge la interfața de buclă locală a routerului R2. R2 înregistrează sosirea unei cereri de ecou de la PC-A. Pentru destinația PC-A, R2 selectează ruta agregată prin `Null0`. PC-A nu primește răspuns. |
+
+**Compară datele.** Testul A indică o restricție pe legătura trunk, deși aceeași legătură transportă traficul din VLAN 10. Testul B indică o poartă de acces greșită pe PC-A, chiar dacă routerul corect este accesibil direct în rețeaua locală. În testul C, cererea a ajuns la R2. Ruta selectată pentru retur duce la eliminarea răspunsului. Sosirea cererii exclude lipsa unei rute de dus în acest test.
+
+**Verifică fiecare remediere.** La A, VLAN 30 trebuie să apară în ambele liste de VLAN-uri permise, iar PC-A și PC-B trebuie să ajungă la SRV1. La B, poarta configurată trebuie să coincidă cu cea de referință, iar PC-A trebuie să ajungă la SRV1 prin adresa IP. La C, R2 trebuie să aleagă interfața de tranzit a routerului R1 drept următorul salt către PC-A, iar PC-A trebuie să primească răspunsul de la interfața de buclă locală. Un test reușit prin adresa IP confirmă accesibilitatea destinației. Dacă accesul la serviciu prin nume încă nu funcționează, testează separat DNS și serviciul.
+
+**Trimite înregistrările.** Dacă nu poți exporta captura, folosește **`final-packet-evidence.txt`** în loc de **`final-captures.pcapng`**. Marchează fiecare fragment cu `supplied` (furnizat) sau `observed` (observat). Notează punctul de colectare, direcția traficului, rezultatul și limitele concluziilor. Dacă folosești exclusiv datele furnizate, desenează topologia și consemnează rezultatele și configurațiile așteptate după remediere. Pentru a promova exercițiul, explică toate cele trei defecțiuni și descrie verificările și rezultatele așteptate pentru fiecare remediere. Marchează restabilirea serviciilor și curățarea instantaneelor drept netestate până când le observi pe ambele în simulator.
 
 ## Sfera actuală a examenului
 

@@ -1,9 +1,9 @@
 ---
-title: "Curso y laboratorios de CompTIA Network+ N10-009"
+title: "Curso de CompTIA Network+ N10-009 y laboratorios de solución de problemas"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepárate para CompTIA Network+ N10-009 con lecciones enfocadas, un laboratorio de red progresivo, pruebas de fallas, evidencia guardada y un final práctico."
+description: "Prepárate para Network+ N10-009 con laboratorios progresivos y un examen práctico final de tres fallas. También puedes analizar los registros de paquetes y enrutamiento proporcionados."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Redes", "Curso de certificación"]
 tags: ["CompTIA Network+", "N10-009", "laboratorio de red", "conceptos de red", "implementación de red", "operaciones de red", "seguridad de red", "solución de problemas de red", "preparación de examen"]
@@ -594,6 +594,22 @@ Aplica una falla a la vez sin leer los pasos de reparación que aparecen abajo. 
 **Comprobación de la reparación:** restaura la lista permitida de SW2 a `10,20,30,40,99`, la puerta de enlace de PC-A a `10.10.10.1`, elimina la ruta Null0 de R2 y restaura `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Repite los comandos de la línea base y compara la salida con `00-connectivity.txt`.
 
 **Criterio de aprobación:** identifica las tres fallas, evita cambios no relacionados, conserva la evidencia de antes y de después, restaura todos los servicios requeridos, explica la ruta de cada paquete y vuelve al estado exacto de la línea base.
+
+### Examen práctico final con evidencias proporcionadas
+
+Elige esta **opción de análisis de registros** para el examen de tres fallas si no dispones de un simulador o de una captura de paquetes. Cada fila representa una prueba independiente que parte del estado de referencia sin fallas. PC-A y PC-B usan la VLAN 10. SRV1 usa la VLAN 30 y la interfaz de bucle local pertenece a R2. Aplica los objetivos 2.1, 2.2, 5.1, 5.3 y 5.5. Antes de consultar los diagnósticos esperados de la sección anterior, anota una falla probable, una hipótesis alternativa y una comprobación para cada fila.
+
+| Prueba | Observaciones durante la falla |
+|---|---|
+| **A** | PC-A llega a PC-B y a su propia puerta de enlace, pero no a SRV1. El enlace troncal de SW1 permite la VLAN 30. La lista de VLAN permitidas en el enlace troncal de SW2 incluye las VLAN 10, 20, 40 y 99. El puerto de acceso de SRV1 está activo en la VLAN 30. |
+| **B** | PC-A llega a PC-B y a la puerta de enlace de referencia por dirección. La puerta de enlace configurada en PC-A difiere de la de referencia. En el segmento local se observan solicitudes ARP sin respuesta para la puerta de enlace configurada. PC-A no llega a SRV1 por dirección, pero PC-B sí. |
+| **C** | PC-A llega a SRV1 y R1 llega a la interfaz de bucle local de R2. R2 registra la llegada de una solicitud de eco de PC-A. La ruta que selecciona R2 para PC-A es la ruta resumida por `Null0`. PC-A no recibe respuesta. |
+
+**Compara las evidencias.** A apunta a una restricción del enlace troncal, aunque por ese mismo enlace pasa el tráfico de la VLAN 10. B apunta a una puerta de enlace incorrecta en PC-A, aunque el equipo llega al enrutador correcto en el segmento local. C demuestra que la solicitud llegó a R2. La selección de la ruta de retorno hace que se descarte la respuesta. Por tanto, en esta prueba sí existe una ruta de ida.
+
+**Verifica cada reparación.** En A, espera encontrar la VLAN 30 en ambas listas y obtener resultados satisfactorios en las pruebas desde PC-A y PC-B hasta SRV1. En B, la puerta de enlace configurada debe coincidir con la de referencia y PC-A debe llegar a SRV1 por dirección. En C, R2 debe seleccionar la interfaz de tránsito de R1 como siguiente salto hacia PC-A y PC-A debe recibir una respuesta de la interfaz de bucle local. Una prueba satisfactoria por dirección confirma que el destino es accesible. Si el acceso al servicio por nombre sigue fallando, comprueba el DNS y el servicio por separado.
+
+**Entrega las evidencias de los registros.** Si no exportas la captura, usa **`final-packet-evidence.txt`** en lugar de **`final-captures.pcapng`**. Etiqueta cada fragmento con `supplied` si te lo proporcionaron u `observed` si lo observaste directamente. Anota el punto de recopilación, la dirección, el resultado y los límites de las conclusiones. Si solo utilizas las evidencias proporcionadas, dibuja la topología y documenta los resultados y las configuraciones que esperas después de la reparación. Para aprobar el ejercicio, explica las tres fallas y escribe las comprobaciones previstas para cada reparación. Marca la restauración del servicio y la limpieza de las instantáneas como pendientes de prueba hasta observar ambas en el simulador.
 
 ## Alcance actual del examen
 

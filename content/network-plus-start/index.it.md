@@ -1,9 +1,9 @@
 ---
-title: "Corso e laboratori CompTIA Network+ N10-009"
+title: "Corso CompTIA Network+ N10-009 e laboratori di risoluzione dei problemi"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Preparati per CompTIA Network+ N10-009 con lezioni mirate, un laboratorio di rete progressivo, test di guasto, evidenze salvate e un esame finale pratico."
+description: "Preparati per Network+ N10-009 con laboratori progressivi, una prova pratica finale con tre guasti e un percorso alternativo per interpretare i dati forniti sui pacchetti e sul routing."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Reti", "Corso di certificazione"]
 tags: ["CompTIA Network+", "N10-009", "laboratorio di rete", "concetti di rete", "implementazione di rete", "operazioni di rete", "sicurezza di rete", "risoluzione dei problemi di rete", "preparazione all'esame"]
@@ -594,6 +594,22 @@ Applica un guasto alla volta senza leggere i passaggi di riparazione qui sotto. 
 **Verifica della riparazione:** ripristina la lista consentita di SW2 su `10,20,30,40,99`, il gateway di PC-A su `10.10.10.1`, rimuovi la route Null0 di R2 e ripristina `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Ripeti i comandi di base e confronta l'output con `00-connectivity.txt`.
 
 **Criterio di superamento:** identifica tutti e tre i guasti, evita modifiche non correlate, conserva le evidenze prima e dopo, ripristina ogni servizio richiesto, spiega ogni percorso dei pacchetti e torna allo stato di baseline esatto.
+
+### Prova pratica finale con i dati forniti
+
+Se non hai un simulatore o una cattura dei pacchetti, usa il **percorso basato sui registri forniti** per la prova finale con tre guasti. Ogni riga descrive una prova separata che parte dalla configurazione di riferimento senza guasti. PC-A e PC-B usano la VLAN 10. SRV1 usa la VLAN 30 e l’interfaccia di loopback appartiene a R2. Applica gli obiettivi 2.1, 2.2, 5.1, 5.3 e 5.5. Prima di leggere le diagnosi attese riportate sopra, annota per ogni riga un guasto probabile, un’ipotesi alternativa e una verifica.
+
+| Prova | Osservazioni durante il guasto |
+|---|---|
+| **A** | PC-A raggiunge PC-B e il proprio gateway, ma non SRV1. Il trunk di SW1 ammette la VLAN 30. L’elenco delle VLAN ammesse sul trunk di SW2 comprende 10, 20, 40 e 99. La porta di accesso di SRV1 è attiva sulla VLAN 30. |
+| **B** | PC-A raggiunge PC-B e il gateway di riferimento tramite indirizzo. Il gateway configurato su PC-A differisce da quello di riferimento. Sul segmento locale le richieste ARP per il gateway configurato restano senza risposta. PC-A non raggiunge SRV1 tramite indirizzo, mentre PC-B ci riesce. |
+| **C** | PC-A raggiunge SRV1 e R1 raggiunge il loopback di R2. R2 registra una richiesta di eco da PC-A. Per raggiungere PC-A, R2 seleziona la rotta aggregata tramite `Null0`. PC-A non riceve risposta. |
+
+**Confronta i dati.** La prova A indica una restrizione sul trunk, anche se lo stesso trunk trasporta il traffico della VLAN 10. La prova B indica un gateway errato sull’host, anche se PC-A raggiunge direttamente il router corretto sul segmento locale. Nella prova C la richiesta arriva a R2. La rotta di ritorno selezionata scarta la risposta, quindi in questa prova il percorso di andata esiste.
+
+**Verifica ogni correzione.** Nella prova A, verifica che entrambi gli elenchi ammettano la VLAN 30 e che PC-A e PC-B raggiungano SRV1. Nella prova B, il gateway configurato deve coincidere con quello di riferimento e PC-A deve raggiungere SRV1 tramite indirizzo. Nella prova C, R2 deve scegliere l’interfaccia di transito di R1 come prossimo salto verso PC-A e PC-A deve ricevere una risposta dal loopback. Una prova riuscita tramite indirizzo conferma la raggiungibilità. Se il servizio continua a non funzionare tramite nome, verifica separatamente il DNS e il servizio.
+
+**Consegna le evidenze tratte dai registri.** Se non hai esportato la cattura, usa **`final-packet-evidence.txt`** al posto di **`final-captures.pcapng`**. Contrassegna ogni estratto con `supplied` (fornito) oppure `observed` (osservato) e indica il punto di raccolta, la direzione, il risultato e i limiti delle conclusioni. Se usi solo i dati forniti, disegna la topologia e documenta i risultati e le configurazioni attesi dopo la correzione. Per superare l’esercizio, spiega tutti e tre i guasti e descrivi le verifiche previste per ciascuna correzione. Segna il ripristino del servizio e la pulizia delle istantanee come non verificati finché non osservi entrambi nel simulatore.
 
 ## Ambito attuale dell'esame
 

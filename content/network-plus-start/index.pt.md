@@ -1,9 +1,9 @@
 ---
-title: "Curso e Laboratórios CompTIA Network+ N10-009"
+title: "Curso CompTIA Network+ N10-009 com laboratórios de diagnóstico e solução de problemas"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepare-se para o CompTIA Network+ N10-009 com lições focadas, um laboratório de rede progressivo, testes de falha, evidências salvas e um exame final prático."
+description: "Prepare-se para o Network+ N10-009 com laboratórios progressivos e uma prova prática de três falhas, com a opção de analisar registros de pacotes e rotas fornecidos."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Redes", "Curso de Certificação"]
 tags: ["CompTIA Network+", "N10-009", "laboratório de redes", "conceitos de redes", "implementação de redes", "operações de rede", "segurança de redes", "solução de problemas de rede", "preparação para o exame"]
@@ -594,6 +594,22 @@ Aplique uma falha por vez sem ler as etapas de reparo abaixo. Salve cada cópia 
 **Verificação do reparo:** Restaure a lista permitida do SW2 para `10,20,30,40,99`, o gateway do PC-A para `10.10.10.1`, remova a rota Null0 do R2 e restaure `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Repita os comandos da linha de base e compare a saída com `00-connectivity.txt`.
 
 **Critério de aprovação:** Identifique as três falhas, evite mudanças não relacionadas, preserve as evidências antes e depois, restaure todos os serviços necessários, explique cada caminho de pacote e retorne ao estado exato da linha de base.
+
+### Prova prática de encerramento com evidências fornecidas
+
+Se não tiver acesso a um simulador ou à captura de pacotes, faça a prova das três falhas com base nos **registros fornecidos**. Cada linha representa uma execução independente a partir da configuração inicial sem falhas. PC-A e PC-B usam a VLAN 10. O SRV1 usa a VLAN 30, e a interface de loopback pertence ao R2. Aplique os objetivos 2.1, 2.2, 5.1, 5.3 e 5.5. Antes de consultar os diagnósticos esperados acima, registre uma falha provável, uma hipótese alternativa e uma verificação para cada linha.
+
+| Execução | Observações durante a falha |
+|---|---|
+| **Execução A** | O PC-A alcança o PC-B e o próprio gateway, mas não o SRV1. A lista de VLANs permitidas no enlace tronco do SW1 inclui a VLAN 30. A lista do SW2 inclui as VLANs 10, 20, 40 e 99. A porta de acesso do SRV1 está ativa na VLAN 30. |
+| **Execução B** | O PC-A alcança o PC-B e o gateway da configuração inicial pelo endereço IP. O gateway configurado no PC-A é diferente do original. No segmento local, as solicitações ARP para o gateway configurado ficam sem resposta. O PC-A não alcança o SRV1 pelo endereço IP, mas o PC-B consegue. |
+| **Execução C** | O PC-A alcança o SRV1, e o R1 alcança a interface de loopback do R2. O R2 registra a chegada de uma solicitação de eco do PC-A. Para chegar ao PC-A, o R2 seleciona a rota sumarizada via `Null0`. O PC-A não recebe resposta. |
+
+**Compare as evidências.** A execução A indica uma restrição no enlace tronco, embora o tráfego da VLAN 10 passe pelo mesmo enlace. A execução B indica um gateway incorreto no PC-A, mesmo com o roteador correto acessível diretamente na rede local. Na execução C, a solicitação chegou ao R2. O R2 descarta a resposta ao selecionar a rota de retorno. A chegada da solicitação elimina a hipótese de falta de rota de ida nessa execução.
+
+**Verifique cada reparo.** Em A, espere encontrar a VLAN 30 nas duas listas de VLANs permitidas e confirmar o acesso ao SRV1 pelo PC-A e pelo PC-B. Em B, o gateway configurado deve coincidir com o original, e o PC-A deve alcançar o SRV1 pelo endereço IP. Em C, o R2 deve selecionar a interface de trânsito do R1 como próximo salto até o PC-A, e o PC-A deve receber a resposta da interface de loopback. Um teste bem-sucedido pelo endereço IP confirma a conectividade com o destino. Se o acesso ao serviço pelo nome ainda falhar, teste o DNS e o serviço separadamente.
+
+**Entregue os registros.** Se não puder exportar a captura, use **`final-packet-evidence.txt`** no lugar de **`final-captures.pcapng`**. Marque cada trecho como `supplied` (fornecido) ou `observed` (observado). Registre o ponto de coleta, a direção do tráfego, o resultado e os limites das conclusões. Se usar apenas os registros fornecidos, desenhe a topologia e documente os resultados e as configurações esperados após os reparos. Para passar no exercício, explique as três falhas e descreva como verificar cada reparo e quais resultados esperar. Marque a restauração dos serviços e a limpeza dos snapshots como não testadas até observar ambas no simulador.
 
 ## Escopo Atual do Exame
 

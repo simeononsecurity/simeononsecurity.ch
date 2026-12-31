@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009 Kurs und Labore"
+title: "Kurs zu CompTIA Network+ N10-009 und Laborübungen zur Fehlersuche"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Bereite dich mit gezielten Lektionen, einem aufbauenden Netzwerklabor, Fehlertests, gespeicherten Nachweisen und einer praktischen Abschlussprüfung auf CompTIA Network+ N10-009 vor."
+description: "Bereite dich mit aufeinander aufbauenden Laborübungen und einer praktischen Abschlussprüfung mit drei Fehlern auf Network+ N10-009 vor. Alternativ wertest du bereitgestellte Paket- und Routingdaten aus."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
 tags: ["CompTIA Network+", "N10-009", "Netzwerklabor", "Netzwerkkonzepte", "Netzwerkimplementierung", "Netzwerkbetrieb", "Netzwerksicherheit", "Fehlerbehebung im Netzwerk", "Prüfungsvorbereitung"]
@@ -594,6 +594,22 @@ Setze jeweils einen Fehler um, ohne die Reparaturschritte weiter unten zu lesen.
 **Reparaturprüfung:** Stelle die erlaubte Liste auf SW2 auf `10,20,30,40,99` zurück, das Gateway von PC-A auf `10.10.10.1`, entferne die Null0-Route auf R2 und stelle `ip route 10.10.0.0 255.255.0.0 10.255.0.1` wieder her. Wiederhole die Basisbefehle und vergleiche die Ausgabe mit `00-connectivity.txt`.
 
 **Bestehenskriterium:** Identifiziere alle drei Fehler, vermeide sachfremde Änderungen, bewahre Nachweise vor und nach der Änderung, stelle jeden erforderlichen Dienst wieder her, erkläre jeden Paketpfad und kehre in den exakten Basisstand zurück.
+
+### Praktische Abschlussprüfung mit bereitgestellten Nachweisen
+
+Wähle für die drei Fehler die **Auswertung der vorliegenden Protokolle**, falls dir ein Simulator oder ein Paketmitschnitt fehlt. Jede Zeile beschreibt einen eigenen Durchlauf ab dem fehlerfreien Ausgangszustand. PC-A und PC-B nutzen VLAN 10. SRV1 nutzt VLAN 30, die Loopback-Schnittstelle gehört zu R2. Wende die Prüfungsziele 2.1, 2.2, 5.1, 5.3 und 5.5 an. Notiere für jede Zeile einen wahrscheinlichen Fehler, eine alternative Erklärung und eine Prüfung, bevor du die erwarteten Diagnosen oben liest.
+
+| Durchlauf | Beobachtungen während des Fehlers |
+|---|---|
+| **A** | PC-A erreicht PC-B und sein eigenes Gateway, aber nicht SRV1. Der Trunk von SW1 erlaubt VLAN 30. Auf dem Trunk von SW2 stehen die VLANs 10, 20, 40 und 99 auf der Liste der zulässigen VLANs. Der Zugangsport von SRV1 ist in VLAN 30 aktiv. |
+| **B** | PC-A erreicht PC-B und das Gateway der Ausgangskonfiguration über die jeweilige Adresse. Das auf PC-A eingestellte Gateway weicht von der Ausgangskonfiguration ab. Im lokalen Segment bleiben ARP-Anfragen für das eingestellte Gateway unbeantwortet. PC-A erreicht SRV1 über die Adresse nicht, PC-B hingegen schon. |
+| **C** | PC-A erreicht SRV1 und R1 erreicht die Loopback-Schnittstelle von R2. R2 protokolliert eine eingehende Echoanfrage von PC-A. Für PC-A wählt R2 die zusammengefasste Route über `Null0`. PC-A erhält keine Antwort. |
+
+**Vergleiche die Nachweise.** A spricht für eine Einschränkung am Trunk, obwohl derselbe Trunk Datenverkehr für VLAN 10 überträgt. B deutet auf ein falsch eingestelltes Gateway auf PC-A hin, obwohl PC-A den richtigen Router im lokalen Segment erreicht. C zeigt, dass die Anfrage bei R2 ankam. Die Routenauswahl für den Rückweg führt zum Verwerfen der Antwort. Damit scheidet ein fehlender Hinweg für diesen Durchlauf aus.
+
+**Prüfe jede Reparatur.** Bei A erwartest du VLAN 30 auf beiden Listen und erfolgreiche Tests von PC-A und PC-B zu SRV1. Bei B soll das eingestellte Gateway der Ausgangskonfiguration entsprechen und PC-A soll SRV1 über die Adresse erreichen. Bei C soll R2 die Transitschnittstelle von R1 als nächsten Hop zu PC-A wählen. PC-A soll eine Antwort von der Loopback-Schnittstelle erhalten. Ein erfolgreicher Adresstest bestätigt die Erreichbarkeit. Wenn der Zugriff auf den Dienst über den Namen weiterhin fehlschlägt, prüfe DNS und Dienst getrennt.
+
+**Reiche die Protokollnachweise ein.** Verwende für einen Durchlauf ohne exportierten Paketmitschnitt **`final-packet-evidence.txt`** anstelle von **`final-captures.pcapng`**. Kennzeichne jeden Auszug mit `supplied` für bereitgestellte Daten oder `observed` für eigene Beobachtungen. Halte Erfassungspunkt, Richtung, Ergebnis und Grenzen der Aussagekraft fest. Wenn du nur die bereitgestellten Daten nutzt, zeichne die Topologie und dokumentiere die erwarteten Ergebnisse und Konfigurationen nach der Reparatur. Um die Übung zu bestehen, erkläre alle drei Fehler und beschreibe die vorgesehenen Reparaturprüfungen. Kennzeichne die Wiederherstellung des Dienstes und die Bereinigung der Snapshots als ungeprüft, bis du beides im Simulator beobachtet hast.
 
 ## Aktueller Prüfungsumfang
 

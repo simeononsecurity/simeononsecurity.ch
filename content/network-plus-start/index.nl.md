@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009-cursus en labs"
+title: "CompTIA Network+ N10-009-cursus met practica voor het oplossen van netwerkstoringen"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Bereid je voor op CompTIA Network+ N10-009 met gerichte lessen, een opbouwend netwerklab, storingsproeven, bewaard bewijs en een praktische eindopdracht."
+description: "Bereid je voor op Network+ N10-009 met stapsgewijze practica en een praktische eindopdracht met drie storingen. Je kunt ook aangeleverde pakket- en routeringsgegevens analyseren."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Netwerken", "Certificeringscursus"]
 tags: ["CompTIA Network+", "N10-009", "netwerklab", "netwerkconcepten", "netwerkimplementatie", "netwerkoperaties", "netwerkbeveiliging", "netwerkprobleemoplossing", "examentraining"]
@@ -594,6 +594,22 @@ Pas één storing tegelijk toe zonder de herstelstappen hieronder te lezen. Sla 
 **Herstelcontrole:** Zet de toegestane lijst van SW2 terug naar `10,20,30,40,99`, de gateway van PC-A naar `10.10.10.1`, verwijder de Null0-route op R2 en herstel `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Herhaal de basislijncommando's en vergelijk de uitvoer met `00-connectivity.txt`.
 
 **Slaaggrens:** Herken alle drie storingen, vermijd ongerelateerde wijzigingen, bewaar bewijs voor en na, herstel elke vereiste dienst, leg elk pakketpad uit en keer terug naar de exacte basisstatus.
+
+### Praktische eindopdracht met aangeleverde gegevens
+
+Gebruik voor de eindopdracht met drie storingen **de aangeleverde registraties** als je geen simulator of pakketopname hebt. Elke rij beschrijft een afzonderlijke proef vanuit de storingsvrije basisconfiguratie. PC-A en PC-B gebruiken VLAN 10. SRV1 gebruikt VLAN 30 en de loopbackinterface hoort bij R2. Pas de examendoelen 2.1, 2.2, 5.1, 5.3 en 5.5 toe. Noteer voor elke rij een waarschijnlijke oorzaak, een alternatieve verklaring en één controle voordat je de verwachte diagnoses hierboven bekijkt.
+
+| Proef | Waarnemingen tijdens de storing |
+|---|---|
+| **A** | PC-A bereikt PC-B en de eigen gateway, maar SRV1 is onbereikbaar. De trunk van SW1 laat VLAN 30 toe. De lijst met toegestane VLAN’s op de trunk van SW2 bevat 10, 20, 40 en 99. De toegangspoort van SRV1 is actief in VLAN 30. |
+| **B** | PC-A bereikt PC-B en de gateway uit de basisconfiguratie via hun adres. Op PC-A staat een andere gateway ingesteld. Op het lokale segment blijven ARP-verzoeken voor de ingestelde gateway onbeantwoord. PC-A bereikt SRV1 niet via het adres, terwijl PC-B hierin slaagt. |
+| **C** | PC-A bereikt SRV1 en R1 bereikt de loopbackinterface van R2. R2 registreert een echoverzoek van PC-A. Voor PC-A kiest R2 de samengevatte route via `Null0`. PC-A ontvangt geen antwoord. |
+
+**Vergelijk de waarnemingen.** A wijst op een beperking op de trunk, ook al laat diezelfde trunk verkeer van VLAN 10 door. B wijst op een verkeerde gateway op PC-A, ook al bereikt PC-A de juiste router rechtstreeks op het lokale segment. Bij C bereikte het verzoek R2. De gekozen retourroute verwerpt het antwoord. Een ontbrekende heenroute valt bij deze proef dus af als oorzaak.
+
+**Controleer elk herstel.** Bij A verwacht je VLAN 30 op beide lijsten met toegestane VLAN’s en geslaagde tests van PC-A en PC-B naar SRV1. Bij B moet de ingestelde gateway overeenkomen met de basisconfiguratie en moet PC-A SRV1 via het adres bereiken. Bij C verwacht je dat R2 de transitinterface van R1 kiest als volgende hop naar PC-A en dat PC-A antwoord krijgt van de loopbackinterface. Een geslaagde adrestest bevestigt de bereikbaarheid. Werkt de dienst via de naam nog steeds niet, test dan DNS en de dienst afzonderlijk.
+
+**Lever bewijs uit de registraties in.** Gebruik bij een proef zonder geëxporteerde pakketopname **`final-packet-evidence.txt`** in plaats van **`final-captures.pcapng`**. Geef elk fragment het label `supplied` (aangeleverd) of `observed` (zelf waargenomen). Noteer het meetpunt, de richting, het resultaat en de grenzen van je conclusie. Werk je uitsluitend met aangeleverde gegevens, teken dan de topologie en noteer de verwachte resultaten en configuraties na herstel. Om te slagen moet je alle drie de storingen verklaren en de verwachte herstelcontroles beschrijven. Markeer het herstel van de dienst en het opruimen van de momentopnamen als ongetest totdat je beide in de simulator hebt waargenomen.
 
 ## Actuele examenomvang
 

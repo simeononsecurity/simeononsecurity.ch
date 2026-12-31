@@ -1,9 +1,9 @@
 ---
-title: "Cours et laboratoires CompTIA Network+ N10-009"
+title: "Cours CompTIA Network+ N10-009 et travaux pratiques de dépannage"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Préparez CompTIA Network+ N10-009 avec des leçons ciblées, un laboratoire réseau progressif, des tests de panne, des preuves conservées et une épreuve finale pratique."
+description: "Préparez Network+ N10-009 avec des travaux pratiques progressifs et une épreuve finale de dépannage sur trois pannes. Vous pouvez aussi analyser les relevés de paquets et de routage fournis."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Réseaux", "Cours de certification"]
 tags: ["CompTIA Network+", "N10-009", "laboratoire réseau", "concepts réseau", "mise en œuvre réseau", "exploitation réseau", "sécurité réseau", "dépannage réseau", "préparation à l'examen"]
@@ -594,6 +594,22 @@ Appliquez une panne à la fois sans lire les étapes de réparation ci-dessous. 
 **Contrôle de la réparation :** rétablissez la liste autorisée de SW2 à `10,20,30,40,99`, la passerelle de PC-A à `10.10.10.1`, supprimez la route Null0 de R2 et restaurez `ip route 10.10.0.0 255.255.0.0 10.255.0.1`. Répétez les commandes de référence et comparez la sortie avec `00-connectivity.txt`.
 
 **Critère de réussite :** identifiez les trois pannes, évitez les changements sans rapport, conservez les preuves avant et après, rétablissez chaque service requis, expliquez chaque chemin de paquets et revenez à l'état de référence exact.
+
+### Épreuve finale pratique à partir des éléments fournis
+
+Choisissez ce **parcours d’analyse des relevés** pour l’épreuve des trois pannes si vous ne disposez pas d’un simulateur ou d’une capture de paquets. Chaque ligne décrit un essai indépendant à partir de la configuration de référence sans panne. PC-A et PC-B utilisent le VLAN 10. SRV1 utilise le VLAN 30 et l’interface de bouclage appartient à R2. Appliquez les objectifs 2.1, 2.2, 5.1, 5.3 et 5.5. Pour chaque ligne, notez une panne probable, une autre hypothèse et une vérification avant de consulter les diagnostics attendus ci-dessus.
+
+| Essai | Observations pendant la panne |
+|---|---|
+| **A** | PC-A atteint PC-B et sa propre passerelle, mais pas SRV1. La liaison trunk de SW1 autorise le VLAN 30. La liste des VLAN autorisés sur la liaison trunk de SW2 comprend les VLAN 10, 20, 40 et 99. Le port d’accès de SRV1 est actif dans le VLAN 30. |
+| **B** | PC-A atteint PC-B et la passerelle de référence par leur adresse. La passerelle configurée sur PC-A diffère de celle de référence. Sur le segment local, les requêtes ARP concernant la passerelle configurée restent sans réponse. PC-A ne parvient pas à joindre SRV1 par son adresse, alors que PC-B y parvient. |
+| **C** | PC-A atteint SRV1 et R1 atteint l’interface de bouclage de R2. R2 enregistre une requête d’écho en provenance de PC-A. Pour joindre PC-A, R2 sélectionne la route agrégée via `Null0`. PC-A ne reçoit aucune réponse. |
+
+**Comparez les éléments recueillis.** A indique une restriction sur la liaison trunk, bien que le trafic du VLAN 10 emprunte cette même liaison. B indique une erreur de passerelle sur PC-A, bien que ce poste puisse joindre le bon routeur sur le segment local. C montre que la requête est arrivée à R2. La sélection de la route de retour entraîne le rejet de la réponse. On exclut donc l’absence de chemin aller pour cet essai.
+
+**Vérifiez chaque réparation.** Pour A, vous devez retrouver le VLAN 30 dans les deux listes et réussir les tests de PC-A et PC-B vers SRV1. Pour B, la passerelle configurée doit correspondre à celle de référence et PC-A doit joindre SRV1 par son adresse. Pour C, R2 doit choisir l’interface de transit de R1 comme prochain saut vers PC-A et PC-A doit recevoir une réponse de l’interface de bouclage. Un test réussi par adresse confirme que la destination est joignable. Si l’accès au service par son nom échoue encore, testez séparément le DNS et le service.
+
+**Remettez les relevés justificatifs.** Pour un essai sans export de capture, utilisez **`final-packet-evidence.txt`** à la place de **`final-captures.pcapng`**. Marquez chaque extrait `supplied` pour les données fournies ou `observed` pour vos propres observations. Consignez le point de collecte, le sens du trafic, le résultat et les limites de vos conclusions. Si vous utilisez uniquement les éléments fournis, dessinez la topologie et consignez les résultats et les configurations attendus après réparation. Pour réussir l’exercice, expliquez les trois pannes et précisez les contrôles prévus pour chaque réparation. Signalez le rétablissement du service et le nettoyage des instantanés comme non testés tant que vous n’avez pas observé les deux dans le simulateur.
 
 ## Périmètre actuel de l'examen
 
