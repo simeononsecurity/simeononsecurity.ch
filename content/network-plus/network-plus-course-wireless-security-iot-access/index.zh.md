@@ -1,9 +1,10 @@
 ---
-title: "Network Plus 课程：无线安全和物联网接入"
+title: "CompTIA Network+ N10-009：无线网络安全与物联网设备接入"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "通过此全面的 Network+ 课程，增强您的无线安全和物联网访问知识。了解 MAC 过滤、天线位置、功率级别配置、预共享密钥、EAP、地理围栏和物联网设备安全。"
+description: "为 Network+ N10-009 练习 WPA2、WPA3、PSK、802.1X 和物联网分段。记录实验中的故障并验证服务恢复。"
 genre: ["CompTIA Network Plus 认证考试", "无线安全", "物联网接入", "MAC 过滤", "天线位置", "功率等级", "客户保温", "访客网络隔离", "预共享密钥", "EAP", "地理围栏", "自带门户网站", "物联网安全", "无线网络", "网络安全", "IT 认证", "网络基础知识", "信息技术", "在线学习", "专业发展"]
 tags: ["CompTIA Network Plus", "网络强化课程", "无线安全", "物联网接入", "MAC 过滤", "天线位置", "功率等级", "客户保温", "访客网络隔离", "预共享密钥", "EAP", "地理围栏", "自带门户网站", "物联网安全", "无线网络", "网络安全", "IT 认证", "网络基础知识", "在线学习", "专业发展", "无线网络安全", "无线技术", "网络安全最佳做法", "物联网设备安全", "FCC 指南", "网络安全措施", "无线网络优化", "无线网络性能", "物联网网络划分", "无线网络验证"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ coverCaption: "释放安全无线网络和物联网接入的力量"
 
 ## 实施 MAC 过滤和正确放置天线
 
-**MAC 过滤**根据地址列表允许或拒绝连接，可用于设备盘点和基本的访问规则。可观测到的 MAC 地址可能被冒用。个人网络应使用 **WPA3，或使用设有强口令的 WPA2**。受管理的用户应使用**企业级身份验证**。天线位置用于调整覆盖范围，身份验证需单独检查。
+**MAC 过滤**根据地址列表允许或拒绝连接，可用于设备盘点和基本的访问规则。可观测到的 MAC 地址可能被冒用。个人网络应使用 **WPA3，或使用设有强口令的 WPA2**。受管理的用户应使用**企业级身份验证**。天线位置用于调整覆盖范围，身份验证需单独检查。 参阅 [Wi-Fi Alliance 安全指南](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security)。
 
-除 MAC 过滤外，适当的天线位置对于优化无线网络的覆盖范围和安全性也至关重要。通过战略性地放置天线并避免障碍物，可以最大限度地减少信号泄漏和未经授权的访问。
+根据障碍物和目标覆盖区域规划天线位置。在覆盖区域边界测量信号，并单独验证身份验证措施。
 
 ## 为无线网络设置适当的功率级别
 
@@ -39,9 +40,9 @@ coverCaption: "释放安全无线网络和物联网接入的力量"
 
 另一方面，EAP 是一种身份验证框架，可提供更强大和可扩展的身份验证机制。它提供多种方法，如 EAP-TLS、EAP-TTLS 和 PEAP，可实现更强的身份验证，防止窃听和未经授权的访问。
 
-## 探索增强无线安全的地理围栏和 Captive Portal
+## 探索增强无线安全的地理围栏和强制门户 {#探索增强无线安全的地理围栏和-captive-portal}
 
-Geofencing 和 Captive Portal 是可以进一步增强无线安全的高级技术。地理围栏涉及根据设备的地理位置定义虚拟边界和限制网络访问。这在网络只能在特定物理区域内访问的情况下特别有用。
+地理围栏和强制门户是可以进一步增强无线安全的高级技术。地理围栏涉及根据设备的地理位置定义虚拟边界和限制网络访问。这在网络只能在特定物理区域内访问的情况下特别有用。
 
 强制门户在开放更多网络访问前显示登录、付款或接受条款的页面。仅接受条款无法确认用户身份。将门户与适当的 Wi-Fi 身份验证、网络分段和访客访问限制结合使用。
 
@@ -92,6 +93,36 @@ ______
 
 ## 参考文献
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1（已撤回，历史参考）](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
 - [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 后续学习
+
+继续阅读[检测与预防方法（英语）](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)，或返回 [Network+ 课程](/network-plus-start/)。
+
+## 渐进式实验第 10 关：无线网络安全
+
+在隔离的模拟器副本中扩展[课程共用拓扑](/network-plus-start/#渐进式-n10-009-实验)。将更改前的状态保存为 `10-before`。
+
+搭建与验证。 制作一份拓扑图、配置、捕获记录、日志、工单或测试记录，涵盖 WPA2、WPA3、PSK、802.1X、EAP 证书、帧保护、访客与物联网分段、客户端隔离及密钥轮换。将每项选择对应到 R1、R2、SW1、SW2、AP1、SRV1 或拓扑中的终端，并记录预期结果和实际结果。
+
+### 设置故障并恢复服务
+
+将 IOT1 放入员工 VLAN，或使用较弱的测试密钥。恢复网络分段后删除测试凭据。
+
+### 提交内容与通过条件
+
+提交 `10-network-plus-course-wireless-security-iot-access.md`，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
+
+通过。 记录涵盖各项主题，有证据支持诊断，并证明所需服务已恢复、测试改动已清理。
+
+[上一关](/network-plus/network-plus-course-wireless-standards-technologies/) | [下一关（英语）](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### 可复现的操作与填写示例
+
+使用 AP1 和 AP2 实现 WPA2-PSK 网络分段。测试 LAP1 到 SRV1 的连接，以及 IOT1 到所需 DNS 服务的连接。在 R1 上通过 ACL 拒绝其他物联网流量目的地，记录一条允许的流和一条拒绝的流。Packet Tracer 内置接入点无法完整复现企业 EAP 的证书链。请使用提供的预期记录：`identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept`。将其标明为给定的示例记录。
+
+### 主要参考资料
+
+- [CompTIA Network+ N10-009 考试目标，第 4.0 版](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

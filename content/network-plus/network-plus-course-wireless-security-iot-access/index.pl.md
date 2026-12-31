@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Bezpieczeństwo sieci bezprzewodowej i dostęp do IoT"
+title: "CompTIA Network+ N10-009: bezpieczeństwo sieci bezprzewodowej i dostęp urządzeń IoT"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Poszerz swoją wiedzę na temat bezpieczeństwa sieci bezprzewodowych i dostępu do IoT dzięki temu kompleksowemu kursowi Network+. Dowiedz się więcej o filtrowaniu adresów MAC, rozmieszczaniu anten, konfiguracji poziomu mocy, kluczach wstępnych, EAP, geofencingu i zabezpieczeniach urządzeń IoT."
+description: "Przećwicz WPA2, WPA3, PSK, 802.1X i segmentację IoT przed egzaminem Network+ N10-009. Udokumentuj usterkę w laboratorium i sprawdź przywrócenie usługi."
 genre: ["Egzamin certyfikacyjny CompTIA Network Plus", "Bezpieczeństwo bezprzewodowe", "Dostęp do IoT", "Filtrowanie adresów MAC", "Rozmieszczenie anteny", "Poziomy mocy", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "EAP", "Geofencing", "Captive Portal", "Bezpieczeństwo IoT", "Sieci bezprzewodowe", "Cyberbezpieczeństwo", "Certyfikacja IT", "Podstawy pracy w sieci", "Technologia informacyjna", "Nauka online", "Rozwój zawodowy"]
 tags: ["CompTIA Network Plus", "Kurs Network Plus", "Bezpieczeństwo bezprzewodowe", "Dostęp do IoT", "Filtrowanie adresów MAC", "Rozmieszczenie anteny", "Poziomy mocy", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "EAP", "Geofencing", "Captive Portal", "Bezpieczeństwo IoT", "Sieci bezprzewodowe", "Cyberbezpieczeństwo", "Certyfikacja IT", "Podstawy pracy w sieci", "Nauka online", "Rozwój zawodowy", "Bezpieczeństwo sieci bezprzewodowej", "Technologia bezprzewodowa", "Najlepsze praktyki w zakresie bezpieczeństwa sieci", "Bezpieczeństwo urządzeń IoT", "Wytyczne FCC", "Środki bezpieczeństwa sieci", "Optymalizacja sieci bezprzewodowej", "Wydajność sieci bezprzewodowej", "Segmentacja sieci IoT", "Uwierzytelnianie sieci bezprzewodowej"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ Sieci bezprzewodowe stały się integralną częścią naszego życia, zapewniaj
 
 ## Wdrażanie filtrowania adresów MAC i właściwe rozmieszczenie anteny
 
-**Filtrowanie MAC** zezwala na połączenia lub ich odmawia na podstawie listy adresów. Pomaga prowadzić inwentaryzację i stosować podstawowe reguły dostępu. Adres MAC widoczny w sieci może zostać podrobiony. W sieci osobistej użyj **WPA3 lub WPA2** z silnym hasłem. Dla zarządzanych użytkowników zastosuj **uwierzytelnianie klasy Enterprise**. Dobierz położenie anten do zasięgu, a uwierzytelnianie sprawdź osobno.
+**Filtrowanie MAC** zezwala na połączenia lub ich odmawia na podstawie listy adresów. Pomaga prowadzić inwentaryzację i stosować podstawowe reguły dostępu. Adres MAC widoczny w sieci może zostać podrobiony. W sieci osobistej użyj **WPA3 lub WPA2** z silnym hasłem. Dla zarządzanych użytkowników zastosuj **uwierzytelnianie klasy Enterprise**. Dobierz położenie anten do zasięgu, a uwierzytelnianie sprawdź osobno. Zobacz [zalecenia bezpieczeństwa Wi-Fi Alliance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
-Oprócz filtrowania adresów MAC, właściwe rozmieszczenie anten jest niezbędne do optymalizacji zasięgu i bezpieczeństwa sieci bezprzewodowej. Umieszczając anteny strategicznie i unikając przeszkód, można zminimalizować wyciek sygnału i nieautoryzowany dostęp.
+Zaplanuj położenie anten z uwzględnieniem przeszkód i obszaru, który wymaga zasięgu. Zmierz sygnał na granicy tego obszaru i osobno sprawdź uwierzytelnianie.
 
 ## Ustawianie odpowiednich poziomów mocy dla sieci bezprzewodowych
 
@@ -39,9 +40,9 @@ Jeśli chodzi o zabezpieczanie sieci bezprzewodowych, zrozumienie **kluczy wspó
 
 Z drugiej strony, EAP jest strukturą uwierzytelniania, która zapewnia bardziej niezawodny i skalowalny mechanizm uwierzytelniania. Oferuje różne metody, takie jak EAP-TLS, EAP-TTLS i PEAP, które umożliwiają silniejsze uwierzytelnianie i ochronę przed podsłuchem i nieautoryzowanym dostępem.
 
-## Odkrywanie Geofencing i Captive Portal w celu zwiększenia bezpieczeństwa sieci bezprzewodowej
+## Geofencing i portal dostępu w sieci bezprzewodowej {#odkrywanie-geofencing-i-captive-portal-w-celu-zwiększenia-bezpieczeństwa-sieci-bezprzewodowej}
 
-Geofencing i captive portal to zaawansowane techniki, które mogą dodatkowo zwiększyć bezpieczeństwo sieci bezprzewodowej. Geofencing obejmuje definiowanie wirtualnych granic i ograniczanie dostępu do sieci w oparciu o lokalizację geograficzną urządzeń. Jest to szczególnie przydatne w scenariuszach, w których sieć powinna być dostępna tylko w określonym obszarze fizycznym.
+Geofencing i portal dostępu to zaawansowane techniki, które mogą dodatkowo zwiększyć bezpieczeństwo sieci bezprzewodowej. Geofencing obejmuje definiowanie wirtualnych granic i ograniczanie dostępu do sieci w oparciu o lokalizację geograficzną urządzeń. Jest to szczególnie przydatne w scenariuszach, w których sieć powinna być dostępna tylko w określonym obszarze fizycznym.
 
 Portal dostępowy wyświetla stronę logowania, płatności lub akceptacji warunków przed przyznaniem szerszego dostępu. Sama akceptacja warunków pozostawia tożsamość użytkownika niezweryfikowaną. Połącz portal z odpowiednim uwierzytelnianiem Wi-Fi, segmentacją i ograniczeniami dostępu dla gości.
 
@@ -60,7 +61,7 @@ Przestrzegając tych zaleceń, można wzmocnić poziom bezpieczeństwa ekosystem
 
 ______
 
-Podsumowując, zabezpieczenie sieci bezprzewodowych i zarządzanie dostępem IoT ma kluczowe znaczenie dla utrzymania solidnego i chronionego środowiska cyfrowego. Wdrażając **filtrowanie MAC**, ustawiając odpowiednie poziomy mocy, konfigurując izolację sieci klienta i gościa, rozumiejąc PSK i EAP, badając geofencing i captive portal oraz rozważając środki bezpieczeństwa specyficzne dla IoT, organizacje i osoby prywatne mogą złagodzić ryzyko związane z technologią bezprzewodową i urządzeniami IoT. W obliczu stale ewoluujących zagrożeń ważne jest, aby być na bieżąco z najnowszymi praktykami bezpieczeństwa i przestrzegać odpowiednich **przepisów rządowych**, takich jak wytyczne **Federalnej Komisji Łączności (FCC)**.
+Podsumowując, zabezpieczenie sieci bezprzewodowych i zarządzanie dostępem IoT ma kluczowe znaczenie dla utrzymania solidnego i chronionego środowiska cyfrowego. Wdrażając **filtrowanie MAC**, ustawiając odpowiednie poziomy mocy, konfigurując izolację sieci klienta i gościa, rozumiejąc PSK i EAP, badając geofencing i portal dostępu oraz rozważając środki bezpieczeństwa specyficzne dla IoT, organizacje i osoby prywatne mogą złagodzić ryzyko związane z technologią bezprzewodową i urządzeniami IoT. W obliczu stale ewoluujących zagrożeń ważne jest, aby być na bieżąco z najnowszymi praktykami bezpieczeństwa i przestrzegać odpowiednich **przepisów rządowych**, takich jak wytyczne **Federalnej Komisji Łączności (FCC)**.
 
 Pamiętaj, że zabezpieczanie sieci bezprzewodowych i urządzeń IoT to ciągły proces, który wymaga regularnej oceny, aktualizacji i proaktywnych działań. Nadając priorytet bezpieczeństwu i przestrzegając najlepszych praktyk, można zapewnić bezpieczniejsze i bardziej niezawodne środowisko bezprzewodowe.
 
@@ -92,6 +93,36 @@ Przy **zalewie adresów MAC** przełącznik z pełną tablicą może przestać p
 
 ## Referencje
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1 (wycofana, źródło historyczne)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Dalsza nauka
+
+Przejdź do [metod wykrywania i zapobiegania (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) lub wróć do [kursu Network+](/network-plus-start/).
+
+## Laboratorium, etap 10: bezpieczeństwo sieci bezprzewodowej
+
+Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `10-before`.
+
+Skonfiguruj i sprawdź. Przygotuj schemat, konfigurację, zapis przechwyconego ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij WPA2, WPA3, PSK, 802.1X, certyfikaty EAP, ochronę ramek, segmentację dla gości i IoT, izolację i rotację kluczy. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
+
+### Wprowadź usterkę i przywróć usługę
+
+Przypisz IOT1 do sieci VLAN personelu lub użyj słabego klucza testowego. Przywróć segmentację i usuń testowe dane uwierzytelniające.
+
+### Dokument do oddania i warunek zaliczenia
+
+Oddaj `10-network-plus-course-wireless-security-iot-access.md`. Uwzględnij cel, objęte zmianą węzły, ryzyko, sposób wycofania zmiany oraz dowody stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+
+Zaliczenie. Dokument porusza wszystkie wymienione zagadnienia, potwierdza diagnozę dowodami i wykazuje przywrócenie usługi oraz usunięcie zmian testowych.
+
+[Poprzedni etap](/network-plus/network-plus-course-wireless-standards-technologies/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### Powtarzalna procedura i wypełniony przykład
+
+Do segmentacji z WPA2-PSK wykorzystaj AP1 i AP2. Sprawdź połączenia z LAP1 do SRV1 i z IOT1 do wymaganej usługi DNS. Zablokuj pozostałe cele ruchu IoT za pomocą listy ACL na R1. Zapisz jeden dozwolony i jeden zablokowany przepływ. Wbudowane punkty dostępowe Packet Tracera nie odtwarzają pełnego łańcucha certyfikatów używanego przy firmowym EAP. Skorzystaj z dostarczonego oczekiwanego wyniku: `identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept`. Zaznacz, że pochodzi z przykładowego zapisu.
+
+### Główne źródło
+
+- [Cele egzaminu CompTIA Network+ N10-009, wersja 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

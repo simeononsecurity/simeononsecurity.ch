@@ -1,9 +1,10 @@
 ---
-title: "Netwerk Plus Cursus: Draadloze beveiliging en toegang tot het internet"
+title: "CompTIA Network+ N10-009: draadloze beveiliging en toegang voor IoT-apparaten"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Vergroot uw kennis van draadloze beveiliging en IoT-toegang met deze uitgebreide Network+ cursus. Leer meer over MAC-filtering, antenneplaatsing, configureren van vermogensniveaus, vooraf gedeelde sleutels, EAP, geofencing en beveiliging van IoT-apparaten."
+description: "Oefen WPA2, WPA3, PSK, 802.1X en IoT-segmentatie voor Network+ N10-009. Leg een labstoring vast en controleer het herstel."
 genre: ["CompTIA Netwerk Plus Certificatie Examen", "Draadloze beveiliging", "IoT-toegang", "MAC-filtering", "Plaatsing van antenne", "Vermogensniveaus", "Klant Isolatie", "Isolatie gastnetwerk", "Vooraf gedeelde sleutels", "EAP", "Geofencing", "Captive portaal", "IoT-beveiliging", "Draadloze netwerken", "Cyberbeveiliging", "IT-certificering", "Basiskennis netwerken", "Informatie Technologie", "Online leren", "Professionele ontwikkeling"]
 tags: ["CompTIA Netwerk Plus", "Netwerk Plus Cursus", "Draadloze beveiliging", "IoT-toegang", "MAC-filtering", "Plaatsing van antenne", "Vermogensniveaus", "Klant Isolatie", "Isolatie gastnetwerk", "Vooraf gedeelde sleutels", "EAP", "Geofencing", "Captive portaal", "IoT-beveiliging", "Draadloze netwerken", "Cyberbeveiliging", "IT-certificering", "Basiskennis netwerken", "Online leren", "Professionele ontwikkeling", "Draadloze netwerkbeveiliging", "Draadloze technologie", "Beste praktijken voor netwerkbeveiliging", "Beveiliging van IoT-apparaten", "FCC Guidelines", "Netwerkbeveiligingsmaatregelen", "Optimalisatie van draadloze netwerken", "Draadloze netwerkprestaties", "IoT-netwerk segmentatie", "Draadloze netwerkverificatie"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ Draadloze netwerken zijn een integraal onderdeel van ons leven geworden, ze bied
 
 ## MAC-filtering en juiste plaatsing van antennes implementeren
 
-**MAC-filtering** staat verbindingen toe of weigert ze op basis van een lijst met adressen. De lijst helpt bij inventarisatie en eenvoudige toegangsregels. Een zichtbaar MAC-adres valt na te bootsen. Gebruik voor een persoonlijk netwerk **WPA3 of WPA2** met een sterke wachtzin. Kies **zakelijke authenticatie** voor beheerde gebruikers. Bepaal de dekking met de antenneplaatsing en controleer authenticatie apart.
+**MAC-filtering** staat verbindingen toe of weigert ze op basis van een lijst met adressen. De lijst helpt bij inventarisatie en eenvoudige toegangsregels. Een zichtbaar MAC-adres valt na te bootsen. Gebruik voor een persoonlijk netwerk **WPA3 of WPA2** met een sterke wachtzin. Kies **zakelijke authenticatie** voor beheerde gebruikers. Bepaal de dekking met de antenneplaatsing en controleer authenticatie apart. Zie de [beveiligingsrichtlijnen van Wi-Fi Alliance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
-Naast MAC-filtering is de juiste plaatsing van antennes essentieel voor het optimaliseren van het bereik en de beveiliging van een draadloos netwerk. Door antennes strategisch te plaatsen en obstructies te vermijden, kan je signaallekkage en ongeoorloofde toegang minimaliseren.
+Plan de antenneposities op basis van obstakels en de gewenste dekking. Meet het signaal aan de rand van het dekkingsgebied en controleer de authenticatie afzonderlijk.
 
 ## De juiste vermogensniveaus instellen voor draadloze netwerken
 
@@ -39,11 +40,11 @@ Als het aankomt op het beveiligen van draadloze netwerken, is het essentieel om 
 
 Aan de andere kant is EAP een authenticatieraamwerk dat een robuuster en schaalbaar authenticatiemechanisme biedt. Het biedt verschillende methoden zoals EAP-TLS, EAP-TTLS en PEAP, die sterkere authenticatie en bescherming tegen afluisteren en onbevoegde toegang mogelijk maken.
 
-## Verkennen van Geofencing en Captive Portal voor verbeterde draadloze beveiliging
+## Verkennen van Geofencing en aanmeldportaal voor verbeterde draadloze beveiliging {#verkennen-van-geofencing-en-captive-portal-voor-verbeterde-draadloze-beveiliging}
 
-Geofencing en Captive Portal zijn geavanceerde technieken die de draadloze beveiliging verder kunnen verbeteren. Geofencing omvat het definiëren van virtuele grenzen en het beperken van netwerktoegang op basis van de geografische locatie van apparaten. Dit is vooral nuttig in scenario's waar het netwerk alleen toegankelijk mag zijn binnen een specifiek fysiek gebied.
+Geofencing en aanmeldportaal zijn geavanceerde technieken die de draadloze beveiliging verder kunnen verbeteren. Geofencing omvat het definiëren van virtuele grenzen en het beperken van netwerktoegang op basis van de geografische locatie van apparaten. Dit is vooral nuttig in scenario's waar het netwerk alleen toegankelijk mag zijn binnen een specifiek fysiek gebied.
 
-Een captive portal biedt een pagina voor aanmelding, betaling of acceptatie van voorwaarden voordat gebruikers bredere toegang krijgen. Door alleen voorwaarden te accepteren blijft de identiteit van de gebruiker onbevestigd. Combineer de portal met passende wifi-authenticatie, netwerksegmentatie en beperkte gasttoegang.
+Een aanmeldportaal biedt een pagina voor aanmelding, betaling of acceptatie van voorwaarden voordat gebruikers bredere toegang krijgen. Door alleen voorwaarden te accepteren blijft de identiteit van de gebruiker onbevestigd. Combineer de portal met passende wifi-authenticatie, netwerksegmentatie en beperkte gasttoegang.
 
 ## Overwegingen voor IoT-toegang en beveiliging van IoT-apparaten
 
@@ -60,9 +61,9 @@ Door deze overwegingen te volgen, kunt u de beveiliging van uw IoT-ecosysteem ve
 
 ______
 
-Concluderend, het beveiligen van draadloze netwerken en het beheren van IoT-toegang zijn cruciaal voor het in stand houden van een robuuste en beschermde digitale omgeving. Door **MAC filtering** te implementeren, geschikte energieniveaus in te stellen, isolatie van client- en gastnetwerken te configureren, PSK's en EAP te begrijpen, geofencing en captive portal te onderzoeken en IoT-specifieke beveiligingsmaatregelen te overwegen, kunnen organisaties en individuen de risico's beperken die gepaard gaan met draadloze technologie en IoT-apparaten. Met steeds veranderende bedreigingen is het belangrijk om op de hoogte te blijven van de nieuwste beveiligingspraktijken en zich te houden aan relevante **overheidsvoorschriften** zoals de **Federal Communications Commission (FCC)** richtlijnen.
+Concluderend, het beveiligen van draadloze netwerken en het beheren van IoT-toegang zijn cruciaal voor het in stand houden van een robuuste en beschermde digitale omgeving. Door **MAC filtering** te implementeren, geschikte energieniveaus in te stellen, isolatie van client- en gastnetwerken te configureren, PSK's en EAP te begrijpen, geofencing en aanmeldportaal te onderzoeken en IoT-specifieke beveiligingsmaatregelen te overwegen, kunnen organisaties en individuen de risico's beperken die gepaard gaan met draadloze technologie en IoT-apparaten. Met steeds veranderende bedreigingen is het belangrijk om op de hoogte te blijven van de nieuwste beveiligingspraktijken en zich te houden aan relevante **overheidsvoorschriften** zoals de **Federal Communications Commission (FCC)** richtlijnen.
 
-Vergeet niet dat het beveiligen van draadloze netwerken en IoT-apparaten een continu proces is dat regelmatige evaluatie, updates en proactieve maatregelen vereist. Door beveiliging prioriteit te geven en best practices te volgen, kunt u zorgen voor een veiligere en betrouwbaardere draadloze omgeving.
+Vergeet niet dat het beveiligen van draadloze netwerken en IoT-apparaten een continu proces is dat regelmatige evaluatie, updates en proactieve maatregelen vereist. Door beveiliging prioriteit te geven en beproefde werkwijzen te volgen, kunt u zorgen voor een veiligere en betrouwbaardere draadloze omgeving.
 
 ## Examendoelen voor draadloze dreigingen en toegangssituaties
 
@@ -92,6 +93,36 @@ Bij **overbelasting met MAC-adressen** leert een switch met volle tabel soms gee
 
 ## Referenties
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1 (ingetrokken, historische bron)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [CompTIA Network+-certificeringsexamen](https://www.comptia.org/certifications/network)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Volgende stappen
+
+Ga verder met [Detectie- en preventiemethoden (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) of keer terug naar de [Network+-cursus](/network-plus-start/).
+
+## Praktijklab, stap 10: draadloze beveiliging
+
+Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `10-before`.
+
+Configureer en controleer. Maak een diagram, configuratie, opname, logboek, melding of testverslag over WPA2, WPA3, PSK, 802.1X, EAP-certificaten, beschermde frames, netwerksegmenten voor gasten en IoT, isolatie en sleutelrotatie. Koppel elke keuze aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt in de topologie. Leg de verwachte en waargenomen resultaten vast.
+
+### Storing invoeren en herstellen
+
+Plaats IOT1 in het personeels-VLAN of gebruik een zwakke testsleutel. Herstel de segmentatie en verwijder de testinloggegevens.
+
+### Inleveren en beoordelingscriterium
+
+Lever `10-network-plus-course-wireless-security-iot-access.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+
+Geslaagd. Het verslag behandelt alle onderwerpen, onderbouwt de diagnose met bewijs en toont herstel van de vereiste dienst en verwijdering van de testwijzigingen aan.
+
+[Vorige stap](/network-plus/network-plus-course-wireless-standards-technologies/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### Herhaalbare uitvoering en ingevuld voorbeeld
+
+Gebruik AP1 en AP2 om het netwerk met WPA2-PSK te segmenteren. Test de verbinding van LAP1 met SRV1 en van IOT1 met de vereiste DNS-dienst. Blokkeer andere IoT-bestemmingen met een ACL op R1. Leg één toegestane en één geblokkeerde verkeersstroom vast. De ingebouwde toegangspunten van Packet Tracer bootsen geen volledige certificaatketen voor zakelijke EAP na. Gebruik het meegeleverde verwachte resultaat: `identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept`. Vermeld dat dit een voorbeeldtranscript is.
+
+### Belangrijkste bron
+
+- [Doelstellingen voor het CompTIA Network+ N10-009-examen, versie 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

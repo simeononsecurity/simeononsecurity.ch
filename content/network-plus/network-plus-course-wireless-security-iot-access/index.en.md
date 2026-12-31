@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Wireless Security"
+title: "CompTIA Network+ N10-009: Wireless Security and IoT Access"
 date: 2023-07-24
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn wireless security for Network+ N10-009 through WPA2, WPA3, PSK, 802.1X, a controlled fault, saved evidence, and recovery proof in a lab."
+description: "Practice WPA2, WPA3, PSK, 802.1X and IoT segmentation for Network+ N10-009. Record a lab fault and show service recovery."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Wireless Security", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -18,9 +18,9 @@ Wireless networks have become an integral part of our lives, providing convenien
 
 ## Implementing MAC Filtering and Proper Antenna Placement
 
-**MAC filtering** permits or denies listed device addresses. It helps with inventory and basic access policy, but it is not strong authentication. Wireless MAC addresses are observable and an attacker can spoof them. Use WPA3 or WPA2 with a strong passphrase for a personal network, or enterprise authentication for managed users. Treat antenna placement as a coverage decision, not an access-control substitute. See [NIST SP 800-48](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-48.pdf).
+**MAC filtering** permits or denies listed device addresses. It helps with inventory and basic access policy, but it is not strong authentication. Wireless MAC addresses are observable and an attacker can spoof them. Use WPA3 or WPA2 with a strong passphrase for a personal network, or enterprise authentication for managed users. Treat antenna placement as a coverage decision, not an access-control substitute. See [Wi-Fi Alliance security guidance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
-In addition to MAC filtering, proper antenna placement is essential for optimizing the coverage and security of a wireless network. By positioning antennas strategically and avoiding obstructions, you can minimize signal leakage and unauthorized access.
+Plan antenna locations around obstacles and the intended coverage area. Measure the resulting signal at the boundary and verify authentication independently.
 
 ## Setting Appropriate Power Levels for Wireless Networks
 
@@ -67,7 +67,7 @@ Remember, securing wireless networks and IoT devices is an ongoing process that 
 
 ## References
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [NIST SP 800-48 Rev. 1 (withdrawn, historical reference)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
 
 

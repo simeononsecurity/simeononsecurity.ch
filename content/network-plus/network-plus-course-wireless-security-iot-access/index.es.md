@@ -1,9 +1,10 @@
 ---
-title: "Curso Network Plus: Seguridad inalámbrica y acceso IoT"
+title: "CompTIA Network+ N10-009: seguridad inalámbrica y acceso de dispositivos IoT"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Mejore sus conocimientos sobre seguridad inalámbrica y acceso IoT con este completo curso Network+. Aprenda sobre filtrado MAC, colocación de antenas, configuración del nivel de potencia, claves precompartidas, EAP, geofencing y seguridad de dispositivos IoT."
+description: "Practica WPA2, WPA3, PSK, 802.1X y la segmentación de IoT para el Network+ N10-009. Documenta un fallo de laboratorio y verifica la recuperación."
 genre: ["Examen de certificación CompTIA Network Plus", "Seguridad inalámbrica", "Acceso IoT", "Filtrado MAC", "Colocación de la antena", "Niveles de potencia", "Aislamiento de clientes", "Aislamiento de la red de invitados", "Claves compartidas", "EAP", "Geofencing", "Portal cautivo", "Seguridad IoT", "Redes inalámbricas", "Ciberseguridad", "Certificación informática", "Fundamentos de las redes", "Tecnologías de la información", "Aprendizaje en línea", "Desarrollo profesional"]
 tags: ["CompTIA Network Plus", "Curso Red Plus", "Seguridad inalámbrica", "Acceso IoT", "Filtrado MAC", "Colocación de la antena", "Niveles de potencia", "Aislamiento de clientes", "Aislamiento de la red de invitados", "Claves compartidas", "EAP", "Geofencing", "Portal cautivo", "Seguridad IoT", "Redes inalámbricas", "Ciberseguridad", "Certificación informática", "Fundamentos de las redes", "Aprendizaje en línea", "Desarrollo profesional", "Seguridad de redes inalámbricas", "Tecnología inalámbrica", "Buenas prácticas de seguridad de redes", "Seguridad de los dispositivos IoT", "Directrices de la FCC", "Medidas de seguridad de la red", "Optimización de redes inalámbricas", "Rendimiento de la red inalámbrica", "Segmentación de redes IoT", "Autenticación de redes inalámbricas"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ Las redes inalámbricas se han convertido en una parte integral de nuestras vida
 
 ## Implementación del filtrado MAC y colocación adecuada de la antena
 
-**El filtrado MAC** permite o deniega conexiones según una lista de direcciones. Sirve para el inventario y las reglas básicas de acceso. Una dirección MAC visible se puede suplantar. Para una red personal, usa **WPA3 o WPA2** con una contraseña robusta. Para usuarios administrados, aplica **autenticación empresarial**. Usa la colocación de las antenas para controlar la cobertura y verifica la autenticación por separado.
+**El filtrado MAC** permite o deniega conexiones según una lista de direcciones. Sirve para el inventario y las reglas básicas de acceso. Una dirección MAC visible se puede suplantar. Para una red personal, usa **WPA3 o WPA2** con una contraseña robusta. Para usuarios administrados, aplica **autenticación empresarial**. Usa la colocación de las antenas para controlar la cobertura y verifica la autenticación por separado. Consulta la [guía de seguridad de Wi-Fi Alliance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
-Además del filtrado MAC, la colocación adecuada de la antena es esencial para optimizar la cobertura y la seguridad de una red inalámbrica. Colocando las antenas estratégicamente y evitando obstrucciones, puede minimizar las fugas de señal y los accesos no autorizados.
+Planifica la ubicación de las antenas de acuerdo con los obstáculos y el área que deseas cubrir. Mide la señal en el límite de esa área y comprueba la autenticación por separado.
 
 ## Establecer niveles de potencia adecuados para redes inalámbricas
 
@@ -39,9 +40,9 @@ Cuando se trata de proteger redes inalámbricas, es esencial entender las **clav
 
 Por otro lado, EAP es un marco de autenticación que proporciona un mecanismo de autenticación más robusto y escalable. Ofrece varios métodos, como EAP-TLS, EAP-TTLS y PEAP, que permiten una autenticación más fuerte y protección contra escuchas y accesos no autorizados.
 
-## Exploración de Geofencing y Captive Portal para mejorar la seguridad inalámbrica
+## Exploración de Geofencing y portal cautivo para mejorar la seguridad inalámbrica {#exploración-de-geofencing-y-captive-portal-para-mejorar-la-seguridad-inalámbrica}
 
-Geofencing y Captive Portal son técnicas avanzadas que pueden mejorar aún más la seguridad inalámbrica. La geovalla consiste en definir límites virtuales y restringir el acceso a la red en función de la ubicación geográfica de los dispositivos. Esto es particularmente útil en escenarios en los que la red sólo debe ser accesible dentro de un área física específica.
+Geofencing y portal cautivo son técnicas avanzadas que pueden mejorar aún más la seguridad inalámbrica. La geovalla consiste en definir límites virtuales y restringir el acceso a la red en función de la ubicación geográfica de los dispositivos. Esto es particularmente útil en escenarios en los que la red sólo debe ser accesible dentro de un área física específica.
 
 Un portal cautivo presenta una página de inicio de sesión, pago o aceptación de condiciones antes de ampliar el acceso. Aceptar las condiciones no identifica al usuario. Combina el portal con autenticación Wi-Fi adecuada, segmentación y límites de acceso para invitados.
 
@@ -92,6 +93,36 @@ Con **inundación de MAC**, un conmutador sin espacio en su tabla podría dejar 
 
 ## Referencias
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1 (retirada, referencia histórica)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Examen de certificación CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Siguientes pasos
+
+Continúa con [Métodos de detección y prevención (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) o vuelve al [curso Network+](/network-plus-start/).
+
+## Laboratorio progresivo, punto de control 10: seguridad inalámbrica
+
+Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial como `10-before`.
+
+Configura y verifica. Crea un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas que cubra WPA2, WPA3, PSK, 802.1X, certificados EAP, tramas protegidas, segmentación de invitados e IoT, aislamiento y rotación de claves. Vincula cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra el resultado esperado y el observado.
+
+### Introducir un fallo y recuperar el servicio
+
+Coloca IOT1 en la VLAN del personal o emplea una clave de prueba débil. Restablece la segmentación y elimina la credencial de prueba.
+
+### Entrega y criterio de aprobación
+
+Entrega `10-network-plus-course-wireless-security-iot-access.md` con el propósito, los nodos afectados, el riesgo, la reversión y las pruebas del estado inicial, el fallo, la recuperación y la limpieza.
+
+Aprobado. El registro cubre todos los temas, respalda el diagnóstico, demuestra la recuperación del servicio y confirma la limpieza.
+
+[Punto de control anterior](/network-plus/network-plus-course-wireless-standards-technologies/) | [Punto de control siguiente (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### Recorrido reproducible y registro de ejemplo
+
+Usa AP1 y AP2 para segmentar la red con WPA2-PSK. Prueba la conexión de LAP1 a SRV1 y de IOT1 al servicio DNS necesario. Bloquea los demás destinos IoT mediante una ACL en R1. Registra un flujo permitido y uno bloqueado. Los puntos de acceso integrados en Packet Tracer no reproducen la cadena de certificados completa de EAP empresarial. Usa el registro esperado suministrado: `identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept`. Indica que procede de una transcripción de ejemplo.
+
+### Referencia principal
+
+- [Objetivos del examen CompTIA Network+ N10-009, versión 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

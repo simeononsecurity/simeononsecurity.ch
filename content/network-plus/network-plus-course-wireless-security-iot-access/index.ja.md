@@ -1,9 +1,10 @@
 ---
-title: "ネットワーク・プラス・コースワイヤレスセキュリティとIoTアクセス"
+title: "CompTIA Network+ N10-009：無線ネットワークの保護とIoT端末の接続"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "この包括的なNetwork+コースでは、ワイヤレスセキュリティとIoTアクセスに関する知識を深めることができます。MACフィルタリング、アンテナ配置、パワーレベル設定、事前共有キー、EAP、ジオフェンシング、IoTデバイスのセキュリティについて学びます。"
+description: "Network+ N10-009 に向けて、WPA2、WPA3、PSK、802.1X、IoT の分離を学びます。演習で障害を記録し、復旧を確認します。"
 genre: ["CompTIA Network Plus認定試験", "ワイヤレス・セキュリティ", "IoTアクセス", "MACフィルタリング", "アンテナ配置", "パワーレベル", "カスタマー・インシュレーション", "ゲストネットワークの分離", "共有キー", "イーエーピー", "ジオフェンシング", "キャプティブ・ポータル", "IoTセキュリティ", "ワイヤレス・ネットワーク", "サイバーセキュリティ", "IT認証", "ネットワークの基礎", "情報技術", "オンライン学習", "プロフェッショナル育成"]
 tags: ["CompTIAネットワーク・プラス", "ネットワーク・プラス・コース", "ワイヤレス・セキュリティ", "IoTアクセス", "MACフィルタリング", "アンテナ配置", "パワーレベル", "カスタマー・インシュレーション", "ゲストネットワークの分離", "共有キー", "イーエーピー", "ジオフェンシング", "キャプティブ・ポータル", "IoTセキュリティ", "ワイヤレス・ネットワーク", "サイバーセキュリティ", "IT認証", "ネットワークの基礎", "オンライン学習", "プロフェッショナル育成", "ワイヤレス・ネットワークのセキュリティ", "ワイヤレス技術", "ネットワーク・セキュリティのベストプラクティス", "IoTデバイスのセキュリティ", "FCCガイドライン", "ネットワーク・セキュリティ対策", "ワイヤレス・ネットワークの最適化", "ワイヤレス・ネットワークのパフォーマンス", "IoTネットワークのセグメンテーション", "ワイヤレス・ネットワーク認証"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ coverCaption: "セキュアなワイヤレスネットワークとIoTアクセ�
 
 ## MAC フィルタリングと適切なアンテナ配置の実装
 
-**MAC フィルタリング**は、一覧にあるアドレスに基づいて接続を許可または拒否します。端末の台帳や基本的なアクセス方針に役立ちます。無線で観測できる MAC アドレスは偽装されるおそれがあります。個人向けのネットワークでは **WPA3、または強いパスフレーズを設定した WPA2** を使います。管理対象の利用者には**エンタープライズ認証**を選びます。アンテナの配置は通信範囲の調整に使い、認証は別に確認します。
+**MAC フィルタリング**は、一覧にあるアドレスに基づいて接続を許可または拒否します。端末の台帳や基本的なアクセス方針に役立ちます。無線で観測できる MAC アドレスは偽装されるおそれがあります。個人向けのネットワークでは **WPA3、または強いパスフレーズを設定した WPA2** を使います。管理対象の利用者には**エンタープライズ認証**を選びます。アンテナの配置は通信範囲の調整に使い、認証は別に確認します。 参照：[Wi-Fi Alliance のセキュリティ指針](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security)。
 
-ワイヤレスネットワークのカバレッジとセキュリティを最適化するには、MACフィルタリングに加えて、適切なアンテナの配置が不可欠です。アンテナを戦略的に配置し、障害物を避けることで、信号の漏れや不正アクセスを最小限に抑えることができます。
+障害物と必要な通信範囲に合わせてアンテナの配置を決めます。範囲の境界で信号を測定し、認証は別に確認します。
 
 ## ワイヤレスネットワークの適切な電力レベルの設定
 
@@ -92,6 +93,36 @@ ______
 
 ## 参考文献
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1（廃止済みの参考資料）](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [CompTIA Network+ 認定試験](https://www.comptia.org/certifications/network)
 - [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 次の学習項目
+
+[検知と防止の手法（英語）](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)に進むか、[Network+ コース](/network-plus-start/)に戻ります。
+
+## 段階式演習の第10回：無線ネットワークの保護
+
+シミュレーターを複製して分離した環境を作り、[コース共通の構成](/network-plus-start/#段階的なn10-009ラボ)を拡張します。変更前の状態を `10-before` として保存します。
+
+構成と検証。 WPA2、WPA3、PSK、802.1X、EAP 証明書、フレームの保護、ゲストと IoT のセグメント分け、端末の隔離、鍵の更新を扱います。構成図、設定、キャプチャ、ログ、チケット、テスト記録のいずれかを作成してください。各判断を R1、R2、SW1、SW2、AP1、SRV1、または構成内の端末に対応させ、期待結果と観測結果を記録します。
+
+### 障害の再現と復旧
+
+IOT1 を職員用の VLAN に置くか、検証専用の弱い鍵を使用します。セグメント分けを元に戻し、検証用の認証情報を削除します。
+
+### 提出物と合格条件
+
+`10-network-plus-course-wireless-security-iot-access.md` を提出します。目的、影響を受けたノード、リスク、元に戻す方法、変更前と障害時と復旧後の証拠、検証用の変更を片付けた記録を含めます。
+
+合格。 全項目を扱い、証拠で診断を裏付け、必要なサービスが復旧し、検証用の変更が片付いたことを示してください。
+
+[前の演習](/network-plus/network-plus-course-wireless-standards-technologies/) | [次の演習（英語）](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### 再現手順と記入例
+
+AP1 と AP2 を使い、WPA2-PSK のネットワークを分けます。LAP1 から SRV1、IOT1 から必要な DNS サービスへの接続を検証します。他の IoT 宛先への通信は R1 の ACL で拒否します。許可と拒否をそれぞれ1件記録します。Packet Tracer の組み込みアクセスポイントでは、企業向け EAP の証明書チェーン全体を再現できません。提示された想定記録 `identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept` を参照し、提供された記録例だと明記します。
+
+### 主な資料
+
+- [CompTIA Network+ N10-009 の試験目標、第4.0版](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

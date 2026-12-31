@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Securitate wireless și acces IoT"
+title: "CompTIA Network+ N10-009: securitatea rețelelor fără fir și accesul dispozitivelor IoT"
 date: 2023-07-24
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Îmbunătățiți-vă cunoștințele despre securitatea wireless și accesul IoT cu acest curs cuprinzător Network+. Învățați despre filtrarea MAC, amplasarea antenelor, configurarea nivelului de putere, chei prehared, EAP, geofencing și securitatea dispozitivelor IoT."
+description: "Exersează WPA2, WPA3, PSK, 802.1X și segmentarea IoT pentru Network+ N10-009. Documentează o defecțiune în laborator și verifică restabilirea serviciului."
 genre: ["CompTIA Network Plus Examen de certificare", "Securitate fără fir", "Acces IoT", "Filtrarea MAC", "Amplasarea antenei", "Niveluri de putere", "Izolație pentru clienți", "Izolarea rețelei de oaspeți", "Chei preîmpărțite", "EAP", "Geofencing", "Portal captiv", "Securitatea IoT", "Rețele fără fir", "Securitatea cibernetică", "Certificare IT", "Fundamentele rețelelor", "Tehnologia informației", "Învățare online", "Dezvoltare profesională"]
 tags: ["CompTIA Network Plus", "Rețea Plus Curs", "Securitate fără fir", "Acces IoT", "Filtrarea MAC", "Amplasarea antenei", "Niveluri de putere", "Izolație pentru clienți", "Izolarea rețelei de oaspeți", "Chei preîmpărțite", "EAP", "Geofencing", "Portal captiv", "Securitatea IoT", "Rețele fără fir", "Securitatea cibernetică", "Certificare IT", "Fundamentele rețelelor", "Învățare online", "Dezvoltare profesională", "Securitatea rețelelor fără fir", "Tehnologie fără fir", "Cele mai bune practici de securitate a rețelei", "Securitatea dispozitivelor IoT", "Orientări FCC", "Măsuri de securitate a rețelei", "Optimizarea rețelelor fără fir", "Performanța rețelei wireless", "Segmentarea rețelei IoT", "Autentificarea rețelei fără fir"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
@@ -17,9 +18,9 @@ Rețelele fără fir au devenit o parte integrantă a vieții noastre, oferind o
 
 ## Implementarea filtrării MAC și amplasarea corectă a antenei
 
-**Filtrarea MAC** permite sau refuză conexiunile pe baza unei liste de adrese. Lista ajută la inventariere și la aplicarea unor reguli de acces de bază. O adresă MAC vizibilă poate fi imitată. Pentru o rețea personală, folosește **WPA3 sau WPA2** cu o parolă complexă. Pentru utilizatorii administrați, folosește **autentificarea de tip Enterprise**. Amplasează antenele în funcție de acoperire și verifică separat autentificarea.
+**Filtrarea MAC** permite sau refuză conexiunile pe baza unei liste de adrese. Lista ajută la inventariere și la aplicarea unor reguli de acces de bază. O adresă MAC vizibilă poate fi imitată. Pentru o rețea personală, folosește **WPA3 sau WPA2** cu o parolă complexă. Pentru utilizatorii administrați, folosește **autentificarea de tip Enterprise**. Amplasează antenele în funcție de acoperire și verifică separat autentificarea. Consultă [recomandările de securitate ale Wi-Fi Alliance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
-Pe lângă filtrarea MAC, amplasarea corectă a antenei este esențială pentru optimizarea acoperirii și securității unei rețele fără fir. Prin poziționarea strategică a antenelor și prin evitarea obstacolelor, puteți minimiza scurgerile de semnal și accesul neautorizat.
+Alege poziția antenelor în funcție de obstacole și de zona care trebuie acoperită. Măsoară semnalul la marginea zonei și verifică separat autentificarea.
 
 ## Stabilirea unor niveluri de putere adecvate pentru rețelele fără fir
 
@@ -92,6 +93,36 @@ La **inundarea cu adrese MAC**, un comutator cu tabela plină riscă să nu mai 
 
 ## Referințe
 
-- [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [NIST SP 800-48 Rev. 1 (retrasă, referință istorică)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Examenul de certificare CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pașii următori
+
+Continuă cu [Metode de detectare și prevenire (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) sau revino la [cursul Network+](/network-plus-start/).
+
+## Laborator progresiv, etapa 10: securitatea rețelelor fără fir
+
+Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `10-before`.
+
+Configurează și verifică. Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test despre WPA2, WPA3, PSK, 802.1X, certificate EAP, cadre protejate, segmentarea pentru vizitatori și IoT, izolare și rotația cheilor. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatele așteptate și pe cele observate.
+
+### Introdu o defecțiune și restabilește serviciul
+
+Mută IOT1 în VLAN-ul personalului sau folosește o cheie de test slabă. Restabilește segmentarea și elimină datele de autentificare folosite la test.
+
+### Documentul de predat și criteriul de promovare
+
+Predă `10-network-plus-course-wireless-security-iot-access.md`. Include scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+
+Promovat. Raportul acoperă toate temele, susține diagnosticul prin dovezi, arată restabilirea serviciului și confirmă eliminarea modificărilor de test.
+
+[Etapa anterioară](/network-plus/network-plus-course-wireless-standards-technologies/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)
+
+### Procedură repetabilă și exemplu completat
+
+Folosește AP1 și AP2 pentru segmentarea cu WPA2-PSK. Verifică legăturile de la LAP1 la SRV1 și de la IOT1 la serviciul DNS necesar. Blochează celelalte destinații pentru dispozitivele IoT printr-o listă ACL pe R1. Înregistrează un flux permis și unul blocat. Punctele de acces integrate în Packet Tracer nu reproduc complet lanțul de certificate pentru EAP în rețelele de întreprindere. Folosește rezultatul așteptat furnizat: `identity device01, server certificate valid, EAP success, VLAN 10, RADIUS Access-Accept`. Menționează că provine dintr-o transcriere de exemplu.
+
+### Sursa principală
+
+- [Obiectivele examenului CompTIA Network+ N10-009, versiunea 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
