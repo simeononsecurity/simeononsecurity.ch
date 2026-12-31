@@ -134,7 +134,7 @@ Sieć SAN (Storage Area Network) jest wyspecjalizowaną siecią przeznaczoną do
 
 **Komutacja etykiet wieloprotokołowych (MPLS)** przekazuje ruch na podstawie etykiet. Operatorzy używają MPLS do kierowania ruchem i świadczenia usług sieciowych. Samo MPLS nie szyfruje ani nie uwierzytelnia pakietów. Gdy potrzebna jest poufność lub integralność, dodaj odpowiednie szyfrowanie.
 
-### Multipoint Generic Routing Encapsulation (mGRE)
+### Enkapsulacja wielopunktowa mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** to technika wykorzystywana do tworzenia wirtualnych sieci prywatnych (VPN) poprzez enkapsulację pakietów danych i wysyłanie ich przez sieć wielopunktową. Umożliwia ona wydajną komunikację między wieloma lokalizacjami lub punktami końcowymi.
 
@@ -182,7 +182,7 @@ Technologie wirtualizacji zrewolucjonizowały sposób projektowania i zarządzan
 
 **Linia dzierżawiona** to dedykowane połączenie punkt-punkt między dwiema lokalizacjami. Zapewnia przewidywalną łączność. Szyfruj poufny ruch przesyłany tym łączem.
 
-### Metro-Optical
+### Miejska sieć światłowodowa {#metro-optical}
 
 Sieci **metro-optyczne** wykorzystują technologię światłowodową do zapewnienia szybkiej łączności na obszarze metropolitalnym. Oferują one wysoką przepustowość i niskie opóźnienia, idealne dla aplikacji intensywnie wykorzystujących dane.
 

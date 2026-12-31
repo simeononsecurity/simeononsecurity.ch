@@ -71,7 +71,7 @@ Rețelele fără fir utilizează diferite tipuri de antene pentru a transmite ș
 
 - **Direcționale**: Antenele direcționale focalizează semnalele într-o anumită direcție, permițând conexiuni cu rază de acțiune mai mare într-o anumită direcție.
 
-### Encryption Standards
+### Standarde de criptare pentru rețele fără fir {#encryption-standards}
 
 Asigurarea securității rețelelor fără fir este crucială. Standardele de criptare joacă un rol vital în protejarea traficului de rețea împotriva accesului neautorizat. Unele standarde de criptare utilizate în mod obișnuit includ:
 

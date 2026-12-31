@@ -132,7 +132,7 @@ Cette architecture permet d'améliorer les performances, l'évolutivité et la t
 
 L'informatique en nuage a révolutionné la manière dont les entreprises stockent, traitent et accèdent aux données et aux applications. Il est essentiel de comprendre les concepts de l'informatique en nuage et les options de connectivité pour tirer parti des avantages des services en nuage.
 
-### Branch Office vs. On-Premises Datacenter vs. Colocation
+### Succursale, centre de données sur site et colocation {#branch-office-vs-on-premises-datacenter-vs-colocation}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

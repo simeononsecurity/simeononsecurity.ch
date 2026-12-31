@@ -71,7 +71,7 @@ Un gruppo vuole classificare le segnalazioni più rapidamente. La **potatura** e
 
 Per l'**obiettivo 1.1**, confronta i modelli sugli stessi casi riservati. Se il riferimento individua 19 segnalazioni urgenti su 20 e il modello piccolo ne individua 15, la sensibilità scende dal 95% al 75%. *Se richiedi almeno il 90% di sensibilità sulle segnalazioni urgenti, scarta il modello piccolo anche se migliora l'accuratezza complessiva.*
 
-## Prompt engineering
+## Progettazione dei prompt {#prompt-engineering}
 
 Guidi il comportamento di un modello tramite i prompt e i ruoli che gli assegni, senza riaddestrarlo.
 

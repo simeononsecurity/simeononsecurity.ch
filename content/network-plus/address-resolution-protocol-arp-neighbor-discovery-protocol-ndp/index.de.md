@@ -112,7 +112,7 @@ Die erste Funktion von NDP ist die Adressauflösung, bei der IPv6-Adressen in di
 
 NDP erleichtert die Erkennung von Routern im Netzwerk, sodass Geräte die IPv6-Adressen und Routing-Fähigkeiten der Router erhalten können. Durch die Entdeckung der Router können Geräte IPv6-Verkehr effektiv weiterleiten und eine ordnungsgemäße Verbindung sicherstellen. Router spielen eine entscheidende Rolle beim Weiterleiten von Paketen zwischen Netzwerken, und NDP unterstützt bei der Identifizierung und Kommunikation mit ihnen.
 
-#### Neighbor Unreachability Detection (NUD)
+#### Erkennung nicht erreichbarer Nachbarn (NUD) {#neighbor-unreachability-detection-nud}
 
 Die Erkennung nicht erreichbarer Nachbarn (NUD) prüft beim Senden, ob der nächste IPv6-Hop erreichbar bleibt. Fortschritt eines höheren Protokolls oder eine angeforderte Neighbor Advertisement bestätigt die Erreichbarkeit. Ohne Bestätigung sendet der Absender gezielte Neighbor Solicitations per Unicast. Schlagen die Wiederholungen fehl, soll der Eintrag aus dem Nachbarcache entfernt werden. Ein weiteres Paket kann die Wahl des nächsten Hops erneut auslösen, auch über einen anderen zulässigen Standardrouter. [RFC 4861, Abschnitt 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
 

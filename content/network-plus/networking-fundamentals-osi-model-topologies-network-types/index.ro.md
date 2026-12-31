@@ -102,11 +102,11 @@ O **rețea client-server** implică clienți, care solicită servicii sau resurs
 
 O **rețea locală (LAN)** se întinde pe o zonă geografică mică, cum ar fi o clădire de birouri sau o casă. Ea permite dispozitivelor din cadrul rețelei să comunice și să partajeze resurse. LAN-urile sunt utilizate în mod obișnuit pentru comunicarea internă, partajarea fișierelor și a imprimantelor.
 
-### Metropolitan Area Network (MAN)
+### Rețea metropolitană (MAN) {#metropolitan-area-network-man}
 
 O **rețea de zonă metropolitană (MAN)** acoperă o zonă geografică mai mare decât o rețea LAN, dar mai mică decât o rețea WAN. Aceasta conectează mai multe LAN-uri în cadrul unui oraș sau al unei regiuni metropolitane. MAN-urile sunt adesea utilizate de organizațiile care au nevoie de conectivitate de mare viteză între sucursalele sau campusurile lor.
 
-### Wide Area Network (WAN)
+### Rețea de arie largă (WAN) {#wide-area-network-wan}
 
 O **rețea WAN (Wide Area Network) ** se întinde pe o zonă geografică mare, conectând mai multe LAN sau MAN din orașe, țări sau continente diferite. WAN-urile se bazează pe diverse tehnologii de comunicare, cum ar fi liniile închiriate, sateliții și rețelele optice, pentru a transmite date pe distanțe mari.
 
@@ -114,27 +114,27 @@ O **rețea WAN (Wide Area Network) ** se întinde pe o zonă geografică mare, c
 
 O **rețea locală fără fir (WLAN)** oferă conectivitate fără fir într-o zonă limitată, folosind de obicei tehnologia Wi-Fi. WLAN-urile se găsesc în mod obișnuit în case, birouri, cafenele și spații publice, permițând utilizatorilor să își conecteze dispozitivele fără cabluri fizice.
 
-### Personal Area Network (PAN)
+### Rețea personală (PAN) {#personal-area-network-pan}
 
 O **rețea de zonă personală (PAN)** acoperă o zonă restrânsă, de obicei în spațiul de lucru al unei persoane sau în împrejurimile imediate. Aceasta permite comunicarea între dispozitivele personale, cum ar fi smartphone-urile, tabletele și dispozitivele purtabile.
 
-### Campus Area Network (CAN)
+### Rețea de campus (CAN) {#campus-area-network-can}
 
 O **rețea de zonă de campus (CAN)** este o rețea care se întinde pe teritoriul unui campus universitar sau al unei mari corporații. Aceasta oferă conectivitate la diverse clădiri și facilități din zona campusului, facilitând comunicarea și partajarea resurselor.
 
-### Storage Area Network (SAN)
+### Rețea de stocare (SAN) {#storage-area-network-san}
 
 O **rețea de stocare (SAN)** este o rețea specializată concepută în scopuri de stocare. Aceasta permite mai multor servere să acceseze resurse de stocare partajate, cum ar fi matricele de discuri sau bibliotecile de benzi, printr-o conexiune de mare viteză.
 
-### Software-Defined Wide Area Network (SDWAN)
+### Rețea de arie largă definită prin software (SD-WAN) {#software-defined-wide-area-network-sdwan}
 
 **Software-Defined Wide Area Network (SDWAN)** este o tehnologie care simplifică gestionarea și configurarea rețelelor WAN prin separarea planului de control al rețelei de hardware-ul de bază. Aceasta oferă un control centralizat și permite organizațiilor să își gestioneze în mod dinamic infrastructura WAN.
 
-### Multiprotocol Label Switching (MPLS)
+### Comutare cu etichete multiprotocol (MPLS) {#multiprotocol-label-switching-mpls}
 
 **Comutarea multiprotocol prin etichete (MPLS)** transmite traficul pe baza etichetelor. Furnizorii folosesc MPLS pentru a dirija traficul și pentru a oferi servicii de rețea. MPLS în sine nu criptează și nu autentifică pachetele. Adaugă criptare adecvată când ai nevoie de confidențialitate sau integritate.
 
-### Multipoint Generic Routing Encapsulation (mGRE)
+### Încapsulare multipunct prin mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** este o tehnică utilizată pentru a crea rețele private virtuale (VPN) prin încapsularea pachetelor de date și trimiterea lor printr-o rețea multipunct. Aceasta permite o comunicare eficientă între mai multe site-uri sau puncte finale.
 
@@ -182,7 +182,7 @@ Legăturile furnizorilor se referă la diferitele tipuri de opțiuni de conectiv
 
 O **linie închiriată** este o conexiune dedicată, punct la punct, între două locații. Oferă conectivitate previzibilă. Criptează traficul confidențial care trece prin acest circuit.
 
-### Metro-Optical
+### Rețea optică metropolitană {#metro-optical}
 
 Rețelele **Metro-optice** utilizează tehnologia fibrei optice pentru a oferi conectivitate de mare viteză în cadrul unei zone metropolitane. Acestea oferă o lățime de bandă mare și o latență redusă, fiind ideale pentru aplicațiile cu utilizare intensivă a datelor.
 

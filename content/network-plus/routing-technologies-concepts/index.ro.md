@@ -28,15 +28,15 @@ Protocoalele de rutare dinamică sunt concepute pentru a automatiza procesul de 
 
 RIP este un protocol cu vector de distanță. Metrica implicită este numărul de salturi. Valoarea 16 indică o destinație inaccesibilă. RIPv2 transportă rute IPv4, iar RIPng este protocolul separat pentru IPv6. [Specificația RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specificația RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open Shortest Path First (OSPF)
+### Rutare bazată pe starea legăturilor cu OSPF {#open-shortest-path-first-ospf}
 
 OSPF folosește algoritmul Dijkstra și adună costurile de ieșire ale interfețelor. Preferă calea cu costul total minim. Unele echipamente derivă costul implicit din lățimea de bandă. Verifică lățimea de referință și costurile configurate. [RFC 2328, secțiunea 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
-### Enhanced Interior Gateway Routing Protocol (EIGRP)
+### Rutare internă cu EIGRP {#enhanced-interior-gateway-routing-protocol-eigrp}
 
 Cisco a dezvoltat EIGRP ca protocol avansat cu vector de distanță. În unele materiale este denumit hibrid. Folosește DUAL și acceptă distribuția sarcinii pe rute cu costuri diferite și agregarea rutelor.
 
-### Border Gateway Protocol (BGP)
+### Rutare între sisteme autonome cu BGP {#border-gateway-protocol-bgp}
 
 Border Gateway Protocol (BGP) este un protocol de gateway exterior utilizat pentru rutarea între sistemele autonome (AS) din Internet. BGP este foarte scalabil și permite sistemelor autonome să facă schimb de informații de rutare. Folosește atribute și politici de traseu pentru a lua decizii de rutare pe baza unor factori precum politicile de rețea, lungimea traseului și traseul AS.
 
@@ -74,7 +74,7 @@ Distanța administrativă (AD) ordonează sursele care oferă rute utilizabile p
 
 Protocoalele de rutare exterioară, cum ar fi BGP, sunt utilizate pentru a face schimb de informații de rutare între sistemele autonome (AS). Acestea se ocupă de rutarea între diferite organizații și furnizori de servicii. Pe de altă parte, protocoalele de rutare interioară, cum ar fi RIP, OSPF și EIGRP, sunt utilizate pentru rutarea în cadrul unui sistem autonom.
 
-### Time to Live (TTL)
+### Durata de viață a pachetelor IP (TTL) {#time-to-live-ttl}
 
 Timpul de viață (TTL) limitează cât timp rămâne un pachet IPv4 în tranzit. Fiecare ruter care îl redirecționează scade cel puțin o unitate. IPv6 folosește limita de salturi, redusă cu unu la fiecare redirecționare. La zero pachetul este eliminat. [Redirecționarea IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Antetul IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 

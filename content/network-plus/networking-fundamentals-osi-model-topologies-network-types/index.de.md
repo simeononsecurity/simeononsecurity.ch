@@ -102,11 +102,11 @@ Ein **Client-Server-Netzwerk** umfasst Clients, die Dienste oder Ressourcen anfo
 
 Ein **Local Area Network (LAN)** erstreckt sich über ein kleines geografisches Gebiet, wie z. B. ein Bürogebäude oder ein Haus. Es ermöglicht den Geräten innerhalb des Netzes zu kommunizieren und Ressourcen gemeinsam zu nutzen. LANs werden in der Regel für die interne Kommunikation, die gemeinsame Nutzung von Dateien und Druckern verwendet.
 
-### Metropolitan Area Network (MAN)
+### Stadtnetz (MAN) {#metropolitan-area-network-man}
 
 Ein **Metropolitan Area Network (MAN)** deckt ein größeres geografisches Gebiet als ein LAN, aber ein kleineres als ein WAN ab. Es verbindet mehrere LANs innerhalb einer Stadt oder Großstadtregion. MANs werden häufig von Unternehmen genutzt, die eine Hochgeschwindigkeitsverbindung zwischen ihren Niederlassungen oder Standorten benötigen.
 
-### Wide Area Network (WAN)
+### Weitverkehrsnetz (WAN) {#wide-area-network-wan}
 
 Ein **Weitverkehrsnetz (WAN)** erstreckt sich über ein großes geografisches Gebiet und verbindet mehrere LANs oder MANs über verschiedene Städte, Länder oder Kontinente hinweg. WANs stützen sich auf verschiedene Kommunikationstechnologien, wie Mietleitungen, Satelliten und optische Netze, um Daten über große Entfernungen zu übertragen.
 
@@ -114,27 +114,27 @@ Ein **Weitverkehrsnetz (WAN)** erstreckt sich über ein großes geografisches Ge
 
 Ein **Wireless Local Area Network (WLAN)** bietet eine drahtlose Verbindung innerhalb eines begrenzten Bereichs, in der Regel mit Wi-Fi-Technologie. WLANs sind häufig in Wohnungen, Büros, Cafés und öffentlichen Räumen zu finden und ermöglichen es den Nutzern, ihre Geräte ohne physische Kabel anzuschließen.
 
-### Personal Area Network (PAN)
+### Persönliches Netz (PAN) {#personal-area-network-pan}
 
 Ein **Personal Area Network (PAN)** deckt einen kleinen Bereich ab, in der Regel innerhalb des Arbeitsplatzes oder der unmittelbaren Umgebung einer Person. Es ermöglicht die Kommunikation zwischen persönlichen Geräten, wie Smartphones, Tablets und tragbaren Geräten.
 
-### Campus Area Network (CAN)
+### Campusnetz (CAN) {#campus-area-network-can}
 
 Ein **Campus Area Network (CAN)** ist ein Netzwerk, das sich über einen Universitätscampus oder einen großen Unternehmenscampus erstreckt. Es bietet Konnektivität zu verschiedenen Gebäuden und Einrichtungen innerhalb des Campusgeländes und erleichtert die Kommunikation und die gemeinsame Nutzung von Ressourcen.
 
-### Storage Area Network (SAN)
+### Speichernetz (SAN) {#storage-area-network-san}
 
 Ein **Storage Area Network (SAN)** ist ein spezielles Netzwerk für Speicherzwecke. Es ermöglicht mehreren Servern den Zugriff auf gemeinsam genutzte Speicherressourcen, wie z. B. Festplatten-Arrays oder Bandbibliotheken, über eine Hochgeschwindigkeitsverbindung.
 
-### Software-Defined Wide Area Network (SDWAN)
+### Softwaredefiniertes Weitverkehrsnetz (SD-WAN) {#software-defined-wide-area-network-sdwan}
 
 **Software-Defined Wide Area Network (SDWAN)** ist eine Technologie, die die Verwaltung und Konfiguration von WANs vereinfacht, indem sie die Steuerungsebene des Netzwerks von der zugrunde liegenden Hardware trennt. Sie bietet eine zentrale Steuerung und ermöglicht es Unternehmen, ihre WAN-Infrastruktur dynamisch zu verwalten.
 
-### Multiprotocol Label Switching (MPLS)
+### Weiterleitung mit MPLS-Labels {#multiprotocol-label-switching-mpls}
 
 **Multiprotocol Label Switching (MPLS)** leitet Datenverkehr anhand von Labels weiter. Anbieter nutzen MPLS zur Verkehrslenkung und für Netzwerkdienste. MPLS selbst verschlüsselt oder authentifiziert keine Pakete. Ergänze eine geeignete Verschlüsselung, wenn Vertraulichkeit oder Integrität erforderlich ist.
 
-### Multipoint Generic Routing Encapsulation (mGRE)
+### Mehrpunkt-Tunnel mit mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** ist eine Technik zur Schaffung virtueller privater Netze (VPNs), bei der Datenpakete eingekapselt und über ein Mehrpunktnetz gesendet werden. Sie ermöglicht eine effiziente Kommunikation zwischen mehreren Standorten oder Endpunkten.
 

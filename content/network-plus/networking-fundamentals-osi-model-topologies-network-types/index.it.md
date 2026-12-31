@@ -126,7 +126,7 @@ Una **rete di area campus (CAN)** è una rete che si estende su un campus univer
 
 Una **rete di archiviazione (SAN)** è una rete specializzata progettata per scopi di archiviazione. Consente a più server di accedere a risorse di archiviazione condivise, come array di dischi o librerie di nastri, tramite una connessione ad alta velocità.
 
-### Software-Defined Wide Area Network (SDWAN)
+### Rete geografica definita via software (SD-WAN) {#software-defined-wide-area-network-sdwan}
 
 La **Software-Defined Wide Area Network (SDWAN)** è una tecnologia che semplifica la gestione e la configurazione delle WAN separando il piano di controllo della rete dall'hardware sottostante. Fornisce un controllo centralizzato e consente alle organizzazioni di gestire dinamicamente la propria infrastruttura WAN.
 
@@ -134,7 +134,7 @@ La **Software-Defined Wide Area Network (SDWAN)** è una tecnologia che semplifi
 
 **Il Multiprotocol Label Switching (MPLS)** inoltra il traffico usando etichette. I fornitori lo usano per instradare il traffico ed erogare servizi di rete. MPLS da solo non cifra né autentica i pacchetti. Aggiungi una cifratura adatta se serve riservatezza o integrità.
 
-### Multipoint Generic Routing Encapsulation (mGRE)
+### Incapsulamento multipunto con mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 Il **Multipoint Generic Routing Encapsulation (mGRE)** è una tecnica utilizzata per creare reti private virtuali (VPN) incapsulando i pacchetti di dati e inviandoli su una rete multipunto. Consente una comunicazione efficiente tra più siti o endpoint.
 

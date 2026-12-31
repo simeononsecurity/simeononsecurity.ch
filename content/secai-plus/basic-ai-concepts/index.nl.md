@@ -71,7 +71,7 @@ Een team wil tickets sneller indelen. Bij **snoeien** verdwijnen geselecteerde p
 
 Vergelijk voor **leerdoel 1.1** beide modellen op dezelfde apart gehouden gevallen. Herkent de referentie 19 van 20 urgente tickets en het kleine model 15, dan daalt de gevoeligheid van 95% naar 75%. *Eis je voor urgente tickets minstens 90% gevoeligheid, wijs dan het kleine model af, ook bij een hogere totale nauwkeurigheid.*
 
-## Prompt engineering
+## Prompts ontwerpen {#prompt-engineering}
 
 U stuurt het gedrag van een model via de prompts en rollen die u het geeft, zonder het opnieuw te trainen.
 

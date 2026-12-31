@@ -28,7 +28,7 @@ Les protocoles de routage dynamique sont conçus pour automatiser le processus d
 
 RIP est un protocole à vecteur de distance dont la métrique par défaut compte les sauts. La valeur 16 indique une destination inaccessible. RIPv2 transporte des routes IPv4. RIPng est distinct et concerne IPv6. [Spécification RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Spécification RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open Shortest Path First (OSPF)
+### Routage à état de liens avec OSPF {#open-shortest-path-first-ospf}
 
 OSPF applique l’algorithme de Dijkstra et additionne les coûts de sortie des interfaces. Le chemin de plus faible coût total est préféré. Certains équipements calculent le coût par défaut à partir du débit. Vérifiez le débit de référence et les coûts configurés. [Section 16 du RFC 2328](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 

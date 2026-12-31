@@ -28,11 +28,11 @@ I protocolli di routing dinamico sono progettati per automatizzare il processo d
 
 RIP è un protocollo a vettore di distanza che usa il numero di salti come metrica predefinita. Il valore 16 indica una destinazione irraggiungibile. RIPv2 trasporta rotte IPv4. Per IPv6 si usa il protocollo distinto RIPng. [Specifica RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specifica RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open Shortest Path First (OSPF)
+### Routing a stato di collegamento con OSPF {#open-shortest-path-first-ospf}
 
 OSPF usa l’algoritmo di Dijkstra e somma i costi d’uscita delle interfacce. Preferisce il percorso con il costo complessivo più basso. Alcuni apparati calcolano il costo predefinito dalla larghezza di banda. Verifica la larghezza di banda di riferimento e i costi impostati. [RFC 2328, sezione 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
-### Enhanced Interior Gateway Routing Protocol (EIGRP)
+### Routing interno con EIGRP {#enhanced-interior-gateway-routing-protocol-eigrp}
 
 Cisco ha sviluppato EIGRP come protocollo avanzato a vettore di distanza. Alcuni testi lo chiamano ibrido. Usa DUAL e supporta la distribuzione del carico su rotte di costo diverso e il riepilogo delle rotte.
 

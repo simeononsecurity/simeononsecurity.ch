@@ -24,7 +24,7 @@ In de huidige onderling verbonden wereld is efficiënte netwerkroutering essenti
 
 Dynamische routeringsprotocollen zijn ontworpen om het uitwisselen van routeringsinformatie tussen routers te automatiseren. Ze passen zich aan aan netwerkveranderingen, zoals wijzigingen in de topologie of verbindingsfouten, door routeringstabellen dynamisch bij te werken. Laten we eens kijken naar enkele veelgebruikte dynamische routeringsprotocollen:
 
-### Routing Information Protocol (RIP) {#routing-internet-protocol-rip}
+### Routering op basis van het aantal hops met RIP {#routing-internet-protocol-rip}
 
 RIP is een afstandsvectorprotocol dat standaard het aantal hops als metriek gebruikt. Een metriek van 16 betekent dat de bestemming onbereikbaar is. RIPv2 verwerkt IPv4-routes en RIPng is het aparte protocol voor IPv6. [RIPv2-specificatie](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-specificatie](https://www.rfc-editor.org/rfc/rfc2080)
 
@@ -70,11 +70,11 @@ Een standaardroute, ook wel gateway of last resort genoemd, wordt gebruikt als e
 
 Administratieve afstand (AD) rangschikt bronnen die bruikbare routes naar hetzelfde prefix bieden. In Cisco IOS zijn de standaardwaarden 110 voor OSPF en 120 voor RIP. Bij hetzelfde prefix heeft OSPF voorrang. De afstand is lokaal en instelbaar. [Cisco-referentie over administratieve afstand](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
-### Exterior vs. Interior routing
+### Externe en interne routering {#exterior-vs-interior-routing}
 
 Externe routeringsprotocollen, zoals BGP, worden gebruikt om routeringsinformatie uit te wisselen tussen autonome systemen (ASen). Ze behandelen routering tussen verschillende organisaties en serviceproviders. Interne routeringsprotocollen, zoals RIP, OSPF en EIGRP, worden daarentegen gebruikt voor routering binnen een autonoom systeem.
 
-### Time to Live (TTL)
+### Levensduur van IP-pakketten (TTL) {#time-to-live-ttl}
 
 Time to Live (TTL) begrenst hoe lang een IPv4-pakket onderweg blijft. Elke router die het pakket doorstuurt, verlaagt de waarde met minstens één. IPv6 verlaagt de hoplimiet per doorstuurknooppunt met één. Bij nul wordt het pakket weggegooid. [IPv4-doorstuurregels](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6-headerspecificatie](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 

@@ -106,7 +106,7 @@ Architektura trójwarstwowa składa się z następujących warstw:
 
 Architektura ta zapewnia skalowalność, odporność na awarie i logiczną segmentację usług sieciowych.
 
-### Software-Defined Networking
+### Sieci definiowane programowo (SDN) {#software-defined-networking}
 
 Software-Defined Networking (SDN) to podejście architektoniczne, które oddziela płaszczyznę sterowania, odpowiedzialną za podejmowanie decyzji w sieci, od płaszczyzny danych, odpowiedzialnej za przekazywanie danych. SDN składa się z następujących warstw:
 

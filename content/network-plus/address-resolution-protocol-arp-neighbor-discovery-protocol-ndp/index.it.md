@@ -84,7 +84,7 @@ La cache ARP, nota anche come tabella ARP, è un database locale memorizzato su 
 
 Tuttavia, le voci nella cache ARP hanno una durata limitata e possono essere invalidate se il dispositivo corrispondente cambia il proprio indirizzo MAC o diventa irraggiungibile. I processi regolari di richiesta e aggiornamento ARP garantiscono che la cache rimanga aggiornata.
 
-#### ARP Spoofing
+#### Falsificazione dei messaggi ARP {#arp-spoofing}
 
 **ARP spoofing** è una tecnica dannosa utilizzata dagli attaccanti per manipolare le tabelle ARP e intercettare il traffico di rete. Nell'ARP spoofing, gli attaccanti inviano risposte ARP false con il proprio indirizzo MAC, ingannando i dispositivi affinché associno il loro indirizzo MAC a un indirizzo IP specifico.
 

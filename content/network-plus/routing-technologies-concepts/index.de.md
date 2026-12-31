@@ -24,15 +24,15 @@ In der heutigen vernetzten Welt ist ein effizientes Netzwerk-Routing für eine r
 
 Dynamische Routing-Protokolle wurden entwickelt, um den Austausch von Routing-Informationen zwischen Routern zu automatisieren. Sie passen sich an Netzveränderungen an, wie z. B. Topologieänderungen oder Verbindungsausfälle, indem sie die Routing-Tabellen dynamisch aktualisieren. Schauen wir uns einige häufig verwendete dynamische Routing-Protokolle genauer an:
 
-### Routing Information Protocol (RIP) {#routing-internet-protocol-rip}
+### Routing nach Anzahl der Hops mit RIP {#routing-internet-protocol-rip}
 
 RIP verwendet einen Distanzvektor-Algorithmus mit der Anzahl der Router-Sprünge als Standardmetrik. Die Metrik 16 bedeutet unerreichbar. RIPv2 überträgt IPv4-Routen. Für IPv6 gibt es RIPng. [RIPv2-Spezifikation](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-Spezifikation](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open Shortest Path First (OSPF)
+### Link-State-Routing mit OSPF {#open-shortest-path-first-ospf}
 
 OSPF berechnet Pfade mit dem Dijkstra-Algorithmus und addiert die Ausgangskosten der Schnittstellen. Der Pfad mit den niedrigsten Gesamtkosten gewinnt. Manche Geräte leiten die Standardkosten aus der Bandbreite ab. Prüfe Referenzbandbreite und konfigurierte Schnittstellenkosten. [RFC 2328, Abschnitt 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
-### Enhanced Interior Gateway Routing Protocol (EIGRP)
+### Internes Routing mit EIGRP {#enhanced-interior-gateway-routing-protocol-eigrp}
 
 Cisco entwickelte EIGRP als erweitertes Distanzvektorprotokoll. Manche Lernmaterialien nennen es hybrid. EIGRP berechnet Routen mit DUAL und unterstützt Lastverteilung über Pfade mit unterschiedlichen Kosten sowie Routenaggregation.
 
@@ -70,11 +70,11 @@ Eine Standardroute, die auch als Gateway der letzten Instanz bezeichnet wird, wi
 
 Die administrative Distanz (AD) priorisiert Quellen mit nutzbaren Routen für dasselbe Präfix. Cisco IOS verwendet standardmäßig 110 für OSPF und 120 für RIP. Bei gleichem Präfix wird daher OSPF bevorzugt. Die AD gilt lokal und lässt sich ändern. [Cisco-Referenz zur administrativen Distanz](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
-### Exterior vs. Interior Routing
+### Externes und internes Routing {#exterior-vs-interior-routing}
 
 Externe Routing-Protokolle, wie BGP, werden für den Austausch von Routing-Informationen zwischen autonomen Systemen (AS) verwendet. Sie übernehmen das Routing zwischen verschiedenen Organisationen und Dienstanbietern. Interne Routing-Protokolle wie RIP, OSPF und EIGRP hingegen werden für das Routing innerhalb eines autonomen Systems verwendet.
 
-### Time to Live (TTL)
+### Lebensdauer von IP-Paketen (TTL) {#time-to-live-ttl}
 
 Die Lebensdauer (TTL) begrenzt, wie lange ein IPv4-Paket unterwegs bleibt. Jeder weiterleitende Router senkt sie um mindestens eins. IPv6 nutzt eine Hop-Grenze, die je Weiterleitung um eins sinkt. Bei null wird das Paket verworfen. [IPv4-Weiterleitung](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6-Header](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 

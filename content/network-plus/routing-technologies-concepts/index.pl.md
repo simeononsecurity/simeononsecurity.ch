@@ -28,7 +28,7 @@ Dynamiczne protokoły routingu zostały zaprojektowane w celu zautomatyzowania p
 
 RIP to protokół wektora odległości, w którym domyślna metryka oznacza liczbę skoków. Wartość 16 wskazuje nieosiągalny cel. RIPv2 przenosi trasy IPv4, a RIPng jest osobnym protokołem dla IPv6. [Specyfikacja RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specyfikacja RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open Shortest Path First (OSPF)
+### Routing według stanu łączy z OSPF {#open-shortest-path-first-ospf}
 
 OSPF stosuje algorytm Dijkstry i sumuje koszty interfejsów wyjściowych. Preferuje ścieżkę o najniższym łącznym koszcie. Część urządzeń wylicza domyślny koszt z przepustowości. Sprawdź przepustowość odniesienia i przypisane koszty. [RFC 2328, sekcja 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 

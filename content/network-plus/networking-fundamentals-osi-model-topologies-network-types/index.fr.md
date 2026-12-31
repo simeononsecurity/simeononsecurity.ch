@@ -182,7 +182,7 @@ Les liens vers les fournisseurs font référence aux différents types d'options
 
 Une **ligne louée** est une liaison point à point dédiée entre deux sites. Elle offre une connectivité prévisible. Chiffrez le trafic confidentiel qui transite par la liaison.
 
-### Metro-Optical
+### Réseau optique métropolitain {#metro-optical}
 
 **Les réseaux métro-optiques** utilisent la technologie de la fibre optique pour fournir une connectivité à haut débit au sein d'une zone métropolitaine. Ils offrent une grande largeur de bande et une faible latence, ce qui est idéal pour les applications à forte intensité de données.
 

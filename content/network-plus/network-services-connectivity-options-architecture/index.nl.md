@@ -144,7 +144,7 @@ Wanneer organisaties cloudconnectiviteit overwegen, moeten ze kiezen tussen vers
 
 Elke implementatieoptie heeft unieke overwegingen met betrekking tot netwerkontwerp, beveiliging en prestaties.
 
-### Storage Area Networks
+### Opslagnetwerken (SAN) {#storage-area-networks}
 
 {{< youtube id="prkPpAPm4lA" >}}
 

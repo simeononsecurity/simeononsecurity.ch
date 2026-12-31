@@ -106,7 +106,7 @@ Een **local area network (LAN)** strekt zich uit over een klein geografisch gebi
 
 Een **metropolitan area network (MAN)** bestrijkt een groter geografisch gebied dan een LAN maar kleiner dan een WAN. Het verbindt meerdere LAN's binnen een stad of grootstedelijke regio. MAN's worden vaak gebruikt door organisaties die een snelle verbinding nodig hebben tussen hun vestigingen of campussen.
 
-### Wide Area Network (WAN)
+### Netwerk over grote afstanden (WAN) {#wide-area-network-wan}
 
 Een **wide area network (WAN)** omspant een groot geografisch gebied en verbindt meerdere LAN's of MAN's in verschillende steden, landen of continenten. WAN's maken gebruik van verschillende communicatietechnologieën, zoals huurlijnen, satellieten en optische netwerken, om gegevens over lange afstanden te verzenden.
 
@@ -118,7 +118,7 @@ Een **draadloos lokaal netwerk (WLAN)** biedt draadloze connectiviteit binnen ee
 
 Een **personal area network (PAN)** bestrijkt een klein gebied, meestal binnen iemands werkruimte of directe omgeving. Het maakt communicatie mogelijk tussen persoonlijke apparaten, zoals smartphones, tablets en draagbare apparaten.
 
-### Campus Area Network (CAN)
+### Campusnetwerk (CAN) {#campus-area-network-can}
 
 Een **campusnetwerk (CAN)** verbindt locaties binnen een universiteitscampus of een groot bedrijfsterrein. Het biedt connectiviteit met verschillende gebouwen en faciliteiten binnen het campusgebied, wat communicatie en het delen van middelen vergemakkelijkt.
 
@@ -130,11 +130,11 @@ Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen 
 
 **Software-Defined Wide Area Network (SDWAN)** is een technologie die het beheer en de configuratie van WAN's vereenvoudigt door het netwerkbesturingsvlak te scheiden van de onderliggende hardware. Het biedt gecentraliseerde controle en stelt organisaties in staat om hun WAN-infrastructuur dynamisch te beheren.
 
-### Multiprotocol Label Switching (MPLS)
+### Doorsturen met MPLS-labels {#multiprotocol-label-switching-mpls}
 
 **Multiprotocol Label Switching (MPLS)** stuurt verkeer door met labels. Providers gebruiken MPLS om verkeer te sturen en netwerkdiensten aan te bieden. MPLS versleutelt of authenticeert zelf geen pakketten. Voeg passende versleuteling toe als vertrouwelijkheid of integriteit vereist is.
 
-### Multipoint Generic Routing Encapsulation (mGRE)
+### Meerpuntsinkapseling met mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** is een techniek die wordt gebruikt om virtuele privénetwerken (VPN's) te maken door gegevenspakketten in te kapselen en ze over een multipuntsnetwerk te verzenden. Het maakt efficiënte communicatie mogelijk tussen meerdere sites of eindpunten.
 
@@ -152,7 +152,7 @@ Een **vSwitch**, of virtuele switch, is een op software gebaseerde netwerkswitch
 
 Een **virtuele netwerkinterfacekaart (vNIC)** is een gevirtualiseerde netwerkinterfacekaart die een fysieke netwerkadapter emuleert binnen een virtuele machine. Hiermee kunnen VM's communiceren met de virtuele switch en het fysieke netwerk.
 
-### Network Function Virtualization (NFV)
+### Virtualisatie van netwerkfuncties (NFV) {#network-function-virtualization-nfv}
 
 **Network Function Virtualization (NFV)** is een aanpak waarbij netwerkfuncties, zoals firewalls, routers en loadbalancers, worden gevirtualiseerd door ze op standaardservers uit te voeren in plaats van op speciale hardwareapparaten. Het biedt flexibiliteit, schaalbaarheid en kostenbesparingen in netwerkinfrastructuur.
 

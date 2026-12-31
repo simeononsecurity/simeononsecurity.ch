@@ -34,7 +34,7 @@ O rezervare DHCP leagă o adresă de identificatorul unui client. O imprimantă 
 
 Pe de altă parte, atribuirea dinamică presupune alocarea adreselor IP disponibile din domeniul DHCP către dispozitivele care solicită conectivitate la rețea. Atribuirea dinamică este utilă pentru dispozitivele care nu necesită o adresă IP fixă.
 
-### Lease Time and Scope Options
+### Durata concesiunii și opțiunile intervalului DHCP {#lease-time-and-scope-options}
 
 Atunci când un dispozitiv obține o adresă IP de la un server DHCP, o face pentru o perioadă specifică numită "lease time". Timpii de închiriere pot fi personalizați pentru a satisface cerințele mediului de rețea. În plus, opțiunile de domeniu de aplicare DHCP pot fi configurate pentru a oferi dispozitiveilor parametri suplimentari, cum ar fi adresele serverului DNS și gateway-urile implicite.
 
@@ -106,7 +106,7 @@ Arhitectura pe trei niveluri cuprinde următoarele niveluri:
 
 Această arhitectură asigură scalabilitate, toleranță la erori și segmentarea logică a serviciilor de rețea.
 
-### Software-Defined Networking
+### Rețele definite prin software (SDN) {#software-defined-networking}
 
 Software-Defined Networking (SDN) este o abordare arhitecturală care separă planul de control, responsabil cu luarea deciziilor în rețea, de planul de date, responsabil cu transmiterea datelor. SDN este alcătuită din următoarele straturi:
 
@@ -144,7 +144,7 @@ Atunci când iau în considerare conectivitatea în cloud, organizațiile trebui
 
 Fiecare opțiune de implementare are considerații unice în ceea ce privește proiectarea, securitatea și performanța rețelei.
 
-### Storage Area Networks
+### Rețele de stocare (SAN) {#storage-area-networks}
 
 {{< youtube id="prkPpAPm4lA" >}}
 

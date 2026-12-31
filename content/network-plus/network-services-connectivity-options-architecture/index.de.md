@@ -106,7 +106,7 @@ Die dreistufige Architektur umfasst die folgenden Schichten:
 
 Diese Architektur bietet Skalierbarkeit, Fehlertoleranz und logische Segmentierung der Netzwerkdienste.
 
-### Software-Defined Networking
+### Softwaredefinierte Netze (SDN) {#software-defined-networking}
 
 Software-Defined Networking (SDN) ist ein architektonischer Ansatz, bei dem die Steuerungsebene, die für die Entscheidungsfindung im Netzwerk zuständig ist, von der Datenebene, die für die Datenweiterleitung verantwortlich ist, getrennt wird. SDN besteht aus den folgenden Schichten:
 
@@ -144,7 +144,7 @@ Wenn Unternehmen Cloud-Konnektivität in Erwägung ziehen, müssen sie zwischen 
 
 Für jede Bereitstellungsoption gibt es spezielle Überlegungen zu Netzwerkdesign, Sicherheit und Leistung.
 
-### Storage Area Networks
+### Speichernetze (SAN) {#storage-area-networks}
 
 {{< youtube id="prkPpAPm4lA" >}}
 
