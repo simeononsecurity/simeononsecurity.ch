@@ -1,10 +1,10 @@
 ---
-title: "Cours de collaboration IA pour GitHub, Confluence et Jira"
+title: "Cours sur la collaboration avec l’IA : revue, publication et rétablissement"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construisez deux workflows de collaboration IA revus, avec autorité des sources, permissions, publication, reprise et exercices de passation."
+description: "Créez des processus de travail avec l’IA soumis à revue dans GitHub, Confluence et Jira. Testez les autorisations, vérifiez la publication et corrigez les livraisons partielles."
 educationalLevel: "Débutant à avancé"
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Ingénierie logicielle"]
 tags: ["cours de collaboration IA", "GitHub", "Confluence Cloud", "Jira Cloud", "autorité des sources", "approbation humaine", "manifeste de contexte", "passation d'agent", "laboratoire synthétique", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **L'achèvement exige des preuves observées.** Marquez les contrôles manquants comme bloqués. Un succès synthétique appuie un autre pilote borné, pas une autorisation de production automatique.
 
 **Exemple de ligne de preuve, illustratif seulement :** test d'écriture non autorisée sur la piste GitHub d'abord. Rôle de l'acteur : contributeur. Révision initiale de `main` : consignez le commit du bac à sable. Tentative : envoi direct avec une modification synthétique sans risque. Attendu : rejet par le serveur. Observé : saisissez la réponse réelle du terminal ou marquez non exécuté. Révision finale : relisez `main` et consignez son commit. Preuve : `github-first/03-unauthorized-write.md`. Relecteur : mainteneur indépendant. Ne marquez pas cette ligne comme réussie avant que le bac à sable fournisse la réponse et la révision inchangée.
+
+**Rapprochez les vérifications après publication.** Dans le parcours combiné, supposez que la source GitHub et la page Confluence présentent la modification approuvée de la durée de conservation, tandis que Jira pointe encore vers la révision précédente. Indiquez que la publication est partielle et consignez la révision observée à chaque destination. Demandez à la personne responsable d’approuver la finalisation ou une mesure compensatoire. Consultez les trois destinations avant de modifier le statut.
 
 ## Étapes suivantes
 

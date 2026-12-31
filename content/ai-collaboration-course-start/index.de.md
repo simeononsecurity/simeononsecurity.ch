@@ -1,10 +1,10 @@
 ---
-title: "Kurs zur KI-Zusammenarbeit für GitHub, Confluence und Jira"
+title: "Kurs zur KI-Zusammenarbeit: Prüfung, Veröffentlichung und Wiederherstellung"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Baue zwei geprüfte Workflows für KI-Zusammenarbeit mit Zuständigkeit für Quellen, Berechtigungen, Veröffentlichung, Wiederherstellung und Übergabeübungen."
+description: "Richte überprüfte KI-Workflows in GitHub, Confluence und Jira ein. Teste Berechtigungen, kontrolliere die Veröffentlichung und behebe unvollständige Auslieferungen."
 educationalLevel: "Einsteiger bis Fortgeschritten"
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["Kurs zur KI-Zusammenarbeit", "GitHub", "Confluence Cloud", "Jira Cloud", "Zuständigkeit für Quellen", "menschliche Freigabe", "Kontextmanifest", "Agent-Übergabe", "synthetisches Labor", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Der Abschluss erfordert beobachtete Belege.** Markiere fehlende Kontrollen als Blockiert. Ein synthetischer Erfolg stützt einen weiteren begrenzten Piloten, keine automatische Freigabe für die Produktion.
 
 **Beispielzeile für Belege, nur zur Veranschaulichung:** Test für unbefugten Schreibzugriff auf dem GitHub-Weg. Rolle des Handelnden: Mitwirkender. Anfangsrevision von `main`: Commit der Sandbox eintragen. Versuch: direkter Push mit einer harmlosen synthetischen Änderung. Erwartet: Ablehnung durch den Server. Beobachtet: tatsächliche Terminalantwort eintragen oder als Nicht ausgeführt markieren. Endrevision: `main` erneut lesen und den Commit eintragen. Beleg: `github-first/03-unauthorized-write.md`. Prüfende Person: unabhängiger Maintainer. Markiere diese Zeile erst als Bestanden, wenn die Sandbox die Antwort und die unveränderte Revision liefert.
+
+**Gleiche die Prüfergebnisse nach der Veröffentlichung ab.** Im kombinierten Pfad zeigen die GitHub-Quelle und die Confluence-Seite die genehmigte Änderung der Aufbewahrungsregeln, während Jira noch auf die vorherige Revision verweist. Markiere die Veröffentlichung als teilweise erfolgt und notiere die beobachtete Revision an jedem Ziel. Lass die zuständige Person den Abschluss der Veröffentlichung oder eine Ausgleichsmaßnahme freigeben. Prüfe alle drei Ziele erneut, bevor du den Status änderst.
 
 ## Nächste Schritte
 

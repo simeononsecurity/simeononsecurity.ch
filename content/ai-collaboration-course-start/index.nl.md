@@ -1,10 +1,10 @@
 ---
-title: "Cursus AI-samenwerking voor GitHub, Confluence en Jira"
+title: "Cursus AI-samenwerking: beoordelen, publiceren en herstellen"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Bouw twee beoordeelde workflows voor AI-samenwerking met bronbevoegdheid, machtigingen, publicatie, herstel en oefeningen voor overdracht."
+description: "Richt beoordeelde AI-werkprocessen in op GitHub, Confluence en Jira. Test machtigingen, controleer publicatie en herstel onvolledige leveringen."
 educationalLevel: "Beginner tot gevorderd"
 genre: ["Kunstmatige intelligentie", "Teamsamenwerking", "Softwareontwikkeling"]
 tags: ["cursus AI-samenwerking", "GitHub", "Confluence Cloud", "Jira Cloud", "bronbevoegdheid", "menselijke goedkeuring", "contextmanifest", "agentoverdracht", "synthetisch lab", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Afronding vereist waargenomen bewijs.** Markeer ontbrekende beheersmaatregelen als Geblokkeerd. Synthetisch succes ondersteunt een volgende afgebakende pilot, geen automatische toestemming voor productie.
 
 **Voorbeeldregel met bewijs, alleen ter illustratie:** test op een onbevoegde schrijfactie in het GitHub-first-traject. Rol van de actor: bijdrager. Beginrevisie van `main`: leg de commit van de sandbox vast. Poging: directe push met een onschuldige synthetische wijziging. Verwachting: weigering door de server. Waargenomen: vul de werkelijke terminaluitvoer in of markeer als Niet uitgevoerd. Eindrevisie: lees `main` opnieuw en leg de commit vast. Bewijs: `github-first/03-unauthorized-write.md`. Beoordelaar: onafhankelijke beheerder. Markeer deze regel pas als Geslaagd wanneer de sandbox de reactie en de ongewijzigde revisie levert.
+
+**Vergelijk de controles na publicatie.** Stel dat in het gecombineerde traject de GitHub-bron en de Confluence-pagina de goedgekeurde wijziging van de bewaartermijn tonen, terwijl Jira nog naar de vorige revisie verwijst. Markeer de publicatie als gedeeltelijk en noteer per bestemming de waargenomen revisie. Vraag de verantwoordelijke om afronding of een compenserende maatregel goed te keuren. Controleer alle drie bestemmingen voordat je de status wijzigt.
 
 ## Volgende stappen
 

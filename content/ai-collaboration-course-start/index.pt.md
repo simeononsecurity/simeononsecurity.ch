@@ -1,10 +1,10 @@
 ---
-title: "Curso de Colaboração com IA para GitHub, Confluence e Jira"
+title: "Curso de colaboração com IA: revisão, publicação e recuperação"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construa dois fluxos de trabalho de colaboração com IA revisados, com autoridade de fontes, permissões, publicação, recuperação e exercícios de transferência."
+description: "Crie fluxos de trabalho com IA sujeitos a revisão no GitHub, Confluence e Jira. Teste as permissões, confira a publicação e trate entregas parciais."
 educationalLevel: "Iniciante a Avançado"
 genre: ["Inteligência Artificial", "Colaboração em Equipe", "Engenharia de Software"]
 tags: ["curso de colaboração com IA", "GitHub", "Confluence Cloud", "Jira Cloud", "autoridade de fontes", "aprovação humana", "manifesto de contexto", "transferência de agente", "laboratório sintético", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **A conclusão exige evidências observadas.** Marque controles ausentes como Bloqueados. Sucesso sintético sustenta outro piloto delimitado, não autorização automática de produção.
 
 **Linha de evidência de exemplo, apenas ilustrativa:** teste de escrita não autorizada na rota GitHub primeiro. Papel do ator: colaborador. Revisão inicial de `main`: registre o commit da sandbox. Tentativa: push direto com uma edição sintética inofensiva. Esperado: rejeição pelo servidor. Observado: insira a resposta real do terminal ou marque Não executado. Revisão final: leia `main` novamente e registre o commit. Evidência: `github-first/03-unauthorized-write.md`. Revisor: mantenedor independente. Não rotule esta linha como Aprovada até que a sandbox forneça a resposta e a revisão inalterada.
+
+**Compare as verificações após a publicação.** No percurso combinado, suponha que a fonte no GitHub e a página no Confluence mostrem a alteração aprovada na retenção de dados, mas o Jira ainda aponte para a revisão anterior. Marque a publicação como parcial e registre a revisão observada em cada destino. Peça à pessoa responsável que aprove a conclusão ou uma medida compensatória. Confira os três destinos antes de mudar o status.
 
 ## Próximos passos
 

@@ -1,10 +1,10 @@
 ---
-title: "Curs de colaborare cu AI pentru GitHub, Confluence și Jira"
+title: "Curs de colaborare cu IA: revizuire, publicare și recuperare"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construiește două fluxuri de lucru revizuite de colaborare cu AI, cu autoritatea surselor, permisiuni, publicare, recuperare și exerciții de predare."
+description: "Construiește fluxuri de lucru cu IA supuse revizuirii în GitHub, Confluence și Jira. Testează permisiunile, verifică publicarea și remediază livrările parțiale."
 educationalLevel: "Începător până la avansat"
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare cu AI", "GitHub", "Confluence Cloud", "Jira Cloud", "autoritatea surselor", "aprobare umană", "manifest de context", "predare către agent", "laborator sintetic", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Finalizarea cere dovezi observate.** Marchează controalele lipsă ca blocate. Succesul sintetic susține un alt pilot delimitat, nu o autorizare automată pentru producție.
 
 **Rând de dovezi exemplu, doar ilustrativ:** testul de scriere neautorizată GitHub-first. Rolul actorului: contribuitor. Revizia inițială a lui `main`: notează commitul sandboxului. Încercare: push direct cu o editare sintetică inofensivă. Așteptat: respingere de la server. Observat: introdu răspunsul real al terminalului sau marchează ca nerulat. Revizia finală: citește din nou `main` și notează commitul lui. Dovezi: `github-first/03-unauthorized-write.md`. Revizor: responsabil de întreținere independent. Nu marca acest rând ca trecut până când sandboxul nu furnizează răspunsul și revizia neschimbată.
+
+**Compară verificările făcute după publicare.** În traseul combinat, sursa din GitHub și pagina din Confluence afișează schimbarea aprobată privind păstrarea datelor, iar Jira trimite încă la revizia anterioară. Marchează publicarea drept parțială și consemnează revizia văzută la fiecare destinație. Cere responsabilului să aprobe finalizarea publicării sau o măsură compensatorie. Verifică toate cele trei destinații înainte de a schimba starea.
 
 ## Pași următori
 

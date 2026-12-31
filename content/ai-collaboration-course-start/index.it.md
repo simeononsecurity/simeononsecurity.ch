@@ -1,10 +1,10 @@
 ---
-title: "Corso di collaborazione AI per GitHub, Confluence e Jira"
+title: "Corso di collaborazione con l’IA: revisione, pubblicazione e ripristino"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Costruisci due flussi di lavoro di collaborazione AI revisionati con autorità delle fonti, permessi, pubblicazione, ripristino ed esercizi di passaggio di consegne."
+description: "Crea flussi di lavoro con l’IA soggetti a revisione in GitHub, Confluence e Jira. Verifica i permessi e la pubblicazione e gestisci le consegne parziali."
 educationalLevel: "Da principiante ad avanzato"
 genre: ["Intelligenza artificiale", "Collaborazione di team", "Ingegneria del software"]
 tags: ["corso di collaborazione AI", "GitHub", "Confluence Cloud", "Jira Cloud", "autorità delle fonti", "approvazione umana", "manifest del contesto", "passaggio di consegne tra agenti", "laboratorio sintetico", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Il completamento richiede prove osservate.** Segna i controlli mancanti come Bloccati. Un successo sintetico sostiene un altro pilota delimitato, non un'autorizzazione automatica alla produzione.
 
 **Riga di prova di esempio, solo illustrativa:** test di scrittura non autorizzata nel percorso GitHub-first. Ruolo dell'attore: contributore. Revisione iniziale di `main`: registra il commit della sandbox. Tentativo: push diretto con una modifica sintetica innocua. Atteso: rifiuto del server. Osservato: inserisci la risposta effettiva del terminale o segna Non eseguito. Revisione finale: leggi di nuovo `main` e registra il suo commit. Prova: `github-first/03-unauthorized-write.md`. Revisore: maintainer indipendente. Non segnare questa riga come Superata finché la sandbox non fornisce la risposta e una revisione invariata.
+
+**Confronta le verifiche dopo la pubblicazione.** Nel percorso combinato, supponi che la sorgente GitHub e la pagina Confluence mostrino la modifica approvata alla conservazione dei dati, mentre Jira punta ancora alla revisione precedente. Segna la pubblicazione come parziale e annota la revisione osservata in ogni destinazione. Chiedi al responsabile di approvare il completamento o una misura compensativa. Controlla tutte e tre le destinazioni prima di cambiare lo stato.
 
 ## Prossimi passi
 

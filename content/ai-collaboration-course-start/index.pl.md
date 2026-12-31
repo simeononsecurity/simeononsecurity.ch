@@ -1,10 +1,10 @@
 ---
-title: "Kurs współpracy z AI dla GitHub, Confluence i Jira"
+title: "Kurs współpracy z AI: przegląd, publikacja i przywracanie"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Zbuduj dwa sprawdzone przepływy pracy z AI obejmujące własność źródeł, uprawnienia, publikację, odzyskiwanie i ćwiczenia przekazywania."
+description: "Przygotuj procesy pracy z AI podlegające przeglądowi w GitHub, Confluence i Jira. Testuj uprawnienia, potwierdzaj publikację i obsługuj częściowe wdrożenia zmian."
 educationalLevel: "Od początkującego do zaawansowanego"
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy z AI", "GitHub", "Confluence Cloud", "Jira Cloud", "własność źródeł", "zatwierdzenie przez człowieka", "manifest kontekstu", "przekazywanie agenta", "laboratorium syntetyczne", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Ukończenie wymaga zaobserwowanych dowodów.** Brakujące mechanizmy oznacz jako zablokowane. Syntetyczny sukces wspiera kolejny ograniczony pilot, a nie automatyczną zgodę produkcyjną.
 
 **Przykładowy wiersz dowodów, wyłącznie poglądowy:** test nieuprawnionego zapisu w ścieżce GitHub-first. Rola aktora: współtwórca. Początkowa wersja `main`: zapisz commit piaskownicy. Próba: bezpośrednie wypchnięcie z nieszkodliwą syntetyczną edycją. Oczekiwane: odrzucenie przez serwer. Zaobserwowane: wpisz rzeczywistą odpowiedź terminala lub oznacz jako niewykonane. Końcowa wersja: odczytaj `main` ponownie i zapisz jego commit. Dowód: `github-first/03-unauthorized-write.md`. Recenzent: niezależny opiekun. Nie oznaczaj tego wiersza jako zaliczonego, dopóki piaskownica nie dostarczy odpowiedzi i niezmienionej wersji.
+
+**Porównaj wyniki kontroli po publikacji.** W ścieżce łączonej źródło w GitHubie i strona w Confluence pokazują zatwierdzoną zmianę zasad przechowywania danych, a Jira nadal odsyła do poprzedniej rewizji. Oznacz publikację jako częściową i zapisz rewizję widoczną w każdym miejscu. Poproś właściciela o zgodę na dokończenie publikacji lub działanie kompensacyjne. Sprawdź wszystkie trzy miejsca przed zmianą statusu.
 
 ## Następne kroki
 

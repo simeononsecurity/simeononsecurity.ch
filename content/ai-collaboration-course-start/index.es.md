@@ -1,10 +1,10 @@
 ---
-title: "Curso de colaboración con IA para GitHub, Confluence y Jira"
+title: "Curso de colaboración con IA: revisión, publicación y recuperación"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construye dos flujos de trabajo de colaboración con IA revisados, con autoridad de fuentes, permisos, publicación, recuperación y ejercicios de traspaso."
+description: "Crea flujos de trabajo con IA sujetos a revisión en GitHub, Confluence y Jira. Prueba los permisos, verifica la publicación y resuelve las entregas parciales."
 educationalLevel: "Principiante a avanzado"
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "GitHub", "Confluence Cloud", "Jira Cloud", "autoridad de fuentes", "aprobación humana", "manifiesto de contexto", "traspaso entre agentes", "laboratorio sintético", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **La finalización requiere pruebas observadas.** Marca los controles ausentes como Bloqueados. Un éxito sintético respalda otro piloto acotado, no una autorización automática para producción.
 
 **Fila de prueba de ejemplo, solo ilustrativa:** prueba de escritura no autorizada de GitHub primero. Rol del actor: colaborador. Revisión inicial de `main`: registra el commit del entorno aislado. Intento: push directo con una edición sintética inofensiva. Esperado: rechazo del servidor. Observado: escribe la respuesta real de la terminal o marca No ejecutado. Revisión final: lee `main` otra vez y registra su commit. Prueba: `github-first/03-unauthorized-write.md`. Revisor: mantenedor independiente. No etiquetes esta fila como Aprobada hasta que el entorno aislado aporte la respuesta y la revisión sin cambios.
+
+**Concilia las comprobaciones posteriores a la publicación.** En el itinerario combinado, supón que la fuente de GitHub y la página de Confluence reflejan el cambio aprobado en la política de retención, pero Jira aún apunta a la revisión anterior. Marca la publicación como parcial y anota la revisión observada en cada destino. Pide a la persona responsable que apruebe completar la publicación o aplicar una medida compensatoria. Revisa los tres destinos antes de cambiar el estado.
 
 ## Próximos pasos
 

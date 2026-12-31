@@ -1,10 +1,10 @@
 ---
-title: "Curs de col·laboració amb IA per a GitHub, Confluence i Jira"
+title: "Curs de col·laboració amb IA: revisió, publicació i recuperació"
 date: 2026-10-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construeix dos fluxos de treball de col·laboració amb IA revisats, amb autoritat de les fonts, permisos, publicació, recuperació i exercicis de traspàs."
+description: "Crea fluxos de treball amb IA sotmesos a revisió a GitHub, Confluence i Jira. Comprova els permisos i la publicació i recupera’t d’un lliurament parcial."
 educationalLevel: "Principiant a avançat"
 genre: ["Intel·ligència artificial", "Col·laboració d'equip", "Enginyeria del programari"]
 tags: ["curs de col·laboració amb IA", "GitHub", "Confluence Cloud", "Jira Cloud", "autoritat de les fonts", "aprovació humana", "manifest de context", "traspàs d'agent", "laboratori sintètic", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **La finalització requereix proves observades.** Marca els controls que falten com a bloquejats. Un èxit sintètic sosté un altre pilot acotat, no una autorització automàtica de producció.
 
 **Fila d'exemple de proves, només il·lustrativa:** prova d'escriptura no autoritzada en la via GitHub primer. Rol de l'actor: col·laborador. Revisió inicial de `main`: enregistra el commit de l'entorn de proves. Intent: empenta directa amb una edició sintètica sense risc. Esperat: rebuig del servidor. Observat: introdueix la resposta real del terminal o marca-ho com a no executat. Revisió final: torna a llegir `main` i enregistra'n el commit. Prova: `github-first/03-unauthorized-write.md`. Revisor: mantenidor independent. No etiquetis aquesta fila com a superada fins que l'entorn de proves aporti la resposta i la revisió sense canvis.
+
+**Compara les verificacions després de publicar.** En l’itinerari combinat, suposa que el codi font de GitHub i la pàgina de Confluence mostren el canvi de retenció aprovat, però Jira encara apunta a la revisió anterior. Marca la publicació com a parcial i anota la revisió observada a cada destinació. Demana a la persona responsable que aprovi la finalització o una acció de compensació. Revisa les tres destinacions abans de canviar l’estat.
 
 ## Passos següents
 
