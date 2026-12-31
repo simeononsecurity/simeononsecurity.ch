@@ -17,7 +17,7 @@ Le reti wireless sono diventate parte integrante della nostra vita, fornendo una
 
 ## Implementazione del filtraggio MAC e del corretto posizionamento dell'antenna
 
-Un aspetto fondamentale della **sicurezza wireless** è l'implementazione del **filtro MAC** e la garanzia di un corretto posizionamento dell'antenna. Il filtraggio MAC consiste nel consentire o negare l'accesso alla rete in base agli **indirizzi MAC** dei dispositivi. Configurando un punto di accesso wireless in modo che accetti solo connessioni da indirizzi MAC noti, è possibile migliorare notevolmente la sicurezza della rete. In questo modo si impedisce l'accesso a dispositivi non autorizzati.
+**Il filtro MAC** consente o rifiuta le connessioni in base a un elenco di indirizzi. Aiuta a tenere l’inventario e ad applicare regole di accesso di base. Un indirizzo MAC visibile può essere imitato. Per una rete personale usa **WPA3 o WPA2** con una passphrase robusta. Per gli utenti gestiti usa l’**autenticazione aziendale**. Usa la posizione delle antenne per regolare la copertura e verifica l’autenticazione a parte.
 
 Oltre al filtraggio MAC, un corretto posizionamento dell'antenna è essenziale per ottimizzare la copertura e la sicurezza di una rete wireless. Posizionando le antenne in modo strategico ed evitando le ostruzioni, è possibile ridurre al minimo le perdite di segnale e gli accessi non autorizzati.
 
@@ -29,7 +29,7 @@ L'impostazione di livelli di potenza adeguati per le reti wireless è fondamenta
 
 ## Configurazione dell'isolamento dei client wireless e della rete guest
 
-L'isolamento dei client wireless è una misura di sicurezza vitale che limita la comunicazione diretta tra i client wireless connessi alla stessa rete. Questo isolamento previene potenziali attacchi, come gli attacchi **man-in-the-middle**, in cui un aggressore intercetta e manipola la comunicazione tra i client.
+**L’isolamento dei client** limita la comunicazione diretta tra i dispositivi dello stesso punto di accesso o segmento. Riduce alcuni rischi tra client. Verifica quali connessioni copre l’isolamento e quali gateway condivisi o segmenti restano raggiungibili.
 
 Un altro aspetto importante è l'isolamento delle reti guest. Le reti guest forniscono l'accesso a Internet ai visitatori, isolandoli dalla rete principale. Ciò impedisce l'accesso non autorizzato a risorse sensibili e protegge l'integrità della rete principale.
 
@@ -43,7 +43,7 @@ D'altra parte, EAP è un framework di autenticazione che fornisce un meccanismo 
 
 Il geofencing e il captive portal sono tecniche avanzate che possono migliorare ulteriormente la sicurezza wireless. Il geofencing consiste nel definire confini virtuali e limitare l'accesso alla rete in base alla posizione geografica dei dispositivi. Questo è particolarmente utile negli scenari in cui la rete deve essere accessibile solo all'interno di una specifica area fisica.
 
-Il Captive portal, invece, è una pagina web che richiede agli utenti di autenticarsi o di accettare termini e condizioni prima di accedere alla rete. Fornisce un ulteriore livello di sicurezza e controllo, garantendo che solo gli utenti autorizzati possano connettersi alla rete wireless.
+Un portale captive presenta una pagina di accesso, pagamento o accettazione delle condizioni prima di ampliare l’accesso. L’accettazione delle condizioni lascia l’identità dell’utente senza verifica. Abbina il portale all’autenticazione Wi-Fi adatta, alla segmentazione e a limiti di accesso per gli ospiti.
 
 ## Considerazioni sull'accesso all'IoT e sulla sicurezza dei dispositivi IoT
 

@@ -17,7 +17,7 @@ Draadloze netwerken zijn een integraal onderdeel van ons leven geworden, ze bied
 
 ## MAC-filtering en juiste plaatsing van antennes implementeren
 
-Een fundamenteel aspect van **draadloze beveiliging** is het implementeren van **MAC filtering** en het zorgen voor de juiste plaatsing van antennes. MAC-filtering houdt in dat netwerktoegang wordt toegestaan of geweigerd op basis van de **MAC-adressen** van apparaten. Door een draadloos toegangspunt zo te configureren dat het alleen verbindingen accepteert van bekende MAC-adressen, kun je de beveiliging van je netwerk aanzienlijk verbeteren. Dit voorkomt dat onbevoegde apparaten toegang krijgen.
+**MAC-filtering** staat verbindingen toe of weigert ze op basis van een lijst met adressen. De lijst helpt bij inventarisatie en eenvoudige toegangsregels. Een zichtbaar MAC-adres valt na te bootsen. Gebruik voor een persoonlijk netwerk **WPA3 of WPA2** met een sterke wachtzin. Kies **zakelijke authenticatie** voor beheerde gebruikers. Bepaal de dekking met de antenneplaatsing en controleer authenticatie apart.
 
 Naast MAC-filtering is de juiste plaatsing van antennes essentieel voor het optimaliseren van het bereik en de beveiliging van een draadloos netwerk. Door antennes strategisch te plaatsen en obstructies te vermijden, kan je signaallekkage en ongeoorloofde toegang minimaliseren.
 
@@ -29,7 +29,7 @@ Het is belangrijk om een **site survey** uit te voeren en de dekkingsvereisten t
 
 ## Draadloze clientisolatie en gastnetwerkisolatie configureren
 
-Isolatie van draadloze clients is een belangrijke beveiligingsmaatregel die directe communicatie tussen draadloze clients die op hetzelfde netwerk zijn aangesloten beperkt. Deze isolatie voorkomt potentiële aanvallen, zoals **man-in-the-middle** aanvallen, waarbij een aanvaller de communicatie tussen clients onderschept en manipuleert.
+**Clientisolatie** beperkt direct verkeer tussen apparaten op hetzelfde toegangspunt of netwerksegment. Ze vermindert enkele aanvalspaden tussen clients. Controleer het bereik van de isolatie en test welke gedeelde gateways of segmenten bereikbaar blijven.
 
 Een ander belangrijk aspect is de isolatie van gastnetwerken. Gastnetwerken bieden internettoegang aan bezoekers terwijl ze geïsoleerd worden van het hoofdnetwerk. Dit voorkomt ongeoorloofde toegang tot gevoelige bronnen en beschermt de integriteit van het primaire netwerk.
 
@@ -43,7 +43,7 @@ Aan de andere kant is EAP een authenticatieraamwerk dat een robuuster en schaalb
 
 Geofencing en Captive Portal zijn geavanceerde technieken die de draadloze beveiliging verder kunnen verbeteren. Geofencing omvat het definiëren van virtuele grenzen en het beperken van netwerktoegang op basis van de geografische locatie van apparaten. Dit is vooral nuttig in scenario's waar het netwerk alleen toegankelijk mag zijn binnen een specifiek fysiek gebied.
 
-Captive portal daarentegen is een webpagina die gebruikers vraagt om zich te authenticeren of om akkoord te gaan met de voorwaarden voordat ze toegang krijgen tot het netwerk. Het biedt een extra laag beveiliging en controle, en zorgt ervoor dat alleen bevoegde gebruikers verbinding kunnen maken met het draadloze netwerk.
+Een captive portal biedt een pagina voor aanmelding, betaling of acceptatie van voorwaarden voordat gebruikers bredere toegang krijgen. Door alleen voorwaarden te accepteren blijft de identiteit van de gebruiker onbevestigd. Combineer de portal met passende wifi-authenticatie, netwerksegmentatie en beperkte gasttoegang.
 
 ## Overwegingen voor IoT-toegang en beveiliging van IoT-apparaten
 

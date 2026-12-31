@@ -17,7 +17,7 @@ Sieci bezprzewodowe stały się integralną częścią naszego życia, zapewniaj
 
 ## Wdrażanie filtrowania adresów MAC i właściwe rozmieszczenie anteny
 
-Jednym z podstawowych aspektów **bezpieczeństwa sieci bezprzewodowych** jest wdrożenie **filtrowania MAC** i zapewnienie właściwego rozmieszczenia anten. Filtrowanie MAC polega na zezwalaniu lub odmawianiu dostępu do sieci na podstawie **adresów MAC** urządzeń. Konfigurując bezprzewodowy punkt dostępowy tak, aby akceptował tylko połączenia ze znanych adresów MAC, można znacznie zwiększyć bezpieczeństwo sieci. Zapobiega to dostępowi nieautoryzowanych urządzeń.
+**Filtrowanie MAC** zezwala na połączenia lub ich odmawia na podstawie listy adresów. Pomaga prowadzić inwentaryzację i stosować podstawowe reguły dostępu. Adres MAC widoczny w sieci może zostać podrobiony. W sieci osobistej użyj **WPA3 lub WPA2** z silnym hasłem. Dla zarządzanych użytkowników zastosuj **uwierzytelnianie klasy Enterprise**. Dobierz położenie anten do zasięgu, a uwierzytelnianie sprawdź osobno.
 
 Oprócz filtrowania adresów MAC, właściwe rozmieszczenie anten jest niezbędne do optymalizacji zasięgu i bezpieczeństwa sieci bezprzewodowej. Umieszczając anteny strategicznie i unikając przeszkód, można zminimalizować wyciek sygnału i nieautoryzowany dostęp.
 
@@ -29,7 +29,7 @@ Ważne jest, aby przeprowadzić **ankietę lokalizacji** i przeanalizować wymag
 
 ## Konfigurowanie izolacji klientów bezprzewodowych i sieci gościnnej
 
-Izolacja klienta bezprzewodowego jest istotnym środkiem bezpieczeństwa, który ogranicza bezpośrednią komunikację między klientami bezprzewodowymi podłączonymi do tej samej sieci. Izolacja ta zapobiega potencjalnym atakom, takim jak ataki **man-in-the-middle**, w których atakujący przechwytuje i manipuluje komunikacją między klientami.
+**Izolacja klientów** ogranicza bezpośrednią komunikację urządzeń w ramach tego samego punktu dostępowego lub segmentu sieci. Ogranicza część dróg ataku między klientami. Sprawdź zakres izolacji i przetestuj, które wspólne bramy oraz inne segmenty pozostają osiągalne.
 
 Innym ważnym aspektem jest izolacja sieci dla gości. Sieci gościnne zapewniają dostęp do Internetu odwiedzającym, jednocześnie izolując ich od sieci głównej. Zapobiega to nieautoryzowanemu dostępowi do wrażliwych zasobów i chroni integralność sieci głównej.
 
@@ -43,7 +43,7 @@ Z drugiej strony, EAP jest strukturą uwierzytelniania, która zapewnia bardziej
 
 Geofencing i captive portal to zaawansowane techniki, które mogą dodatkowo zwiększyć bezpieczeństwo sieci bezprzewodowej. Geofencing obejmuje definiowanie wirtualnych granic i ograniczanie dostępu do sieci w oparciu o lokalizację geograficzną urządzeń. Jest to szczególnie przydatne w scenariuszach, w których sieć powinna być dostępna tylko w określonym obszarze fizycznym.
 
-Z drugiej strony, Captive Portal to strona internetowa, która prosi użytkowników o uwierzytelnienie lub wyrażenie zgody na warunki przed uzyskaniem dostępu do sieci. Zapewnia dodatkową warstwę bezpieczeństwa i kontroli, zapewniając, że tylko autoryzowani użytkownicy mogą łączyć się z siecią bezprzewodową.
+Portal dostępowy wyświetla stronę logowania, płatności lub akceptacji warunków przed przyznaniem szerszego dostępu. Sama akceptacja warunków pozostawia tożsamość użytkownika niezweryfikowaną. Połącz portal z odpowiednim uwierzytelnianiem Wi-Fi, segmentacją i ograniczeniami dostępu dla gości.
 
 ## Rozważania dotyczące dostępu do IoT i zabezpieczania urządzeń IoT
 

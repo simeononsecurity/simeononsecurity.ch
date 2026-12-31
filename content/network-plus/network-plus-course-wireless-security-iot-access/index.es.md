@@ -17,7 +17,7 @@ Las redes inalámbricas se han convertido en una parte integral de nuestras vida
 
 ## Implementación del filtrado MAC y colocación adecuada de la antena
 
-Un aspecto fundamental de la **seguridad inalámbrica** es implementar el **filtrado MAC** y garantizar una colocación adecuada de la antena. El filtrado MAC consiste en permitir o denegar el acceso a la red en función de las **direcciones MAC** de los dispositivos. Configurando un punto de acceso inalámbrico para que sólo acepte conexiones de direcciones MAC conocidas, puede mejorar significativamente la seguridad de su red. De este modo, se impide el acceso de dispositivos no autorizados.
+**El filtrado MAC** permite o deniega conexiones según una lista de direcciones. Sirve para el inventario y las reglas básicas de acceso. Una dirección MAC visible se puede suplantar. Para una red personal, usa **WPA3 o WPA2** con una contraseña robusta. Para usuarios administrados, aplica **autenticación empresarial**. Usa la colocación de las antenas para controlar la cobertura y verifica la autenticación por separado.
 
 Además del filtrado MAC, la colocación adecuada de la antena es esencial para optimizar la cobertura y la seguridad de una red inalámbrica. Colocando las antenas estratégicamente y evitando obstrucciones, puede minimizar las fugas de señal y los accesos no autorizados.
 
@@ -29,7 +29,7 @@ Es importante realizar un **estudio del sitio** y analizar los requisitos de cob
 
 ## Configuración del aislamiento de clientes inalámbricos y aislamiento de redes de invitados
 
-El aislamiento de clientes inalámbricos es una medida de seguridad vital que restringe la comunicación directa entre clientes inalámbricos conectados a la misma red. Este aislamiento evita posibles ataques, como los **man-in-the-middle**, en los que un atacante intercepta y manipula la comunicación entre clientes.
+**El aislamiento de clientes** limita la comunicación directa entre clientes del mismo punto de acceso o segmento. Reduce algunas vías de ataque entre pares. Comprueba el alcance del aislamiento y prueba qué puertas de enlace compartidas o segmentos siguen siendo accesibles.
 
 Otro aspecto importante es el aislamiento de las redes de invitados. Las redes de invitados proporcionan acceso a Internet a los visitantes, aislándolos de la red principal. Esto impide el acceso no autorizado a recursos sensibles y protege la integridad de la red principal.
 
@@ -43,7 +43,7 @@ Por otro lado, EAP es un marco de autenticación que proporciona un mecanismo de
 
 Geofencing y Captive Portal son técnicas avanzadas que pueden mejorar aún más la seguridad inalámbrica. La geovalla consiste en definir límites virtuales y restringir el acceso a la red en función de la ubicación geográfica de los dispositivos. Esto es particularmente útil en escenarios en los que la red sólo debe ser accesible dentro de un área física específica.
 
-El portal cautivo, por su parte, es una página web que pide a los usuarios que se autentiquen o acepten los términos y condiciones antes de acceder a la red. Proporciona una capa adicional de seguridad y control, garantizando que sólo los usuarios autorizados puedan conectarse a la red inalámbrica.
+Un portal cautivo presenta una página de inicio de sesión, pago o aceptación de condiciones antes de ampliar el acceso. Aceptar las condiciones no identifica al usuario. Combina el portal con autenticación Wi-Fi adecuada, segmentación y límites de acceso para invitados.
 
 ## Consideraciones para el acceso al IoT y la seguridad de los dispositivos IoT
 

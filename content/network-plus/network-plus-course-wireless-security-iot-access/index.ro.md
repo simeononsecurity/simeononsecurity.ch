@@ -17,7 +17,7 @@ Rețelele fără fir au devenit o parte integrantă a vieții noastre, oferind o
 
 ## Implementarea filtrării MAC și amplasarea corectă a antenei
 
-Un aspect fundamental al **securității fără fir** este implementarea **filtrării MAC** și asigurarea amplasării adecvate a antenei. Filtrarea MAC presupune permiterea sau refuzarea accesului la rețea pe baza **adreselor MAC** ale dispozitivelor. Prin configurarea unui punct de acces fără fir pentru a accepta numai conexiuni de la adrese MAC cunoscute, puteți spori semnificativ securitatea rețelei dumneavoastră. Astfel, se împiedică accesul dispozitivelor neautorizate.
+**Filtrarea MAC** permite sau refuză conexiunile pe baza unei liste de adrese. Lista ajută la inventariere și la aplicarea unor reguli de acces de bază. O adresă MAC vizibilă poate fi imitată. Pentru o rețea personală, folosește **WPA3 sau WPA2** cu o parolă complexă. Pentru utilizatorii administrați, folosește **autentificarea de tip Enterprise**. Amplasează antenele în funcție de acoperire și verifică separat autentificarea.
 
 Pe lângă filtrarea MAC, amplasarea corectă a antenei este esențială pentru optimizarea acoperirii și securității unei rețele fără fir. Prin poziționarea strategică a antenelor și prin evitarea obstacolelor, puteți minimiza scurgerile de semnal și accesul neautorizat.
 
@@ -29,7 +29,7 @@ Este important să efectuați un **sondaj al site-ului** și să analizați ceri
 
 ## Configurarea izolării clienților fără fir și a izolării rețelei invitate
 
-Izolarea clienților fără fir este o măsură de securitate vitală care restricționează comunicarea directă între clienții fără fir conectați la aceeași rețea. Această izolare previne atacurile potențiale, cum ar fi atacurile **man-in-the-middle**, prin care un atacator interceptează și manipulează comunicarea dintre clienți.
+**Izolarea clienților** limitează comunicarea directă între dispozitivele de pe același punct de acces sau segment. Aceasta reduce unele căi de atac dintre clienți. Verifică domeniul izolării și testează ce gateway-uri comune sau alte segmente rămân accesibile.
 
 Un alt aspect important este izolarea rețelei de oaspeți. Rețelele pentru oaspeți oferă acces la internet vizitatorilor, izolându-i în același timp de rețeaua principală. Acest lucru previne accesul neautorizat la resurse sensibile și protejează integritatea rețelei principale.
 
@@ -43,7 +43,7 @@ Pe de altă parte, EAP este un cadru de autentificare care oferă un mecanism de
 
 Geofencing și portalul captiv sunt tehnici avansate care pot îmbunătăți și mai mult securitatea wireless. Geofencing presupune definirea unor limite virtuale și restricționarea accesului la rețea pe baza locației geografice a dispozitivelor. Acest lucru este deosebit de util în scenariile în care rețeaua ar trebui să fie accesibilă doar într-o anumită zonă fizică.
 
-Portalul captiv, pe de altă parte, este o pagină web care le cere utilizatorilor să se autentifice sau să accepte termenii și condițiile înainte de a accesa rețeaua. Acesta oferă un nivel suplimentar de securitate și control, asigurând că numai utilizatorii autorizați se pot conecta la rețeaua fără fir.
+Un portal captiv afișează o pagină de autentificare, plată sau acceptare a condițiilor înainte de a acorda acces mai larg. Simpla acceptare a condițiilor lasă identitatea utilizatorului neverificată. Combină portalul cu autentificare Wi-Fi adecvată, segmentarea rețelei și limite de acces pentru vizitatori.
 
 ## Considerații pentru accesul IoT și securizarea dispozitivelor IoT
 
