@@ -1,7 +1,7 @@
 ---
 title: "Ansible versus Semaphore versus Tower: automatisering vergeleken"
 date: 2023-06-15
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ontdek de kracht van Ansible automatisering met een vergelijking van gewone Ansible, Ansible Tower en Ansible Semaphore, en kies de juiste tool voor efficiënt infrastructuurbeheer."
@@ -16,6 +16,8 @@ coverCaption: "Gebruik Ansible voor efficiënt infrastructuurbeheer"
 
 **Ansible** is een populaire open-source automatiseringstool die helpt bij het stroomlijnen en vereenvoudigen van infrastructuurbeheer. Het gebruik van automatiseringstools zoals Ansible is essentieel voor het efficiënt beheren en schalen van infrastructuur, omdat het consistente configuratie en implementatie op verschillende systemen mogelijk maakt.
 
+De Tower-voorbeelden hieronder beschrijven het oudere product. Beoordeel voor een door Red Hat ondersteunde installatie de [automatiseringscontroller](https://www.redhat.com/en/technologies/management/ansible/automation-controller) in Red Hat Ansible Automation Platform. [AWX](https://github.com/ansible/awx) is het bovenliggende communityproject. Ansible Semaphore heet nu Semaphore UI. De [taaksjablonen](https://docs.semaphoreui.com/user-guide/task-templates) koppelen een repository, inventaris en playbook voor hergebruik.
+
 ## **II. Overzicht Ansible**
 
 Ansible is gebouwd op het concept van eenvoud en gebruikt een declaratieve taal om systeemconfiguraties te definiëren. Het werkt op basis van een client-server model en vertrouwt op een push mechanisme voor het uitvoeren van taken op systemen op afstand. De kernconcepten van Ansible zijn **playbooks**, bestanden die automatiseringstaken definiëren, en **inventory bestanden**, die een lijst van doelsystemen bevatten.
@@ -23,7 +25,7 @@ Ansible is gebouwd op het concept van eenvoud en gebruikt een declaratieve taal 
 ### Enkele belangrijke functies van Ansible zijn:
 
 - **Geen architectuur**: Voor Ansible is het niet nodig om agents op externe systemen te installeren, waardoor het eenvoudig is op te zetten en te beheren.
-- **Onafhankelijke uitvoering**: Ansible zorgt ervoor dat taken veilig meerdere keren kunnen worden uitgevoerd zonder onbedoelde wijzigingen te veroorzaken.
+- **Idempotente uitvoering**. Veel modules brengen het systeem in de gewenste toestand. Sommige modules en playbooks brengen bij elke uitvoering wijzigingen aan. Lees de [Ansible-playbookhandleiding](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html) en test herhaalde uitvoeringen met een geïsoleerde inventaris voordat je ze inplant.
 - **YAML-configuratie**: Ansible gebruikt YAML (Yet Another Markup Language) voor configuratiebeheer, waardoor automatiseringscode gemakkelijk leesbaar en te onderhouden is.
 
 ## **III. Gewoon Ansible**
@@ -101,6 +103,8 @@ Voordelen van het gebruik van Ansible Semaphore zijn onder andere:
 - **Vereenvoudigd workflowbeheer**: De GUI-gebaseerde benadering van Ansible Semaphore vereenvoudigt het beheer en de uitvoering van Ansible playbooks, waardoor het toegankelijker wordt voor gebruikers zonder uitgebreide ervaring met commandoregels.
 
 - **Bronvriendelijk**: Ansible Semaphore is geschikt voor kleine tot middelgrote teams of organisaties met beperkte middelen, omdat het een gebruiksvriendelijke interface biedt zonder dat er een commerciële licentie nodig is.
+
+Probeer één playbook met een testinventaris. Controleer of een operator de taak mag starten zonder de opgeslagen inloggegevens te lezen. Controleer bij een fout of gebruiker, doel en foutmelding worden vastgelegd. Vergelijk zo de controller of Semaphore UI met je huidige werkwijze via de opdrachtregel.
 
 ## **VI. Vergelijking en overwegingen**
 ### **A. Vergelijking van functies**

@@ -1,12 +1,12 @@
 ---
 title: "Ansible, Semaphore e Tower: automazione a confronto"
 date: 2023-06-15
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Scoprite la potenza dell'automazione di Ansible con un confronto tra Ansible semplice, Ansible Tower e Ansible Semaphore e scegliete lo strumento giusto per una gestione efficiente dell'infrastruttura."
-genre: ["Automazione", "Gestione dell'infrastruttura", "Gestione della configurazione", "DevOps", "Operazioni IT", "Open Source", "Gestione del flusso di lavoro", "Scalability", "Collaborazione", "Strumenti Ansible"]
-tags: ["Ansible", "Automazione", "Ansible Tower", "Ansible Semaphore", "Ansible semplice", "Gestione dell'infrastruttura", "Gestione della configurazione", "DevOps", "Operazioni IT", "Open Source", "Gestione del flusso di lavoro", "Scalability", "Collaborazione", "Libri di gioco", "YAML", "Pianificazione del lavoro", "RBAC", "INTERFACCIA GRAFICA", "Integrazione del controllo della versione", "Esecuzione idempotente", "Architettura Agentless", "Flusso di lavoro Ansible", "Caratteristiche di livello enterprise", "Distribuzione in self-hosted", "Distribuzione basata sul cloud", "Licenze", "Strumenti di gestione dell'infrastruttura", "Piattaforme di automazione", "Sistemi di gestione del flusso di lavoro", "Strumenti DevOps", "Gestione delle operazioni IT"]
+genre: ["Automazione", "Gestione dell'infrastruttura", "Gestione della configurazione", "DevOps", "Operazioni IT", "Codice sorgente aperto", "Gestione del flusso di lavoro", "Scalability", "Collaborazione", "Strumenti Ansible"]
+tags: ["Ansible", "Automazione", "Ansible Tower", "Ansible Semaphore", "Ansible semplice", "Gestione dell'infrastruttura", "Gestione della configurazione", "DevOps", "Operazioni IT", "Codice sorgente aperto", "Gestione del flusso di lavoro", "Scalability", "Collaborazione", "Libri di gioco", "YAML", "Pianificazione del lavoro", "RBAC", "INTERFACCIA GRAFICA", "Integrazione del controllo della versione", "Esecuzione idempotente", "Architettura Agentless", "Flusso di lavoro Ansible", "Caratteristiche di livello enterprise", "Distribuzione in self-hosted", "Distribuzione basata sul cloud", "Licenze", "Strumenti di gestione dell'infrastruttura", "Piattaforme di automazione", "Sistemi di gestione del flusso di lavoro", "Strumenti DevOps", "Gestione delle operazioni IT"]
 cover: "/img/cover/ansible-vs-ansible-semaphore-vs-ansible-tower.webp"
 coverAlt: "Illustrazione degli strumenti Ansible: Ansible semplice con un'interfaccia a riga di comando, Ansible Tower con una dashboard complessa e Ansible Semaphore con un'interfaccia grafica facile da usare, su sfondo scuro."
 coverCaption: "Usa Ansible per gestire l'infrastruttura con efficienza"
@@ -16,6 +16,8 @@ coverCaption: "Usa Ansible per gestire l'infrastruttura con efficienza"
 
 **Ansible** è un popolare strumento di automazione open-source che aiuta a ottimizzare e semplificare la gestione dell'infrastruttura. L'uso di strumenti di automazione come Ansible è essenziale per gestire e scalare in modo efficiente l'infrastruttura, in quanto consente una configurazione e una distribuzione coerente tra i sistemi.
 
+Gli esempi di Tower descrivono il prodotto precedente. Per una distribuzione con supporto Red Hat valuta il [controller di automazione](https://www.redhat.com/en/technologies/management/ansible/automation-controller) di Red Hat Ansible Automation Platform. [AWX](https://github.com/ansible/awx) è il progetto comunitario a monte. Ansible Semaphore si chiama ora Semaphore UI. I [modelli di attività](https://docs.semaphoreui.com/user-guide/task-templates) associano repository, inventario e playbook per riutilizzarli.
+
 ## **II. Panoramica di Ansible**
 
 Ansible è costruito sul concetto di semplicità e utilizza un linguaggio dichiarativo per definire le configurazioni di sistema. Opera sulla base di un modello client-server e si basa su un meccanismo push per l'esecuzione di attività su sistemi remoti. I concetti fondamentali di Ansible includono i **playbook**, che sono file che definiscono le attività di automazione, e i **file di inventario**, che elencano i sistemi di destinazione.
@@ -23,7 +25,7 @@ Ansible è costruito sul concetto di semplicità e utilizza un linguaggio dichia
 ### Alcune caratteristiche chiave di Ansible includono:
 
 - **Architettura senza agenti**: Ansible non richiede l'installazione di agenti sui sistemi remoti, semplificando la configurazione e la gestione.
-- **Esecuzione indempotente**: Ansible garantisce che le attività possano essere eseguite più volte senza causare modifiche indesiderate.
+- **Esecuzione idempotente**. Molti moduli portano il sistema allo stato desiderato. Alcuni moduli e playbook apportano modifiche a ogni esecuzione. Consulta la [guida ai playbook di Ansible](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html) e prova più esecuzioni su un inventario isolato prima di pianificare l’attività.
 - **Configurazione YAML**: Ansible utilizza YAML (Yet Another Markup Language) per la gestione della configurazione, consentendo una facile leggibilità e manutenzione del codice di automazione.
 
 ## **III. Ansible semplice**
@@ -101,6 +103,8 @@ I vantaggi dell'uso di Ansible Semaphore includono:
 - **Gestione semplificata del flusso di lavoro**: L'approccio basato su GUI di Ansible Semaphore semplifica la gestione e l'esecuzione dei playbook di Ansible, rendendola più accessibile agli utenti che non hanno una vasta esperienza di riga di comando.
 
 - **Compatibile con le risorse**: Ansible Semaphore è adatto a team di piccole e medie dimensioni o a organizzazioni con risorse limitate, in quanto fornisce un'interfaccia user-friendly senza la necessità di una licenza commerciale.
+
+Prova un playbook con un inventario di test. Verifica che l’operatore possa avviare l’attività senza leggere la credenziale archiviata. In caso di errore, verifica la registrazione di utente, destinazione ed errore. Confronta così il controller o Semaphore UI con il metodo da riga di comando.
 
 ## **VI. Confronto e considerazioni**
 ### **A. Confronto delle caratteristiche**

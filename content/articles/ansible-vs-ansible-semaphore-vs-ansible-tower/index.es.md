@@ -1,7 +1,7 @@
 ---
 title: "Ansible, Semaphore y Tower: comparación de la automatización"
 date: 2023-06-15
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Descubra la potencia de la automatización de Ansible con una comparación de Ansible simple, Ansible Tower y Ansible Semaphore, y elija la herramienta adecuada para una gestión eficaz de la infraestructura."
@@ -16,14 +16,16 @@ coverCaption: "Use Ansible para gestionar la infraestructura con eficiencia"
 
 **Ansible** es una popular herramienta de automatización de código abierto que ayuda a agilizar y simplificar la gestión de infraestructuras. El uso de herramientas de automatización como Ansible es esencial para gestionar y escalar la infraestructura de forma eficiente, ya que permite una configuración y un despliegue coherentes en todos los sistemas.
 
+Los ejemplos de Tower corresponden al producto anterior. Para un despliegue con soporte de Red Hat, evalúa el [controlador de automatización](https://www.redhat.com/en/technologies/management/ansible/automation-controller) de Red Hat Ansible Automation Platform. [AWX](https://github.com/ansible/awx) es el proyecto comunitario de origen. Ansible Semaphore ahora se llama Semaphore UI. Sus [plantillas de tareas](https://docs.semaphoreui.com/user-guide/task-templates) reúnen un repositorio, un inventario y un playbook para reutilizarlos.
+
 ## **II. Visión general de Ansible**
 
 Ansible se basa en el concepto de simplicidad y utiliza un lenguaje declarativo para definir las configuraciones del sistema. Funciona en base a un modelo cliente-servidor y se basa en un mecanismo push para ejecutar tareas en sistemas remotos. Los conceptos básicos de Ansible incluyen **libros de jugadas**, que son archivos que definen tareas de automatización, y **archivos de inventario**, que enumeran los sistemas de destino.
 
 ### Algunas características clave de Ansible incluyen:
 
-- Arquitectura sin agentes: Ansible no requiere agentes para ser instalado en sistemas remotos, por lo que es fácil de configurar y administrar.
-- **Ejecución Idempotente**: Ansible garantiza que las tareas se puedan volver a ejecutar de forma segura varias veces sin causar cambios no deseados.
+- **Arquitectura sin agentes**: Ansible no requiere agentes para ser instalado en sistemas remotos, por lo que es fácil de configurar y administrar.
+- **Ejecución idempotente**. Muchos módulos llevan el sistema al estado deseado. Algunos módulos y playbooks hacen cambios en cada ejecución. Lee la [guía de playbooks de Ansible](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html) y prueba ejecuciones repetidas con un inventario aislado antes de programar una tarea.
 - **Configuración YAML**: Ansible utiliza YAML (Yet Another Markup Language) para la gestión de la configuración, lo que permite una fácil legibilidad y mantenimiento del código de automatización.
 
 ## **III. Ansible simple**
@@ -101,6 +103,8 @@ Las ventajas de usar Ansible Semaphore incluyen:
 - **Gestión simplificada del flujo de trabajo**: El enfoque basado en GUI de Ansible Semaphore simplifica la gestión y ejecución de los playbooks de Ansible, haciéndolo más accesible a usuarios sin amplia experiencia en línea de comandos.
 
 - **Fácil de usar**: Ansible Semaphore es adecuado para equipos pequeños y medianos u organizaciones con recursos limitados, ya que proporciona una interfaz fácil de usar sin necesidad de una licencia comercial.
+
+Prueba un playbook con un inventario de pruebas. Confirma que el operador puede iniciar la tarea sin leer la credencial guardada. Comprueba si un fallo registra usuario, destino y error. Compara los resultados del controlador o Semaphore UI con el flujo actual de línea de comandos.
 
 ## **VI. Comparación y consideraciones**
 ### **A. Comparación de características**

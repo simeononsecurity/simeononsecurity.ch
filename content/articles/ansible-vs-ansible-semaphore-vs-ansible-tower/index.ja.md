@@ -1,7 +1,7 @@
 ---
 title: "Ansible対Semaphore対Tower：自動化の比較"
 date: 2023-06-15
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "プレーンなAnsible、Ansible Tower、Ansible Semaphoreを比較してAnsible自動化のパワーを発見し、効率的なインフラ管理のために適切なツールを選択しましょう。"
@@ -16,6 +16,8 @@ coverCaption: "効率的なインフラ管理に Ansible を活用"
 
 **Ansible**は人気のあるオープンソースの自動化ツールで、インフラ管理を合理化、簡素化 するのに役立つ。Ansibleのような自動化ツールの使用は、システム間で一貫したコンフィギュレーションとデプロイメントを可能にするため、効率的なインフラストラクチャの管理とスケーリングに不可欠です。
 
+以下の Tower の例は旧製品のものです。Red Hat のサポートを受ける構成では、Red Hat Ansible Automation Platform の[自動化コントローラー](https://www.redhat.com/en/technologies/management/ansible/automation-controller)を評価します。[AWX](https://github.com/ansible/awx) はその上流のコミュニティプロジェクトです。Ansible Semaphore は現在 Semaphore UI と呼ばれます。[タスクテンプレート](https://docs.semaphoreui.com/user-guide/task-templates)はリポジトリ、インベントリー、プレイブックを組み合わせて再利用します。
+
 ## **II.Ansible の概要**
 
 Ansible は、シンプルであるというコンセプトに基づいて構築されており、システム構成を定義 するために宣言型言語を使用します。クライアント・サーバー・モデルに基づいて動作し、リモート・システム上でタスクを実行するためのプッシュ・メカニズムに依存している。Ansibleの中核概念には、自動化タスクを定義するファイルである**playbooks**と、対象システムをリストアップする**inventoryファイル**が含まれる。
@@ -23,7 +25,7 @@ Ansible は、シンプルであるというコンセプトに基づいて構築
 ### Ansible の主な機能は以下のとおりです：
 
 - **エージェントレスアーキテクチャ**：Ansibleはリモート・システムにエージェントをインストールする必要がないため、セットアップと管理が容易です。
-- **非定常な実行**：Ansibleは、意図しない変更を引き起こすことなく、タスクを安全に複数回再実行できることを保証します。
+- **べき等な実行**。多くのモジュールはシステムを目的の状態にします。一部のモジュールやプレイブックは実行のたびに変更を加えます。[Ansible プレイブックのガイド](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html)を読み、定期実行を設定する前に隔離したインベントリーで繰り返し試してください。
 - **YAML コンフィギュレーション**：Ansible は設定管理に YAML (Yet Another Markup Language) を使用するため、自動化コードの読みやすさとメンテナンスが容易です。
 
 ## **III. 基本の Ansible**
@@ -102,6 +104,8 @@ Ansible Semaphore を使用する利点は次のとおりです：
 
 - **リソースフレンドリー**：Ansible Semaphoreは、商用ライセンスを必要とせず、ユーザーフレンドリーなインターフェイスを提供するため、リソースの限られた中小規模のチームや組織に適しています。
 
+テスト用インベントリーでプレイブックを一つ試します。運用担当者がジョブを開始でき、保存済みの認証情報は読めないことを確認します。失敗時に担当ユーザー、対象、エラーが記録されるか確認します。コントローラーまたは Semaphore UI を現行のコマンドライン手順と比較します。
+
 ## **VI.比較と考察**
 ### **A.機能の比較**
 
@@ -111,7 +115,7 @@ Ansible Semaphore を使用する利点は次のとおりです：
 
 - **スケーラビリティ**：Ansible Tower は大規模な自動化管理に優れているが、Ansible Semaphore は小規模なチームや組織に向いている。
 
-- ユーザーインターフェースAnsible Tower と Ansible Semaphore は、ユーザーエクスペリエンスと使いやすさを向上させるグラフィカルインターフェースを提供します。
+- **ユーザーインターフェース**。Ansible Tower と Ansible Semaphore は、ユーザーエクスペリエンスと使いやすさを向上させるグラフィカルインターフェースを提供します。
 
 - **コラボレーション**：Ansible Tower と Ansible Semaphore は、RBAC や集中ダッシュボードなどのコラボレーション機能を提供します。
 

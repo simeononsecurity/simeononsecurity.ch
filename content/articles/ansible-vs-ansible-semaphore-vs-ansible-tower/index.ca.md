@@ -1,7 +1,7 @@
 ---
 title: "Ansible contra Semaphore contra Tower: comparació d'automatització"
 date: 2023-06-15
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compara Ansible bàsic, Ansible Tower i Ansible Semaphore segons el flux de treball, les funcions de gestió i els casos d'ús d'infraestructura."
@@ -16,6 +16,8 @@ coverCaption: "Descobreix el potencial d'Ansible per gestionar la infraestructur
 
 **Ansible** és una eina d'automatització popular i de codi obert que ajuda a simplificar la gestió de la infraestructura. Eines com Ansible són essencials per gestionar i ampliar la infraestructura de manera eficient, ja que permeten aplicar configuracions i desplegaments coherents en tots els sistemes.
 
+Els exemples de Tower descriuen el producte anterior. Per a un desplegament amb suport de Red Hat, avalueu el [controlador d’automatització](https://www.redhat.com/en/technologies/management/ansible/automation-controller) de Red Hat Ansible Automation Platform. [AWX](https://github.com/ansible/awx) n’és el projecte comunitari d’origen. Ansible Semaphore ara es diu Semaphore UI. Les [plantilles de tasca](https://docs.semaphoreui.com/user-guide/task-templates) reuneixen un repositori, un inventari i un playbook per reutilitzar-los.
+
 ## **II. Descripció general d'Ansible**
 
 Ansible es basa en la simplicitat i utilitza un llenguatge declaratiu per definir les configuracions del sistema. Funciona amb un model client-servidor i utilitza un mecanisme d'enviament per executar tasques en sistemes remots. Entre els conceptes bàsics d'Ansible hi ha els **playbooks**, fitxers que defineixen tasques d'automatització, i els **fitxers d'inventari**, que enumeren els sistemes objectiu.
@@ -23,7 +25,7 @@ Ansible es basa en la simplicitat i utilitza un llenguatge declaratiu per defini
 ### Algunes funcions clau d'Ansible són:
 
 - **Arquitectura sense agent**: Ansible no requereix instal·lar agents als sistemes remots, cosa que en facilita la configuració i la gestió.
-- **Execució idempotent**: permet tornar a executar tasques amb seguretat sense provocar canvis imprevistos.
+- **Execució idempotent**. Molts mòduls porten el sistema a l’estat desitjat. Alguns mòduls i playbooks fan canvis a cada execució. Consulteu la [guia de playbooks d’Ansible](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html) i proveu execucions repetides en un inventari aïllat abans de programar la tasca.
 - **Configuració YAML**: Ansible utilitza YAML per gestionar la configuració, cosa que facilita la lectura i el manteniment del codi d'automatització.
 
 ## **III. Ansible bàsic**
@@ -79,7 +81,7 @@ Ansible Tower és especialment útil en casos com ara:
 ## **V. Ansible Semaphore**
 ### **A. Introducció i propòsit**
 
-Ansible Semaphore és una alternativa **de codi obert** a Ansible Tower. Vol simplificar la gestió dels fluxos de treball d'Ansible i oferir una **interfície gràfica d'usuari (GUI)** per gestionar playbooks i tasques d'automatització.
+Ansible Semaphore és una alternativa **de codi obert** a Ansible Tower. Vol simplificar la gestió dels fluxos de treball d'Ansible i oferir una interfície gràfica d'usuari (GUI) per gestionar playbooks i tasques d'automatització.
 
 {{< youtube id="NyOSoLn5T5U" >}}
 
@@ -101,6 +103,8 @@ Entre els avantatges d'Ansible Semaphore hi ha:
 - **Gestió simplificada dels fluxos de treball**: la GUI facilita gestionar i executar playbooks i permet que també els utilitzin persones amb poca experiència en la línia d'ordres.
 
 - **Consum reduït de recursos**: és adequat per a equips o organitzacions petites i mitjanes amb recursos limitats, perquè ofereix una interfície fàcil d'utilitzar sense una llicència comercial.
+
+Proveu un playbook en un inventari de proves. Confirmeu que un operador pot iniciar la tasca sense llegir la credencial desada. Si falla, comproveu si es registren l’usuari, la destinació i l’error. Compareu així el controlador o Semaphore UI amb el flux actual per línia d’ordres.
 
 ## **VI. Comparació i consideracions**
 ### **A. Comparació de funcions**
