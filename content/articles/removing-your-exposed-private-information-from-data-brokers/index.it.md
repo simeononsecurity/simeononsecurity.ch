@@ -1,11 +1,11 @@
 ---
 title: "Proteggere la privacy online: L'importanza di rimuovere le informazioni dai data broker"
 date: 2023-02-11
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Scoprite come proteggere le vostre informazioni personali rimuovendole dagli elenchi online e dagli intermediari di dati con questa guida completa."
-tags: ["rimozione dei dati personali", "elenchi online", "intermediari di dati", "protezione della privacy", "guida completa", "rimuovere le informazioni personali", "online privacy", "privacy in internet", "online privacy", "intermediari di dati", "rimuovere le informazioni", "Tecniche Intel", "SimeoneSullaSicurezza", "sicurezza online", "protezione della privacy", "proteggere la privacy online"]
+tags: ["rimozione dei dati personali", "elenchi online", "intermediari di dati", "protezione della privacy", "guida completa", "rimuovere le informazioni personali", "privacy online", "privacy in internet", "privacy online", "intermediari di dati", "rimuovere le informazioni", "IntelTechniques", "SimeonOnSecurity", "sicurezza online", "protezione della privacy", "proteggere la privacy online"]
 cover: "/img/cover/An_image_of_a_computer_screen_with_a_red_X_through_a_list.webp"
 coverAlt: "Un'immagine dello schermo di un computer con una X rossa attraverso un elenco di informazioni personali, come nome, indirizzo e numero di telefono, che simboleggia la rimozione dei dati personali dagli elenchi online."
 coverCaption: ""

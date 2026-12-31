@@ -1,11 +1,11 @@
 ---
 title: "Protégez votre vie privée en ligne : L'importance de retirer les informations des courtiers en données"
 date: 2023-02-11
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Apprenez à protéger vos informations personnelles en les supprimant des annuaires en ligne et des courtiers en données grâce à ce guide complet."
-tags: ["suppression des données à caractère personnel", "annuaires en ligne", "courtiers en données", "protection de la vie privée", "guide complet", "supprimer des informations personnelles", "vie privée en ligne", "internet privacy", "vie privée en ligne", "courtiers en données", "supprimer les informations", "IntelTechniques", "SimeonOnSecurity", "sécurité en ligne", "protection de la vie privée", "protéger la vie privée en ligne"]
+tags: ["suppression des données à caractère personnel", "annuaires en ligne", "courtiers en données", "protection de la vie privée", "guide complet", "supprimer des informations personnelles", "vie privée en ligne", "confidentialité sur Internet", "vie privée en ligne", "courtiers en données", "supprimer les informations", "IntelTechniques", "SimeonOnSecurity", "sécurité en ligne", "protection de la vie privée", "protéger la vie privée en ligne"]
 cover: "/img/cover/An_image_of_a_computer_screen_with_a_red_X_through_a_list.webp"
 coverAlt: "Image d'un écran d'ordinateur avec un X rouge traversant une liste d'informations personnelles, telles que le nom, l'adresse et le numéro de téléphone, symbolisant la suppression des données personnelles des annuaires en ligne."
 coverCaption: ""
@@ -15,7 +15,7 @@ coverCaption: ""
 
 ## Identifier les courtiers en données
 
-La première étape pour **supprimer vos informations des courtiers en données en ligne** consiste à **identifier les entreprises qui détiennent vos informations**. Vous pouvez utiliser des sites web comme IntelTechniques.com pour savoir quels sont les courtiers en données qui détiennent vos informations et comment refuser leurs services.
+La première étape pour **supprimer vos informations des courtiers en données en ligne** consiste à **identifier les entreprises qui détiennent vos informations**. Vous pouvez utiliser des sites web comme IntelTechniques.com pour savoir quels sont les courtiers en données qui détiennent vos informations et comment leur demander de retirer vos données de leurs listes.
 
 ## Se désinscrire
 
@@ -33,7 +33,7 @@ Utilisez un tableau de suivi privé pour chaque demande. Notez le courtier, l’
 4. Vérifiez à nouveau le profil après le délai de réponse annoncé. Consultez aussi les profils de proches et de personnes associées.
 5. Revérifiez les mêmes sites tous les 45 à 90 jours. De nouvelles données ou des flux de courtiers peuvent recréer une fiche.
 
-Le [guide de la Federal Trade Commission sur les sites de recherche de personnes](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) explique qu’une désinscription arrête la vente des informations existantes, mais n’efface pas les registres publics. La FTC recommande aussi des contrôles réguliers, car les fiches peuvent réapparaître.
+Le [guide de la Federal Trade Commission sur les sites de recherche de personnes](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) explique qu’une demande de retrait met fin à la vente des informations déjà recensées, sans les effacer des registres publics. La FTC recommande aussi des contrôles réguliers, car les fiches peuvent réapparaître.
 
 Les résidents de Californie disposent d’une autre voie avec la [California Delete Request and Opt-Out Platform](https://cppa.ca.gov/data_brokers/). La California Privacy Protection Agency indique que les courtiers enregistrés doivent consulter la plateforme au moins tous les 45 jours à partir du 1er août 2026, sous réserve d’exceptions limitées. Cette voie ne couvre pas tous les registres publics, les pages d’actualité, les profils de proches ni les sites hors programme.
 

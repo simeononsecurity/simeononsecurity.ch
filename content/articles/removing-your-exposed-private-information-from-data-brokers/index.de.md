@@ -1,7 +1,7 @@
 ---
 title: "Schützen Sie Ihre Online-Privatsphäre: Die Bedeutung des Entfernens von Informationen von Data Brokern"
 date: 2023-02-11
-lastmod: 2026-11-07
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "In diesem umfassenden Leitfaden erfahren Sie, wie Sie Ihre persönlichen Daten schützen können, indem Sie sie aus Online-Verzeichnissen und Datenmaklern entfernen."
@@ -17,7 +17,7 @@ coverCaption: ""
 
 Der erste Schritt zur **Entfernung Ihrer Informationen von Online-Datenmaklern** besteht darin, **zu ermitteln, welche Unternehmen über Ihre Informationen verfügen**. Sie können Websites wie IntelTechniques.com nutzen, um herauszufinden, welche Datenmakler über Ihre Informationen verfügen und wie Sie sich von deren Diensten abmelden können.
 
-## Opting out
+## Löschung beantragen {#opting-out}
 
 Sobald Sie **die Datenvermittler, die über Ihre Daten verfügen, identifiziert haben**, müssen Sie **deren Abmeldeverfahren** befolgen. Diese Verfahren sind von Unternehmen zu Unternehmen unterschiedlich, aber im Allgemeinen müssen Sie ein Formular ausfüllen oder eine E-Mail senden, um die Löschung Ihrer Daten aus der Datenbank zu beantragen. Einige Datenmakler bieten auch Online-Tools an, mit denen Sie Ihre Daten verwalten können, z. B. die Möglichkeit, bestimmte Angaben zu entfernen oder zu aktualisieren.
 
