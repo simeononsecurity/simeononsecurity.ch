@@ -1,0 +1,101 @@
+[
+  {
+    "question": "A charity approves a review of its donation site. An independent provider operates the payment page. The written scope mentions only charity-owned services. What should the coordinator do about the payment page?",
+    "answers": {
+      "A": "Pause and confirm the provider’s authorization terms",
+      "B": "Extend the existing scope based on the shared site branding",
+      "C": "Accept the charity’s service subscription as permission",
+      "D": "Accept the latest compliance certificate as approval"
+    },
+    "correctanswer": "A",
+    "reasoning": "CEH Blueprint 5.0 domain 1 (Information Security and Ethical Hacking Overview). Service ownership matters at the boundary. The coordinator needs the provider’s terms and any required permission before expanding the review."
+  },
+  {
+    "question": "An authorized monthly network assessment lists a document scanner as unreachable from one observation point. A document service lists a completed job under the same device name eight minutes later. What should the asset custodian do before retiring the scanner?",
+    "answers": {
+      "A": "Retire the scanner based on the earlier inventory entry",
+      "B": "Mark the scanner online from the date of the last report",
+      "C": "Create a second scanner record solely from the later job",
+      "D": "Reconcile device IDs and times with the owner"
+    },
+    "correctanswer": "D",
+    "reasoning": "CEH Blueprint 5.0 domain 2 (Reconnaissance Techniques). A network observation describes reachability at a specific time and location. A queued job or reused name warrants reconciliation with the asset owner."
+  },
+  {
+    "question": "A laboratory report documents file changes during isolated analysis of a sample. A workstation inventory lists a file with the same digest. Which evidence would show whether the workstation experienced the same file changes?",
+    "answers": {
+      "A": "A repeat laboratory analysis of the matching sample",
+      "B": "Time-matched workstation events showing the changes",
+      "C": "A signed file inventory listing the same digest and size",
+      "D": "The sample’s recorded arrival time at the laboratory"
+    },
+    "correctanswer": "B",
+    "reasoning": "CEH Blueprint 5.0 domain 3 (System Hacking Phases and Attack Techniques). The digest links the samples. The laboratory observations describe the isolated environment. Workstation records are needed to establish local effects."
+  },
+  {
+    "question": "A supplier asks accounts payable to change its deposit account. The email passes domain authentication. Which response provides independent confirmation before payment?",
+    "answers": {
+      "A": "Seek approval from a second employee through the same supplier mailbox",
+      "B": "Call the new number listed on the attached supplier invoice",
+      "C": "Compare the sender’s display name with previous invoices",
+      "D": "Call the supplier at the number on file and require a second approval"
+    },
+    "correctanswer": "D",
+    "reasoning": "CEH Blueprint 5.0 domain 4 (Network and Perimeter Hacking). Domain authentication alone leaves the sender’s authority unresolved. An established contact path and a second approver provide independent checks."
+  },
+  {
+    "question": "A dispatch role needs a delivery date and tracking status. A supplied response also includes the customer’s private phone number, which the page hides. Which repair meets the access requirement?",
+    "answers": {
+      "A": "Mask the phone number in the dispatcher’s page template",
+      "B": "Require the dispatcher to sign in again before opening the page",
+      "C": "Limit the service response to the two authorized fields",
+      "D": "Require transport encryption for all three fields"
+    },
+    "correctanswer": "C",
+    "reasoning": "CEH Blueprint 5.0 domain 5 (Web Application Hacking). The browser already received the phone number. Enforcing the field restriction at the service prevents disclosure to the dispatch role."
+  },
+  {
+    "question": "A branch uses enterprise wireless access with EAP-TLS. An auditor asks for a shared office passphrase rotation log. Which evidence better matches the deployed method?",
+    "answers": {
+      "A": "Client and authentication server certificate records",
+      "B": "The guest network’s shared passphrase rotation log",
+      "C": "The branch’s list of approved network names",
+      "D": "The access points’ radio channel assignments"
+    },
+    "correctanswer": "A",
+    "reasoning": "CEH Blueprint 5.0 domain 6 (Wireless Network Hacking). EAP-TLS uses certificates for the client and authentication server. A shared passphrase belongs to a different configuration."
+  },
+  {
+    "question": "A water plant dashboard reports a changed pump setting outside the maintenance window. Which evidence should the operations owner compare before authorizing a change to equipment state?",
+    "answers": {
+      "A": "The device support contract and vendor service history",
+      "B": "Independent readings, controller history and safety limits",
+      "C": "Monthly network trends and historical gateway availability",
+      "D": "Workstation support requests and planned software purchases"
+    },
+    "correctanswer": "B",
+    "reasoning": "CEH Blueprint 5.0 domain 7 (Mobile Platform, IoT, and OT Hacking). The operations owner needs evidence of the physical process and safe limits. A dashboard alert alone leaves the actual equipment state unresolved."
+  },
+  {
+    "question": "A cloud posture dashboard lists a proposed access correction. The application owner asks whether the production change is complete. Which evidence supports closure?",
+    "answers": {
+      "A": "A dashboard recommendation with an assigned severity",
+      "B": "An accepted ticket assigning the repair to an engineer",
+      "C": "An approved deployment record and verified access for the affected role",
+      "D": "A saved policy draft awaiting the owner’s approval"
+    },
+    "correctanswer": "C",
+    "reasoning": "CEH Blueprint 5.0 domain 8 (Cloud Computing). A proposal documents intended action. The approval, deployment and resulting access decision establish whether the correction reached production."
+  },
+  {
+    "question": "An attorney must keep a confidential attachment unreadable to intermediate mail services. Which approved measure best meets this requirement?",
+    "answers": {
+      "A": "Use S/MIME message encryption for the verified recipient",
+      "B": "Apply a digital signature to the unencrypted attachment",
+      "C": "Require encrypted connections between each mail service",
+      "D": "Use full-disk encryption on the attorney’s laptop"
+    },
+    "correctanswer": "A",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). Recipient-based message encryption protects the attachment through intermediate systems. Signing provides integrity and origin evidence. Transport protection covers individual connections."
+  }
+]

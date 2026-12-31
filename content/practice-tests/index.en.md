@@ -46,6 +46,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 | EC-Council Certification Practice Tests      |  Description                      |
 |----------------------------------------------|------------------------|
+| [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) | One defensive judgment scenario for each of the nine CEH Blueprint 5.0 domains. |
 | [EC-Council's Certified Ethical Hacker (CEH) - Practice Test](/ceh-practice-test) | Practice test for EC-Council's CEH certification. |
 
 | ISC2 Certification Practice Tests            | Description                       |
@@ -87,6 +88,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 
 ## EC-Council Certification Practice Tests
+### [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/)
 ### [EC-Council's Certified Ethical Hacker (CEH) - Practice Test](/ceh-practice-test)
 
 ## ISC2 Certification Practice Tests

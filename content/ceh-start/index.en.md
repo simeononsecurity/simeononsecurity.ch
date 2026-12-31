@@ -34,6 +34,8 @@ The CEH learning path has twenty curriculum modules. The current CEH exam bluepr
 
 Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
 
+The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) adds one scenario for each of the 9 blueprint domains. Use supplied records to check authorization, evidence and control decisions. Each domain links to a related lesson.
+
 ## Resources
 
 - [EC-Council CEH Practice Test](/ceh-practice-test/)
