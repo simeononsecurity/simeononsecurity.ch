@@ -1,7 +1,7 @@
 ---
 title: "Jak wydłużyć czas pracy i żywotność baterii laptopa"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Poznaj praktyczne sposoby na dłuższą pracę laptopa na baterii dzięki ustawieniom, prawidłowemu ładowaniu i konserwacji."
@@ -46,13 +46,23 @@ Zwracaj uwagę na te czynniki i odpowiednio zmieniaj ustawienia, aby poprawić w
 
 Podczas pomiaru uwzględnij następujące czynniki:
 
-1. **Pojemność baterii**: wartość w miliamperogodzinach (mAh) określa ilość energii, jaką bateria może dostarczyć. Większa pojemność zwykle oznacza dłuższy czas pracy.
+1. **Pojemność baterii**: Czas pracy zależy od pojemności i obciążenia. mAh opisują ładunek elektryczny. Przy różnych napięciach porównuj zmagazynowaną energię w Wh lub mWh.
 2. **Zużycie energii**: gry i edycja wideo wymagają więcej mocy i szybciej rozładowują baterię.
 3. **Jasność ekranu**: obniżenie jasności ogranicza zużycie energii.
 4. **Sposób korzystania z baterii**: wiele aplikacji lub otwartych kart przeglądarki skraca czas pracy.
 5. **Stan baterii**: jej pojemność spada z czasem. Monitorowanie stanu pomaga ocenić aktualną wydajność.
 
 Obserwuj zużycie energii, aby dokładnie mierzyć i optymalizować czas pracy.
+
+#### Sprawdź pojemność w raporcie
+
+Załóżmy, że laptop z Windows 11 rozładowuje się szybciej niż zwykle. Sprawdź z raportu, czy akumulator magazynuje mniej energii, niż przewidziano w projekcie. Potrzebujesz laptopa z jednym zainstalowanym akumulatorem oraz uprawnień do otwarcia wiersza polecenia jako administrator. Najpierw przećwicz rachunek na fikcyjnych danych poniżej.
+
+1. Uruchom `powercfg /batteryreport` i otwórz plik HTML spod ścieżki podanej w terminalu. Zobacz [instrukcję raportu o akumulatorze w Windows od Microsoftu](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. W sekcji **Zainstalowane akumulatory** (`Installed batteries`) odszukaj **pojemność projektową** (`Design capacity`) i **pojemność przy pełnym naładowaniu** (`Full charge capacity`) tego samego akumulatora. Zapisz obie wartości w mWh.
+3. Podziel pojemność przy pełnym naładowaniu przez pojemność projektową i pomnóż przez 100. W przykładzie `42,000 ÷ 56,000 × 100 = 75%`. Pełne naładowanie daje około trzech czwartych zaprojektowanej energii. Sam stosunek nie określa czasu pracy ani progu wymiany.
+
+Jeśli brakuje wartości lub pojemność projektowa wynosi zero, pomiń obliczenie i skorzystaj z diagnostyki producenta. Jeżeli stosunek pozostaje podobny mimo krótszego czasu pracy, sprawdź **Ostatnie użycie** (`Recent usage`) pod kątem zmian aktywności. Powtórz to samo zadanie bez zasilacza i przy tej samej jasności, zanim przypiszesz różnicę akumulatorowi.
 
 Jak zwiększyć wydajność baterii laptopa
 ---------------------------------------
@@ -74,7 +84,7 @@ Zarządzaj procesami w tle, stosując następujące strategie:
 
 * **Znajdź aplikacje zużywające zasoby**: programy obciążające procesor lub pamięć mogą szybciej rozładować baterię.
 * **Zamknij nieużywane aplikacje**: zwolnisz zasoby systemowe i ograniczysz zużycie energii.
-* **Wyłącz automatyczne aktualizacje**: aktualizacje w tle zużywają energię. Wyłącz je albo zaplanuj, gdy laptop jest podłączony do zasilania.
+* **Pozostaw włączone automatyczne aktualizacje**: Dokończ oczekujące aktualizacje przy podłączonym zasilaniu. [Ustaw godziny aktywnego użytkowania Windows](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours), aby ograniczyć przerwy związane z ponownym uruchamianiem.
 * **Używaj Menedżera zadań**: sprawdzaj uruchomione procesy i kończ te, których nie potrzebujesz.
 
 Dzięki temu ograniczysz aktywność w tle i poprawisz wydajność baterii.
@@ -113,7 +123,7 @@ Jak wydłużyć żywotność baterii
 
 Prawidłowe ładowanie i rozładowywanie ma kluczowe znaczenie dla trwałości baterii:
 
-* **Nie przeładowuj**: po pełnym naładowaniu odłącz laptop od zasilania.
+* **Ogranicz czas przy pełnym naładowaniu**: Jeżeli model obsługuje inteligentne ładowanie lub limit, używaj tej funkcji podczas dłuższej pracy na zasilaczu.
 * **Nie rozładowuj do końca**: regularne pełne rozładowanie skraca żywotność. Staraj się utrzymywać poziom od 20% do 80%.
 * **Unikaj skrajnych temperatur**: wysoka temperatura przyspiesza zużycie. Nie zostawiaj laptopa w słońcu ani w nagrzanym samochodzie.
 * **Prawidłowo przechowuj laptop**: na dłuższy czas odłóż go w chłodne i suche miejsce z poziomem naładowania od 40% do 60%.
@@ -169,7 +179,7 @@ Zależy to od sposobu użytkowania, pojemności i stanu baterii. Średnio akumul
 
 ### 2. Czy mogę stale trzymać laptop podłączony do zasilania?
 
-Zwykle jest to bezpieczne. Od czasu do czasu korzystaj z baterii i częściowo ją rozładuj, aby zachować jej kondycję.
+Stosuj zalecenia producenta dotyczące ładowania. Przy dłuższej pracy na zasilaczu włącz limit ładowania albo inteligentne ładowanie producenta, o ile są dostępne.
 
 ### 3. Czy zawsze trzeba w pełni ładować baterię laptopa?
 
@@ -185,4 +195,4 @@ Większość laptopów ma wbudowane narzędzia do monitorowania baterii. Możesz
 
 ### 6. Czy trzeba wyjąć baterię, gdy laptop jest podłączony do zasilania?
 
-Nie. Jeśli laptop będzie długo podłączony do zasilania, wyjęcie baterii może ograniczyć nagrzewanie i wydłużyć jej żywotność.
+Podczas zwykłej pracy na zasilaczu pozostaw akumulator na miejscu. W razie wyjmowania stosuj instrukcję serwisową producenta, szczególnie w modelach z wewnętrznym akumulatorem.

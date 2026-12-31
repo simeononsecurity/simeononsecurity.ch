@@ -1,7 +1,7 @@
 ---
 title: "Com allargar l’autonomia i la vida útil de la bateria del portàtil"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Aprèn a allargar l’autonomia del portàtil amb una configuració adequada, una càrrega correcta i un bon manteniment."
@@ -46,13 +46,23 @@ Tingues en compte aquests factors i ajusta la configuració per millorar el rend
 
 Per mesurar l’autonomia correctament, considera aquests factors:
 
-1. **Capacitat de la bateria**: mesurada en mil·liampere-hora (mAh), indica quanta energia pot subministrar. Una capacitat més alta acostuma a oferir més temps d’ús.
+1. **Capacitat de la bateria**: L'autonomia depèn de la capacitat i de la càrrega de treball. Els mAh mesuren la càrrega elèctrica. Compara l'energia emmagatzemada en Wh o mWh si les bateries tenen voltatges diferents.
 2. **Consum d’energia**: els jocs i l’edició de vídeo requereixen més energia i descarreguen la bateria més de pressa.
 3. **Brillantor de la pantalla**: reduir-la ajuda a estalviar energia.
 4. **Ús de la bateria**: executar moltes aplicacions o mantenir obertes moltes pestanyes pot reduir l’autonomia.
 5. **Estat de la bateria**: la capacitat disminueix amb el temps. Supervisar-la permet conèixer el rendiment actual.
 
 Observa l’ús del portàtil i el consum d’energia per mesurar i optimitzar l’autonomia.
+
+#### Comprova la capacitat de la bateria
+
+Suposa que la bateria del portàtil amb Windows 11 s'esgota més de pressa. Consulta un informe per saber si la bateria emmagatzema menys energia que la prevista en el disseny. Necessites un portàtil amb una bateria instal·lada i permís per obrir el símbol del sistema com a administrador. Practica primer amb els valors ficticis següents.
+
+1. Executa `powercfg /batteryreport` i obre el fitxer HTML des del camí que mostra el terminal. Consulta les [instruccions de Microsoft sobre l'informe de bateria de Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. A **Bateries instal·lades** (`Installed batteries`), localitza la **capacitat de disseny** (`Design capacity`) i la **capacitat de càrrega completa** (`Full charge capacity`) de la mateixa bateria. Copia tots dos valors en mWh.
+3. Divideix la capacitat de càrrega completa per la de disseny i multiplica el resultat per 100. En l'exemple, `42,000 ÷ 56,000 × 100 = 75%`. Amb una càrrega completa, la bateria de l'exemple emmagatzema unes tres quartes parts de l'energia de disseny. La proporció sola no indica l'autonomia ni el llindar de substitució.
+
+Si falta un valor o la capacitat de disseny és zero, omet el càlcul i consulta el diagnòstic del fabricant. Si la proporció és semblant però l'autonomia disminueix, revisa l'**ús recent** (`Recent usage`) per veure si l'activitat ha canviat. Repeteix la mateixa tasca sense el carregador i amb la mateixa brillantor abans d'atribuir la diferència a la bateria.
 
 Millorar el rendiment de la bateria
 ----------------------------------
@@ -74,7 +84,7 @@ Fes servir aquestes estratègies per controlar els processos en segon pla:
 
 * **Identifica les aplicacions que consumeixen molts recursos**: les que utilitzen molta CPU o memòria poden esgotar la bateria més de pressa.
 * **Tanca les aplicacions innecessàries**: allibera recursos del sistema i estalvia energia.
-* **Desactiva les actualitzacions automàtiques**: les actualitzacions en segon pla consumeixen energia. Desactiva-les o programa-les quan el portàtil estigui connectat al corrent.
+* **Mantén les actualitzacions automàtiques**: Acaba les actualitzacions pendents amb l'ordinador endollat. A Windows, [configura les hores actives](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) per reduir les interrupcions per reinici.
 * **Fes servir el Gestor de tasques**: consulta els processos actius i tanca els que no necessitis.
 
 Així redueixes l’activitat en segon pla i millores el rendiment de la bateria.
@@ -113,7 +123,7 @@ Allargar la vida útil de la bateria
 
 Les pràctiques correctes de càrrega i descàrrega ajuden a allargar la vida de la bateria:
 
-* **Evita sobrecarregar-la**: desconnecta el portàtil del corrent quan la bateria estigui plena.
+* **Limita el temps a càrrega completa**: Si el model admet la càrrega intel·ligent o un límit de càrrega, activa l'opció quan l'ordinador estigui endollat durant molt de temps.
 * **No la descarreguis del tot**: fer-ho sovint pot escurçar-ne la vida. Procura mantenir la càrrega entre el 20% i el 80%.
 * **Evita les temperatures extremes**: la calor n’accelera el desgast. No deixis el portàtil al sol directe ni dins d’un cotxe calent.
 * **Desa el portàtil correctament**: si no l’has de fer servir durant un temps, guarda’l en un lloc fresc i sec amb la càrrega entre el 40% i el 60%.
@@ -169,7 +179,7 @@ Depèn dels hàbits d’ús, la capacitat i l’estat de la bateria. De mitjana,
 
 ### 2. Puc deixar el portàtil endollat tota l’estona?
 
-Normalment és segur. Fes servir la bateria de tant en tant i descarrega-la parcialment per mantenir-ne l’estat.
+Segueix les indicacions de càrrega del fabricant. Mantén activat el límit de càrrega o la càrrega intel·ligent del fabricant, si estan disponibles, durant períodes llargs amb l'ordinador endollat.
 
 ### 3. Sempre he de carregar completament la bateria?
 
@@ -185,4 +195,4 @@ La majoria de portàtils inclouen eines per supervisar-la. També pots fer servi
 
 ### 6. He de treure la bateria quan faig servir el portàtil endollat?
 
-No cal. Si el mantens endollat durant molt de temps, treure la bateria pot reduir la calor i allargar-ne la vida útil.
+Deixa la bateria instal·lada durant l'ús habitual amb l'equip endollat. Segueix les instruccions de servei del fabricant per extreure-la, sobretot en models amb bateria interna.

@@ -1,7 +1,7 @@
 ---
 title: "Cum prelungești autonomia și durata de viață a bateriei laptopului"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Află cum să prelungești autonomia laptopului prin setări potrivite, încărcare corectă și întreținere."
@@ -46,13 +46,23 @@ Mai mulți factori afectează durata de funcționare a bateriei:
 
 Pentru a măsura corect autonomia, ia în calcul:
 
-1. **Capacitatea bateriei**: exprimată în miliamperi-oră (mAh), arată câtă energie poate furniza bateria. O capacitate mai mare oferă, de regulă, o autonomie mai lungă.
+1. **Capacitatea bateriei**: Autonomia depinde de capacitatea bateriei și de sarcină. mAh măsoară sarcina electrică. Compară energia stocată în Wh sau mWh când tensiunile bateriilor diferă.
 2. **Consumul de energie**: jocurile și editarea video necesită mai multă energie și descarcă bateria mai repede.
 3. **Luminozitatea ecranului**: reducerea ei ajută la economisirea energiei.
 4. **Utilizarea bateriei**: rularea mai multor aplicații sau păstrarea multor file deschise poate scurta autonomia.
 5. **Starea bateriei**: capacitatea scade în timp. Monitorizarea stării arată performanța curentă.
 
 Urmărește folosirea laptopului și consumul de energie pentru a măsura și optimiza autonomia.
+
+#### Verifică raportul de capacitate
+
+Să presupunem că laptopul tău cu Windows 11 se descarcă mai repede decât de obicei. Consultă un raport pentru a vedea dacă bateria stochează mai puțină energie decât capacitatea de proiectare. Ai nevoie de un laptop cu o singură baterie instalată și de permisiunea de a deschide linia de comandă ca administrator. Exersează mai întâi cu valorile fictive de mai jos.
+
+1. Rulează `powercfg /batteryreport` și deschide fișierul HTML de la calea afișată în terminal. Consultă [instrucțiunile Microsoft pentru raportul bateriei din Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. În **Baterii instalate** (`Installed batteries`), găsește **capacitatea de proiectare** (`Design capacity`) și **capacitatea la încărcare completă** (`Full charge capacity`) pentru aceeași baterie. Notează ambele valori în mWh.
+3. Împarte capacitatea la încărcare completă la capacitatea de proiectare și înmulțește cu 100. În exemplu, `42,000 ÷ 56,000 × 100 = 75%`. Încărcată complet, bateria din exemplu stochează aproximativ trei sferturi din energia proiectată. Raportul singur nu stabilește autonomia sau un prag de înlocuire.
+
+Dacă lipsește o valoare sau capacitatea de proiectare este zero, sari peste calcul și folosește instrumentele de diagnosticare ale producătorului. Dacă raportul rămâne similar, dar autonomia scade, caută schimbări de activitate la **Utilizare recentă** (`Recent usage`). Repetă aceeași sarcină fără alimentator și la aceeași luminozitate înainte să atribui diferența bateriei.
 
 Îmbunătățirea performanței bateriei laptopului
 ---------------------------------------------
@@ -74,7 +84,7 @@ Folosește aceste strategii pentru procesele din fundal:
 
 * **Identifică aplicațiile care folosesc multe resurse**: programele care solicită mult procesorul sau memoria pot descărca bateria rapid.
 * **Închide aplicațiile inutile**: eliberezi resursele sistemului și economisești energie.
-* **Dezactivează actualizările automate**: actualizările din fundal consumă energie. Dezactivează-le sau programează-le când laptopul este conectat la priză.
+* **Lasă actualizările automate activate**: Finalizează actualizările în așteptare cât timp laptopul este conectat la alimentare. În Windows, [configurează orele active](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) pentru a reduce întreruperile cauzate de reporniri.
 * **Folosește Managerul de activități**: verifică procesele active și închide-le pe cele inutile.
 
 Astfel reduci activitatea din fundal și îmbunătățești performanța bateriei.
@@ -113,7 +123,7 @@ Prelungirea duratei de viață a bateriei
 
 Practicile corecte de încărcare și descărcare ajută la prelungirea duratei bateriei:
 
-* **Evită supraîncărcarea**: deconectează laptopul de la sursa de alimentare după ce s-a încărcat complet.
+* **Limitează timpul la încărcare completă**: Dacă modelul acceptă încărcarea inteligentă sau o limită de încărcare, folosește acea opțiune în perioadele lungi de conectare la priză.
 * **Nu descărca bateria complet**: descărcarea completă repetată îi poate scurta durata. Încearcă să păstrezi nivelul între 20% și 80%.
 * **Evită temperaturile extreme**: căldura accelerează degradarea. Nu lăsa laptopul în soare direct sau într-o mașină fierbinte.
 * **Depozitează laptopul corect**: dacă nu îl folosești o perioadă lungă, păstrează-l într-un loc răcoros și uscat, cu bateria încărcată între 40% și 60%.
@@ -169,7 +179,7 @@ Depinde de modul de utilizare, capacitatea și starea generală a bateriei. În 
 
 ### 2. Pot lăsa laptopul conectat la priză tot timpul?
 
-De obicei, este sigur. Folosește bateria din când în când și descarc-o parțial pentru a-i păstra starea.
+Urmează recomandările de încărcare ale producătorului. La utilizare prelungită la priză, activează limita de încărcare sau încărcarea inteligentă a producătorului, dacă este disponibilă.
 
 ### 3. Trebuie să încarc mereu complet bateria laptopului?
 
@@ -185,4 +195,4 @@ Majoritatea laptopurilor includ instrumente integrate de monitorizare. Poți fol
 
 ### 6. Ar trebui să scot bateria când laptopul este conectat la priză?
 
-Nu este necesar. Dacă lași laptopul conectat mult timp, scoaterea bateriei poate reduce căldura și îi poate prelungi durata de viață.
+Lasă bateria montată în timpul utilizării obișnuite la priză. Pentru demontare, urmează instrucțiunile de service ale producătorului, mai ales la modelele cu baterie internă.

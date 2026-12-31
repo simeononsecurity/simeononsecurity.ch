@@ -1,7 +1,7 @@
 ---
 title: "Come prolungare la durata e la vita della batteria del portatile"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Scopri come far durare più a lungo la batteria del portatile con impostazioni, ricarica e manutenzione corrette."
@@ -46,13 +46,23 @@ Tieni presenti questi fattori e modifica le impostazioni per migliorare prestazi
 
 Per misurare correttamente l'autonomia, considera questi fattori:
 
-1. **Capacità della batteria**: misurata in milliampereora (mAh), indica quanta energia può fornire. Una capacità maggiore in genere offre più autonomia.
+1. **Capacità della batteria**: L'autonomia dipende dalla capacità della batteria e dal carico di lavoro. I mAh misurano la carica elettrica. Se le tensioni sono diverse, confronta l'energia accumulata in Wh o mWh.
 2. **Consumo energetico**: attività come i giochi o il montaggio video richiedono più energia e scaricano la batteria più in fretta.
 3. **Luminosità dello schermo**: ridurla può diminuire i consumi.
 4. **Uso della batteria**: molte applicazioni o schede aperte possono esaurire più rapidamente la carica.
 5. **Salute della batteria**: la capacità diminuisce nel tempo. Controllarla aiuta a capire le prestazioni attuali.
 
 Monitora l'utilizzo del portatile e il consumo della batteria per misurarne e ottimizzarne la durata.
+
+#### Controlla la capacità della batteria
+
+Supponi che un portatile con Windows 11 si scarichi prima del solito. Consulta un rapporto per capire se la batteria accumula meno energia rispetto alla capacità di progetto. Servono un portatile con una sola batteria installata e il permesso di aprire il prompt dei comandi come amministratore. Prova prima il calcolo con i dati fittizi qui sotto.
+
+1. Esegui `powercfg /batteryreport` e apri il file HTML dal percorso indicato nel terminale. Consulta le [istruzioni Microsoft sul rapporto batteria di Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. In **Batterie installate** (`Installed batteries`), cerca la **capacità di progetto** (`Design capacity`) e la **capacità a carica completa** (`Full charge capacity`) della stessa batteria. Annota entrambi i valori in mWh.
+3. Dividi la capacità a carica completa per la capacità di progetto e moltiplica per 100. Nell'esempio, `42,000 ÷ 56,000 × 100 = 75%`. A piena carica, la batteria dell'esempio accumula circa tre quarti dell'energia prevista. Il solo rapporto non determina l'autonomia né la soglia per sostituire la batteria.
+
+Se un valore manca o la capacità di progetto è zero, salta il calcolo e consulta la diagnostica del produttore. Se il rapporto resta simile ma l'autonomia cala, verifica eventuali cambiamenti di attività in **Utilizzo recente** (`Recent usage`). Ripeti la stessa attività senza alimentatore e con la stessa luminosità prima di attribuire la differenza alla batteria.
 
 Migliorare le prestazioni della batteria
 ---------------------------------------
@@ -74,7 +84,7 @@ Per gestire i processi in background:
 
 * **Individua le applicazioni che usano molte risorse**: quelle che impegnano CPU o memoria possono scaricare la batteria più in fretta.
 * **Chiudi le applicazioni inutilizzate**: liberi risorse di sistema e riduci i consumi.
-* **Disattiva gli aggiornamenti automatici**: gli aggiornamenti in background consumano energia. Disattivali o pianificali quando il portatile è collegato alla corrente.
+* **Mantieni gli aggiornamenti automatici**: Completa gli aggiornamenti in sospeso con l'alimentatore collegato. In Windows, [imposta l'orario di attività](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) per limitare le interruzioni dovute ai riavvii.
 * **Usa Gestione attività**: controlla i processi in esecuzione e termina quelli non necessari.
 
 In questo modo riduci l'attività in background e migliori le prestazioni della batteria.
@@ -113,7 +123,7 @@ Prolungare la vita della batteria
 
 Ricaricare e scaricare correttamente la batteria aiuta a prolungarne la vita utile:
 
-* **Evita di sovraccaricarla**: scollega il portatile quando la carica è completa.
+* **Limita il tempo a piena carica**: Se il modello supporta la ricarica intelligente o un limite di carica, usa quella funzione nei periodi prolungati con l'alimentatore collegato.
 * **Non scaricarla del tutto**: scaricarla completamente spesso può ridurne la durata. Cerca di mantenerla tra il 20% e l'80%.
 * **Evita temperature estreme**: il calore riduce la vita utile. Non lasciare il portatile al sole o in un'auto calda.
 * **Conservalo correttamente**: se non lo usi a lungo, riponilo in un luogo fresco e asciutto con la batteria tra il 40% e il 60%.
@@ -169,7 +179,7 @@ Dipende da abitudini d'uso, capacità e salute della batteria. In media, una bat
 
 ### 2. Posso lasciare sempre il portatile collegato alla corrente?
 
-In genere è sicuro. Usa la batteria ogni tanto e scaricala parzialmente per mantenerla in buone condizioni.
+Segui le indicazioni di ricarica del produttore. Se usi a lungo l'alimentatore, attiva il limite di carica o la ricarica intelligente del produttore, se disponibili.
 
 ### 3. Devo sempre caricare completamente la batteria?
 
@@ -185,4 +195,4 @@ Molti portatili includono strumenti per controllarla. Puoi anche usare software 
 
 ### 6. Devo rimuovere la batteria quando uso il portatile collegato alla corrente?
 
-Non è necessario. Se lasci il portatile collegato a lungo, rimuovere la batteria può ridurre il calore e prolungarne la vita utile.
+Lascia inserita la batteria durante il normale uso con alimentatore. Per rimuoverla segui le istruzioni di assistenza del produttore, specialmente sui modelli con batteria interna.

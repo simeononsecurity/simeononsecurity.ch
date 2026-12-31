@@ -1,7 +1,7 @@
 ---
 title: "Prolonger l’autonomie et la durée de vie de la batterie d’un ordinateur portable"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Apprenez à prolonger l’autonomie de votre ordinateur grâce aux réglages, à une recharge adaptée et à un bon entretien."
@@ -46,13 +46,23 @@ Tenez compte de ces facteurs et adaptez les réglages pour améliorer les perfor
 
 Pour mesurer correctement l’autonomie, tenez compte des éléments suivants :
 
-1. **Capacité de la batterie** : exprimée en milliampères-heures (mAh), elle indique la quantité d’énergie disponible. Une capacité supérieure offre généralement une autonomie plus longue.
+1. **Capacité de la batterie** : L'autonomie dépend de la capacité et de la charge de travail. Les mAh mesurent la charge électrique. Comparez l'énergie stockée en Wh ou en mWh si les tensions diffèrent.
 2. **Consommation électrique** : les jeux et le montage vidéo demandent plus d’énergie et déchargent la batterie plus vite.
 3. **Luminosité de l’écran** : la réduire aide à économiser l’énergie.
 4. **Utilisation de la batterie** : de nombreuses applications ou fenêtres ouvertes peuvent réduire l’autonomie.
 5. **État de la batterie** : sa capacité diminue au fil du temps. Surveillez son état pour connaître ses performances actuelles.
 
 Observez l’utilisation de l’ordinateur et la consommation de la batterie pour mesurer et optimiser l’autonomie.
+
+#### Vérifier la capacité de la batterie
+
+Supposons que votre portable sous Windows 11 se décharge plus vite que d'habitude. Consultez un rapport pour savoir si la batterie stocke moins d'énergie que prévu à la conception. Il vous faut un ordinateur avec une seule batterie installée et l'autorisation d'ouvrir l'invite de commandes en tant qu'administrateur. Essayez d'abord le calcul avec les chiffres fictifs ci-dessous.
+
+1. Lancez `powercfg /batteryreport` et ouvrez le fichier HTML à l'emplacement affiché dans le terminal. Consultez les [instructions Microsoft pour le rapport de batterie Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. Dans **Batteries installées** (`Installed batteries`), repérez la **capacité nominale** (`Design capacity`) et la **capacité à pleine charge** (`Full charge capacity`) de la même batterie. Relevez les deux valeurs en mWh.
+3. Divisez la capacité à pleine charge par la capacité nominale et multipliez par 100. Dans cet exemple, `42,000 ÷ 56,000 × 100 = 75%`. Une fois chargée, cette batterie stocke environ trois quarts de son énergie nominale. Le rapport seul ne donne ni l'autonomie ni un seuil de remplacement.
+
+Si une valeur manque ou si la capacité nominale est nulle, ignorez le calcul et utilisez le diagnostic du fabricant. Si le rapport change peu alors que l'autonomie baisse, cherchez un changement d'activité sous **Utilisation récente** (`Recent usage`). Refaites la même tâche sur batterie, à luminosité égale, avant d'attribuer l'écart à la batterie.
 
 Améliorer les performances de la batterie
 -----------------------------------------
@@ -74,7 +84,7 @@ Pour limiter l’activité en arrière-plan :
 
 * **Repérez les applications gourmandes** : celles qui utilisent beaucoup le processeur ou la mémoire peuvent décharger la batterie rapidement.
 * **Fermez les applications inutiles** : libérez les ressources du système et économisez l’énergie.
-* **Désactivez les mises à jour automatiques** : elles consomment de l’énergie en arrière-plan. Désactivez-les ou planifiez-les lorsque l’ordinateur est branché.
+* **Laissez les mises à jour automatiques activées** : Terminez les mises à jour en attente sur secteur. Sous Windows, [réglez les heures d'activité](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) pour limiter les interruptions dues aux redémarrages.
 * **Utilisez le Gestionnaire des tâches** : consultez les processus actifs et arrêtez ceux qui ne sont pas nécessaires.
 
 Vous réduirez ainsi l’activité en arrière-plan et améliorerez les performances de la batterie.
@@ -113,7 +123,7 @@ Prolonger la durée de vie de la batterie
 
 De bonnes pratiques de charge et de décharge aident à préserver la batterie :
 
-* **Évitez la surcharge** : débranchez l’ordinateur lorsque la batterie est pleine.
+* **Limitez le temps à pleine charge** : Si votre modèle propose une charge intelligente ou une limite de charge, activez cette option pendant les longues périodes sur secteur.
 * **Évitez la décharge complète** : la répéter peut réduire la durée de vie. Essayez de garder la charge entre 20% et 80%.
 * **Évitez les températures extrêmes** : la chaleur accélère l’usure. Ne laissez pas l’ordinateur en plein soleil ou dans une voiture chaude.
 * **Rangez correctement l’ordinateur** : en cas de stockage prolongé, choisissez un endroit frais et sec et gardez la batterie entre 40% et 60%.
@@ -169,7 +179,7 @@ Elle dépend de l’utilisation, de la capacité et de l’état général de la
 
 ### 2. Puis-je laisser mon ordinateur branché en permanence ?
 
-C’est généralement sans danger. Utilisez la batterie de temps en temps et déchargez-la partiellement pour préserver son état.
+Suivez les consignes de charge du fabricant. Lors d'un usage prolongé sur secteur, activez sa limite de charge ou sa charge intelligente, si disponible.
 
 ### 3. Dois-je toujours charger complètement la batterie ?
 
@@ -185,4 +195,4 @@ La plupart des ordinateurs proposent des outils intégrés de surveillance de la
 
 ### 6. Dois-je retirer la batterie lorsque l’ordinateur est branché ?
 
-Ce n’est pas nécessaire. Si l’ordinateur reste branché longtemps, retirer la batterie peut limiter la chaleur et prolonger sa durée de vie.
+Laissez la batterie installée pendant l'utilisation habituelle sur secteur. Suivez les instructions d'entretien du fabricant pour la retirer, surtout sur les modèles à batterie interne.

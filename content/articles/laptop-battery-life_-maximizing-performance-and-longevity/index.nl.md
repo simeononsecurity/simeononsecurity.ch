@@ -1,7 +1,7 @@
 ---
 title: "Maximale laptopaccuduur: praktische onderhoudstips"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Verleng de accuduur van je laptop met praktische tips voor instellingen, opladen en onderhoud."
@@ -46,13 +46,23 @@ Let op deze factoren en pas je instellingen aan. Zo kun je de prestaties en leve
 
 Let op deze factoren om de accuduur goed te meten:
 
-1. **Accucapaciteit**: De capaciteit in milliampère-uur (mAh) geeft aan hoeveel energie de accu kan leveren. Een hogere capaciteit biedt doorgaans een langere gebruiksduur.
+1. **Accucapaciteit**: De gebruiksduur hangt af van accucapaciteit en belasting. mAh meet elektrische lading. Vergelijk opgeslagen energie in Wh of mWh wanneer accuspanningen verschillen.
 2. **Stroomverbruik**: Zware taken, zoals gamen of videobewerking, vragen meer stroom en legen de accu sneller.
 3. **Schermhelderheid**: Een lagere helderheid kan het stroomverbruik verminderen.
 4. **Accugebruik**: Veel apps tegelijk of veel open tabbladen verkorten de gebruiksduur.
 5. **Accugezondheid**: De capaciteit neemt na verloop van tijd af. Controleer de gezondheid om de huidige prestaties te begrijpen.
 
 Houd je gebruik en accuverbruik bij om de accuduur te meten en te verbeteren.
+
+#### Controleer de accucapaciteit
+
+Stel dat de accu van je Windows 11-laptop sneller leeg raakt dan normaal. Gebruik een rapport om te controleren of de accu minder energie opslaat dan de ontwerpcapaciteit. Je hebt een laptop met één geïnstalleerde accu nodig en toestemming om de opdrachtprompt als administrator te openen. Oefen eerst met de fictieve waarden hieronder.
+
+1. Voer `powercfg /batteryreport` uit en open het HTML-bestand op de getoonde locatie. Zie [Microsofts instructies voor het Windows-accurapport](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. Zoek onder **Geïnstalleerde accu's** (`Installed batteries`) de **ontwerpcapaciteit** (`Design capacity`) en de **capaciteit bij volledige lading** (`Full charge capacity`) van dezelfde accu. Noteer beide waarden in mWh.
+3. Deel de capaciteit bij volledige lading door de ontwerpcapaciteit en vermenigvuldig met 100. In het voorbeeld geldt `42,000 ÷ 56,000 × 100 = 75%`. Volledig opgeladen bewaart de voorbeeldaccu ongeveer driekwart van de ontwerpcapaciteit aan energie. De verhouding alleen geeft geen gebruiksduur of vervangingsgrens.
+
+Ontbreekt een waarde of is de ontwerpcapaciteit nul, sla de berekening dan over en raadpleeg het diagnoseprogramma van de fabrikant. Blijft de verhouding ongeveer gelijk terwijl de gebruiksduur daalt, kijk dan onder **Recent gebruik** (`Recent usage`) of de activiteit is veranderd. Herhaal dezelfde taak zonder netvoeding en met dezelfde helderheid voordat je het verschil aan de accu toeschrijft.
 
 Laptopaccuprestaties maximaliseren
 ----------------------------------
@@ -74,7 +84,7 @@ Beheer achtergrondprocessen met deze strategieën:
 
 * **Zoek apps die veel bronnen gebruiken**: Apps die veel processor- of geheugencapaciteit gebruiken, kunnen de accu snel leegmaken.
 * **Sluit apps die je niet gebruikt**: Dit maakt systeembronnen vrij en bespaart stroom.
-* **Schakel automatische updates uit**: Updates op de achtergrond kosten accustroom. Schakel ze uit of plan ze wanneer de laptop aan de netvoeding hangt.
+* **Houd automatische updates ingeschakeld**: Rond openstaande updates af met de netvoeding aangesloten. [Stel in Windows gebruikstijden in](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) om onderbrekingen door opnieuw opstarten te beperken.
 * **Gebruik Taakbeheer**: Controleer welke processen actief zijn en beëindig onnodige processen.
 
 Zo beperk je achtergrondverbruik en verbeter je de accuprestaties.
@@ -113,7 +123,7 @@ Levensduur van de laptopaccu verlengen
 
 Goed opladen en ontladen is belangrijk voor een lange acculevensduur:
 
-* **Voorkom overladen**: Haal de stekker uit het stopcontact zodra de laptop vol is.
+* **Beperk de tijd op volle lading**: Ondersteunt het model slim opladen of een laadlimiet, gebruik die instelling dan bij langdurige netvoeding.
 * **Laat de accu niet volledig leeglopen**: Regelmatig volledig ontladen verkort de levensduur. Houd het niveau bij voorkeur tussen 20% en 80%.
 * **Vermijd extreme temperaturen**: Hitte versnelt slijtage. Laat de laptop niet in direct zonlicht of in een hete auto liggen.
 * **Berg de laptop goed op**: Bewaar hem bij langdurige opslag op een koele, droge plek met een accuniveau van 40% tot 60%.
@@ -169,7 +179,7 @@ Dat hangt af van het gebruik, de accucapaciteit en de algemene accugezondheid. G
 
 ### 2. Mag ik mijn laptop altijd aangesloten laten?
 
-Dat is doorgaans veilig. Gebruik de accu af en toe en ontlaad hem gedeeltelijk om de gezondheid te behouden.
+Volg de laadinstructies van de laptopfabrikant. Schakel bij langdurig gebruik op netvoeding de laadlimiet of slim opladen van de fabrikant in als die optie beschikbaar is.
 
 ### 3. Moet ik de laptopaccu altijd volledig opladen?
 
@@ -185,4 +195,4 @@ Veel laptops hebben ingebouwde hulpmiddelen om de accugezondheid te controleren.
 
 ### 6. Moet ik de accu verwijderen als de laptop op netvoeding werkt?
 
-Dat is niet nodig. Als je de laptop langere tijd aangesloten laat, kan het verwijderen van de accu de warmteontwikkeling beperken en de levensduur verlengen.
+Laat de accu zitten bij normaal gebruik op netvoeding. Volg voor het verwijderen de onderhoudsinstructies van de fabrikant, vooral bij modellen met een interne accu.

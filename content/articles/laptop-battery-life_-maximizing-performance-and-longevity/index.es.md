@@ -1,7 +1,7 @@
 ---
 title: "Cómo prolongar la duración y la vida útil de la batería del portátil"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Aprende a prolongar la batería del portátil con ajustes adecuados, buenos hábitos de carga y mantenimiento."
@@ -46,13 +46,23 @@ Ten en cuenta estos factores y ajusta la configuración para mejorar el rendimie
 
 Para medir correctamente la autonomía, considera estos factores:
 
-1. **Capacidad de la batería**: medida en miliamperios-hora (mAh), indica cuánta energía puede suministrar. Una capacidad mayor suele ofrecer más tiempo de uso.
+1. **Capacidad de la batería**: La autonomía depende de la capacidad y de la carga de trabajo. Los mAh miden carga eléctrica. Compara la energía almacenada en Wh o mWh si las baterías tienen voltajes distintos.
 2. **Consumo de energía**: jugar o editar vídeo requiere más energía y agota la batería antes.
 3. **Brillo de la pantalla**: reducirlo ayuda a ahorrar energía.
 4. **Uso de la batería**: ejecutar muchas aplicaciones o mantener muchas pestañas abiertas puede reducir la autonomía.
 5. **Estado de la batería**: su capacidad baja con el tiempo. Vigilar su estado permite conocer su rendimiento actual.
 
 Observa el uso del portátil y su consumo de energía para medir y optimizar la autonomía.
+
+#### Consulta la capacidad de la batería
+
+Supón que tu portátil con Windows 11 se queda sin carga antes de lo habitual. Usa un informe para saber si la batería almacena menos energía que su capacidad de diseño. Necesitas un portátil con una sola batería instalada y permiso para abrir el símbolo del sistema como administrador. Practica primero el cálculo con los valores ficticios siguientes.
+
+1. Ejecuta `powercfg /batteryreport` y abre el archivo HTML desde la ruta indicada en la terminal. Consulta las [instrucciones de Microsoft para el informe de batería de Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. En **Baterías instaladas** (`Installed batteries`), busca la **capacidad de diseño** (`Design capacity`) y la **capacidad de carga completa** (`Full charge capacity`) de la misma batería. Copia ambos valores en mWh.
+3. Divide la capacidad de carga completa por la capacidad de diseño y multiplica por 100. En el ejemplo, `42,000 ÷ 56,000 × 100 = 75%`. La batería del ejemplo, cargada por completo, almacena aproximadamente tres cuartas partes de su energía de diseño. La proporción por sí sola no indica la autonomía ni un umbral de sustitución.
+
+Si falta algún valor o la capacidad de diseño es cero, omite el cálculo y consulta las herramientas de diagnóstico del fabricante. Si la proporción apenas cambia pero la autonomía baja, consulta **Uso reciente** (`Recent usage`) para detectar cambios de actividad. Repite la misma tarea sin enchufe y con el mismo brillo antes de atribuir la diferencia a la batería.
 
 Mejorar el rendimiento de la batería
 -----------------------------------
@@ -74,7 +84,7 @@ Para controlar los procesos en segundo plano:
 
 * **Identifica las aplicaciones que consumen recursos**: las que usan mucha CPU o memoria pueden agotar la batería antes.
 * **Cierra las aplicaciones innecesarias**: liberarás recursos del sistema y ahorrarás energía.
-* **Desactiva las actualizaciones automáticas**: las actualizaciones en segundo plano consumen batería. Desactívalas o prográmalas para cuando el portátil esté conectado a la corriente.
+* **Mantén activadas las actualizaciones automáticas**: Completa las actualizaciones pendientes con el equipo enchufado. En Windows, [configura las horas activas](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours) para reducir las interrupciones por reinicios.
 * **Usa el Administrador de tareas**: revisa los procesos activos y finaliza los que no necesites.
 
 Así puedes reducir la actividad en segundo plano y mejorar el rendimiento de la batería.
@@ -113,7 +123,7 @@ Prolongar la vida útil de la batería
 
 Los buenos hábitos de carga y descarga ayudan a prolongar la vida de la batería:
 
-* **Evita la sobrecarga**: desconecta el portátil cuando la batería esté llena.
+* **Reduce el tiempo a plena carga**: Si el modelo admite carga inteligente o un límite de carga, aprovecha ese ajuste durante periodos largos de conexión a la corriente.
 * **No la descargues por completo**: hacerlo con frecuencia puede acortar su vida. Procura mantener la carga entre el 20% y el 80%.
 * **Evita las temperaturas extremas**: el calor acelera el desgaste. No dejes el portátil al sol directo ni dentro de un coche caliente.
 * **Guarda bien el portátil**: si no lo usarás durante mucho tiempo, almacénalo en un sitio fresco y seco con una carga del 40% al 60%.
@@ -169,7 +179,7 @@ Depende de los hábitos de uso, la capacidad y el estado de la batería. En prom
 
 ### 2. ¿Puedo dejar el portátil conectado todo el tiempo?
 
-Por lo general, es seguro. Usa la batería de vez en cuando y descárgala parcialmente para conservar su estado.
+Sigue las indicaciones de carga del fabricante. Durante periodos largos de conexión a la corriente, activa su límite de carga o su función de carga inteligente si está disponible.
 
 ### 3. ¿Debo cargar siempre la batería por completo?
 
@@ -185,4 +195,4 @@ La mayoría de portátiles incluyen herramientas para supervisarla. También pue
 
 ### 6. ¿Debo quitar la batería cuando uso el portátil conectado a la corriente?
 
-No es necesario. Si lo dejas conectado durante mucho tiempo, quitar la batería puede reducir el calor y prolongar su vida útil.
+Deja instalada la batería durante el uso normal con el equipo enchufado. Para retirarla, sigue las instrucciones de servicio del fabricante, en especial en modelos con batería interna.

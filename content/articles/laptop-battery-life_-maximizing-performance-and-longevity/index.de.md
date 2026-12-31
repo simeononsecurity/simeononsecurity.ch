@@ -1,7 +1,7 @@
 ---
 title: "Akkulaufzeit und Lebensdauer deines Laptops verlängern"
 date: 2024-02-19
-lastmod: 2026-11-14
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Mit passenden Einstellungen, gutem Ladeverhalten und regelmäßiger Pflege hält dein Laptop-Akku länger."
@@ -46,13 +46,23 @@ Beachte diese Faktoren und passe die Einstellungen an, um Leistung und Lebensdau
 
 Berücksichtige diese Faktoren, wenn du die Laufzeit misst:
 
-1. **Akkukapazität**: Die Angabe in Milliamperestunden (mAh) beschreibt, wie viel Energie der Akku liefern kann. Eine höhere Kapazität ermöglicht meist längere Laufzeiten.
+1. **Akkukapazität**: Die Laufzeit hängt von Akkukapazität und Arbeitslast ab. mAh messen die Ladung. Vergleiche die gespeicherte Energie bei unterschiedlichen Akkuspannungen in Wh oder mWh.
 2. **Stromverbrauch**: Spiele und Videobearbeitung benötigen viel Strom und entladen den Akku schneller.
 3. **Bildschirmhelligkeit**: Eine geringere Helligkeit kann den Verbrauch senken.
 4. **Akkunutzung**: Viele gleichzeitig ausgeführte Apps oder geöffnete Tabs verkürzen die Laufzeit.
 5. **Akkuzustand**: Mit der Zeit sinkt die Kapazität. Eine Überwachung zeigt die aktuelle Leistung.
 
 Beobachte die Nutzung und den Stromverbrauch, um die Akkulaufzeit zu messen und zu optimieren.
+
+#### Akkukapazität im Bericht prüfen
+
+Angenommen, dein Windows-11-Laptop muss früher als gewöhnlich ans Netz. Prüfe in einem Bericht, ob der Akku weniger Energie speichert als vorgesehen. Du brauchst einen Laptop mit genau einem eingesetzten Akku und die Berechtigung, die Eingabeaufforderung als Administrator zu öffnen. Übe zuerst mit den fiktiven Werten unten.
+
+1. Führe `powercfg /batteryreport` aus und öffne die HTML-Datei über den in der Eingabeaufforderung angezeigten Pfad. Siehe [Microsofts Anleitung zum Akkubericht in Windows](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows).
+2. Suche unter **Installierte Akkus** (`Installed batteries`) die **Auslegungskapazität** (`Design capacity`) und die **Kapazität bei Vollladung** (`Full charge capacity`) desselben Akkus. Notiere beide Werte in mWh.
+3. Teile die Kapazität bei Vollladung durch die Auslegungskapazität und multipliziere mit 100. Im Beispiel gilt `42,000 ÷ 56,000 × 100 = 75%`. Der voll geladene Beispielakku speichert rund drei Viertel der vorgesehenen Energie. Das Verhältnis allein liefert weder eine Laufzeit noch einen Grenzwert für den Austausch.
+
+Fehlt ein Feld oder ist die Auslegungskapazität null, überspringe die Rechnung und verwende die Diagnose des Herstellers. Bleibt das Verhältnis ähnlich, obwohl die Laufzeit sinkt, prüfe unter **Letzte Nutzung** (`Recent usage`), ob sich die Aktivität geändert hat. Wiederhole dieselbe Aufgabe ohne Netzteil und mit derselben Helligkeit, bevor du den Unterschied dem Akku zuschreibst.
 
 Laptop-Akku leistungsfähiger machen
 -----------------------------------
@@ -74,7 +84,7 @@ Mit diesen Schritten reduzierst du unnötige Hintergrundaktivität:
 
 * **Ressourcenintensive Anwendungen finden**: Programme mit hoher CPU- oder Speichernutzung können den Akku schneller leeren.
 * **Nicht benötigte Anwendungen schließen**: Das gibt Systemressourcen frei und spart Strom.
-* **Automatische Updates deaktivieren**: Updates im Hintergrund verbrauchen Energie. Schalte sie aus oder plane sie für Zeiten, in denen der Laptop am Netzteil hängt.
+* **Automatische Updates eingeschaltet lassen**: Schließe ausstehende Updates am Netzteil ab. [Lege in Windows Nutzungszeiten fest](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours), um Unterbrechungen durch Neustarts zu reduzieren.
 * **Task-Manager verwenden**: Prüfe laufende Prozesse und beende überflüssige.
 
 Damit begrenzt du den Energieverbrauch im Hintergrund und verbesserst die Akkuleistung.
@@ -113,7 +123,7 @@ Lebensdauer des Laptop-Akkus verlängern
 
 Richtiges Laden und Entladen ist wichtig, damit der Akku lange hält:
 
-* **Nicht überladen**: Trenne den Laptop vom Netzteil, sobald der Akku vollständig geladen ist.
+* **Zeit bei Vollladung begrenzen**: Unterstützt das Modell intelligentes Laden oder eine Ladegrenze, nutze diese Einstellung bei längerem Netzbetrieb.
 * **Nicht vollständig entladen**: Häufiges vollständiges Entladen kann die Lebensdauer verkürzen. Halte den Ladestand möglichst zwischen 20% und 80%.
 * **Extreme Temperaturen meiden**: Hitze lässt den Akku schneller altern. Lass den Laptop nicht in direkter Sonne oder im heißen Auto liegen.
 * **Laptop richtig lagern**: Bewahre ihn bei längerer Nichtbenutzung kühl und trocken auf. Der Akku sollte zu 40% bis 60% geladen sein.
@@ -169,7 +179,7 @@ Das hängt von Nutzung, Kapazität und Zustand ab. Im Durchschnitt hält ein Lap
 
 ### 2. Kann ich meinen Laptop ständig am Netzteil lassen?
 
-Das ist normalerweise sicher. Verwende den Akku gelegentlich und entlade ihn teilweise, um seinen Zustand zu erhalten.
+Befolge die Ladehinweise des Laptopherstellers. Aktiviere bei längerem Netzbetrieb die Ladegrenze oder das intelligente Laden des Herstellers, falls verfügbar.
 
 ### 3. Sollte ich den Akku immer vollständig laden?
 
@@ -185,4 +195,4 @@ Viele Laptops bieten integrierte Werkzeuge zur Akkuüberwachung. Du kannst auch 
 
 ### 6. Sollte ich den Akku herausnehmen, wenn der Laptop am Netzteil hängt?
 
-Das ist nicht nötig. Wenn der Laptop lange am Netzteil bleibt, kann das Entfernen des Akkus die Wärmeentwicklung verringern und seine Lebensdauer verlängern.
+Lass den Akku im normalen Netzbetrieb eingesetzt. Halte dich beim Ausbau an die Serviceanleitung des Herstellers, besonders bei einem internen Akku.
