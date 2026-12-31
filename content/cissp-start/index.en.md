@@ -32,6 +32,8 @@ The **ISC2 CISSP** covers security design, engineering, and management across ei
 
 This lesson path follows the ISC2 outline effective April 15, 2024. ISC2 states a new outline takes effect April 15, 2027. Use this course for exam dates before that transition. For later dates, check the [current ISC2 exam outline page](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) for the new detailed tasks and weights, then compare them with these lessons before relying on the course as a complete checklist.
 
+The [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) adds one scenario for each of the 62 numbered objectives. The questions use the April 2024 outline and include a defensive incident triage example for objective 3.7.
+
 ## Practice Test Scope
 
 The linked CISSP practice bank contains 113 entries, including 60 distinct prompts. The real CISSP exam is adaptive, with 100 to 150 items. Use the practice bank for recall and explain the decision behind each answer. Use the detailed ISC2 outline and lesson exercises to track each task and subtask.
