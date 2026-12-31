@@ -37,7 +37,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [Practical AI Workflow Course](/effective-ai-course-start/)
 - #### [AI Collaboration Implementation Course](/ai-collaboration-course-start/)
 - #### [Secure AI Agents and MCP Course](/secure-ai-agents-mcp-course-start/)
-- #### [Local AI: From First Model to Secure Server](/local-ai-secure-server-course-start/)
+- #### [Local AI Course: Run, Benchmark, and Secure a Server](/local-ai-secure-server-course-start/) {#local-ai-from-first-model-to-secure-server}
 - #### [Hermes Agent and Local AI: Brokerized Agentic Workflow](/hermes-local-ai-broker-course-start/)
 - #### [Detection Engineering and Incident Response Course with Alert Tuning](/detection-engineering-incident-response-course-start/) {#detection-engineering-and-incident-response-course}
 - #### [Cloud IAM and Zero Trust Course with Access and Revocation Labs](/cloud-iam-zero-trust-course-start/) {#cloud-iam-and-zero-trust-lab-course}
@@ -52,11 +52,11 @@ We offer practical skills courses, career playbooks, certification study paths, 
 **Choose by exam code.** Match your booking to the edition listed below and use the course hub for the published objective checklist and matching review.
 
 - #### [CompTIA Network+ N10-009 Course and Troubleshooting Labs](/network-plus-start/) {#comptia-network-course-n10-009}
-- #### [CompTIA A+ V15 Course (220-1201 and 220-1202)](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
+- #### [CompTIA A+ V15 Course: Core 1 and Core 2 Support Cases](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
 - #### [CompTIA Security+ Course (SY0-801)](/security-plus-sy0-801-start/)
 - #### [CompTIA Security+ Course (SY0-701)](/security-plus-start/)
 - #### [CompTIA Linux+ V8 (XK0-006) Course and Administration Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
-- #### [CompTIA CySA+ V4 Course (CS0-004)](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
+- #### [CompTIA CySA+ CS0-004 V4 Course and Analyst Cases](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ Course (PT0-003)](/pentest-plus-start/)
 - #### [CompTIA SecurityX V5 Course (CAS-005)](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
 - #### [CompTIA SecAI+ CY0-001 Course and Defensive AI Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}
@@ -64,7 +64,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### Cisco Courses
 
-- #### [Cisco CCNA 200-301 Course (v1.1 and v2.0)](/ccna-start/) {#cisco-ccna-course-200-301}
+- #### [Cisco CCNA 200-301 v1.1 and v2.0 Course and Labs](/ccna-start/) {#cisco-ccna-course-200-301}
 
 ### EC-Council Courses
 
@@ -72,7 +72,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### ISC2 Courses
 
-- #### [ISC2 CISSP Course (April 2024 and April 2027)](/cissp-start/) {#cissp-course}
+- #### [ISC2 CISSP Course and Cases: April 2024 and April 2027](/cissp-start/) {#cissp-course}
 
 ---
 

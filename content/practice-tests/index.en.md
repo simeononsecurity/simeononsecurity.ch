@@ -19,8 +19,8 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 
 | CompTIA Certification Practice Tests          | Description                       |
 |----------------------------------------------|------------------------|
-| [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) | One scenario for each of the 27 numbered Core 1 objectives. |
-| [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. |
+| [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) | One scenario for each of the 27 numbered Core 1 objectives. See the [A+ course](/a-plus-start/) for cases on mobile device management and hardware support. |
+| [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. See the [A+ course](/a-plus-start/) for file copy and remote support cases. |
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final with a supplied transcript option. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. See the [SY0-801 course](/security-plus-sy0-801-start/). |
@@ -28,7 +28,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice storage, recovery, and service diagnosis in the [Linux+ administration labs](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
-| [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. See the [CySA+ course](/cysa-plus-start/). |
+| [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds log triage, evidence preservation, and supplier deadline cases. |
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario linked to each of the 26 numbered PT0-003 objectives. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
@@ -42,7 +42,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | Cisco Certification Practice Tests           | Description                       |
 |----------------------------------------------|------------------------|
 | [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) | One scenario for each of the 53 numbered v1.1 objectives. Verify your test date with Cisco. |
-| [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) | One scenario for each of the 29 numbered v2.0 objectives. Cisco starts testing v2.0 on February 3, 2027. |
+| [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) | One scenario for each of the 29 numbered v2.0 objectives. Cisco starts testing v2.0 on February 3, 2027. Find wireless troubleshooting cases in the [CCNA course](/ccna-start/). |
 | [Cisco's CCNA - Practice Test](/ccna-practice-test)             |  Practice test for Cisco's CCNA certification. |
 
 | EC-Council Certification Practice Tests      |  Description                      |
@@ -53,7 +53,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | ISC2 Certification Practice Tests            | Description                       |
 |----------------------------------------------|------------------------|
 | [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) | One scenario for each of the 62 numbered objectives in the April 2024 outline. |
-| [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/) | One scenario for each of the 62 numbered objectives in the outline effective April 15, 2027. |
+| [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/) | One scenario for each of the 62 numbered objectives in the outline effective April 15, 2027. Find access and configuration cases in the [CISSP course](/cissp-start/). |
 | [ISC2's CISSP - Practice Test](/cissp-practice-test)           |  Practice test for ISC2's CISSP certification. |
 
 | Other                                        |  Description                      |
