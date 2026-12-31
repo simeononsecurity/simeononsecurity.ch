@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecurityX (CAS-005)"
+title: "CompTIA SecurityX (CAS-005): Governance, Risk, and Compliance"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master governance, risk, and compliance for the CompTIA SecurityX CAS-005 exam. Learn security program documentation, risk management, third-party risk, compliance frameworks, privacy regulations, threat modeling, and AI security challenges."
+description: "Study SecurityX governance, compliance, and threat modeling. Apply risk tolerance and test supplier evidence in a claims-service cutover."
 genre: ["CompTIA SecurityX Course", "Governance Risk Compliance", "Risk Management", "Compliance", "Threat Modeling", "Security Governance", "CASP+", "Enterprise Security", "AI Security", "Cybersecurity"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "governance", "risk management", "compliance", "COBIT", "ITIL", "PCI DSS", "ISO 27001", "SOC 2", "NIST CSF", "CIS Controls", "GDPR", "CCPA", "MITRE ATT&CK", "STRIDE", "threat modeling", "AI security", "supply chain risk", "BIA", "ALE", "CMMC", "privacy engineering"]
 cover: "/img/cover/comptia-securityx-governance-risk-compliance.webp"
@@ -338,6 +338,20 @@ For actor capability in objective 1.4, distinguish a public claim about a weakne
 *Should the payment owner approve replay?* **Hold the batch.** Both totals reach $160. Replaying all three entries would record B twice and omit C. Removing the duplicate alone leaves only $100.
 
 Check the replication logs for interruptions and retries. Review access records for possible interference before assigning a cause. Preserve the journal and reconstruct a separate test copy from approved records. Require one entry per committed ID, the correct recipient and amount for each payment, and a matching settlement total before the owner approves release.
+
+## Set the claims cutover limits (1.2) {#set-claims-cutover-limits}
+
+A benefits administrator plans to move its claims approval service to a new deployment. The owner permits read-only claim status for at most 25 minutes during a cutover. Every approval still requires a current authorization decision. A report from the hosting supplier measures public endpoint availability. Its tests exclude the policy service and staff approval path.
+
+| Supplied record | What to decide |
+|---|---|
+| Approved maintenance window ends at 14:25 UTC | Restore the approved service and finish the business checks by the end of the window. |
+| Rehearsal RC-1 shows nine minutes to revert the application and four minutes to validate it | Calculate the latest time to order a backout. Treat the stages as sequential. |
+| Test checklist requires a status read, an authorized approval and a denied approval without a current decision | Define who should verify each outcome before normal operation resumes. |
+
+**Worked decision.** The latest backout time is **14:12 UTC**. The cutover lead orders the backout. The claims service owner verifies the allowed status read and authorized approval, and the security owner verifies denial of approval without a current decision. The supplier's report covers the public endpoint. Attach separate end-to-end approval evidence to the change record. If the read-only limit or backout window will be exceeded, return the decision to the business owner and follow the continuity plan.
+
+Carry the backout deadline and approval rule to [the architecture check](/casp-plus/security-architecture/#test-claims-degraded-mode).
 
 ## Next Steps
 

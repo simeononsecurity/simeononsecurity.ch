@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master security engineering for the CompTIA SecurityX CAS-005 exam. Learn IAM troubleshooting, endpoint hardening, hardware roots of trust, OT/ICS security, enterprise automation, and advanced cryptography including post-quantum algorithms."
+description: "Study SecurityX engineering, IAM, endpoint hardening, and automation. Verify which authorization policy is active on each claims worker."
 genre: ["CompTIA SecurityX Course", "Security Engineering", "Cryptography", "Hardware Security", "Endpoint Security", "OT Security", "Automation", "CASP+", "Enterprise Security", "Cybersecurity"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security engineering", "IAM", "SAML", "Kerberos", "PAM", "EDR", "XDR", "SELinux", "TPM", "HSM", "Secure Boot", "measured boot", "OT", "ICS", "SCADA", "embedded systems", "post-quantum cryptography", "ML-KEM", "homomorphic encryption", "forward secrecy", "PBKDF2", "SOAR", "SCAP", "OVAL", "XCCDF", "tokenization", "code signing"]
 cover: "/img/cover/comptia-securityx-cas-005-security-engineering.webp"
@@ -427,6 +427,19 @@ For a failed permitted transaction, match the observed source, destination and d
 ### Triage a memory integrity alert (3.4)
 
 An integrity alert and repeated corrected memory errors point to different evidence sources. Compare the alert time with hardware error records, the approved software and firmware baseline, and recent physical maintenance. Refer unexplained changes for containment and investigation. A clean boot measurement alone does not establish that runtime memory is intact.
+
+## Verify the claims policy rollout (3.1 and 3.6) {#verify-claims-policy-rollout}
+
+Investigate the [staging discrepancy](/casp-plus/security-architecture/#test-claims-degraded-mode). The policy rollout job reports two successful submissions. Its status counts delivery to a worker's queue. The release checklist requires both workers to report active policy P2 and to keep an approval pending when a current authorization decision is unavailable.
+
+| Worker | Queued | Active policy from service read-back | Supplied transaction record |
+|---|---|---|---|
+| A | P2 | P2 | C31 remained pending without a current decision. |
+| B | P2 | P1 | C32 became approved without a current decision. |
+
+**Worked decision.** Stop rollout promotion. One of two workers reports active P2. Worker B's queue accepted the rollout message, and the worker still reports P1. Preserve the service and rollout records. Have the deployment owner diagnose the activation failure before choosing a supported retry or rollback under the approved change plan.
+
+Define automation success as **active revision plus expected behavior on every required worker**. A retry should verify the intended revision against the current target before applying anything. After activation, verify both workers keep an undecided claim pending and still accept an authorized claim with a healthy policy service. Record each worker's active revision and results. Send the original and corrected evidence to [the operations check](/casp-plus/security-operations/#verify-claims-alert-delivery).
 
 ## Next Steps
 

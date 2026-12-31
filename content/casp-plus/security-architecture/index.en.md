@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master security architecture for the CompTIA SecurityX CAS-005 exam. Learn resilient system design, secure SDLC, Zero Trust, cloud security, IAM and PKI design, data security, and supply chain assurance."
+description: "Study SecurityX architecture, secure delivery, Zero Trust, and PKI. Test access controls and degraded operation in a claims-service cutover."
 genre: ["CompTIA SecurityX Course", "Security Architecture", "Zero Trust", "Cloud Security", "Secure SDLC", "Identity Management", "PKI", "CASP+", "Enterprise Security", "Cybersecurity"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security architecture", "resilient systems", "SAST", "DAST", "IAST", "RASP", "SBoM", "Zero Trust", "microsegmentation", "SASE", "SD-WAN", "CASB", "container security", "PKI", "OCSP stapling", "DLP", "DMZ", "federation", "SCIM", "ABAC", "DevSecOps", "supply chain", "privacy by design"]
 cover: "/img/cover/comptia-securityx-security-architecture-design.webp"
@@ -339,6 +339,21 @@ Record the approved container image digest from the delivery pipeline. Compare i
 *Does the design meet the requirement?* **No.** The proxy enforced the browser rule. The API check corrected the scheduled job’s grant after **eight minutes of exposure**. The permission record alone leaves actual guest access unknown. Review file access logs separately.
 
 Require the cloud service to reject restricted grants from the job at creation. Repeat all three tests. Expect no guest grant for either restricted file and a working share for the public file.
+
+## Test degraded mode for claims (2.1 and 2.2) {#test-claims-degraded-mode}
+
+During the [claims migration](/casp-plus/governance-risk-compliance/#set-claims-cutover-limits), the status page may stay available when the approval policy service is unavailable. The release plan sets two independent requirements. Authorized status lookups must succeed on at least 99% of attempts during a controlled outage trial. The application must keep approvals pending whenever a current authorization decision is unavailable.
+
+| Supplied staging test | Result |
+|---|---|
+| Status lookups during the policy-service outage | 118 of 120 replies met the status check. |
+| Authorized approval with the policy service healthy | A new approved claim appeared in the authoritative claim ledger. |
+| Approval without a current decision, request C31 | The screen showed pending and the claim ledger recorded pending. |
+| Approval without a current decision, request C32 | The screen showed pending and the claim ledger recorded approved. |
+
+**Worked decision.** Hold the release. The availability result is **98.33%**. The sample needs at least **119 successful lookups** to meet 99%. C32 fails the independent authorization requirement because the business record says approved. Compare both the screen and ledger for every retest. Check a permitted approval with a healthy policy service, pending results while the dependency is unavailable, and a return to normal operation after recovery. Keep the 25-minute read-only limit in the change plan.
+
+Trace the failed result to the [effective policy on each worker](/casp-plus/security-engineering/#verify-claims-policy-rollout).
 
 ## Next Steps
 

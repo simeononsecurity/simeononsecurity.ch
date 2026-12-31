@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master security operations for the CompTIA SecurityX CAS-005 exam. Learn SIEM analysis, vulnerability management, attack analysis and mitigations, threat hunting, threat intelligence, incident response, and digital forensics."
+description: "Study SecurityX monitoring, response, and forensics. Reconcile approval evidence and measure alert delivery in a claims-service cutover."
 genre: ["CompTIA SecurityX Course", "Security Operations", "Threat Hunting", "Threat Intelligence", "Incident Response", "Malware Analysis", "SIEM", "CASP+", "Enterprise Security", "Cybersecurity"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security operations", "SIEM", "SOC", "threat hunting", "threat intelligence", "STIX", "TAXII", "YARA", "Sigma", "Snort", "malware analysis", "reverse engineering", "incident response", "digital forensics", "root cause analysis", "vulnerability management", "CVSS", "order of volatility", "PICERL", "chain of custody", "OSINT", "ISAC", "honeypot"]
 cover: "/img/cover/comptia-securityx-cas-005-security-operations-monitoring-response.webp"
@@ -383,6 +383,21 @@ A video export records a creation time later than the camera event. Compare orig
 *How many distinct denials belong on the dashboard?* **Two.** Both collectors forwarded Orders 41. Orders 42 records a separate denial. Billing 41 uses the same number as Orders 41, but its source result shows an allowed action.
 
 Preserve all four raw records. Correct the Billing parser and group copies by source and event number within this run. Replay the sample and expect **three distinct events, two denied and one allowed**. Grouping by timestamp and account alone would collapse all three actions into one.
+
+## Verify claims alert delivery (4.1 and 4.4) {#verify-claims-alert-delivery}
+
+An analyst checks the [claims rollout failure](/casp-plus/security-engineering/#verify-claims-policy-rollout). The staging exercise requires an approval without a current authorization decision to reach the analyst queue within **30 seconds** of the source event. The system clocks are synchronized in the exercise.
+
+| Evidence for request C32 | Supplied result |
+|---|---|
+| Authoritative claim ledger | At 14:08:11 UTC, C32 changed to approved without a current decision. |
+| Collector receipt | At 14:08:30 UTC, the collector received the ledger event. |
+| Analyst queue | At 14:08:56 UTC, the alert became visible to the analyst. |
+| Settlement report | The supplied report's coverage ends before the C32 event. |
+
+**Worked decision.** Alert delivery took **45 seconds** from the ledger event to the analyst queue. The 19 seconds to collection and the 26 seconds after collection both count. Report a **15-second miss**. Preserve all original timestamps, the source record, its collector receipt and the queue entry under the same request reference. The settlement report ends too early to establish whether a payment followed. Request authoritative settlement evidence covering the relevant period before reporting financial impact.
+
+Retest by replaying a synthetic unexpected-approval event and an ordinary authorized-approval event through the same staging collection path. Expect the first event to alert within 30 seconds and the ordinary event to stay out of this alert queue. Record the source, collection and queue times. For the ordinary event, record the observation window and the queue result. Return to the [cutover decision](/casp-plus-start/#claims-service-cutover).
 
 ## Next Steps
 

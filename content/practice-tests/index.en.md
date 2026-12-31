@@ -35,6 +35,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario for each of the 26 numbered PT0-003 objectives. Find retest and cleanup cases in the [PenTest+ course](/pentest-plus-start/). |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. Find recovery, cloud policy, and event validation cases in the [SecurityX course](/casp-plus-start/). |
+| [SecurityX CAS-005 Claims-Service Cutover](/casp-plus-start/#claims-service-cutover) | Make a release decision from evidence across all four SecurityX domains. |
 | [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
 | [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. Find rollback, independent evaluation, authorization, dependency, and privacy cases in the [SecAI+ course](/secai-plus-start/). |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |

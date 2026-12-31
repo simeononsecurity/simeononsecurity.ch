@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecurityX CAS-005 Course and Control Cases"
+title: "CompTIA SecurityX CAS-005 Course and Cutover Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Review all 23 SecurityX CAS-005 objectives. Reconcile recovery records, verify cloud sharing policies, and check event counts before triage."
+description: "Study 23 SecurityX CAS-005 objectives and review a claims-service cutover across risk, architecture, authorization, automation, and response."
 genre: ["CompTIA SecurityX Course", "CASP+ Certification", "Security Architecture", "Security Engineering", "Governance Risk Compliance", "CompTIA Certification", "Enterprise Security", "Advanced Security", "Cryptography", "Threat Hunting"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security architecture", "security engineering", "governance", "risk", "compliance", "cryptography", "zero trust", "threat hunting", "incident response", "cloud security", "post-quantum cryptography", "enterprise security", "CompTIA certification", "SIEM", "IAM", "PKI", "OT security", "MITRE ATT&CK"]
 course_landing: true
@@ -28,6 +28,8 @@ This course covers all four exam domains in depth. Each domain page includes det
 **Exam details:** Maximum of 90 questions, multiple-choice and performance-based, 165 minutes, pass/fail with no scaled score. Confirm current details at [comptia.org/certifications/securityx](https://www.comptia.org/certifications/securityx).
 
 **Practice with supplied records.** Reconcile [a remote journal](/casp-plus/governance-risk-compliance/#reconcile-a-remote-journal-before-replay), compare [cloud sharing decisions](/casp-plus/security-architecture/#test-two-cloud-policy-paths), and [count distinct security events](/casp-plus/security-operations/#count-distinct-events-before-triage).
+
+**Cross-domain assessment.** Work through the [claims-service cutover](#claims-service-cutover) and submit a release decision supported by records from all four domains.
 
 ## Resources
 
@@ -163,3 +165,18 @@ Use the [final CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.opt
 | 4. Security Operations | 4.1–4.4 | [Security Operations](/casp-plus/security-operations/) |
 
 For each numbered objective, record one explanation, worked decision, or practice result. Add a study note for any official bullet the lesson does not explain or exercise. The linked practice bank contains 447 questions, but bank size alone does not demonstrate coverage of every objective.
+
+## Claims-service cutover {#claims-service-cutover}
+
+You are reviewing a proposed cutover for a fictional benefits administrator. Work through each lesson's supplied records. At the end, give the business owner a one-page release decision. Include the latest backout time, the failed checks, who owns each retest and any impact the records leave unresolved.
+
+| Evidence to carry into the decision | Lesson |
+|---|---|
+| Calculate the backout cutoff and separate the supplier's endpoint report from proof of the claims approval path. | [Set the cutover limits](/casp-plus/governance-risk-compliance/#set-claims-cutover-limits) |
+| Evaluate the status lookup service level and the approval rule independently. | [Test degraded mode](/casp-plus/security-architecture/#test-claims-degraded-mode) |
+| Compare rollout acknowledgments with each worker's active policy and actual result. | [Verify the policy rollout](/casp-plus/security-engineering/#verify-claims-policy-rollout) |
+| Measure source-to-analyst delivery and set the limits of the impact statement. | [Verify alert delivery](/casp-plus/security-operations/#verify-claims-alert-delivery) |
+
+**Check your decision.** Keep the proposed release on hold. The architecture owner must recover the status lookup target and verify the approval invariant. The deployment owner must demonstrate policy activation and correct decisions on both workers. The monitoring owner must prove end-to-end alert delivery within 30 seconds. The business owner retains the release decision. If the same failures occur during an approved cutover, the cutover lead orders backout by **14:12 UTC**, with service validation completed by **14:25 UTC**. Report the staging approval and the missing settlement coverage separately.
+
+Give your release note one point for each complete item: correct backout cutoff, status lookup result, unauthorized approval evidence, active worker state, alert delivery result, and evidentiary limit on settlement. Require all six before moving to the [23-objective review](/securityx-cas-005-practice-test/). Rework any failed check using the linked lesson.
