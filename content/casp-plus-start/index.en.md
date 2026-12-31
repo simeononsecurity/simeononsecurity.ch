@@ -144,6 +144,8 @@ Key skills in this domain:
 
 Work through all four domains, then validate your readiness with the [CompTIA SecurityX Practice Test](/casp-plus-practice-test/). *SecurityX is the new exam name; CASP+ is the legacy name. Some study resources still use CASP+ — both refer to the CAS-005 exam objectives.* For more certification courses and career playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
 
+The [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) adds one scenario for each of the 23 numbered objectives. Use the explanation and objective number to revisit the matching lesson and its worked evidence.
+
 ## Numbered CAS-005 objective crosswalk
 
 Use the [final CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f) to compare the published examples with the linked lesson and its study evidence.

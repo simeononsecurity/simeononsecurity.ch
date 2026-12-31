@@ -96,6 +96,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 - [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/)
 - [CompTIA PenTest+ Practice Test](/pentest-plus-practice-test/)
+- [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
 - [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/)
 - [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/)

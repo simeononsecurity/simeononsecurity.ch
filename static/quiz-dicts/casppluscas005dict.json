@@ -1,0 +1,255 @@
+[
+  {
+    "question": "An insurer needs a staging dataset to reproduce a deductible error at three known dollar amounts. Policy permits real claims only when substitutes fail. Which plan meets the testing and governance requirements first?",
+    "answers": {
+      "A": "Create synthetic claims at the boundary values and record the test scope",
+      "B": "Mask a sample of production claims and assign a deletion deadline",
+      "C": "Restore a claims backup in staging and restrict access to named testers",
+      "D": "Export affected claims into an encrypted workspace and log each read"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 1.1 (Governance, Risk, and Compliance). Known boundary values support a synthetic test. Masking and access restrictions still involve production records before anyone demonstrates a need."
+  },
+  {
+    "question": "A freight company sets a five-hour limit on dispatch outages. Recovery takes 210 minutes, followed by 120 minutes of mandatory reconciliation before trucks move. What should the risk owner report?",
+    "answers": {
+      "A": "A 90-minute margin based on the time until systems return",
+      "B": "A 180-minute margin based on the time spent reconciling orders",
+      "C": "A 210-minute margin after counting only the difference between stage lengths",
+      "D": "A 30-minute breach based on the time until dispatch resumes"
+    },
+    "correctanswer": "D",
+    "reasoning": "SecurityX CAS-005 objective 1.2 (Governance, Risk, and Compliance). Dispatch requires both stages. The interruption lasts 330 minutes against a 300-minute limit, even though technical recovery finishes earlier."
+  },
+  {
+    "question": "A supplier submits a valid certificate for its head office. A new contract requires certification covering a separate processing site. Which evidence should the buyer request before accepting the claim?",
+    "answers": {
+      "A": "The head office audit summary listing the supplier’s executive owners",
+      "B": "The current certificate scope listing the processing site and service",
+      "C": "The processing site's internal review against the same control framework",
+      "D": "The supplier’s enterprise policy requiring common controls at every site"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 1.3 (Governance, Risk, and Compliance). Certification applies within a defined scope. Internal assessments and common policies support due diligence but leave the site's certification unverified."
+  },
+  {
+    "question": "A design separates grant applicants from award approvers. During deployment review, an architect finds an inherited support role missing from the model. Which step best checks whether the design still prevents self-approval?",
+    "answers": {
+      "A": "Trace effective permissions for both actions and update the abuse case",
+      "B": "Compare the names of the two business roles with the approved diagram",
+      "C": "Verify each approver uses a unique account and a registered authenticator",
+      "D": "Confirm the audit log records both applicant and approver account names"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 1.4 (Governance, Risk, and Compliance). Inherited grants change the paths available to a user. Individual accounts support accountability while leaving conflicts between effective permissions unresolved."
+  },
+  {
+    "question": "A shared AI assistant limits requests per minute. A few long document summaries still occupy every worker and delay urgent clinical requests. Which control addresses the observed bottleneck most directly?",
+    "answers": {
+      "A": "Reduce the upload size limit and scan documents for sensitive identifiers",
+      "B": "Budget processing per user and reserve worker capacity for urgent cases",
+      "C": "Apply an equal request quota and serve accepted jobs in arrival order",
+      "D": "Validate model package provenance and approve each new retrieval source"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 1.5 (Governance, Risk, and Compliance). Request counts miss differences in processing cost. Work budgets contain heavy demand and reserved capacity protects urgent requests."
+  },
+  {
+    "question": "A booking service acknowledges seat selections before checkout. After a worker fails, customers retain their sessions but lose acknowledged seats. Which design change best preserves those selections?",
+    "answers": {
+      "A": "Keep each session pinned to its original worker until checkout ends",
+      "B": "Add standby workers and increase the frequency of worker health checks",
+      "C": "Copy local selections to shared storage after each checkout completes",
+      "D": "Commit selections to a durable shared store before confirming each save"
+    },
+    "correctanswer": "D",
+    "reasoning": "SecurityX CAS-005 objective 2.1 (Security Architecture). A surviving session identifies the customer. Durable storage before acknowledgment preserves the selection even when the original worker disappears."
+  },
+  {
+    "question": "A formal model and unit tests both reject self-approval. A staged release accepts a synthetic expense approved by its submitter. Which release decision best addresses the discrepancy?",
+    "answers": {
+      "A": "Expand rollout and collect audit records of additional approval decisions",
+      "B": "Repeat the model check with more users before accepting the existing build",
+      "C": "Pause rollout and compare deployed authorization rules with the model",
+      "D": "Approve the build once both unit tests pass on a second build worker"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 2.2 (Security Architecture). The staged result contradicts a required property in the running service. Repeating checks against the same model or isolated logic leaves the deployment difference unexplained."
+  },
+  {
+    "question": "A hybrid gateway should block all 80 restricted test exports and allow 20 public exports. Logs show 72 restricted blocks and no public blocks. Which measure and follow-up best evaluate restricted export protection?",
+    "answers": {
+      "A": "Report 92% blocking and review all correctly handled test exports",
+      "B": "Report 72% blocking and trace the twenty permitted public exports",
+      "C": "Report 90% blocking and trace the eight missed restricted exports",
+      "D": "Report 100% blocking and verify the labels on the blocked exports"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 2.3 (Security Architecture). The restricted set supplies the denominator. The gateway blocked 72 of 80 restricted exports. Overall classification accuracy includes the allowed public files."
+  },
+  {
+    "question": "A scientist transfers to finance. The identity provider confirms removal from research groups, but the laboratory uses a separate badge system. What evidence best demonstrates removal of both former access paths?",
+    "answers": {
+      "A": "Verify the finance group assignment and a successful finance application login",
+      "B": "Verify research group removal and expiry of the old application session",
+      "C": "Verify return of the old badge and issuance of a new finance badge",
+      "D": "Verify denied research application access and a revoked laboratory badge grant"
+    },
+    "correctanswer": "D",
+    "reasoning": "SecurityX CAS-005 objective 2.4 (Security Architecture). Physical and logical grants follow separate workflows. Evidence from both systems closes the review of former access."
+  },
+  {
+    "question": "A managed container platform offers provider-managed keys or customer-managed keys. A contract requires the customer to approve rotations and demonstrate recovery access. Which plan best meets both obligations?",
+    "answers": {
+      "A": "Use provider-managed keys, retain uptime reports and review provider licensing",
+      "B": "Assign customer key owners, document rotation approvals and test recovery access",
+      "C": "Assign deployment owners, review infrastructure plans and test container replacement",
+      "D": "Use customer-managed keys, track encryption status and review container inventories"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 2.5 (Security Architecture). Key ownership needs operational evidence. Approval records demonstrate rotation control and a recovery exercise verifies authorized access."
+  },
+  {
+    "question": "An analyst connects through an always-on VPN. Device compliance lapses during a session, and policy requires current compliance for every export. How should the application handle the next export?",
+    "answers": {
+      "A": "Recheck device posture at the resource and deny the export pending compliance",
+      "B": "Accept the current tunnel identity and reassess posture at the next VPN login",
+      "C": "Verify the analyst’s export role and defer posture review until session expiry",
+      "D": "Restrict the destination to approved storage and record the failed posture check"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 2.6 (Security Architecture). Current posture is a condition of each export. A trusted network path, approved destination or valid role satisfies only part of the decision."
+  },
+  {
+    "question": "A scheduled inventory job assumes its cloud role successfully. The storage audit log shows a read denial for the assumed role on one new bucket. Which check should come first?",
+    "answers": {
+      "A": "Compare the service credential expiry with the latest rotation record",
+      "B": "Review the trust policy allowing the job to assume its cloud role",
+      "C": "Review the operator’s sign-in history and registered authentication factors",
+      "D": "Compare the role permissions and bucket policy for the requested resource"
+    },
+    "correctanswer": "D",
+    "reasoning": "SecurityX CAS-005 objective 3.1 (Security Engineering). Successful role assumption establishes the trust step. The denial occurs during resource authorization under the service role."
+  },
+  {
+    "question": "A field engineer needs one approved driver update while continuing to open external support links. Which endpoint design limits both privilege scope and browser exposure?",
+    "answers": {
+      "A": "Grant temporary local administrator membership and isolate external web sessions",
+      "B": "Elevate the approved installer temporarily and isolate external web sessions",
+      "C": "Elevate the approved installer temporarily and retain ordinary browser execution",
+      "D": "Run the browser in isolation and grant elevation to all signed installers"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 3.2 (Security Engineering). Per-application elevation limits administrative rights to the required change. Browser isolation separates external content from the workstation during maintenance."
+  },
+  {
+    "question": "After an update, six terminals on the updated switch lose contact with their local gateway. Other floors reach the same gateway and remote applications. Which comparison should the network team make first?",
+    "answers": {
+      "A": "Compare remote tunnel routes and access counters with the previous branch baseline",
+      "B": "Compare application certificate names and validity dates with the client trust store",
+      "C": "Compare affected port states and VLAN assignments with the approved switch change",
+      "D": "Compare upstream link utilization and service worker queues with normal demand"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 3.3 (Security Engineering). Loss of local gateway access on one switch points first to the local path. Remote routes and application security checks occur beyond the failed boundary."
+  },
+  {
+    "question": "A kiosk reports a cabinet opening overnight. The firmware measurement matches its baseline, but the seal number differs from inventory. Which action best resolves the remaining hardware concern?",
+    "answers": {
+      "A": "Preserve the alert and reconcile seals and peripherals with authorized work orders",
+      "B": "Repeat the firmware measurement and close the case after a second baseline match",
+      "C": "Review disk encryption status and compare recovery records with the asset owner",
+      "D": "Reconcile operating system updates and compare startup logs with the prior day"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 3.4 (Security Engineering). Firmware measurements cover selected components. A changed seal warrants a separate physical inventory and maintenance review with preserved evidence."
+  },
+  {
+    "question": "A vaccine refrigerator dashboard still displays a safe value 40 minutes after its wireless sensor stopped reporting. Policy requires a fresh reading every five minutes. What should the operator do first?",
+    "answers": {
+      "A": "Estimate the current value from recent readings and flag the next scheduled report",
+      "B": "Start the approved local temperature check and investigate the missing telemetry",
+      "C": "Restart the wireless gateway and wait for a new value before checking the unit",
+      "D": "Use the adjacent refrigerator’s reading and review the room’s temperature trend"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 3.5 (Security Engineering). The previous value describes a past condition. A local check addresses immediate safety while the team investigates lost visibility."
+  },
+  {
+    "question": "A signed update notification and a nightly inventory job both open patch requests for the same asset and release. A retry creates a third request. Which change prevents duplicate work while preserving missed-event recovery?",
+    "answers": {
+      "A": "Use a unique delivery identifier to track each notice in a separate work item",
+      "B": "Use a shared asset and release key to find or create one work item",
+      "C": "Suppress scheduled checks for a day whenever any signed update notice arrives",
+      "D": "Give each trigger a separate approval queue and reconcile completed deployments"
+    },
+    "correctanswer": "B",
+    "reasoning": "SecurityX CAS-005 objective 3.6 (Security Engineering). A stable asset and release key makes repeated processing idempotent. Delivery identifiers differ across triggers, and broad suppression risks missing unrelated updates."
+  },
+  {
+    "question": "Two sites already protect each message and its visible record identifier with authenticated encryption. A new requirement calls for each site to verify the identity of the other endpoint. Which design change addresses the new requirement?",
+    "answers": {
+      "A": "Include the destination site label among the authenticated message fields",
+      "B": "Require the client to validate the server certificate on every connection",
+      "C": "Add mutual endpoint authentication while retaining existing message protection",
+      "D": "Enable hardware acceleration for message protection on both endpoints"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 3.7 (Security Engineering). Mutual authentication gives both peers an identity check. A protected site label describes message context, and server-only authentication verifies one direction."
+  },
+  {
+    "question": "A clinic sends referrals through two mail relays. Each relay terminates transport encryption. Policy requires message contents to remain confidential from relay operators and readable by the intended specialist. Which control fits?",
+    "answers": {
+      "A": "Encrypt the message for the specialist using a validated S/MIME encryption certificate",
+      "B": "Require authenticated transport encryption separately on every mail relay hop",
+      "C": "Sign the referral with the clinic’s certificate and verify the sender at delivery",
+      "D": "Encrypt relay storage volumes and restrict access to mail administration staff"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 3.8 (Security Engineering). Recipient encryption protects message contents across relay boundaries. Transport encryption ends at each relay, while a signature alone leaves the contents readable."
+  },
+  {
+    "question": "A monitoring exercise produces 24 distinct events. The collector receives all 24, the rule matches 21 and the duty queue receives 17. Each event should produce one notification. How should the analyst divide the investigation?",
+    "answers": {
+      "A": "Review four missing rule matches and three missing notification deliveries",
+      "B": "Review seven missing rule matches and zero missing notification deliveries",
+      "C": "Review zero missing rule matches and seven missing notification deliveries",
+      "D": "Review three missing rule matches and four missing notification deliveries"
+    },
+    "correctanswer": "D",
+    "reasoning": "SecurityX CAS-005 objective 4.1 (Security Operations). Subtract consecutive stage counts. Three events failed to match, and four matched alerts failed to reach the queue."
+  },
+  {
+    "question": "Two payment workers read the same pending reimbursement and both approve the state change. Each individual read and write already uses a thread-safe helper. Which change best prevents duplicate approval?",
+    "answers": {
+      "A": "Add a second status read immediately before each worker writes approval",
+      "B": "Give each worker a separate lock around its own approval processing loop",
+      "C": "Make approval conditional on pending status in one atomic state transition",
+      "D": "Record both approval timestamps and reconcile duplicate entries each night"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 4.2 (Security Operations). An atomic conditional change permits only one transition from pending to approved. Separate reads still leave time for another worker to change the state."
+  },
+  {
+    "question": "Three intelligence feeds report the same unusual service-account behavior. All cite one research bulletin. Which analysis best estimates corroboration in the organization?",
+    "answers": {
+      "A": "Count three independent reports and raise confidence based on feed agreement",
+      "B": "Treat a high publisher reliability score as confirmation of local activity",
+      "C": "Count one original report and compare local identity events with approved changes",
+      "D": "Wait for another feed to repeat the report before reviewing identity records"
+    },
+    "correctanswer": "C",
+    "reasoning": "SecurityX CAS-005 objective 4.3 (Security Operations). Republication extends distribution without adding independent observations. Local events interpreted against authorized changes provide a separate evidence source."
+  },
+  {
+    "question": "A cloud monitor records an unexpected process in a short-lived container. The scheduler removes the container before collection. Which evidence plan best supports an accurate incident timeline?",
+    "answers": {
+      "A": "Save deployment and flow records by workload ID and document missing memory",
+      "B": "Recreate the container from the same image and use its memory as the original runtime record",
+      "C": "Collect a sibling container’s process list and attribute matching processes to the removed workload",
+      "D": "Use the original image build time and package manifest to establish when the process executed"
+    },
+    "correctanswer": "A",
+    "reasoning": "SecurityX CAS-005 objective 4.4 (Security Operations). Contemporaneous records support a bounded timeline. Recreated or neighboring workloads have different runtime state, and an image build date establishes no process start time."
+  }
+]
