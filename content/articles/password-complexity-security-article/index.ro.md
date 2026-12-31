@@ -1,7 +1,7 @@
 ---
 title: "De ce regulile privind complexitatea parolelor sunt depășite"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Află de ce regulile de complexitate a parolelor își pierd eficiența și cum poți îmbunătăți practic securitatea online."
@@ -48,7 +48,7 @@ Pe măsură ce regulile tradiționale sunt criticate, organizațiile adoptă met
 
 ### **Autentificare biometrică**
 
-Metodele biometrice, precum amprenta și recunoașterea facială, devin populare. Sunt mai ușor de folosit și pot îmbunătăți securitatea dacă sunt implementate corect.
+**Biometria**, precum amprentele și recunoașterea facială, ajută la deblocarea unui dispozitiv sau a unui autentificator. Modelul de autentificare NIST cere utilizarea unui autentificator fizic împreună cu biometria.
 
 ### **Autentificare cu doi factori (2FA) și multifactor (MFA)**
 
@@ -56,7 +56,7 @@ Metodele biometrice, precum amprenta și recunoașterea facială, devin populare
 
 ### **Autentificare fără parolă**
 
-Metode precum autentificarea prin e-mail sau codurile SMS elimină parolele tradiționale. Utilizatorii primesc coduri de unică folosință pe dispozitive înregistrate, într-un mod comod și sigur.
+**Alege o cheie de acces sau de securitate** pentru autentificare rezistentă la phishing, dacă serviciul o acceptă. Linkurile prin e-mail și codurile SMS permit accesul fără parolă, dar sunt vulnerabile la phishing. [Ghidul NIST privind autentificarea printr-un canal separat](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) exclude e-mailul și limitează codurile transmise prin rețeaua telefonică. Testează recuperarea contului înainte de a elimina parolele.
 
 ______
 

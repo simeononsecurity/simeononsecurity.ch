@@ -1,7 +1,7 @@
 ---
 title: "Por que as regras de complexidade de senhas estão ultrapassadas"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Saiba por que as regras de complexidade de senhas perdem eficácia e como melhorar a segurança online na prática."
@@ -48,7 +48,7 @@ Com as críticas às regras tradicionais, organizações adotam métodos moderno
 
 ### **Autenticação biométrica**
 
-Métodos biométricos, como impressão digital e reconhecimento facial, estão mais populares. São fáceis de adotar e podem melhorar a segurança quando bem implementados.
+A **biometria**, como a impressão digital e o reconhecimento facial, ajuda a desbloquear um dispositivo ou autenticador. O modelo de autenticação do NIST exige um autenticador físico junto com a biometria.
 
 ### **Autenticação de dois fatores (2FA) e multifator (MFA)**
 
@@ -56,7 +56,7 @@ Métodos biométricos, como impressão digital e reconhecimento facial, estão m
 
 ### **Autenticação sem senha**
 
-Métodos como autenticação por e-mail ou códigos SMS eliminam as senhas tradicionais. O usuário recebe códigos de uso único em dispositivos cadastrados, de forma conveniente e segura.
+**Escolha uma chave de acesso ou de segurança** para entrar com proteção contra phishing quando o serviço oferecer suporte. Links por e-mail e códigos SMS também permitem entrar sem senha, mas são vulneráveis a phishing. A [orientação do NIST sobre autenticação fora de banda](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) exclui e-mail e restringe códigos enviados pela rede telefônica. Teste a recuperação da conta antes de remover as senhas.
 
 ______
 

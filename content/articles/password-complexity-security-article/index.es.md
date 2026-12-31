@@ -1,7 +1,7 @@
 ---
 title: "Por qué las reglas de complejidad de las contraseñas están obsoletas"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Descubre por qué las reglas de complejidad de contraseñas pierden eficacia y qué medidas prácticas mejoran la seguridad en línea."
@@ -48,7 +48,7 @@ Ante las críticas a las reglas tradicionales, las organizaciones adoptan métod
 
 ### **Autenticación biométrica**
 
-La huella dactilar y el reconocimiento facial ganan popularidad. Son fáciles de adoptar y, con una implementación correcta, pueden mejorar la seguridad.
+La **biometría**, como la huella dactilar o el reconocimiento facial, ayuda a desbloquear un dispositivo o un autenticador. El modelo de autenticación de NIST exige un autenticador físico junto con la biometría.
 
 ### **Autenticación de dos factores (2FA) y multifactor (MFA)**
 
@@ -56,7 +56,7 @@ La huella dactilar y el reconocimiento facial ganan popularidad. Son fáciles de
 
 ### **Autenticación sin contraseña**
 
-Métodos como la autenticación por correo electrónico o los códigos SMS eliminan la contraseña tradicional. El usuario recibe códigos de un solo uso en dispositivos registrados, una opción cómoda y segura.
+**Elige una llave de acceso o de seguridad** para iniciar sesión con protección contra el phishing, si el servicio lo admite. Los enlaces por correo y los códigos SMS también permiten acceder sin contraseña, pero ambos son vulnerables al phishing. La [guía de NIST sobre autenticación fuera de banda](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) excluye el correo electrónico y restringe los códigos por red telefónica. Prueba la recuperación de la cuenta antes de eliminar las contraseñas.
 
 ______
 

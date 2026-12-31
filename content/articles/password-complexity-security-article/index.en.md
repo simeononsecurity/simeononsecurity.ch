@@ -1,7 +1,7 @@
 ---
 title: "Why Password Complexity Rules Are Outdated"
 date: 2023-12-18
-lastmod: 2026-10-10
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Discover why Password Complexity Rules are becoming obsolete and explore effortless ways to enhance online security in this informative article."
@@ -48,7 +48,7 @@ As traditional password complexity rules face criticism, organizations are turni
 
 ### **Biometric Authentication**
 
-Biometric authentication, such as fingerprint and facial recognition, is gaining popularity. These methods aren't only more secure but also easier for users to adopt.
+**Biometrics** such as fingerprints and facial recognition help unlock a device or authenticator. NIST requires a physical authenticator alongside biometrics in its authentication model.
 
 ### **Two-Factor Authentication (2FA) and Multi-Factor Authentication (MFA)**
 
@@ -56,7 +56,7 @@ Biometric authentication, such as fingerprint and facial recognition, is gaining
 
 ### **Passwordless Authentication**
 
-Passwordless authentication methods, such as email-based authentication or SMS codes, eliminate the need for traditional passwords altogether. Users receive one-time codes on their registered devices, making it convenient and secure.
+**Choose a passkey or security key** for phishing-resistant sign-in where supported. Email links and SMS codes also let people sign in without a password, but neither provides phishing resistance. [NIST's out-of-band guidance](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) excludes email and restricts phone-network codes. Test account recovery before removing passwords.
 
 ______
 

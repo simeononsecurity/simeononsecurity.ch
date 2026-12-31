@@ -1,7 +1,7 @@
 ---
 title: "Per què les regles de complexitat de les contrasenyes han quedat obsoletes"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Descobreix per què les regles de complexitat de les contrasenyes perden eficàcia i quines mesures pràctiques milloren la seguretat en línia."
@@ -48,7 +48,7 @@ Davant les crítiques a les regles tradicionals, les organitzacions adopten mèt
 
 ### **Autenticació biomètrica**
 
-L'empremta digital i el reconeixement facial guanyen popularitat. Són fàcils d'adoptar i, si s'implementen bé, poden oferir més seguretat.
+La **biometria**, com ara les empremtes i el reconeixement facial, ajuda a desbloquejar un dispositiu o un autenticador. El model d'autenticació del NIST exigeix un autenticador físic junt amb la biometria.
 
 ### **Autenticació de dos factors (2FA) i multifactor (MFA)**
 
@@ -56,7 +56,7 @@ La 2FA i la MFA afegeixen una capa de protecció. Demanen una cosa que saps, com
 
 ### **Autenticació sense contrasenya**
 
-Mètodes com l'autenticació per correu electrònic o els codis SMS eliminen la contrasenya tradicional. L'usuari rep un codi d'un sol ús en un dispositiu registrat, de manera còmoda i segura.
+**Tria una clau d'accés o de seguretat** per iniciar sessió amb resistència a la pesca de credencials, si el servei ho admet. Els enllaços per correu i els codis SMS també permeten iniciar sessió sense contrasenya, però cap dels dos mètodes resisteix aquests atacs. La [guia del NIST sobre autenticació fora de banda](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) exclou el correu i restringeix els codis de la xarxa telefònica. Prova la recuperació del compte abans de retirar les contrasenyes.
 
 ______
 

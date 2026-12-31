@@ -1,7 +1,7 @@
 ---
 title: "Dlaczego zasady złożoności haseł są przestarzałe"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Dowiedz się, dlaczego zasady złożoności haseł tracą skuteczność i jak praktycznie poprawić bezpieczeństwo w sieci."
@@ -48,7 +48,7 @@ W odpowiedzi na krytykę tradycyjnych zasad organizacje wybierają nowoczesne me
 
 ### **Uwierzytelnianie biometryczne**
 
-Popularność zyskują metody biometryczne, takie jak odcisk palca i rozpoznawanie twarzy. Są łatwiejsze w użyciu i przy poprawnym wdrożeniu mogą zwiększyć bezpieczeństwo.
+**Biometria**, np. odciski palców i rozpoznawanie twarzy, pomaga odblokować urządzenie lub uwierzytelniacz. Model uwierzytelniania NIST wymaga użycia fizycznego uwierzytelniacza razem z biometrią.
 
 ### **Uwierzytelnianie dwuskładnikowe (2FA) i wieloskładnikowe (MFA)**
 
@@ -56,7 +56,7 @@ Popularność zyskują metody biometryczne, takie jak odcisk palca i rozpoznawan
 
 ### **Uwierzytelnianie bezhasłowe**
 
-Metody takie jak uwierzytelnianie e-mailem lub kody SMS eliminują tradycyjne hasła. Użytkownicy otrzymują jednorazowe kody na zarejestrowane urządzenia, co jest wygodne i bezpieczne.
+**Wybierz klucz dostępu lub klucz bezpieczeństwa** do logowania odpornego na phishing, jeśli usługa to obsługuje. Łącza w wiadomościach e-mail i kody SMS również pozwalają logować się bez hasła, ale są podatne na phishing. [Wytyczne NIST dotyczące uwierzytelniania osobnym kanałem](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) wykluczają pocztę elektroniczną i ograniczają kody przesyłane przez sieć telefoniczną. Przetestuj odzyskiwanie konta przed usunięciem haseł.
 
 ______
 

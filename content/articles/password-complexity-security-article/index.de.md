@@ -1,7 +1,7 @@
 ---
 title: "Warum Regeln zur Passwortkomplexität veraltet sind"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Erfahre, warum Regeln zur Passwortkomplexität an Wirkung verlieren und wie du die Sicherheit im Internet praktisch verbesserst."
@@ -48,7 +48,7 @@ Da herkömmliche Komplexitätsregeln kritisiert werden, setzen Organisationen au
 
 ### **Biometrische Authentifizierung**
 
-Biometrische Verfahren wie Fingerabdruck- und Gesichtserkennung werden beliebter. Sie sind einfacher anzuwenden und können bei korrekter Implementierung mehr Sicherheit bieten.
+**Biometrische Merkmale** wie Fingerabdruck und Gesichtserkennung helfen beim Entsperren eines Geräts oder Authentifikators. Das Authentifizierungsmodell des NIST verlangt neben der Biometrie einen physischen Authentifikator.
 
 ### **Zwei-Faktor- (2FA) und Mehr-Faktor-Authentifizierung (MFA)**
 
@@ -56,7 +56,7 @@ Biometrische Verfahren wie Fingerabdruck- und Gesichtserkennung werden beliebter
 
 ### **Passwortlose Authentifizierung**
 
-Verfahren wie Anmeldung per E-Mail oder SMS-Codes verzichten ganz auf herkömmliche Passwörter. Nutzer erhalten Einmalcodes auf registrierten Geräten. Das ist bequem und sicher.
+**Wähle einen Passkey oder Sicherheitsschlüssel** für phishingresistente Anmeldungen, wenn der Dienst dies unterstützt. E-Mail-Links und SMS-Codes erlauben ebenfalls eine Anmeldung ohne Passwort, sind aber anfällig für Phishing. Die [NIST-Vorgaben für Authentifizierung über einen separaten Kanal](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) schließen E-Mail aus und beschränken Codes über das Telefonnetz. Teste die Kontowiederherstellung, bevor du Passwörter abschaffst.
 
 ______
 

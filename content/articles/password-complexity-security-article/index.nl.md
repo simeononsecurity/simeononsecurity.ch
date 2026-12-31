@@ -1,7 +1,7 @@
 ---
 title: "Waarom regels voor wachtwoordcomplexiteit verouderd zijn"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Lees waarom regels voor wachtwoordcomplexiteit minder effectief worden en hoe je online beveiliging praktisch verbetert."
@@ -48,7 +48,7 @@ Nu traditionele complexiteitsregels kritiek krijgen, kiezen organisaties voor mo
 
 ### **Biometrische authenticatie**
 
-Biometrische methoden, zoals vingerafdruk- en gezichtsherkenning, worden populairder. Ze zijn eenvoudiger in gebruik en kunnen bij een goede implementatie betere beveiliging bieden.
+**Biometrie**, zoals vingerafdrukken en gezichtsherkenning, helpt bij het ontgrendelen van een apparaat of authenticatiemiddel. Het authenticatiemodel van NIST vereist bij biometrie ook een fysiek authenticatiemiddel.
 
 ### **Twee-factor-authenticatie (2FA) en multifactorauthenticatie (MFA)**
 
@@ -56,7 +56,7 @@ Biometrische methoden, zoals vingerafdruk- en gezichtsherkenning, worden populai
 
 ### **Wachtwoordloze authenticatie**
 
-Methoden zoals e-mailverificatie of sms-codes maken traditionele wachtwoorden overbodig. Gebruikers ontvangen een eenmalige code op een geregistreerd apparaat. Dat is handig en veilig.
+**Kies een passkey of beveiligingssleutel** om phishingbestendig in te loggen als de dienst dit ondersteunt. Met e-maillinks en sms-codes kun je ook zonder wachtwoord inloggen, maar beide zijn vatbaar voor phishing. De [NIST-richtlijn voor authenticatie via een apart kanaal](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) sluit e-mail uit en beperkt codes via het telefoonnetwerk. Test accountherstel voordat je wachtwoorden verwijdert.
 
 ______
 

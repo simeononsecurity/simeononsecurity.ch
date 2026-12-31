@@ -1,7 +1,7 @@
 ---
 title: "Pourquoi les règles de complexité des mots de passe sont dépassées"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Découvrez pourquoi les règles de complexité des mots de passe perdent leur efficacité et comment renforcer concrètement la sécurité en ligne."
@@ -48,7 +48,7 @@ Face aux critiques des règles traditionnelles, les organisations adoptent des m
 
 ### **Authentification biométrique**
 
-Les empreintes digitales et la reconnaissance faciale gagnent en popularité. Elles sont faciles à adopter et peuvent renforcer la sécurité si elles sont bien mises en œuvre.
+Les **données biométriques**, comme l’empreinte digitale ou la reconnaissance faciale, aident à déverrouiller un appareil ou un authentificateur. Le modèle d’authentification du NIST exige un authentificateur physique en complément de la biométrie.
 
 ### **Authentification à deux facteurs (2FA) et multifacteur (MFA)**
 
@@ -56,7 +56,7 @@ La 2FA et la MFA ajoutent une couche de protection. Elles demandent un élément
 
 ### **Authentification sans mot de passe**
 
-Les méthodes comme l'authentification par e-mail ou les codes SMS éliminent le mot de passe traditionnel. L'utilisateur reçoit un code à usage unique sur un appareil enregistré, une méthode pratique et sûre.
+**Choisissez une clé d’accès ou une clé de sécurité** pour une connexion résistante à l’hameçonnage si le service le permet. Les liens par courriel et les codes SMS permettent aussi de se connecter sans mot de passe, mais restent vulnérables à l’hameçonnage. Le [guide du NIST sur l’authentification hors bande](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) exclut le courriel et restreint les codes transmis par le réseau téléphonique. Testez la récupération du compte avant de supprimer les mots de passe.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Perché le regole di complessità delle password sono obsolete"
 date: 2023-12-18
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Scopri perché le regole di complessità delle password perdono efficacia e quali misure pratiche migliorano la sicurezza online."
@@ -48,7 +48,7 @@ Mentre le regole tradizionali vengono criticate, le organizzazioni adottano meto
 
 ### **Autenticazione biometrica**
 
-L'autenticazione biometrica, come l'impronta digitale e il riconoscimento facciale, è sempre più diffusa. È più facile da usare e, se implementata correttamente, può migliorare la sicurezza.
+La **biometria**, come l'impronta digitale e il riconoscimento facciale, aiuta a sbloccare un dispositivo o un autenticatore. Il modello di autenticazione del NIST richiede un autenticatore fisico insieme alla biometria.
 
 ### **Autenticazione a due fattori (2FA) e multifattore (MFA)**
 
@@ -56,7 +56,7 @@ L'autenticazione biometrica, come l'impronta digitale e il riconoscimento faccia
 
 ### **Autenticazione senza password**
 
-Metodi come l'autenticazione via email o i codici SMS eliminano le password tradizionali. Gli utenti ricevono codici monouso sui dispositivi registrati: un metodo pratico e sicuro.
+**Scegli una passkey o una chiave di sicurezza** per un accesso resistente al phishing, se il servizio lo prevede. Anche i link via e-mail e i codici SMS consentono l'accesso senza password, ma sono vulnerabili al phishing. Le [indicazioni del NIST sull'autenticazione fuori banda](https://pages.nist.gov/800-63-4/sp800-63b.html#out-of-band) escludono l'e-mail e limitano i codici inviati tramite rete telefonica. Verifica il recupero dell'account prima di rimuovere le password.
 
 ______
 
