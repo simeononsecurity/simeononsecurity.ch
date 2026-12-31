@@ -23,8 +23,8 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. See the [A+ course](/a-plus-start/) for file copy and remote support cases. |
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final with a supplied transcript option. |
-| [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. See the [SY0-801 course](/security-plus-sy0-801-start/). |
-| [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One Harbor Library scenario for each of the 28 numbered SY0-701 objectives. |
+| [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. Find control and evidence decisions in the [SY0-801 course](/security-plus-sy0-801-start/). |
+| [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One scenario for each of the 28 numbered SY0-701 objectives. Work through [Harbor Library cases](/security-plus-start/) on access controls, backup power, and asset ownership. |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice storage, recovery, and service diagnosis in the [Linux+ administration labs](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
@@ -32,7 +32,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario linked to each of the 26 numbered PT0-003 objectives. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
-| [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. |
+| [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. Find recovery, cloud policy, and event validation cases in the [SecurityX course](/casp-plus-start/). |
 | [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
 | [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. Find authorization, dependency, and privacy cases in the [SecAI+ course](/secai-plus-start/). |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |

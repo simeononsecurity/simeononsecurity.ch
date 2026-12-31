@@ -36,7 +36,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [Personal Security Course](/personal-security-course-start/)
 - #### [Practical AI Workflow Course](/effective-ai-course-start/)
 - #### [AI Collaboration Implementation Course](/ai-collaboration-course-start/)
-- #### [Secure AI Agents and MCP Course](/secure-ai-agents-mcp-course-start/)
+- #### [Secure AI Agents and MCP Course with Policy Validation Labs](/secure-ai-agents-mcp-course-start/) {#secure-ai-agents-and-mcp-course}
 - #### [Local AI Course: Run, Benchmark, and Secure a Server](/local-ai-secure-server-course-start/) {#local-ai-from-first-model-to-secure-server}
 - #### [Hermes Agent and Local AI: Brokerized Agentic Workflow](/hermes-local-ai-broker-course-start/)
 - #### [Detection Engineering and Incident Response Course with Alert Tuning](/detection-engineering-incident-response-course-start/) {#detection-engineering-and-incident-response-course}
@@ -53,12 +53,12 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 - #### [CompTIA Network+ N10-009 Course and Troubleshooting Labs](/network-plus-start/) {#comptia-network-course-n10-009}
 - #### [CompTIA A+ V15 Course: Core 1 and Core 2 Support Cases](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
-- #### [CompTIA Security+ Course (SY0-801)](/security-plus-sy0-801-start/)
-- #### [CompTIA Security+ Course (SY0-701)](/security-plus-start/)
+- #### [CompTIA Security+ SY0-801 Course and Control Cases](/security-plus-sy0-801-start/) {#comptia-security-course-sy0-801}
+- #### [CompTIA Security+ SY0-701 Course and Harbor Library Cases](/security-plus-start/) {#comptia-security-course-sy0-701}
 - #### [CompTIA Linux+ V8 (XK0-006) Course and Administration Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
 - #### [CompTIA CySA+ CS0-004 V4 Course and Analyst Cases](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ Course (PT0-003)](/pentest-plus-start/)
-- #### [CompTIA SecurityX V5 Course (CAS-005)](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
+- #### [CompTIA SecurityX CAS-005 Course and Control Cases](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
 - #### [CompTIA SecAI+ CY0-001 Course and Defensive AI Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}
 - #### [CompTIA SecOT+ SOT-001 Course and OT Security Cases](/secot-plus-start/) {#comptia-secot-course-sot-001}
 
