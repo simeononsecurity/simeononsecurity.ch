@@ -107,6 +107,14 @@ independent extraction to catch omitted or merged bullets. Record the edition,
 page and any unclear label. When correcting an objective number in an existing
 heading, preserve the section anchor and correct the text of referring links.
 
+## Course Description After an Instructional Expansion
+
+When a course adds a lab, assessment route, or series of worked cases, teach
+the new material in the lessons and link to it from the hub. Update the course
+title, description and catalog label to describe the new learner outcomes.
+Preserve the exam code, URL, heading anchors and previous lesson sections.
+Verify that course and practice listings describe their actual coverage.
+
 ## Exam Retirement and Replacement
 
 - Confirm codes, objectives, retirement dates and replacement availability with the vendor.

@@ -39,9 +39,9 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [Secure AI Agents and MCP Course](/secure-ai-agents-mcp-course-start/)
 - #### [Local AI: From First Model to Secure Server](/local-ai-secure-server-course-start/)
 - #### [Hermes Agent and Local AI: Brokerized Agentic Workflow](/hermes-local-ai-broker-course-start/)
-- #### [Detection Engineering and Incident Response Course](/detection-engineering-incident-response-course-start/)
-- #### [Cloud IAM and Zero Trust Lab Course](/cloud-iam-zero-trust-course-start/)
-- #### [Secure CI/CD and Software Supply Chains Course](/secure-cicd-course-start/)
+- #### [Detection Engineering and Incident Response Course with Alert Tuning](/detection-engineering-incident-response-course-start/) {#detection-engineering-and-incident-response-course}
+- #### [Cloud IAM and Zero Trust Course with Access and Revocation Labs](/cloud-iam-zero-trust-course-start/) {#cloud-iam-and-zero-trust-lab-course}
+- #### [Secure CI/CD and Software Supply Chains: Release Verification Course](/secure-cicd-course-start/) {#secure-cicd-and-software-supply-chains-course}
 
 ---
 
@@ -51,16 +51,16 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 **Choose by exam code.** Match your booking to the edition listed below and use the course hub for the published objective checklist and matching review.
 
-- #### [CompTIA Network+ Course (N10-009)](/network-plus-start/)
+- #### [CompTIA Network+ N10-009 Course and Troubleshooting Labs](/network-plus-start/) {#comptia-network-course-n10-009}
 - #### [CompTIA A+ V15 Course (220-1201 and 220-1202)](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
 - #### [CompTIA Security+ Course (SY0-801)](/security-plus-sy0-801-start/)
 - #### [CompTIA Security+ Course (SY0-701)](/security-plus-start/)
-- #### [CompTIA Linux+ V8 Course (XK0-006)](/linux-plus-start/) {#comptia-linux-course-xk0-005}
+- #### [CompTIA Linux+ V8 (XK0-006) Course and Administration Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
 - #### [CompTIA CySA+ V4 Course (CS0-004)](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ Course (PT0-003)](/pentest-plus-start/)
 - #### [CompTIA SecurityX V5 Course (CAS-005)](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
-- #### [CompTIA SecAI+ Course (CY0-001)](/secai-plus-start/)
-- #### [CompTIA SecOT+ Course (SOT-001)](/secot-plus-start/)
+- #### [CompTIA SecAI+ CY0-001 Course and Defensive AI Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}
+- #### [CompTIA SecOT+ SOT-001 Course and OT Security Cases](/secot-plus-start/) {#comptia-secot-course-sot-001}
 
 ### Cisco Courses
 
