@@ -80,6 +80,14 @@ For a **synthetic order**, expect the old session to lose refund privileges with
 
 A support agent needs an order status and delivery date. The **web API** returns both fields plus a private billing address hidden by the page. The browser has already received the address. Restrict response fields on the server by role, then check a synthetic order. The support response should contain only the two approved fields.
 
+## Check whether a shared cache preserves account boundaries
+
+The application team reviews an incident report for a portal with separate customer accounts. Its **origin logs** show account A was authorized for A’s export. The **shared cache log** records a later delivery of the same export to an account B session. No matching B request reached the origin. Which control needs attention?
+
+**Treat the second delivery as an exposure.** A correct origin decision for A gives no evidence that the cached copy was safe to reuse. Ask the service owner to stop caching private exports and remove stored copies through the approved cache procedure. Preserve the request IDs, response policy, and affected account references in the incident record. [RFC 9111, caching sensitive information](https://www.rfc-editor.org/rfc/rfc9111.html#section-7.3)
+
+**Check the repair report.** For synthetic accounts, expect each authorized user to receive only their own export, with no private export stored by the shared cache. Confirm public help pages still use their approved cache policy. Check the origin and intermediary records together before closing the finding.
+
 ## Next Steps
 
 Go deep on the most famous injection flaw in [SQL Injection](/ceh/sql-injection/). Revisit the platform layer in [Hacking Web Servers](/ceh/hacking-web-servers/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).
