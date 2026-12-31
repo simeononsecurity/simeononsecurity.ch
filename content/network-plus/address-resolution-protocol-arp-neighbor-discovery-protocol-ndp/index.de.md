@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP und IPv6-Nachbarerkennung"
+title: "CompTIA Network+ N10-009: ARP und NDP: Adressauflösung und Nachbarprüfung"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Untersuche ARP und IPv6-Nachbarerkennung für N10-009. Prüfe Cache-Zustände, doppelte Adressen und Sicherheitsgrenzen der Sicherungsschicht im Labor."
+description: "Zeichnen Sie ARP und ICMPv6 auf, prüfen Sie Nachbarstatus und belegen Sie die Wiederherstellung nach einer doppelten IPv6-Adresse."
 genre:
 - Technologie
 - Netzwerke
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Eine symbolische Darstellung, die die nahtlose Verbindung zwischen den Protokollen ARP und NDP zeigt.
 coverCaption: 'Entfesseln Sie die Kraft von ARP und NDP: Aufbau zuverlässiger Netzwerkkommunikation.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Hier klicken, um zur Network Plus Kursseite zurückzukehren](/network-plus-start)
@@ -193,3 +193,29 @@ Für detailliertere Informationen und Beispiele können Sie die vom Internet Eng
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Zertifizierungsprüfung](https://www.comptia.org/certifications/network)
 - [Aktuelle Prüfungsziele für CompTIA Network+ N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Aufbauendes Labor, Station 08: ARP und NDP
+
+Öffnen Sie die [gemeinsame Topologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichern Sie `08-before`.
+
+**Ziel und Aufgaben.** Leeren Sie die relevanten Caches. Erfassen Sie ARP-Anfrage und Antwort sowie Router Solicitation, Router Advertisement, Neighbor Solicitation, Neighbor Advertisement und DAD. Notieren Sie die Nachbarzustände. Beschreiben Sie DHCP Snooping als Grundlage für DAI und die Rolle der Ports sowie die Grenzen von RA Guard.
+
+### Fehler und Wiederherstellung
+
+Vergeben Sie eine doppelte IPv6-Adresse. Sichern Sie den DAD-Nachweis. Entfernen Sie das Duplikat, löschen Sie veraltete Cacheeinträge und prüfen Sie die wiederhergestellte Kommunikation.
+
+### Abgabe und Bestehensgrenze
+
+Reichen Sie **`08-arp-ndp-capture.md`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangs-, Fehler- und Wiederherstellungsnachweis und Bereinigung ein. Trennen Sie darin Adressauflösung, Nachbarerreichbarkeit, Routererkennung und Routenwahl.
+
+[Vorherige Station (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Nächste Station](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Wiederholbarer Ablauf
+
+Filtern Sie auf der Verbindung PC-A–SW1 im **Simulationsmodus** ARP und ICMPv6. Führen Sie auf PC-A `arp -d` und `ping 10.10.10.1` aus. Speichern Sie die Broadcast-Anfrage und Unicast-Antwort. Prüfen Sie an R1 `show ipv6 neighbors`. Verwenden Sie `2001:db8:10::10/64` für PC-A und `2001:db8:10::1/64` für R1. Fehlt im Simulator das DAD-Ereignis, notieren Sie die erwartete Sequenz getrennt: Quelle `::`, Solicited-Node-Multicast, Neighbor Solicitation und keine Neighbor Advertisement bei einer freien Adresse.
+
+### Prüfungsunterlagen
+
+- [Prüfungsziele für CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktuelle Prüfungsziele für N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

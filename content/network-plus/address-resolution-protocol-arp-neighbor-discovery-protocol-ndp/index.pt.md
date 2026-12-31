@@ -1,9 +1,9 @@
 ---
-title: "Curso Network+: ARP e Protocolo de Descoberta de Vizinhos"
+title: "CompTIA Network+ N10-009: ARP e NDP para resolução de endereços e verificação de vizinhos"
 date: 2023-07-10
 toc: true
 draft: false
-description: Aprenda a utilizar eficazmente o Protocolo de Resolução de Endereços (ARP) e o Protocolo de Descoberta de Vizinhos (NDP) para resolver endereços IP em endereços MAC, navegar em redes IPv6 e solucionar problemas comuns para otimizar o desempenho e a segurança da rede.
+description: "Capture ARP e ICMPv6, verifique estados de vizinhos e comprove a recuperação após detectar um endereço IPv6 duplicado."
 genre:
 - Tecnologia
 - Redes
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Uma ilustração simbólica que representa a conexão perfeita entre os protocolos ARP e NDP.
 coverCaption: 'Desbloqueie o Poder do ARP e NDP: Construindo Comunicação de Rede Confiável.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Clique Aqui para Retornar à Página do Curso Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ Para informações e exemplos mais detalhados, você pode consultar a [documenta
 - [Wireshark](https://www.wireshark.org/)
 - [Exame de Certificação CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratório progressivo, etapa 08: ARP e NDP
+
+Abra a [topologia compartilhada](/network-plus-start/#laboratório-progressivo-n10-009) em uma cópia isolada do simulador. Salve `08-before`.
+
+**Objetivo e tarefas.** Limpe os caches relevantes. Capture pedido e resposta ARP, solicitações e anúncios de roteador e de vizinho, e DAD. Registre os estados dos vizinhos. Documente o pré-requisito de DHCP snooping para DAI e as funções de porta e os limites do RA Guard.
+
+### Falha e recuperação
+
+Atribua um endereço IPv6 duplicado. Guarde a evidência de DAD, remova o endereço duplicado e limpe as entradas antigas. Confirme a recuperação da comunicação.
+
+### Entrega e critério de aprovação
+
+Entregue **`08-arp-ndp-capture.md`** com objetivo, nós, risco, reversão, evidências iniciais, da falha e da recuperação e confirmação da limpeza. Distinga resolução de endereços, alcance de vizinhos, descoberta de roteadores e escolha de rotas.
+
+[Etapa anterior (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa seguinte](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Procedimento repetível
+
+No **modo de simulação**, filtre ARP e ICMPv6 no enlace PC-A–SW1. Execute `arp -d` e `ping 10.10.10.1` em PC-A. Registre o pedido em difusão e a resposta unicast. Confira `show ipv6 neighbors` em R1. Use `2001:db8:10::10/64` para PC-A e `2001:db8:10::1/64` para R1. Se o simulador omitir DAD, anote separadamente a sequência prevista: origem `::`, multicast do nó solicitado, solicitação de vizinho e ausência de anúncio para um endereço livre.
+
+### Referências principais
+
+- [Objetivos do exame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos vigentes do N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

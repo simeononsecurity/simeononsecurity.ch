@@ -1,9 +1,9 @@
 ---
-title: "Network+ कोर्स: ARP और नेबर डिस्कवरी प्रोटोकॉल"
+title: "CompTIA Network+ N10-009: ARP और NDP से पता समाधान और पड़ोसी की जाँच"
 date: 2023-07-10
 toc: true
 draft: false
-description: एड्रेस रेज़ोल्यूशन प्रोटोकॉल (ARP) और नेबर डिस्कवरी प्रोटोकॉल (NDP) का प्रभावी उपयोग करना सीखें ताकि IP पतों को MAC पतों में हल किया जा सके, IPv6 नेटवर्क में नेविगेट किया जा सके, और सामान्य समस्याओं का समाधान करके नेटवर्क प्रदर्शन और सुरक्षा को बेहतर बनाया जा सके।
+description: "ARP और ICMPv6 कैप्चर करें, पड़ोसी की स्थिति जाँचें और दोहराया IPv6 पता हटाने के बाद सेवा बहाली का प्रमाण दें।"
 genre:
 - प्रौद्योगिकी
 - नेटवर्किंग
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: एक प्रतीकात्मक चित्र जो ARP और NDP प्रोटोकॉल के बीच निर्बाध कनेक्शन को दर्शाता है।
 coverCaption: 'ARP और NDP की शक्ति को अनलॉक करें: विश्वसनीय नेटवर्क संचार का निर्माण।'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [नेटवर्क प्लस कोर्स पेज पर वापस जाने के लिए यहां क्लिक करें](/network-plus-start)
@@ -193,3 +193,29 @@ ARP निरीक्षण और MAC पता फ़िल्टरिंग
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA नेटवर्क+ प्रमाणन परीक्षा](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 परीक्षा के वर्तमान उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## क्रमिक लैब, पड़ाव 08: ARP और NDP
+
+सिमुलेटर की अलग कॉपी में [कोर्स की साझा टोपोलॉजी](/network-plus-start/#परगतशल-n10-009-लब) खोलें। `08-before` सहेजें।
+
+**लक्ष्य और काम।** संबंधित कैश साफ़ करें। ARP अनुरोध और जवाब, राउटर व पड़ोसी के अनुरोध और ऐडवर्टिज़मेंट, और DAD कैप्चर करें। पड़ोसी की स्थिति लिखें। DAI के लिए DHCP स्नूपिंग की ज़रूरत तथा पोर्ट की भूमिका और RA Guard की सीमाएँ दर्ज करें।
+
+### खराबी और सेवा बहाली
+
+एक ही IPv6 पता दो उपकरणों को दें। DAD का प्रमाण सहेजें, दोहराया पता हटाएँ और पुरानी प्रविष्टियाँ साफ़ करें। कनेक्शन की बहाली जाँचें।
+
+### रिकॉर्ड और उत्तीर्ण होने की शर्त
+
+**`08-arp-ndp-capture.md`** में उद्देश्य, नोड, जोखिम, पुराने सेटअप पर लौटने की योजना, शुरू का प्रमाण, खराबी व बहाली के प्रमाण और सफ़ाई की पुष्टि दें। पता समाधान, पड़ोसी तक पहुँच, राउटर की खोज और मार्ग का चयन अलग-अलग समझाएँ।
+
+[पिछला पड़ाव (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [अगला पड़ाव](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### दोहराने योग्य प्रक्रिया
+
+**सिमुलेशन मोड** में PC-A और SW1 के लिंक पर ARP और ICMPv6 फ़िल्टर करें। PC-A पर `arp -d` और `ping 10.10.10.1` चलाएँ। ब्रॉडकास्ट अनुरोध और यूनिकास्ट जवाब दर्ज करें। R1 पर `show ipv6 neighbors` देखें। PC-A को `2001:db8:10::10/64` और R1 को `2001:db8:10::1/64` दें। सिमुलेटर में DAD न दिखे तो अपेक्षित क्रम अलग लिखें: स्रोत `::`, माँगे गए नोड का मल्टीकास्ट, नेबर सॉलिसिटेशन और खाली पते के लिए कोई नेबर ऐडवर्टिज़मेंट नहीं।
+
+### मुख्य संदर्भ
+
+- [CompTIA Network+ N10-009 के परीक्षा लक्ष्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [वर्तमान N10-009 लक्ष्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

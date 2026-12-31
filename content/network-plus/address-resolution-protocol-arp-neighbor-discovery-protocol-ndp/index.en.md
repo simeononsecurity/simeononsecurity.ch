@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: ARP and NDP"
+title: "CompTIA Network+ N10-009: ARP and NDP Neighbor Verification"
 date: 2023-07-10
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Capture ARP and IPv6 Neighbor Discovery for N10-009, inspect cache states, test duplicate detection, and document Layer 2 security limits in a lab."
+description: "Capture ARP and ICMPv6, check IPv6 neighbor states and prove recovery from a duplicate address in the N10-009 simulator lab."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "ARP and NDP", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_depicting_the_seamless.webp"

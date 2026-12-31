@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP e rilevamento dei vicini IPv6"
+title: "CompTIA Network+ N10-009: ARP e NDP, risoluzione degli indirizzi e verifica dei vicini"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Osserva ARP e il rilevamento dei vicini IPv6 per N10-009. Verifica la cache, gli indirizzi duplicati e i limiti di sicurezza del livello 2."
+description: "Cattura ARP e ICMPv6, verifica gli stati dei vicini e dimostra il ripristino dopo un indirizzo IPv6 duplicato."
 genre:
 - Tecnologia
 - Reti
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Un'illustrazione simbolica che rappresenta la connessione fluida tra i protocolli ARP e NDP.
 coverCaption: 'Sblocca il Potere di ARP e NDP: Costruire una Comunicazione di Rete Affidabile.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Clicca Qui per Tornare alla Pagina del Corso Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione 
 - [Wireshark](https://www.wireshark.org/)
 - [Esame di Certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Obiettivi attuali di CompTIA Network+ N10-009, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratorio progressivo, tappa 08: ARP e NDP
+
+Apri la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva `08-before`.
+
+**Scopo e attività.** Svuota le cache. Cattura richiesta e risposta ARP, richieste e annunci dei router e dei vicini e DAD. Annota gli stati dei vicini. Documenta il prerequisito del DHCP snooping per DAI e i ruoli delle porte e i limiti di RA Guard.
+
+### Guasto e ripristino
+
+Assegna un indirizzo IPv6 duplicato. Conserva la prova DAD, rimuovi il duplicato, svuota le voci obsolete e verifica il ripristino.
+
+### Consegna e criterio di superamento
+
+Consegna **`08-arp-ndp-capture.md`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia. Distingui risoluzione degli indirizzi, raggiungibilità del vicino, rilevamento dei router e selezione delle rotte.
+
+[Tappa precedente (in inglese)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Tappa successiva](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Procedura ripetibile
+
+In **modalità simulazione**, filtra ARP e ICMPv6 sulla connessione PC-A–SW1. Esegui `arp -d` e `ping 10.10.10.1` su PC-A. Registra la richiesta broadcast e la risposta unicast. Controlla `show ipv6 neighbors` su R1. Usa `2001:db8:10::10/64` su PC-A e `2001:db8:10::1/64` su R1. Se il simulatore omette DAD, annota a parte la sequenza attesa: sorgente `::`, multicast del nodo sollecitato, richiesta al vicino e nessun annuncio per un indirizzo libero.
+
+### Riferimenti per l’esame
+
+- [Obiettivi dell’esame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi N10-009 in vigore, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

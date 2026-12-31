@@ -112,7 +112,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Spiegazione delle configurazioni delle porte, del tagging e dell'aggregazione
 - Implementazione di port security, mirroring e jumbo frame
 
-### [Address Resolution Protocol (ARP) e Neighbor Discovery Protocol](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP e NDP, risoluzione degli indirizzi e verifica dei vicini](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-e-neighbor-discovery-protocol}
 
 - Comprensione di ARP e del suo ruolo nella risoluzione degli indirizzi IP in indirizzi MAC
 - Spiegazione del Neighbor Discovery Protocol (NDP) nelle reti IPv6

@@ -112,7 +112,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਪੋਰਟ ਕਨਫਿਗਰੇਸ਼ਨ, ਟੈਗਿੰਗ ਅਤੇ ਐਗਰੀਗੇਸ਼ਨ ਦੀ ਵਿਆਖਿਆ
 - ਪੋਰਟ ਸੁਰੱਖਿਆ, ਮਿਰਰਿੰਗ ਅਤੇ ਜੰਬੋ ਫ੍ਰੇਮਾਂ ਦਾ ਲਾਗੂਕਰਨ
 
-### [ਐਡਰੈਸ ਰਿਜ਼ੋਲਿਊਸ਼ਨ ਪ੍ਰੋਟੋਕੋਲ (ARP) ਅਤੇ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP ਅਤੇ NDP ਨਾਲ ਪਤੇ ਅਤੇ ਗੁਆਂਢੀ ਜਾਂਚੋ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#ਐਡਰਸ-ਰਜਲਊਸਨ-ਪਰਟਕਲ-arp-ਅਤ-ਨਬਰ-ਡਸਕਵਰ-ਪਰਟਕਲ}
 
 - ARP ਅਤੇ IP ਐਡਰੈਸਾਂ ਨੂੰ MAC ਐਡਰੈਸਾਂ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਇਸ ਦੀ ਭੂਮਿਕਾ ਨੂੰ ਸਮਝਣਾ
 - IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਦੀ ਵਿਆਖਿਆ

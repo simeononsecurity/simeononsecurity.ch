@@ -112,7 +112,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació de les configuracions de port, de l'etiquetatge i de l'agregació
 - Implementació de la seguretat de port, del mirall de ports i de les trames jumbo
 
-### [Protocol de resolució d'adreces (ARP) i Protocol de descobriment de veïns](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP i NDP, resolució d’adreces i verificació dels veïns](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocol-de-resolució-d}
 
 - Comprensió d'ARP i del seu paper en la resolució d'adreces IP a adreces MAC
 - Explicació del Protocol de descobriment de veïns (NDP) en xarxes IPv6

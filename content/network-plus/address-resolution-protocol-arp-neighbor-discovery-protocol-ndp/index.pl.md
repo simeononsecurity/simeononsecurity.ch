@@ -1,9 +1,9 @@
 ---
-title: "Kurs Network+: ARP i Protokół Odkrywania Sąsiadów"
+title: "CompTIA Network+ N10-009: ARP i NDP, rozwiązywanie adresów i sprawdzanie sąsiadów"
 date: 2023-07-10
 toc: true
 draft: false
-description: Naucz się skutecznie wykorzystywać Protokół Rozwiązywania Adresów (ARP) oraz Protokół Odkrywania Sąsiadów (NDP) do rozwiązywania adresów IP na adresy MAC, poruszania się po sieciach IPv6 oraz rozwiązywania typowych problemów dla zoptymalizowanej wydajności i bezpieczeństwa sieci.
+description: "Zarejestruj ARP i ICMPv6, sprawdź stan sąsiadów i udokumentuj odzyskanie łączności po wykryciu duplikatu IPv6."
 genre:
 - Technologia
 - Sieci komputerowe
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Symboliczna ilustracja przedstawiająca płynne połączenie między protokołami ARP i NDP.
 coverCaption: 'Odkryj Potencjał ARP i NDP: Budowanie Niezawodnej Komunikacji Sieciowej.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ Aby uzyskać bardziej szczegółowe informacje i przykłady, możesz odwołać s
 - [Wireshark](https://www.wireshark.org/)
 - [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratorium etapowe, etap 08: ARP i NDP
+
+Otwórz [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz `08-before`.
+
+**Cel i zadania.** Wyczyść pamięci podręczne. Zapisz żądanie i odpowiedź ARP, zapytania i ogłoszenia routerów i sąsiadów oraz DAD. Zanotuj stany sąsiadów. Opisz DHCP snooping jako warunek DAI oraz role portów i ograniczenia RA Guard.
+
+### Awaria i przywrócenie działania
+
+Przypisz powielony adres IPv6. Zachowaj dowód DAD, usuń duplikat i wyczyść nieaktualne wpisy. Potwierdź przywrócenie łączności.
+
+### Wynik do oddania i warunek zaliczenia
+
+Oddaj **`08-arp-ndp-capture.md`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania. Rozróżnij rozwiązywanie adresów, osiągalność sąsiadów, wykrywanie routerów i wybór tras.
+
+[Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Następny etap](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Powtarzalna procedura
+
+W **trybie symulacji** filtruj ARP i ICMPv6 na łączu PC-A–SW1. Uruchom `arp -d` i `ping 10.10.10.1` na PC-A. Zapisz rozgłoszeniowe żądanie i odpowiedź unicast. Sprawdź `show ipv6 neighbors` na R1. Użyj `2001:db8:10::10/64` dla PC-A i `2001:db8:10::1/64` dla R1. Jeżeli symulator pomija DAD, zapisz osobno oczekiwaną sekwencję: źródło `::`, multicast węzła docelowego, zapytanie sąsiada i brak ogłoszenia dla wolnego adresu.
+
+### Dokumenty egzaminacyjne
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

@@ -112,7 +112,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح تهيئات المنافذ والوسم والتجميع
 - تطبيق أمن المنافذ والنسخ المتطابق وإطارات jumbo
 
-### [بروتوكول تحليل العناوين (ARP) وبروتوكول اكتشاف الجيران](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP وNDP لحل العناوين والتحقق من الجيران](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#بروتوكول-تحليل-العناوين-arp-وبروتوكول-اكتشاف-الجيران}
 
 - فهم ARP ودوره في تحويل عناوين IP إلى عناوين MAC
 - شرح بروتوكول اكتشاف الجيران (NDP) في شبكات IPv6

@@ -112,7 +112,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Explaining port configurations, tagging, and aggregation
 - Implementation of port security, mirroring, and jumbo frames
 
-### [Address Resolution Protocol (ARP) and Neighbor Discovery Protocol](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP and NDP Neighbor Verification](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-and-neighbor-discovery-protocol}
 
 - Understanding ARP and its role in resolving IP addresses to MAC addresses
 - Explaining Neighbor Discovery Protocol (NDP/) in IPv6 networks

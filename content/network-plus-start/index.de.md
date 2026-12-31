@@ -112,7 +112,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Portkonfigurationen, Tagging und Aggregation erklären
 - Portsicherheit, Mirroring und Jumbo Frames umsetzen
 
-### [Adressauflösungsprotokoll (ARP) und Nachbarerkennungsprotokoll (NDP)](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP und NDP: Adressauflösung und Nachbarprüfung](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#adressauflösungsprotokoll-arp-und-nachbarerkennungsprotokoll-ndp}
 
 - ARP verstehen und seine Rolle beim Auflösen von IP-Adressen in MAC-Adressen
 - Nachbarerkennungsprotokoll (NDP) in IPv6-Netzen erklären

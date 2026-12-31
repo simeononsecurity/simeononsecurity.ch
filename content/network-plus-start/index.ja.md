@@ -112,7 +112,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ポート設定、タグ付け、アグリゲーションの説明
 - ポートセキュリティ、ミラーリング、ジャンボフレームの実装
 
-### [アドレス解決プロトコル（ARP）と近隣探索プロトコル](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARPとNDPによるアドレス解決と近隣確認](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#アドレス解決プロトコルarpと近隣探索プロトコル}
 
 - ARPの理解と、IPアドレスをMACアドレスに解決する役割
 - IPv6ネットワークにおける近隣探索プロトコル（NDP）の説明

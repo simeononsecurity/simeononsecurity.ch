@@ -112,7 +112,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Wyjaśnienie konfiguracji portów, tagowania i agregacji łączy
 - Wdrożenie bezpieczeństwa portów, mirroringu i ramek jumbo
 
-### [Protokół ARP i protokół wykrywania sąsiadów (NDP)](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP i NDP, rozwiązywanie adresów i sprawdzanie sąsiadów](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protokół-arp-i-protokół-wykrywania-sąsiadów-ndp}
 
 - Zrozumienie ARP i jego roli w tłumaczeniu adresów IP na adresy MAC
 - Wyjaśnienie protokołu wykrywania sąsiadów (NDP) w sieciach IPv6

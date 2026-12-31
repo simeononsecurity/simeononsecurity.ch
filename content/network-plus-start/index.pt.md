@@ -112,7 +112,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Explicação das configurações de porta, marcação e agregação
 - Implementação de segurança de porta, espelhamento e jumbo frames
 
-### [Protocolo de Resolução de Endereços (ARP) e Protocolo de Descoberta de Vizinhos](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP e NDP para resolução de endereços e verificação de vizinhos](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocolo-de-resolução-de-endereços-arp-e-protocolo-de-descoberta-de-vizinhos}
 
 - Entendimento do ARP e de seu papel na resolução de endereços IP em endereços MAC
 - Explicação do Protocolo de Descoberta de Vizinhos (NDP) em redes IPv6

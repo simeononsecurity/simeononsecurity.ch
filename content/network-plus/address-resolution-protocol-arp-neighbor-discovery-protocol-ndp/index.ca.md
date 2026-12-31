@@ -1,9 +1,9 @@
 ---
-title: "Curs Network+: ARP i Protocol de Descobriment de Veïns"
+title: "CompTIA Network+ N10-009: ARP i NDP, resolució d’adreces i verificació dels veïns"
 date: 2023-07-10
 toc: true
 draft: false
-description: Apreneu a utilitzar eficaçment el Protocol de Resolució d'Adreces (ARP) i el Protocol de Descobriment de Veïns (NDP) per resoldre adreces IP a adreces MAC, navegar per xarxes IPv6 i solucionar problemes comuns per optimitzar el rendiment i la seguretat de la xarxa.
+description: "Captura ARP i ICMPv6, comprova els estats dels veïns i demostra la recuperació després d’una adreça IPv6 duplicada."
 genre:
 - Tecnologia
 - Xarxes
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Una il·lustració simbòlica que mostra la connexió fluida entre els protocols ARP i NDP.
 coverCaption: 'Desbloqueja el Poder d''ARP i NDP: Construint una Comunicació de Xarxa Fiable.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Feu clic aquí per tornar a la pàgina del curs Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ Per a informació més detallada i exemples, pots consultar la [documentació de
 - [Wireshark](https://www.wireshark.org/)
 - [Examen de Certificació CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Objectius vigents de CompTIA Network+ N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laboratori progressiu, etapa 08: ARP i NDP
+
+Obre la [topologia compartida](/network-plus-start/#laboratori-progressiu-n10-009) en una còpia aïllada del simulador. Desa `08-before`.
+
+**Objectiu i tasques.** Buida les memòries cau. Captura petició i resposta ARP, sol·licituds i anuncis dels encaminadors i veïns i DAD. Anota els estats dels veïns. Documenta el requisit de DHCP snooping per a DAI i els rols de port i els límits de RA Guard.
+
+### Avaria i recuperació
+
+Assigna una adreça IPv6 duplicada. Desa la prova DAD, retira el duplicat i buida les entrades obsoletes. Comprova que la comunicació s’ha restablert.
+
+### Lliurament i criteri de superació
+
+Lliura **`08-arp-ndp-capture.md`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja. Distingeix resolució d’adreces, accessibilitat dels veïns, detecció d’encaminadors i selecció de rutes.
+
+[Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa següent](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Procediment repetible
+
+Al **mode de simulació**, filtra ARP i ICMPv6 a l’enllaç PC-A–SW1. Executa `arp -d` i `ping 10.10.10.1` a PC-A. Anota la petició de difusió i la resposta unicast. Comprova `show ipv6 neighbors` a R1. Assigna `2001:db8:10::10/64` a PC-A i `2001:db8:10::1/64` a R1. Si el simulador no mostra DAD, anota a part la seqüència esperada: origen `::`, multidifusió del node sol·licitat, sol·licitud de veí i cap anunci per a una adreça lliure.
+
+### Referències principals
+
+- [Objectius de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectius vigents del N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

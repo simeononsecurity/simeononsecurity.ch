@@ -1,9 +1,9 @@
 ---
-title: "دورة Network+: بروتوكول ARP وبروتوكول اكتشاف الجيران"
+title: "CompTIA Network+ N10-009: ARP وNDP لحل العناوين والتحقق من الجيران"
 date: 2023-07-10
 toc: true
 draft: false
-description: تعلم كيفية استخدام بروتوكول حل العناوين (ARP) وبروتوكول اكتشاف الجيران (NDP) بفعالية لتحويل عناوين IP إلى عناوين MAC، والتنقل في شبكات IPv6، وحل المشكلات الشائعة لتحسين أداء وأمان الشبكة.
+description: "التقط رسائل ARP وICMPv6 وافحص حالات الجيران وأثبت استعادة الاتصال بعد اكتشاف عنوان IPv6 مكرر."
 genre:
 - التقنية
 - الشبكات
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: رسم توضيحي رمزي يُظهر الاتصال السلس بين بروتوكولات ARP وNDP.
 coverCaption: 'افتح قوة ARP وNDP: بناء اتصال شبكي موثوق.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [انقر هنا للعودة إلى صفحة دورة Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ lastmod: 2026-10-08
 - [Wireshark](https://www.wireshark.org/)
 - [امتحان شهادة CompTIA Network+](https://www.comptia.org/certifications/network)
 - [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## المختبر التدريجي، المرحلة 08: ARP وNDP
+
+افتح [طوبولوجيا الدورة المشتركة](/network-plus-start/#مختبر-n10-009-التدريجي) في نسخة معزولة من المحاكي. احفظ `08-before`.
+
+**الهدف والمهام.** امسح الذاكرة المؤقتة المعنية. التقط طلب ARP والرد، وطلبات وإعلانات الموجّه والجار، ورسائل DAD. سجّل حالات الجيران. وثّق اشتراط مراقبة DHCP من أجل DAI وأدوار المنافذ وحدود RA Guard.
+
+### العطل والاستعادة
+
+عيّن عنوان IPv6 مكررًا. احفظ دليل DAD، واحذف العنوان المكرر وامسح القيود القديمة. تحقّق من عودة الاتصال.
+
+### التسليم ومعيار النجاح
+
+سلّم **`08-arp-ndp-capture.md`** مع الهدف والعقد المتأثرة والمخاطر وخطة التراجع وأدلة ما قبل العطل وأثناءه وبعد الاستعادة وتأكيد التنظيف. افصل بين حل العناوين والوصول إلى الجار واكتشاف الموجّه واختيار المسار.
+
+[المرحلة السابقة (بالإنجليزية)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [المرحلة التالية](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### إجراء قابل للتكرار
+
+رشّح ARP وICMPv6 على وصلة PC-A مع SW1 في **وضع المحاكاة**. شغّل `arp -d` و`ping 10.10.10.1` على PC-A. التقط طلب البث والرد الأحادي. افحص `show ipv6 neighbors` على R1. استخدم `2001:db8:10::10/64` لـ PC-A و`2001:db8:10::1/64` لـ R1. إذا غاب حدث DAD، فدوّن التسلسل المتوقع منفصلًا: المصدر `::`، مجموعة البث المتعدد للعقدة المطلوبة، طلب جار، وغياب إعلان لعنوان شاغر.
+
+### مراجع الاختبار
+
+- [أهداف اختبار CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [أهداف N10-009 الحالية، الإصدار 6.0 بصيغة PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

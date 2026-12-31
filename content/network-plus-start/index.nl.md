@@ -112,7 +112,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Poortconfiguraties, tagging en aggregatie
 - Poortbeveiliging, mirroring en jumbo frames toepassen
 
-### [Address Resolution Protocol (ARP) en Neighbor Discovery Protocol](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP en NDP, adresresolutie en bereikbaarheid van buren](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-en-neighbor-discovery-protocol}
 
 - ARP en de rol ervan bij het omzetten van IP-adressen naar MAC-adressen
 - Neighbor Discovery Protocol (NDP) in IPv6-netwerken

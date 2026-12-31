@@ -1,9 +1,9 @@
 ---
-title: "ਨੈੱਟਵਰਕ+ ਕੋਰਸ: ARP ਅਤੇ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ"
+title: "CompTIA Network+ N10-009: ARP ਅਤੇ NDP ਨਾਲ ਪਤੇ ਅਤੇ ਗੁਆਂਢੀ ਜਾਂਚੋ"
 date: 2023-07-10
 toc: true
 draft: false
-description: ਐਡਰੈੱਸ ਰਿਜ਼ੋਲੂਸ਼ਨ ਪ੍ਰੋਟੋਕੋਲ (ARP) ਅਤੇ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਨੂੰ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਤਰੀਕੇ ਨਾਲ ਵਰਤਣ ਬਾਰੇ ਸਿੱਖੋ ਤਾਂ ਜੋ IP ਐਡਰੈੱਸ ਨੂੰ MAC ਐਡਰੈੱਸ ਵਿੱਚ ਬਦਲਿਆ ਜਾ ਸਕੇ, IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੈਵੀਗੇਟ ਕੀਤਾ ਜਾ ਸਕੇ, ਅਤੇ ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਹੱਲ ਕਰਕੇ ਨੈੱਟਵਰਕ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ ਨੂੰ ਬਿਹਤਰ ਬਣਾਇਆ ਜਾ ਸਕੇ।
+description: "ARP ਅਤੇ ICMPv6 ਕੈਪਚਰ ਕਰੋ, ਗੁਆਂਢੀ ਸਥਿਤੀ ਜਾਂਚੋ ਅਤੇ ਡੁਪਲੀਕੇਟ IPv6 ਪਤਾ ਹਟਾਉਣ ਤੋਂ ਬਾਅਦ ਬਹਾਲੀ ਦਾ ਸਬੂਤ ਦਿਓ।"
 genre:
 - ਟੈਕਨੋਲੋਜੀ
 - ਨੈੱਟਵਰਕਿੰਗ
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: ਇੱਕ ਪ੍ਰਤੀਕਾਤਮਕ ਚਿੱਤਰ ਜੋ ARP ਅਤੇ NDP ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੇ ਬਿਨਾਂ ਰੁਕਾਵਟ ਕਨੈਕਸ਼ਨ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।
 coverCaption: 'ARP ਅਤੇ NDP ਦੀ ਤਾਕਤ ਖੋਲ੍ਹੋ: ਭਰੋਸੇਮੰਦ ਨੈੱਟਵਰਕ ਸੰਚਾਰ ਬਣਾਉਣਾ।'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [ਨੈੱਟਵਰਕ ਪਲੱਸ ਕੋਰਸ ਪੇਜ਼ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ](/network-plus-start)
@@ -193,3 +193,29 @@ ARP ਇੰਸਪੈਕਸ਼ਨ ਅਤੇ MAC ਐਡਰੈੱਸ ਫਿਲਟਰ
 - [ਵਾਇਰਸ਼ਾਰਕ](https://www.wireshark.org/)
 - [CompTIA ਨੈੱਟਵਰਕ+ ਸਰਟੀਫਿਕੇਸ਼ਨ ਇਮਤਿਹਾਨ](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## ਲੜੀਵਾਰ ਲੈਬ, ਪੜਾਅ 08: ARP ਅਤੇ NDP
+
+ਸਿਮੂਲੇਟਰ ਦੀ ਵੱਖਰੀ ਕਾਪੀ ਵਿੱਚ [ਕੋਰਸ ਦੀ ਸਾਂਝੀ ਟੋਪੋਲੋਜੀ](/network-plus-start/#ਕਰਮਕ-n10-009-ਲਬ) ਖੋਲ੍ਹੋ। `08-before` ਸੰਭਾਲੋ।
+
+**ਮਕਸਦ ਅਤੇ ਕੰਮ।** ਸਬੰਧਤ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ। ARP ਬੇਨਤੀ ਅਤੇ ਜਵਾਬ, ਰਾਊਟਰ ਤੇ ਗੁਆਂਢੀ ਬੇਨਤੀਆਂ ਅਤੇ ਐਲਾਨ, ਅਤੇ DAD ਰਿਕਾਰਡ ਕਰੋ। ਗੁਆਂਢੀਆਂ ਦੀ ਸਥਿਤੀ ਲਿਖੋ। DAI ਲਈ DHCP ਸਨੂਪਿੰਗ ਦੀ ਲੋੜ ਅਤੇ RA Guard ਦੇ ਪੋਰਟਾਂ ਦੇ ਕੰਮ ਅਤੇ ਲਾਗੂ ਹੱਦਾਂ ਦਰਜ ਕਰੋ।
+
+### ਖ਼ਰਾਬੀ ਅਤੇ ਬਹਾਲੀ
+
+ਦੋ ਉਪਕਰਣਾਂ ਨੂੰ ਇੱਕੋ IPv6 ਪਤਾ ਦਿਓ। DAD ਦਾ ਸਬੂਤ ਸੰਭਾਲੋ, ਡੁਪਲੀਕੇਟ ਪਤਾ ਹਟਾਓ ਅਤੇ ਪੁਰਾਣੀਆਂ ਐਂਟਰੀਆਂ ਮਿਟਾਓ। ਸੰਚਾਰ ਦੀ ਬਹਾਲੀ ਜਾਂਚੋ।
+
+### ਜਮ੍ਹਾਂ ਕਰਨਾ ਅਤੇ ਪਾਸ ਹੋਣ ਦੀ ਸ਼ਰਤ
+
+**`08-arp-ndp-capture.md`** ਵਿੱਚ ਮਕਸਦ, ਨੋਡ, ਜੋਖ਼ਮ, ਪਿਛਲੀ ਸਥਿਤੀ ਉੱਤੇ ਵਾਪਸੀ, ਸ਼ੁਰੂਆਤੀ ਸਬੂਤ, ਖ਼ਰਾਬੀ, ਬਹਾਲੀ ਤੇ ਸਫ਼ਾਈ ਲਿਖੋ। ਪਤਾ ਲੱਭਣਾ, ਗੁਆਂਢੀ ਤੱਕ ਪਹੁੰਚ, ਰਾਊਟਰ ਖੋਜ ਅਤੇ ਰੂਟ ਚੋਣ ਵੱਖਰੇ ਦਿਖਾਓ।
+
+[ਪਿਛਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [ਅਗਲਾ ਪੜਾਅ](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਵਿਧੀ
+
+**ਸਿਮੂਲੇਸ਼ਨ ਮੋਡ** ਵਿੱਚ PC-A ਅਤੇ SW1 ਵਿਚਲੇ ਲਿੰਕ ਉੱਤੇ ARP ਅਤੇ ICMPv6 ਫਿਲਟਰ ਕਰੋ। PC-A ਉੱਤੇ `arp -d` ਅਤੇ `ping 10.10.10.1` ਚਲਾਓ। ਬ੍ਰਾਡਕਾਸਟ ਬੇਨਤੀ ਅਤੇ ਯੂਨੀਕਾਸਟ ਜਵਾਬ ਲਿਖੋ। R1 ਉੱਤੇ `show ipv6 neighbors` ਵੇਖੋ। PC-A ਲਈ `2001:db8:10::10/64` ਅਤੇ R1 ਲਈ `2001:db8:10::1/64` ਵਰਤੋ। ਸਿਮੂਲੇਟਰ DAD ਨਾ ਵਿਖਾਵੇ ਤਾਂ ਅੰਦਾਜ਼ਾ ਵੱਖਰਾ ਲਿਖੋ: ਸਰੋਤ `::`, ਮੰਗੇ ਨੋਡ ਦਾ ਮਲਟੀਕਾਸਟ, ਗੁਆਂਢੀ ਬੇਨਤੀ ਅਤੇ ਖ਼ਾਲੀ ਪਤੇ ਲਈ ਕੋਈ ਗੁਆਂਢੀ ਐਲਾਨ ਨਹੀਂ।
+
+### ਮੁੱਖ ਹਵਾਲੇ
+
+- [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [ਮੌਜੂਦਾ N10-009 ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

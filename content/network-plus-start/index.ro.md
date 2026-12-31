@@ -112,7 +112,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Explicarea configurațiilor de port, a etichetării și a agregării
 - Implementarea securității porturilor, a mirroring-ului și a cadrelor jumbo
 
-### [Address Resolution Protocol (ARP) și Neighbor Discovery Protocol](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP și NDP, rezoluția adreselor și verificarea vecinilor](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-și-neighbor-discovery-protocol}
 
 - Înțelegerea ARP și a rolului său în rezolvarea adreselor IP către adrese MAC
 - Explicarea Neighbor Discovery Protocol (NDP) în rețelele IPv6

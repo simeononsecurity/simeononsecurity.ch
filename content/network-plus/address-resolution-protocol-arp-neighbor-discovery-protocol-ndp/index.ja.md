@@ -1,9 +1,9 @@
 ---
-title: "Network+ コース：ARP と隣接探索プロトコル"
+title: "CompTIA Network+ N10-009：ARPとNDPによるアドレス解決と近隣確認"
 date: 2023-07-10
 toc: true
 draft: false
-description: アドレス解決プロトコル（ARP）と隣接探索プロトコル（NDP）を効果的に活用し、IPアドレスをMACアドレスに解決し、IPv6ネットワークをナビゲートし、一般的な問題をトラブルシューティングしてネットワークのパフォーマンスとセキュリティを最適化する方法を学びます。
+description: "ARPとICMPv6をキャプチャし、近隣状態を確認して、IPv6アドレスの重複からの復旧を記録します。"
 genre:
 - テクノロジー
 - ネットワーキング
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: ARP と NDP プロトコル間のシームレスな接続を象徴的に表現したイラスト。
 coverCaption: ARP と NDP の力を解き放つ：信頼性の高いネットワーク通信の構築
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Network Plus コースページに戻るにはここをクリック](/network-plus-start)
@@ -193,3 +193,29 @@ ARPインスペクションやMACアドレスフィルタリングなどのセ�
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+認定試験](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 段階別ラボ08：ARPとNDP
+
+シミュレーターの分離されたコピーで[共通トポロジー](/network-plus-start/#段階的なn10-009ラボ)を開きます。 `08-before` を保存します。
+
+**目的と作業。** 対象のキャッシュを消去します。ARPの要求と応答、ルーター要請と広告、近隣要請と広告、DADを記録します。近隣状態も控えます。DAIの前提であるDHCPスヌーピングと、RAガードのポートの役割や制限を記録します。
+
+### 障害の再現と復旧
+
+重複するIPv6アドレスを割り当てます。DADの証拠を保存し、重複アドレスと古い項目を削除します。通信の復旧を確認します。
+
+### 提出物と合格基準
+
+**`08-arp-ndp-capture.md`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。アドレス解決、近隣への到達性、ルーター探索、経路選択を区別します。
+
+[前の段階（英語）](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [次の段階](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### 再現手順
+
+**シミュレーションモード**でPC-AとSW1の間をARPとICMPv6でフィルターします。PC-Aで `arp -d` と `ping 10.10.10.1` を実行し、ブロードキャスト要求とユニキャスト応答を記録します。R1で `show ipv6 neighbors` を確認します。PC-Aは `2001:db8:10::10/64`、R1は `2001:db8:10::1/64` を使います。DADが表示されなければ、期待値として送信元 `::`、要請ノードマルチキャスト宛先、近隣要請、空きアドレスでは近隣広告なしと別に記録します。
+
+### 試験資料
+
+- [CompTIA Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [現行N10-009試験目標、バージョン6.0（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

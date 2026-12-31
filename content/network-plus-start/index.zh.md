@@ -112,7 +112,7 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解端口配置、标记与链路聚合
 - 实施端口安全、端口镜像与巨型帧
 
-### [地址解析协议（ARP）与邻居发现协议](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [使用 ARP 与 NDP 解析地址及验证邻居](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#地址解析协议arp与邻居发现协议}
 
 - 理解 ARP 及其把 IP 地址解析为 MAC 地址的作用
 - 讲解 IPv6 网络中的邻居发现协议（NDP）

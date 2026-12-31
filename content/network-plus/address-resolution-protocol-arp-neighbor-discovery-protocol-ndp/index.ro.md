@@ -1,9 +1,9 @@
 ---
-title: "Curs Network+: ARP și Protocolul de Descoperire a Vecinilor"
+title: "CompTIA Network+ N10-009: ARP și NDP, rezoluția adreselor și verificarea vecinilor"
 date: 2023-07-10
 toc: true
 draft: false
-description: Învață cum să utilizezi eficient Protocolul de Rezolvare a Adreselor (ARP) și Protocolul de Descoperire a Vecinilor (NDP) pentru a rezolva adrese IP în adrese MAC, a naviga în rețele IPv6 și a depana probleme comune pentru o performanță și securitate optimizate a rețelei.
+description: "Capturează ARP și ICMPv6, verifică starea vecinilor și demonstrează remedierea după un duplicat IPv6."
 genre:
 - Tehnologie
 - Rețelistică
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: O ilustrație simbolică care prezintă conexiunea fără întreruperi între protocoalele ARP și NDP.
 coverCaption: 'Dezvăluie Puterea ARP și NDP: Construirea unei Comunicări de Rețea Fiabile.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
@@ -193,3 +193,29 @@ Pentru informații și exemple mai detaliate, puteți consulta [documentația Pr
 - [Wireshark](https://www.wireshark.org/)
 - [Examenul de Certificare CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Laborator progresiv, etapa 08: ARP și NDP
+
+Deschide [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează `08-before`.
+
+**Scop și sarcini.** Golește cache-urile. Capturează cererea și răspunsul ARP, solicitările și anunțurile routerelor și vecinilor și DAD. Notează stările vecinilor. Documentează cerința de DHCP snooping pentru DAI și rolurile porturilor și limitele RA Guard.
+
+### Defecțiune și remediere
+
+Atribuie o adresă IPv6 duplicată. Păstrează dovada DAD, elimină duplicatul, șterge intrările vechi și confirmă restabilirea comunicației.
+
+### Livrabil și criteriu de promovare
+
+Predă **`08-arp-ndp-capture.md`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării. Separă rezoluția adreselor, accesibilitatea vecinilor, descoperirea routerelor și alegerea rutelor.
+
+[Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa următoare](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Procedură repetabilă
+
+În **modul de simulare**, filtrează ARP și ICMPv6 pe legătura PC-A–SW1. Pe PC-A rulează `arp -d` și `ping 10.10.10.1`. Notează cererea broadcast și răspunsul unicast. Verifică `show ipv6 neighbors` pe R1. Folosește `2001:db8:10::10/64` pentru PC-A și `2001:db8:10::1/64` pentru R1. Dacă simulatorul omite DAD, notează separat secvența așteptată: sursa `::`, multicastul nodului solicitat, solicitare de vecin și niciun anunț pentru o adresă liberă.
+
+### Referințe de examen
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele N10-009 în vigoare, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

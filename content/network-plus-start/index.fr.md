@@ -112,7 +112,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Explication des configurations de port, de l'étiquetage et de l'agrégation de liens
 - Mise en œuvre de la sécurité des ports, de la mise en miroir et des trames jumbo
 
-### [Protocole de résolution d'adresse (ARP) et protocole de découverte de voisins (NDP)](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP et NDP, résolution d’adresses et vérification des voisins](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocole-de-résolution-d}
 
 - Compréhension d'ARP et de son rôle dans la résolution des adresses IP en adresses MAC
 - Explication du protocole de découverte de voisins (NDP) dans les réseaux IPv6

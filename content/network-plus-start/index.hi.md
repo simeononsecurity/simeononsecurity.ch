@@ -112,7 +112,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - पोर्ट कॉन्फ़िगरेशन, टैगिंग और एग्रीगेशन की व्याख्या
 - पोर्ट सुरक्षा, मिररिंग और जंबो फ़्रेम का कार्यान्वयन
 
-### [एड्रेस रिज़ॉल्यूशन प्रोटोकॉल (ARP) और नेबर डिस्कवरी प्रोटोकॉल](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP और NDP से पता समाधान और पड़ोसी की जाँच](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#एडरस-रजलयशन-परटकल-arp-और-नबर-डसकवर-परटकल}
 
 - ARP और IP एड्रेस को MAC एड्रेस में बदलने में उसकी भूमिका की समझ
 - IPv6 नेटवर्क में नेबर डिस्कवरी प्रोटोकॉल (NDP) की व्याख्या

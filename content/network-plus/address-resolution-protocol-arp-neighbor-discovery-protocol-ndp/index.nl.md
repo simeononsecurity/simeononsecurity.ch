@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP en IPv6-buurdetectie"
+title: "CompTIA Network+ N10-009: ARP en NDP, adresresolutie en bereikbaarheid van buren"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Leg ARP en IPv6-buurdetectie voor N10-009 vast. Onderzoek cachestatussen, test detectie van dubbele adressen en leg de veiligheidsgrenzen van laag 2 vast."
+description: "Leg ARP en ICMPv6 vast, controleer buurstatussen en bewijs herstel na een dubbel IPv6-adres."
 genre:
 - Technologie
 - Netwerken
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Een symbolische illustratie die de naadloze verbinding tussen ARP- en NDP-protocollen weergeeft.
 coverCaption: 'Ontgrendel de Kracht van ARP en NDP: Betrouwbare Netwerkcommunicatie Bouwen.'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Klik hier om terug te keren naar de Network Plus cursuspagina](/network-plus-start)
@@ -193,3 +193,29 @@ Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Add
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certificeringsexamen](https://www.comptia.org/certifications/network)
 - [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Doorlopend practicum, stap 08: ARP en NDP
+
+Open de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) in een geïsoleerde kopie van de simulator. Sla `08-before` op.
+
+**Doel en taken.** Maak de betrokken caches leeg. Leg ARP-verzoeken en antwoorden vast, ook router- en buurverzoeken, aankondigingen en DAD. Noteer de buurstatussen. Beschrijf DHCP-snooping als voorwaarde voor DAI en documenteer de poortrollen en beperkingen van RA Guard.
+
+### Storing en herstel
+
+Ken een dubbel IPv6-adres toe. Bewaar DAD-bewijs, verwijder het dubbele adres en ruim verouderde cachevermeldingen op. Controleer het herstel.
+
+### Inleveren en slaagcriterium
+
+Lever **`08-arp-ndp-capture.md`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs voor, tijdens en na de storing en bevestiging van opruimen. Onderscheid adresresolutie, bereikbaarheid van buren, routerdetectie en routeselectie.
+
+[Vorige stap (Engels)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Volgende stap](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### Herhaalbare procedure
+
+Filter ARP en ICMPv6 op de lijn PC-A–SW1 in **simulatiemodus**. Voer `arp -d` en `ping 10.10.10.1` uit op PC-A. Leg het broadcastverzoek en unicastantwoord vast. Controleer `show ipv6 neighbors` op R1. Stel `2001:db8:10::10/64` in op PC-A en `2001:db8:10::1/64` op R1. Als DAD ontbreekt in de simulator, noteer dan apart de verwachte reeks: bron `::`, solicited-node-multicast, buurverzoek en geen buuraankondiging voor een vrij adres.
+
+### Examenbronnen
+
+- [Examendoelen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Geldende N10-009-examendoelen, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

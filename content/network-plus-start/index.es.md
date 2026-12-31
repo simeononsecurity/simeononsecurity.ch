@@ -112,7 +112,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Explicación de las configuraciones de puerto, el etiquetado y la agregación
 - Implementación de la seguridad de puertos, la duplicación de puertos y las tramas jumbo
 
-### [Protocolo de resolución de direcciones (ARP) y protocolo de descubrimiento de vecinos](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP y NDP: resolución de direcciones y verificación de vecinos](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocolo-de-resolución-de-direcciones-arp-y-protocolo-de-descubrimiento-de-vecinos}
 
 - Comprensión de ARP y su papel en la resolución de direcciones IP a direcciones MAC
 - Explicación del protocolo de descubrimiento de vecinos (NDP) en redes IPv6

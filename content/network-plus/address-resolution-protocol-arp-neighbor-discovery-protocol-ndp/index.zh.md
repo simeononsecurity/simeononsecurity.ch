@@ -1,9 +1,9 @@
 ---
-title: "Network+ 课程：ARP 和邻居发现协议"
+title: "CompTIA Network+ N10-009：使用 ARP 与 NDP 解析地址及验证邻居"
 date: 2023-07-10
 toc: true
 draft: false
-description: 学习如何有效利用地址解析协议（ARP）和邻居发现协议（NDP）将 IP 地址解析为 MAC 地址，导航 IPv6 网络，并排查常见问题，以优化网络性能和安全性。
+description: "捕获 ARP 和 ICMPv6，检查邻居状态，并记录处理 IPv6 地址冲突后的恢复证据。"
 genre:
 - 技术
 - 网络
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: 一幅象征性插图，描绘了 ARP 和 NDP 协议之间的无缝连接。
 coverCaption: 释放 ARP 和 NDP 的力量：构建可靠的网络通信。
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [点击此处返回 Network Plus 课程页面](/network-plus-start)
@@ -193,3 +193,29 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 递进实验第 08 站：ARP 与 NDP
+
+在隔离的模拟器副本中打开[共享拓扑](/network-plus-start/#渐进式-n10-009-实验)。保存 `08-before`。
+
+**目标与任务。** 清空相关缓存。捕获 ARP 请求和应答、路由器请求和通告、邻居请求和通告及 DAD。记录邻居状态。说明 DAI 对 DHCP 侦听的依赖，以及 RA Guard 的端口角色和实现限制。
+
+### 故障与恢复
+
+分配一个重复的 IPv6 地址。保存 DAD 证据，删除重复地址并清理过期条目。验证通信恢复。
+
+### 交付要求与通过标准
+
+提交 **`08-arp-ndp-capture.md`**，说明目标、节点、风险、回滚、变更前证据、故障证据、恢复证据及清理结果。区分地址解析、邻居可达性、路由器发现和路由选择。
+
+[上一站（英语）](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [下一站](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### 可复现步骤
+
+在**模拟模式**下筛选 PC-A 到 SW1 链路上的 ARP 和 ICMPv6 流量。在 PC-A 上运行 `arp -d` 和 `ping 10.10.10.1`。记录广播请求和单播应答。在 R1 上检查 `show ipv6 neighbors`。PC-A 使用 `2001:db8:10::10/64`，R1 使用 `2001:db8:10::1/64`。若模拟器没有显示 DAD，单独记录预期序列：源地址 `::`、被请求节点组播目的地址、邻居请求。未占用地址不产生邻居通告。
+
+### 考试参考
+
+- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [现行 N10-009 考试目标第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

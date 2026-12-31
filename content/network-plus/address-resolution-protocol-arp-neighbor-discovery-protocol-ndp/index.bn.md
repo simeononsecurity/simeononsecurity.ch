@@ -1,9 +1,9 @@
 ---
-title: "নেটওয়ার্ক+ কোর্স: ARP এবং নেবার ডিসকভারি প্রোটোকল"
+title: "CompTIA Network+ N10-009: ARP ও NDP দিয়ে ঠিকানা সমাধান ও প্রতিবেশী যাচাই"
 date: 2023-07-10
 toc: true
 draft: false
-description: কিভাবে এড্রেস রেজোলিউশন প্রোটোকল (ARP) এবং নেবার ডিসকভারি প্রোটোকল (NDP) কার্যকরভাবে ব্যবহার করে IP ঠিকানাকে MAC ঠিকানায় রূপান্তর করা যায়, IPv6 নেটওয়ার্কে নেভিগেট করা যায় এবং সাধারণ সমস্যাগুলি সমাধান করে নেটওয়ার্কের কর্মক্ষমতা ও নিরাপত্তা উন্নত করা যায় তা শিখুন।
+description: "ARP ও ICMPv6 ক্যাপচার করুন, প্রতিবেশীর অবস্থা যাচাই করুন এবং একই IPv6 ঠিকানা সরিয়ে সংযোগ ফেরার প্রমাণ রাখুন।"
 genre:
 - প্রযুক্তি
 - নেটওয়ার্কিং
@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: ARP এবং NDP প্রোটোকলগুলির মধ্যে নির্বিঘ্ন সংযোগের প্রতীকী চিত্র।
 coverCaption: 'ARP এবং NDP এর শক্তি উন্মোচন করুন: নির্ভরযোগ্য নেটওয়ার্ক যোগাযোগ গড়ে তোলা।'
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [নেটওয়ার্ক প্লাস কোর্স পৃষ্ঠায় ফিরে যেতে এখানে ক্লিক করুন](/network-plus-start)
@@ -193,3 +193,29 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## ধাপে ধাপে ল্যাব, ধাপ ০৮: ARP ও NDP
+
+সিমুলেটরের আলাদা কপিতে [কোর্সের অভিন্ন টপোলজি](/network-plus-start/#ধপ-ধপ-n10-009-লযব) খুলুন। `08-before` সংরক্ষণ করুন।
+
+**লক্ষ্য ও কাজ।** প্রয়োজনীয় ক্যাশ সাফ করুন। ARP অনুরোধ ও উত্তর, রাউটার ও প্রতিবেশীর অনুরোধ ও বিজ্ঞপ্তি এবং DAD ক্যাপচার করুন। প্রতিবেশীর অবস্থা লিখুন। DAI-এর জন্য DHCP স্নুপিংয়ের প্রয়োজন, পোর্টের ভূমিকা ও RA Guard-এর সীমা লিখুন।
+
+### ত্রুটি ও পুনরুদ্ধার
+
+একই IPv6 ঠিকানা দুবার দিন। DAD-এর প্রমাণ রেখে অতিরিক্ত ঠিকানা ও পুরোনো এন্ট্রি মুছুন। যোগাযোগ ফেরার প্রমাণ রাখুন।
+
+### জমা দেওয়ার নথি ও পাসের মানদণ্ড
+
+**`08-arp-ndp-capture.md`** জমা দিন। উদ্দেশ্য, নোড, ঝুঁকি, আগের অবস্থায় ফেরার পথ, বিভ্রাটের আগে, সময়ে ও পরের প্রমাণ এবং পরিচ্ছন্নতার নোট দিন। ঠিকানা সমাধান, প্রতিবেশীর নাগাল, রাউটার সন্ধান ও পথ নির্বাচন আলাদা করুন।
+
+[আগের ধাপ (ইংরেজিতে)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [পরের ধাপ](/network-plus/network-plus-course-wireless-standards-technologies/)
+
+### পুনরাবৃত্তিযোগ্য পদ্ধতি
+
+**সিমুলেশন মোডে** PC-A–SW1 লিংকে ARP ও ICMPv6 ফিল্টার করুন। PC-A-তে `arp -d` ও `ping 10.10.10.1` চালান। ব্রডকাস্ট অনুরোধ ও ইউনিকাস্ট উত্তর লিখুন। R1-এ `show ipv6 neighbors` দেখুন। PC-A-এর জন্য `2001:db8:10::10/64` এবং R1-এর জন্য `2001:db8:10::1/64` দিন। সিমুলেটরে DAD না দেখালে প্রত্যাশিত ক্রম আলাদা করে লিখুন: উৎস `::`, চাওয়া নোডের মাল্টিকাস্ট, প্রতিবেশী অনুরোধ এবং ফাঁকা ঠিকানার জন্য কোনো প্রতিবেশী বিজ্ঞপ্তি নেই।
+
+### প্রধান তথ্যসূত্র
+
+- [CompTIA Network+ N10-009 পরীক্ষার লক্ষ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [বর্তমান N10-009 লক্ষ্য, সংস্করণ ৬.০ (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)

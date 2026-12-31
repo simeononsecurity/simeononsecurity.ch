@@ -112,7 +112,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - পোর্ট কনফিগারেশন, ট্যাগিং ও অ্যাগ্রিগেশন ব্যাখ্যা
 - পোর্ট সিকিউরিটি, মিররিং ও জাম্বো ফ্রেম বাস্তবায়ন
 
-### [অ্যাড্রেস রেজোলিউশন প্রোটোকল (ARP) ও নেবার ডিসকভারি প্রোটোকল](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)
+### [ARP ও NDP দিয়ে ঠিকানা সমাধান ও প্রতিবেশী যাচাই](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#অযডরস-রজলউশন-পরটকল-arp-ও-নবর-ডসকভর-পরটকল}
 
 - ARP বোঝা এবং IP ঠিকানাকে MAC ঠিকানায় রূপান্তরে তার ভূমিকা
 - IPv6 নেটওয়ার্কে নেবার ডিসকভারি প্রোটোকল (NDP/) ব্যাখ্যা
