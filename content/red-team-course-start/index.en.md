@@ -1,10 +1,10 @@
 ---
-title: "Red Team Course"
+title: "Red Team Assessment Course: Evidence, Cleanup, and Reporting"
 date: 2026-09-12
-lastmod: 2026-09-17
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A structured red-team course that moves from objective and evidence design through reconnaissance, access, identity, persistence, movement, and reporting."
+description: "Design an authorized red-team assessment, review supplied control evidence, document cleanup, and prepare a finding with retest criteria."
 genre: ["Red Team", "Offensive Security", "Adversary Emulation", "Penetration Testing", "Active Directory"]
 tags: ["red team", "red teaming", "adversary emulation", "offensive security", "Cobalt Strike", "Active Directory", "lateral movement", "reporting", "red team course"]
 course_landing: true
@@ -66,6 +66,8 @@ Keep the **reader artifact** from each module. The next module uses it as an inp
 ### Review the Assessment Record
 
 For a document-only pass, start from approved exercise reports or the worked examples. Trace each observation to a source, owner and time window. Grade control prevention, detection, response and restoration separately. A stopped action and an action which produced no usable evidence require different findings. Close a remediation item only when the owner records the verification criteria and a result for the affected scope.
+
+**Review an incomplete exercise record.** The supplied report includes a prevention event at 10:04 UTC and a cleanup receipt at 10:25 UTC. The analyst queue export covers 10:15–10:30 UTC. Record the observed prevention event. Leave detection unverified because the export omits the original event window. Ask for the queue record covering the test and a post-cleanup inventory showing whether the temporary resources are gone.
 
 ## Prerequisites
 

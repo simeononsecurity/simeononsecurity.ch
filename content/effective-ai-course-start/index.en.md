@@ -1,10 +1,10 @@
 ---
-title: "Practical AI Workflow Course: ChatGPT and Coding Agents"
+title: "Practical AI Workflow Course: Coding, Testing, and Handoffs"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build a reliable AI workflow with ChatGPT, Claude, coding agents, AGENTS.md, MCP tools, context control, delegation, and verified results."
+description: "Use ChatGPT and coding agents to scope a task, test an edit in a local lab, and verify a fresh-session handoff against the source and output."
 educationallevel: "Beginner"
 genre: ["Artificial Intelligence", "Software Engineering", "Productivity"]
 tags: ["AI workflow course", "how to use AI effectively", "ChatGPT course", "Claude course", "Codex CLI", "Claude Code", "OpenCode", "MCP server", "AI agents", "context window management"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **A complete connected result** includes a code diff limited to the allowed files, passing tests, a default count of 4, valid JSON with two open and two done tasks, an error for an invalid format, and a fresh session naming the source and outcome. A configured tool or agent message alone does not pass a checkpoint.
 
 For the fresh handoff, ask the next session to name the lab file and requirement before opening the edit. Compare its answer with the recorded requirement, then check the three capstone outcomes against saved command output. If a capability was unavailable, show the substitute evidence and identify which connected checkpoint still needs verification.
+
+**Retest a handoff after a revision.** The handoff lists a passing JSON check, but its command log predates the final edit. Keep the checkpoint open. Run the same check against the final revision, record the command and exit code, and update the handoff so the next session sees which version passed.
 
 ## Continue After This Course
 

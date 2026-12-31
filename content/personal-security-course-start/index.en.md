@@ -1,10 +1,10 @@
 ---
-title: "Personal Security Course"
+title: "Personal Security Course: Protection and Recovery Exercises"
 date: 2026-09-30
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A twelve-module personal security course with beginner exercises, recovery tests, evidence records, safe pause points, and a final review for beginners."
+description: "Follow twelve beginner modules for account, device, and everyday security. Verify recovery and retest your controls with a redacted capstone record."
 genre: ["Personal Security", "Privacy", "Digital Hygiene", "Account Security", "Consumer Security", "Threat Modeling", "Data Protection"]
 tags: ["personal security course", "personal security", "digital security course", "privacy course", "personal cybersecurity", "security checklist course", "account security", "authentication module", "browser privacy", "email security", "secure messaging", "social media privacy", "home network security", "mobile device security", "computer security", "smart home privacy", "personal finance security", "social engineering defense", "physical security", "threat modeling", "security training", "free security course", "self-paced security course"]
 course_landing: true
@@ -157,6 +157,8 @@ Next review date:       2027-04-10
 - [ ] Recovery works without exposing secrets in the course notes
 - [ ] Controls fit the learner's threat model, authority, safety, and accessibility needs
 - [ ] Every provider-specific instruction includes a current source or check date
+
+**Retest after device replacement.** Suppose your password manager opens on the replacement device, but your offline recovery instructions name the retired device. Record the successful access check and leave recovery open. Update the instructions with the current recovery route, verify it without locking yourself out, and retain only the result and date in the capstone record.
 
 ## Retest Schedule
 

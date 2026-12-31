@@ -1,10 +1,10 @@
 ---
-title: "Resume Optimization Course"
+title: "Resume Optimization Course: Tailoring and Submission Practice"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Write a truthful resume, inspect PDF and Word files, and rehearse a submission with a fictional application packet."
+description: "Tailor a resume to a fictional posting, inspect the PDF and Word files, and reconcile a mock submission receipt with the intended application."
 genre: ["Career Development", "Resume Writing", "Job Search", "Professional Development", "Productivity"]
 tags: ["resume optimization", "ATS resume", "resume writing course", "beat ATS", "keyword optimization", "resume formatting", "cover letter", "job search course", "career development", "resume tips", "applicant tracking system", "resume course", "AI resume", "ATS Resume Improver", "resume keywords", "resume bullet points", "cover letter writing", "tailoring resume", "resume checklist", "interview preparation"]
 course_landing: true
@@ -39,6 +39,8 @@ Use this fictional packet in Modules 5, 7, 8, and 9 when you do not want to use 
 Tailor one master resume to the posting and keep one alternate version only when a distinct role family needs a different emphasis. The sample facts stay fixed; edits change order, wording, and emphasis, not experience or results.
 
 This packet resolves the earlier 3–4 base-version suggestion: start with one complete master, then maintain only the variants that serve distinct role families. Do not copy the same resume into several files without a clear audience and evidence-based change.
+
+**Trace a claim through both exports.** Suppose the master says Jordan completed A+ coursework, the PDF says “A+ certified,” and the DOCX lists the coursework. Find the unsupported claim and edit the source before exporting again. Reopen each file, check the corrected line, and confirm the filename and requisition in your mock submission record. A receipt records submission status. Your exported files supply the evidence for the claims.
 
 ______
 

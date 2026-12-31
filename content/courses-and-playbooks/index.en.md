@@ -31,14 +31,14 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 **Implementation courses** teach practical workflows rather than certification exam objectives.
 
-- #### [Resume Optimization Course](/resume-optimization-course-start/)
-- #### [Red Team Course](/red-team-course-start/)
-- #### [Personal Security Course](/personal-security-course-start/)
-- #### [Practical AI Workflow Course](/effective-ai-course-start/)
-- #### [AI Collaboration Implementation Course](/ai-collaboration-course-start/)
+- #### [Resume Optimization Course: Tailoring and Submission Practice](/resume-optimization-course-start/) {#resume-optimization-course}
+- #### [Red Team Assessment Course: Evidence, Cleanup, and Reporting](/red-team-course-start/) {#red-team-course}
+- #### [Personal Security Course: Protection and Recovery Exercises](/personal-security-course-start/) {#personal-security-course}
+- #### [Practical AI Workflow Course: Coding, Testing, and Handoffs](/effective-ai-course-start/) {#practical-ai-workflow-course}
+- #### [AI Collaboration Course: Review, Publication, and Recovery](/ai-collaboration-course-start/) {#ai-collaboration-implementation-course}
 - #### [Secure AI Agents and MCP Course with Policy Validation Labs](/secure-ai-agents-mcp-course-start/) {#secure-ai-agents-and-mcp-course}
 - #### [Local AI Course: Run, Benchmark, and Secure a Server](/local-ai-secure-server-course-start/) {#local-ai-from-first-model-to-secure-server}
-- #### [Hermes Agent and Local AI: Brokerized Agentic Workflow](/hermes-local-ai-broker-course-start/)
+- #### [Hermes Agent and Local AI Course: Private Broker and Routing](/hermes-local-ai-broker-course-start/) {#hermes-agent-and-local-ai-brokerized-agentic-workflow}
 - #### [Detection Engineering and Incident Response Course with Alert Tuning](/detection-engineering-incident-response-course-start/) {#detection-engineering-and-incident-response-course}
 - #### [Cloud IAM and Zero Trust Course: Policy and Revocation Labs](/cloud-iam-zero-trust-course-start/) {#cloud-iam-and-zero-trust-lab-course}
 - #### [Secure CI/CD Course: Supply Chain and Artifact Verification](/secure-cicd-course-start/) {#secure-cicd-and-software-supply-chains-course}

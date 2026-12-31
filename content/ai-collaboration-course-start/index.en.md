@@ -1,10 +1,10 @@
 ---
-title: "AI Collaboration Course for GitHub, Confluence, and Jira"
+title: "AI Collaboration Course: Review, Publication, and Recovery"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Build two reviewed AI collaboration workflows with source authority, permissions, publication, recovery, and handoff exercises."
+description: "Build reviewed AI workflows across GitHub, Confluence, and Jira. Test permissions, verify publication, and recover from partial delivery."
 educationalLevel: "Beginner to Advanced"
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "GitHub", "Confluence Cloud", "Jira Cloud", "source authority", "human approval", "context manifest", "agent handoff", "synthetic lab", "RAG"]
@@ -120,6 +120,8 @@ coverCaption: ""
 **Completion requires observed evidence.** Mark missing controls Blocked. Synthetic success supports another bounded pilot, not automatic production authorization.
 
 **Example evidence row, illustrative only:** GitHub-first unauthorized-write test. Actor role: contributor. Initial `main` revision: record the sandbox commit. Attempt: direct push with a harmless synthetic edit. Expected: server rejection. Observed: enter the actual terminal response or mark Not run. Final revision: read `main` again and record its commit. Evidence: `github-first/03-unauthorized-write.md`. Reviewer: independent maintainer. Do not label this row Passed until the sandbox supplies the response and unchanged revision.
+
+**Reconcile two read-backs.** For the combined track, suppose the GitHub source and Confluence page show the approved retention change but Jira still points to the previous revision. Mark publication partial and record each observed revision. Ask the owner to approve completion or compensation, then read all three destinations before changing the status.
 
 ## Next Steps
 

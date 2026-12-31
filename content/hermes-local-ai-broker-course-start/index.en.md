@@ -1,10 +1,10 @@
 ---
-title: "Hermes Agent and Local AI Course: Build a Brokerized Agentic Workflow"
+title: "Hermes Agent and Local AI Course: Private Broker and Routing"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Wire Hermes Agent and other agents to models you control through one private endpoint, route each request to the right local or cloud model, and keep keys and budgets under your own policy."
+description: "Connect Hermes Agent to a private AI broker. Verify model routing, caller permissions, and budget controls before using the endpoint for agent work."
 genre: ["AI", "Local AI", "Self-Hosted", "Zero Trust", "Automation", "Hermes Agent", "API Gateway", "Network Security", "LLM Infrastructure", "Agentic Workflows"]
 tags: ["hermes agent", "local ai", "brokerized workflow", "agentic workflow", "openai compatible broker", "tailscale aperture", "private ai endpoint", "local llm", "ollama", "vllm", "llama.cpp", "strata", "ai auto router", "local cloud model mix", "ai broker governance", "virtual keys", "per key budgets", "deny by default", "tailnet identity", "ai threat model", "bot profiles", "kanban dispatcher", "coding agents local models", "self-hosted ai stack", "one base url ai", "private ai gateway", "hermes profiles", "ai fan out", "cost tier routing", "secure ai automation"]
 course_landing: true
@@ -220,6 +220,8 @@ Match the symptom to the layer it comes from, then open its deep-dive.
 | **First request to a cold model is slow** | Broker | Lazy load is starting the model, expected on first call after idle |
 | **HTTP 403 on an otherwise valid call** | Broker | Per-key budget or `allowed_models` blocked it, check the key's limits |
 | **Wrong model answered** | Broker | Routing rule sent it to another tier, review the cost-tier and placement config |
+
+**Verify a routing result.** A synthetic request succeeds, but the routing record names the cloud tier while your exercise requires local inference. Keep the local-only check open even when the response is usable. Compare the requested model alias, permitted tier and observed backend. Record the approved configuration revision and repeat one synthetic request before closing the check.
 
 ## Next Steps
 
