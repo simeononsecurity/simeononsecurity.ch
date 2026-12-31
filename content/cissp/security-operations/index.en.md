@@ -81,7 +81,17 @@ You control how systems are built and changed so they stay secure and consistent
 
 - **Provisioning** deploys systems from a known-good template.
 - **Baselining** defines a secure standard configuration every system must meet.
-- **Automation** enforces the baseline at scale so manual drift cannot creep in. Tools like Ansible keep systems in their desired state, as covered in [Ansible for beginners](/articles/ansible-for-beginners/).
+- **Automation** checks or enforces the baseline at scale for devices and settings within its scope. Tools like Ansible help maintain the desired state, as covered in [Ansible for beginners](/articles/ansible-for-beginners/).
+
+### Reconcile a baseline report
+
+**April 2024 and April 2027, objective 7.3.** A team provisions 20 kiosks from an approved image. The current baseline requires a five-minute screen lock. An automated comparison reports 16 matches, two ten-minute settings and two missing reports. One ten-minute setting has an approved exception through Friday. Today is Thursday.
+
+*How many kiosks match the baseline?* **16 of 20, or 80%.** The exception authorizes a temporary difference. The two silent kiosks have unknown status. Automation checks only the settings and devices within its reach.
+
+1. Compare the inventory with the reporting devices. Restore reporting on the two silent kiosks and check their actual settings.
+2. Correct the unapproved difference through change control. Verify the lock activates after five idle minutes on the affected kiosk.
+3. Check the exception again at expiry. If both silent kiosks match and the correction passes, report **19 matches and one active exception** before expiry. Require a fresh result after expiry before reporting all 20 as compliant.
 
 ## Foundational Operations Concepts
 

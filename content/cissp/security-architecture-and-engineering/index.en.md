@@ -47,6 +47,20 @@ The difference between **fail-secure** and **fail-safe** is an exam favorite. *F
 
 Remember **Bell-LaPadula** with "no write down" (the *Star Property*) protects secrets from leaking to lower levels. **Biba** flips it: "no write up" stops low-integrity data from corrupting trusted data. The **Star Model** notation (the * property) shows up in both, so read the question to see whether it asks about confidentiality or integrity.
 
+### Check a transfer against two labels
+
+**April 2024 and April 2027, objective 3.2.** A reporting process has a **confidential** sensitivity label and a **low** integrity label. Public ranks below confidential. The process must satisfy both Bell-LaPadula and strict Biba. Assume ordinary access permissions allow each write.
+
+*Where should the process save a draft?* Check the destination against each label separately.
+
+| Destination | Confidentiality check | Integrity check | Decision |
+|---|---|---|---|
+| Public, low integrity | Write down | Same level | Deny under the Bell-LaPadula star property |
+| Confidential, high integrity | Same level | Write up | Deny under strict Biba |
+| Confidential, low integrity | Same level | Same level | Allow the draft |
+
+**Retest.** Raising the public destination to confidential resolves the disclosure concern. Raising its integrity label as well would block the write again. Changing a destination label gives the draft no additional assurance.
+
 ## Security Capabilities of Information Systems
 
 Hardware and firmware enforce security the operating system alone cannot.

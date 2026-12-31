@@ -1,10 +1,10 @@
 ---
-title: "ISC2 CISSP Course: April 2024 and April 2027 Outlines"
+title: "ISC2 CISSP Course and Cases: April 2024 and April 2027"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study eight CISSP domains with worked decisions and separate 62-objective reviews for April 2024 and April 2027."
+description: "Study eight CISSP domains and both exam outlines. Practice security-label decisions, access enforcement, and configuration review."
 genre: ["ISC2 CISSP Course", "Cybersecurity Certification", "Security Management", "Security Architecture", "Risk Management", "ISC2 Certification", "Information Security", "Security Operations", "Network Security", "Identity Management"]
 tags: ["ISC2 CISSP", "CISSP", "security and risk management", "asset security", "security architecture", "network security", "identity and access management", "security assessment", "security operations", "software development security", "cryptography", "risk management", "ISC2 certification"]
 course_landing: true
@@ -34,6 +34,8 @@ The **ISC2 CISSP** covers security design, engineering, and management across ei
 For an exam through April 14, 2027, use the April 2024 crosswalk and review. For an exam from April 15, 2027, use the [April 2027 lesson checks and revised weights](#prepare-for-the-april-2027-cissp-outline) and the [April 2027 Objective Review](/cissp-april-2027-practice-test/). Compare subordinate tasks with the [ISC2 exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 The [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) adds one scenario for each of the 62 numbered objectives. The questions use the April 2024 outline and include a defensive incident triage example for objective 3.7.
+
+Use the [information transfer case](/cissp/security-architecture-and-engineering/#check-a-transfer-against-two-labels), [access enforcement case](/cissp/identity-and-access-management/#reconcile-an-access-decision-with-the-result), and [configuration review case](/cissp/security-operations/#reconcile-a-baseline-report) with either outline. The access case identifies where April 2027 adds explicit authorization coverage.
 
 ## Practice Test Scope
 

@@ -148,6 +148,19 @@ WebAuthn lets a relying party register and verify a public-key credential scoped
 
 *Does a successful sign-in prove the application enforces the support role?* **Test authentication and authorization separately (5.6).** In a test account, sign in with the enrolled passkey. Verify access to assigned equipment status and a denial for an unrelated billing record. Match both results to the account, requested resource and time in the audit log.
 
+### Reconcile an access decision with the result
+
+**April 2024 and April 2027.** Both outlines cover authorization mechanisms in **5.4**. April 2024 calls **5.6** authentication systems. April 2027 explicitly includes authorization in **5.6** and names **Risk-Adaptable Access Control (RAdAC)** in **5.4**.
+
+A dispatcher signs in successfully during a storm exercise. A fixed rule prohibits downloads on shared terminals. The emergency policy weighs rescue urgency against device risk and permits supervised viewing of a synthetic route list. The download restriction still applies.
+
+| Request | Policy decision point | Observed result at the application |
+|---|---|---|
+| A, supervised view | Permit | Route list appears |
+| B, download | Deny | A file containing the routes reaches the terminal |
+
+*Does the application pass?* **No.** The risk decision permits viewing only. The policy decision for B was correct, but the enforcement point failed to stop delivery. Hold the release. Match both request IDs to the decision and delivery logs. After correction, repeat both requests and require a working view with no file delivered for B.
+
 ## Next Steps
 
 With identity controlled, continue to [Security Assessment and Testing](/cissp/security-assessment-and-testing/) to verify access controls work, then [Security Operations](/cissp/security-operations/) to run them day to day. Review the network controls in [Communication and Network Security](/cissp/communication-and-network-security/) and return to the [ISC2 CISSP Course](/cissp-start/).
