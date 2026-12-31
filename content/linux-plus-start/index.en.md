@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Linux+ V8 (XK0-006) Course and Administration Labs"
+title: "CompTIA Linux+ XK0-006: Administration and Automation Labs"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practice the 29 Linux+ XK0-006 objectives with an Ubuntu 24.04 lab. Verify restored files, hard links, file modes, and service behavior."
+description: "Practice the 29 Linux+ XK0-006 objectives with Ubuntu 24.04 labs for file recovery, permissions, service checks, and Python interpreter compatibility."
 genre: ["CompTIA Linux+ Course", "Linux Certification", "System Administration", "Linux Security", "Shell Scripting", "CompTIA Certification", "DevOps", "Container Technologies", "Linux Troubleshooting", "Open Source"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux", "system administration", "shell scripting", "bash", "security", "containers", "Docker", "Kubernetes", "automation", "troubleshooting", "file systems", "permissions", "networking", "CompTIA certification", "open source"]
 course_landing: true
@@ -87,6 +87,8 @@ Use the [storage performance worksheet](/linux-plus/linux-system-management/#com
 In the [hard-link restore lab](/linux-plus/linux-system-management/#preserve-hard-links-during-a-restore-16), compare file contents and inode identity. Record which restore preserves both names as links to the same file.
 
 In the [file creation exercise](/linux-plus/linux-security/#verify-permissions-on-new-and-existing-files-33), compare a file created under the old mask with new files and directories. Check the effective mode before treating a path as shared.
+
+In the [Python interpreter exercise](/linux-plus/scripting-containers-automation/#verify-the-target-python-interpreter-43), distinguish a script that needs a newer runtime from a successful run that reports a hold.
 
 ## Check Your Work
 

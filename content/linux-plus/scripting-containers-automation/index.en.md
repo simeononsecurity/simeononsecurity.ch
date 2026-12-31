@@ -1,9 +1,10 @@
 ---
 title: "Linux+ XK0-006 Automation, Orchestration, and Scripting"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master scripting, containers, and automation for the CompTIA Linux+ XK0-006 exam. Learn Bash scripting, regex with grep, sed, and awk, Git, Docker, Podman, Kubernetes, Ansible, and IaC with real examples."
+description: "Practice Bash, text processing, and Python compatibility for Linux+ XK0-006. Review Git, containers, and infrastructure automation."
 genre: ["CompTIA Linux+ Course", "Shell Scripting", "Containers", "Automation", "DevOps", "Docker", "Kubernetes", "Ansible", "Infrastructure as Code", "Linux Certification"]
 tags: ["CompTIA Linux+", "XK0-006", "Bash scripting", "regular expressions", "grep", "sed", "awk", "JSON", "YAML", "Git", "Docker", "Podman", "Kubernetes", "Ansible", "Infrastructure as Code", "automation", "containers"]
 cover: "/img/cover/comptia-linux-scripting-containers-automation-2.webp"
@@ -17,7 +18,7 @@ coverCaption: "Practice automation and scripting for Linux+ XK0-006"
 
 ## Bash Scripting
 
-Every script starts with a **shebang** that names the interpreter:
+For a Bash script you run directly, start with a **shebang** naming the interpreter:
 
 ```bash
 #!/usr/bin/env bash
@@ -491,6 +492,62 @@ A backup report lists two attempts. Each attempt uses a **dictionary** with a fi
 **Built-in modules** such as **`sys`** ship inside the interpreter. Use **`sys`** for access to command arguments and a standard library module such as **`json`** for report serialization. Add external packages to the project’s virtual environment only when needed.
 
 **Check.** A report contains the string `"false"` instead of the Boolean `False`. A nonempty string evaluates as true in a simple truth test. Reject a wrongly typed field before counting successes. *Verify the supported Python 3 version, use four spaces per indentation level under PEP 8 and test invalid input alongside the successful report.*
+
+### Verify the target Python interpreter (4.3)
+
+A dry-run job needs to distinguish an accepted restore plan from a plan awaiting review. Its script uses `match`, which Python introduced in 3.10. A scheduled job and an interactive shell might resolve different Python executables. Test the interpreter the job will run. [Python 3.10 language changes](https://docs.python.org/3/whatsnew/3.10.html#structural-pattern-matching)
+
+Save this file as `report_state.py` in a disposable lab folder. The script reads a supplied status and changes no system state.
+
+```python
+import sys
+
+
+def main():
+    if len(sys.argv) != 2:
+        print("Supply one status: ready or review", file=sys.stderr)
+        return 2
+
+    match sys.argv[1]:
+        case "ready":
+            print("READY: plan accepted")
+            return 0
+        case "review":
+            print("HOLD: plan needs review", file=sys.stderr)
+            return 1
+        case _:
+            print("ERROR: unknown status", file=sys.stderr)
+            return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+In the lab folder, use a Bash session and run each check:
+
+```bash
+command -v python3
+python3 --version
+python3 report_state.py ready
+printf 'exit=%s\n' "$?"
+python3 report_state.py review
+printf 'exit=%s\n' "$?"
+python3 report_state.py unexpected
+printf 'exit=%s\n' "$?"
+```
+
+| Input on Python 3.10 or later | Expected output | Exit code |
+|---|---|---|
+| `ready` | `READY: plan accepted` | `0` |
+| `review` | `HOLD: plan needs review` | `1` |
+| `unexpected` | `ERROR: unknown status` | `2` |
+
+If your lab already has a Python 3.9 interpreter, run the same file with its explicit path. Expect a `SyntaxError` before any of the three application messages. This is an interpreter compatibility failure. A `HOLD` on a compatible interpreter is a review result. Record the path and version alongside the output so the next operator knows which failure occurred.
+
+Check maintenance status before choosing a runtime for deployment. Python 3.10 meets the script's syntax requirement and reached upstream end of life in October 2026. A Linux distribution might maintain its own package on a different schedule. Record the release series and check the support dates for the package you plan to run. [Python release status](https://devguide.python.org/versions/)
+
+A virtual environment inherits the interpreter used to create it. If the scheduled job points to Python 3.9, select an approved supported interpreter or revise and retest the script for the required runtime. Re-run all three inputs with the executable specified in the job. Keep the system's Python selection in place.
 
 ## Review a Deployment and Its Inputs (4.1 to 4.5)
 
