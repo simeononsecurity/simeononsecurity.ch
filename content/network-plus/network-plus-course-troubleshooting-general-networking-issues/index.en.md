@@ -1,10 +1,10 @@
 ---
 title: "CompTIA Network+ N10-009: Network Issues"
 date: 2023-07-30
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through switching and routing loops, rogue DHCP, a controlled fault, saved evidence, and recovery proof."
+description: "Practice N10-009 network troubleshooting with switching and routing faults, DHCP checks, and an IPv6 return-path exercise."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Issues", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_image_depicting_interconnected_network.webp"
@@ -274,6 +274,38 @@ A workstation on VLAN 10 has an address from the server subnet. The mask and gat
 ### Compare packet loss with jitter (objective 5.4)
 
 An application sends 100 numbered media packets. The receiver logs 96 unique packets by the agreed deadline. The observed loss for this window is **4%**. Confirm the measurement window and check for late arrivals before assigning the cause. Another stream delivers every packet but alternates between 15 ms and 85 ms of delay. The second stream has delay variation even with zero observed loss. Compare queue drops, path delay and radio retries over the same interval.
+
+### Verify an IPv6 return path (objectives 2.1 and 5.3)
+
+The [course baseline](/network-plus-start/#progressive-n10-009-lab) tests the R2 loopback over IPv4. Its address plan reserves an IPv6 transit address for R2. Run this optional IPv6 extension on a separate project copy. Keep the original three-fault final on the IPv4 baseline.
+
+Assign PC-A `2001:db8:10::10/64` with gateway `2001:db8:10::1`. Leave its IPv4 settings in place. R1 already has that IPv6 campus gateway and its transit address `2001:db8:255::1/64`. Configure R2's reserved transit address and add a separate IPv6 loopback address. Each router needs a route to the other end's test network.
+
+```text
+R2(config)# ipv6 unicast-routing
+R2(config)# interface g0/0
+R2(config-if)# ipv6 address 2001:db8:255::2/64
+R2(config-if)# exit
+R2(config)# interface loopback0
+R2(config-if)# ipv6 address 2001:db8:200::1/128
+R2(config-if)# exit
+R2(config)# ipv6 route 2001:db8:10::/64 2001:db8:255::1
+
+R1(config)# ipv6 route 2001:db8:200::1/128 2001:db8:255::2
+```
+
+In the extension, verify the client reaches its IPv6 gateway, R1 reaches R2's transit address, and the client reaches R2's IPv6 loopback. Compare `show ipv6 route` on both routers. The forward lookup on R1 should use the loopback host route. The reply lookup on R2 should use the campus route to R1.
+
+**Test the return path.** In this isolated copy, remove only the R2 IPv6 campus route with its exact `no ipv6 route` form. Confirm R2 has no other route to PC-A's IPv6 address. Predict the outcomes before using the supplied result below.
+
+| Test | Expected evidence with the return route missing |
+|---|---|
+| PC-A to its IPv6 gateway | Passes within VLAN 10. |
+| R1 transit to the R2 IPv6 transit address | Passes on the directly connected IPv6 link. |
+| PC-A to R2's IPv6 loopback | The forward route remains installed. R2 lacks a route for the reply, so PC-A receives no reply. |
+| PC-A to R2's IPv4 loopback | The original IPv4 test still passes. |
+
+Restore the R2 IPv6 campus route and repeat the IPv6 loopback check from PC-A. Compare the lookup in each direction and repeat the original IPv4 test. Record a worksheet prediction or an observed simulator result, with the simulator version for an observed run. [Cisco IOS IPv6 route command](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipv6/command/ipv6-cr-book/ipv6-i4.html)
 
 ## Next Steps
 

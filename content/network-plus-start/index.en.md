@@ -3,7 +3,7 @@ title: "CompTIA Network+ N10-009 Course and Troubleshooting Labs"
 date: 2023-07-28
 toc: true
 draft: false
-description: "Prepare for Network+ N10-009 with progressive labs, a three-fault practical final, and a supplied-evidence path for reading packet and routing records."
+description: "Practice N10-009 troubleshooting with progressive labs, a three-fault final, supplied transcripts, and an IPv6 return-path exercise."
 lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "network lab", "networking concepts", "network implementation", "network operations", "network security", "network troubleshooting", "exam prep"]
@@ -311,6 +311,8 @@ Internet cloud
 | **R1 to R2** | `10.255.0.0/30` | `2001:db8:255::/64` | R1 `.1`, R2 `.2` |
 
 The `2001:db8::/32` block is reserved for documentation. The lab uses it to avoid collisions with real IPv6 assignments.
+
+The baseline verifies IPv4 connectivity to R2. Its reserved IPv6 transit address is configured in the optional [IPv6 return-path exercise](/network-plus/network-plus-course-troubleshooting-general-networking-issues/#verify-an-ipv6-return-path-objectives-21-and-53), using a separate project copy.
 
 ### Obtain Packet Tracer legally
 
