@@ -39,9 +39,9 @@ Draadloze netwerken maken gebruik van verschillende frequenties, elk met hun eig
 
 ### Frequenties en bereik
 
-- 2,4GHz**: Deze frequentie wordt veel gebruikt en biedt een beter bereik over langere afstanden. Deze frequentie is echter gevoeliger voor interferentie van andere apparaten, zoals magnetrons en draadloze telefoons.
+- **2,4GHz**: Deze frequentie wordt veel gebruikt en biedt een beter bereik over langere afstanden. Deze frequentie is echter gevoeliger voor interferentie van andere apparaten, zoals magnetrons en draadloze telefoons.
 
-- 5GHz**: De 5GHz-frequentie biedt hogere gegevenssnelheden en minder interferentie vergeleken met 2,4GHz. Het bereik is echter kleiner door de hogere demping van signalen op deze frequentie.
+- **5GHz**: De 5GHz-frequentie biedt hogere gegevenssnelheden en minder interferentie vergeleken met 2,4GHz. Het bereik is echter kleiner door de hogere demping van signalen op deze frequentie.
 
 ### Kanalen
 
@@ -61,7 +61,7 @@ Draadloze netwerken zijn afhankelijk van verschillende componenten, waaronder an
 
 Draadloze netwerken gebruiken verschillende soorten antennes om signalen te verzenden en te ontvangen. De twee meest gebruikte types zijn:
 
-- Omni-antennes**: Omni-directionele antennes stralen signalen uit in alle richtingen, waardoor ze geschikt zijn om dekking te bieden over een groot gebied.
+- **Omni-antennes**: Omni-directionele antennes stralen signalen uit in alle richtingen, waardoor ze geschikt zijn om dekking te bieden over een groot gebied.
 
 - **Directioneel**: Directionele antennes richten signalen in een specifieke richting, waardoor verbindingen met een groter bereik in een bepaalde richting mogelijk zijn.
 
@@ -81,9 +81,9 @@ De Service Set Identifier (SSID) is een unieke identificatie die het ene draadlo
 
 - **Extended Service Set (ESS)**: Een ESS bestaat uit meerdere AP's die onderling verbonden zijn om een enkel logisch netwerk te vormen.
 
-- Onafhankelijke basisserviceset (Ad-hoc)**: Met ad-hocnetwerken kunnen apparaten directe verbindingen tot stand brengen zonder dat er een AP nodig is.
+- **Onafhankelijke basisserviceset (Ad-hoc)**: Met ad-hocnetwerken kunnen apparaten directe verbindingen tot stand brengen zonder dat er een AP nodig is.
 
-- Roaming**: Roaming stelt apparaten in staat om naadloos te wisselen tussen AP's binnen dezelfde ESS zonder de connectiviteit te verliezen.
+- **Roaming**: Roaming stelt apparaten in staat om naadloos te wisselen tussen AP's binnen dezelfde ESS zonder de connectiviteit te verliezen.
 
 ______
 

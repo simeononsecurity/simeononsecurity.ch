@@ -39,7 +39,7 @@ Sieci bezprzewodowe wykorzystują różne częstotliwości, z których każda ma
 
 ### Częstotliwości i zasięg
 
-- 2,4 GHz**: Ta częstotliwość jest powszechnie używana i zapewnia lepszy zasięg na większych odległościach. Jest ona jednak bardziej podatna na zakłócenia ze strony innych urządzeń, takich jak kuchenki mikrofalowe i telefony bezprzewodowe.
+- **2,4 GHz**: Ta częstotliwość jest powszechnie używana i zapewnia lepszy zasięg na większych odległościach. Jest ona jednak bardziej podatna na zakłócenia ze strony innych urządzeń, takich jak kuchenki mikrofalowe i telefony bezprzewodowe.
 
 - **5GHz**: Częstotliwość 5 GHz oferuje wyższą szybkość transmisji danych i mniejsze zakłócenia w porównaniu do częstotliwości 2,4 GHz. Ma jednak krótszy zasięg ze względu na wyższe tłumienie sygnałów na tej częstotliwości.
 
@@ -61,9 +61,9 @@ Sieci bezprzewodowe opierają się na różnych komponentach, w tym antenach, st
 
 Sieci bezprzewodowe wykorzystują różne typy anten do przesyłania i odbierania sygnałów. Dwa popularne typy to:
 
-- Omni**: Anteny dookólne emitują sygnały we wszystkich kierunkach, dzięki czemu nadają się do zapewnienia zasięgu na dużym obszarze.
+- **Omni**: Anteny dookólne emitują sygnały we wszystkich kierunkach, dzięki czemu nadają się do zapewnienia zasięgu na dużym obszarze.
 
-- Kierunkowe**: Anteny kierunkowe skupiają sygnały w określonym kierunku, umożliwiając połączenia o większym zasięgu w danym kierunku.
+- **Kierunkowe**: Anteny kierunkowe skupiają sygnały w określonym kierunku, umożliwiając połączenia o większym zasięgu w danym kierunku.
 
 ### Standardy szyfrowania
 
@@ -83,7 +83,7 @@ Identyfikator zestawu usług (SSID) to unikalny identyfikator, który odróżnia
 
 - **Independent Basic Service Set (Ad-hoc)**: Sieci ad-hoc umożliwiają urządzeniom nawiązywanie bezpośrednich połączeń bez konieczności korzystania z punktu dostępowego.
 
-- Roaming**: Roaming umożliwia urządzeniom płynne przełączanie się między punktami dostępowymi w ramach tego samego ESS bez utraty łączności.
+- **Roaming**: Roaming umożliwia urządzeniom płynne przełączanie się między punktami dostępowymi w ramach tego samego ESS bez utraty łączności.
 
 ______
 

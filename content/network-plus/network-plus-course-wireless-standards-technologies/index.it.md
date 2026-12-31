@@ -83,7 +83,7 @@ Il Service Set Identifier (SSID) è un identificatore unico che distingue una re
 
 - **Independent Basic Service Set (Ad-hoc)**: Le reti ad-hoc consentono ai dispositivi di stabilire connessioni dirette senza la necessità di un AP.
 
-- Roaming**: Il roaming consente ai dispositivi di passare senza problemi da un AP all'altro all'interno dello stesso ESS senza perdere la connettività.
+- **Roaming**: Il roaming consente ai dispositivi di passare senza problemi da un AP all'altro all'interno dello stesso ESS senza perdere la connettività.
 
 ______
 

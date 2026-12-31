@@ -39,9 +39,9 @@ Les réseaux sans fil utilisent différentes fréquences, chacune ayant ses prop
 
 ### Fréquences et portée
 
-- 2,4 GHz** : Cette fréquence est largement utilisée et offre une meilleure couverture sur de plus longues distances. Cependant, elle est plus sensible aux interférences provenant d'autres appareils, tels que les micro-ondes et les téléphones sans fil.
+- **2,4 GHz** : Cette fréquence est largement utilisée et offre une meilleure couverture sur de plus longues distances. Cependant, elle est plus sensible aux interférences provenant d'autres appareils, tels que les micro-ondes et les téléphones sans fil.
 
-- 5GHz** : La fréquence 5GHz offre des débits de données plus élevés et réduit les interférences par rapport à la fréquence 2,4GHz. Cependant, sa portée est plus courte en raison de l'atténuation plus importante des signaux à cette fréquence.
+- **5GHz** : La fréquence 5GHz offre des débits de données plus élevés et réduit les interférences par rapport à la fréquence 2,4GHz. Cependant, sa portée est plus courte en raison de l'atténuation plus importante des signaux à cette fréquence.
 
 ### Canaux
 
@@ -83,7 +83,7 @@ Le SSID (Service Set Identifier) est un identifiant unique qui distingue un rés
 
 - **Ensemble de services de base indépendants (Ad-hoc)** : Les réseaux ad hoc permettent aux appareils d'établir des connexions directes sans avoir besoin d'un point d'accès.
 
-- Itinérance** : L'itinérance permet aux appareils de passer d'un point d'accès à l'autre au sein d'un même ESS sans perdre la connectivité.
+- **Itinérance** : L'itinérance permet aux appareils de passer d'un point d'accès à l'autre au sein d'un même ESS sans perdre la connectivité.
 
 ______
 

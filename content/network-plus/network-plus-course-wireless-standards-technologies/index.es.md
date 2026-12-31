@@ -39,9 +39,9 @@ Las redes inalámbricas utilizan diferentes frecuencias, cada una con sus caract
 
 ### Frecuencias y alcance
 
-- 2,4GHz**: Esta frecuencia es ampliamente utilizada y proporciona una mejor cobertura en distancias más largas. Sin embargo, es más susceptible a las interferencias de otros dispositivos, como microondas y teléfonos inalámbricos.
+- **2,4GHz**: Esta frecuencia es ampliamente utilizada y proporciona una mejor cobertura en distancias más largas. Sin embargo, es más susceptible a las interferencias de otros dispositivos, como microondas y teléfonos inalámbricos.
 
-- 5GHz**: La frecuencia de 5 GHz ofrece una mayor velocidad de transmisión de datos y menos interferencias que la de 2,4 GHz. Sin embargo, tiene un alcance menor debido a la mayor atenuación de las señales en esta frecuencia.
+- **5GHz**: La frecuencia de 5 GHz ofrece una mayor velocidad de transmisión de datos y menos interferencias que la de 2,4 GHz. Sin embargo, tiene un alcance menor debido a la mayor atenuación de las señales en esta frecuencia.
 
 ### Canales
 
@@ -63,7 +63,7 @@ Las redes inalámbricas utilizan diferentes tipos de antenas para transmitir y r
 
 - **Omni**: Las antenas omnidireccionales irradian señales en todas direcciones, por lo que son adecuadas para proporcionar cobertura en una zona amplia.
 
-- Direccionales**: Las antenas direccionales enfocan las señales en una dirección específica, lo que permite conexiones de mayor alcance en una dirección concreta.
+- **Direccionales**: Las antenas direccionales enfocan las señales en una dirección específica, lo que permite conexiones de mayor alcance en una dirección concreta.
 
 ### Estándares de encriptación
 
@@ -71,7 +71,7 @@ Garantizar la seguridad de las redes inalámbricas es crucial. Los estándares d
 
 - **Acceso WiFi Protegido (WPA)/WPA2 Personal**: Estos estándares de cifrado utilizan el Estándar de Cifrado Avanzado (AES) o el Protocolo de Integridad de Clave Temporal (TKIP) para proteger las comunicaciones de red para uso personal.
 
-- WPA/WPA2 Enterprise**: Este estándar de cifrado, que utiliza AES o TKIP, se utiliza habitualmente en entornos empresariales y proporciona mecanismos de seguridad y autenticación mejorados.
+- **WPA/WPA2 Enterprise**: Este estándar de cifrado, que utiliza AES o TKIP, se utiliza habitualmente en entornos empresariales y proporciona mecanismos de seguridad y autenticación mejorados.
 
 ### Configuraciones SSID
 
@@ -79,11 +79,11 @@ El identificador de conjunto de servicios (SSID) es un identificador único que 
 
 - **Conjunto básico de servicios (BSS)**: Un BSS representa un único punto de acceso (AP) y los dispositivos cliente asociados.
 
-- Conjunto de servicios ampliado (ESS)**: Un ESS consiste en múltiples AP interconectados para formar una única red lógica.
+- **Conjunto de servicios ampliado (ESS)**: Un ESS consiste en múltiples AP interconectados para formar una única red lógica.
 
-- Conjunto de servicios básicos independientes (Ad-hoc)**: Las redes ad-hoc permiten a los dispositivos establecer conexiones directas sin necesidad de un AP.
+- **Conjunto de servicios básicos independientes (Ad-hoc)**: Las redes ad-hoc permiten a los dispositivos establecer conexiones directas sin necesidad de un AP.
 
-- Itinerancia**: La itinerancia permite a los dispositivos cambiar sin problemas entre AP dentro del mismo ESS sin perder la conectividad.
+- **Itinerancia**: La itinerancia permite a los dispositivos cambiar sin problemas entre AP dentro del mismo ESS sin perder la conectividad.
 
 ______
 
