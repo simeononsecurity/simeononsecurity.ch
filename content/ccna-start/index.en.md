@@ -1,9 +1,9 @@
 ---
-title: "Cisco CCNA 200-301 v1.1 and v2.0 Course and Labs"
+title: "Cisco CCNA 200-301 Course: v1.1 and v2.0 Labs and Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Build a CCNA 200-301 Packet Tracer network. Practice v1.1 and v2.0 topics with routing, interface counters, and wireless client records."
+description: "Build a CCNA 200-301 Packet Tracer network or diagnose supplied records. Practice v1.1 and v2.0 switching, routing, and access checks."
 lastmod: 2026-12-31
 genre: ["Cisco CCNA Course", "Networking Certification", "Network Fundamentals", "Routing and Switching", "Network Security", "Cisco Certification", "IP Connectivity", "Network Automation", "Wireless Networking", "IT Networking"]
 tags: ["Cisco CCNA", "200-301", "networking", "routing", "switching", "OSPF", "VLANs", "spanning tree", "subnetting", "IPv4", "IPv6", "NAT", "DHCP", "DNS", "ACLs", "network security", "wireless", "automation", "Ansible", "SDN", "Cisco certification"]
@@ -65,6 +65,18 @@ Use the [route prediction worksheet](/ccna/ip-connectivity-routing-ospf-static-r
 Save a clean copy. Ask another person to insert one fault, or insert the following yourself and hide the answer until diagnosis: change S2's trunk native VLAN, shut R1's link to R2, or place a deny ACL before an intended permit. For each fault, record the baseline, symptom, affected path, two candidate causes, the command or packet test, the observed result, one correction, and the restored result. Then restore the clean project.
 
 Pass when PC-A reaches its default gateway, PC-B reaches its default gateway, an allowed PC reaches SRV1, a denied flow fails for the intended ACL reason, and the evidence points to the actual fault rather than a guess. Explain what your simulator did not verify. Review the [Cisco CCNA practice test](/ccna-practice-test/) and the [official exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) for theory gaps.
+
+### Diagnose the final using supplied records
+
+Use the completed routing and ACL checkpoints as the reference states. Each row describes a separate simulated incident. Predict the smallest correction and write two positive checks and one limit for the resulting evidence.
+
+| Fault record | Diagnosis and retest |
+|---|---|
+| S1 reports native VLAN 99 on the uplink. S2 reports native VLAN 1 on the opposite end. The IPv4 client tests in tagged VLANs 10 and 20 still pass in this record. | The inter-switch native VLANs disagree. Compare and restore the intended native VLAN on both ends. Check the reported native VLAN and forwarding state per required VLAN. The tagged client results leave the treatment of untagged traffic unresolved. |
+| R1's transit interface reports administratively down. PC-A reaches its VLAN gateway and the OSPF neighbor record on R1 is empty. | Restore the intended interface state. Check link and neighbor recovery, the learned route to SRV1, and reachability from the client. An interface reporting up leaves the neighbor and installed route checks open. |
+| Lab 5's VLAN 20 inbound ACL has a broad deny before the rules for the lab. PC-B's HTTP and ping to SRV1 fail. Its ping reaches the intended R1 interface, and the simulated ACL records a match on the broad deny. PC-A's HTTP succeeds. | Restore the Lab 5 list and verify it is attached in the intended direction. PC-B should regain ping and remain denied HTTP for the specific HTTP rule. PC-A should retain HTTP. |
+
+For the third row, use the [Lab 5 evidence matrix](/ccna/security-fundamentals-acls-vpn-layer2-security/#lab-5-prove-an-acl-decision) to compare an intentional deny with the fault. Label these three records `supplied` in your submission. Record actual service recovery and cleanup only after observing them in the lab. [Cisco access list guide](https://www.cisco.com/c/en/us/support/docs/security/ios-firewall/23602-confaccesslists.html) · [Cisco spanning tree troubleshooting](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/28943-170.html)
 
 For an exam date on or after February 3, 2027, use Cisco's [v2.0 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf) and the v2.0 lesson crosswalk below. Browse the [course index](/courses-and-playbooks/) for related paths.
 
