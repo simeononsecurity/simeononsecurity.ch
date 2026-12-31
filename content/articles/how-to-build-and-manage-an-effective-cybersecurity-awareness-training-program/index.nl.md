@@ -1,7 +1,7 @@
 ---
 title: "Een effectief bewustwordingsprogramma voor cyberbeveiliging opbouwen"
 date: 2023-02-18
-lastmod: 2026-11-15
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Leer hoe je een effectief cyberbewustzijnstrainingsprogramma opzet en beheert dat het risico op cyberaanvallen vermindert en gevoelige gegevens beschermt."
@@ -100,7 +100,7 @@ ______
 
 ### 4. Houd de training actueel
 
-Cyberbeveiligingsbedreigingen en -risico's veranderen voortdurend en het is essentieel om **de training actueel te houden**. Organisaties moeten het trainingsmateriaal regelmatig herzien en bijwerken om ervoor te zorgen dat het de nieuwste cyberbeveiligingsrisico's en best practices weerspiegelt. Dit kan ervoor zorgen dat het trainingsprogramma effectief blijft in het voorkomen van cyberaanvallen.
+Cyberbeveiligingsbedreigingen en -risico's veranderen voortdurend en het is essentieel om **de training actueel te houden**. Organisaties moeten het trainingsmateriaal regelmatig herzien en bijwerken, zodat het aansluit bij actuele cyberbeveiligingsrisico's en aanbevolen werkwijzen. Dit kan ervoor zorgen dat het trainingsprogramma effectief blijft in het voorkomen van cyberaanvallen.
 
 ______
 
