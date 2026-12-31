@@ -1,7 +1,7 @@
 ---
 title: "Windowsで累積セキュリティ更新プログラムをインストールする"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Windowsで累積セキュリティ更新プログラムをインストールし、推奨手順に従ってシステムをサイバー攻撃から保護する方法を説明します。"
@@ -34,6 +34,10 @@ Windowsで**累積セキュリティ更新プログラム**をインストール
 2. **ダウンロードしてインストール:** 利用できる場合は Windows Update を使います。チェックポイントの前提条件は自動で処理されます。カタログから手動で入れる場合はアーキテクチャを合わせ、必要なチェックポイントを順番に適用してから対象の更新を入れます。
 
 3. **再起動する:** インストールが完了したら、更新を適用するためにコンピューターを再起動します。再起動を求められなかった場合も実行してください。再起動するまで反映されない更新もあります。
+
+4. **インストール済みの更新を確認:** Windows 11 で **設定 > Windows Update > 更新の履歴**を開き、KB 番号を探します。スタートで **`winver`** を検索し、稼働中の OS ビルドを [Microsoft の Windows 11 リリース履歴](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information)で該当バージョンの項目と照合してください。メニューの手順は [Windows Update のよくある質問](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq)に記載されています。
+
+**確認例。** [KB5066835](https://support.microsoft.com/help/5066835) に対応するビルドは、Windows 11 24H2 では **26100.6899**、25H2 では **26200.6899** です。新しい累積更新が入っている場合は、その KB 番号とビルドを同じ表で確認してください。端末が利用中のバージョンの目標ビルドを下回る場合は、再試行の前に現在のビルド、対象の KB 番号、更新の履歴に表示されたエラーを記録します。
 
 別の手順が必要な機能や設定は、**リリースノート**で確認してください。Spectre と Meltdown の緩和策に適用するレジストリ設定と、性能への影響は [Microsoft の Windows クライアント向けガイド](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11)を参照してください。
 

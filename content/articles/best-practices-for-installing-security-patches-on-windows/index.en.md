@@ -1,7 +1,7 @@
 ---
 title: "Installing Cumulative Security Patches on Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn how to install cumulative security patches on Windows and follow best practices to keep your system secure from cyber attacks."
@@ -34,6 +34,10 @@ Installing a **cumulative security patch** on Windows involves a few straightfor
 2. **Download and install:** Use Windows Update when available. It handles checkpoint prerequisites automatically. For a manual Catalog install, use the matching architecture and apply any required checkpoints in order before the target update.
 
 3. **Restart:** After the installation is complete, restart the computer to apply the updates. It's important to restart the computer even if you're not prompted to do so, as some updates won't take effect until you do.
+
+4. **Verify the installed update:** On Windows 11, open **Settings > Windows Update > Update history** and look for the KB number. Search Start for **`winver`**, then compare the running OS build with the entry for your Windows version in [Microsoft's Windows 11 release history](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). See the [Windows Update FAQ](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) for the history menu path.
+
+**Worked example.** [KB5066835](https://support.microsoft.com/help/5066835) maps to build **26100.6899** on Windows 11 24H2 and **26200.6899** on 25H2. If a newer cumulative update is installed, check its own KB and build against the same table. If the device is still below the intended build for its version, record the installed build, target KB, and any error in Update history before retrying.
 
 **Read the release notes** for features or settings requiring a separate step. For Spectre and Meltdown mitigations, check [Microsoft's Windows client guidance](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) for the applicable registry settings and the performance impact.
 

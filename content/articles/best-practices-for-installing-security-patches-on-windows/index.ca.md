@@ -1,7 +1,7 @@
 ---
 title: "Instal·lar actualitzacions acumulatives de seguretat a Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprèn a instal·lar actualitzacions acumulatives de seguretat a Windows i segueix les pràctiques recomanades per protegir el sistema dels ciberatacs."
@@ -34,6 +34,10 @@ Instal·lar una **actualització acumulativa de seguretat** a Windows requereix 
 2. **Baixa i instal·la:** Fes servir Windows Update si està disponible. Gestiona automàticament els requisits dels punts de control. Si instal·les manualment des del catàleg, tria l'arquitectura correcta i aplica els punts necessaris en ordre abans del paquet objectiu.
 
 3. **Reinicia:** Quan acabi la instal·lació, reinicia l'ordinador per aplicar les actualitzacions. Fes-ho encara que Windows no t'ho demani, ja que algunes actualitzacions només s'activen després del reinici.
+
+4. **Verifica l'actualització instal·lada:** A Windows 11, obre **Configuració > Windows Update > Historial d'actualitzacions** i cerca el número de KB. Cerca **`winver`** a Inici i compara la compilació en execució amb l'entrada de la teva versió a l'[historial de versions de Windows 11 de Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Consulta les [preguntes freqüents de Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) per comprovar el camí del menú.
+
+**Exemple pràctic.** [KB5066835](https://support.microsoft.com/help/5066835) correspon a la compilació **26100.6899** de Windows 11 24H2 i a la **26200.6899** de 25H2. Si hi ha una actualització acumulativa més recent, comprova'n el número de KB i la compilació a la mateixa taula. Si el dispositiu encara és per sota de la compilació prevista per a la seva versió, anota la compilació instal·lada, el KB objectiu i qualsevol error de l'historial abans de tornar-ho a provar.
 
 **Llegeix les notes de la versió** per identificar funcions o configuracions que requereixin un pas addicional. Consulta la [guia de Microsoft per a clients Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) per conèixer els ajustos del registre aplicables a Spectre i Meltdown i l'impacte en el rendiment.
 

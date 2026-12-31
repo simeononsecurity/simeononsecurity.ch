@@ -1,7 +1,7 @@
 ---
 title: "Installer les mises à jour cumulatives de sécurité dans Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Apprenez à installer les mises à jour cumulatives de sécurité dans Windows et appliquez les bonnes pratiques pour protéger votre système contre les cyberattaques."
@@ -34,6 +34,10 @@ L'installation d'une **mise à jour cumulative de sécurité** dans Windows se d
 2. **Téléchargez et installez :** utilisez Windows Update si disponible. Il gère automatiquement les prérequis liés aux points de contrôle. Pour une installation manuelle depuis le catalogue, choisissez la bonne architecture et appliquez les points de contrôle requis dans l’ordre avant le paquet cible.
 
 3. **Redémarrer :** Une fois l'installation terminée, redémarrez l'ordinateur pour appliquer les mises à jour. Faites-le même si Windows ne vous le demande pas, car certaines mises à jour ne prennent effet qu'après le redémarrage.
+
+4. **Vérifiez la mise à jour installée :** sous Windows 11, ouvrez **Paramètres > Windows Update > Historique des mises à jour** et recherchez le numéro de KB. Recherchez **`winver`** depuis Démarrer, puis comparez le numéro de build du système en cours d’exécution avec celui de votre version dans l’[historique des versions de Windows 11 de Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). La [FAQ de Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) indique le chemin du menu.
+
+**Exemple pratique.** [KB5066835](https://support.microsoft.com/help/5066835) correspond au build **26100.6899** sous Windows 11 24H2 et au build **26200.6899** sous 25H2. Si une mise à jour cumulative plus récente est installée, vérifiez son KB et son build dans le même tableau. Si le poste reste en dessous du build prévu pour sa version, relevez le build installé, le KB cible et les éventuelles erreurs de l’historique avant de réessayer.
 
 **Lisez les notes de version** pour repérer les fonctionnalités ou paramètres exigeant une étape distincte. Le [guide Microsoft pour les clients Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) indique les réglages de registre applicables à Spectre et Meltdown et leurs effets sur les performances.
 

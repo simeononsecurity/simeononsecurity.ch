@@ -1,7 +1,7 @@
 ---
 title: "在 Windows 中安装累积安全更新"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "了解如何在 Windows 中安装累积安全更新，并遵循建议的做法来保护系统免受网络攻击。"
@@ -34,6 +34,10 @@ ______
 2. **下载并安装：**优先使用可用的 Windows 更新，它会自动处理检查点先决条件。从目录手动安装时，选择匹配架构的软件包，按顺序安装所需的检查点，再安装目标更新。
 
 3. **重新启动：** 安装完成后，重新启动计算机以应用更新。即使系统没有提示，也要重新启动，因为有些更新要等重启后才会生效。
+
+4. **验证已安装的更新：**在 Windows 11 中打开**设置 > Windows 更新 > 更新历史记录**，查找 KB 编号。在“开始”菜单中搜索 **`winver`**，将当前运行的 OS 内部版本与 [Microsoft 的 Windows 11 发行历史](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information)中对应 Windows 版本的条目核对。[Windows 更新常见问题](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq)列出了菜单路径。
+
+**核对示例。** [KB5066835](https://support.microsoft.com/help/5066835) 在 Windows 11 24H2 上对应内部版本 **26100.6899**，在 25H2 上对应 **26200.6899**。如果已经安装了更新的累积更新，请在同一表格中核对该更新的 KB 编号和内部版本。如果设备仍低于本版本的目标内部版本，请先记录当前内部版本、目标 KB 以及更新历史记录中的错误，再重试。
 
 **阅读发行说明**，确认哪些功能或设置需要额外操作。有关 Spectre 和 Meltdown 缓解措施适用的注册表设置及性能影响，请参阅 [Microsoft 的 Windows 客户端指南](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11)。
 

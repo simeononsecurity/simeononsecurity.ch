@@ -1,7 +1,7 @@
 ---
 title: "Cumulatieve beveiligingsupdates installeren in Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Leer cumulatieve beveiligingsupdates in Windows installeren en volg praktische stappen om je systeem tegen cyberaanvallen te beschermen."
@@ -34,6 +34,10 @@ Een **cumulatieve beveiligingsupdate** installeren in Windows bestaat uit een pa
 2. **Download en installeer:** gebruik Windows Update als het beschikbaar is. Dat regelt de vereiste controlepunten automatisch. Kies bij handmatige installatie uit de catalogus de juiste architectuur en pas de vereiste controlepunten in volgorde toe vóór de doelupdate.
 
 3. **Opnieuw opstarten:** Start de computer na de installatie opnieuw op om de updates toe te passen. Doe dit ook als Windows niet om een herstart vraagt, want sommige updates werken pas na een herstart.
+
+4. **Controleer de geïnstalleerde update:** Open in Windows 11 **Instellingen > Windows Update > Updategeschiedenis** en zoek het KB-nummer. Zoek via Start naar **`winver`** en vergelijk de actieve build met de vermelding voor jouw Windows-versie in [Microsofts releasegeschiedenis van Windows 11](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Het menupad staat bij de [veelgestelde vragen over Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq).
+
+**Praktijkvoorbeeld.** [KB5066835](https://support.microsoft.com/help/5066835) hoort bij build **26100.6899** op Windows 11 24H2 en **26200.6899** op 25H2. Als er een nieuwere cumulatieve update is geïnstalleerd, zoek je het bijbehorende KB-nummer en buildnummer op in dezelfde tabel. Loopt het apparaat nog achter op de doelbuild voor zijn versie, noteer dan de geïnstalleerde build, de beoogde KB en eventuele fouten in de updategeschiedenis voordat je het opnieuw probeert.
 
 **Lees de releaseopmerkingen** voor functies en instellingen die een extra stap vereisen. Raadpleeg [Microsofts richtlijn voor Windows-clients](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) voor de toepasselijke registerinstellingen tegen Spectre en Meltdown en de gevolgen voor de prestaties.
 

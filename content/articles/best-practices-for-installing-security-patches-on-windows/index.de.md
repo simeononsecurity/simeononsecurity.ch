@@ -1,7 +1,7 @@
 ---
 title: "Kumulative Sicherheitsupdates in Windows installieren"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Erfahre, wie du kumulative Sicherheitsupdates in Windows installierst und dein System mit bewährten Verfahren vor Cyberangriffen schützt."
@@ -34,6 +34,10 @@ Die Installation eines **kumulativen Sicherheitsupdates** in Windows besteht aus
 2. **Herunterladen und installieren:** Verwende nach Möglichkeit Windows Update. Es berücksichtigt die Checkpoint-Voraussetzungen automatisch. Wähle bei manueller Installation aus dem Katalog die passende Architektur und installiere die erforderlichen Checkpoints in der richtigen Reihenfolge vor dem Zielupdate.
 
 3. **Neu starten:** Starte den Computer nach der Installation neu, damit die Updates übernommen werden. Starte ihn auch dann neu, wenn Windows dich nicht dazu auffordert, denn manche Updates werden erst nach einem Neustart wirksam.
+
+4. **Installiertes Update prüfen:** Öffne in Windows 11 **Einstellungen > Windows Update > Updateverlauf** und suche nach der KB-Nummer. Suche im Startmenü nach **`winver`** und vergleiche den laufenden Betriebssystembuild mit dem Eintrag für deine Windows-Version im [Windows-11-Versionsverlauf von Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Den Menüpfad findest du in den [häufig gestellten Fragen zu Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq).
+
+**Praxisbeispiel.** [KB5066835](https://support.microsoft.com/help/5066835) entspricht bei Windows 11 24H2 dem Build **26100.6899** und bei 25H2 dem Build **26200.6899**. Ist ein neueres kumulatives Update installiert, prüfe dessen KB-Nummer und Build in derselben Tabelle. Liegt das Gerät noch unter dem Zielbuild für seine Version, notiere vor einem erneuten Versuch den installierten Build, die vorgesehene KB-Nummer und Fehler aus dem Updateverlauf.
 
 **Lies die Versionshinweise**, um zusätzliche Schritte für Funktionen oder Einstellungen zu erkennen. [Microsofts Hinweise für Windows-Clients](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) erklären die passenden Registrierungseinstellungen für Spectre- und Meltdown-Gegenmaßnahmen und deren Auswirkungen auf die Leistung.
 

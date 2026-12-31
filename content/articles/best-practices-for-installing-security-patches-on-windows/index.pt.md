@@ -1,7 +1,7 @@
 ---
 title: "Instalar atualizações cumulativas de segurança no Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprenda a instalar atualizações cumulativas de segurança no Windows e siga boas práticas para proteger o sistema contra ciberataques."
@@ -34,6 +34,10 @@ A instalação de uma **atualização cumulativa de segurança** no Windows exig
 2. **Baixe e instale:** use o Windows Update se disponível. Ele resolve automaticamente os pré-requisitos dos pontos de verificação. Na instalação manual pelo catálogo, escolha a arquitetura correta e aplique, em ordem, os pontos necessários antes da atualização de destino.
 
 3. **Reinicie:** Quando a instalação terminar, reinicie o computador para aplicar as atualizações. Faça isso mesmo que o Windows não solicite uma reinicialização, pois algumas atualizações só entram em vigor depois dela.
+
+4. **Verifique a atualização instalada:** no Windows 11, abra **Configurações > Windows Update > Histórico de atualizações** e procure o número KB. Pesquise **`winver`** no menu Iniciar e compare o build em execução com a entrada da sua versão no [histórico de versões do Windows 11 da Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). As [perguntas frequentes sobre o Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) mostram o caminho do menu.
+
+**Exemplo prático.** [KB5066835](https://support.microsoft.com/help/5066835) corresponde ao build **26100.6899** no Windows 11 24H2 e ao **26200.6899** no 25H2. Se houver uma atualização cumulativa mais recente instalada, confira o KB e o build dela na mesma tabela. Se o dispositivo ainda estiver abaixo do build previsto para sua versão, anote o build instalado, o KB de destino e eventuais erros no histórico antes de tentar novamente.
 
 **Leia as notas da versão** para identificar recursos ou configurações com etapas adicionais. Para mitigar Spectre e Meltdown, consulte o [guia da Microsoft para clientes Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) sobre as configurações de registro aplicáveis e o impacto no desempenho.
 

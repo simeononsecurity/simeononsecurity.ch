@@ -1,7 +1,7 @@
 ---
 title: "Instalarea actualizărilor cumulative de securitate în Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Află cum să instalezi actualizări cumulative de securitate în Windows și urmează bune practici pentru a-ți proteja sistemul împotriva atacurilor cibernetice."
@@ -34,6 +34,10 @@ Instalarea unei **actualizări cumulative de securitate** în Windows presupune 
 2. **Descarcă și instalează:** folosește Windows Update dacă este disponibil. Acesta gestionează automat cerințele legate de punctele de control. La instalarea manuală din catalog, alege arhitectura potrivită și aplică în ordine punctele necesare înaintea actualizării țintă.
 
 3. **Repornește:** După încheierea instalării, repornește computerul pentru a aplica actualizările. Fă acest lucru chiar dacă Windows nu îți solicită repornirea, deoarece unele actualizări intră în vigoare doar după repornire.
+
+4. **Verifică actualizarea instalată:** În Windows 11, deschide **Setări > Windows Update > Istoric actualizări** și caută numărul KB. Caută **`winver`** din meniul Start și compară compilarea sistemului în execuție cu intrarea versiunii tale din [istoricul versiunilor Windows 11 de la Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Consultă [întrebările frecvente despre Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) pentru calea din meniu.
+
+**Exemplu practic.** [KB5066835](https://support.microsoft.com/help/5066835) corespunde compilării **26100.6899** pe Windows 11 24H2 și **26200.6899** pe 25H2. Dacă este instalată o actualizare cumulativă mai nouă, verifică numărul KB și compilarea ei în același tabel. Dacă dispozitivul rămâne sub compilarea țintă pentru versiunea sa, notează compilarea instalată, numărul KB vizat și eventualele erori din istoric înainte de a reîncerca.
 
 **Citește notele de lansare** pentru funcțiile sau setările care cer un pas separat. Pentru măsurile împotriva Spectre și Meltdown, consultă [ghidul Microsoft pentru clienți Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) privind setările de registry aplicabile și impactul asupra performanței.
 

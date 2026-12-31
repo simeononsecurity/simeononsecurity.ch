@@ -1,7 +1,7 @@
 ---
 title: "Installare gli aggiornamenti cumulativi di sicurezza in Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Scopri come installare gli aggiornamenti cumulativi di sicurezza in Windows e seguire le pratiche consigliate per proteggere il sistema dagli attacchi informatici."
@@ -34,6 +34,10 @@ Per installare un **aggiornamento cumulativo di sicurezza** in Windows bastano p
 2. **Scarica e installa:** usa Windows Update se disponibile. Gestisce automaticamente i prerequisiti dei checkpoint. Per l'installazione manuale dal catalogo, scegli l'architettura corretta e applica in ordine i checkpoint necessari prima dell'aggiornamento di destinazione.
 
 3. **Riavvia:** Al termine dell'installazione, riavvia il computer per applicare gli aggiornamenti. Riavvialo anche se il sistema non lo richiede: alcuni aggiornamenti diventano effettivi solo dopo il riavvio.
+
+4. **Verifica l'aggiornamento installato:** in Windows 11, apri **Impostazioni > Windows Update > Cronologia degli aggiornamenti** e cerca il numero KB. Cerca **`winver`** da Start, poi confronta la build del sistema in esecuzione con la voce per la tua versione nella [cronologia delle versioni di Windows 11 di Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Le [domande frequenti su Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq) mostrano il percorso del menu.
+
+**Esempio pratico.** [KB5066835](https://support.microsoft.com/help/5066835) corrisponde alla build **26100.6899** in Windows 11 24H2 e alla **26200.6899** in 25H2. Se è installato un aggiornamento cumulativo più recente, verifica il suo KB e la sua build nella stessa tabella. Se il dispositivo è ancora sotto la build prevista per la sua versione, annota la build installata, il KB di destinazione e gli eventuali errori della cronologia prima di riprovare.
 
 **Leggi le note di rilascio** per individuare funzionalità o impostazioni che richiedono un passaggio separato. Per mitigare Spectre e Meltdown, consulta la [guida Microsoft per i client Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) sulle impostazioni di registro applicabili e sull'impatto sulle prestazioni.
 

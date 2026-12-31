@@ -1,7 +1,7 @@
 ---
 title: "Instalowanie zbiorczych aktualizacji zabezpieczeń w systemie Windows"
 date: 2023-03-22
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Dowiedz się, jak instalować zbiorcze aktualizacje zabezpieczeń w systemie Windows i stosować dobre praktyki, które chronią system przed cyberatakami."
@@ -34,6 +34,10 @@ Instalowanie **zbiorczej aktualizacji zabezpieczeń** w systemie Windows obejmuj
 2. **Pobierz i zainstaluj:** użyj Windows Update, jeśli jest dostępny. Automatycznie obsługuje wymagane punkty kontrolne. Przy ręcznej instalacji z katalogu wybierz właściwą architekturę i zastosuj wymagane punkty kontrolne w kolejności przed aktualizacją docelową.
 
 3. **Uruchom ponownie:** Po zakończeniu instalacji uruchom ponownie komputer, aby zastosować aktualizacje. Zrób to także wtedy, gdy system nie wyświetli prośby o ponowne uruchomienie. Niektóre aktualizacje zaczną działać dopiero po restarcie.
+
+4. **Zweryfikuj zainstalowaną aktualizację:** W Windows 11 otwórz **Ustawienia > Windows Update > Historia aktualizacji** i odszukaj numer KB. Wyszukaj **`winver`** w menu Start i porównaj kompilację działającego systemu z wpisem dla swojej wersji w [historii wydań Windows 11 firmy Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information). Ścieżkę w menu podają [odpowiedzi na częste pytania dotyczące Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq).
+
+**Przykład.** [KB5066835](https://support.microsoft.com/help/5066835) odpowiada kompilacji **26100.6899** w Windows 11 24H2 i **26200.6899** w 25H2. Jeżeli jest zainstalowana nowsza aktualizacja zbiorcza, sprawdź jej numer KB i kompilację w tej samej tabeli. Jeżeli urządzenie nadal ma kompilację niższą od celu dla swojej wersji, zanotuj zainstalowaną kompilację, docelowy numer KB i błędy z historii przed ponowną próbą.
 
 **Przeczytaj informacje o wydaniu**, aby znaleźć funkcje lub ustawienia wymagające dodatkowej czynności. [Wskazówki Microsoft dla klientów Windows](https://support.microsoft.com/en-us/topic/kb4073119-windows-client-guidance-for-it-pros-to-protect-against-speculative-execution-side-channel-vulnerabilities-35820a8a-ae13-1299-88cc-357f104f5b11) opisują właściwe ustawienia rejestru dla zabezpieczeń przed Spectre i Meltdown oraz wpływ na wydajność.
 
