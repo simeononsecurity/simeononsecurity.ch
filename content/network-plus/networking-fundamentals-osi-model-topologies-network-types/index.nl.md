@@ -120,7 +120,7 @@ Een **personal area network (PAN)** bestrijkt een klein gebied, meestal binnen i
 
 ### Campus Area Network (CAN)
 
-Een **campus area network (CAN)** is een netwerk dat zich uitstrekt over een universiteitscampus of een grote bedrijfscampus. Het biedt connectiviteit met verschillende gebouwen en faciliteiten binnen het campusgebied, wat communicatie en het delen van middelen vergemakkelijkt.
+Een **campusnetwerk (CAN)** verbindt locaties binnen een universiteitscampus of een groot bedrijfsterrein. Het biedt connectiviteit met verschillende gebouwen en faciliteiten binnen het campusgebied, wat communicatie en het delen van middelen vergemakkelijkt.
 
 ### SAN (Storage Area Network)
 

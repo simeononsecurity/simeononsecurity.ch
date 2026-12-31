@@ -231,7 +231,7 @@ De labels hierboven zijn illustratief, geen tenantbewijs. Je logboek heeft koppe
 - **Geschiedenis en herstel:** [technische documentatie van Confluence](https://support.atlassian.com/confluence-cloud/docs/use-confluence-for-technical-documentation/).
 - **Versiebeheerde API-bewerkingen:** [Confluence REST API v2-pagina's](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-page/).
 - **Workflowcontroles:** [geavanceerde Jira-workflows](https://support.atlassian.com/jira-cloud-administration/docs/configure-advanced-issue-workflows/).
-- **Beveiliging van integraties:** [best practices voor MCP-beveiliging](https://modelcontextprotocol.io/docs/latest/tutorials/security/security_best_practices).
+- **Beveiliging van integraties:** [aanbevelingen voor MCP-beveiliging](https://modelcontextprotocol.io/docs/latest/tutorials/security/security_best_practices).
 
 ## Volgende stappen
 

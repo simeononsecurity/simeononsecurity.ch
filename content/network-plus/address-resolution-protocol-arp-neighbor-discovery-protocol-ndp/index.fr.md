@@ -114,7 +114,7 @@ NDP facilite la découverte des routeurs sur le réseau, permettant aux appareil
 
 #### Détection d'inaccessibilité des voisins (NUD)
 
-La détection des voisins injoignables (NUD) vérifie que le prochain saut IPv6 reste joignable pendant les envois. La progression d’un protocole supérieur ou une annonce de voisin sollicitée confirme la joignabilité. Sans confirmation, l’émetteur envoie des sollicitations unicast. Après l’échec des tentatives, il devrait retirer l’entrée du cache de voisinage. Un autre paquet peut déclencher une nouvelle sélection du prochain saut, dont un autre routeur par défaut admissible. [RFC 4861, section 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+La détection des voisins injoignables (NUD) vérifie que le prochain saut IPv6 reste joignable pendant les envois. La progression d’un protocole supérieur ou une annonce de voisin sollicitée confirme la joignabilité. Sans confirmation, l’émetteur envoie des sollicitations unicast. Après l’échec des tentatives, il devrait retirer l’entrée du cache de voisinage. Un autre paquet peut déclencher une nouvelle sélection du prochain saut, dont un autre routeur par défaut admissible. [Déroulement de la vérification selon le RFC 4861](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
 
 **Vérifiez le voisin avant la route.** PC-A a une route IPv6 par défaut valide et l’entrée de la passerelle est en état `STALE`. La confirmation précédente a expiré. Envoyez un paquet de test. Vérifiez la progression dans les couches supérieures ou les sollicitations et réponses. Si la passerelle ne répond à aucune sonde, contrôlez la liaison et les entrées des routeurs par défaut autorisés avant de modifier les routes.
 

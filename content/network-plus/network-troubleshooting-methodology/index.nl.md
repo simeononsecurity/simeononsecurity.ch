@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Oefen voor N10-009 met concurrerende hypotheses en een gecontroleerde gatewaystoring. Toon herstel aan voordat je een melding sluit."
 genre: ["IT-onderwijs", "Problemen met netwerken oplossen", "Netwerkcertificering", "IT-opleiding", "Computernetwerken", "IT-vaardigheden", "Technische kennis", "IT-professionals", "Netwerkconcepten", "Netwerkondersteuning"]
-tags: ["methodologie voor het oplossen van netwerkproblemen", "netwerkproblemen", "IT-professionals", "OSI-model", "netwerkgereedschappen", "stappen voor probleemoplossing", "netwerkprestaties", "IT-vaardigheden", "probleemoplossend", "netwerkdiagnostiek", "probleemoplossing documenteren", "netwerkconfiguratie", "samenwerking tussen gebruikers", "overheidsvoorschriften", "industrienormen", "PCI DSS", "HIPAA", "GDPR", "netwerkdocumentatie", "voortdurende verbetering", "kennisbank netwerk", "systeemfunctionaliteit", "preventieve maatregelen", "optimalisatie van netwerkprestaties", "tools voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "IT-opleiding", "Proces voor probleemoplossing bij netwerken", "technieken voor probleemoplossing in netwerken", "best practices voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken"]
+tags: ["methodologie voor het oplossen van netwerkproblemen", "netwerkproblemen", "IT-professionals", "OSI-model", "netwerkgereedschappen", "stappen voor probleemoplossing", "netwerkprestaties", "IT-vaardigheden", "probleemoplossend", "netwerkdiagnostiek", "probleemoplossing documenteren", "netwerkconfiguratie", "samenwerking tussen gebruikers", "overheidsvoorschriften", "industrienormen", "PCI DSS", "HIPAA", "GDPR", "netwerkdocumentatie", "voortdurende verbetering", "kennisbank netwerk", "systeemfunctionaliteit", "preventieve maatregelen", "optimalisatie van netwerkprestaties", "tools voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "IT-opleiding", "Proces voor probleemoplossing bij netwerken", "technieken voor probleemoplossing in netwerken", "aanbevolen werkwijzen voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Een illustratie van een netwerktechnicus die een vergrootglas gebruikt om netwerkverbindingen te analyseren en problemen op te lossen."
 coverCaption: "Laat uw vaardigheden in het oplossen van netwerkproblemen de vrije loop"
@@ -68,7 +68,7 @@ ______
 
 Nadat je de oplossing hebt geïmplementeerd, is het essentieel om **de volledige systeemfunctionaliteit** te controleren. Deze stap zorgt ervoor dat het probleem is opgelost en dat het netwerk werkt zoals verwacht. Je kunt tests uitvoeren om de connectiviteit te valideren, te controleren op resterende fouten en de algemene prestaties van het netwerk te beoordelen.
 
-Daarnaast is het cruciaal om **preventieve maatregelen** te implementeren om soortgelijke problemen in de toekomst te voorkomen. Denk hierbij aan het **bijwerken van documentatie**, het **configureren van monitoringtools** of het **geven van voorlichting aan gebruikers** over best practices voor netwerkgebruik en probleemoplossing.
+Daarnaast is het cruciaal om **preventieve maatregelen** te implementeren om soortgelijke problemen in de toekomst te voorkomen. Denk hierbij aan het **bijwerken van documentatie**, het **configureren van monitoringtools** of het **geven van voorlichting aan gebruikers** over aanbevolen werkwijzen voor netwerkgebruik en probleemoplossing.
 
 ______
 

@@ -231,7 +231,7 @@ Die obigen Bezeichnungen sind Beispiele und keine Mandantennachweise. Dein Proto
 - **Verlauf und Wiederherstellung:** [technische Confluence-Dokumentation](https://support.atlassian.com/confluence-cloud/docs/use-confluence-for-technical-documentation/).
 - **Versionierte API-Operationen:** [Confluence REST API v2 – Seiten](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-page/).
 - **Workflowkontrollen:** [Erweiterte Jira-Workflows](https://support.atlassian.com/jira-cloud-administration/docs/configure-advanced-issue-workflows/).
-- **Integrationssicherheit:** [Best Practices für MCP-Sicherheit](https://modelcontextprotocol.io/docs/latest/tutorials/security/security_best_practices).
+- **Integrationssicherheit:** [Empfehlungen zur MCP-Sicherheit](https://modelcontextprotocol.io/docs/latest/tutorials/security/security_best_practices).
 
 ## Nächste Schritte
 

@@ -159,7 +159,7 @@ Workers besturen het bord via een toegewijde **`kanban_*`-toolset**, niet door `
 De reeks stapelt vier lagen. De agent zit bovenaan, en elke laag eronder verbergt een zorg voor de laag erboven:
 
 - **Agents** zijn de Hermes-profielen en Bots die op deze pagina worden beschreven.
-- **Private edge** is **Tailscale Aperture**, een gateway op tailnet-identiteit zonder openbare poorten, zodat alleen apparaten op uw tailnet hem bereiken.
+- **Besloten toegang** loopt via **Tailscale Aperture**, een gateway die apparaten op basis van hun tailnet-identiteit toelaat. De gateway heeft geen openbare poorten.
 - **Broker** is één backend-agnostisch, OpenAI-compatibel eindpunt voor meerdere modelservers.
 - **Backends** zijn de serveerprocessen, zoals Ollama, vLLM, llama.cpp of Strata, elk met één eindpunt.
 

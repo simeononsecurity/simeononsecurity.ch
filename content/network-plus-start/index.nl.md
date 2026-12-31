@@ -217,7 +217,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Geschikte zendvermogens instellen voor draadloze netwerken
 - Cliëntisolatie en gastnetwerkscheiding configureren
 - Preshared keys (PSK's) en EAP (Extensible Authentication Protocol), het protocol voor uitbreidbare authenticatie, begrijpen
-- Geofencing en captive portal voor betere draadloze beveiliging
+- Toegang beperken per geografisch gebied en gasten laten aanmelden via een webportaal
 - Aandachtspunten voor IoT-toegang en het beveiligen van IoT-apparaten
 
 ### [Detectie- en preventiemethoden (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#detectie--en-preventiemethoden}

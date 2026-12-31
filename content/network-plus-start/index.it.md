@@ -217,7 +217,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Impostazione di livelli di potenza adeguati per le reti wireless
 - Configurazione dell'isolamento dei client wireless e della rete guest
 - Comprensione delle preshared key (PSK) e di EAP (Extensible Authentication Protocol)
-- Esplorazione del geofencing e del captive portal per migliorare la sicurezza wireless
+- Limitazione dell’accesso per area geografica e uso di un portale web per l’accesso degli ospiti
 - Considerazioni per l'accesso IoT e la messa in sicurezza dei dispositivi IoT
 
 ### [Metodi di rilevamento e prevenzione (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) {#metodi-di-rilevamento-e-prevenzione}
