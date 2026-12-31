@@ -62,6 +62,8 @@ Pass when PC-A reaches its default gateway, PC-B reaches its default gateway, an
 
 For an exam date on or after February 3, 2027, use Cisco's [v2.0 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf) and rebuild your study checklist for that blueprint. Browse the [course index](/courses-and-playbooks/) for related paths.
 
+The [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) adds one scenario for each of the 53 numbered objectives. Use this review with the six-domain v1.1 lessons for exam dates through February 2, 2027.
+
 ## Practice Test Scope
 
 The linked CCNA practice bank currently contains 117 questions and its source items do not carry numbered objective identifiers. Use the Cisco v1.1 exam topics and the six course checkpoints as the coverage checklist. The bank is additional practice, not evidence that every subtopic has been tested. For exam dates on or after February 3, 2027, replace the checklist with Cisco's v2.0 topics.

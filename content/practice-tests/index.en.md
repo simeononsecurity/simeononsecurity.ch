@@ -36,6 +36,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 | Cisco Certification Practice Tests           | Description                       |
 |----------------------------------------------|------------------------|
+| [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) | One scenario for each of the 53 numbered v1.1 objectives. Verify your test date with Cisco. |
 | [Cisco's CCNA - Practice Test](/ccna-practice-test)             |  Practice test for Cisco's CCNA certification. |
 
 | EC-Council Certification Practice Tests      |  Description                      |
@@ -69,6 +70,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 ### [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)
 
 ## Cisco Certification Practice Tests
+### [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/)
 ### [Cisco's CCNA - Practice Test](/ccna-practice-test)
 
 
