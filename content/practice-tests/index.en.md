@@ -29,6 +29,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. See the [CySA+ course](/cysa-plus-start/). |
 | [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)   |  Practice test for CompTIA's CySA+ (CS0-003) certification. |
+| [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario linked to each of the 26 numbered PT0-003 objectives. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. |
 | [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)   |  Practice test for CompTIA's SecurityX (CAS-005) certification. |
@@ -70,6 +71,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 ### [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)
 ### [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 ### [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)
+### [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/)
 ### [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)
 ### [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
 ### [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)

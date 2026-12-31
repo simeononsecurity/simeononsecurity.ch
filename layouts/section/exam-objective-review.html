@@ -26,11 +26,19 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
 
+  {{ if $review.defensive_scope }}
+  <p>Use supplied records to work through one defensive scenario for each of the {{ $review.objective_count }} {{ $review.coverage_unit }} in the
+    <a href="{{ $review.outline_url }}">{{ $review.outline_label }}</a>.
+    Each answer includes an explanation and its outline reference. Use the
+    <a href="{{ $review.course_route | relURL }}#{{ $review.course_anchor }}">course crosswalk</a> to review the related lessons.</p>
+  <p>These scenarios check decisions about authorization, evidence, controls and remediation. Track hands-on exam performance separately.</p>
+  {{ else }}
   <p>Work through one scenario for each of the {{ $review.objective_count }} numbered objectives in the
     <a href="{{ $review.outline_url }}">{{ $review.outline_label }}</a>.
     Each answer shows an explanation and its objective number. Use the
     <a href="{{ $review.course_route | relURL }}#{{ $review.course_anchor }}">course crosswalk</a> to review missed topics and choose a lab exercise.</p>
   <p>This review samples each objective. Keep tracking subordinate topics and hands-on tasks with the official outline.</p>
+  {{ end }}
   <p><a href="{{ $review.general_quiz_route | relURL }}">{{ $review.general_quiz_label }}</a></p>
 
   <div id="quiz-container" data-bank="{{ $bankPath | relURL }}" data-event-category="{{ $review.event_category }}">

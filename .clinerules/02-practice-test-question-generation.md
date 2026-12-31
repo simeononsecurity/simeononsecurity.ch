@@ -92,6 +92,13 @@ the named outline and the linked lesson. Test both outcomes, completion,
 restart and load recovery in the rendered review. Verify the general bank
 still loads from its original route.
 
+Defensive reviews in `layouts/section/exam-objective-review.html` set
+`objective_review.defensive_scope: true` and name the exact `coverage_unit`.
+Use the outline's numbering in feedback. A domain-only blueprint uses domain
+numbers. Keep questions to decisions based on supplied records, authorization,
+control review and remediation. Check the rendered scope text and compare an
+ordinary review with its earlier output after edits to the shared layout.
+
 ## Writing the Concept Definitions
 
 Prose and questions share `term :: definition`. Follow the spare style in `03-content-writing-style.md`.
