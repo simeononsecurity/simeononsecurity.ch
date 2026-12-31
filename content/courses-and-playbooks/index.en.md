@@ -64,7 +64,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### Cisco Courses
 
-- #### [Cisco CCNA 200-301 v1.1 and v2.0 Course and Labs](/ccna-start/) {#cisco-ccna-course-200-301}
+- #### [Cisco CCNA 200-301 Course: v1.1 and v2.0 Labs and Cases](/ccna-start/) {#cisco-ccna-course-200-301}
 
 ### EC-Council Courses
 

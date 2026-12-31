@@ -22,7 +22,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) | One scenario for each of the 27 numbered Core 1 objectives. See the [A+ course](/a-plus-start/) for cases on mobile device management and hardware support. |
 | [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. See the [A+ course](/a-plus-start/) for file copy, remote support, and Windows protection and recovery exercises. |
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
-| [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final with a supplied transcript option. |
+| [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final, supplied transcripts, and an IPv6 return-path exercise. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. Find control and evidence decisions in the [SY0-801 course](/security-plus-sy0-801-start/). |
 | [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One scenario for each of the 28 numbered SY0-701 objectives. Work through [Harbor Library cases](/security-plus-start/) on access controls, backup power, and asset ownership. |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
@@ -42,7 +42,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | Cisco Certification Practice Tests           | Description                       |
 |----------------------------------------------|------------------------|
 | [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) | One scenario for each of the 53 numbered v1.1 objectives. Verify your test date with Cisco. |
-| [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) | One scenario for each of the 29 numbered v2.0 objectives. Cisco starts testing v2.0 on February 3, 2027. Find wireless troubleshooting cases in the [CCNA course](/ccna-start/). |
+| [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) | One scenario for each of the 29 numbered v2.0 objectives. Cisco starts testing v2.0 on February 3, 2027. Find wireless and practical fault cases in the [CCNA course](/ccna-start/). |
 | [Cisco's CCNA - Practice Test](/ccna-practice-test)             |  Practice test for Cisco's CCNA certification. |
 
 | EC-Council Certification Practice Tests      |  Description                      |
