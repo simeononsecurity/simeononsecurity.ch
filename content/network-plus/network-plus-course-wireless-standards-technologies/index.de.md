@@ -86,9 +86,9 @@ Wähle Authentifizierung und Verschlüsselung gemeinsam. Bevorzuge WPA3 für neu
 | WPA2-Enterprise | 802.1X/EAP mit Authentifizierungsserver | Verwaltete Nutzer mit eigenen Zugangsdaten |
 | WPA3-Enterprise | 802.1X/EAP mit WPA3-Schutz | Verwaltete Nutzer mit kompatiblen Geräten und kompatibler Infrastruktur |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Frühe WPA-Personal-Netze nutzten meist TKIP mit einem gemeinsamen Passwort. Für WPA2-Personal verwende AES-basiertes CCMP.
+WiFi Protected Access (WPA)/WPA2 Personal: Frühe WPA-Personal-Netze nutzten meist TKIP mit einem gemeinsamen Passwort. Für WPA2-Personal verwende AES-basiertes CCMP.
 
-**WPA/WPA2 Enterprise** Auch frühe WPA-Enterprise-Netze nutzten TKIP, hier mit 802.1X und einem Authentifizierungsserver. Für WPA2-Enterprise verwende AES-basiertes CCMP.
+WPA/WPA2 Enterprise: Auch frühe WPA-Enterprise-Netze nutzten TKIP, hier mit 802.1X und einem Authentifizierungsserver. Für WPA2-Enterprise verwende AES-basiertes CCMP.
 
 Behalten Sie die empfohlene WLAN-Authentifizierung und -Verschlüsselung bei, auch wenn Sie die SSID verbergen oder MAC-Adressen filtern.
 
@@ -113,7 +113,7 @@ Zusammenfassend lässt sich sagen, dass das Verständnis von Wireless-Standards 
 
 Vergessen Sie nicht, sich über die neuesten Entwicklungen und gesetzlichen Vorschriften im Zusammenhang mit drahtlosen Technologien auf dem Laufenden zu halten, da sich diese schnell weiterentwickeln. Wenn Sie diese Konzepte beherrschen, sind Sie gut gerüstet, um drahtlose Netzwerke effektiv zu entwerfen, einzurichten und Fehler zu beheben.
 
-**Welcher Kanal eignet sich am besten?** Die Messwerte für Signalstärke und Rauschen beschreiben die Empfangsqualität. Prüfen Sie die Kanalbelegung mit einer Spektrumanalyse und die Kanalzuweisungen benachbarter APs im AP-Inventar. In einem weiteren fiktiven Beispiel stehen vier benachbarten APs vier zugelassene, direkt aneinandergrenzende Kanäle mit je 20 MHz in einem Block von 80 MHz zur Verfügung. Weisen Sie jedem AP den gesamten Block zu, nutzen alle vier zwangsläufig denselben Kanal. Beginnen Sie mit einem eigenen Kanal von 20 MHz pro AP. Vergleichen Sie vor der Freigabe den Datendurchsatz, die Zahl der Übertragungswiederholungen und die belegte Funkzeit zur Hauptverkehrszeit. [Leitfaden von Cisco Meraki für WLANs mit hoher Gerätedichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Welcher Kanal eignet sich am besten? Die Messwerte für Signalstärke und Rauschen beschreiben die Empfangsqualität. Prüfen Sie die Kanalbelegung mit einer Spektrumanalyse und die Kanalzuweisungen benachbarter APs im AP-Inventar. In einem weiteren fiktiven Beispiel stehen vier benachbarten APs vier zugelassene, direkt aneinandergrenzende Kanäle mit je 20 MHz in einem Block von 80 MHz zur Verfügung. Weisen Sie jedem AP den gesamten Block zu, nutzen alle vier zwangsläufig denselben Kanal. Beginnen Sie mit einem eigenen Kanal von 20 MHz pro AP. Vergleichen Sie vor der Freigabe den Datendurchsatz, die Zahl der Übertragungswiederholungen und die belegte Funkzeit zur Hauptverkehrszeit. [Leitfaden von Cisco Meraki für WLANs mit hoher Gerätedichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referenzen
 
@@ -144,7 +144,7 @@ Lies [Mobilfunktechniken und drahtlose Kommunikation (auf Englisch)](https://sim
 
 Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Kopie des Simulators. Speichere den Ausgangszustand als `09-before`.
 
-Ziel und Aufgaben. Zeichne AP1 und einen vorgeschlagenen zweiten AP in den Grundriss. Notiere SSID, BSSID, Band, Kanal, Breite, Sicherheit, Antenne und Clienttyp. Werte sechs Stichproben mit RSSI, Rauschen und SNR aus. Erkläre 802.11h, Bandsteuerung, Roaming und die Unterschiede zwischen eigenständigen und zentral verwalteten APs. Vergleiche PHY-Rate und gemessenen Durchsatz.
+**Ziel und Aufgaben.** Zeichne AP1 und einen vorgeschlagenen zweiten AP in den Grundriss. Notiere SSID, BSSID, Band, Kanal, Breite, Sicherheit, Antenne und Clienttyp. Werte sechs Stichproben mit RSSI, Rauschen und SNR aus. Erkläre 802.11h, Bandsteuerung, Roaming und die Unterschiede zwischen eigenständigen und zentral verwalteten APs. Vergleiche PHY-Rate und gemessenen Durchsatz.
 
 ### Erwartete Nachweise
 
@@ -164,9 +164,9 @@ Reiche **`09-wireless-channel-plan.md`** ein. Nenne Zweck, betroffene Knoten, Ri
 
 ### Nachvollziehbarer Ablauf mit Beispiel
 
-Packet Tracer zeigt die WLAN-Anmeldung der Clients. Nutze für die Funkanalyse die vorgegebenen Werte aus dem Grundriss: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Jede Gruppe enthält RSSI, Rauschen und SNR. Wähle Kanäle und Breiten anhand der passenden Aufzeichnungen. Kennzeichne die Stichproben als vorgegeben.
+Packet Tracer zeigt die WLAN-Anmeldung der Clients. Verwende für eine kalibrierte Funkmessung eine separate Vor-Ort-Erhebung. Nutze für die Funkanalyse die vorgegebenen Werte aus dem Grundriss: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Jede Gruppe enthält RSSI, Rauschen und SNR. Wähle Kanäle und Breiten anhand der passenden Aufzeichnungen. Kennzeichne die Stichproben als vorgegeben.
 
-Welcher Kanal passt? Die sechs Stichproben beschreiben den Empfang. Ermittle Kanalbelegung und benachbarte APs anhand einer Spektrummessung und des AP-Inventars. In einem fiktiven Plan sind vier benachbarte 20-MHz-Kanäle innerhalb eines 80-MHz-Blocks für vier nahe beieinanderliegende APs zugelassen. Wenn jeder AP den ganzen Block belegt, verwenden alle denselben Kanal. Beginne mit einem 20-MHz-Kanal pro AP. Vergleiche Durchsatz, Wiederholungen und Funkzeit während der Hauptlast. [Cisco-Meraki-Leitfaden für WLANs mit hoher Clientdichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Welcher Kanal passt?** Die sechs Stichproben beschreiben den Empfang. Ermittle Kanalbelegung und benachbarte APs anhand einer Spektrummessung und des AP-Inventars. In einem fiktiven Plan sind vier benachbarte 20-MHz-Kanäle innerhalb eines 80-MHz-Blocks für vier nahe beieinanderliegende APs zugelassen. Wenn jeder AP den ganzen Block belegt, verwenden alle denselben Kanal. Beginne mit einem 20-MHz-Kanal pro AP. Vergleiche Durchsatz, Wiederholungen und Funkzeit während der Hauptlast. [Cisco-Meraki-Leitfaden für WLANs mit hoher Clientdichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Zentrale Quellen
 

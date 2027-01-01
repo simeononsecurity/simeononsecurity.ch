@@ -86,9 +86,9 @@ Choisissez ensemble l’authentification et le chiffrement. Privilégiez WPA3 po
 | WPA2-Enterprise | 802.1X/EAP avec un serveur d’authentification | Utilisateurs gérés avec des identifiants individuels |
 | WPA3-Enterprise | 802.1X/EAP avec les protections WPA3 | Utilisateurs gérés avec des appareils et une infrastructure compatibles |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Les premiers réseaux WPA-Personal utilisaient généralement TKIP avec une phrase secrète partagée. En WPA2-Personal, utilisez CCMP avec AES.
+WiFi Protected Access (WPA)/WPA2 Personal: Les premiers réseaux WPA-Personal utilisaient généralement TKIP avec une phrase secrète partagée. En WPA2-Personal, utilisez CCMP avec AES.
 
-**WPA/WPA2 Enterprise** Les premiers réseaux WPA-Enterprise utilisaient aussi TKIP, avec 802.1X et un serveur d’authentification. En WPA2-Enterprise, utilisez CCMP avec AES.
+WPA/WPA2 Enterprise: Les premiers réseaux WPA-Enterprise utilisaient aussi TKIP, avec 802.1X et un serveur d’authentification. En WPA2-Enterprise, utilisez CCMP avec AES.
 
 Gardez l’authentification et le chiffrement recommandés même si vous masquez le SSID ou filtrez les adresses MAC.
 
@@ -113,7 +113,7 @@ En conclusion, la compréhension des normes et des technologies sans fil est ess
 
 N'oubliez pas de vous tenir au courant des dernières avancées et réglementations gouvernementales liées aux technologies sans fil, car elles évoluent rapidement. En maîtrisant ces concepts, vous serez bien équipé pour concevoir, déployer et dépanner efficacement les réseaux sans fil.
 
-**Quel canal choisir ?** Les mesures du signal et du bruit indiquent la qualité de réception. Vérifiez l’occupation des canaux par une analyse du spectre et consultez l’inventaire des AP pour connaître les canaux attribués aux AP voisins. Dans un autre scénario fictif, quatre AP voisins disposent de quatre canaux contigus autorisés de 20 MHz chacun dans un bloc de 80 MHz. Attribuer le bloc entier à chaque AP oblige les quatre à réutiliser le même canal. Commencez par attribuer un canal distinct de 20 MHz à chaque AP. Avant de valider le plan, comparez le débit utile, le nombre de retransmissions et le temps d’occupation du canal à l’heure de pointe. [Guide Cisco Meraki des réseaux Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Quel canal choisir ? Les mesures du signal et du bruit indiquent la qualité de réception. Vérifiez l’occupation des canaux par une analyse du spectre et consultez l’inventaire des AP pour connaître les canaux attribués aux AP voisins. Dans un autre scénario fictif, quatre AP voisins disposent de quatre canaux contigus autorisés de 20 MHz chacun dans un bloc de 80 MHz. Attribuer le bloc entier à chaque AP oblige les quatre à réutiliser le même canal. Commencez par attribuer un canal distinct de 20 MHz à chaque AP. Avant de valider le plan, comparez le débit utile, le nombre de retransmissions et le temps d’occupation du canal à l’heure de pointe. [Guide Cisco Meraki des réseaux Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Références
 
@@ -144,7 +144,7 @@ Poursuivez avec [Technologies cellulaires et communication sans fil (en anglais)
 
 Étendez la [topologie commune du cours](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez l’état initial sous le nom `09-before`.
 
-Objectif et tâches. Placez AP1 et un deuxième point d’accès sur un plan. Notez le SSID, le BSSID, la bande, le canal, la largeur, la sécurité, l’antenne et le type de client. Analysez six relevés de RSSI, de bruit et de SNR. Expliquez 802.11h, l’orientation des clients vers une autre bande, l’itinérance et la différence entre points d’accès autonomes et légers. Distinguez débit PHY et débit mesuré.
+**Objectif et tâches.** Placez AP1 et un deuxième point d’accès sur un plan. Notez le SSID, le BSSID, la bande, le canal, la largeur, la sécurité, l’antenne et le type de client. Analysez six relevés de RSSI, de bruit et de SNR. Expliquez 802.11h, l’orientation des clients vers une autre bande, l’itinérance et la différence entre points d’accès autonomes et légers. Distinguez débit PHY et débit mesuré.
 
 ### Preuves attendues
 
@@ -164,9 +164,9 @@ Remettez **`09-wireless-channel-plan.md`** avec l’objectif, les nœuds touché
 
 ### Procédure reproductible et exemple rempli
 
-Packet Tracer fournit des preuves d’association. Pour l’analyse radio, utilisez les relevés fournis sur le plan : `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Chaque groupe donne le RSSI, le bruit et le SNR. Choisissez les canaux et les largeurs à partir des données pertinentes. Identifiez les relevés comme des valeurs fournies.
+Packet Tracer fournit des preuves d’association. Pour obtenir des mesures radio étalonnées, réalisez un relevé sur site distinct. Pour l’analyse radio, utilisez les relevés fournis sur le plan : `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Chaque groupe donne le RSSI, le bruit et le SNR. Choisissez les canaux et les largeurs à partir des données pertinentes. Identifiez les relevés comme des valeurs fournies.
 
-Quel canal retenir ? Les six relevés décrivent la réception. Utilisez un relevé de spectre et l’inventaire des points d’accès pour connaître l’occupation et les canaux voisins. Dans un exemple fictif distinct, quatre points d’accès proches disposent de quatre canaux de 20 MHz adjacents autorisés dans un bloc de 80 MHz. Affecter tout le bloc à chacun les force à réutiliser le même canal. Commencez par un canal de 20 MHz par point d’accès. Comparez débit, retransmissions et occupation du médium à l’heure de pointe. [Guide Cisco Meraki pour le Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Quel canal retenir ?** Les six relevés décrivent la réception. Utilisez un relevé de spectre et l’inventaire des points d’accès pour connaître l’occupation et les canaux voisins. Dans un exemple fictif distinct, quatre points d’accès proches disposent de quatre canaux de 20 MHz adjacents autorisés dans un bloc de 80 MHz. Affecter tout le bloc à chacun les force à réutiliser le même canal. Commencez par un canal de 20 MHz par point d’accès. Comparez débit, retransmissions et occupation du médium à l’heure de pointe. [Guide Cisco Meraki pour le Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Principales références
 

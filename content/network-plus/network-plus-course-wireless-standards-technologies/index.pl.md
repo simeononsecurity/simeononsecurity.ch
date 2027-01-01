@@ -86,9 +86,9 @@ Dobierz razem uwierzytelnianie i szyfrowanie. W nowej sieci wybierz WPA3, jeśli
 | WPA2-Enterprise | 802.1X/EAP z serwerem uwierzytelniania | Zarządzani użytkownicy z indywidualnymi danymi uwierzytelniającymi |
 | WPA3-Enterprise | 802.1X/EAP z zabezpieczeniami WPA3 | Zarządzani użytkownicy ze zgodnymi urządzeniami i infrastrukturą |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Wczesne sieci WPA-Personal zwykle stosowały TKIP i wspólne hasło. W WPA2-Personal stosuj CCMP z AES.
+WiFi Protected Access (WPA)/WPA2 Personal: Wczesne sieci WPA-Personal zwykle stosowały TKIP i wspólne hasło. W WPA2-Personal stosuj CCMP z AES.
 
-**WPA/WPA2 Enterprise** Wczesne sieci WPA-Enterprise również korzystały z TKIP, wraz z 802.1X i serwerem uwierzytelniającym. W WPA2-Enterprise stosuj CCMP z AES.
+WPA/WPA2 Enterprise: Wczesne sieci WPA-Enterprise również korzystały z TKIP, wraz z 802.1X i serwerem uwierzytelniającym. W WPA2-Enterprise stosuj CCMP z AES.
 
 Zachowaj zalecane uwierzytelnianie i szyfrowanie także wtedy, gdy ukrywasz SSID lub filtrujesz adresy MAC.
 
@@ -113,7 +113,7 @@ Podsumowując, zrozumienie standardów i technologii bezprzewodowych jest niezb�
 
 Pamiętaj, aby być na bieżąco z najnowszymi osiągnięciami i przepisami rządowymi związanymi z technologiami bezprzewodowymi, ponieważ szybko ewoluują. Opanowując te koncepcje, będziesz dobrze przygotowany do skutecznego projektowania, wdrażania i rozwiązywania problemów z sieciami bezprzewodowymi.
 
-**Który kanał wybrać?** Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Który kanał wybrać? Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referencje
 
@@ -144,7 +144,7 @@ Przejdź do [technologii komórkowych i komunikacji bezprzewodowej (po angielsku
 
 Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `09-before`.
 
-Cel i zadania. Nanieś AP1 oraz drugi proponowany punkt dostępowy na rzut pomieszczeń. Zapisz SSID, BSSID, pasmo, kanał, szerokość, zabezpieczenia, antenę i typ klienta. Przeanalizuj sześć zestawów wartości RSSI, szumu i SNR. Wyjaśnij 802.11h, kierowanie klientów do innego pasma, roaming i różnice między autonomicznymi i zarządzanymi punktami dostępowymi. Rozróżnij szybkość PHY i zmierzoną przepustowość.
+**Cel i zadania.** Nanieś AP1 oraz drugi proponowany punkt dostępowy na rzut pomieszczeń. Zapisz SSID, BSSID, pasmo, kanał, szerokość, zabezpieczenia, antenę i typ klienta. Przeanalizuj sześć zestawów wartości RSSI, szumu i SNR. Wyjaśnij 802.11h, kierowanie klientów do innego pasma, roaming i różnice między autonomicznymi i zarządzanymi punktami dostępowymi. Rozróżnij szybkość PHY i zmierzoną przepustowość.
 
 ### Oczekiwane dowody
 
@@ -164,9 +164,9 @@ Oddaj **`09-wireless-channel-plan.md`** z celem, objętymi zmianą węzłami, ry
 
 ### Powtarzalna procedura i wypełniony przykład
 
-Packet Tracer dostarcza danych o połączeniu z punktem dostępowym. Do analizy radiowej wykorzystaj dane dostarczone z rzutem: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Każda grupa zawiera RSSI, szum i SNR. Dobierz kanały i szerokości na podstawie właściwych danych. Oznacz podane próbki jako dane z zadania.
+Packet Tracer dostarcza danych o połączeniu z punktem dostępowym. Skalibrowane pomiary radiowe wymagają oddzielnych pomiarów na miejscu. Do analizy radiowej wykorzystaj dane dostarczone z rzutem: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Każda grupa zawiera RSSI, szum i SNR. Dobierz kanały i szerokości na podstawie właściwych danych. Oznacz podane próbki jako dane z zadania.
 
-Który kanał wybrać? Sześć próbek opisuje warunki odbioru. Zbadaj widmo i sprawdź listę punktów dostępowych, aby ustalić zajętość oraz kanały sąsiadów. W osobnym fikcyjnym planie cztery pobliskie punkty mają do dyspozycji cztery dozwolone sąsiednie kanały 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu wymusza użycie tego samego kanału. Zacznij od jednego kanału 20 MHz na punkt i porównaj przepustowość, ponowne transmisje i czas zajęcia medium w godzinie szczytu. [Poradnik Cisco Meraki o Wi-Fi w gęstych instalacjach](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Który kanał wybrać?** Sześć próbek opisuje warunki odbioru. Zbadaj widmo i sprawdź listę punktów dostępowych, aby ustalić zajętość oraz kanały sąsiadów. W osobnym fikcyjnym planie cztery pobliskie punkty mają do dyspozycji cztery dozwolone sąsiednie kanały 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu wymusza użycie tego samego kanału. Zacznij od jednego kanału 20 MHz na punkt i porównaj przepustowość, ponowne transmisje i czas zajęcia medium w godzinie szczytu. [Poradnik Cisco Meraki o Wi-Fi w gęstych instalacjach](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Główne źródła
 

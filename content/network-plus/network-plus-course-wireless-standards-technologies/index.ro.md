@@ -86,9 +86,9 @@ Alege împreună autentificarea și criptarea. Preferă WPA3 într-o rețea nou�
 | WPA2-Enterprise | 802.1X/EAP cu un server de autentificare | Utilizatori administrați cu date individuale de autentificare |
 | WPA3-Enterprise | 802.1X/EAP cu protecțiile WPA3 | Utilizatori administrați cu dispozitive și infrastructură compatibile |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Primele rețele WPA-Personal foloseau de obicei TKIP cu o frază de acces partajată. Pentru WPA2-Personal folosește CCMP cu AES.
+WiFi Protected Access (WPA)/WPA2 Personal: Primele rețele WPA-Personal foloseau de obicei TKIP cu o frază de acces partajată. Pentru WPA2-Personal folosește CCMP cu AES.
 
-**WPA/WPA2 Enterprise** Primele rețele WPA-Enterprise foloseau și ele TKIP, împreună cu 802.1X și un server de autentificare. Pentru WPA2-Enterprise folosește CCMP cu AES.
+WPA/WPA2 Enterprise: Primele rețele WPA-Enterprise foloseau și ele TKIP, împreună cu 802.1X și un server de autentificare. Pentru WPA2-Enterprise folosește CCMP cu AES.
 
 Păstrează autentificarea și criptarea recomandate chiar dacă ascunzi SSID-ul sau filtrezi adresele MAC.
 
@@ -113,7 +113,7 @@ ______
 
 Nu uitați să vă țineți la curent cu cele mai recente progrese și reglementări guvernamentale legate de tehnologiile wireless, deoarece acestea evoluează rapid. Stăpânind aceste concepte, veți fi bine echipat pentru a proiecta, implementa și depana eficient rețelele wireless.
 
-**Ce canal alegi?** Nivelurile măsurate ale semnalului și zgomotului descriu condițiile de recepție. Folosește analiza spectrului și inventarul AP-urilor pentru a verifica gradul de ocupare a canalelor și alocările AP-urilor vecine. Într-un alt exemplu fictiv, 4 AP-uri apropiate au la dispoziție 4 canale adiacente permise, fiecare de 20 MHz, într-un singur bloc de 80 MHz. Dacă aloci întregul bloc fiecărui AP, toate vor reutiliza aceleași canale. Alocă mai întâi fiecărui AP câte un canal diferit de 20 MHz. Înainte de a aproba planul, compară debitul efectiv, numărul de retransmisii și timpul de ocupare a canalului în ora de vârf. [Ghidul Cisco Meraki pentru rețele Wi-Fi cu densitate mare de clienți](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Ce canal alegi? Nivelurile măsurate ale semnalului și zgomotului descriu condițiile de recepție. Folosește analiza spectrului și inventarul AP-urilor pentru a verifica gradul de ocupare a canalelor și alocările AP-urilor vecine. Într-un alt exemplu fictiv, 4 AP-uri apropiate au la dispoziție 4 canale adiacente permise, fiecare de 20 MHz, într-un singur bloc de 80 MHz. Dacă aloci întregul bloc fiecărui AP, toate vor reutiliza aceleași canale. Alocă mai întâi fiecărui AP câte un canal diferit de 20 MHz. Înainte de a aproba planul, compară debitul efectiv, numărul de retransmisii și timpul de ocupare a canalului în ora de vârf. [Ghidul Cisco Meraki pentru rețele Wi-Fi cu densitate mare de clienți](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referințe
 
@@ -144,7 +144,7 @@ Continuă cu [Tehnologii celulare și comunicații fără fir (în engleză)](ht
 
 Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `09-before`.
 
-Obiectiv și sarcini. Plasează AP1 și un al doilea AP propus pe planul încăperilor. Notează SSID, BSSID, banda, canalul, lățimea, securitatea, antena și tipul de client. Analizează șase seturi de valori pentru RSSI, zgomot și SNR. Explică 802.11h, direcționarea către altă bandă, trecerea între punctele de acces și diferența dintre AP-uri autonome și cele gestionate central. Deosebește rata PHY de debitul măsurat.
+**Obiectiv și sarcini.** Plasează AP1 și un al doilea AP propus pe planul încăperilor. Notează SSID, BSSID, banda, canalul, lățimea, securitatea, antena și tipul de client. Analizează șase seturi de valori pentru RSSI, zgomot și SNR. Explică 802.11h, direcționarea către altă bandă, trecerea între punctele de acces și diferența dintre AP-uri autonome și cele gestionate central. Deosebește rata PHY de debitul măsurat.
 
 ### Dovezi așteptate
 
@@ -164,9 +164,9 @@ Predă **`09-wireless-channel-plan.md`** cu scopul, nodurile afectate, riscul, p
 
 ### Procedură repetabilă și exemplu completat
 
-Packet Tracer oferă dovezi despre asociere. Pentru analiza radio folosește valorile furnizate pe plan: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Fiecare grup indică RSSI, zgomot și SNR. Alege canalele și lățimile pe baza informațiilor relevante. Marchează eșantioanele ca date furnizate.
+Packet Tracer oferă dovezi despre asociere. Pentru măsurători radio calibrate, efectuează o analiză separată la fața locului. Pentru analiza radio folosește valorile furnizate pe plan: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Fiecare grup indică RSSI, zgomot și SNR. Alege canalele și lățimile pe baza informațiilor relevante. Marchează eșantioanele ca date furnizate.
 
-Ce canal alegi? Cele șase eșantioane descriu recepția. Folosește o măsurare a spectrului și inventarul AP-urilor pentru a afla ocuparea și canalele vecine. În alt plan fictiv, patru puncte de acces apropiate au patru canale adiacente permise de 20 MHz într-un bloc de 80 MHz. Alocarea întregului bloc fiecărui AP forțează refolosirea aceluiași canal. Începe cu un canal de 20 MHz pentru fiecare AP. Compară debitul, retransmisiile și timpul de ocupare a mediului în orele de vârf. [Ghidul Cisco Meraki despre Wi-Fi de mare densitate](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Ce canal alegi?** Cele șase eșantioane descriu recepția. Folosește o măsurare a spectrului și inventarul AP-urilor pentru a afla ocuparea și canalele vecine. În alt plan fictiv, patru puncte de acces apropiate au patru canale adiacente permise de 20 MHz într-un bloc de 80 MHz. Alocarea întregului bloc fiecărui AP forțează refolosirea aceluiași canal. Începe cu un canal de 20 MHz pentru fiecare AP. Compară debitul, retransmisiile și timpul de ocupare a mediului în orele de vârf. [Ghidul Cisco Meraki despre Wi-Fi de mare densitate](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Surse principale
 

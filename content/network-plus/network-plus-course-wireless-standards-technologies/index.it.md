@@ -86,9 +86,9 @@ Scegli insieme autenticazione e cifratura. Preferisci WPA3 per una rete nuova se
 | WPA2-Enterprise | 802.1X/EAP con un server di autenticazione | Utenti gestiti con credenziali individuali |
 | WPA3-Enterprise | 802.1X/EAP con protezioni WPA3 | Utenti gestiti con dispositivi e infrastruttura compatibili |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Le prime reti WPA-Personal usavano in genere TKIP con una frase segreta condivisa. Per WPA2-Personal usa CCMP con AES.
+WiFi Protected Access (WPA)/WPA2 Personal: Le prime reti WPA-Personal usavano in genere TKIP con una frase segreta condivisa. Per WPA2-Personal usa CCMP con AES.
 
-**WPA/WPA2 Enterprise** Anche le prime reti WPA-Enterprise usavano TKIP, con 802.1X e un server di autenticazione. Per WPA2-Enterprise usa CCMP con AES.
+WPA/WPA2 Enterprise: Anche le prime reti WPA-Enterprise usavano TKIP, con 802.1X e un server di autenticazione. Per WPA2-Enterprise usa CCMP con AES.
 
 Mantieni l’autenticazione e la cifratura consigliate anche se nascondi l’SSID o applichi un filtro sugli indirizzi MAC.
 
@@ -113,7 +113,7 @@ In conclusione, la comprensione degli standard e delle tecnologie wireless è fo
 
 Ricordate di rimanere aggiornati sugli ultimi progressi e sulle normative governative relative alle tecnologie wireless, che si evolvono rapidamente. Padroneggiando questi concetti, sarete ben attrezzati per progettare, implementare e risolvere i problemi delle reti wireless in modo efficace.
 
-**Quale canale scegliere?** Le misure del segnale e del rumore descrivono la qualità della ricezione. Verifica l’occupazione dei canali con un’analisi dello spettro e consulta l’inventario degli AP per individuare i canali assegnati agli AP vicini. In un altro esempio ipotetico, quattro AP vicini hanno a disposizione quattro canali contigui consentiti da 20 MHz ciascuno in un unico blocco da 80 MHz. Assegnare l’intero blocco a ogni AP obbliga tutti e quattro a riutilizzare lo stesso canale. Inizia con un canale distinto da 20 MHz per ogni AP. Prima di approvare il piano, confronta la velocità di trasferimento effettiva, il numero di ritrasmissioni e il tempo di occupazione del canale nell’ora di punta. [Guida di Cisco Meraki alle reti Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Quale canale scegliere? Le misure del segnale e del rumore descrivono la qualità della ricezione. Verifica l’occupazione dei canali con un’analisi dello spettro e consulta l’inventario degli AP per individuare i canali assegnati agli AP vicini. In un altro esempio ipotetico, quattro AP vicini hanno a disposizione quattro canali contigui consentiti da 20 MHz ciascuno in un unico blocco da 80 MHz. Assegnare l’intero blocco a ogni AP obbliga tutti e quattro a riutilizzare lo stesso canale. Inizia con un canale distinto da 20 MHz per ogni AP. Prima di approvare il piano, confronta la velocità di trasferimento effettiva, il numero di ritrasmissioni e il tempo di occupazione del canale nell’ora di punta. [Guida di Cisco Meraki alle reti Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Riferimenti
 
@@ -144,7 +144,7 @@ Prosegui con [Tecnologie cellulari e comunicazioni wireless (in inglese)](https:
 
 Estendi la [topologia condivisa del corso](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `09-before`.
 
-Obiettivo e attività. Posiziona AP1 e un secondo punto di accesso sulla pianta. Annota SSID, BSSID, banda, canale, larghezza, sicurezza, antenna e tipo di client. Analizza sei campioni di RSSI, rumore e SNR. Spiega 802.11h, l’orientamento verso un’altra banda, il roaming e la differenza tra AP autonomi e leggeri. Distingui la velocità PHY dalla velocità effettiva misurata.
+**Obiettivo e attività.** Posiziona AP1 e un secondo punto di accesso sulla pianta. Annota SSID, BSSID, banda, canale, larghezza, sicurezza, antenna e tipo di client. Analizza sei campioni di RSSI, rumore e SNR. Spiega 802.11h, l’orientamento verso un’altra banda, il roaming e la differenza tra AP autonomi e leggeri. Distingui la velocità PHY dalla velocità effettiva misurata.
 
 ### Dati attesi
 
@@ -164,9 +164,9 @@ Consegna **`09-wireless-channel-plan.md`** con scopo, nodi interessati, rischio,
 
 ### Procedura ripetibile ed esempio compilato
 
-Packet Tracer mostra i risultati dell’associazione. Per l’analisi radio usa i campioni forniti con la pianta: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Ogni gruppo indica RSSI, rumore e SNR. Scegli canali e larghezze in base ai dati pertinenti. Segnala che i campioni sono già forniti.
+Packet Tracer mostra i risultati dell’associazione. Per ottenere misure radio calibrate, esegui un rilievo separato sul posto. Per l’analisi radio usa i campioni forniti con la pianta: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Ogni gruppo indica RSSI, rumore e SNR. Scegli canali e larghezze in base ai dati pertinenti. Segnala che i campioni sono già forniti.
 
-Quale canale scegliere? I sei campioni descrivono la ricezione. Usa un’analisi dello spettro e l’inventario degli AP per conoscere l’occupazione e i canali delle radio vicine. In uno scenario ipotetico distinto, quattro AP vicini dispongono di quattro canali adiacenti consentiti da 20 MHz in un blocco da 80 MHz. Assegnando tutto il blocco a ogni AP, tutti riutilizzano lo stesso canale. Inizia con un canale da 20 MHz per AP. Confronta velocità effettiva, ritrasmissioni e occupazione del mezzo durante il picco di traffico. [Guida Cisco Meraki per il Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Quale canale scegliere?** I sei campioni descrivono la ricezione. Usa un’analisi dello spettro e l’inventario degli AP per conoscere l’occupazione e i canali delle radio vicine. In uno scenario ipotetico distinto, quattro AP vicini dispongono di quattro canali adiacenti consentiti da 20 MHz in un blocco da 80 MHz. Assegnando tutto il blocco a ogni AP, tutti riutilizzano lo stesso canale. Inizia con un canale da 20 MHz per AP. Confronta velocità effettiva, ritrasmissioni e occupazione del mezzo durante il picco di traffico. [Guida Cisco Meraki per il Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Riferimenti principali
 

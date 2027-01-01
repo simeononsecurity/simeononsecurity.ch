@@ -69,7 +69,7 @@ ______
 
 无线网络利用不同类型的天线发射和接收信号。常见的两种类型是
 
-- 全向***：全向天线可向所有方向辐射信号，因此适合大范围覆盖。
+- **全向**：全向天线可向所有方向辐射信号，因此适合大范围覆盖。
 
 - **定向**：定向天线将信号集中在特定方向，可在特定方向进行较远距离的连接。
 
@@ -86,9 +86,9 @@ ______
 | WPA2-Enterprise | 通过身份验证服务器使用 802.1X/EAP | 拥有独立凭据的受管理用户 |
 | WPA3-Enterprise | 采用 WPA3 保护的 802.1X/EAP | 设备和基础设施兼容的受管理用户 |
 
-**WiFi保护访问（WPA）/WPA2个人** 早期 WPA-Personal 通常采用 TKIP 和共享口令。WPA2-Personal 应使用基于 AES 的 CCMP。
+WiFi保护访问（WPA）/WPA2个人： 早期 WPA-Personal 通常采用 TKIP 和共享口令。WPA2-Personal 应使用基于 AES 的 CCMP。
 
-**WPA/WPA2 企业** 早期 WPA-Enterprise 也使用 TKIP，并通过 802.1X 和认证服务器验证身份。WPA2-Enterprise 应使用基于 AES 的 CCMP。
+WPA/WPA2 企业： 早期 WPA-Enterprise 也使用 TKIP，并通过 802.1X 和认证服务器验证身份。WPA2-Enterprise 应使用基于 AES 的 CCMP。
 
 即使隐藏 SSID 或筛选 MAC 地址，也应保留推荐的身份验证和加密设置。
 
@@ -113,7 +113,7 @@ ______
 
 请记住，随着无线技术的快速发展，要随时了解与无线技术相关的最新进展和政府法规。掌握了这些概念，您就具备了有效设计、部署无线网络并排除故障的能力。
 
-**该选哪个信道？** 信号和噪声的测量值反映接收状况。结合频谱调查结果和 AP 清单，检查各信道的占用情况以及附近 AP 的信道分配。另举一个假设的例子。4 台相邻的 AP 可使用同一个 80 MHz 频块内的 4 个相邻信道，每个信道的带宽为 20 MHz。如果给每台 AP 分配整个频块，4 台 AP 就必须复用相同的信道。先给每台 AP 分配一个不同的 20 MHz 信道，再比较繁忙时段的吞吐量、重传次数和空口占用时间，然后决定是否采用该方案。 [Cisco Meraki 高密度 Wi-Fi 部署指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+该选哪个信道？ 信号和噪声的测量值反映接收状况。结合频谱调查结果和 AP 清单，检查各信道的占用情况以及附近 AP 的信道分配。另举一个假设的例子。4 台相邻的 AP 可使用同一个 80 MHz 频块内的 4 个相邻信道，每个信道的带宽为 20 MHz。如果给每台 AP 分配整个频块，4 台 AP 就必须复用相同的信道。先给每台 AP 分配一个不同的 20 MHz 信道，再比较繁忙时段的吞吐量、重传次数和空口占用时间，然后决定是否采用该方案。 [Cisco Meraki 高密度 Wi-Fi 部署指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## 参考文献
 
@@ -144,7 +144,7 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 在隔离的模拟器副本中扩展[课程共用拓扑](/network-plus-start/#渐进式-n10-009-实验)。将更改前的状态保存为 `09-before`。
 
-目标和任务。把 AP1 和拟议的第二个 AP 标在平面图上。记录 SSID、BSSID、频段、信道、宽度、安全设置、天线和客户端类型。分析六组 RSSI、噪声和 SNR 样本。说明 802.11h、频段引导、漫游、自主管理 AP 与控制器管理 AP 的区别。区分 PHY 速率和实测吞吐量。
+**目标和任务。** 把 AP1 和拟议的第二个 AP 标在平面图上。记录 SSID、BSSID、频段、信道、宽度、安全设置、天线和客户端类型。分析六组 RSSI、噪声和 SNR 样本。说明 802.11h、频段引导、漫游、自主管理 AP 与控制器管理 AP 的区别。区分 PHY 速率和实测吞吐量。
 
 ### 预期证据
 
@@ -164,9 +164,9 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 ### 可复现的操作与填写示例
 
-Packet Tracer 提供客户端关联记录。无线电分析使用平面图给出的样本：`Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`。每组依次是 RSSI、噪声和 SNR。根据相关数据选择信道和宽度，并将数据标记为题目提供的样本。
+Packet Tracer 提供客户端关联记录。如需经过校准的射频测量，请另行开展现场勘测。无线电分析使用平面图给出的样本：`Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`。每组依次是 RSSI、噪声和 SNR。根据相关数据选择信道和宽度，并将数据标记为题目提供的样本。
 
-选择哪个信道？六组样本描述接收条件。通过频谱调查和 AP 清单判断占用情况及相邻 AP 的信道。在另一个虚构的规划中，四个相邻 AP 有一个允许使用的 80 MHz 频段，其中包含四个相邻的 20 MHz 信道。若给每个 AP 分配整个 80 MHz，四个 AP 就会复用同一信道。先为每个 AP 分配一个 20 MHz 信道，比较高峰时段的吞吐量、重传次数和无线介质占用时间。[Cisco Meraki 高密度 Wi-Fi 设计指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**选择哪个信道？** 六组样本描述接收条件。通过频谱调查和 AP 清单判断占用情况及相邻 AP 的信道。在另一个虚构的规划中，四个相邻 AP 有一个允许使用的 80 MHz 频段，其中包含四个相邻的 20 MHz 信道。若给每个 AP 分配整个 80 MHz，四个 AP 就会复用同一信道。先为每个 AP 分配一个 20 MHz 信道，比较高峰时段的吞吐量、重传次数和无线介质占用时间。[Cisco Meraki 高密度 Wi-Fi 设计指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### 主要参考资料
 

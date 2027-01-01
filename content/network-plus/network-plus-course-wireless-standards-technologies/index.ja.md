@@ -86,9 +86,9 @@ ______
 | WPA2-Enterprise | 認証サーバーを使う 802.1X/EAP | 個別の資格情報を使う管理対象の利用者 |
 | WPA3-Enterprise | WPA3 の保護を備えた 802.1X/EAP | 対応する端末と基盤を使う管理対象の利用者 |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** 初期の WPA-Personal は通常、共有パスフレーズと TKIP を使用しました。WPA2-Personal では AES ベースの CCMP を使用します。
+WiFi Protected Access (WPA)/WPA2 Personal： 初期の WPA-Personal は通常、共有パスフレーズと TKIP を使用しました。WPA2-Personal では AES ベースの CCMP を使用します。
 
-**WPA/WPA2 Enterprise** 初期の WPA-Enterprise は TKIP と 802.1X、認証サーバーを使用しました。WPA2-Enterprise では AES ベースの CCMP を使用します。
+WPA/WPA2 Enterprise： 初期の WPA-Enterprise は TKIP と 802.1X、認証サーバーを使用しました。WPA2-Enterprise では AES ベースの CCMP を使用します。
 
 SSID を非表示にする場合や MAC アドレスをフィルタリングする場合も、推奨する認証と暗号化を維持します。
 
@@ -103,7 +103,7 @@ SSID を非表示にする場合や MAC アドレスをフィルタリングす�
 
 - 拡張サービスセット（ESS）**：ESS（Extended Service Set）**：複数のAPを相互接続して1つの論理ネットワークを形成するもの。
 
-- 独立基本サービスセット（アドホック）***：アドホック・ネットワークは、APを必要とせずにデバイスが直接接続を確立することを可能にします。
+- **独立基本サービスセット（アドホック）**：アドホック・ネットワークは、APを必要とせずにデバイスが直接接続を確立することを可能にします。
 
 - **ローミング**：ローミングにより、デバイスは接続性を失うことなく、同じESS内のAP間をシームレスに切り替えることができます。
 
@@ -113,7 +113,7 @@ ______
 
 ワイヤレス技術は急速に進化しているため、ワイヤレス技術に関連する最新の進歩や政府規制を常に把握することを忘れないでください。これらの概念を習得することで、ワイヤレスネットワークを効果的に設計、展開、トラブルシューティングできるようになります。
 
-**どのチャネルを選びますか？** 信号と雑音の測定値は受信状態を示します。スペクトル調査の結果と AP の一覧を照らし合わせて、各チャネルの使用状況と周辺の AP への割り当てを確認します。別の架空の例では、近接する 4 台の AP に対し、幅 80 MHz の 1 ブロック内で隣り合う 4 つの 20 MHz チャネルが使用可能です。各 AP にブロック全体を割り当てると、どの AP も同じチャネルを使うことになります。まず各 AP に異なる 20 MHz チャネルを 1 つずつ割り当て、混雑時のスループット、再送回数、電波の占有時間を比較してから計画を採用するか決めます。 [Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+どのチャネルを選びますか？ 信号と雑音の測定値は受信状態を示します。スペクトル調査の結果と AP の一覧を照らし合わせて、各チャネルの使用状況と周辺の AP への割り当てを確認します。別の架空の例では、近接する 4 台の AP に対し、幅 80 MHz の 1 ブロック内で隣り合う 4 つの 20 MHz チャネルが使用可能です。各 AP にブロック全体を割り当てると、どの AP も同じチャネルを使うことになります。まず各 AP に異なる 20 MHz チャネルを 1 つずつ割り当て、混雑時のスループット、再送回数、電波の占有時間を比較してから計画を採用するか決めます。 [Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## 参考文献
 
@@ -144,7 +144,7 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 シミュレーターを複製して分離した環境を作り、[コース共通の構成](/network-plus-start/#段階的なn10-009ラボ)を拡張します。変更前を `09-before` として保存します。
 
-目的と作業。AP1 と追加する AP を平面図に記入します。SSID、BSSID、帯域、チャネル、幅、セキュリティ、アンテナ、クライアントの種類を記録します。RSSI、ノイズ、SNR の測定値6組を分析します。802.11h、帯域誘導、ローミング、自律型 AP と集中管理型 AP の違いを説明します。PHY 速度と実測スループットを分けて記録します。
+**目的と作業。** AP1 と追加する AP を平面図に記入します。SSID、BSSID、帯域、チャネル、幅、セキュリティ、アンテナ、クライアントの種類を記録します。RSSI、ノイズ、SNR の測定値6組を分析します。802.11h、帯域誘導、ローミング、自律型 AP と集中管理型 AP の違いを説明します。PHY 速度と実測スループットを分けて記録します。
 
 ### 必要な証拠
 
@@ -164,9 +164,9 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 ### 再現手順と記入例
 
-Packet Tracer で無線の接続状態を確認できます。電波分析には平面図用の配布データ `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB` を使います。各組は RSSI、ノイズ、SNR の順です。対応するデータからチャネルと幅を選び、配布データを使ったと明記します。
+Packet Tracer で無線の接続状態を確認できます。校正済みの無線測定値が必要な場合は、別途現地調査を実施します。電波分析には平面図用の配布データ `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB` を使います。各組は RSSI、ノイズ、SNR の順です。対応するデータからチャネルと幅を選び、配布データを使ったと明記します。
 
-どのチャネルを選ぶか。6組の値は信号の受信状態を示します。スペクトルの測定と AP 台帳で使用率と近隣の AP のチャネルを確認します。別の架空の構成では、近くにある4台の AP が一つの 80 MHz ブロック内の隣接する四つの 20 MHz チャネルを使用できます。各 AP にブロック全体を割り当てると、4台が同じチャネルを共有します。AP ごとに 20 MHz を一つ割り当て、負荷の高い時間帯のスループット、再送、電波の使用時間を比較します。[Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**どのチャネルを選ぶか。** 6組の値は信号の受信状態を示します。スペクトルの測定と AP 台帳で使用率と近隣の AP のチャネルを確認します。別の架空の構成では、近くにある4台の AP が一つの 80 MHz ブロック内の隣接する四つの 20 MHz チャネルを使用できます。各 AP にブロック全体を割り当てると、4台が同じチャネルを共有します。AP ごとに 20 MHz を一つ割り当て、負荷の高い時間帯のスループット、再送、電波の使用時間を比較します。[Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### 主な資料
 

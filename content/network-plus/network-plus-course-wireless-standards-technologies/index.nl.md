@@ -86,9 +86,9 @@ Kies authenticatie en versleuteling samen. Geef bij nieuwe netwerken de voorkeur
 | WPA2-Enterprise | 802.1X/EAP met een authenticatieserver | Beheerde gebruikers met individuele inloggegevens |
 | WPA3-Enterprise | 802.1X/EAP met WPA3-beveiliging | Beheerde gebruikers met compatibele apparaten en infrastructuur |
 
-**WiFi Protected Access (WPA)/WPA2 Personal** Vroege WPA-Personal-netwerken gebruikten doorgaans TKIP met een gedeelde wachtzin. Gebruik bij WPA2-Personal CCMP met AES.
+WiFi Protected Access (WPA)/WPA2 Personal: Vroege WPA-Personal-netwerken gebruikten doorgaans TKIP met een gedeelde wachtzin. Gebruik bij WPA2-Personal CCMP met AES.
 
-**WPA/WPA2 Enterprise** Vroege WPA-Enterprise-netwerken gebruikten ook TKIP, met 802.1X en een authenticatieserver. Gebruik bij WPA2-Enterprise CCMP met AES.
+WPA/WPA2 Enterprise: Vroege WPA-Enterprise-netwerken gebruikten ook TKIP, met 802.1X en een authenticatieserver. Gebruik bij WPA2-Enterprise CCMP met AES.
 
 Gebruik de aanbevolen authenticatie en versleuteling ook als je de SSID verbergt of MAC-adressen filtert.
 
@@ -113,7 +113,7 @@ Kortom, het begrijpen van draadloze standaarden en technologieën is van vitaal 
 
 Vergeet niet om op de hoogte te blijven van de nieuwste ontwikkelingen en overheidsvoorschriften met betrekking tot draadloze technologieën, aangezien deze snel evolueren. Als je deze concepten onder de knie hebt, ben je goed uitgerust om draadloze netwerken effectief te ontwerpen, te implementeren en problemen op te lossen.
 
-**Welk kanaal kies je?** Metingen van signaalsterkte en ruis geven de ontvangstkwaliteit weer. Controleer de kanaalbezetting met een spectrumanalyse en zoek in de AP-inventaris op welke kanalen aan naburige AP’s zijn toegewezen. In een ander fictief voorbeeld beschikken vier naburige AP’s over vier toegestane, aaneengesloten kanalen van elk 20 MHz in één blok van 80 MHz. Als je elk AP het hele blok toewijst, moeten alle vier hetzelfde kanaal gebruiken. Begin met een apart kanaal van 20 MHz per AP. Vergelijk vóór goedkeuring van het plan de effectieve doorvoersnelheid, het aantal hertransmissies en de kanaalbezetting tijdens het drukste uur. [Handleiding van Cisco Meraki voor wifinetwerken met een hoge apparaatdichtheid](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+Welk kanaal kies je? Metingen van signaalsterkte en ruis geven de ontvangstkwaliteit weer. Controleer de kanaalbezetting met een spectrumanalyse en zoek in de AP-inventaris op welke kanalen aan naburige AP’s zijn toegewezen. In een ander fictief voorbeeld beschikken vier naburige AP’s over vier toegestane, aaneengesloten kanalen van elk 20 MHz in één blok van 80 MHz. Als je elk AP het hele blok toewijst, moeten alle vier hetzelfde kanaal gebruiken. Begin met een apart kanaal van 20 MHz per AP. Vergelijk vóór goedkeuring van het plan de effectieve doorvoersnelheid, het aantal hertransmissies en de kanaalbezetting tijdens het drukste uur. [Handleiding van Cisco Meraki voor wifinetwerken met een hoge apparaatdichtheid](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referenties
 
@@ -144,7 +144,7 @@ Ga verder met [Mobiele technologieën en draadloze communicatie (Engels)](https:
 
 Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `09-before`.
 
-Doel en taken. Plaats AP1 en een voorgesteld tweede toegangspunt op een plattegrond. Leg SSID, BSSID, band, kanaal, breedte, beveiliging, antenne en type client vast. Analyseer zes monsters van RSSI, ruis en SNR. Leg 802.11h, bandsturing, roaming en het verschil tussen autonome en centraal beheerde toegangspunten uit. Maak onderscheid tussen PHY-snelheid en gemeten doorvoer.
+**Doel en taken.** Plaats AP1 en een voorgesteld tweede toegangspunt op een plattegrond. Leg SSID, BSSID, band, kanaal, breedte, beveiliging, antenne en type client vast. Analyseer zes monsters van RSSI, ruis en SNR. Leg 802.11h, bandsturing, roaming en het verschil tussen autonome en centraal beheerde toegangspunten uit. Maak onderscheid tussen PHY-snelheid en gemeten doorvoer.
 
 ### Verwacht bewijs
 
@@ -164,9 +164,9 @@ Lever **`09-wireless-channel-plan.md`** in met doel, betrokken knooppunten, risi
 
 ### Herhaalbare uitvoering en ingevuld voorbeeld
 
-Packet Tracer toont of een client zich associeert. Gebruik voor de radioanalyse de meegeleverde waarden bij de plattegrond: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Elke groep geeft RSSI, ruis en SNR weer. Kies kanalen en breedtes op basis van de passende gegevens. Geef aan dat de monsters zijn meegeleverd.
+Packet Tracer toont of een client zich associeert. Gebruik voor gekalibreerde radiometingen een apart onderzoek op locatie. Gebruik voor de radioanalyse de meegeleverde waarden bij de plattegrond: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Elke groep geeft RSSI, ruis en SNR weer. Kies kanalen en breedtes op basis van de passende gegevens. Geef aan dat de monsters zijn meegeleverd.
 
-Welk kanaal past? De zes waarden beschrijven de ontvangst. Gebruik een spectrummeting en het AP-overzicht om kanaalgebruik en de kanalen van naburige toegangspunten te bepalen. In een apart fictief plan delen vier nabije punten vier aangrenzende toegestane kanalen van 20 MHz in een blok van 80 MHz. Als elk toegangspunt het hele blok gebruikt, hergebruiken ze hetzelfde kanaal. Begin met één kanaal van 20 MHz per toegangspunt en vergelijk doorvoer, hertransmissies en bezetting van het medium tijdens de piek. [Cisco Meraki-handleiding voor wifi met veel apparaten](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+**Welk kanaal past?** De zes waarden beschrijven de ontvangst. Gebruik een spectrummeting en het AP-overzicht om kanaalgebruik en de kanalen van naburige toegangspunten te bepalen. In een apart fictief plan delen vier nabije punten vier aangrenzende toegestane kanalen van 20 MHz in een blok van 80 MHz. Als elk toegangspunt het hele blok gebruikt, hergebruiken ze hetzelfde kanaal. Begin met één kanaal van 20 MHz per toegangspunt en vergelijk doorvoer, hertransmissies en bezetting van het medium tijdens de piek. [Cisco Meraki-handleiding voor wifi met veel apparaten](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ### Belangrijkste bronnen
 
