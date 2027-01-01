@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 és una etiqueta de correlació, no una aprovació reutilitzable.** Cada execució necessita la seva revisió congelada i la seva evidència d’origen. Inclou els identificadors d’execució als informes.
 
-## Lliura amb GitHub-first
+## Lliura el treball a GitHub {#lliura-amb-github-first}
 
 **Obre l’Issue i el PR candidat** amb les lliçons de GitHub. Canvia alhora el requisit, la configuració, la proposta i el runbook. Captura la base protegida, executa les comprovacions fiables i obtén les revisions de producte i operacions en el commit final.
 
@@ -60,7 +60,7 @@ Límit: no s’ha provat cap servei d’eliminació en execució
 
 **Omple les referències reals des del sandbox.** L’esquema és un mapa esperat, no una evidència completa. El mantenidor només fa merge després de la revisió i després llegeix **`main`** de manera independent. Tanca l’Issue quan hagis enllaçat els registres finals.
 
-## Lliura la pista mixta
+## Lliura el treball amb GitHub, Confluence i Jira {#lliura-la-pista-mixta}
 
 **Llegeix les versions de Confluence i congela la proposta de Jira.** Obté les dues revisions dels propietaris. Publica el requisit com a pendent de lliurament, fes merge de la configuració, publica el runbook i torna a llegir tots els sistemes abans de Done.
 

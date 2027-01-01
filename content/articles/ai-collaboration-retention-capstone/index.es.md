@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 es una etiqueta de correlación, no una aprobación reutilizable.** Cada ejecución necesita su propia revisión congelada y evidencia de origen. Incluye los identificadores de ejecución en los informes.
 
-## Entregar con GitHub-first
+## Entregar el trabajo en GitHub {#entregar-con-github-first}
 
 **Abre el Issue y el PR candidato** siguiendo las lecciones de GitHub. Cambia juntos el requisito, la configuración, la propuesta y el runbook. Captura la base protegida, ejecuta comprobaciones confiables y obtiene las revisiones de producto y operaciones en el commit final.
 
@@ -60,7 +60,7 @@ Límite: no se probó ningún servicio de eliminación en ejecución
 
 **Completa las referencias reales desde el sandbox.** El esquema muestra la asignación esperada, no evidencia terminada. La persona mantenedora hace merge solo después de la revisión y luego lee **`main`** de forma independiente. Cierra el Issue después de enlazar los registros finales.
 
-## Entregar la pista mixta
+## Entregar el trabajo con GitHub, Confluence y Jira {#entregar-la-pista-mixta}
 
 **Lee las versiones de Confluence y congela la propuesta de Jira.** Obtén las dos revisiones de propietarios. Publica el requisito con la entrega pendiente, haz merge de la configuración, publica el runbook y vuelve a leer todos los sistemas antes de marcar Done.
 

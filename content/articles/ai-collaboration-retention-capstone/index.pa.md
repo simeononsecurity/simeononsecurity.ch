@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 correlation label ਹੈ, ਦੁਬਾਰਾ ਵਰਤੀ ਜਾ ਸਕਣ ਵਾਲੀ approval ਨਹੀਂ।** ਹਰ run ਨੂੰ ਆਪਣੀ frozen revision ਅਤੇ source evidence ਚਾਹੀਦੀ ਹੈ। ਰਿਪੋਰਟਾਂ ਵਿੱਚ run IDs ਸ਼ਾਮਲ ਕਰੋ।
 
-## GitHub-first ਵਰਕਫਲੋ ਪੂਰਾ ਕਰੋ
+## GitHub ਵਿੱਚ ਕੰਮ ਸੌਂਪੋ {#github-first-ਵਰਕਫਲ-ਪਰ-ਕਰ}
 
 **GitHub lessons ਵਰਤ ਕੇ Issue ਅਤੇ candidate PR ਖੋਲ੍ਹੋ।** requirement, configuration, proposal ਅਤੇ runbook ਨੂੰ ਇਕੱਠੇ ਬਦਲੋ। protected base ਕੈਪਚਰ ਕਰੋ, trusted checks ਚਲਾਓ ਅਤੇ final commit ਤੇ product ਅਤੇ operations reviews ਲਵੋ।
 
@@ -60,7 +60,7 @@ coverCaption: ""
 
 **ਸੈਂਡਬਾਕਸ ਤੋਂ ਅਸਲ references ਭਰੋ।** ਇਹ outline ਉਮੀਦ ਕੀਤੀ mapping ਹੈ, ਪੂਰਾ evidence ਨਹੀਂ। maintainer ਸਿਰਫ review ਤੋਂ ਬਾਅਦ merge ਕਰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਸੁਤੰਤਰ ਤੌਰ ਤੇ **`main`** ਪੜ੍ਹਦਾ ਹੈ। ਅੰਤਿਮ records ਦੇ links ਜੋੜਨ ਤੋਂ ਬਾਅਦ Issue ਬੰਦ ਕਰੋ।
 
-## Mixed track ਪੇਸ਼ ਕਰੋ
+## GitHub, Confluence ਅਤੇ Jira ਰਾਹੀਂ ਕੰਮ ਸੌਂਪੋ {#mixed-track-ਪਸ-ਕਰ}
 
 **Confluence versions ਪੜ੍ਹੋ ਅਤੇ Jira proposal freeze ਕਰੋ।** ਦੋਵੇਂ ਮਾਲਕਾਂ ਦੀਆਂ reviews ਲਵੋ। requirement ਨੂੰ delivery pending ਨਾਲ publish ਕਰੋ, configuration merge ਕਰੋ, runbook publish ਕਰੋ ਅਤੇ Done ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੇ systems ਨੂੰ ਵਾਪਸ ਪੜ੍ਹੋ।
 

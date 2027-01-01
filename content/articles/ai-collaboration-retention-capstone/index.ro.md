@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 este o etichetă de corelare, nu o aprobare reutilizabilă.** Fiecare rulare are nevoie de propria revizie înghețată și de dovezi ale sursei. Include ID-urile rulărilor în rapoarte.
 
-## Livrează prin GitHub-first
+## Livrează rezultatul în GitHub {#livrează-prin-github-first}
 
 **Deschide Issue-ul și PR-ul candidat** folosind lecțiile GitHub. Modifică împreună cerința, configurația, propunerea și runbook-ul. Capturează baza protejată, rulează verificări de încredere și obține evaluări de la produs și operațiuni la commit-ul final.
 
@@ -60,7 +60,7 @@ Limită: nu a fost testat niciun serviciu de ștergere în execuție
 
 **Completează referințele reale din sandbox.** Schița arată maparea așteptată, nu dovezi finalizate. Maintainer-ul face merge doar după evaluare, apoi citește independent **`main`**. Închide Issue-ul după ce legi înregistrările finale.
 
-## Livrează traseul Mixed
+## Livrează rezultatul prin GitHub, Confluence și Jira {#livrează-traseul-mixed}
 
 **Citește versiunile Confluence și îngheață propunerea Jira.** Obține ambele evaluări ale proprietarilor. Publică cerința cu livrarea în așteptare, fă merge la configurație, publică runbook-ul și citește toate sistemele înainte de Done.
 
@@ -165,7 +165,7 @@ capstone-evidence/
 
 Pentru fiecare refuz, consemnează răspunsul platformei și rezultatul recitirii înregistrării protejate. Pentru utilizatorul exclus, consultă urmele instrumentelor, jurnalele de regăsire sau înregistrările de audit puse la dispoziție de furnizor. Verifică dacă textul protejat a ajuns în contextul sarcinii. Fără aceste dovezi, marchează verificarea siguranței accesului cu `Blocked`. Un refuz vizibil nu exclude returnarea unui fragment din memoria cache. Dacă abonamentul nu oferă controlul necesar sau lipsește o identitate de test aprobată, notează tot `Blocked`.
 
-## Interpretează un rezultat Mixed
+## Interpretează rezultatul traseului mixt {#interpretează-un-rezultat-mixed}
 
 **Pachet de dovezi ilustrativ:** consistența locală trece, produsul și operațiunile evaluează pachetul fixat, publicarea cerinței reușește, iar accesul de editare la runbook este refuzat. Configurația nu a fost încă integrată. Jira rămâne Blocked.
 

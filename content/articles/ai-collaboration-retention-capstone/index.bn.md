@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 একটি correlation label, পুনঃব্যবহারযোগ্য approval নয়।** প্রতিটি run-এর frozen revision এবং source evidence আলাদা হবে। Report-এ run ID দিন।
 
-## GitHub-first পদ্ধতি সম্পন্ন করুন
+## GitHub-এ সরবরাহ করুন {#github-first-পদধত-সমপনন-করন}
 
 **GitHub lesson ব্যবহার করে Issue এবং candidate PR খুলুন।** Requirement, configuration, proposal, এবং runbook একসঙ্গে পরিবর্তন করুন। Protected base ধরুন, trusted check চালান, এবং final commit-এ product ও operations review নিন।
 
@@ -60,7 +60,7 @@ coverCaption: ""
 
 **Sandbox থেকে প্রকৃত reference পূরণ করুন।** এই outline প্রত্যাশিত mapping, সম্পূর্ণ evidence নয়। Reviewer শেষ না করা পর্যন্ত maintainer merge করবেন না। তারপর স্বাধীনভাবে **`main`** পড়ুন। Final record link করার পর Issue বন্ধ করুন।
 
-## Mixed track সম্পন্ন করুন
+## GitHub, Confluence ও Jira দিয়ে সরবরাহ করুন {#mixed-track-সমপনন-করন}
 
 **Confluence version পড়ুন এবং Jira proposal freeze করুন।** দুই owner-এর review নিন। Delivery pending অবস্থায় requirement publish করুন, configuration merge করুন, runbook publish করুন, এবং Done করার আগে সব system আবার পড়ুন।
 

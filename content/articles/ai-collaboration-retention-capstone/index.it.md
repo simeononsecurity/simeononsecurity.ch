@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 è un'etichetta di correlazione, non un'approvazione riutilizzabile.** Ogni esecuzione richiede una propria revisione congelata e prove sorgente. Inserisci gli ID di esecuzione nei report.
 
-## Consegnare con GitHub-first
+## Consegna il lavoro in GitHub {#consegnare-con-github-first}
 
 **Apri l'Issue e la PR candidata** usando le lezioni GitHub. Modifica insieme requisito, configurazione, proposta e runbook. Cattura la base protetta, esegui controlli affidabili e ottieni le revisioni prodotto e operations sul commit finale.
 
@@ -60,7 +60,7 @@ Limite: nessun servizio di eliminazione in esecuzione è stato testato
 
 **Inserisci i riferimenti reali dalla sandbox.** Lo schema descrive la mappatura attesa, non prove completate. Il maintainer fa il merge solo dopo la revisione, poi legge indipendentemente **`main`**. Chiudi l'Issue dopo aver collegato i record finali.
 
-## Consegnare il percorso Mixed
+## Consegna il lavoro con GitHub, Confluence e Jira {#consegnare-il-percorso-mixed}
 
 **Leggi le versioni Confluence e congela la proposta Jira.** Ottieni entrambe le revisioni dei proprietari. Pubblica il requisito con la consegna in sospeso, fai il merge della configurazione, pubblica il runbook e rileggi tutti i sistemi prima di Done.
 

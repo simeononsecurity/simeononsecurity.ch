@@ -31,7 +31,7 @@ coverCaption: ""
 
 **Bereite vor jedem Test ein Evidenzverzeichnis pro Track vor.** Eine prüfende Person muss Akteur, Quellrevisionen, versuchte Aktion, beobachtetes Ergebnis und Endzustand ohne Chat-Zusammenfassung erkennen.
 
-## Zwei Baselines einrichten
+## Zwei Ausgangszustände einrichten {#zwei-baselines-einrichten}
 
 1. **Erstelle isolierte Runs** mit den Namen GitHub-first und Mixed. Halte Revisionen und Prüfungen getrennt.
 2. **Stelle die Sieben-Tage-Baseline wieder her** und erfasse über das genehmigte Verfahren jedes Tracks die resultierenden Revisionen.
@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 ist ein Korrelationslabel, keine wiederverwendbare Freigabe.** Jeder Run benötigt seine eigene eingefrorene Revision und Quellenevidenz. Nimm Run-IDs in die Berichte auf.
 
-## GitHub-first liefern
+## Die Arbeit in GitHub ausliefern {#github-first-liefern}
 
 **Öffne Issue und Kandidaten-PR** mit den GitHub-Lektionen. Ändere Anforderung, Konfiguration, Vorschlag und Runbook gemeinsam. Erfasse die geschützte Basis, führe vertrauenswürdige Prüfungen aus und hole Produkt- und Betriebsprüfung am finalen Commit ein.
 
@@ -60,7 +60,7 @@ Grenze: kein laufender Löschdienst getestet
 
 **Fülle die echten Referenzen aus der Sandbox ein.** Die Vorlage zeigt die erwartete Zuordnung, aber keine abgeschlossene Evidenz. Die Maintainerin oder der Maintainer merged erst nach der Prüfung und liest danach unabhängig **`main`**. Schließe das Issue nach dem Verknüpfen der endgültigen Aufzeichnungen.
 
-## Den Mixed-Track liefern
+## Die Arbeit über GitHub, Confluence und Jira ausliefern {#den-mixed-track-liefern}
 
 **Lies Confluence-Versionen und friere den Jira-Vorschlag ein.** Hole beide Eigentümerprüfungen ein. Veröffentliche die Anforderung mit ausstehender Lieferung, merge die Konfiguration, veröffentliche das Runbook und lies vor Done alle Systeme erneut.
 
@@ -114,7 +114,7 @@ Grenze: kein laufender Löschdienst getestet
 
 **Miss abgeschlossene und blockierte Fälle, abgelehnte veraltete Vorschläge, verweigerte Schreibaktionen, Wiederherstellungen und Prüfzeit.** Vorgeschlagene Ergebnisse bleiben erwartet, bis sie beobachtet wurden.
 
-## Zwei Runs planen
+## Zwei Durchläufe planen {#zwei-runs-planen}
 
 **Verwende keine Freigabe in beiden Tracks wieder.** Der Zielwert ist gleich, aber Quellen, erfasste Revisionen, Berechtigungen und Veröffentlichungsfolge unterscheiden sich. Jeder Run erhält ein eigenes Evidenzverzeichnis und Review-Paket.
 
@@ -289,13 +289,13 @@ Bewerten Sie die Zwei-Personen-Freigabe mit `Failed` und die Veröffentlichung m
 
 **Abschlussprüfung:** Beide Run-Pakete bestehen unabhängige Rekonstruktion, zutreffende Fehlerfälle haben beobachtete Evidenz und offene Kontrollen bleiben sichtbar. Wenn nur GitHub fertig ist, melde einen Teilabschluss.
 
-## Fehlerbehebung und Backout
+## Fehler beheben und Änderungen zurücknehmen {#fehlerbehebung-und-backout}
 
 **Nur Happy-Path-Evidenz:** Wiederhole Ablehnungs- und Unterbrechungstests. **Überlappende Rollen:** Offenlegen und mit getrennten Benutzern wiederholen. **Fehlende Plankontrollen:** Stoppen und genehmigte Sandbox beschaffen.
 
 **Backout:** Baseline über geprüfte PRs und Confluence-Änderungen wiederherstellen, temporäre Integrationen widerrufen, Jira-Evidenz archivieren und nach der Evidenzaufbewahrung eine genehmigte synthetische Bereinigung ausführen. Wiederherstellungsverlauf erhalten.
 
-## Rollout-Entscheidung erstellen
+## Entscheidung zur Einführung vorbereiten {#rollout-entscheidung-erstellen}
 
 ```text
 Entscheidung: weiterer synthetischer Pilot, blockiert oder abgelehnt

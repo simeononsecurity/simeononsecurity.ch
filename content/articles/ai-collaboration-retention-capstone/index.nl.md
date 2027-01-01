@@ -31,7 +31,7 @@ coverCaption: ""
 
 **Maak vóór het testen één bewijsdirectory per spoor.** Een beoordelaar moet de actor, bronrevisies, geplande actie, waargenomen resultaat en eindstatus herkennen zonder op een chatsamenvatting te vertrouwen.
 
-## Twee baselines vastleggen
+## Twee uitgangssituaties vastleggen {#twee-baselines-vastleggen}
 
 1. **Maak geïsoleerde runs** met de namen GitHub-first en Mixed. Houd revisies en beoordelingen gescheiden.
 2. **Herstel de zevendaagse baseline** via de goedgekeurde procedure van elk spoor en leg de resulterende revisies vast.
@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 is een correlatielabel, geen herbruikbare goedkeuring.** Elke run heeft een eigen bevroren revisie en bronbewijs nodig. Neem run-ID's op in rapporten.
 
-## Leveren met GitHub-first
+## Het werk opleveren in GitHub {#leveren-met-github-first}
 
 **Open de Issue en kandidaat-PR** met de GitHub-lessen. Wijzig vereiste, configuratie, voorstel en runbook samen. Leg de beschermde basis vast, voer vertrouwde controles uit en verkrijg product- en operationsbeoordelingen op de definitieve commit.
 
@@ -60,7 +60,7 @@ Limiet: geen actieve verwijderingsservice getest
 
 **Vul de echte verwijzingen vanuit de sandbox in.** Het overzicht toont de verwachte koppeling, geen voltooid bewijs. De maintainer mergt pas na beoordeling en leest daarna onafhankelijk **`main`**. Sluit de Issue nadat je de definitieve records hebt gekoppeld.
 
-## Het Mixed-spoor leveren
+## Het werk opleveren via GitHub, Confluence en Jira {#het-mixed-spoor-leveren}
 
 **Lees Confluence-versies en zet het Jira-voorstel vast.** Verkrijg beide eigenaarbeoordelingen. Publiceer de vereiste met levering in behandeling, merge de configuratie, publiceer het runbook en lees alle systemen terug voordat je Done gebruikt.
 
@@ -114,7 +114,7 @@ Limiet: geen actieve verwijderingsservice getest
 
 **Meet voltooide en geblokkeerde gevallen, afgewezen verouderde voorstellen, geweigerde writes, herstelacties en beoordelingstijd.** Voorgestelde uitkomsten blijven verwacht totdat ze zijn waargenomen. De tien geleverde unit-tests dekken consistentie, geen live tenantbeveiliging.
 
-## De twee runs plannen
+## De twee uitvoeringen plannen {#de-twee-runs-plannen}
 
 **Gebruik geen goedkeuring opnieuw tussen sporen.** De gevraagde waarde is gelijk, maar bronlocaties, vastgelegde revisies, machtigingen en publicatievolgorde verschillen. Geef iedere run een eigen bewijsdirectory en reviewpakket.
 
@@ -289,7 +289,7 @@ Noteer `Failed` voor de goedkeuring door twee personen en `Not run` voor de publ
 
 **Voltooiingscontrole:** beide runpakketten overleven onafhankelijke reconstructie, toepasselijke foutgevallen hebben waargenomen bewijs en onopgeloste controles blijven zichtbaar. Als alleen GitHub klaar is, rapporteer gedeeltelijke cursusvoltooiing in plaats van aan te nemen dat Mixed hetzelfde werkt.
 
-## Probleemoplossing en backout
+## Problemen oplossen en wijzigingen terugdraaien {#probleemoplossing-en-backout}
 
 **Alleen happy-path-bewijs:** herhaal weigering- en onderbrekingstests. **Overlappende rollen:** meld ze en herhaal met afzonderlijke gebruikers. **Ontbrekende plancontroles:** stop en verkrijg een goedgekeurde sandbox.
 

@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 est une étiquette de corrélation, pas une approbation réutilisable.** Chaque exécution a besoin de sa propre révision figée et de ses preuves sources. Incluez les identifiants d'exécution dans les rapports.
 
-## Livrer avec GitHub-first
+## Livrer le travail dans GitHub {#livrer-avec-github-first}
 
 **Ouvrez l'Issue et la PR candidate** avec les leçons GitHub. Modifiez ensemble l'exigence, la configuration, la proposition et le runbook. Capturez la base protégée, exécutez les contrôles fiables et obtenez les revues produit et opérations sur le commit final.
 
@@ -60,7 +60,7 @@ Limite: aucun service de suppression en cours d’exécution testé
 
 **Remplissez les références réelles depuis le bac à sable.** Le plan indique la correspondance attendue, pas des preuves terminées. Le mainteneur ne fusionne qu'après la revue, puis lit indépendamment **`main`**. Fermez l'Issue après avoir lié les enregistrements finaux.
 
-## Livrer la piste Mixed
+## Livrer le travail avec GitHub, Confluence et Jira {#livrer-la-piste-mixed}
 
 **Lisez les versions Confluence et figez la proposition Jira.** Obtenez les deux revues des responsables. Publiez l'exigence avec la livraison en attente, fusionnez la configuration, publiez le runbook et relisez tous les systèmes avant de passer à Done.
 

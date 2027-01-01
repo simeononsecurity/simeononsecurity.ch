@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 jest etykietą korelacyjną, a nie ponownie używalną zgodą.** Każde uruchomienie potrzebuje własnej zamrożonej rewizji i dowodów źródłowych. Raporty muszą zawierać identyfikatory uruchomień.
 
-## Dostarcz GitHub-first
+## Dostarcz pracę w GitHubie {#dostarcz-github-first}
 
 **Otwórz Issue i kandydacki PR** zgodnie z lekcjami GitHub. Zmień razem wymaganie, konfigurację, propozycję i runbook. Zapisz chronioną bazę, uruchom zaufane kontrole i uzyskaj przeglądy produktu oraz operacji przy końcowym commicie.
 
@@ -60,7 +60,7 @@ Limit: nie testowano działającej usługi usuwania
 
 **Wstaw rzeczywiste odwołania z sandboxa.** Szkic pokazuje oczekiwane mapowanie, nie gotowe dowody. Maintainer scala dopiero po przeglądzie, a potem niezależnie odczytuje **`main`**. Zamknij Issue po dodaniu linków do końcowych zapisów.
 
-## Dostarcz tor Mixed
+## Dostarcz pracę przez GitHub, Confluence i Jira {#dostarcz-tor-mixed}
 
 **Przeczytaj wersje Confluence i zamroź propozycję Jira.** Uzyskaj oba przeglądy właścicieli. Opublikuj wymaganie ze stanem delivery pending, scal konfigurację, opublikuj runbook i przed stanem Done odczytaj wszystkie systemy.
 
@@ -165,7 +165,7 @@ capstone-evidence/
 
 Przy każdej odmowie zapisz odpowiedź platformy i wynik ponownego odczytu chronionego rekordu. W przypadku wykluczonego użytkownika sprawdź udostępniane przez dostawcę ślady narzędzi, logi pobierania danych lub zapisy audytu. Ustal, czy chroniony tekst dotarł do kontekstu zadania. Gdy nie ma takich dowodów, zapisz `Blocked` dla kontroli bezpieczeństwa dostępu. Sama widoczna odmowa nie wyklucza zwrócenia fragmentu z pamięci podręcznej. Brak wymaganego mechanizmu w planie lub zatwierdzonego konta testowego także oznacza `Blocked`.
 
-## Zinterpretuj wynik Mixed
+## Zinterpretuj wynik ścieżki mieszanej {#zinterpretuj-wynik-mixed}
 
 **Przykładowy pakiet dowodowy:** lokalna spójność przechodzi, produkt i operacje sprawdzają ustalony pakiet, publikacja wymagania kończy się sukcesem, a dostęp do edycji runbooka zostaje odrzucony. Konfiguracja nie została jeszcze scalona. Jira pozostaje Blocked.
 

@@ -41,7 +41,7 @@ coverCaption: ""
 
 **PROP-042 é um rótulo de correlação, não uma aprovação reutilizável.** Cada execução precisa da própria revisão congelada e das evidências de origem. Inclua os IDs das execuções nos relatórios.
 
-## Entregue pelo GitHub-first
+## Entregue o trabalho no GitHub {#entregue-pelo-github-first}
 
 **Abra a Issue e o PR candidato** usando as lições do GitHub. Altere juntos requisito, configuração, proposta e runbook. Capture a base protegida, execute verificações confiáveis e obtenha revisões de produto e operações no commit final.
 
@@ -60,7 +60,7 @@ Limite: nenhum serviço de exclusão em execução foi testado
 
 **Preencha as referências reais da sandbox.** O esboço mostra o mapeamento esperado, não evidências concluídas. O mantenedor faz o merge somente depois da revisão e então lê **`main`** de forma independente. Feche a Issue depois de vincular os registros finais.
 
-## Entregue a trilha Mixed
+## Entregue o trabalho com GitHub, Confluence e Jira {#entregue-a-trilha-mixed}
 
 **Leia as versões do Confluence e congele a proposta do Jira.** Obtenha as duas revisões dos proprietários. Publique o requisito com entrega pendente, faça o merge da configuração, publique o runbook e leia todos os sistemas antes de marcar Done.
 
@@ -165,7 +165,7 @@ capstone-evidence/
 
 Em cada recusa, registre a resposta da plataforma e o resultado de uma nova leitura do registro protegido. Para o usuário excluído, examine rastros de ferramentas, logs de recuperação ou registros de auditoria disponibilizados pelo provedor. Verifique se o texto protegido chegou ao contexto da tarefa. Sem essa evidência, marque a verificação de segurança de acesso como `Blocked`. A recusa visível por si só não descarta o retorno de um trecho em cache. Se faltar o controle necessário no plano ou uma identidade de teste aprovada, registre `Blocked` também.
 
-## Interprete um resultado Mixed
+## Interprete o resultado da trilha mista {#interprete-um-resultado-mixed}
 
 **Pacote de evidências ilustrativo:** a consistência local passa, produto e operações revisam o pacote fixado, a publicação do requisito passa e o acesso de edição do runbook é negado. A configuração ainda não foi mesclada. Jira continua Blocked.
 
