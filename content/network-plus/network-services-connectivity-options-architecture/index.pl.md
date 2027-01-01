@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Usługi sieciowe, DHCP, DNS i bezpieczny czas"
+title: "CompTIA Network+ N10-009: DHCP, walidacja DNS i bezpieczny czas"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnozuj awarie DHCP i stare odpowiedzi DNS. Sprawdź źródło czasu według odchylenia zegara i polityki NTS."
+description: "Diagnozuj nieudane dzierżawy DHCP i nieaktualne odpowiedzi DNS. Sprawdź DNSSEC w szyfrowanym DNS oraz źródła czasu za pomocą NTS."
 genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
 tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Drukarka wymaga przewidywalnego adresu z DHCP. **Rezerwacja** wiąże adres z to
 Odpytaj wewnętrzny i publiczny resolwer z przeznaczonych dla nich sieci. Pierwszy powinien zwrócić prywatny adres aplikacji, a drugi publiczny adres usługi. Zapisz odpowiedź i TTL. Przed zmianą strefy sprawdź resolwer klienta i konfigurację widoku.
 
 Uprawniony serwer wtórny potrzebuje nowego numeru seryjnego strefy wewnętrznej. TSIG uwierzytelnia komunikaty DNS za pomocą współdzielonego sekretu i chroni ich integralność. Aby chronić treść w tranzycie, użyj transferu po TLS z uwierzytelnianiem i autoryzacją obu stron, jeśli wdrożenie to obsługuje. Upewnij się, że numery seryjne są zgodne, a transfer wykonują jedynie uprawnione serwery wtórne. [Specyfikacja TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Wymagania transferu po TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Sprawdź DNSSEC w szyfrowanym DNS (cel 3.4) {#check-dnssec-over-encrypted-dns}
+
+Laboratorium wymaga uwierzytelnionego połączenia DNS przez HTTPS (DoH) i walidacji DNSSEC. Oba resolwery przechodzą kontrolę połączenia DoH. Resolver A zwraca oczekiwaną odpowiedź dla rekordu z poprawnym podpisem. Odrzuca dostarczony rekord z niepoprawnym podpisem i zapisuje błąd walidacji DNSSEC. Resolver B zwraca obie odpowiedzi.
+
+Zatwierdź A dla tej polityki. Zapisz wynik połączenia DoH i oba wyniki DNSSEC dla tego samego resolwera. Działające szyfrowane połączenie potwierdza ochronę transportu w tej próbie. Dwa podpisane rekordy pozwalają sprawdzić, czy resolver wymusza walidację.
+
+[Wymagania walidacji DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Referencje
 

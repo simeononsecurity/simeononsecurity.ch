@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Services, DHCP, DNS and Secure Time"
+title: "CompTIA Network+ N10-009: DHCP, DNS Validation, and Secure Time"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnose failed DHCP leases and stale DNS answers. Verify a time source against both its offset and NTS policy."
+description: "Diagnose failed DHCP leases and stale DNS answers. Verify DNSSEC over encrypted DNS and check time sources with NTS."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Services", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -226,6 +226,14 @@ A printer needs a predictable address but still uses DHCP. A **reservation** ass
 An internal resolver should return the private app address for the lab domain. The public resolver should return the public service address. Query each resolver from its intended network and record the answer and TTL. Different answers are expected for split DNS. Check the client’s resolver and the configured view before changing either zone.
 
 An authorized secondary needs to receive the new internal zone serial. Transaction Signature (TSIG) authenticates DNS messages using a shared secret and protects integrity. To protect transfer contents in transit, use zone transfer over TLS with peer authentication and authorization where supported. Verify the primary and secondary agree on the new serial and that only approved secondaries perform transfers. The public answer stays independent. [TSIG specification](https://www.rfc-editor.org/rfc/rfc8945) · [Requirements for zone transfer over TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Check encrypted transport and DNSSEC validation (objective 3.4) {#check-dnssec-over-encrypted-dns}
+
+The lab requires an authenticated DNS over HTTPS (DoH) connection and DNSSEC validation. Both resolvers pass the DoH connection check. Resolver A returns the expected answer for a valid signed record. It rejects the supplied invalid signed record and logs a DNSSEC validation failure. Resolver B returns both answers.
+
+Approve A for this policy. Log the DoH connection result and both DNSSEC test results for the same resolver. A working encrypted connection proves transport protection for this check. The two signed records test whether the resolver enforces validation.
+
+[DNSSEC validation requirements](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Next Steps
 

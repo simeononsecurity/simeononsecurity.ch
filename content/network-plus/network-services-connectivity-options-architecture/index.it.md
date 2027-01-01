@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servizi di rete, DHCP, DNS e ora sicura"
+title: "CompTIA Network+ N10-009: DHCP, convalida DNS e ora sicura"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostica problemi DHCP e risposte DNS obsolete. Verifica una fonte oraria confrontando lo scarto e la politica NTS."
+description: "Diagnostica i lease DHCP non riusciti e le risposte DNS obsolete. Verifica DNSSEC con DNS cifrato e controlla le fonti orarie con NTS."
 genre: ["Tecnologia", "Collegamento in rete", "Connettività", "Scambio di dati", "Architettura di rete", "Cloud Computing", "Servizi di rete", "DNS", "DHCP", "NTP"]
 tags: ["servizi di rete", "Opzioni di connettività", "architettura", "DHCP", "DNS", "NTP", "rete aziendale", "rete di data center", "concetti di cloud", "connettività", "architettura a tre livelli", "rete definita dal software", "architettura della colonna vertebrale e delle foglie", "flussi di traffico", "filiale", "centro dati on-premises", "colocazione", "reti di archiviazione", "Fibre Channel su Ethernet", "iSCSI", "esplorare il DHCP", "capire il DNS", "sincronizzazione dell'ora di rete", "architettura di rete aziendale", "opzioni di connettività cloud", "architettura di rete a tre livelli", "vantaggi della rete definita dal software", "architettura di rete spine e foglie", "connettività cloud per le filiali", "tipi di reti di storage area"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Una stampante richiede un indirizzo prevedibile tramite DHCP. Una **prenotazione
 Interroga il resolver interno dalla rete interna e quello pubblico dalla rete prevista. Il primo deve restituire l’indirizzo privato dell’applicazione e il secondo l’indirizzo del servizio pubblico. Annota risposta e TTL. Controlla il resolver del client e la vista configurata prima di modificare una zona.
 
 Un server secondario autorizzato deve ricevere il nuovo numero di serie della zona interna. TSIG autentica i messaggi DNS con un segreto condiviso e ne tutela l’integrità. Per proteggere il contenuto in transito, usa trasferimenti su TLS con autenticazione e autorizzazione dei nodi, se supportati. Verifica che i numeri di serie coincidano e che soltanto i secondari autorizzati effettuino i trasferimenti. [Specifica TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Requisiti dei trasferimenti su TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Verifica DNSSEC con DNS cifrato (obiettivo 3.4) {#check-dnssec-over-encrypted-dns}
+
+Il laboratorio richiede una connessione DNS su HTTPS (DoH) autenticata e la convalida DNSSEC. Entrambi i resolver superano il controllo della connessione DoH. Il resolver A fornisce la risposta attesa per un record con firma valida. Rifiuta il record di prova con firma non valida e registra un errore di convalida DNSSEC. Il resolver B restituisce entrambe le risposte.
+
+Approva A per questa politica. Registra l’esito della connessione DoH ed entrambi gli esiti DNSSEC per lo stesso resolver. La connessione cifrata conferma la protezione del trasporto in questa prova. I due record firmati servono a verificare se il resolver impone la convalida.
+
+[Requisiti per la convalida DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Riferimenti
 

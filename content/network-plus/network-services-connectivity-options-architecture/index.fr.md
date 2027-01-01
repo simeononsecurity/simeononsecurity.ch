@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : Services réseau, DHCP, DNS et heure sécurisée"
+title: "CompTIA Network+ N10-009: DHCP, validation DNS et heure sécurisée"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostiquez les échecs DHCP et les réponses DNS périmées. Vérifiez une source horaire par son décalage et la politique NTS."
+description: "Diagnostiquez les échecs de bail DHCP et les réponses DNS périmées. Vérifiez DNSSEC sur du DNS chiffré et contrôlez les sources horaires avec NTS."
 genre: ["Technologie", "Mise en réseau", "Connectivité", "Échange de données", "Architecture du réseau", "Informatique en nuage", "Services de réseau", "DNS", "DHCP", "NTP"]
 tags: ["services de réseau", "options de connectivité", "l'architecture", "DHCP", "DNS", "NTP", "réseau d'entreprise", "réseau de centres de données", "concepts de nuages", "connectivité", "architecture à trois niveaux", "réseau défini par logiciel", "architecture de la colonne vertébrale et des feuilles", "les flux de trafic", "succursale", "on-premises datacenter", "colocation", "réseaux de stockage", "Fibre Channel sur Ethernet", "iSCSI", "explorer le DHCP", "comprendre les DNS", "synchronisation de l'heure du réseau", "architecture des réseaux d'entreprise", "options de connectivité au nuage", "architecture de réseau à trois niveaux", "avantages des réseaux définis par logiciel", "l'architecture des réseaux de type spine et leaf (épine dorsale et feuille)", "connectivité en nuage pour les succursales", "les types de réseaux de stockage"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Une imprimante exige une adresse prévisible via DHCP. Une **réservation** asso
 Interrogez le résolveur interne depuis le réseau interne et le résolveur public depuis son réseau. Le premier doit renvoyer l’adresse privée de l’application et le second, celle du service public. Notez chaque réponse et son TTL. Vérifiez le résolveur du client et la vue configurée avant de modifier une zone.
 
 Un serveur secondaire autorisé doit recevoir le nouveau numéro de série de la zone interne. TSIG authentifie les messages DNS avec un secret partagé et protège leur intégrité. Pour protéger le contenu en transit, utilisez des transferts sur TLS avec authentification et autorisation des pairs si le système le permet. Vérifiez les numéros de série et limitez les transferts aux secondaires autorisés. [Spécification TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Exigences pour les transferts sur TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Vérifier DNSSEC avec du DNS chiffré (objectif 3.4) {#check-dnssec-over-encrypted-dns}
+
+Le laboratoire exige une connexion DNS sur HTTPS (DoH) authentifiée et la validation DNSSEC. Les deux résolveurs réussissent le contrôle de connexion DoH. Le résolveur A renvoie la réponse attendue pour un enregistrement dont la signature est valide. Il rejette l’enregistrement fourni à signature invalide et journalise un échec de validation DNSSEC. Le résolveur B renvoie les deux réponses.
+
+Autorisez A pour cette politique. Consignez le résultat de la connexion DoH et les deux résultats DNSSEC pour le même résolveur. La connexion chiffrée confirme la protection du transport pour cet essai. Les deux enregistrements signés servent à vérifier si le résolveur impose bien la validation.
+
+[Exigences de validation DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Références
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servicii de rețea, DHCP, DNS și timp securizat"
+title: "CompTIA Network+ N10-009: DHCP, validarea DNS și ora securizată"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostichează erorile DHCP și răspunsurile DNS vechi. Verifică sursa de timp pe baza abaterii și a politicii NTS."
+description: "Diagnostichează eșecurile de închiriere DHCP și răspunsurile DNS învechite. Verifică DNSSEC pe DNS criptat și sursele de timp cu NTS."
 genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
 tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ O imprimantă are nevoie de o adresă previzibilă prin DHCP. O **rezervare** as
 Interoghează rezolvorul intern din rețeaua internă și pe cel public din rețeaua destinată lui. Primul trebuie să dea adresa privată a aplicației, iar al doilea pe cea a serviciului public. Înregistrează răspunsul și TTL. Verifică rezolvorul clientului și vederea configurată înainte de a modifica o zonă.
 
 Un server secundar autorizat trebuie să primească noul număr de serie al zonei interne. TSIG autentifică mesajele DNS cu un secret partajat și protejează integritatea. Pentru confidențialitatea conținutului în tranzit, folosește transferul prin TLS cu autentificarea și autorizarea participanților, dacă există suport. Verifică numerele de serie și faptul că numai serverele secundare autorizate efectuează transferuri. [Specificația TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Cerințele transferului prin TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Verifică DNSSEC pe DNS criptat (obiectivul 3.4) {#check-dnssec-over-encrypted-dns}
+
+Laboratorul cere o conexiune autentificată de DNS prin HTTPS (DoH) și validare DNSSEC. Ambele rezolvoare trec verificarea conexiunii DoH. Rezolvorul A oferă răspunsul așteptat pentru o înregistrare cu semnătură validă. Respinge înregistrarea furnizată cu semnătură nevalidă și înregistrează o eroare de validare DNSSEC. Rezolvorul B oferă ambele răspunsuri.
+
+Aprobă A pentru această politică. Notează rezultatul conexiunii DoH și ambele rezultate DNSSEC pentru același rezolvor. Conexiunea criptată confirmă protecția transportului în această probă. Cele două înregistrări semnate arată dacă rezolvorul impune validarea.
+
+[Cerințe de validare DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Referințe
 

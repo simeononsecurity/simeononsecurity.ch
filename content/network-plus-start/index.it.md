@@ -73,6 +73,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Esplorazione dei servizi DHCP, DNS e NTP e delle loro funzionalità
 - [Confrontare le evidenze di client, relay e server quando il lease DHCP non arriva](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Scegli una fonte oraria in base allo scarto e all’autenticazione](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Verifica DNSSEC su una connessione cifrata](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Comprensione dell'architettura di rete aziendale e dei datacenter di base
 - Sintesi dei concetti cloud e delle opzioni di connettività
 - Spiegazione dei diversi tipi di connessione nelle storage area network

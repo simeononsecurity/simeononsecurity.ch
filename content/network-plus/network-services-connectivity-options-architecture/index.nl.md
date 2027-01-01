@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Netwerkdiensten, DHCP, DNS en veilige tijd"
+title: "CompTIA Network+ N10-009: DHCP, DNS-validatie en veilige tijd"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Onderzoek DHCP-fouten en verouderde DNS-antwoorden. Controleer een tijdbron aan de hand van de klokafwijking en het NTS-beleid."
+description: "Diagnosticeer mislukte DHCP-leases en verouderde DNS-antwoorden. Controleer DNSSEC via versleutelde DNS en tijdbronnen met NTS."
 genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
 tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Een printer heeft een voorspelbaar adres via DHCP nodig. Een **reservering** kop
 Bevraag de interne resolver vanaf het interne netwerk en de openbare resolver vanaf zijn bedoelde netwerk. De eerste geeft het private adres van de toepassing en de tweede het openbare dienstadres. Noteer antwoord en TTL. Controleer de resolver van de client en de ingestelde weergave voordat je een zone wijzigt.
 
 Een bevoegde secundaire server heeft het nieuwe serienummer van de interne zone nodig. TSIG verifieert DNS-berichten met een gedeeld geheim en beschermt de integriteit. Gebruik voor vertrouwelijkheid tijdens transport zoneoverdracht via TLS met authenticatie en autorisatie van de tegenpartij, als het systeem dit ondersteunt. Controleer of de serienummers gelijk zijn en alleen bevoegde secundaire servers overdrachten uitvoeren. [TSIG-specificatie](https://www.rfc-editor.org/rfc/rfc8945) · [Vereisten voor overdracht via TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Controleer DNSSEC bij versleutelde DNS (doelstelling 3.4) {#check-dnssec-over-encrypted-dns}
+
+Het lab vereist een geauthenticeerde verbinding voor DNS via HTTPS (DoH) en DNSSEC-validatie. Beide resolvers komen door de DoH-verbindingscontrole. Resolver A geeft het verwachte antwoord voor een record met een geldige handtekening. A weigert het aangeleverde record met een ongeldige handtekening en registreert een DNSSEC-validatiefout. Resolver B geeft beide antwoorden.
+
+Keur A goed voor dit beleid. Leg voor dezelfde resolver het DoH-verbindingsresultaat en beide DNSSEC-resultaten vast. Een werkende versleutelde verbinding bevestigt de transportbeveiliging van deze controle. Met de twee ondertekende records toets je of de resolver validatie afdwingt.
+
+[Eisen voor DNSSEC-validatie](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Referenties
 

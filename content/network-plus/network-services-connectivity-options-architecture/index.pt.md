@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Serviços de rede, DHCP, DNS e hora segura"
+title: "CompTIA Network+ N10-009: DHCP, validação de DNS e hora segura"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostique falhas de DHCP e respostas DNS antigas. Verifique a fonte de tempo pelo desvio e pela política de NTS."
+description: "Diagnostique falhas de concessão DHCP e respostas DNS obsoletas. Verifique DNSSEC em DNS criptografado e fontes de tempo com NTS."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Serviços de rede", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -225,6 +225,14 @@ Uma impressora precisa de um endereço previsível e ainda usa DHCP. Uma **reser
 O resolvedor interno deve retornar o endereço privado da aplicação. O público deve retornar o endereço do serviço público. Consulte cada resolvedor a partir da rede prevista e registre a resposta e o TTL. Em DNS com visões distintas, as respostas diferem por projeto. Confira o resolvedor do cliente e a visão configurada antes de mudar qualquer zona.
 
 Um secundário autorizado precisa receber o novo serial da zona interna. A assinatura de transação (TSIG) autentica mensagens DNS com um segredo compartilhado e protege a integridade. Para proteger o conteúdo em trânsito, use transferência de zona por TLS com autenticação e autorização dos pares, quando houver suporte. Confirme se primário e secundário concordam no serial e se apenas secundários autorizados transferem dados. A resposta pública é independente. [Especificação de TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Requisitos para transferir zonas por TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Verifique DNSSEC em DNS criptografado (objetivo 3.4) {#check-dnssec-over-encrypted-dns}
+
+O laboratório exige conexão autenticada de DNS sobre HTTPS (DoH) e validação de DNSSEC. Os dois resolvedores passam no teste de conexão DoH. O resolvedor A retorna a resposta esperada para um registro com assinatura válida. Rejeita o registro fornecido com assinatura inválida e registra uma falha de validação de DNSSEC. O resolvedor B retorna as duas respostas.
+
+Aprove A para essa política. Registre o resultado da conexão DoH e os dois resultados de DNSSEC para o mesmo resolvedor. A conexão criptografada confirma a proteção do transporte nesse teste. Os dois registros assinados permitem verificar se o resolvedor exige validação.
+
+[Requisitos de validação de DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Próximos passos
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Serveis de xarxa, DHCP, DNS i hora segura"
+title: "CompTIA Network+ N10-009: DHCP, validació DNS i hora segura"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostica errors de DHCP i respostes DNS obsoletes. Verifica una font horària amb la desviació i la política NTS."
+description: "Diagnostica errors de concessió DHCP i respostes DNS obsoletes. Comprova DNSSEC amb DNS xifrat i verifica les fonts de temps amb NTS."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Serveis de xarxa", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -225,6 +225,14 @@ Una impressora necessita una adreça previsible i usa DHCP. Una **reserva** vinc
 El resolutor intern ha de tornar l’adreça privada de l’aplicació. El resolutor públic ha de tornar l’adreça del servei públic. Consulta cada resolutor des de la xarxa prevista i registra la resposta i el TTL. En un DNS amb vistes, les dues respostes són diferents per disseny. Comprova el resolutor del client i la vista abans de canviar cap zona.
 
 Un secundari autoritzat ha de rebre el número de sèrie nou de la zona interna. La signatura de transacció (TSIG) autentica els missatges amb un secret compartit i n’assegura la integritat. Per protegir el contingut durant el trànsit, usa transferència de zona sobre TLS amb autenticació i autorització dels servidors quan es pugui. Verifica el mateix número de sèrie al servidor primari i al secundari i comprova que només els secundaris aprovats facin transferències. La resposta pública és independent. [Especificació de TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Requisits de transferència de zona sobre TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Comprova DNSSEC amb DNS xifrat (objectiu 3.4) {#check-dnssec-over-encrypted-dns}
+
+El laboratori exigeix una connexió autenticada de DNS sobre HTTPS (DoH) i validació DNSSEC. Tots dos resolutors superen la comprovació de connexió DoH. El resolutor A retorna la resposta esperada per a un registre amb signatura vàlida. Rebutja el registre de prova amb signatura invàlida i registra un error de validació DNSSEC. El resolutor B retorna les dues respostes.
+
+Aprova A per a aquesta política. Anota el resultat de la connexió DoH i els dos resultats DNSSEC per al mateix resolutor. La connexió xifrada confirma la protecció del transport en aquesta prova. Els dos registres signats permeten comprovar si el resolutor aplica la validació.
+
+[Requisits de validació DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Passos següents
 

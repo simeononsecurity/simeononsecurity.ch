@@ -73,6 +73,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Exploración de los servicios DHCP, DNS y NTP y sus funciones
 - [Comparar las pruebas del cliente, el agente y el servidor cuando falla una concesión DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Elige una fuente horaria según el desfase y la autenticación](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Comprueba DNSSEC con una conexión cifrada](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Comprensión de la arquitectura básica de redes corporativas y de centro de datos
 - Resumen de los conceptos de nube y las opciones de conectividad
 - Explicación de los distintos tipos de conexión en redes de área de almacenamiento

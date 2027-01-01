@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servicios de red, DHCP, DNS y hora segura"
+title: "CompTIA Network+ N10-009: DHCP, validación de DNS y hora segura"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostica fallos de DHCP y respuestas DNS obsoletas. Verifica una fuente horaria con el desfase y la política NTS."
+description: "Diagnostica fallos de concesión DHCP y respuestas DNS obsoletas. Comprueba DNSSEC con DNS cifrado y verifica las fuentes horarias mediante NTS."
 genre: ["Tecnología", "Red", "Conectividad", "Intercambio de datos", "Arquitectura de red", "Computación en nube", "Servicios de red", "DNS", "DHCP", "NTP"]
 tags: ["servicios de red", "opciones de conectividad", "arquitectura", "DHCP", "DNS", "NTP", "red corporativa", "red de centros de datos", "conceptos de nube", "conectividad", "arquitectura de tres niveles", "redes definidas por software", "arquitectura de la columna vertebral y de las hojas", "flujos de tráfico", "sucursal", "centro de datos local", "colocación", "redes de área de almacenamiento", "Canal de fibra sobre Ethernet", "iSCSI", "explorando DHCP", "Comprender el DNS", "sincronización horaria en red", "arquitectura de redes corporativas", "opciones de conectividad en la nube", "arquitectura de red de tres niveles", "ventajas de las redes definidas por software", "arquitectura de la red troncal y de la red de hojas", "conectividad en la nube para sucursales", "tipos de redes de área de almacenamiento"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Una impresora necesita una dirección previsible por DHCP. Una **reserva** vincu
 Consulta el resolvedor interno desde su red y el público desde la suya. El primero debe devolver la dirección privada de la aplicación y el segundo, la dirección del servicio público. Registra la respuesta y el TTL. Comprueba el resolvedor configurado en el cliente y la vista antes de cambiar una zona.
 
 Un servidor secundario autorizado necesita el nuevo número de serie de la zona interna. TSIG autentica mensajes DNS mediante un secreto compartido y protege su integridad. Para proteger el contenido en tránsito, usa transferencias de zona sobre TLS con autenticación y autorización de los pares cuando haya soporte. Verifica que los números de serie coincidan y que solo los secundarios autorizados hagan transferencias. [Especificación de TSIG](https://www.rfc-editor.org/rfc/rfc8945) · [Requisitos de transferencias sobre TLS](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### Comprueba DNSSEC con DNS cifrado (objetivo 3.4) {#check-dnssec-over-encrypted-dns}
+
+El laboratorio exige una conexión autenticada de DNS sobre HTTPS (DoH) y validación de DNSSEC. Ambos resolutores superan la prueba de conexión DoH. El resolutor A devuelve la respuesta esperada para un registro con firma válida. Rechaza el registro facilitado con firma no válida y registra el fallo de validación de DNSSEC. El resolutor B devuelve ambas respuestas.
+
+Aprueba A para esta política. Registra el resultado de la conexión DoH y los dos resultados de DNSSEC del mismo resolutor. La conexión cifrada confirma la protección del transporte en esta prueba. Los registros firmados comprueban si el resolutor exige la validación.
+
+[Requisitos de validación de DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Referencias
 

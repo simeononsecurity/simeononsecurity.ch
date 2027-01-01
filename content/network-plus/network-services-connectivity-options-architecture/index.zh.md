@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009：网络服务、DHCP、DNS 与安全授时"
+title: "CompTIA Network+ N10-009：DHCP、DNS 验证与安全授时"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "诊断 DHCP 租约故障和过期的 DNS 应答，再根据时钟偏差和 NTS 策略核实时钟源。"
+description: "诊断失败的 DHCP 租约和过期的 DNS 应答。通过加密 DNS 检查 DNSSEC，并用 NTS 核实授时源。"
 genre: ["技术", "联网", "连接性", "数据交换", "网络架构", "云计算", "网络服务", "DNS", "DHCP", "NTP"]
 tags: ["网络服务", "连接选项", "建筑学", "DHCP", "DNS", "NTP", "企业网络", "数据中心网络", "云概念", "连通性", "三级架构", "软件定义网络", "脊柱和叶片结构", "交通流量", "分公司", "内部数据中心", "代管", "存储区域网络", "以太网光纤通道", "iSCSI", "探索 DHCP", "了解 DNS", "网络时间同步", "企业网络架构", "云连接选项", "三级网络架构", "软件定义网络的优势", "骨干和叶片网络结构", "分支机构云连接", "存储区域网络类型"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ IPv6 主机使用无状态地址自动配置（SLAAC），根据路由器通告�
 分别从预定网络查询内部和公共解析器。内部解析器应返回应用的私有地址，公共解析器应返回公网服务地址。记录回答和 TTL。在修改区域之前，先检查客户端所用的解析器与配置的 DNS 视图。
 
 获准的辅助服务器需要同步内部区域的新序列号。TSIG 使用共享密钥验证 DNS 消息并保护完整性。若实现支持，请使用 TLS 区域传送并验证、授权对端，以保护传输中的内容。确认主辅服务器的序列号相同，且仅获准的辅助服务器可执行传送。[TSIG 规范](https://www.rfc-editor.org/rfc/rfc8945) · [TLS 区域传送要求](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### 在加密 DNS 上检查 DNSSEC（目标 3.4） {#check-dnssec-over-encrypted-dns}
+
+实验要求通过认证的基于 HTTPS 的 DNS（DoH）连接，并启用 DNSSEC 验证。两台解析器都通过 DoH 连接检查。解析器 A 对具有有效签名的记录返回预期应答，拒绝给定的无效签名记录，并记录 DNSSEC 验证失败。解析器 B 返回两条应答。
+
+按该策略批准 A。针对同一解析器，记录 DoH 连接结果和两次 DNSSEC 测试结果。加密连接成功证明此次检查的传输受到保护。两条签名记录用来检验解析器是否强制执行验证。
+
+[DNSSEC 验证要求](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## 参考文献
 

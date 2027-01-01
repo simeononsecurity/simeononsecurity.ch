@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Netzwerkdienste, DHCP, DNS und sichere Zeit"
+title: "CompTIA Network+ N10-009: DHCP, DNS-Validierung und sichere Zeit"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostiziere DHCP-Fehler und veraltete DNS-Antworten. Prüfe Zeitquellen anhand von Zeitabweichung und NTS-Richtlinie."
+description: "Diagnostizieren Sie fehlgeschlagene DHCP-Leases und veraltete DNS-Antworten. Prüfen Sie DNSSEC bei verschlüsseltem DNS und Zeitquellen mit NTS."
 genre: ["Technologie", "Vernetzung", "Konnektivität", "Datenaustausch", "Netzarchitektur", "Cloud Computing", "Netzdienste", "DNS", "DHCP", "NTP"]
 tags: ["Netzdienste", "Konnektivitätsoptionen", "Architektur", "DHCP", "DNS", "NTP", "Unternehmensnetzwerk", "Netzwerk des Rechenzentrums", "Cloud-Konzepte", "Konnektivität", "dreistufige Architektur", "Software-definiertes Netzwerk", "Wirbelsäule und Blattarchitektur", "Verkehrsströme", "Zweigstelle", "On-Premises Datacenter", "Kolokation", "Storage Area Networks", "Fibre Channel über Ethernet", "iSCSI", "DHCP erforschen", "DNS verstehen", "Netzwerk-Zeitsynchronisation", "Unternehmensnetzarchitektur", "Cloud-Konnektivitätsoptionen", "dreistufige Netzarchitektur", "Vorteile von Software-definierten Netzwerken", "Architektur des Wirbelsäulen- und Blattnetzes", "Cloud-Konnektivität für Zweigstellen", "Arten von Speichernetzwerken"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -217,6 +217,14 @@ Ein Drucker braucht eine vorhersehbare Adresse per DHCP. Eine **Reservierung** b
 Fragen Sie den internen Resolver aus dem internen Netz und den öffentlichen Resolver von außen ab. Der erste soll die private Anwendungsadresse, der zweite die öffentliche Dienstadresse liefern. Notieren Sie Antwort und TTL. Prüfen Sie den konfigurierten Resolver und die DNS-Sicht, bevor Sie eine Zone ändern.
 
 Ein berechtigter Sekundärserver braucht die neue Seriennummer der internen Zone. TSIG authentifiziert DNS-Nachrichten mit einem gemeinsamen Geheimnis und schützt deren Integrität. Geschützte Inhaltsübertragung erfordert Zonentransfer über TLS mit Authentifizierung und Autorisierung der Gegenstelle, sofern unterstützt. Prüfen Sie identische Seriennummern und den Zugriff ausschließlich für berechtigte Sekundärserver. [TSIG-Spezifikation](https://www.rfc-editor.org/rfc/rfc8945) · [TLS-Anforderungen für Zonentransfers](https://www.rfc-editor.org/rfc/rfc9103#section-7.5)
+
+### DNSSEC bei verschlüsseltem DNS prüfen (Prüfungsziel 3.4) {#check-dnssec-over-encrypted-dns}
+
+Das Labor verlangt eine authentifizierte DNS-over-HTTPS-Verbindung (DoH) und DNSSEC-Validierung. Beide Resolver bestehen die DoH-Verbindungsprüfung. Resolver A liefert die erwartete Antwort für einen Datensatz mit gültiger Signatur. Er weist den vorgegebenen Datensatz mit ungültiger Signatur ab und protokolliert einen DNSSEC-Validierungsfehler. Resolver B liefert beide Antworten.
+
+Geben Sie A für diese Richtlinie frei. Protokollieren Sie das DoH-Ergebnis und beide DNSSEC-Testergebnisse desselben Resolvers. Die funktionierende verschlüsselte Verbindung bestätigt den Transportschutz in dieser Prüfung. Die beiden signierten Datensätze zeigen, ob der Resolver die Validierung durchsetzt.
+
+[Anforderungen an die DNSSEC-Validierung](https://www.rfc-editor.org/rfc/rfc4035#section-5)
 
 ## Referenzen
 

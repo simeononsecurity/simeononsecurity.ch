@@ -73,6 +73,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - DHCP-, DNS- und NTP-Dienste und ihre Funktionen erkunden
 - [Bei einem DHCP-Fehler die Daten von Client, Relay und Server vergleichen](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Zeitquelle anhand von Abweichung und Authentifizierung auswählen](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [DNSSEC über eine verschlüsselte Verbindung prüfen](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Grundlegende Unternehmens- und Rechenzentrumsarchitektur verstehen
 - Cloud-Konzepte und Konnektivitätsoptionen zusammenfassen
 - Verschiedene Verbindungstypen in Storage Area Networks erklären
