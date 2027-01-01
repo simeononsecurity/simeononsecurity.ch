@@ -68,10 +68,11 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - सुरक्षित संचार के लिए एन्क्रिप्टेड विकल्पों का परिचय
 - IP प्रोटोकॉल प्रकार और कनेक्शन-ओरिएंटेड बनाम कनेक्शनरहित की समझ
 
-### [नेटवर्क सेवाएँ, DHCP रिले और DNS बहाली](/network-plus/network-services-connectivity-options-architecture/) {#नटवरक-सवए-कनकटवट-वकलप-और-आरकटकचर}
+### [नेटवर्क सेवाएँ, DHCP, DNS और सुरक्षित समय](/network-plus/network-services-connectivity-options-architecture/) {#नटवरक-सवए-कनकटवट-वकलप-और-आरकटकचर}
 
 - DHCP, DNS और NTP सेवाओं तथा उनके कार्यों की जाँच
 - [DHCP लीज़ विफल होने पर क्लाइंट, रिले और सर्वर के प्रमाणों की तुलना](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [घड़ी का अंतर और प्रमाणीकरण देखकर समय स्रोत चुनें](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - बुनियादी कॉर्पोरेट और डेटासेंटर नेटवर्क आर्किटेक्चर की समझ
 - क्लाउड अवधारणाओं और कनेक्टिविटी विकल्पों का सार
 - स्टोरेज एरिया नेटवर्क में विभिन्न कनेक्शन प्रकारों की व्याख्या

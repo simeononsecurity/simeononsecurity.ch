@@ -68,10 +68,11 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 安全な通信のための暗号化された代替手段の紹介
 - IPプロトコル種別とコネクション指向およびコネクションレスの理解
 
-### [ネットワークサービス、DHCPリレー、DNSの復旧](/network-plus/network-services-connectivity-options-architecture/) {#ネットワークサービス接続オプションアーキテクチャ}
+### [ネットワークサービス、DHCP、DNS、安全な時刻同期](/network-plus/network-services-connectivity-options-architecture/) {#ネットワークサービス接続オプションアーキテクチャ}
 
 - DHCP、DNS、NTPサービスとその機能の検討
 - [DHCP リース取得障害でクライアント、リレー、サーバーの記録を比較する](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [時刻差と認証の記録から時刻源を選ぶ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - 企業ネットワークとデータセンターの基本的なアーキテクチャの理解
 - クラウドの概念と接続オプションの要約
 - ストレージエリアネットワークにおける各種接続方式の説明

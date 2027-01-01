@@ -68,10 +68,11 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Introducció d'alternatives xifrades per a la comunicació segura
 - Comprensió dels tipus de protocol IP i de l'orientació a connexió davant del mode sense connexió
 
-### [serveis de xarxa, relé DHCP i recuperació del DNS](/network-plus/network-services-connectivity-options-architecture/) {#serveis-de-xarxa-opcions-de-connectivitat-i-arquitectura}
+### [Serveis de xarxa, DHCP, DNS i hora segura](/network-plus/network-services-connectivity-options-architecture/) {#serveis-de-xarxa-opcions-de-connectivitat-i-arquitectura}
 
 - Exploració dels serveis DHCP, DNS i NTP i de les seves funcionalitats
 - [Comparar proves del client, el relé i el servidor quan falla una concessió DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [Tria una font horària segons la desviació i l’autenticació](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - Comprensió de l'arquitectura bàsica de xarxa corporativa i de centre de dades
 - Resum dels conceptes de núvol i de les opcions de connectivitat
 - Explicació dels diferents tipus de connexió a les xarxes d'emmagatzematge

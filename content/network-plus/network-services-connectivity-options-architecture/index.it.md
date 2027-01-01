@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servizi di rete, relay DHCP e ripristino DNS"
+title: "CompTIA Network+ N10-009: Servizi di rete, DHCP, DNS e ora sicura"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Individua il guasto usando le evidenze del client, del relay e del server. Per N10-009, esercitati con il relay DHCP, le viste DNS, i trasferimenti di zona protetti e il ripristino dell’accesso di gestione."
+description: "Diagnostica problemi DHCP e risposte DNS obsolete. Verifica una fonte oraria confrontando lo scarto e la politica NTS."
 genre: ["Tecnologia", "Collegamento in rete", "Connettività", "Scambio di dati", "Architettura di rete", "Cloud Computing", "Servizi di rete", "DNS", "DHCP", "NTP"]
 tags: ["servizi di rete", "Opzioni di connettività", "architettura", "DHCP", "DNS", "NTP", "rete aziendale", "rete di data center", "concetti di cloud", "connettività", "architettura a tre livelli", "rete definita dal software", "architettura della colonna vertebrale e delle foglie", "flussi di traffico", "filiale", "centro dati on-premises", "colocazione", "reti di archiviazione", "Fibre Channel su Ethernet", "iSCSI", "esplorare il DHCP", "capire il DNS", "sincronizzazione dell'ora di rete", "architettura di rete aziendale", "opzioni di connettività cloud", "architettura di rete a tre livelli", "vantaggi della rete definita dal software", "architettura di rete spine e foglie", "connettività cloud per le filiali", "tipi di reti di storage area"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ Lo strato NTP indica la posizione nella gerarchia di sincronizzazione. Un server
 ### Clienti e server
 
 In un'infrastruttura NTP, i client interrogano i server NTP per ottenere informazioni precise sull'ora. I server NTP mantengono riferimenti temporali accurati e forniscono servizi di sincronizzazione ai client.
+
+### Verifica una fonte oraria autenticata {#verify-authenticated-time-source}
+
+Usa i registri forniti. La politica del sito richiede un campione orario autenticato con Network Time Security (NTS) e uno scarto assoluto dell’orologio di 10 ms al massimo. La fonte A indica uno scarto di 2 ms. Lo scambio di chiavi NTS è riuscito, ma l’autenticazione NTS dell’ultimo campione non risulta verificata. La fonte B indica uno scarto di 8 ms e un campione orario autenticato valido.
+
+Scegli la fonte B. Entrambi gli scarti rientrano nel limite, ma solo B soddisfa entrambi i requisiti. Lo scambio di chiavi prepara il client a usare NTS. Il client deve anche verificare l’autenticazione del campione NTP che usa.
+
+Nel registro della nuova prova, annota la fonte scelta, lo scarto osservato e l’esito dell’autenticazione dello stesso campione. Se manca un dato, lascia la fonte oraria come non verificata. [Specifica di Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Architettura di rete aziendale e dei data center
 
@@ -214,7 +222,7 @@ Un server secondario autorizzato deve ricevere il nuovo numero di serie della zo
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concetti di cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

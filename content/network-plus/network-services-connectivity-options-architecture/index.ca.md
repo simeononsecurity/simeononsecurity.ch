@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: serveis de xarxa, relé DHCP i recuperació del DNS"
+title: "CompTIA Network+ N10-009: Serveis de xarxa, DHCP, DNS i hora segura"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostica l’error amb evidències del client, el relé i el servidor. Practica el relé DHCP, el DNS amb vistes i transferències protegides, els serveis de temps i la recuperació de l’accés per a N10-009."
+description: "Diagnostica errors de DHCP i respostes DNS obsoletes. Verifica una font horària amb la desviació i la política NTS."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Serveis de xarxa", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ L’estrat NTP descriu la distància dins la jerarquia de sincronització. Un se
 ### Clients i servidors
 
 Els clients consulten servidors NTP per comparar l’hora. Els servidors mantenen una referència de temps i permeten als clients ajustar els rellotges.
+
+### Verifica una font horària autenticada {#verify-authenticated-time-source}
+
+Fes servir els registres facilitats. La política del lloc exigeix una mostra autenticada amb Network Time Security (NTS) i una desviació absoluta del rellotge de 10 ms com a màxim. La font A mostra 2 ms de desviació. L’establiment de claus NTS ha acabat correctament, però l’última mostra no té autenticació NTS verificada. La font B mostra 8 ms de desviació i una mostra horària autenticada vàlida.
+
+Tria la font B. Les dues desviacions són dins del límit, però només B compleix tots dos requisits. L’intercanvi de claus prepara el client per a NTS. El client encara ha de verificar l’autenticació de la mostra NTP que fa servir.
+
+Anota la font triada, la desviació observada i el resultat d’autenticació de la mateixa mostra. Si falta un registre, deixa la font horària sense verificar. [Especificació de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Arquitectura de xarxa d’empresa i de centre de dades
 

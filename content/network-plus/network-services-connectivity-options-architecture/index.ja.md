@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009：ネットワークサービス、DHCPリレー、DNSの復旧"
+title: "CompTIA Network+ N10-009：ネットワークサービス、DHCP、DNS、安全な時刻同期"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "クライアント、リレー、サーバーの記録を照合して障害を特定します。N10-009に向けて、DHCPリレー、DNSビュー、ゾーン転送の保護、管理経路の復旧を練習します。"
+description: "DHCP の障害と古い DNS 応答を切り分け、時刻差と NTS の方針に照らして時刻源を確認します。"
 genre: ["テクノロジー", "ネットワーキング", "コネクティビティ", "データ交換", "ネットワーク・アーキテクチャ", "クラウド・コンピューティング", "ネットワークサービス", "DNS", "ディーエイチシーピー", "エヌティーピー"]
 tags: ["ネットワークサービス", "接続オプション", "建築", "ディーエイチシーピー", "DNS", "エヌティーピー", "企業ネットワーク", "データセンター・ネットワーク", "クラウドの概念", "接続性", "三層構造", "ソフトウェア定義ネットワーキング", "背骨と葉の構造", "トラフィックフロー", "支店", "オンプレミス・データセンター", "コロケーション", "ストレージエリアネットワーク", "ファイバー・チャネル・オーバー・イーサネット", "イスカジー", "DHCPの探索", "DNSの理解", "ネットワーク時間同期", "企業ネットワークアーキテクチャ", "クラウド接続オプション", "三層ネットワーク・アーキテクチャ", "ソフトウェア定義ネットワーキングの利点", "スパインとリーフのネットワーク・アーキテクチャ", "支店クラウド接続", "ストレージ・エリア・ネットワークの種類"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ NTPの階層（stratum）は同期経路での位置を表します。階層1の
 ### クライアントとサーバー
 
 NTPインフラストラクチャでは、クライアントはNTPサーバーに問い合わせて正確な時刻情報を取得します。NTPサーバーは正確な時刻参照を維持し、クライアントに同期サービスを提供する。
+
+### 認証済みの時刻源を確認する {#verify-authenticated-time-source}
+
+用意された記録を確認します。この拠点の方針では、Network Time Security（NTS）で認証済みの時刻サンプルと、絶対値で 10 ms 以下の時刻差が必要です。時刻源 A の時刻差は 2 ms です。NTS の鍵確立は成功しましたが、最新のサンプルは NTS 認証を確認できていません。時刻源 B の時刻差は 8 ms で、認証済みの有効な時刻サンプルがあります。
+
+時刻源 B を選びます。どちらの時刻差も上限以内ですが、両方の条件を満たすのは B だけです。鍵交換に成功すると、クライアントは NTS を使う準備が整います。クライアントは実際に使う NTP 時刻サンプルの認証も確認する必要があります。
+
+再試験の記録には、選択した時刻源、観測した時刻差、同じサンプルの認証結果を残します。記録が不足していれば、時刻源は未確認のままにします。[Network Time Security の仕様](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## 企業およびデータセンターのネットワーク・アーキテクチャ
 
@@ -214,7 +222,7 @@ hosts ファイルは端末内で名前とアドレスを対応付けます。OS
 
 - DHCP： [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNSだ： [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP： [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - クラウドの概念： [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

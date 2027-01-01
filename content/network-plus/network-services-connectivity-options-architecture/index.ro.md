@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servicii de rețea, releu DHCP și restabilirea DNS"
+title: "CompTIA Network+ N10-009: Servicii de rețea, DHCP, DNS și timp securizat"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Localizează eroarea pe baza înregistrărilor clientului, releului și serverului. Exersează pentru N10-009 releul DHCP, vederile DNS, transferurile de zonă protejate și restabilirea accesului de administrare."
+description: "Diagnostichează erorile DHCP și răspunsurile DNS vechi. Verifică sursa de timp pe baza abaterii și a politicii NTS."
 genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
 tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ Stratul NTP arată poziția în ierarhia de sincronizare. Un server primar de st
 ### Clienți și servere
 
 Într-o infrastructură NTP, clienții interoghează serverele NTP pentru a obține informații precise despre timp. Serverele NTP mențin referințe temporale precise și furnizează servicii de sincronizare clienților.
+
+### Verifică o sursă de timp autentificată {#verify-authenticated-time-source}
+
+Folosește înregistrările furnizate. Politica locală cere un eșantion autentificat prin Network Time Security (NTS) și o abatere absolută a ceasului de cel mult 10 ms. Sursa A raportează o abatere de 2 ms. Stabilirea cheilor NTS a reușit, dar ultimul eșantion nu are autentificarea NTS confirmată. Sursa B raportează o abatere de 8 ms și un eșantion de timp autentificat valid.
+
+Alege sursa B. Ambele abateri se încadrează în limită, însă numai B îndeplinește ambele cerințe. Schimbul de chei pregătește clientul pentru NTS. Clientul mai trebuie să verifice autentificarea eșantionului NTP pe care îl folosește.
+
+În rezultatul retestării, păstrează sursa selectată, abaterea observată și rezultatul autentificării pentru același eșantion. Dacă lipsește o înregistrare, sursa de timp rămâne neverificată. [Specificația Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Arhitectura de rețea corporativă și de centru de date
 
@@ -214,7 +222,7 @@ Un server secundar autorizat trebuie să primească noul număr de serie al zone
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concepte de cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

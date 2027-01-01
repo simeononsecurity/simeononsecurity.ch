@@ -68,10 +68,11 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Presentación de alternativas cifradas para la comunicación segura
 - Comprensión de los tipos de protocolo IP y de la diferencia entre orientado a conexión y sin conexión
 
-### [Servicios de red, retransmisión DHCP y recuperación de DNS](/network-plus/network-services-connectivity-options-architecture/) {#servicios-de-red-opciones-de-conectividad-y-arquitectura}
+### [Servicios de red, DHCP, DNS y hora segura](/network-plus/network-services-connectivity-options-architecture/) {#servicios-de-red-opciones-de-conectividad-y-arquitectura}
 
 - Exploración de los servicios DHCP, DNS y NTP y sus funciones
 - [Comparar las pruebas del cliente, el agente y el servidor cuando falla una concesión DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [Elige una fuente horaria según el desfase y la autenticación](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - Comprensión de la arquitectura básica de redes corporativas y de centro de datos
 - Resumen de los conceptos de nube y las opciones de conectividad
 - Explicación de los distintos tipos de conexión en redes de área de almacenamiento

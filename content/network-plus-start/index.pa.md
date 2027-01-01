@@ -68,10 +68,11 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਸੁਰੱਖਿਅਤ ਸੰਚਾਰ ਲਈ ਐਨਕ੍ਰਿਪਟਿਡ ਬਦਲਾਂ ਦਾ ਪਰਿਚੈ
 - IP ਪ੍ਰੋਟੋਕੋਲ ਕਿਸਮਾਂ ਅਤੇ ਕਨੈਕਸ਼ਨ-ਓਰੀਐਂਟਿਡ ਬਨਾਮ ਕਨੈਕਸ਼ਨਲੈੱਸ ਨੂੰ ਸਮਝਣਾ
 
-### [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, DHCP ਰਿਲੇਅ ਅਤੇ DNS ਬਹਾਲੀ](/network-plus/network-services-connectivity-options-architecture/) {#ਨਟਵਰਕ-ਸਵਵ-ਕਨਕਟਵਟ-ਵਕਲਪ-ਅਤ-ਆਰਕਟਕਚਰ}
+### [ਨੈੱਟਵਰਕ ਸੇਵਾਵਾਂ, DHCP, DNS ਅਤੇ ਸੁਰੱਖਿਅਤ ਸਮਾਂ](/network-plus/network-services-connectivity-options-architecture/) {#ਨਟਵਰਕ-ਸਵਵ-ਕਨਕਟਵਟ-ਵਕਲਪ-ਅਤ-ਆਰਕਟਕਚਰ}
 
 - DHCP, DNS ਅਤੇ NTP ਸੇਵਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਦੀ ਖੋਜ
 - [DHCP ਲੀਜ਼ ਫੇਲ੍ਹ ਹੋਣ ਉੱਤੇ ਕਲਾਇੰਟ, ਰਿਲੇਅ ਅਤੇ ਸਰਵਰ ਦੇ ਸਬੂਤ ਮਿਲਾਓ](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [ਘੜੀ ਦੇ ਫ਼ਰਕ ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਦੇ ਸਬੂਤ ਨਾਲ ਸਮਾਂ ਸਰੋਤ ਚੁਣੋ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - ਬੁਨਿਆਦੀ ਕਾਰਪੋਰੇਟ ਅਤੇ ਡੇਟਾ ਸੈਂਟਰ ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਚਰ ਨੂੰ ਸਮਝਣਾ
 - ਕਲਾਉਡ ਸੰਕਲਪਾਂ ਅਤੇ ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪਾਂ ਦਾ ਸੰਖੇਪ
 - ਸਟੋਰੇਜ ਏਰੀਆ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕਨੈਕਸ਼ਨ ਕਿਸਮਾਂ ਦੀ ਵਿਆਖਿਆ

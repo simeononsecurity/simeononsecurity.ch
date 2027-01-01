@@ -68,10 +68,11 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Introducing encrypted alternatives for secure communication
 - Understanding IP protocol types and connection-oriented vs. connectionless
 
-### [Network Services, DHCP Relay and DNS Recovery](/network-plus/network-services-connectivity-options-architecture/) {#network-services-connectivity-options-and-architecture}
+### [Network Services, DHCP, DNS and Secure Time](/network-plus/network-services-connectivity-options-architecture/) {#network-services-connectivity-options-and-architecture}
 
 - Exploring DHCP, DNS, and NTP services and their functionalities
 - [Compare client, relay, and server evidence for a failed DHCP lease](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [Choose a time source using offset and authentication evidence](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - Understanding basic corporate and datacenter network architecture
 - Summarizing cloud concepts and connectivity options
 - Explaining different connection types in storage area networks

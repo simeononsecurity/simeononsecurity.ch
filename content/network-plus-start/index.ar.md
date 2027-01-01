@@ -68,10 +68,11 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - تقديم بدائل مشفرة للاتصال الآمن
 - فهم أنواع بروتوكول IP والفرق بين الموجه للاتصال وغير الموجه للاتصال
 
-### [خدمات الشبكة وترحيل DHCP واستعادة DNS](/network-plus/network-services-connectivity-options-architecture/) {#خدمات-الشبكة-وخيارات-الاتصال-والبنية-المعمارية}
+### [خدمات الشبكة وDHCP وDNS والتوقيت الآمن](/network-plus/network-services-connectivity-options-architecture/) {#خدمات-الشبكة-وخيارات-الاتصال-والبنية-المعمارية}
 
 - استكشاف خدمات DHCP وDNS وNTP ووظائفها
 - [مقارنة أدلة العميل والمرحّل والخادم عند تعذّر الحصول على تأجير DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [اختر مصدر الوقت باستخدام أدلة الانحراف والمصادقة](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - فهم البنية المعمارية الأساسية لشبكات الشركات ومراكز البيانات
 - تلخيص مفاهيم السحابة وخيارات الاتصال
 - شرح أنواع الاتصال المختلفة في شبكات مناطق التخزين

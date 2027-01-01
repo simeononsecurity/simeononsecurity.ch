@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Netwerkdiensten, DHCP-relay en DNS-herstel"
+title: "CompTIA Network+ N10-009: Netwerkdiensten, DHCP, DNS en veilige tijd"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Bepaal de oorzaak aan de hand van gegevens van client, relay en server. Oefen voor N10-009 met DHCP-relay, verschillende DNS-weergaven, beveiligde zoneoverdrachten en herstel van beheerstoegang."
+description: "Onderzoek DHCP-fouten en verouderde DNS-antwoorden. Controleer een tijdbron aan de hand van de klokafwijking en het NTS-beleid."
 genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
 tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ Het NTP-stratum geeft de plaats in de synchronisatiehiërarchie aan. Een primair
 ### Clients en servers
 
 In een NTP-infrastructuur vragen cliënten NTP-servers om accurate tijdinformatie. NTP servers onderhouden nauwkeurige tijdreferenties en bieden synchronisatiediensten aan cliënten.
+
+### Controleer een geauthenticeerde tijdbron {#verify-authenticated-time-source}
+
+Gebruik de meegeleverde registraties. Het locatiebeleid vereist een met Network Time Security (NTS) geauthenticeerde tijdmeting en een absolute klokafwijking van maximaal 10 ms. Bron A meldt 2 ms afwijking. De NTS-sleuteluitwisseling is geslaagd, maar de NTS-authenticatie van de laatste tijdmeting is niet bevestigd. Bron B meldt 8 ms afwijking en een geldige geauthenticeerde tijdmeting.
+
+Kies bron B. Beide afwijkingen vallen binnen de limiet, maar alleen bron B voldoet aan beide eisen. De sleuteluitwisseling maakt de client klaar voor NTS. De client controleert ook de authenticatie van de NTP-tijdmeting die hij gebruikt.
+
+Noteer de gekozen bron, de gemeten afwijking en het authenticatieresultaat voor dezelfde meting. Ontbreekt een registratie, laat de tijdbron dan ongeverifieerd. [Specificatie van Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Netwerkarchitectuur voor bedrijven en datacenters
 
@@ -214,7 +222,7 @@ Een bevoegde secundaire server heeft het nieuwe serienummer van de interne zone 
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Cloudconcepten: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

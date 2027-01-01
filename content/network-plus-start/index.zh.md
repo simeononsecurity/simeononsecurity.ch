@@ -68,10 +68,11 @@ coverCaption: "助力你的网络职业生涯"
 - 介绍用于安全通信的加密替代方案
 - 理解 IP 协议类型以及面向连接与无连接的区别
 
-### [网络服务、DHCP 中继与 DNS 恢复](/network-plus/network-services-connectivity-options-architecture/) {#网络服务连接选项与架构}
+### [网络服务、DHCP、DNS 与安全授时](/network-plus/network-services-connectivity-options-architecture/) {#网络服务连接选项与架构}
 
 - 探讨 DHCP、DNS 与 NTP 服务及其功能
 - [对照客户端、中继和服务器的记录，定位 DHCP 租约获取失败的位置](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [根据时钟偏差和认证结果选择时钟源](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - 理解基本的企业与数据中心网络架构
 - 概述云概念与连接选项
 - 讲解存储区域网络中的不同连接类型

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Usługi sieciowe, przekaźnik DHCP i przywracanie DNS"
+title: "CompTIA Network+ N10-009: Usługi sieciowe, DHCP, DNS i bezpieczny czas"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Ustal przyczynę na podstawie zapisów klienta, przekaźnika i serwera. Przećwicz na potrzeby N10-009 działanie przekaźnika DHCP, widoki DNS, ochronę transferu stref i odzyskiwanie dostępu administracyjnego."
+description: "Diagnozuj awarie DHCP i stare odpowiedzi DNS. Sprawdź źródło czasu według odchylenia zegara i polityki NTS."
 genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
 tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ Warstwa NTP oznacza pozycję w hierarchii synchronizacji. Serwer warstwy 1 jest 
 ### Klienci i serwery
 
 W infrastrukturze NTP klienci wysyłają zapytania do serwerów NTP w celu uzyskania dokładnych informacji o czasie. Serwery NTP utrzymują dokładne odniesienia czasowe i świadczą usługi synchronizacji dla klientów.
+
+### Sprawdź uwierzytelnione źródło czasu {#verify-authenticated-time-source}
+
+Skorzystaj z dostarczonych zapisów. Zasady dla tej lokalizacji wymagają próbki czasu uwierzytelnionej przez Network Time Security (NTS) i bezwzględnego odchylenia zegara wynoszącego najwyżej 10 ms. Odchylenie źródła A wynosi 2 ms. Uzgadnianie kluczy NTS się powiodło, ale uwierzytelnienie najnowszej próbki pozostaje niepotwierdzone. Źródło B zgłasza odchylenie 8 ms i prawidłową, uwierzytelnioną próbkę czasu.
+
+Wybierz źródło B. Oba odchylenia mieszczą się w limicie, lecz tylko B spełnia oba wymagania. Wymiana kluczy przygotowuje klienta do pracy z NTS. Klient musi jeszcze sprawdzić uwierzytelnienie wykorzystywanej próbki NTP.
+
+W zapisie ponownej próby odnotuj wybrane źródło, zmierzone odchylenie i wynik uwierzytelnienia tej samej próbki. Gdy brakuje zapisu, źródło czasu pozostaje niezweryfikowane. [Specyfikacja Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Architektura sieci korporacyjnych i centrów danych
 
@@ -214,7 +222,7 @@ Uprawniony serwer wtórny potrzebuje nowego numeru seryjnego strefy wewnętrznej
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Koncepcje chmury: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Servicios de red, retransmisión DHCP y recuperación de DNS"
+title: "CompTIA Network+ N10-009: Servicios de red, DHCP, DNS y hora segura"
 date: 2023-07-04
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostica fallos de concesión con pruebas del cliente, el agente y el servidor. Practica la retransmisión DHCP, las vistas DNS, la protección de transferencias de zona y la recuperación de acceso para N10-009."
+description: "Diagnostica fallos de DHCP y respuestas DNS obsoletas. Verifica una fuente horaria con el desfase y la política NTS."
 genre: ["Tecnología", "Red", "Conectividad", "Intercambio de datos", "Arquitectura de red", "Computación en nube", "Servicios de red", "DNS", "DHCP", "NTP"]
 tags: ["servicios de red", "opciones de conectividad", "arquitectura", "DHCP", "DNS", "NTP", "red corporativa", "red de centros de datos", "conceptos de nube", "conectividad", "arquitectura de tres niveles", "redes definidas por software", "arquitectura de la columna vertebral y de las hojas", "flujos de tráfico", "sucursal", "centro de datos local", "colocación", "redes de área de almacenamiento", "Canal de fibra sobre Ethernet", "iSCSI", "explorando DHCP", "Comprender el DNS", "sincronización horaria en red", "arquitectura de redes corporativas", "opciones de conectividad en la nube", "arquitectura de red de tres niveles", "ventajas de las redes definidas por software", "arquitectura de la red troncal y de la red de hojas", "conectividad en la nube para sucursales", "tipos de redes de área de almacenamiento"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ El estrato NTP indica la posición en la jerarquía de sincronización. Un servi
 ### Clientes y servidores
 
 En una infraestructura NTP, los clientes consultan a los servidores NTP para obtener información horaria precisa. Los servidores NTP mantienen referencias horarias precisas y proporcionan servicios de sincronización a los clientes.
+
+### Verifica una fuente horaria autenticada {#verify-authenticated-time-source}
+
+Usa los registros proporcionados. La política del sitio exige una muestra autenticada con Network Time Security (NTS) y un desfase absoluto del reloj de 10 ms como máximo. La fuente A indica un desfase de 2 ms. El establecimiento de claves de NTS terminó correctamente, pero su última muestra carece de autenticación NTS verificada. La fuente B indica un desfase de 8 ms y una muestra horaria autenticada válida.
+
+Elige la fuente B. Los dos desfases cumplen el límite, pero solo B satisface ambas condiciones. El intercambio de claves prepara al cliente para NTS. El cliente aún debe verificar la autenticación de la muestra NTP que usa.
+
+Registra la fuente seleccionada, el desfase observado y el resultado de autenticación de la misma muestra. Si falta un registro, deja la fuente horaria sin verificar. [Especificación de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Arquitectura de redes corporativas y de centros de datos
 
@@ -214,7 +222,7 @@ Un servidor secundario autorizado necesita el nuevo número de serie de la zona 
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Conceptos de nube: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

@@ -68,10 +68,11 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Introduzione di alternative cifrate per la comunicazione sicura
 - Comprensione dei tipi di protocollo IP e della differenza tra connection-oriented e connectionless
 
-### [Servizi di rete, relay DHCP e ripristino DNS](/network-plus/network-services-connectivity-options-architecture/) {#servizi-di-rete-opzioni-di-connettività-e-architettura}
+### [Servizi di rete, DHCP, DNS e ora sicura](/network-plus/network-services-connectivity-options-architecture/) {#servizi-di-rete-opzioni-di-connettività-e-architettura}
 
 - Esplorazione dei servizi DHCP, DNS e NTP e delle loro funzionalità
 - [Confrontare le evidenze di client, relay e server quando il lease DHCP non arriva](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [Scegli una fonte oraria in base allo scarto e all’autenticazione](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - Comprensione dell'architettura di rete aziendale e dei datacenter di base
 - Sintesi dei concetti cloud e delle opzioni di connettività
 - Spiegazione dei diversi tipi di connessione nelle storage area network

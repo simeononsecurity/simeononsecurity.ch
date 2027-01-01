@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: serviços de rede, retransmissão DHCP e recuperação do DNS"
+title: "CompTIA Network+ N10-009: Serviços de rede, DHCP, DNS e hora segura"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnostique a falha com registros do cliente, do retransmissor e do servidor. Pratique a retransmissão DHCP, DNS com visões distintas, transferência protegida de zonas e recuperação de acesso para N10-009."
+description: "Diagnostique falhas de DHCP e respostas DNS antigas. Verifique a fonte de tempo pelo desvio e pela política de NTS."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Serviços de rede", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ O estrato do NTP descreve a distância na hierarquia de sincronização. Um serv
 ### Clientes e servidores
 
 Os clientes consultam os servidores NTP para comparar horários. Servidores mantêm uma referência e fornecem dados para os clientes ajustarem seus relógios.
+
+### Verifique uma fonte de tempo autenticada {#verify-authenticated-time-source}
+
+Use os registros fornecidos. A política do local exige uma amostra autenticada com Network Time Security (NTS) e um desvio absoluto do relógio de no máximo 10 ms. A fonte A informa desvio de 2 ms. O estabelecimento de chaves de NTS foi concluído com sucesso, mas a amostra mais recente não tem autenticação NTS verificada. A fonte B informa desvio de 8 ms e uma amostra de tempo autenticada válida.
+
+Escolha a fonte B. Ambos os desvios respeitam o limite, mas apenas B atende aos dois critérios. A troca de chaves prepara o cliente para NTS. O cliente ainda precisa verificar a autenticação da amostra NTP que usa.
+
+No novo teste, registre a fonte selecionada, o desvio observado e o resultado de autenticação da mesma amostra. Se faltar algum registro, deixe a fonte de tempo sem verificação. [Especificação de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Arquitetura de redes corporativas e centros de dados
 

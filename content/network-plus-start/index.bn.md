@@ -68,10 +68,11 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - নিরাপদ যোগাযোগের জন্য এনক্রিপ্টেড বিকল্পের পরিচয়
 - IP প্রোটোকল ধরন এবং কানেকশন-ওরিয়েন্টেড বনাম কানেকশনলেস বোঝা
 
-### [নেটওয়ার্ক সেবা, DHCP রিলে ও DNS পুনরুদ্ধার](/network-plus/network-services-connectivity-options-architecture/) {#নটওযরক-সব-সযগর-বকলপ-ও-আরকটকচর}
+### [নেটওয়ার্ক সেবা, DHCP, DNS ও সুরক্ষিত সময়](/network-plus/network-services-connectivity-options-architecture/) {#নটওযরক-সব-সযগর-বকলপ-ও-আরকটকচর}
 
 - DHCP, DNS ও NTP সেবা এবং তাদের কাজ পর্যালোচনা
 - [DHCP লিজের ত্রুটি খুঁজতে ক্লায়েন্ট, রিলে ও সার্ভারের প্রমাণ তুলনা](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
+- [ঘড়ির পার্থক্য ও প্রমাণীকরণ দেখে সময়ের উৎস বাছুন](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - মৌলিক কর্পোরেট ও ডেটাসেন্টার নেটওয়ার্ক আর্কিটেকচার বোঝা
 - ক্লাউড ধারণা ও সংযোগের বিকল্প সারসংক্ষেপ
 - স্টোরেজ এরিয়া নেটওয়ার্কে বিভিন্ন সংযোগ ধরন ব্যাখ্যা

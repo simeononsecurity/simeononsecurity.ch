@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Services, DHCP Relay and DNS Recovery"
+title: "CompTIA Network+ N10-009: Network Services, DHCP, DNS and Secure Time"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Diagnose failed DHCP leases using client, relay, and server evidence. Practice DNS views, protected transfers, time services, and management recovery for N10-009."
+description: "Diagnose failed DHCP leases and stale DNS answers. Verify a time source against both its offset and NTS policy."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Services", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ NTP stratum describes distance through the synchronization hierarchy. A primary 
 ### Clients and Servers
 
 In an NTP infrastructure, clients query NTP servers to obtain accurate time information. NTP servers maintain accurate time references and provide synchronization services to clients.
+
+### Verify an authenticated time source {#verify-authenticated-time-source}
+
+Use these supplied records. The site's policy requires an authenticated Network Time Security (NTS) sample and an absolute clock offset of at most 10 ms. Source A reports a 2 ms offset. Its NTS key establishment succeeded, but its latest sample has no verified NTS authentication. Source B reports an 8 ms offset and a valid authenticated time sample.
+
+Choose source B. Both offsets meet the limit, but only B meets both checks. A successful key exchange prepares the client for NTS. The client still needs to verify the authentication on the NTP time sample it uses.
+
+In your retest record, save the selected source, the observed offset, and the authentication result for the same sample. If a record is missing, leave the time source unverified. [Network Time Security specification](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Corporate and Datacenter Network Architecture
 

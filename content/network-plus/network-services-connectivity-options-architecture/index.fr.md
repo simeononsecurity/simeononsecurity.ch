@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : Services réseau, relais DHCP et rétablissement du DNS"
+title: "CompTIA Network+ N10-009 : Services réseau, DHCP, DNS et heure sécurisée"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Localisez la panne à partir des traces du client, du relais et du serveur. Préparez le N10-009 avec le relais DHCP, les vues DNS, les transferts de zone protégés et le rétablissement de l’accès d’administration."
+description: "Diagnostiquez les échecs DHCP et les réponses DNS périmées. Vérifiez une source horaire par son décalage et la politique NTS."
 genre: ["Technologie", "Mise en réseau", "Connectivité", "Échange de données", "Architecture du réseau", "Informatique en nuage", "Services de réseau", "DNS", "DHCP", "NTP"]
 tags: ["services de réseau", "options de connectivité", "l'architecture", "DHCP", "DNS", "NTP", "réseau d'entreprise", "réseau de centres de données", "concepts de nuages", "connectivité", "architecture à trois niveaux", "réseau défini par logiciel", "architecture de la colonne vertébrale et des feuilles", "les flux de trafic", "succursale", "on-premises datacenter", "colocation", "réseaux de stockage", "Fibre Channel sur Ethernet", "iSCSI", "explorer le DHCP", "comprendre les DNS", "synchronisation de l'heure du réseau", "architecture des réseaux d'entreprise", "options de connectivité au nuage", "architecture de réseau à trois niveaux", "avantages des réseaux définis par logiciel", "l'architecture des réseaux de type spine et leaf (épine dorsale et feuille)", "connectivité en nuage pour les succursales", "les types de réseaux de stockage"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ La strate NTP indique la position dans la hiérarchie de synchronisation. Un ser
 ### Clients et serveurs
 
 Dans une infrastructure NTP, les clients interrogent les serveurs NTP pour obtenir des informations temporelles précises. Les serveurs NTP conservent des références temporelles précises et fournissent des services de synchronisation aux clients.
+
+### Vérifier une source horaire authentifiée {#verify-authenticated-time-source}
+
+Utilisez les relevés fournis. La politique du site exige un échantillon de temps authentifié avec Network Time Security (NTS) et un décalage absolu de 10 ms au maximum. La source A indique un décalage de 2 ms. L’établissement des clés NTS a réussi, mais l’authentification NTS du dernier échantillon reste non vérifiée. La source B indique un décalage de 8 ms et un échantillon de temps authentifié valide.
+
+Choisissez la source B. Les deux décalages respectent la limite, mais seule la source B répond aux deux critères. L’échange de clés prépare le client à utiliser NTS. Le client doit aussi vérifier l’authentification de l’échantillon NTP qu’il utilise.
+
+Consignez la source choisie, le décalage observé et le résultat d’authentification pour le même échantillon. Si un relevé manque, laissez la source horaire à vérifier. [Spécification de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Architecture des réseaux d'entreprise et des centres de données
 
@@ -214,7 +222,7 @@ Un serveur secondaire autorisé doit recevoir le nouveau numéro de série de la
 
 - DHCP : [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS : [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP : [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concepts de l'informatique en nuage : [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

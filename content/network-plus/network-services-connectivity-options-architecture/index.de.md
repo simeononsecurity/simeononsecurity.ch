@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Netzwerkdienste, DHCP-Relay und DNS-Wiederherstellung"
+title: "CompTIA Network+ N10-009: Netzwerkdienste, DHCP, DNS und sichere Zeit"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Grenzen Sie den Fehler anhand der Daten von Client, Relay und Server ein. Üben Sie für N10-009 DHCP-Relay, getrennte DNS-Sichten, geschützte Zonentransfers und die Wiederherstellung des Verwaltungszugangs."
+description: "Diagnostiziere DHCP-Fehler und veraltete DNS-Antworten. Prüfe Zeitquellen anhand von Zeitabweichung und NTS-Richtlinie."
 genre: ["Technologie", "Vernetzung", "Konnektivität", "Datenaustausch", "Netzarchitektur", "Cloud Computing", "Netzdienste", "DNS", "DHCP", "NTP"]
 tags: ["Netzdienste", "Konnektivitätsoptionen", "Architektur", "DHCP", "DNS", "NTP", "Unternehmensnetzwerk", "Netzwerk des Rechenzentrums", "Cloud-Konzepte", "Konnektivität", "dreistufige Architektur", "Software-definiertes Netzwerk", "Wirbelsäule und Blattarchitektur", "Verkehrsströme", "Zweigstelle", "On-Premises Datacenter", "Kolokation", "Storage Area Networks", "Fibre Channel über Ethernet", "iSCSI", "DHCP erforschen", "DNS verstehen", "Netzwerk-Zeitsynchronisation", "Unternehmensnetzarchitektur", "Cloud-Konnektivitätsoptionen", "dreistufige Netzarchitektur", "Vorteile von Software-definierten Netzwerken", "Architektur des Wirbelsäulen- und Blattnetzes", "Cloud-Konnektivität für Zweigstellen", "Arten von Speichernetzwerken"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -89,6 +89,14 @@ Das NTP-Stratum bezeichnet die Stellung in der Synchronisationshierarchie. Ein P
 ### Clients und Server
 
 In einer NTP-Infrastruktur fragen die Clients NTP-Server ab, um genaue Zeitinformationen zu erhalten. NTP-Server halten genaue Zeitreferenzen aufrecht und bieten den Clients Synchronisierungsdienste an.
+
+### Eine authentifizierte Zeitquelle prüfen {#verify-authenticated-time-source}
+
+Nutze die bereitgestellten Aufzeichnungen. Die Standortvorgabe verlangt eine mit Network Time Security (NTS) authentifizierte Zeitprobe und eine absolute Zeitabweichung von höchstens 10 ms. Quelle A meldet 2 ms Abweichung. Der NTS-Schlüsselaufbau war erfolgreich. Für die neueste Zeitprobe fehlt der Nachweis der NTS-Authentifizierung. Quelle B meldet 8 ms Abweichung und eine gültige authentifizierte Zeitprobe.
+
+Wähle Quelle B. Beide Abweichungen liegen innerhalb des Grenzwerts, aber nur B erfüllt beide Prüfungen. Der erfolgreiche Schlüsselaustausch bereitet den Client auf NTS vor. Der Client muss die Authentifizierung der verwendeten NTP-Zeitprobe zusätzlich prüfen.
+
+Halte die gewählte Quelle, die gemessene Zeitabweichung und das Authentifizierungsergebnis derselben Probe fest. Fehlt ein Nachweis, bleibt die Zeitquelle unverifiziert. [Spezifikation für Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
 ## Netzwerkarchitektur für Unternehmen und Rechenzentren
 
@@ -214,7 +222,7 @@ Ein berechtigter Sekundärserver braucht die neue Seriennummer der internen Zone
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Cloud-Konzepte: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 - [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
