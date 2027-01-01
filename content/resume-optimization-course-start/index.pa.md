@@ -1,6 +1,6 @@
 ---
 title: "ਰਿਜ਼ਿਊਮੇ ਸੁਧਾਰ ਕੋਰਸ: ਅਹੁਦੇ ਮੁਤਾਬਕ ਸੋਧ ਅਤੇ ਅਰਜ਼ੀ ਦਾ ਅਭਿਆਸ"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | ਮਾਡਿਊਲ | ਤੁਸੀਂ ਕੀ ਸਿੱਖੋਗੇ |
 |---|--------|---------------|
 | 1 | [ATS ਸਿਸਟਮ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | ਅਰਜ਼ੀ ਦਾਖਲਾ, ਪਾਰਸਿੰਗ ਅਤੇ ਰੁਜ਼ਗਾਰ ਦੇਣ ਵਾਲਿਆਂ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਕਿਵੇਂ ਵੱਖਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ |
-| 2 | [ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | ਪੜ੍ਹਨ ਯੋਗ ਲੇਆਉਟ ਅਤੇ ਫਾਈਲ ਜਾਂਚਾਂ |
+| 2 | [ਰਿਜ਼ਿਊਮ ਫਾਰਮੈਟਿੰਗ](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | ਪੜ੍ਹਨ ਯੋਗ ਲੇਆਉਟ ਅਤੇ ਫਾਈਲ ਜਾਂਚਾਂ। [Word ਦਸਤਾਵੇਜ਼ ਦੀ ਜਾਂਚ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [ਆਪਣਾ ਸਾਰ ਲਿਖਣਾ](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | ਭੂਮਿਕਾ ਦੇ ਮੇਲ ਦਾ ਸੰਖੇਪ, ਚੋਣਵਾਂ ਜਾਇਜ਼ਾ |
 | 4 | [ਬੁਲੇਟ ਪੁਆਇੰਟ ਅਤੇ ਪ੍ਰਾਪਤੀਆਂ](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | ਕੰਮ ਦੇ ਵੇਰਵੇ ਨਹੀਂ, ਸਬੂਤ ਕਿਵੇਂ ਲਿਖਣੇ ਹਨ |
 | 5 | [ਕੀਵਰਡ ਅਤੇ ਹੁਨਰ ਭਾਗ](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | ਕੀਵਰਡ ਕਿੱਥੇ ਰੱਖਣੇ ਹਨ ਅਤੇ ਕਿਵੇਂ ਲੱਭਣੇ ਹਨ |
 | 6 | [ਤਜਰਬਾ, ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਸਿੱਖਿਆ](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | ਹਰ ਭਾਗ ਲਈ ਵੱਖਰੀ ਗਾਈਡ |
 | 7 | [ਆਪਣਾ ਰਿਜ਼ਿਊਮ ਢਾਲਣਾ](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | ਸਭ ਕੁਝ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ ਕਿਸੇ ਨੌਕਰੀ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣਾ |
 | 8 | [ਕਵਰ ਲੈਟਰ](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | ਕਦੋਂ ਲੋੜੀਂਦਾ ਹੈ ਅਤੇ ਕਿਵੇਂ ਲਿਖਣਾ ਹੈ |
-| 9 | [ਅੰਤਿਮ ਚੈੱਕਲਿਸਟ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਨਾ](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਅਤੇ ਫਾਈਲ ਫਾਰਮੈਟ ਦੇ ਨਿਯਮ |
+| 9 | [ਅੰਤਿਮ ਚੈੱਕਲਿਸਟ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਨਾ](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਅਤੇ ਫਾਈਲ ਫਾਰਮੈਟ ਦੇ ਨਿਯਮ। [ਕਾਲਪਨਿਕ ਨੌਕਰੀ ਲਈ ਅਰਜ਼ੀ ਭੇਜਣ ਦਾ ਅਭਿਆਸ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## ਇਸ ਕੋਰਸ ਵਿੱਚ ਵਰਤੇ ਟੂਲ
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: ਮੁਫ਼ਤ, ਬ੍ਰਾਊਜ਼ਰ ਅਧਾਰਿਤ ਰਿਜ਼ਿਊਮ ਸਕੋਰਿੰਗ ਅਤੇ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ ਟੂਲ। OpenAI, Anthropic Claude ਅਤੇ ਸਥਾਨਕ Ollama ਮਾਡਲਾਂ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ।
+- **[ਰਿਜ਼ਿਊਮ ਦੀ ਤੁਲਨਾ ਕਰਨ ਵਾਲਾ ਟੂਲ ਖੋਲ੍ਹੋ](https://atsresumeimprover.netlify.app/)**: ਮੁਫ਼ਤ, ਬ੍ਰਾਊਜ਼ਰ ਅਧਾਰਿਤ ਰਿਜ਼ਿਊਮ ਸਕੋਰਿੰਗ ਅਤੇ ਅਪਟੀਮਾਈਜ਼ੇਸ਼ਨ ਟੂਲ। OpenAI, Anthropic Claude ਅਤੇ ਸਥਾਨਕ Ollama ਮਾਡਲਾਂ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ।
 - **[GitHub ਉੱਤੇ ATS Resume Improver](https://github.com/simeononsecurity/ats-resume-improver)**: ਖੁੱਲ੍ਹਾ ਸਰੋਤ, ਸਵੈ-ਹੋਸਟ ਕਰਨ ਯੋਗ
 - **[ATS Resume Improver: ਟੂਲ ਜਾਇਜ਼ਾ ਲੇਖ](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: ਪੂਰੀ ਵਿਸ਼ੇਸ਼ਤਾ ਵਿਭਾਜਨ
 

@@ -1,6 +1,6 @@
 ---
 title: "Curs de optimizare a CV-ului: adaptare și exercițiu de depunere"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ Lecțiile sunt în limba engleză. În modulul 2, verifică într-o copie a fiș
 | # | Modul | Ce vei învăța |
 |---|--------|---------------|
 | 1 | [Cum funcționează sistemele ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Cum diferă recepția candidaturilor, analiza și setările angajatorilor |
-| 2 | [Formatarea CV-ului](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Aspect lizibil și verificări ale fișierului |
+| 2 | [Formatarea CV-ului](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Aspect lizibil și verificări ale fișierului. [Inspectarea documentului Word (în engleză)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Scrierea rezumatului](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | O prezentare scurtă și opțională a potrivirii cu rolul |
 | 4 | [Puncte cheie și realizări](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Cum să scrii dovezi, nu descrieri de post |
 | 5 | [Cuvinte cheie și secțiunea de competențe](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Unde ajung cuvintele cheie și cum să le găsești |
 | 6 | [Experiență, proiecte și educație](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Ghid secțiune cu secțiune |
 | 7 | [Adaptarea CV-ului](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Țintirea unui job fără a rescrie totul |
 | 8 | [Scrisori de intenție](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Când ai nevoie de una și cum să o scrii |
-| 9 | [Lista finală de verificare și trimiterea](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificarea înainte de trimitere și regulile de format |
+| 9 | [Lista finală de verificare și trimiterea](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificarea înainte de trimitere și regulile de format. [Exercițiu de trimitere a unei candidaturi fictive (în engleză)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## Instrumente menționate în acest curs
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: instrument gratuit, bazat pe browser, pentru evaluarea și optimizarea CV-ului. Suportă modele OpenAI, Anthropic Claude și Ollama local.
+- **[Deschide instrumentul de comparare a CV-urilor](https://atsresumeimprover.netlify.app/)**: instrument gratuit, bazat pe browser, pentru evaluarea și optimizarea CV-ului. Suportă modele OpenAI, Anthropic Claude și Ollama local.
 - **[ATS Resume Improver pe GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: open source, poate fi găzduit singur
 - **[ATS Resume Improver: Articol de prezentare a instrumentului](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: descriere completă a funcțiilor
 

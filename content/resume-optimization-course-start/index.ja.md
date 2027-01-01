@@ -1,6 +1,6 @@
 ---
 title: "履歴書の改善コース：求人に合わせた調整と提出の練習"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | モジュール | 学ぶ内容 |
 |---|--------|---------------|
 | 1 | [ATSの仕組み](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | 応募の受け付け、解析、採用側の設定がどう異なるか |
-| 2 | [履歴書の書式](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 読みやすいレイアウトとファイルの確認 |
+| 2 | [履歴書の書式](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 読みやすいレイアウトとファイルの確認。[Word 文書の検査（英語）](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [要約を書く](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | 職務適合を簡潔に伝える任意の概要 |
 | 4 | [箇条書きと実績](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | 職務記述ではなく根拠を書く方法 |
 | 5 | [キーワードとスキル欄](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | キーワードを置く場所と見つけ方 |
 | 6 | [職務経歴、プロジェクト、学歴](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | セクション別のガイド |
 | 7 | [履歴書を調整する](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | すべてを書き直さずに職種に合わせる |
 | 8 | [カバーレター](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | 必要な場合と書き方 |
-| 9 | [最終チェックリストと提出](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 送信前の確認とファイル形式のルール |
+| 9 | [最終チェックリストと提出](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 送信前の確認とファイル形式のルール。[架空の求人への応募手順を練習する（英語）](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## このコースで参照するツール
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)** は、無料のブラウザベースの履歴書スコアリングと最適化ツールです。OpenAI、Anthropic Claude、ローカルのOllamaモデルに対応します。
+- **[履歴書の比較ツールを開く](https://atsresumeimprover.netlify.app/)** は、無料のブラウザベースの履歴書スコアリングと最適化ツールです。OpenAI、Anthropic Claude、ローカルのOllamaモデルに対応します。
 - **[GitHubのATS Resume Improver](https://github.com/simeononsecurity/ats-resume-improver)** は、オープンソースでセルフホストできます
 - **[ATS Resume Improver：ツール概要の記事](/articles/ats-resume-improver-ai-powered-resume-optimizer/)** は、機能の完全な内訳です
 

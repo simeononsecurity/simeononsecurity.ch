@@ -1,6 +1,6 @@
 ---
 title: "简历优化课程：岗位适配与投递练习"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | 模块 | 你将学到 |
 |---|--------|---------------|
 | 1 | [ATS 系统如何运作](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | 申请接收、解析与雇主设置之间的差异 |
-| 2 | [简历排版](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 可读的布局与文件检查 |
+| 2 | [简历排版](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | 可读的布局与文件检查。[检查 Word 文档（英语）](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [撰写个人简介](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | 一段简短、可选的角色匹配概述 |
 | 4 | [要点与业绩](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | 如何写出证据，而不是岗位描述 |
 | 5 | [关键词与技能部分](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | 关键词放在哪里，以及如何找到它们 |
 | 6 | [经历、项目与教育](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | 逐节指南 |
 | 7 | [为岗位定制简历](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | 针对岗位调整，而不重写全部内容 |
 | 8 | [求职信](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | 何时需要求职信，以及如何撰写 |
-| 9 | [最终清单与投递](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 发送前核对与文件格式规则 |
+| 9 | [最终清单与投递](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | 发送前核对与文件格式规则。[模拟投递求职申请（英语）](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## 本课程引用的工具
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**：免费、基于浏览器的简历评分与优化工具。支持 OpenAI、Anthropic Claude 和本地 Ollama 模型。
+- **[打开简历对比工具](https://atsresumeimprover.netlify.app/)**：免费、基于浏览器的简历评分与优化工具。支持 OpenAI、Anthropic Claude 和本地 Ollama 模型。
 - **[GitHub 上的 ATS Resume Improver](https://github.com/simeononsecurity/ats-resume-improver)**：开源，可自托管
 - **[ATS Resume Improver：工具概览文章](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**：完整功能解析
 

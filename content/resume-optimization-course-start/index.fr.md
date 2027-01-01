@@ -1,6 +1,6 @@
 ---
 title: "Cours d’optimisation de CV : adaptation et exercice de candidature"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ Les leçons sont en anglais. Dans le module 2, recherchez les commentaires masqu
 | # | Module | Ce que vous apprenez |
 |---|--------|---------------|
 | 1 | [Fonctionnement des systèmes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | En quoi l'accueil des candidatures, l'analyse et les réglages des employeurs diffèrent |
-| 2 | [Mise en forme du CV](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Mise en page lisible et vérification du fichier |
+| 2 | [Mise en forme du CV](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Mise en page lisible et vérification du fichier. [Inspection du document Word (en anglais)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Rédaction de votre résumé](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Un aperçu bref et facultatif de l'adéquation au poste |
 | 4 | [Puces et réalisations](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Comment écrire des preuves, pas des descriptions de poste |
 | 5 | [Mots-clés et section compétences](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Où placer les mots-clés et comment les trouver |
 | 6 | [Expérience, projets et formation](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Guide section par section |
 | 7 | [Adapter votre CV](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Cibler un emploi sans tout réécrire |
 | 8 | [Lettres de motivation](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Quand en écrire une et comment la rédiger |
-| 9 | [Liste de vérification finale et envoi](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Vérification avant envoi et règles de format de fichier |
+| 9 | [Liste de vérification finale et envoi](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Vérification avant envoi et règles de format de fichier. [Simulation d’envoi d’une candidature (en anglais)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## Outils cités dans ce cours
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)** : outil gratuit d'évaluation et d'optimisation de CV dans le navigateur. Prend en charge les modèles OpenAI, Anthropic Claude et Ollama local.
+- **[Ouvrir l’outil de comparaison de CV](https://atsresumeimprover.netlify.app/)** : outil gratuit d'évaluation et d'optimisation de CV dans le navigateur. Prend en charge les modèles OpenAI, Anthropic Claude et Ollama local.
 - **[ATS Resume Improver sur GitHub](https://github.com/simeononsecurity/ats-resume-improver)** : open source, auto-hébergeable
 - **[ATS Resume Improver : présentation de l'outil](/articles/ats-resume-improver-ai-powered-resume-optimizer/)** : détail complet des fonctionnalités
 

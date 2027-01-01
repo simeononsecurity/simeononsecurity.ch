@@ -1,6 +1,6 @@
 ---
 title: "জীবনবৃত্তান্ত উন্নয়ন কোর্স: পদের উপযোগী লেখা ও জমার অনুশীলন"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | মডিউল | আপনি কী শিখবেন |
 |---|--------|---------------|
 | 1 | [ATS ব্যবস্থা কীভাবে কাজ করে](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | আবেদন গ্রহণ, পার্সিং ও নিয়োগকর্তার সেটিংস কীভাবে আলাদা হয় |
-| 2 | [রিজিউমে বিন্যাস](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | পঠনযোগ্য লেআউট ও ফাইল যাচাই |
+| 2 | [রিজিউমে বিন্যাস](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | পঠনযোগ্য লেআউট ও ফাইল যাচাই। [Word নথি পরিদর্শন (ইংরেজিতে)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [আপনার সারসংক্ষেপ লেখা](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | ভূমিকার উপযুক্ততা নিয়ে সংক্ষিপ্ত, ঐচ্ছিক পরিচিতি |
 | 4 | [বুলেট পয়েন্ট ও অর্জন](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | চাকরির বর্ণনা নয়, প্রমাণ কীভাবে লিখবেন |
 | 5 | [কিওয়ার্ড ও দক্ষতা অংশ](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | কিওয়ার্ড কোথায় বসবে এবং কীভাবে খুঁজবেন |
 | 6 | [অভিজ্ঞতা, প্রকল্প ও শিক্ষা](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | অংশভিত্তিক নির্দেশিকা |
 | 7 | [রিজিউমে সাজানো](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | সবকিছু নতুন করে না লিখে একটি চাকরিকে লক্ষ্য করা |
 | 8 | [কভার লেটার](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | কখন একটি দরকার এবং কীভাবে লিখবেন |
-| 9 | [চূড়ান্ত চেকলিস্ট ও জমাদান](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | পাঠানোর আগের যাচাই ও ফাইল ফরম্যাটের নিয়ম |
+| 9 | [চূড়ান্ত চেকলিস্ট ও জমাদান](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | পাঠানোর আগের যাচাই ও ফাইল ফরম্যাটের নিয়ম। [কাল্পনিক চাকরির আবেদন জমার অনুশীলন (ইংরেজিতে)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## এই কোর্সে উল্লিখিত সরঞ্জাম
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**, বিনামূল্যে, ব্রাউজারভিত্তিক রিজিউমে স্কোরিং ও অপটিমাইজেশন সরঞ্জাম। OpenAI, Anthropic Claude ও স্থানীয় Ollama মডেল সমর্থন করে।
+- **[রিজিউমে তুলনার টুল খুলুন](https://atsresumeimprover.netlify.app/)**, বিনামূল্যে, ব্রাউজারভিত্তিক রিজিউমে স্কোরিং ও অপটিমাইজেশন সরঞ্জাম। OpenAI, Anthropic Claude ও স্থানীয় Ollama মডেল সমর্থন করে।
 - **[GitHub-এ ATS Resume Improver](https://github.com/simeononsecurity/ats-resume-improver)**, ওপেন সোর্স, নিজে হোস্ট করার উপযোগী
 - **[ATS Resume Improver: সরঞ্জাম পরিচিতি নিবন্ধ](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**, সম্পূর্ণ সুবিধার বিবরণ
 

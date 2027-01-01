@@ -1,6 +1,6 @@
 ---
 title: "Kurs zur Lebenslaufoptimierung: Anpassung und Bewerbungspraxis"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ Die Lektionen sind auf Englisch. Suchen Sie in Modul 2 in einer Kopie der Word-D
 | # | Modul | Was Sie lernen |
 |---|--------|---------------|
 | 1 | [So funktionieren ATS-Systeme](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Wie sich Bewerbungseingang, Einlesen und Arbeitgebereinstellungen unterscheiden |
-| 2 | [Lebenslauf formatieren](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Lesbares Layout und Dateiprüfungen |
+| 2 | [Lebenslauf formatieren](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Lesbares Layout und Dateiprüfungen. [Word-Dokument prüfen (auf Englisch)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Zusammenfassung schreiben](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Ein kurzer, optionaler Überblick über die Passung zur Stelle |
 | 4 | [Stichpunkte und Erfolge](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Wie Sie Belege schreiben, keine Stellenbeschreibungen |
 | 5 | [Keywords und der Abschnitt zu Fähigkeiten](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Wohin Keywords gehören und wie Sie sie finden |
 | 6 | [Berufserfahrung, Projekte und Ausbildung](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Leitfaden Abschnitt für Abschnitt |
 | 7 | [Lebenslauf anpassen](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Auf eine Stelle zielen, ohne alles neu zu schreiben |
 | 8 | [Anschreiben](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Wann Sie eines brauchen und wie Sie es schreiben |
-| 9 | [Abschlusscheckliste und Einreichung](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Prüfung vor dem Versand und Regeln zum Dateiformat |
+| 9 | [Abschlusscheckliste und Einreichung](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Prüfung vor dem Versand und Regeln zum Dateiformat. [Eine fiktive Bewerbung einreichen (auf Englisch)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## In diesem Kurs genannte Werkzeuge
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: kostenloses, browserbasiertes Werkzeug zum Bewerten und Optimieren von Lebensläufen. Unterstützt OpenAI, Anthropic Claude und lokale Ollama-Modelle.
+- **[Werkzeug zum Lebenslaufvergleich öffnen](https://atsresumeimprover.netlify.app/)**: kostenloses, browserbasiertes Werkzeug zum Bewerten und Optimieren von Lebensläufen. Unterstützt OpenAI, Anthropic Claude und lokale Ollama-Modelle.
 - **[ATS Resume Improver auf GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: Open Source, selbst hostbar
 - **[ATS Resume Improver: Übersichtsartikel zum Werkzeug](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: vollständige Übersicht der Funktionen
 

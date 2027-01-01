@@ -1,6 +1,6 @@
 ---
 title: "دورة تحسين السيرة الذاتية: التدريب على التخصيص والتقديم"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | الوحدة | ما تتعلمه |
 |---|--------|---------------|
 | 1 | [كيف تعمل أنظمة تتبع المتقدمين](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | كيف تختلف استقبال الطلبات وتحليلها وإعدادات صاحب العمل |
-| 2 | [تنسيق السيرة الذاتية](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | تخطيط مقروء وفحوص الملف |
+| 2 | [تنسيق السيرة الذاتية](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | تخطيط مقروء وفحوص الملف. [فحص مستند Word (بالإنجليزية)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [كتابة ملخصك](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | نظرة موجزة واختيارية عن التوافق مع الدور |
 | 4 | [النقاط والإنجازات](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | كيف تكتب أدلة لا أوصافاً وظيفية |
 | 5 | [الكلمات المفتاحية وقسم المهارات](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | أين توضع الكلمات المفتاحية وكيف تجدها |
 | 6 | [الخبرة والمشاريع والتعليم](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | دليل قسماً بقسم |
 | 7 | [تخصيص سيرتك الذاتية](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | استهداف وظيفة دون إعادة كتابة كل شيء |
 | 8 | [خطابات التقديم](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | متى تحتاج إليها وكيف تكتبها |
-| 9 | [قائمة التحقق النهائية والتقديم](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | التحقق قبل الإرسال وقواعد صيغة الملف |
+| 9 | [قائمة التحقق النهائية والتقديم](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | التحقق قبل الإرسال وقواعد صيغة الملف. [تمرين تقديم طلب توظيف افتراضي (بالإنجليزية)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## الأدوات المشار إليها في هذه الدورة
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: أداة مجانية تعمل في المتصفح لتقييم السيرة الذاتية وتحسينها. تدعم OpenAI وAnthropic Claude ونماذج Ollama المحلية.
+- **[افتح أداة مقارنة السير الذاتية](https://atsresumeimprover.netlify.app/)**: أداة مجانية تعمل في المتصفح لتقييم السيرة الذاتية وتحسينها. تدعم OpenAI وAnthropic Claude ونماذج Ollama المحلية.
 - **[ATS Resume Improver على GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: مفتوحة المصدر وقابلة للاستضافة الذاتية
 - **[ATS Resume Improver: مقال نظرة عامة على الأداة](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: تفصيل كامل للميزات
 

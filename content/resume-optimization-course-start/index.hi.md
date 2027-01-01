@@ -1,6 +1,6 @@
 ---
 title: "रेज़्यूमे सुधार कोर्स: पद के अनुसार बदलाव और आवेदन का अभ्यास"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | मॉड्यूल | आप क्या सीखेंगे |
 |---|--------|---------------|
 | 1 | [ATS प्रणालियाँ कैसे काम करती हैं](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | आवेदन स्वीकृति, पार्सिंग और नियोक्ता सेटिंग्स कैसे भिन्न होती हैं |
-| 2 | [रेज़्यूमे फ़ॉर्मेटिंग](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | पठनीय लेआउट और फ़ाइल जाँच |
+| 2 | [रेज़्यूमे फ़ॉर्मेटिंग](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | पठनीय लेआउट और फ़ाइल जाँच। [Word दस्तावेज़ की जाँच (अंग्रेज़ी में)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [अपना सारांश लिखना](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | भूमिका अनुरूपता का संक्षिप्त, वैकल्पिक विवरण |
 | 4 | [बुलेट पॉइंट और उपलब्धियाँ](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | नौकरी विवरण नहीं, साक्ष्य कैसे लिखें |
 | 5 | [कीवर्ड और कौशल अनुभाग](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | कीवर्ड कहाँ रखें और उन्हें कैसे खोजें |
 | 6 | [अनुभव, प्रोजेक्ट और शिक्षा](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | अनुभाग-दर-अनुभाग मार्गदर्शन |
 | 7 | [अपना रेज़्यूमे ढालना](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | सब कुछ दोबारा लिखे बिना नौकरी पर लक्ष्य साधना |
 | 8 | [कवर लेटर](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | कब आवश्यक है और कैसे लिखें |
-| 9 | [अंतिम चेकलिस्ट और जमा करना](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | भेजने से पहले सत्यापन और फ़ाइल फ़ॉर्मेट नियम |
+| 9 | [अंतिम चेकलिस्ट और जमा करना](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | भेजने से पहले सत्यापन और फ़ाइल फ़ॉर्मेट नियम। [काल्पनिक नौकरी का आवेदन जमा करने का अभ्यास (अंग्रेज़ी में)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## इस कोर्स में संदर्भित टूल
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: मुफ़्त, ब्राउज़र-आधारित रेज़्यूमे स्कोरिंग और ऑप्टिमाइज़ेशन टूल। OpenAI, Anthropic Claude और स्थानीय Ollama मॉडल का समर्थन करता है।
+- **[रेज़्यूमे तुलना का टूल खोलें](https://atsresumeimprover.netlify.app/)**: मुफ़्त, ब्राउज़र-आधारित रेज़्यूमे स्कोरिंग और ऑप्टिमाइज़ेशन टूल। OpenAI, Anthropic Claude और स्थानीय Ollama मॉडल का समर्थन करता है।
 - **[GitHub पर ATS Resume Improver](https://github.com/simeononsecurity/ats-resume-improver)**: ओपन सोर्स, स्वयं-होस्ट करने योग्य
 - **[ATS Resume Improver: टूल अवलोकन लेख](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: पूरी सुविधा सूची
 

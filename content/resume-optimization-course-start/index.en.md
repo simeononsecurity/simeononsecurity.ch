@@ -1,6 +1,6 @@
 ---
 title: "Resume Optimization Course: Tailoring and Submission Practice"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -190,7 +190,7 @@ ______
 
 ## Tools Referenced in This Course
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)** — free, browser-based resume scoring and optimization tool. Supports OpenAI, Anthropic Claude, and local Ollama models.
+- **[ATS Resume Match](https://atsresumeimprover.netlify.app/)** — free, browser-based resume scoring and optimization tool. Supports OpenAI, Anthropic Claude, and local Ollama models.
 - **[ATS Resume Improver on GitHub](https://github.com/simeononsecurity/ats-resume-improver)** — open source, self-hostable
 - **[ATS Resume Improver: Tool Overview Article](/articles/ats-resume-improver-ai-powered-resume-optimizer/)** — full feature breakdown
 

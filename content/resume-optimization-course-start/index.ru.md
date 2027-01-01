@@ -1,6 +1,6 @@
 ---
 title: "Курс по оптимизации резюме: адаптация и пробная подача"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ ______
 | # | Модуль | Что вы узнаете |
 |---|--------|---------------|
 | 1 | [Как работают системы ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Чем отличаются приём заявок, разбор и настройки работодателя |
-| 2 | [Форматирование резюме](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Читаемая вёрстка и проверка файла |
+| 2 | [Форматирование резюме](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Читаемая вёрстка и проверка файла. [Проверка документа Word (на английском)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Написание сводки](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Краткий необязательный обзор соответствия роли |
 | 4 | [Пункты и достижения](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Как писать доказательства, а не описание обязанностей |
 | 5 | [Ключевые слова и раздел навыков](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Куда ставить ключевые слова и как их найти |
 | 6 | [Опыт, проекты и образование](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Пошаговое руководство по каждому разделу |
 | 7 | [Адаптация резюме](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Настройка под вакансию без полной переписки |
 | 8 | [Сопроводительные письма](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Когда оно нужно и как его написать |
-| 9 | [Финальный чек-лист и отправка](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Проверка перед отправкой и правила формата файла |
+| 9 | [Финальный чек-лист и отправка](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Проверка перед отправкой и правила формата файла. [Пробная отправка отклика на вымышленную вакансию (на английском)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## Инструменты, упомянутые в курсе
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: бесплатный браузерный инструмент оценки и оптимизации резюме. Поддерживает модели OpenAI, Anthropic Claude и локальный Ollama.
+- **[Откройте инструмент сравнения резюме](https://atsresumeimprover.netlify.app/)**: бесплатный браузерный инструмент оценки и оптимизации резюме. Поддерживает модели OpenAI, Anthropic Claude и локальный Ollama.
 - **[ATS Resume Improver на GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: открытый код, можно разместить самостоятельно
 - **[ATS Resume Improver: обзорная статья об инструменте](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: полный разбор возможностей
 

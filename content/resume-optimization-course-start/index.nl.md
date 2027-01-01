@@ -1,6 +1,6 @@
 ---
 title: "Cursus cv-optimalisatie: aanpassen en solliciteren oefenen"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ De lessen zijn in het Engels. Controleer in module 2 een kopie van het Word-best
 | # | Module | Wat je leert |
 |---|--------|---------------|
 | 1 | [Hoe ATS-systemen werken](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Hoe sollicitatie-intake, parsing en werkgeversinstellingen verschillen |
-| 2 | [Cv-opmaak](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Leesbare lay-out en bestandscontroles |
+| 2 | [Cv-opmaak](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Leesbare lay-out en bestandscontroles. [Een Word-document inspecteren (in het Engels)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Je samenvatting schrijven](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Een kort, optioneel overzicht van de rolfit |
 | 4 | [Bullets en prestaties](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Hoe je bewijs schrijft, geen functiebeschrijving |
 | 5 | [Keywords en de vaardighedensectie](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | Waar keywords horen en hoe je ze vindt |
 | 6 | [Ervaring, projecten en opleiding](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Handleiding per sectie |
 | 7 | [Je cv afstemmen](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Op een baan richten zonder alles te herschrijven |
 | 8 | [Sollicitatiebrieven](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Wanneer je er een nodig hebt en hoe je die schrijft |
-| 9 | [Eindchecklist en indienen](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificatie voor het verzenden en regels voor bestandsformaat |
+| 9 | [Eindchecklist en indienen](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificatie voor het verzenden en regels voor bestandsformaat. [Een fictieve sollicitatie indienen (in het Engels)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## Hulpmiddelen die in deze cursus worden genoemd
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: gratis, browsergebaseerde tool voor cv-scores en optimalisatie. Ondersteunt OpenAI, Anthropic Claude en lokale Ollama-modellen.
+- **[Open het hulpmiddel om cv’s te vergelijken](https://atsresumeimprover.netlify.app/)**: gratis, browsergebaseerde tool voor cv-scores en optimalisatie. Ondersteunt OpenAI, Anthropic Claude en lokale Ollama-modellen.
 - **[ATS Resume Improver op GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: open source, zelf te hosten
 - **[ATS Resume Improver: overzichtsartikel](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: volledig functieoverzicht
 

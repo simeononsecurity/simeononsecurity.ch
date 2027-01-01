@@ -1,6 +1,6 @@
 ---
 title: "Curs d’optimització del currículum: adaptació i pràctica de presentació"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 date: 2026-07-22
 toc: true
 draft: false
@@ -51,14 +51,14 @@ Les lliçons són en anglès. Al mòdul 2, busca comentaris ocults i revisa les 
 | # | Mòdul | Què aprendràs |
 |---|--------|---------------|
 | 1 | [Com funcionen els sistemes ATS](https://simeononsecurity.com/resume-optimization-course/ats-how-it-works/) | Com difereixen l'entrada de candidatures, l'anàlisi i la configuració de l'ocupador |
-| 2 | [Format del currículum](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Disseny llegible i comprovacions del fitxer |
+| 2 | [Format del currículum](https://simeononsecurity.com/resume-optimization-course/resume-formatting/) | Disseny llegible i comprovacions del fitxer. [Inspecció del document de Word (en anglès)](https://simeononsecurity.com/resume-optimization-course/resume-formatting/#check-what-travels-with-the-word-file) |
 | 3 | [Escriure el teu resum](https://simeononsecurity.com/resume-optimization-course/writing-your-summary/) | Una visió general breu i opcional de l'encaix amb el lloc |
 | 4 | [Vinyetes i assoliments](https://simeononsecurity.com/resume-optimization-course/bullet-points-and-accomplishments/) | Com escriure proves, no descripcions de feina |
 | 5 | [Paraules clau i la secció d'habilitats](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/) | On van les paraules clau i com trobar-les |
 | 6 | [Experiència, projectes i formació](https://simeononsecurity.com/resume-optimization-course/experience-projects-education/) | Guia secció per secció |
 | 7 | [Adaptar el currículum](https://simeononsecurity.com/resume-optimization-course/tailoring-your-resume/) | Orientar-lo a una feina sense reescriure-ho tot |
 | 8 | [Cartes de presentació](https://simeononsecurity.com/resume-optimization-course/cover-letters/) | Quan en necessites una i com escriure-la |
-| 9 | [Llista de comprovació final i enviament](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificació abans d'enviar i normes de format de fitxer |
+| 9 | [Llista de comprovació final i enviament](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/) | Verificació abans d'enviar i normes de format de fitxer. [Simulació d’una candidatura (en anglès)](https://simeononsecurity.com/resume-optimization-course/final-checklist-and-submission/#final-exercise) |
 
 ______
 
@@ -192,7 +192,7 @@ ______
 
 ## Eines esmentades en aquest curs
 
-- **[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**: eina gratuïta de puntuació i optimització de currículums al navegador. Admet models OpenAI, Anthropic Claude i Ollama local.
+- **[Obre l’eina de comparació de currículums](https://atsresumeimprover.netlify.app/)**: eina gratuïta de puntuació i optimització de currículums al navegador. Admet models OpenAI, Anthropic Claude i Ollama local.
 - **[ATS Resume Improver a GitHub](https://github.com/simeononsecurity/ats-resume-improver)**: de codi obert i autoallotjable
 - **[ATS Resume Improver: resum de l'eina](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**: desglossament complet de funcions
 
