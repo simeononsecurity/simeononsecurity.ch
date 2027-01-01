@@ -135,10 +135,12 @@ Las herramientas de software de red y las utilidades de línea de comandos suele
 ## Secuencia repetible para diagnosticar un servicio
 
 1. Verifica el estado de la interfaz y la dirección asignada. (`ipconfig /all`, `ip addr`)
-2. Prueba la puerta de enlace y un destino IP autorizado. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Consulta el nombre a un resolvedor conocido y compara la respuesta esperada. (`nslookup example.com`, `dig example.com`)
-4. Traza el camino e identifica qué procesos escuchan en los puertos locales. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Define la pregunta y el alcance antes de capturar paquetes. (Wireshark, `tcpdump`)
+2. Prueba la puerta de enlace local. (`ping <gateway-address>`)
+3. Prueba un destino IP autorizado sin depender de DNS. (`ping <approved-test-address>`)
+4. Consulta el nombre a un resolvedor conocido y compara la respuesta esperada. (`nslookup example.com`, `dig example.com`)
+5. Consulta la tabla de enrutamiento y traza el camino. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Identifica qué procesos escuchan en los puertos locales. (`netstat -ano`, `ss -tulpn`)
+7. Define la pregunta y el alcance antes de capturar paquetes. (Wireshark, `tcpdump`)
 
 ## Elegir la herramienta según la pregunta
 

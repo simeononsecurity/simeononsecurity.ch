@@ -135,10 +135,12 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's hebben vaak uitgebreide 
 ## Herhaalbare volgorde voor diagnose van een netwerkdienst
 
 1. Controleer de interfacestatus en het toegewezen adres. (`ipconfig /all`, `ip addr`)
-2. Test de lokale gateway en een toegestaan IP-doel. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Bevraag een bekende resolver en vergelijk het verwachte DNS-antwoord. (`nslookup example.com`, `dig example.com`)
-4. Volg het pad en koppel luisterende poorten aan lokale processen. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Stel de vraag en grenzen vast vóór de pakketopname. (Wireshark, `tcpdump`)
+2. Test de lokale gateway. (`ping <gateway-address>`)
+3. Test een toegestaan IP-doel zonder DNS te gebruiken. (`ping <approved-test-address>`)
+4. Bevraag een bekende resolver en vergelijk het verwachte DNS-antwoord. (`nslookup example.com`, `dig example.com`)
+5. Controleer de routeringstabel en volg het pad. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Koppel luisterende poorten aan lokale processen. (`netstat -ano`, `ss -tulpn`)
+7. Stel de vraag en grenzen vast vóór de pakketopname. (Wireshark, `tcpdump`)
 
 ## Kies het hulpmiddel dat bij de vraag past
 

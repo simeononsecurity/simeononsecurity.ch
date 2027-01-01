@@ -135,10 +135,12 @@ Uneltele software de rețea și utilitarele din linia de comandă dispun adesea 
 ## Secvență repetabilă de diagnosticare a unui serviciu
 
 1. Verifică starea interfeței și adresa alocată. (`ipconfig /all`, `ip addr`)
-2. Testează gateway-ul și o destinație IP aprobată. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Interoghează un rezolvor cunoscut și compară răspunsul DNS așteptat. (`nslookup example.com`, `dig example.com`)
-4. Urmărește traseul și asociază porturile locale cu procesele în ascultare. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Stabilește întrebarea și limitele înainte de capturarea pachetelor. (Wireshark, `tcpdump`)
+2. Testează gateway-ul local. (`ping <gateway-address>`)
+3. Testează o destinație IP aprobată fără să folosești DNS. (`ping <approved-test-address>`)
+4. Interoghează un rezolvor cunoscut și compară răspunsul DNS așteptat. (`nslookup example.com`, `dig example.com`)
+5. Consultă tabela de rutare și urmărește traseul. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Asociază porturile locale cu procesele în ascultare. (`netstat -ano`, `ss -tulpn`)
+7. Stabilește întrebarea și limitele înainte de capturarea pachetelor. (Wireshark, `tcpdump`)
 
 ## Alege instrumentul potrivit întrebării
 

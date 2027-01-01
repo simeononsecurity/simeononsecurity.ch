@@ -135,10 +135,12 @@ ______
 ## 可重复的网络服务诊断流程
 
 1. 核对接口状态与分配的地址。 (`ipconfig /all`, `ip addr`)
-2. 测试本地网关与获准的 IP 目标。 (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. 向已知解析器查询名称，将 DNS 回答与预期结果比对。 (`nslookup example.com`, `dig example.com`)
-4. 追踪路径并找到监听本地端口的进程。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. 捕获数据包前先确定问题和范围。 (Wireshark, `tcpdump`)
+2. 测试本地网关。 (`ping <gateway-address>`)
+3. 直接测试获准的 IP 目标，无需解析域名。 (`ping <approved-test-address>`)
+4. 向已知解析器查询名称，将 DNS 回答与预期结果比对。 (`nslookup example.com`, `dig example.com`)
+5. 查看路由表并追踪路径。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. 查明哪些进程正在监听本地端口。 (`netstat -ano`, `ss -tulpn`)
+7. 捕获数据包前先确定问题和范围。 (Wireshark, `tcpdump`)
 
 ## 按问题选择工具
 

@@ -135,10 +135,12 @@ Narzędzia programowe i polecenia wiersza poleceń często mają obszerną dokum
 ## Powtarzalna kolejność diagnozowania usługi
 
 1. Sprawdź stan interfejsu i przydzielony adres. (`ipconfig /all`, `ip addr`)
-2. Sprawdź bramę oraz zatwierdzone miejsce docelowe IP. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Zapytaj znany resolwer i porównaj odpowiedź DNS z oczekiwaną. (`nslookup example.com`, `dig example.com`)
-4. Prześledź trasę i sprawdź procesy nasłuchujące na portach lokalnych. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Określ pytanie i zakres przed rejestracją pakietów. (Wireshark, `tcpdump`)
+2. Sprawdź bramę lokalną. (`ping <gateway-address>`)
+3. Sprawdź zatwierdzony adres docelowy IP bez korzystania z DNS. (`ping <approved-test-address>`)
+4. Zapytaj znany resolwer i porównaj odpowiedź DNS z oczekiwaną. (`nslookup example.com`, `dig example.com`)
+5. Sprawdź tablicę routingu i prześledź trasę. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Sprawdź procesy nasłuchujące na portach lokalnych. (`netstat -ano`, `ss -tulpn`)
+7. Określ pytanie i zakres przed rejestracją pakietów. (Wireshark, `tcpdump`)
 
 ## Dobór narzędzia do pytania
 

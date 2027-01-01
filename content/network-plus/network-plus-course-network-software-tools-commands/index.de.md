@@ -135,10 +135,12 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme verfügen oft über um
 ## Wiederholbarer Ablauf zur Dienstdiagnose
 
 1. Prüfen Sie Schnittstelle und zugewiesene Adresse. (`ipconfig /all`, `ip addr`)
-2. Testen Sie das Gateway und ein freigegebenes IP-Ziel. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Fragen Sie einen bekannten Resolver nach dem Namen und vergleichen Sie die Sollantwort. (`nslookup example.com`, `dig example.com`)
-4. Verfolgen Sie den Pfad und ordnen Sie lokale Ports den lauschenden Prozessen zu. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Legen Sie Frage und Umfang vor dem Paketmitschnitt fest. (Wireshark, `tcpdump`)
+2. Testen Sie das lokale Gateway. (`ping <gateway-address>`)
+3. Testen Sie ein freigegebenes IP-Ziel ohne Namensauflösung. (`ping <approved-test-address>`)
+4. Fragen Sie einen bekannten Resolver nach dem Namen und vergleichen Sie die Sollantwort. (`nslookup example.com`, `dig example.com`)
+5. Prüfen Sie die Routingtabelle und verfolgen Sie den Pfad. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Ordnen Sie lokale Ports den lauschenden Prozessen zu. (`netstat -ano`, `ss -tulpn`)
+7. Legen Sie Frage und Umfang vor dem Paketmitschnitt fest. (Wireshark, `tcpdump`)
 
 ## Werkzeug nach Fragestellung wählen
 

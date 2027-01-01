@@ -135,10 +135,12 @@ ______
 ## サービス障害を診断する手順
 
 1. インターフェースの状態と割り当てアドレスを確認します。 (`ipconfig /all`, `ip addr`)
-2. ゲートウェイと許可されたIP宛先を試験します。 (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. 既知のリゾルバーに名前を問い合わせ、DNS回答を期待値と照合します。 (`nslookup example.com`, `dig example.com`)
-4. 経路を追跡し、ローカルポートで待ち受けるプロセスを確認します。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. キャプチャ前に調べる項目と対象範囲を決めます。 (Wireshark, `tcpdump`)
+2. ローカルのゲートウェイへの疎通を確認します。 (`ping <gateway-address>`)
+3. DNS に頼らず、許可された IP 宛先への疎通を確認します。 (`ping <approved-test-address>`)
+4. 既知のリゾルバーに名前を問い合わせ、DNS回答を期待値と照合します。 (`nslookup example.com`, `dig example.com`)
+5. ルーティングテーブルを確認し、経路を追跡します。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. ローカルポートで待ち受けるプロセスを確認します。 (`netstat -ano`, `ss -tulpn`)
+7. キャプチャ前に調べる項目と対象範囲を決めます。 (Wireshark, `tcpdump`)
 
 ## 質問に合ったツールの選び方
 

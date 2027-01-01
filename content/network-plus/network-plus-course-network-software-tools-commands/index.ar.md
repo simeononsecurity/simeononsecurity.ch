@@ -135,10 +135,12 @@ ______
 ## تسلسل قابل للتكرار لتشخيص خدمة الشبكة
 
 1. افحص حالة الواجهة والعنوان المخصص لها. (`ipconfig /all`, `ip addr`)
-2. اختبر البوابة ووجهة IP مصرحًا بها. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. استعلم من محلّل معروف وقارن إجابة DNS بالمتوقعة. (`nslookup example.com`, `dig example.com`)
-4. تتبّع المسار وحدد العمليات التي تستمع على المنافذ المحلية. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. حدّد السؤال ونطاق الالتقاط قبل حفظ الحزم. (Wireshark, `tcpdump`)
+2. اختبر البوابة المحلية. (`ping <gateway-address>`)
+3. اختبر وجهة IP مصرحًا بها من دون الاعتماد على DNS. (`ping <approved-test-address>`)
+4. استعلم من محلّل معروف وقارن إجابة DNS بالمتوقعة. (`nslookup example.com`, `dig example.com`)
+5. افحص جدول التوجيه وتتبّع المسار. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. حدد العمليات التي تستمع على المنافذ المحلية. (`netstat -ano`, `ss -tulpn`)
+7. حدّد السؤال ونطاق الالتقاط قبل حفظ الحزم. (Wireshark, `tcpdump`)
 
 ## اختيار الأداة حسب السؤال
 

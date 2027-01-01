@@ -135,10 +135,12 @@ ______
 ## सेवा के निदान की दोहराने योग्य प्रक्रिया
 
 1. इंटरफ़ेस की स्थिति और दिया गया पता जाँचें। (`ipconfig /all`, `ip addr`)
-2. गेटवे और किसी स्वीकृत IP गंतव्य की जाँच करें। (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. मालूम रिज़ॉल्वर से नाम पूछें और DNS उत्तर को अपेक्षित उत्तर से मिलाएँ। (`nslookup example.com`, `dig example.com`)
-4. रास्ता ट्रेस करें और स्थानीय पोर्ट पर सुन रहे प्रोसेस देखें। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. पैकेट कैप्चर से पहले सवाल और दायरा तय करें। (Wireshark, `tcpdump`)
+2. स्थानीय गेटवे की जाँच करें। (`ping <gateway-address>`)
+3. DNS पर निर्भर हुए बिना किसी स्वीकृत IP गंतव्य की जाँच करें। (`ping <approved-test-address>`)
+4. मालूम रिज़ॉल्वर से नाम पूछें और DNS उत्तर को अपेक्षित उत्तर से मिलाएँ। (`nslookup example.com`, `dig example.com`)
+5. रूटिंग तालिका देखें और मार्ग का पता लगाएँ। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. स्थानीय पोर्ट पर सुन रहे प्रोसेस देखें। (`netstat -ano`, `ss -tulpn`)
+7. पैकेट कैप्चर से पहले सवाल और दायरा तय करें। (Wireshark, `tcpdump`)
 
 ## सवाल के अनुसार उपकरण चुनें
 

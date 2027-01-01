@@ -135,10 +135,12 @@ Les outils logiciels réseau et les utilitaires en ligne de commande disposent s
 ## Séquence reproductible pour diagnostiquer un service
 
 1. Vérifiez l’état de l’interface et l’adresse attribuée. (`ipconfig /all`, `ip addr`)
-2. Testez la passerelle et une destination IP autorisée. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Interrogez un résolveur connu et comparez la réponse DNS attendue. (`nslookup example.com`, `dig example.com`)
-4. Suivez le trajet et repérez les processus à l’écoute sur les ports locaux. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Définissez la question et le périmètre avant la capture de paquets. (Wireshark, `tcpdump`)
+2. Testez la passerelle locale. (`ping <gateway-address>`)
+3. Testez une destination IP autorisée sans faire appel au DNS. (`ping <approved-test-address>`)
+4. Interrogez un résolveur connu et comparez la réponse DNS attendue. (`nslookup example.com`, `dig example.com`)
+5. Consultez la table de routage et suivez le trajet. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Repérez les processus à l’écoute sur les ports locaux. (`netstat -ano`, `ss -tulpn`)
+7. Définissez la question et le périmètre avant la capture de paquets. (Wireshark, `tcpdump`)
 
 ## Choisir l’outil selon la question
 

@@ -135,10 +135,12 @@ ______
 ## ਸੇਵਾ ਨਿਦਾਨ ਲਈ ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਵਿਧੀ
 
 1. ਇੰਟਰਫੇਸ ਦੀ ਸਥਿਤੀ ਅਤੇ ਦਿੱਤਾ ਪਤਾ ਜਾਂਚੋ। (`ipconfig /all`, `ip addr`)
-2. ਗੇਟਵੇ ਅਤੇ ਮਨਜ਼ੂਰ IP ਮੰਜ਼ਿਲ ਪਰਖੋ। (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. ਜਾਣੇ ਰਿਜ਼ਾਲਵਰ ਨੂੰ ਨਾਂ ਪੁੱਛੋ ਅਤੇ DNS ਜਵਾਬ ਉਮੀਦ ਨਾਲ ਮਿਲਾਓ। (`nslookup example.com`, `dig example.com`)
-4. ਰਸਤਾ ਟ੍ਰੇਸ ਕਰੋ ਅਤੇ ਸਥਾਨਕ ਪੋਰਟਾਂ ਉੱਤੇ ਸੁਣਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਵੇਖੋ। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. ਪੈਕੇਟ ਕੈਪਚਰ ਤੋਂ ਪਹਿਲਾਂ ਸਵਾਲ ਅਤੇ ਦਾਇਰਾ ਤੈਅ ਕਰੋ। (Wireshark, `tcpdump`)
+2. ਸਥਾਨਕ ਗੇਟਵੇ ਪਰਖੋ। (`ping <gateway-address>`)
+3. DNS ਉੱਤੇ ਨਿਰਭਰ ਹੋਣ ਤੋਂ ਬਿਨਾਂ ਮਨਜ਼ੂਰ IP ਮੰਜ਼ਿਲ ਪਰਖੋ। (`ping <approved-test-address>`)
+4. ਜਾਣੇ ਰਿਜ਼ਾਲਵਰ ਨੂੰ ਨਾਂ ਪੁੱਛੋ ਅਤੇ DNS ਜਵਾਬ ਉਮੀਦ ਨਾਲ ਮਿਲਾਓ। (`nslookup example.com`, `dig example.com`)
+5. ਰੂਟਿੰਗ ਸਾਰਣੀ ਵੇਖੋ ਅਤੇ ਰਸਤੇ ਦਾ ਪਤਾ ਲਗਾਓ। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. ਸਥਾਨਕ ਪੋਰਟਾਂ ਉੱਤੇ ਸੁਣਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਵੇਖੋ। (`netstat -ano`, `ss -tulpn`)
+7. ਪੈਕੇਟ ਕੈਪਚਰ ਤੋਂ ਪਹਿਲਾਂ ਸਵਾਲ ਅਤੇ ਦਾਇਰਾ ਤੈਅ ਕਰੋ। (Wireshark, `tcpdump`)
 
 ## ਸਵਾਲ ਅਨੁਸਾਰ ਟੂਲ ਚੁਣੋ
 

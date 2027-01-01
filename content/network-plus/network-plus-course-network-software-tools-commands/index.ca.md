@@ -135,10 +135,12 @@ Les eines de programari de xarxa i les utilitats de línia de comandes sovint di
 ## Seqüència repetible per diagnosticar un servei
 
 1. Comprova la interfície i l’adreça assignada. (`ipconfig /all`, `ip addr`)
-2. Prova la passarel·la i una destinació IP aprovada. (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. Comprova el nom amb un resolutor conegut i compara la resposta esperada. (`nslookup example.com`, `dig example.com`)
-4. Traça el camí i comprova quins processos escolten als ports locals. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. Defineix una pregunta i l’abast abans de capturar paquets. (Wireshark, `tcpdump`)
+2. Prova la passarel·la local. (`ping <gateway-address>`)
+3. Prova una destinació IP aprovada sense dependre del DNS. (`ping <approved-test-address>`)
+4. Comprova el nom amb un resolutor conegut i compara la resposta esperada. (`nslookup example.com`, `dig example.com`)
+5. Consulta la taula d’encaminament i traça el camí. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. Comprova quins processos escolten als ports locals. (`netstat -ano`, `ss -tulpn`)
+7. Defineix una pregunta i l’abast abans de capturar paquets. (Wireshark, `tcpdump`)
 
 ## Tria de l’eina segons la pregunta
 

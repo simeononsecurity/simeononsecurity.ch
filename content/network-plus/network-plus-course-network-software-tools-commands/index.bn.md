@@ -135,10 +135,12 @@ ______
 ## সেবা নির্ণয়ের পুনরাবৃত্তিযোগ্য ধাপ
 
 1. ইন্টারফেসের অবস্থা ও দেওয়া ঠিকানা দেখুন। (`ipconfig /all`, `ip addr`)
-2. স্থানীয় গেটওয়ে ও অনুমোদিত IP গন্তব্য পরীক্ষা করুন। (`ping <gateway-address>`, `ping <approved-test-address>`)
-3. পরিচিত রিজলভারকে নাম জিজ্ঞেস করে প্রত্যাশিত DNS উত্তরের সঙ্গে মেলান। (`nslookup example.com`, `dig example.com`)
-4. পথ অনুসরণ করুন ও স্থানীয় পোর্টে কোন প্রক্রিয়া শুনছে দেখুন। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
-5. প্যাকেট ক্যাপচারের আগে প্রশ্ন ও কাজের সীমা ঠিক করুন। (Wireshark, `tcpdump`)
+2. স্থানীয় গেটওয়ে পরীক্ষা করুন। (`ping <gateway-address>`)
+3. DNS-এর ওপর নির্ভর না করে অনুমোদিত IP গন্তব্য পরীক্ষা করুন। (`ping <approved-test-address>`)
+4. পরিচিত রিজলভারকে নাম জিজ্ঞেস করে প্রত্যাশিত DNS উত্তরের সঙ্গে মেলান। (`nslookup example.com`, `dig example.com`)
+5. রাউটিং টেবিল দেখুন ও পথ অনুসরণ করুন। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`)
+6. স্থানীয় পোর্টে কোন প্রক্রিয়া শুনছে দেখুন। (`netstat -ano`, `ss -tulpn`)
+7. প্যাকেট ক্যাপচারের আগে প্রশ্ন ও কাজের সীমা ঠিক করুন। (Wireshark, `tcpdump`)
 
 ## প্রশ্ন অনুযায়ী টুল বাছাই
 
