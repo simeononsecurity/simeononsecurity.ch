@@ -1,7 +1,7 @@
 ---
 title: "Jak pobrać czyste ISO systemu Windows i zainstalować go od podstaw"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Dowiedz się, jak pobrać czysty plik ISO systemu Windows i zainstalować system Windows od podstaw dzięki temu przewodnikowi krok po kroku."
@@ -135,6 +135,8 @@ Po przejściu konfiguracji do pulpitu zainstaluj oprogramowanie układowe i ster
 
 W działającym systemie Windows uruchom `msinfo32`. Sprawdź, czy `BIOS Mode` ma wartość `UEFI`, a `Secure Boot State` — `On`. Uruchom `tpm.msc` i potwierdź, że procesor zabezpieczeń podaje wersję specyfikacji 2.0. Microsoft wymienia UEFI, możliwość użycia Secure Boot i TPM 2.0 wśród minimalnych wymagań Windows 11.
 
+Aby osobno potwierdzić aktualizację certyfikatów, [sprawdź certyfikaty bezpiecznego rozruchu Windows 11 z 2023 r. (instrukcja po angielsku)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) w Zabezpieczeniach Windows lub w Podglądzie zdarzeń.
+
 Jeśli oprogramowanie układowe działa w trybie Legacy lub CSM, nie zmieniaj ustawienia bez kopii zapasowej. Zmiana trybu może uniemożliwić uruchomienie obecnego systemu. Przy czystej instalacji Windows 11 wybierz w menu rozruchowym pozycję USB zaczynającą się od `UEFI:`. Jeśli konfiguracja wymaga tymczasowego wyłączenia Secure Boot, postępuj zgodnie z instrukcjami producenta urządzenia i włącz Secure Boot ponownie po instalacji.
 
 ### Wybierz ścieżkę instalacji
@@ -149,7 +151,7 @@ Gdy Rufus lub inny program do zapisu USB zapyta o schemat partycji, wybierz GPT 
 
 Aktywacja Windows wymaga licencji cyfrowej lub 25-znakowego klucza produktu. Podczas ponownej instalacji wybierz `I don't have a product key`, jeśli urządzenie ma już licencję cyfrową. Zainstaluj tę samą edycję, której dotyczy licencja, na przykład Home lub Pro. Inna edycja wymaga własnej ważnej licencji lub klucza produktu. Po instalacji sprawdź aktywację w `Settings > System > Activation` w Windows 11 albo `Settings > Update & Security > Activation` w Windows 10. Zobacz [aktywację Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows) Microsoftu.
 
-Windows 11 Home wymaga dostępu do internetu i konta Microsoft podczas pierwszej konfiguracji. Przygotuj dostęp do konta przed rozpoczęciem. Nowe urządzenie bez licencji cyfrowej wymaga ważnego klucza produktu albo zakupu licencji po instalacji.
+Windows 11 Home i Windows 11 Pro do użytku osobistego wymagają internetu i konta Microsoft podczas pierwszej konfiguracji. Przygotuj dostęp do konta przed rozpoczęciem. Nowe urządzenie bez licencji cyfrowej wymaga ważnego klucza produktu albo zakupu licencji po instalacji.
 
 ### Zabezpieczenia przy pierwszym uruchomieniu
 

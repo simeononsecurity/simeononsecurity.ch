@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: O imagine desen animat cu o persoană ținând un stick USB cu logo-ul Windows și o bifă, stând în fața unui ecran de computer cu logo-ul Windows.
 coverCaption: ''
-lastmod: 2026-11-29
+lastmod: 2027-01-01
 ---
 
 **Cum să descarci un ISO Windows 10 sau 11 curat și să instalezi Windows de la zero**
@@ -154,6 +154,8 @@ După ce instalarea ajunge la desktop, instalează firmware-ul și driverele de 
 
 În Windows, rulează `msinfo32`. Confirmă `BIOS Mode` = `UEFI` și `Secure Boot State` = `On`. Rulează `tpm.msc` și verifică versiunea 2.0. Microsoft include UEFI, capacitatea Secure Boot și TPM 2.0 în cerințele minime Windows 11.
 
+Pentru a confirma separat actualizarea certificatelor, [verifică certificatele Secure Boot 2023 din Windows 11 (în engleză)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) în Securitate Windows sau în Vizualizator evenimente.
+
 Dacă firmware-ul folosește Legacy sau CSM, nu schimba setarea fără copie de siguranță. Schimbarea poate împiedica pornirea instalării actuale. Pentru instalarea curată Windows 11, alege în meniul de pornire intrarea USB care începe cu `UEFI:`. Dacă trebuie să dezactivezi temporar Secure Boot, urmează instrucțiunile producătorului și reactivează-l după instalare.
 
 ### Alege metoda de instalare
@@ -168,7 +170,7 @@ Când Rufus sau alt program de scriere USB cere schema partițiilor, alege GPT �
 
 Activarea Windows necesită licență digitală sau cheie de produs de 25 de caractere. La reinstalare, alege `I don't have a product key` dacă dispozitivul are deja licență digitală. Instalează aceeași ediție ca licența, de exemplu Home sau Pro. O altă ediție necesită licență valabilă sau cheie proprie. Verifică activarea la `Settings > System > Activation` în Windows 11 sau `Settings > Update & Security > Activation` în Windows 10. Consultă [activarea Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-Windows 11 Home necesită internet și cont Microsoft la prima configurare. Pregătește accesul la cont înainte să începi. Un dispozitiv nou fără licență digitală are nevoie de cheie validă sau de cumpărarea unei licențe după instalare.
+Windows 11 Home și Windows 11 Pro pentru uz personal necesită acces la internet și un cont Microsoft la prima configurare. Pregătește accesul la cont înainte să începi. Un dispozitiv nou fără licență digitală are nevoie de cheie validă sau de cumpărarea unei licențe după instalare.
 
 ### Securizează prima pornire
 

@@ -1,7 +1,7 @@
 ---
 title: "Een schone Windows ISO downloaden en vanaf nul installeren"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer hoe je een schoon Windows ISO-bestand downloadt en Windows vanaf nul installeert met deze stap-voor-stap gids."
@@ -135,6 +135,8 @@ Installeer na de installatie firmware- en netwerkdrivers van de apparaatfabrikan
 
 Voer op een bestaande Windows-installatie `msinfo32` uit. Controleer of `BIOS Mode` (BIOS-modus) `UEFI` vermeldt en `Secure Boot State` (Secure Boot-status) `On` (aan). Voer `tpm.msc` uit en bevestig dat de beveiligingsprocessor specificatieversie 2.0 meldt. Microsoft noemt UEFI, Secure Boot-ondersteuning en TPM 2.0 als minimumvereisten voor Windows 11.
 
+Wil je de certificaatvernieuwing afzonderlijk bevestigen, [controleer de Windows 11 Secure Boot-certificaten uit 2023 (Engelstalige instructies)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) dan in Windows-beveiliging of Logboeken.
+
 Gebruik de firmware de Legacy- of CSM-modus, wijzig de instelling dan niet zonder back-up. Een wijziging kan ervoor zorgen dat de huidige installatie niet meer opstart. Kies voor een schone installatie van Windows 11 in het opstartmenu de USB-vermelding die begint met `UEFI:`. Moet Secure Boot tijdens de installatie tijdelijk uit, volg dan de instructies van de apparaatfabrikant en schakel Secure Boot na afloop weer in.
 
 ### Kies de installatiemethode
@@ -149,7 +151,7 @@ Vraagt Rufus of een ander USB-schrijfprogramma om een partitieschema, kies dan G
 
 Voor Windows-activering heb je een digitale licentie of productcode van 25 tekens nodig. Kies bij een herinstallatie op een apparaat met digitale licentie `I don't have a product key` (Ik heb geen productcode). Installeer dezelfde editie als die van de bestaande licentie, zoals Home of Pro. Een andere editie vereist een eigen geldige licentie of productcode. Controleer na de installatie de activering in `Settings > System > Activation` op Windows 11 of `Settings > Update & Security > Activation` op Windows 10. Zie Microsofts informatie over [Windows activeren](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-Windows 11 Home vereist internettoegang en een Microsoft-account tijdens de eerste configuratie. Bereid de accounttoegang voor. Een nieuw apparaat zonder digitale licentie heeft een geldige productcode of een na installatie gekochte licentie nodig.
+Windows 11 Home en Windows 11 Pro voor persoonlijk gebruik vereisen internettoegang en een Microsoft-account tijdens de eerste configuratie. Bereid de accounttoegang voor. Een nieuw apparaat zonder digitale licentie heeft een geldige productcode of een na installatie gekochte licentie nodig.
 
 ### Beveilig de eerste start
 

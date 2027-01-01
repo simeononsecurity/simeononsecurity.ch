@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: 一个卡通形象的人物手持带有 Windows 标志和勾选标记的 USB 设备，站在显示 Windows 标志的电脑屏幕前。
 coverCaption: ''
-lastmod: 2026-11-29
+lastmod: 2027-01-01
 ---
 
 **如何下载干净的 Windows 10 或 11 ISO 并从零安装 Windows**
@@ -154,6 +154,8 @@ Get-FileHash .\Win.iso -Algorithm SHA256
 
 在现有 Windows 中运行 `msinfo32`。确认 `BIOS Mode` 为 `UEFI`，`Secure Boot State` 为 `On`。运行 `tpm.msc`，确认安全处理器规范版本为 2.0。Microsoft 将 UEFI、Secure Boot 能力和 TPM 2.0 列为 Windows 11 最低要求。
 
+如需单独确认是否完成证书更新，请在 Windows 安全中心或事件查看器中 [检查 Windows 11 的 2023 年版安全启动证书（英文）](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/)。
+
 如果固件处于 Legacy 或 CSM 模式，请先备份再更改。切换模式可能导致当前系统无法启动。全新安装 Windows 11 时，在启动菜单中选择以 `UEFI:` 开头的 USB 启动项。如果需要临时更改 Secure Boot，请按设备厂商说明操作，并在安装后重新启用。
 
 ### 选择安装方式
@@ -168,7 +170,7 @@ Windows 10 页面提供 Media Creation Tool 和直接下载 ISO。Windows 11 Med
 
 激活 Windows 需要数字许可证或 25 个字符的产品密钥。重新安装时，如果设备已有数字许可证，请选择 `I don't have a product key`（我没有产品密钥）。安装与许可证相同的版本，例如 Home 或 Pro。其他版本需要单独的有效许可证或产品密钥。安装后，在 Windows 11 打开 `Settings`（设置）> `System`（系统）> `Activation`（激活），或在 Windows 10 打开 `Settings`（设置）> `Update & Security`（更新和安全）> `Activation`（激活） 检查激活。查看 [激活 Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows)说明。
 
-Windows 11 Home 首次设置时需要互联网和 Microsoft 账户。开始前准备好账户登录方式。没有数字许可证的新设备需要有效产品密钥，或在安装后购买许可证。
+Windows 11 Home 和用于个人用途的 Windows 11 Pro 在首次设置时都需要联网并登录 Microsoft 账户。开始前准备好账户登录方式。没有数字许可证的新设备需要有效产品密钥，或在安装后购买许可证。
 
 ### 首次启动安全加固
 

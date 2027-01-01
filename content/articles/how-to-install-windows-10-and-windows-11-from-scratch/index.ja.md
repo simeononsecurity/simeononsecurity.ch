@@ -1,7 +1,7 @@
 ---
 title: "クリーンなWindows ISOをダウンロードし、スクラッチからインストールする方法"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "このステップバイステップガイドで、クリーンなWindows ISOファイルをダウンロードし、ゼロからWindowsをインストールする方法を学びましょう。"
@@ -135,6 +135,8 @@ Microsoft の ISO ページでは、エディションと言語を選ぶと SHA-
 
 既存の Windows で `msinfo32` を実行します。`BIOS Mode` が `UEFI`、`Secure Boot State` が `On` であることを確認します。`tpm.msc` を実行し、セキュリティプロセッサーの仕様バージョンが 2.0 であることを確認してください。Microsoft は UEFI、Secure Boot 対応、TPM 2.0 を Windows 11 の最小要件に含めています。
 
+証明書の更新を別途確認するには、Windows セキュリティまたはイベント ビューアーで [Windows 11 の 2023 年版セキュア ブート証明書を確認してください（英語）](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/)。
+
 ファームウェアが Legacy または CSM モードなら、バックアップなしに設定を変えないでください。モード変更で現在の Windows が起動しなくなる場合があります。Windows 11 をクリーンインストールする場合は、ブートメニューで `UEFI:` から始まる USB の項目を選びます。セットアップ中に Secure Boot を一時的に無効にする必要がある場合は、デバイスメーカーの手順に従い、セットアップ後に再び有効にしてください。
 
 ### インストール方法を選ぶ
@@ -149,7 +151,7 @@ Rufus などの USB 書き込みツールでパーティション方式を選ぶ
 
 Windows のライセンス認証には、デジタルライセンスまたは25文字のプロダクトキーが必要です。デジタルライセンスがあるデバイスを再インストールする場合は、`I don't have a product key`（プロダクトキーがありません）を選びます。Home や Pro など、既存ライセンスと同じエディションをインストールしてください。別のエディションには、そのエディション用の有効なライセンスまたはキーが必要です。セットアップ後、Windows 11 では `Settings`（設定）> `System`（システム）> `Activation`（ライセンス認証）、Windows 10 では `Settings`（設定）> `Update & Security`（更新とセキュリティ）> `Activation`（ライセンス認証） で認証状態を確認します。Microsoft の[Windows のライセンス認証](https://support.microsoft.com/en-us/windows/activation/activate-windows)を参照してください。
 
-Windows 11 Home の初回セットアップにはインターネット接続と Microsoft アカウントが必要です。開始前にアカウントへアクセスできることを確認してください。デジタルライセンスのない新しいデバイスには、有効なプロダクトキーか、インストール後のライセンス購入が必要です。
+Windows 11 Home と個人用の Windows 11 Pro の初回セットアップには、インターネット接続と Microsoft アカウントが必要です。開始前にアカウントへアクセスできることを確認してください。デジタルライセンスのない新しいデバイスには、有効なプロダクトキーか、インストール後のライセンス購入が必要です。
 
 ### 初回起動を保護する
 

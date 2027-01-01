@@ -1,7 +1,7 @@
 ---
 title: "So laden Sie eine saubere Windows-ISO herunter und installieren sie von Grund auf neu"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie eine saubere Windows-ISO-Datei herunterladen und Windows von Grund auf installieren."
@@ -135,6 +135,8 @@ Installieren Sie nach der Einrichtung Firmware- und Netzwerktreiber des Geräteh
 
 Führen Sie in einer vorhandenen Windows-Installation `msinfo32` aus. Prüfen Sie, ob `BIOS Mode` (BIOS-Modus) `UEFI` und `Secure Boot State` (Secure-Boot-Status) `On` (Ein) anzeigt. Führen Sie `tpm.msc` aus und bestätigen Sie, dass der Sicherheitsprozessor Spezifikationsversion 2.0 meldet. Microsoft nennt UEFI, Secure-Boot-Fähigkeit und TPM 2.0 als Mindestanforderungen für Windows 11.
 
+Um die Zertifikataktualisierung separat zu bestätigen, [prüfen Sie die Secure-Boot-Zertifikate von Windows 11 aus dem Jahr 2023 (auf Englisch)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) in Windows-Sicherheit oder in der Ereignisanzeige.
+
 Wenn die Firmware den Legacy- oder CSM-Modus verwendet, ändern Sie die Einstellung nicht ohne Sicherung. Eine Änderung kann den Start der vorhandenen Installation verhindern. Wählen Sie für eine saubere Windows-11-Installation im Startmenü den USB-Eintrag, der mit `UEFI:` beginnt. Wenn die Einrichtung Secure Boot vorübergehend deaktivieren muss, folgen Sie den Anweisungen des Geräteherstellers und aktivieren Sie Secure Boot danach wieder.
 
 ### Installationsweg auswählen
@@ -149,7 +151,7 @@ Wenn Rufus oder ein anderes USB-Schreibprogramm nach dem Partitionsschema fragt,
 
 Für die Windows-Aktivierung benötigen Sie eine digitale Lizenz oder einen 25-stelligen Produktschlüssel. Wählen Sie bei einer Neuinstallation auf einem Gerät mit digitaler Lizenz `I don't have a product key` (Ich habe keinen Product Key). Installieren Sie dieselbe Edition wie die vorhandene Lizenz, etwa Home oder Pro. Eine andere Edition benötigt eine eigene gültige Lizenz oder einen Produktschlüssel. Prüfen Sie die Aktivierung nach der Einrichtung unter `Settings > System > Activation` in Windows 11 oder `Settings > Update & Security > Activation` in Windows 10. Siehe Microsofts Anleitung [Windows aktivieren](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-Windows 11 Home benötigt während der Ersteinrichtung Internetzugang und ein Microsoft-Konto. Bereiten Sie den Kontozugriff vor. Ein neues Gerät ohne digitale Lizenz benötigt einen gültigen Produktschlüssel oder eine Lizenz, die nach der Installation erworben wird.
+Windows 11 Home und Windows 11 Pro für die private Nutzung benötigen bei der Ersteinrichtung Internetzugang und ein Microsoft-Konto. Bereiten Sie den Kontozugriff vor. Ein neues Gerät ohne digitale Lizenz benötigt einen gültigen Produktschlüssel oder eine Lizenz, die nach der Installation erworben wird.
 
 ### Ersten Start absichern
 

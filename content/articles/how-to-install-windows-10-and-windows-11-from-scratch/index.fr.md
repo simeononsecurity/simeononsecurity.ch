@@ -1,7 +1,7 @@
 ---
 title: "Comment télécharger une ISO Windows propre et l'installer à partir de zéro ?"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez à télécharger un fichier ISO Windows propre et à installer Windows à partir de zéro grâce à ce guide étape par étape."
@@ -135,6 +135,8 @@ Après l’installation, installez les pilotes de micrologiciel et réseau du fa
 
 Dans une installation Windows existante, exécutez `msinfo32`. Vérifiez que `BIOS Mode` (mode BIOS) indique `UEFI` et que `Secure Boot State` (état de Secure Boot) indique `On` (activé). Exécutez `tpm.msc` et confirmez que le processeur de sécurité indique la version 2.0 de la spécification. Microsoft inclut UEFI, la capacité Secure Boot et TPM 2.0 dans la configuration minimale requise de Windows 11.
 
+Pour confirmer séparément la mise à jour des certificats, [vérifiez les certificats Secure Boot 2023 de Windows 11 (en anglais)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) dans Sécurité Windows ou dans l’Observateur d’événements.
+
 Si le micrologiciel utilise le mode Legacy ou CSM, ne modifiez pas ce réglage sans sauvegarde. Le changement pourrait empêcher le démarrage de l’installation actuelle. Pour installer Windows 11 proprement, choisissez dans le menu de démarrage l’entrée USB qui commence par `UEFI:`. Si l’installation exige de désactiver temporairement Secure Boot, suivez les instructions du fabricant et réactivez-le après l’installation.
 
 ### Choisir le mode d’installation
@@ -149,7 +151,7 @@ Lorsque Rufus ou un autre outil d’écriture USB demande le schéma de partitio
 
 L’activation de Windows nécessite une licence numérique ou une clé de produit de 25 caractères. Lors d’une réinstallation sur un appareil doté d’une licence numérique, choisissez `I don't have a product key` (Je n’ai pas de clé de produit). Installez la même édition que celle de la licence, par exemple Home ou Pro. Une autre édition nécessite sa propre licence valide ou clé de produit. Après l’installation, vérifiez l’activation dans `Settings > System > Activation` sous Windows 11 ou `Settings > Update & Security > Activation` sous Windows 10. Consultez les instructions Microsoft pour [activer Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-Windows 11 Home nécessite une connexion Internet et un compte Microsoft pendant la première configuration. Préparez l’accès au compte avant de commencer. Un nouvel appareil sans licence numérique nécessite une clé valide ou l’achat d’une licence après l’installation.
+Windows 11 Home et Windows 11 Pro pour un usage personnel nécessitent une connexion Internet et un compte Microsoft pendant la première configuration. Préparez l’accès au compte avant de commencer. Un nouvel appareil sans licence numérique nécessite une clé valide ou l’achat d’une licence après l’installation.
 
 ### Sécuriser le premier démarrage
 

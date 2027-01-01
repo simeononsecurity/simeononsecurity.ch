@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: Uma imagem em desenho animado de uma pessoa segurando um pendrive com o logo do Windows e um sinal de verificação, em frente a uma tela de computador com o logo do Windows.
 coverCaption: ''
-lastmod: 2026-11-29
+lastmod: 2027-01-01
 ---
 
 **Como Baixar um ISO Limpo do Windows 10 ou 11 e Instalar o Windows do Zero**
@@ -154,6 +154,8 @@ Quando a instalação chegar à área de trabalho, instale firmware e drivers de
 
 No Windows existente, execute `msinfo32`. Confirme `BIOS Mode` como `UEFI` e `Secure Boot State` como `On`. Execute `tpm.msc` e confira a versão 2.0. A Microsoft inclui UEFI, capacidade Secure Boot e TPM 2.0 nos requisitos mínimos do Windows 11.
 
+Para confirmar separadamente a atualização dos certificados, [verifique os certificados de Inicialização Segura de 2023 no Windows 11 (em inglês)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) na Segurança do Windows ou no Visualizador de Eventos.
+
 Se o firmware usar Legacy ou CSM, faça backup antes de alterar a configuração. A mudança pode impedir a inicialização atual. Para instalar o Windows 11, escolha no menu de inicialização a entrada USB iniciada por `UEFI:`. Se a instalação pedir uma mudança temporária no Secure Boot, siga as instruções do fabricante e reative-o depois.
 
 ### Escolha o caminho de instalação
@@ -168,7 +170,7 @@ Se Rufus ou outro gravador pedir o esquema de partição, escolha GPT e UEFI par
 
 A ativação exige licença digital ou chave de produto de 25 caracteres. Ao reinstalar, escolha `I don't have a product key` se o dispositivo já tiver licença digital. Instale a mesma edição da licença, como Home ou Pro. Outra edição exige licença válida ou chave própria. Confira a ativação em `Settings > System > Activation` no Windows 11 ou `Settings > Update & Security > Activation` no Windows 10. Consulte [Ativar o Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-O Windows 11 Home exige internet e conta Microsoft na primeira configuração. Prepare o acesso à conta antes. Um dispositivo novo sem licença digital precisa de chave válida ou da compra de uma licença após a instalação.
+O Windows 11 Home e o Windows 11 Pro para uso pessoal exigem acesso à internet e uma conta Microsoft durante a configuração inicial. Prepare o acesso à conta antes. Um dispositivo novo sem licença digital precisa de chave válida ou da compra de uma licença após a instalação.
 
 ### Proteção na primeira inicialização
 

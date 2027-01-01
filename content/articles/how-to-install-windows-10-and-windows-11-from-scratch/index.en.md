@@ -1,7 +1,7 @@
 ---
 title: "How to Download a Clean Windows ISO & Install from Scratch"
 date: 2023-02-20
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn how to download a clean Windows ISO file and install Windows from scratch with this step-by-step guide."
@@ -151,7 +151,7 @@ When Rufus or another USB writer asks for a partition scheme, select GPT and UEF
 
 Windows activation requires a digital license or a 25-character product key. During a reinstall, select `I don't have a product key` when the device already has a digital license. Install the same edition as the existing license, such as Home or Pro. A different edition needs its own valid license or product key. Check activation after setup at `Settings > System > Activation` on Windows 11 or `Settings > Update & Security > Activation` on Windows 10. See Microsoft's [Activate Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows) guidance.
 
-Windows 11 Home requires internet access and a Microsoft account during first-use setup. Prepare account access before starting. A new device without a digital license needs a valid product key or a license purchase after installation.
+Windows 11 Home and Windows 11 Pro for personal use require internet access and a Microsoft account during first-use setup. Prepare account access before starting. A new device without a digital license needs a valid product key or a license purchase after installation.
 
 ### First-Boot Hardening
 

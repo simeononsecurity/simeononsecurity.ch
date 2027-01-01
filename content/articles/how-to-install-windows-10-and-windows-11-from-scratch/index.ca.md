@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: Una imatge de dibuixos animats d'una persona que sosté una memòria USB amb un logotip de Windows i una marca de verificació, davant d'una pantalla d'ordinador amb un logotip de Windows.
 coverCaption: ''
-lastmod: 2026-11-29
+lastmod: 2027-01-01
 ---
 
 **Com descarregar un ISO net de Windows 10 o 11 i instal·lar Windows des de zero**
@@ -154,6 +154,8 @@ Després de la instal·lació, instal·la els controladors de microprogramari i 
 
 En una instal·lació existent de Windows, executa `msinfo32`. Comprova que `BIOS Mode` (mode BIOS) indiqui `UEFI` i que `Secure Boot State` (estat de Secure Boot) indiqui `On` (activat). Executa `tpm.msc` i confirma que el processador de seguretat indiqui la versió 2.0 de l’especificació. Microsoft inclou UEFI, la capacitat Secure Boot i TPM 2.0 entre els requisits mínims de Windows 11.
 
+Per confirmar per separat l’actualització dels certificats, [comprova els certificats d’arrencada segura de 2023 del Windows 11 (en anglès)](https://simeononsecurity.com/articles/windows-11-secure-boot-2023-certificates/) a Seguretat del Windows o al Visualitzador d’esdeveniments.
+
 Si el microprogramari utilitza el mode Legacy o CSM, no canviïs l’opció sense una còpia de seguretat. El canvi pot impedir que arrenqui la instal·lació actual. Per instal·lar Windows 11 des de zero, tria al menú d’arrencada l’entrada USB que comença per `UEFI:`. Si la instal·lació requereix desactivar temporalment Secure Boot, segueix les instruccions del fabricant del dispositiu i torna’l a activar en acabar.
 
 ### Tria el mètode d’instal·lació
@@ -168,7 +170,7 @@ Quan Rufus o una altra eina d’escriptura USB et demani l’esquema de particio
 
 L’activació de Windows requereix una llicència digital o una clau de producte de 25 caràcters. En reinstal·lar un dispositiu que ja té una llicència digital, tria `I don't have a product key` (No tinc una clau de producte). Instal·la la mateixa edició de la llicència, com Home o Pro. Una altra edició necessita una llicència vàlida o una clau pròpia. Després de la instal·lació, comprova l’activació a `Settings > System > Activation` a Windows 11 o a `Settings > Update & Security > Activation` a Windows 10. Consulta les indicacions de Microsoft per [activar Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
-Windows 11 Home requereix accés a Internet i un compte Microsoft durant la primera configuració. Prepara l’accés al compte abans de començar. Un dispositiu nou sense llicència digital necessita una clau de producte vàlida o la compra d’una llicència després de la instal·lació.
+El Windows 11 Home i el Windows 11 Pro per a ús personal requereixen connexió a Internet i un compte Microsoft durant la configuració inicial. Prepara l’accés al compte abans de començar. Un dispositiu nou sense llicència digital necessita una clau de producte vàlida o la compra d’una llicència després de la instal·lació.
 
 ### Protecció del primer inici
 
