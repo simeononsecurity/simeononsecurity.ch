@@ -85,7 +85,7 @@ coverCaption: ""
 | **5** | [إعداد Confluence وJira](/articles/ai-collaboration-confluence-jira-setup/) | صفحات سلطة وأدلة أذونات · [تحديد قيد الوصول في الصفحة الأصل](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر · [تقييم انتهاء المهلة مع بقاء الصفحة كما هي](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [الاسترجاع من الخريطة أولاً](/articles/ai-collaboration-map-first-retrieval/) | إجراء بحث وتقييم RAG اختياري |
-| **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد |
+| **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد · [تقييم التسليم أثناء تعليق الاستعادة](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل · [تقييم رفض الوصول عند غياب الأدلة](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## كيفية استخدامها

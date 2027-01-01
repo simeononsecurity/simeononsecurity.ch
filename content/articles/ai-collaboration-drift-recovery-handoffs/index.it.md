@@ -1,10 +1,10 @@
 ---
-title: "Recupero dalla deriva degli agenti AI e flusso di passaggio delle consegne"
+title: "Decisioni di ripristino e passaggi verificati"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Individua fonti e adattatori delle policy obsoleti, recupera pubblicazioni interrotte e verifica i passaggi indipendenti tra agenti."
+description: "Verifica un passaggio di consegne indipendente quando l’esito di una pubblicazione è incerto. Individua fonti e adattatori delle policy obsoleti, recupera pubblicazioni interrotte e verifica i passaggi indipendenti tra agenti."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione AI", "deriva delle fonti", "recupero della pubblicazione", "passaggio tra agenti", "verifica di fonti aggiornate", "compensazione"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Consegna questo inventario a un secondo lettore senza la vecchia chat. Il passag
 | **La fonte è cambiata fuori dall'ambito esaminato** | Interrompi per il confronto e una nuova revisione |
 | **Manca l'accesso in lettura** | Sospendi con un revisore dell'accesso assegnato |
 | **La policy è cambiata** | Correggi gli adattatori e rivaluta il permesso dell'attività |
-| **Esito della scrittura sconosciuto** | Leggi la destinazione prima di riprovare |
+| **Esito della scrittura sconosciuto** | Sospendi finché non è noto l’esito del tentativo precedente |
 
 **Definisci criteri concreti per l'accettazione del recupero.** Richiedi una rilettura coerente, un oggetto di revisione aggiornato, un registro riconciliato e un nuovo passaggio. Non chiudere il recupero perché l'assistente dichiara che il problema è risolto.
 
 **Controllo di completamento:** consegna un inventario dello stato osservato, la decisione del proprietario, la correzione esaminata, la rilettura finale e una ricostruzione indipendente. Se l'accesso impedisce la lettura, documenta il blocco. Applica questo standard probatorio al progetto finale.
+
+### Accetta un passaggio di consegne mentre il ripristino è sospeso {#review-handoff-while-recovery-held}
+
+Una seconda persona apre `REQ-17` alla versione `v5` e il ramo protetto `main` al commit `merge-002`. Il requisito indica trenta giorni ed esclude le copie di sicurezza. La configurazione registrata indica trenta giorni. `RUN-04` riporta ancora sette giorni alla versione `v2`. Jira mostra `Blocked`. Il registro segnala un timeout nell’aggiornamento autorizzato delle istruzioni operative. La persona indica le revisioni e raccomanda `Hold`.
+
+Segna il passaggio come `Supported` quando la persona verifica in autonomia fonti, vincolo e ruolo responsabile dell’azione seguente. Mantieni il ripristino `Blocked` mentre l’esito della scrittura precedente è incerto. Incarica la persona autorizzata alla pubblicazione di controllare la destinazione e chiarire il tentativo. Il passaggio documenta la ricostruzione dello stato attuale. Per pubblicare servono ancora un’autorizzazione valida e risultati verificati. [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Risoluzione dei problemi e ripristino
 

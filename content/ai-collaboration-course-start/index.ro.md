@@ -85,7 +85,7 @@ coverCaption: ""
 | **5** | [Configurarea Confluence și Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagini de autoritate și dovezi de permisiuni · [Identifică restricția de pe pagina părinte](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicare între sisteme](/articles/ai-collaboration-confluence-jira-publication/) | Propunere corectată și registru de publicare · [Evaluează expirarea timpului de răspuns când pagina rămâne neschimbată](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recuperare bazată pe hartă](/articles/ai-collaboration-map-first-retrieval/) | Procedură de căutare și evaluare RAG opțională |
-| **8** | [Derivă, recuperare și predări](/articles/ai-collaboration-drift-recovery-handoffs/) | Decizie de recuperare și verificare nouă |
+| **8** | [Derivă, recuperare și predări](/articles/ai-collaboration-drift-recovery-handoffs/) | Decizie de recuperare și verificare nouă · [Evaluează predarea când recuperarea este suspendată](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/) | Două rulări și acceptare independentă · [Evaluează un refuz cu dovezi incomplete](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Cum să îl folosești

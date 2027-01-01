@@ -1,10 +1,10 @@
 ---
-title: "Recuperació de la deriva dels agents d’IA i flux de traspàs"
+title: "Decisions de recuperació i traspassos verificats"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detecta fonts i adaptadors de polítiques obsolets, recupera publicacions interrompudes i verifica traspassos independents entre agents."
+description: "Verifica un traspàs independent amb el resultat de publicació pendent. Detecta fonts i adaptadors de polítiques obsolets, recupera publicacions interrompudes i verifica traspassos independents entre agents."
 genre: ["Intel·ligència artificial", "Col·laboració en equip", "Enginyeria de programari"]
 tags: ["curs de col·laboració d’IA", "deriva de fonts", "recuperació de publicació", "traspàs entre agents", "verificació de fonts actuals", "compensació"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Dona aquest inventari a una segona persona sense el xat anterior. El traspàs no
 | **La font ha canviat fora de l’abast revisat** | Atura’t per comparar i obtenir una nova revisió |
 | **Falta accés de lectura** | Mantén en espera amb una persona revisora d’accés assignada |
 | **La política ha canviat** | Repara els adaptadors i reavalua el permís de la tasca |
-| **Es desconeix el resultat de l’escriptura** | Llegeix la destinació abans de tornar-ho a provar |
+| **Es desconeix el resultat de l’escriptura** | Atura l’acció fins que es conegui el resultat de l’intent anterior |
 
 **Defineix criteris concrets per acceptar la recuperació.** Exigeix una lectura de retorn coincident, un objecte de revisió actual, un registre conciliat i un traspàs nou. No tanquis la recuperació perquè l’assistent digui que el problema s’ha resolt.
 
 **Comprovació de finalització:** lliura un inventari de l’estat observat, la decisió de la persona responsable, la reparació revisada, la lectura final i una reconstrucció independent. Si l’accés impedeix llegir, documenta el bloqueig. Aplica aquest estàndard de proves al projecte final.
+
+### Accepta un traspàs amb la recuperació aturada {#review-handoff-while-recovery-held}
+
+Una segona persona obre `REQ-17` a `v5` i la branca protegida `main` a `merge-002`. El requisit indica trenta dies i exclou les còpies de seguretat. La configuració publicada indica trenta dies. `RUN-04` encara indica set dies a `v2`. Jira mostra `Blocked`. El registre de seguiment anota que es va esgotar el temps d’espera de l’escriptura autoritzada de la guia operativa. La persona revisora indica aquestes revisions i recomana `Hold`.
+
+Registra el traspàs com a `Supported` quan la persona comprovi de manera independent les fonts, el límit i qui és responsable del pas següent. Mantén la recuperació com a `Blocked` fins que es resolgui l’escriptura anterior. Assigna a la persona publicadora autoritzada la comprovació de la destinació i la resolució de l’intent. El traspàs prova que s’ha reconstruït l’estat actual. La publicació encara requereix autorització vigent i resultats verificats. [Publicació entre sistemes](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Resolució de problemes i reversió
 

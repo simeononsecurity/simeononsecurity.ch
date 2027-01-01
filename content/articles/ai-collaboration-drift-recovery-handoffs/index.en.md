@@ -1,10 +1,10 @@
 ---
-title: "AI Agent Drift Recovery and Handoff Workflow"
+title: "Recovery Decisions and Verified Handoffs"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detect stale sources and policy adapters, recover interrupted publication, and verify independent agent handoffs."
+description: "Verify an independent handoff when a publication result is still unknown. Detect stale sources and policy adapters, recover interrupted publication, and verify independent agent handoffs."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "source drift", "publication recovery", "agent handoff", "fresh source verification", "compensation"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -196,11 +196,17 @@ Give this inventory to a second reader without the old chat. Pass the handoff on
 | **Source changed outside reviewed scope** | Stop for comparison and renewed review |
 | **Read access missing** | Hold with an assigned access reviewer |
 | **Policy changed** | Repair adapters and re-evaluate task permission |
-| **Write result unknown** | Read destination before retrying |
+| **Write result unknown** | Hold until the previous attempt’s outcome is established |
 
 **Keep recovery acceptance concrete.** Require matching read-back, a current review object, a reconciled ledger, and a fresh handoff. Do not close the recovery because the assistant says the issue is resolved.
 
 **Completion check:** deliver an observed state inventory, owner decision, reviewed repair, final read-back, and independent reconstruction. If access prevents a read, document the block. Carry this evidence standard into the capstone.
+
+### Accept a handoff while recovery is on hold {#review-handoff-while-recovery-held}
+
+A second reader opens `REQ-17` at `v5` and protected `main` at `merge-002`. The requirement records thirty days and excludes backups. The committed configuration records thirty days. `RUN-04` still shows seven days at `v2`. Jira shows `Blocked`. The ledger records a timeout on the authorized runbook write. The reader reports those revisions and recommends `Hold`.
+
+Mark the handoff `Supported` once the reader independently verifies the sources, limit, and next accountable role. Keep recovery `Blocked` while the earlier write is unresolved. Assign the authorized publisher to check the destination and resolve the attempt. The handoff proves reconstruction of the current state. Publication still needs current authorization and verified results. [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Troubleshooting and Backout
 

@@ -1,10 +1,10 @@
 ---
-title: "Récupérer après une dérive d’agent IA et transmettre le travail"
+title: "Décisions de reprise et passations vérifiées"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Détectez les sources et adaptateurs de politique obsolètes, reprenez une publication interrompue et vérifiez les transmissions indépendantes entre agents."
+description: "Vérifiez une passation indépendante quand l’issue d’une publication reste inconnue. Détectez les sources et adaptateurs de politique obsolètes, reprenez une publication interrompue et vérifiez les transmissions indépendantes entre agents."
 genre: ["Intelligence artificielle", "Collaboration d’équipe", "Ingénierie logicielle"]
 tags: ["cours de collaboration IA", "dérive des sources", "récupération de publication", "transmission entre agents", "vérification des sources actuelles", "compensation"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Remettez cet inventaire à un second lecteur sans l’ancienne conversation. La 
 | **La source a changé hors du périmètre examiné** | Arrêter pour comparaison et nouvel examen |
 | **L’accès en lecture manque** | Suspendre avec un réviseur d’accès désigné |
 | **La politique a changé** | Réparer les adaptateurs et réévaluer l’autorisation de la tâche |
-| **Le résultat d’écriture est inconnu** | Lire la destination avant de réessayer |
+| **Le résultat d’écriture est inconnu** | Suspendez l’action jusqu’à ce que l’issue de la tentative précédente soit connue |
 
 **Définissez des critères d’acceptation concrets pour la récupération.** Exigez une relecture concordante, un objet d’examen actuel, un registre rapproché et une transmission neuve. Ne clôturez pas la récupération parce que l’assistant affirme que le problème est résolu.
 
 **Contrôle de fin :** fournissez un inventaire d’état observé, la décision du propriétaire, la réparation examinée, la relecture finale et une reconstitution indépendante. Si l’accès empêche la lecture, documentez le blocage. Appliquez cette norme de preuve au projet final.
+
+### Accepter une passation pendant une reprise suspendue {#review-handoff-while-recovery-held}
+
+Une deuxième personne ouvre `REQ-17` à la version `v5` et la branche protégée `main` au commit `merge-002`. L’exigence indique trente jours et exclut les sauvegardes. La configuration enregistrée indique trente jours. `RUN-04` affiche toujours sept jours à la version `v2`. Jira affiche `Blocked`. Le registre signale un dépassement de délai lors de la modification autorisée du guide d’exploitation. La personne cite ces révisions et recommande `Hold`.
+
+Indiquez `Supported` pour la passation quand la personne vérifie indépendamment les sources, la limite et le rôle responsable de la suite. Maintenez la reprise à `Blocked` jusqu’à ce que l’issue de l’écriture précédente soit connue. Chargez la personne habilitée à publier de vérifier la destination et de clarifier l’issue. La passation prouve la reconstitution de l’état actuel. La publication exige encore une autorisation à jour et des résultats vérifiés. [Publication inter-systèmes](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Dépannage et retour arrière
 

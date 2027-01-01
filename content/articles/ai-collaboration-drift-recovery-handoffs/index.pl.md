@@ -1,10 +1,10 @@
 ---
-title: "Odzyskiwanie po rozjechaniu kontekstu agenta AI i przekazywanie pracy"
+title: "Decyzje o odzyskiwaniu i zweryfikowane przekazanie pracy"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Wykrywaj nieaktualne źródła i adaptery polityk, wznawiaj przerwaną publikację oraz weryfikuj niezależne przekazania między agentami."
+description: "Zweryfikuj niezależne przekazanie pracy, gdy wynik publikacji pozostaje nieznany. Wykrywaj nieaktualne źródła i adaptery polityk, wznawiaj przerwaną publikację oraz weryfikuj niezależne przekazania między agentami."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "rozbieżność źródeł", "odzyskiwanie publikacji", "przekazanie agentowi", "weryfikacja aktualnych źródeł", "kompensacja"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Przekaż tę inwentaryzację drugiej osobie bez starego czatu. Przekazanie zalic
 | **Źródło zmienione poza sprawdzonym zakresem** | Zatrzymaj się i porównaj, uzyskaj nową ocenę |
 | **Brak dostępu do odczytu** | Wstrzymaj zadanie z wyznaczonym recenzentem dostępu |
 | **Zmieniła się polityka** | Napraw adaptery i ponownie oceń uprawnienie do zadania |
-| **Nieznany wynik zapisu** | Odczytaj cel przed ponowieniem próby |
+| **Nieznany wynik zapisu** | Wstrzymaj działanie do czasu ustalenia wyniku poprzedniej próby |
 
 **Ustal konkretne kryteria akceptacji odzyskiwania.** Wymagaj zgodnego odczytu zwrotnego, aktualnego obiektu recenzji, uzgodnionego rejestru i świeżego przekazania. Nie zamykaj odzyskiwania, bo asystent twierdzi, że problem rozwiązano.
 
 **Kontrola ukończenia:** dostarcz zaobserwowaną inwentaryzację stanu, decyzję właściciela, sprawdzoną naprawę, końcowy odczyt zwrotny i niezależną rekonstrukcję. Jeśli dostęp uniemożliwia odczyt, udokumentuj blokadę. Zastosuj ten standard dowodów w projekcie końcowym.
+
+### Zaakceptuj przekazanie pracy przy wstrzymanym odzyskiwaniu {#review-handoff-while-recovery-held}
+
+Drugi czytelnik otwiera `REQ-17` w `v5` i chronioną gałąź `main` w `merge-002`. Wymaganie wskazuje trzydzieści dni i wyklucza kopie zapasowe. Zapisana konfiguracja wskazuje trzydzieści dni. `RUN-04` w `v2` nadal wskazuje siedem dni. Jira ma stan `Blocked`. Dziennik wskazuje przekroczenie czasu oczekiwania podczas zatwierdzonego zapisu instrukcji operacyjnej. Czytelnik wymienia rewizje i zaleca `Hold`.
+
+Oznacz przekazanie jako `Supported`, gdy czytelnik niezależnie zweryfikuje źródła, ograniczenie i następny odpowiedzialny zespół lub rolę. Utrzymaj odzyskiwanie w stanie `Blocked`, dopóki wynik wcześniejszego zapisu nie zostanie ustalony. Powierz osobie uprawnionej do publikowania sprawdzenie miejsca docelowego i wyniku próby. Przekazanie potwierdza odtworzenie aktualnego stanu. Publikacja nadal wymaga aktualnej zgody i zweryfikowanych wyników. [Publikacja między systemami](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Rozwiązywanie problemów i wycofywanie zmian
 

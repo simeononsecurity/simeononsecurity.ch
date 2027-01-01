@@ -85,7 +85,7 @@ coverCaption: ""
 | **5** | [Confluence ও Jira সেটআপ](/articles/ai-collaboration-confluence-jira-setup/) | কর্তৃত্বের পাতা ও অনুমতির সাক্ষ্য · [মূল পৃষ্ঠায় প্রবেশাধিকারের বাধা খুঁজুন](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [আন্তঃসিস্টেম প্রকাশ](/articles/ai-collaboration-confluence-jira-publication/) | সংশোধিত প্রস্তাব ও প্রকাশের লেজার · [পৃষ্ঠা অপরিবর্তিত থাকলে সময়সীমা ফুরোনোর ফল মূল্যায়ন](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [মানচিত্র-প্রথম রিট্রিভাল](/articles/ai-collaboration-map-first-retrieval/) | অনুসন্ধান পদ্ধতি ও ঐচ্ছিক RAG মূল্যায়ন |
-| **8** | [ড্রিফট, পুনরুদ্ধার ও হ্যান্ডঅফ](/articles/ai-collaboration-drift-recovery-handoffs/) | পুনরুদ্ধারের সিদ্ধান্ত ও নতুন করে যাচাই |
+| **8** | [ড্রিফট, পুনরুদ্ধার ও হ্যান্ডঅফ](/articles/ai-collaboration-drift-recovery-handoffs/) | পুনরুদ্ধারের সিদ্ধান্ত ও নতুন করে যাচাই · [পুনরুদ্ধার অপেক্ষমাণ অবস্থায় হস্তান্তরের মূল্যায়ন](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [ধারণকাল ক্যাপস্টোন](/articles/ai-collaboration-retention-capstone/) | দুটি রান ও স্বাধীন গ্রহণযোগ্যতা · [প্রমাণ ছাড়া প্রত্যাখ্যানের মূল্যায়ন করুন](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## কীভাবে ব্যবহার করবেন

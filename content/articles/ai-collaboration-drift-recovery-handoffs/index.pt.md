@@ -1,10 +1,10 @@
 ---
-title: "Recuperação de deriva de agentes de IA e fluxo de transferência"
+title: "Decisões de recuperação e passagens verificadas"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detecte fontes e adaptadores de políticas desatualizados, recupere publicações interrompidas e verifique transferências independentes entre agentes."
+description: "Verifique uma passagem de trabalho independente quando o resultado da publicação é desconhecido. Detecte fontes e adaptadores de políticas desatualizados, recupere publicações interrompidas e verifique transferências independentes entre agentes."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["curso de colaboração em IA", "deriva de fontes", "recuperação de publicação", "transferência entre agentes", "verificação de fontes atuais", "compensação"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Entregue este inventário a uma segunda pessoa sem o chat anterior. A transferê
 | **A fonte mudou fora do escopo revisado** | Parar para comparar e obter nova revisão |
 | **Falta acesso de leitura** | Suspender com um revisor de acesso designado |
 | **A política mudou** | Corrigir os adaptadores e reavaliar a permissão da tarefa |
-| **Resultado da escrita desconhecido** | Ler o destino antes de tentar novamente |
+| **Resultado da escrita desconhecido** | Suspenda a ação até determinar o resultado da tentativa anterior |
 
 **Mantenha concretos os critérios de aceitação da recuperação.** Exija leitura de retorno correspondente, objeto de revisão atual, registro reconciliado e nova transferência. Não encerre a recuperação porque o assistente diz que o problema foi resolvido.
 
 **Verificação de conclusão:** entregue um inventário de estado observado, a decisão do responsável, o reparo revisado, a leitura de retorno final e uma reconstrução independente. Se o acesso impedir a leitura, documente o bloqueio. Leve esse padrão de evidência ao projeto final.
+
+### Aceite a passagem de trabalho com a recuperação suspensa {#review-handoff-while-recovery-held}
+
+Uma segunda pessoa abre `REQ-17` na versão `v5` e a ramificação protegida `main` no commit `merge-002`. O requisito registra trinta dias e exclui backups. A configuração registrada indica trinta dias. `RUN-04` ainda registra sete dias em `v2`. O Jira exibe `Blocked`. O registro aponta que o tempo limite da gravação autorizada do guia operacional se encerrou. A pessoa revisora indica essas revisões e recomenda `Hold`.
+
+Marque a passagem de trabalho como `Supported` quando a pessoa verificar de forma independente as fontes, o limite e o papel responsável pelo próximo passo. Mantenha a recuperação como `Blocked` até esclarecer a tentativa anterior. Encarregue a pessoa autorizada a publicar de verificar o destino e determinar o resultado. A passagem comprova a reconstrução do estado atual. A publicação ainda exige autorização vigente e resultados verificados. [Publicação entre Sistemas](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Solução de problemas e reversão
 

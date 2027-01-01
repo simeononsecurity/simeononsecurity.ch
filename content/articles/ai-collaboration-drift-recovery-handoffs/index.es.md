@@ -1,10 +1,10 @@
 ---
-title: "Recuperación ante la deriva de agentes de IA y flujo de traspaso"
+title: "Decisiones de recuperación y traspasos verificados"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detecta fuentes y adaptadores de políticas obsoletos, recupera publicaciones interrumpidas y verifica traspasos independientes entre agentes."
+description: "Verifica un traspaso independiente cuando el resultado de la publicación sigue sin aclararse. Detecta fuentes y adaptadores de políticas obsoletos, recupera publicaciones interrumpidas y verifica traspasos independientes entre agentes."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración de IA", "deriva de fuentes", "recuperación de publicaciones", "traspaso entre agentes", "verificación de fuentes actuales", "compensación"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Entrega este inventario a una segunda persona sin el chat anterior. El traspaso 
 | **La fuente cambió fuera del alcance revisado** | Detente para comparar y solicitar una nueva revisión |
 | **Falta acceso de lectura** | Mantén en espera con una persona revisora de acceso asignada |
 | **Cambió la política** | Repara los adaptadores y vuelve a evaluar el permiso de la tarea |
-| **Se desconoce el resultado de escritura** | Lee el destino antes de reintentar |
+| **Se desconoce el resultado de escritura** | Pausa hasta que se determine el resultado del intento anterior |
 
 **Define criterios concretos para aceptar la recuperación.** Exige una lectura de retorno coincidente, un objeto de revisión vigente, un registro conciliado y un traspaso nuevo. No cierres la recuperación porque el asistente diga que el problema está resuelto.
 
 **Comprobación de finalización:** entrega un inventario del estado observado, la decisión del propietario, la reparación revisada, la lectura final y una reconstrucción independiente. Si el acceso impide leer, documenta el bloqueo. Aplica este estándar de pruebas al proyecto final.
+
+### Aceptar un traspaso con la recuperación en pausa {#review-handoff-while-recovery-held}
+
+Un segundo lector abre `REQ-17` en `v5` y la rama protegida `main` en `merge-002`. El requisito indica treinta días y excluye las copias de seguridad. La configuración registrada indica treinta días. `RUN-04` sigue indicando siete días en `v2`. Jira muestra `Blocked`. El registro anota que se agotó el tiempo de espera al actualizar de forma autorizada la guía operativa. El lector indica estas revisiones y recomienda `Hold`.
+
+Marca el traspaso como `Supported` cuando el lector verifique por su cuenta las fuentes, el límite y el rol responsable del siguiente paso. Mantén la recuperación en `Blocked` mientras la escritura anterior siga sin resolverse. Encarga a la persona autorizada para publicar que compruebe el destino y aclare el resultado. El traspaso demuestra que se reconstruyó el estado actual. La publicación todavía exige autorización vigente y resultados verificados. [Publicación entre sistemas](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Solución de problemas y reversión
 

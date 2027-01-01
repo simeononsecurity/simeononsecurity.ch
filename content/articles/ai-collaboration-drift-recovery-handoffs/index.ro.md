@@ -1,10 +1,10 @@
 ---
-title: "Recuperarea derivei agenților AI și fluxul de predare a sarcinilor"
+title: "Decizii de recuperare și predări verificate"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detectează surse și adaptoare de politici învechite, recuperează publicări întrerupte și verifică predări independente între agenți."
+description: "Verifică o predare independentă când rezultatul publicării este încă necunoscut. Detectează surse și adaptoare de politici învechite, recuperează publicări întrerupte și verifică predări independente între agenți."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "deriva surselor", "recuperarea publicării", "predarea către agent", "verificarea surselor actuale", "compensare"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Dă acest inventar unui al doilea cititor fără conversația veche. Predarea tr
 | **Sursa s-a schimbat în afara domeniului revizuit** | Oprește-te pentru comparație și o nouă revizuire |
 | **Lipsește accesul de citire** | Suspendă cu un revizor de acces desemnat |
 | **Politica s-a schimbat** | Repară adaptoarele și reevaluează permisiunea sarcinii |
-| **Rezultatul scrierii este necunoscut** | Citește destinația înainte de a reîncerca |
+| **Rezultatul scrierii este necunoscut** | Suspendă acțiunea până se stabilește rezultatul încercării anterioare |
 
 **Definește concret criteriile de acceptare a recuperării.** Cere recitire concordantă, un obiect de revizuire actual, un registru reconciliat și o predare nouă. Nu închide recuperarea doar pentru că asistentul spune că problema s-a rezolvat.
 
 **Verificare de finalizare:** furnizează un inventar al stării observate, decizia proprietarului, remedierea revizuită, recitirea finală și o reconstrucție independentă. Dacă accesul împiedică citirea, documentează blocajul. Aplică acest standard de dovezi proiectului final.
+
+### Acceptă predarea când recuperarea este suspendată {#review-handoff-while-recovery-held}
+
+Un al doilea cititor deschide `REQ-17` la `v5` și ramura protejată `main` la `merge-002`. Cerința indică treizeci de zile și exclude copiile de siguranță. Configurația înregistrată indică treizeci de zile. `RUN-04` indică încă șapte zile în `v2`. Jira afișează `Blocked`. Registrul consemnează expirarea timpului de răspuns la scrierea autorizată a instrucțiunilor de operare. Cititorul indică aceste revizii și recomandă `Hold`.
+
+Marchează predarea cu `Supported` dacă cititorul verifică independent sursele, limita și rolul răspunzător pentru pasul următor. Păstrează recuperarea în starea `Blocked` până se clarifică scrierea anterioară. Cere persoanei autorizate să publice să verifice destinația și să stabilească rezultatul încercării. Predarea dovedește reconstituirea stării actuale. Publicarea cere în continuare o autorizare valabilă și rezultate verificate. [Publicare între sisteme](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Depanare și revenire
 

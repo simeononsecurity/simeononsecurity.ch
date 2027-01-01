@@ -85,7 +85,7 @@ coverCaption: ""
 | **5** | [Configuración de Confluence y Jira](/articles/ai-collaboration-confluence-jira-setup/) | Páginas de autoridad y pruebas de permisos · [Localizar la restricción en la página superior](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicación entre sistemas](/articles/ai-collaboration-confluence-jira-publication/) | Propuesta corregida y libro de publicación · [Evalúa un tiempo de espera agotado con la página intacta](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recuperación con mapa primero](/articles/ai-collaboration-map-first-retrieval/) | Procedimiento de búsqueda y evaluación opcional de RAG |
-| **8** | [Desvíos, recuperación y traspasos](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisión de recuperación y verificación nueva |
+| **8** | [Desvíos, recuperación y traspasos](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisión de recuperación y verificación nueva · [Evaluar un traspaso con la recuperación en pausa](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [Proyecto final de retención](/articles/ai-collaboration-retention-capstone/) | Dos ejecuciones y aceptación independiente · [Evalúa una denegación con pruebas incompletas](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Cómo usarlo

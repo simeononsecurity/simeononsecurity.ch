@@ -1,10 +1,10 @@
 ---
-title: "AI-agenten: herstel van drift en overdrachtsworkflow"
+title: "Herstelbesluiten en gecontroleerde overdrachten"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Detecteer verouderde bronnen en beleidsadapters, herstel onderbroken publicaties en controleer onafhankelijke overdrachten tussen agents."
+description: "Controleer een onafhankelijke overdracht zolang een publicatieresultaat onbekend is. Detecteer verouderde bronnen en beleidsadapters, herstel onderbroken publicaties en controleer onafhankelijke overdrachten tussen agents."
 genre: ["Kunstmatige intelligentie", "Teamwerk", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "bronafwijking", "publicatieherstel", "agentoverdracht", "actuele bronverificatie", "compensatie"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Geef deze inventaris aan een tweede lezer zonder het oude gesprek. De overdracht
 | **Bron buiten beoordeelde scope gewijzigd** | Stop voor vergelijking en nieuwe beoordeling |
 | **Leesrechten ontbreken** | Wacht met een aangewezen toegangsbeoordelaar |
 | **Beleid gewijzigd** | Herstel adapters en beoordeel taaktoestemming opnieuw |
-| **Schrijfresultaat onbekend** | Lees bestemming voordat je opnieuw probeert |
+| **Schrijfresultaat onbekend** | Wacht totdat de uitkomst van de eerdere poging vaststaat |
 
 **Houd acceptatie van herstel concreet.** Vereis een overeenkomende teruglezing, een actueel beoordelingsobject, een afgestemd register en een nieuwe overdracht. Sluit herstel niet af omdat de assistent zegt dat het probleem is opgelost.
 
 **Afrondingscontrole:** lever een waargenomen statusinventaris, besluit van de eigenaar, beoordeelde reparatie, definitieve teruglezing en onafhankelijke reconstructie. Als toegang een lezing verhindert, documenteer dan de blokkade. Neem deze bewijsnorm mee naar de capstone.
+
+### Accepteer de overdracht terwijl het herstel stilligt {#review-handoff-while-recovery-held}
+
+Een tweede lezer opent `REQ-17` op `v5` en de beschermde branch `main` op `merge-002`. De eis vermeldt dertig dagen en sluit back-ups uit. De vastgelegde configuratie vermeldt dertig dagen. `RUN-04` vermeldt op `v2` nog zeven dagen. Jira toont `Blocked`. In het logboek staat dat de toegestane wijziging van de werkinstructie een time-out kreeg. De lezer noemt deze revisies en adviseert `Hold`.
+
+Noteer `Supported` voor de overdracht als de lezer zelfstandig de bronnen, beperking en volgende verantwoordelijke rol heeft geverifieerd. Laat het herstel op `Blocked` zolang de uitkomst van de eerdere schrijfpoging onbekend is. Wijs de bevoegde publiceerder aan om de bestemming en de uitkomst van de poging te controleren. De overdracht bewijst dat de huidige toestand is gereconstrueerd. Publicatie vereist nog geldige toestemming en geverifieerde resultaten. [Publicatie over systemen heen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Problemen oplossen en terugdraaien
 

@@ -1,10 +1,10 @@
 ---
-title: "KI-Agenten: Drift beheben und Übergaben durchführen"
+title: "Wiederherstellungsentscheidungen und geprüfte Übergaben"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Erkennen Sie veraltete Quellen und Richtlinienadapter, stellen Sie unterbrochene Veröffentlichungen wieder her und prüfen Sie unabhängige Agentenübergaben."
+description: "Prüfe eine unabhängige Übergabe bei unbekanntem Veröffentlichungsergebnis. Erkennen Sie veraltete Quellen und Richtlinienadapter, stellen Sie unterbrochene Veröffentlichungen wieder her und prüfen Sie unabhängige Agentenübergaben."
 genre: ["Künstliche Intelligenz", "Teamarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Quellenabweichung", "Wiederherstellung von Veröffentlichungen", "Agentenübergabe", "Prüfung aktueller Quellen", "Kompensation"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -195,11 +195,17 @@ Geben Sie dieses Inventar einer zweiten Person ohne den alten Chat. Die Übergab
 | **Quelle außerhalb des geprüften Umfangs geändert** | Für Vergleich und erneute Prüfung stoppen |
 | **Lesezugriff fehlt** | Mit zugewiesener Zugriffsprüfung anhalten |
 | **Richtlinie geändert** | Adapter korrigieren und Aufgabenberechtigung neu bewerten |
-| **Schreibergebnis unbekannt** | Ziel vor einem erneuten Versuch lesen |
+| **Schreibergebnis unbekannt** | Anhalten, bis das Ergebnis des vorherigen Versuchs feststeht |
 
 **Legen Sie konkrete Abnahmekriterien für die Wiederherstellung fest.** Verlangen Sie ein übereinstimmendes Zurücklesen, ein aktuelles Prüfobjekt, ein abgeglichenes Protokoll und eine frische Übergabe. Schließen Sie die Wiederherstellung nicht ab, weil ein Assistent das Problem für gelöst erklärt.
 
 **Abschlussprüfung:** Liefern Sie ein beobachtetes Statusinventar, die Entscheidung der verantwortlichen Person, die geprüfte Korrektur, das endgültige Zurücklesen und eine unabhängige Rekonstruktion. Wenn Zugriffsrechte das Lesen verhindern, dokumentieren Sie die Blockierung. Übernehmen Sie diesen Nachweisstandard in das Abschlussprojekt.
+
+### Eine Übergabe bei angehaltener Wiederherstellung abnehmen {#review-handoff-while-recovery-held}
+
+Eine zweite Person öffnet `REQ-17` in `v5` und den geschützten Branch `main` bei `merge-002`. Die Anforderung nennt dreißig Tage und schließt Sicherungen aus. Die eingecheckte Konfiguration nennt dreißig Tage. `RUN-04` nennt in `v2` weiterhin sieben Tage. Jira zeigt `Blocked`. Das Protokoll vermerkt eine Zeitüberschreitung beim autorisierten Schreiben der Betriebsanleitung. Die prüfende Person nennt diese Revisionen und empfiehlt `Hold`.
+
+Erfasse für die Übergabe `Supported`, wenn die prüfende Person Quellen, Einschränkung und die nächste zuständige Rolle selbst ermittelt. Lass die Wiederherstellung bei ungeklärtem Schreibvorgang auf `Blocked`. Beauftrage die autorisierte Person für Veröffentlichungen, das Ziel und den Ausgang des Versuchs zu prüfen. Die Übergabe belegt die Rekonstruktion des aktuellen Zustands. Für eine Veröffentlichung sind weiterhin eine aktuelle Freigabe und überprüfte Ergebnisse nötig. [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write)
 
 ## Fehlerbehebung und Rücknahme
 
