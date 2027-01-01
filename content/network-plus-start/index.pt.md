@@ -101,7 +101,9 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Explicação dos protocolos de roteamento de estado de enlace, vetor de distância e híbridos
 - Configuração e uso de roteamento estático e rotas padrão
 
-### [Gerenciamento de largura de banda e QoS (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gerenciamento-de-largura-de-banda-e-qos}
+### [Filas QoS, modelagem e policiamento de tráfego (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gerenciamento-de-largura-de-banda-e-qos}
+
+- [Calcule o acúmulo na fila durante uma rajada e escolha como limitar a taxa (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introdução ao gerenciamento de largura de banda e à modelagem de tráfego
 - Explicação dos princípios e técnicas de qualidade de serviço (QoS)

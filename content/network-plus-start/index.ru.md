@@ -101,7 +101,9 @@ coverCaption: "Укрепите свою карьеру в сетях"
 - Объяснение протоколов маршрутизации по состоянию канала, вектору расстояния и гибридных
 - Настройка и использование статической маршрутизации и маршрутов по умолчанию
 
-### [Управление пропускной способностью и QoS (на английском)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#управление-пропускной-способностью-и-qos}
+### [Очереди QoS, формирование и ограничение трафика (на английском)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#управление-пропускной-способностью-и-qos}
+
+- [Рассчитайте накопление данных в очереди при всплеске и выберите способ ограничить скорость (на английском)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Введение в управление пропускной способностью и формирование трафика
 - Объяснение принципов и методов качества обслуживания (QoS/)

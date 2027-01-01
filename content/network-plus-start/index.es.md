@@ -101,7 +101,9 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Explicación de los protocolos de enrutamiento de estado de enlace, vector de distancia e híbridos
 - Configuración y uso del enrutamiento estático y las rutas predeterminadas
 
-### [Gestión de ancho de banda y QoS (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestión-de-ancho-de-banda-y-qos}
+### [Colas, conformación y control de tasa con QoS (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestión-de-ancho-de-banda-y-qos}
+
+- [Calcula la cola de una ráfaga y elige cómo limitar la tasa (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introducción a la gestión de ancho de banda y la conformación del tráfico
 - Explicación de los principios y técnicas de la calidad de servicio (QoS)

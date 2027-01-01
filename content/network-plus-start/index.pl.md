@@ -101,7 +101,9 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Wyjaśnienie protokołów stanu łącza, wektora odległości i hybrydowych
 - Konfiguracja i stosowanie routingu statycznego oraz tras domyślnych
 
-### [Zarządzanie przepustowością i QoS (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#zarządzanie-przepustowością-i-qos}
+### [Kolejki QoS, kształtowanie i ograniczanie ruchu (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#zarządzanie-przepustowością-i-qos}
+
+- [Oblicz zaległość w kolejce podczas skoku ruchu i wybierz sposób ograniczania szybkości (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Wprowadzenie do zarządzania przepustowością i kształtowania ruchu
 - Wyjaśnienie zasad i technik jakości usług (QoS)

@@ -101,7 +101,9 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Spiegazione dei protocolli link state, distance vector e ibridi
 - Configurazione e uso del routing statico e delle route predefinite
 
-### [Gestione della larghezza di banda e QoS (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestione-della-larghezza-di-banda-e-qos}
+### [Code QoS, traffic shaping e policing (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestione-della-larghezza-di-banda-e-qos}
+
+- [Calcola i dati accodati durante un picco e scegli come limitare il traffico (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introduzione alla gestione della larghezza di banda e al traffic shaping
 - Spiegazione dei principi e delle tecniche di quality of service (QoS)

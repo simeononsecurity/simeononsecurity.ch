@@ -101,7 +101,9 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Explication des protocoles de routage à état de liens, à vecteur de distance et hybrides
 - Configuration et usage du routage statique et des routes par défaut
 
-### [Gestion de la bande passante et QoS (en anglais)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestion-de-la-bande-passante-et-qos}
+### [Files QoS, mise en forme et contrôle de débit (en anglais)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestion-de-la-bande-passante-et-qos}
+
+- [Calculer la file créée par une rafale et choisir comment limiter le débit (en anglais)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introduction à la gestion de la bande passante et à la mise en forme du trafic
 - Explication des principes et techniques de qualité de service (QoS)

@@ -101,7 +101,9 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Explicarea protocoalelor de rutare link-state, distance-vector și hibride
 - Configurarea și utilizarea rutării statice și a rutelor implicite
 
-### [Gestionarea lățimii de bandă și QoS (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestionarea-lățimii-de-bandă-și-qos}
+### [Cozi QoS, modelarea și limitarea traficului (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestionarea-lățimii-de-bandă-și-qos}
+
+- [Calculează datele acumulate în coadă la un vârf de trafic și alege cum limitezi rata (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introducere în gestionarea lățimii de bandă și modelarea traficului
 - Explicarea principiilor și tehnicilor de calitate a serviciului (QoS)

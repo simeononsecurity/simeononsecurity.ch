@@ -101,7 +101,9 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació dels protocols d'encaminament d'estat d'enllaç, de vector de distància i híbrids
 - Configuració i ús de l'encaminament estàtic i de les rutes per defecte
 
-### [Gestió de l'amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestió-de-l}
+### [Cues, condicionament i control de cabal amb QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestió-de-l}
+
+- [Calcula la cua d’una ràfega i tria com limitar el cabal (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introducció a la gestió de l'amplada de banda i a la formació del trànsit
 - Explicació dels principis i de les tècniques de qualitat de servei (QoS)

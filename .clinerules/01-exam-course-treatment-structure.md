@@ -114,6 +114,10 @@ the new material in the lessons and link to it from the hub. Update the course
 title, description and catalog label to describe the new learner outcomes.
 Preserve the exam code, URL, heading anchors and previous lesson sections.
 Verify that course and practice listings describe their actual coverage.
+Mirror new hub links and revised lesson labels across the course's localized
+hubs. When a lesson is available in English only, identify its language in the
+localized link label and use its English URL. Check the destination fragment
+and compare strict translation structure before and after the edit.
 
 ## Exam Retirement and Replacement
 

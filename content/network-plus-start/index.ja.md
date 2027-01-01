@@ -101,7 +101,9 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - リンクステート、ディスタンスベクター、ハイブリッドのルーティングプロトコルの説明
 - スタティックルーティングとデフォルトルートの設定と使用
 
-### [帯域幅管理とQoS (英語)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#帯域幅管理とqos}
+### [QoS のキュー、シェーピング、ポリシング（英語）](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#帯域幅管理とqos}
+
+- [バースト時のキューの増加量を計算し、レート制御を選ぶ（英語）](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - 帯域幅管理とトラフィックシェーピングの紹介
 - サービス品質（QoS）の原則と技術の説明

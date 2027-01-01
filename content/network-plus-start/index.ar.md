@@ -101,7 +101,9 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح بروتوكولات التوجيه بحالة الوصلة ومتجه المسافة والهجينة
 - تهيئة التوجيه الثابت والمسارات الافتراضية واستخدامها
 
-### [إدارة النطاق الترددي وجودة الخدمة (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#إدارة-النطاق-الترددي-وجودة-الخدمة}
+### [طوابير جودة الخدمة وتشكيل حركة البيانات وتقييدها (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#إدارة-النطاق-الترددي-وجودة-الخدمة}
+
+- [احسب تراكم البيانات في الطابور واختر طريقة ضبط المعدل (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - مقدمة في إدارة النطاق الترددي وتشكيل حركة المرور
 - شرح مبادئ جودة الخدمة (QoS) وتقنياتها

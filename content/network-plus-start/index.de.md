@@ -101,7 +101,9 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Link-State-, Distance-Vector- und hybride Routingprotokolle erklären
 - Konfiguration und Nutzung von statischem Routing und Standardrouten
 
-### [Bandbreitenmanagement und QoS (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreitenmanagement-und-qos}
+### [QoS-Warteschlangen, Shaping und Policing (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreitenmanagement-und-qos}
+
+- [Warteschlange bei einer Lastspitze berechnen und die Ratenbegrenzung wählen (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Einführung in Bandbreitenmanagement und Traffic Shaping
 - Prinzipien und Techniken von Quality of Service (QoS) erklären

@@ -101,7 +101,9 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Link-state-, distance-vector- en hybride routeringsprotocollen
 - Configuratie en gebruik van statische routering en standaardroutes
 
-### [Bandbreedtebeheer en QoS (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreedtebeheer-en-qos}
+### [QoS-wachtrijen, shaping en policing (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreedtebeheer-en-qos}
+
+- [Bereken de wachtrij bij een verkeerspiek en kies hoe je de snelheid begrenst (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Inleiding tot bandbreedtebeheer en traffic shaping
 - Principes en technieken van quality of service (QoS)

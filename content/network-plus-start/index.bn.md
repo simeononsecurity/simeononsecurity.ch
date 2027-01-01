@@ -101,7 +101,9 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - লিংক স্টেট, ডিসট্যান্স ভেক্টর ও হাইব্রিড রাউটিং প্রোটোকল ব্যাখ্যা
 - স্ট্যাটিক রাউটিং ও ডিফল্ট রুটের কনফিগারেশন ও ব্যবহার
 
-### [ব্যান্ডউইথ ব্যবস্থাপনা ও QoS (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#বযনডউইথ-বযবসথপন-ও-qos}
+### [QoS কিউ, ট্রাফিক শেপিং ও পুলিশিং (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#বযনডউইথ-বযবসথপন-ও-qos}
+
+- [কিউয়ে জমা ডেটা হিসাব করুন ও হার নিয়ন্ত্রণের পদ্ধতি বেছে নিন (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - ব্যান্ডউইথ ব্যবস্থাপনা ও ট্রাফিক শেপিংয়ের ভূমিকা
 - কোয়ালিটি অব সার্ভিস (QoS/) নীতি ও কৌশল ব্যাখ্যা

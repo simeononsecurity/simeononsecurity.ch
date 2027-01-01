@@ -101,7 +101,9 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - लिंक स्टेट, डिस्टेंस वेक्टर और हाइब्रिड रूटिंग प्रोटोकॉल की व्याख्या
 - स्टैटिक रूटिंग और डिफ़ॉल्ट रूट का कॉन्फ़िगरेशन तथा उपयोग
 
-### [बैंडविड्थ प्रबंधन और QoS (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#बडवडथ-परबधन-और-qos}
+### [QoS कतारें, ट्रैफ़िक शेपिंग और पुलिसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#बडवडथ-परबधन-और-qos}
+
+- [कतार में जमा डेटा की गणना करें और दर सीमित करने का तरीका चुनें (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - बैंडविड्थ प्रबंधन और ट्रैफ़िक शेपिंग का परिचय
 - सेवा गुणवत्ता (QoS) के सिद्धांतों और तकनीकों की व्याख्या

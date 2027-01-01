@@ -101,7 +101,9 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解链路状态、距离矢量与混合路由协议
 - 静态路由与默认路由的配置与使用
 
-### [带宽管理与 QoS (英语)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#带宽管理与-qos}
+### [QoS 队列、流量整形与流量监管（英语）](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#带宽管理与-qos}
+
+- [计算突发流量造成的队列积压，并选择限速方式（英语）](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - 带宽管理与流量整形入门
 - 讲解服务质量（QoS）的原则与技术

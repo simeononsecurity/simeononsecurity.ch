@@ -101,7 +101,9 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਲਿੰਕ ਸਟੇਟ, ਡਿਸਟੈਂਸ ਵੈਕਟਰ ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਸਥਿਰ ਰੂਟਿੰਗ ਅਤੇ ਡਿਫ਼ਾਲਟ ਰੂਟਾਂ ਦਾ ਕਨਫਿਗਰੇਸ਼ਨ ਅਤੇ ਵਰਤੋਂ
 
-### [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#ਬਡਵਡਥ-ਪਰਬਧਨ-ਅਤ-qos}
+### [QoS ਕਤਾਰਾਂ, ਟ੍ਰੈਫਿਕ ਸ਼ੇਪਿੰਗ ਅਤੇ ਪੁਲਿਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#ਬਡਵਡਥ-ਪਰਬਧਨ-ਅਤ-qos}
+
+- [ਕਤਾਰ ਵਿੱਚ ਜਮ੍ਹਾਂ ਡਾਟੇ ਦੀ ਗਿਣਤੀ ਕਰੋ ਅਤੇ ਦਰ ਸੀਮਤ ਕਰਨ ਦਾ ਤਰੀਕਾ ਚੁਣੋ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ ਟ੍ਰੈਫਿਕ ਸ਼ੇਪਿੰਗ ਦਾ ਪਰਿਚੈ
 - ਸੇਵਾ ਦੀ ਗੁਣਵੱਤਾ (QoS) ਦੇ ਸਿਧਾਂਤਾਂ ਅਤੇ ਤਕਨੀਕਾਂ ਦੀ ਵਿਆਖਿਆ
