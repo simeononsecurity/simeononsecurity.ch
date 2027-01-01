@@ -1018,6 +1018,13 @@ test blocking identical English bodies despite localized filenames and front mat
   requested-locale leaf files and aligned generated headings. Strict checks
   still block changed paths or queries, unresolved destinations, changed
   external or noncanonical links and changed explicit heading IDs.
+- For an English-only destination, change the root-relative URL to the same
+  path on `https://simeononsecurity.com` and identify English in the
+  localized link label. The strict structure checker accepts this change
+  when the checkout has a published English leaf at the exact path and
+  lacks a leaf for the requested locale. The exception excludes queries,
+  fragments and custom routes. Copied labels still receive a prose check.
+  Confirm the rendered URL and language label before accepting the link.
 - Hugo `markup.goldmark.parser.autoHeadingIDType = 'github'` keeps non-ASCII
   letters, drops combining marks, hyphenates spaces and appends numeric
   suffixes to duplicate generated IDs. Verify anchors with repository Hugo.

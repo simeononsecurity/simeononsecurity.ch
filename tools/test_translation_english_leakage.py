@@ -2112,6 +2112,99 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertIn("link_targets", markdown_structure_differences(source, translated))
 
+    def test_exact_english_fallback_preserves_label_and_structure_checks(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            bundle = articles.parent / "course" / "storage"
+            bundle.mkdir(parents=True)
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: Storage guide\ndate: 2020-01-01\ndraft: false\n---\n\n"
+                "## Storage basics\n",
+                encoding="utf-8",
+            )
+            source = "Read [Storage guide](/course/storage/).\n"
+            fallback = "https://simeononsecurity.com/course/storage/"
+            translated = f"Lee [Guía de almacenamiento (en inglés)]({fallback}).\n"
+
+            def differences(source_text, target_text):
+                return markdown_structure_differences(
+                    source_text, target_text, destination_articles=articles, locale="es"
+                )
+
+            self.assertEqual(differences(source, translated), {})
+            self.assertIn("link_targets", markdown_structure_differences(source, translated))
+            self.assertTrue(copied_english_link_labels(
+                source, f"Lee [Storage guide]({fallback}).\n"
+            ))
+            for url in (
+                fallback.rstrip("/"), fallback + "?", fallback + "#",
+                fallback + "?ref=course", fallback + "#storage-basics",
+                fallback.replace("/storage/", "/other/"),
+                fallback.replace("https:", "http:"),
+                fallback.replace(".com", ".ch"),
+                fallback.replace(".com", ".com.example.org"),
+                fallback.replace(".com", ".com:443"),
+                fallback.replace(".com", ".com@other.example"),
+            ):
+                with self.subTest(url=url):
+                    target = translated.replace(fallback, url)
+                    self.assertIn("link_targets", differences(source, target))
+            wrong_second_link = translated + "[Otro](/course/wrong/).\n"
+            self.assertIn(
+                "link_targets", differences(source + "[Other](/course/other/).\n", wrong_second_link)
+            )
+
+    def test_exact_english_fallback_requires_a_direct_published_leaf(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            bundle = articles / "storage"
+            bundle.mkdir(parents=True)
+            english = bundle / "index.en.md"
+            page = "---\ntitle: Storage guide\n{}\n---\n\n## Storage basics\n"
+            source = "[Storage](/articles/storage/)\n"
+            translated = "[Almacenamiento (en inglés)](https://simeononsecurity.com/articles/storage/)\n"
+
+            def differences():
+                return markdown_structure_differences(
+                    source, translated, destination_articles=articles, locale="es"
+                )
+
+            self.assertIn("link_targets", differences())
+            for front_matter in (
+                "draft: true", "draft: true\ndraft: false", "'draft': true",
+                "date: 2099-01-01", "date: unknown", "date: 2020-01-01 invalid",
+                "date: 2020-01-01\ndate: 2099-01-01",
+                "url: /articles/other/", "'slug': other", "type: custom",
+                "publishDate: 2099-01-01", "expiryDate: 2020-01-02",
+                "headless: true", "build:\n  render: never",
+                "<<: {slug: other}", "TITLE: Alternate",
+            ):
+                with self.subTest(front_matter=front_matter):
+                    english.write_text(page.format(front_matter), encoding="utf-8")
+                    self.assertIn("link_targets", differences())
+            english.write_text(page.format(""), encoding="utf-8")
+            self.assertEqual(differences(), {})
+            for conflict in (
+                bundle / "index.es.md",
+                bundle / "index.es.html",
+                bundle / "_index.en.md",
+                bundle / "index.md",
+                articles / "storage.es.md",
+                articles / "_index.en.md",
+            ):
+                with self.subTest(conflict=conflict.name):
+                    conflict.write_text(page.format("cascade:\n  draft: true"), encoding="utf-8")
+                    self.assertIn("link_targets", differences())
+                    conflict.unlink()
+            original = english.rename(articles / "original.en.md")
+            english.symlink_to(original)
+            self.assertIn("link_targets", differences())
+            english.unlink()
+            original.rename(english)
+            original_bundle = bundle.rename(articles / "original")
+            bundle.symlink_to(original_bundle, target_is_directory=True)
+            self.assertIn("link_targets", differences())
+
     def test_localized_fragment_match_accepts_published_canonical_article_target(self):
         with TemporaryDirectory() as temporary_directory:
             articles = Path(temporary_directory) / "content" / "articles"

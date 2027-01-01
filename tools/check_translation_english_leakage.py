@@ -1403,7 +1403,7 @@ def copied_english_link_labels(source: str, target: str) -> list[str]:
             )
         )
         if (
-            source_target == target_target
+            (source_target == target_target or same_path_english_url(source_target, target_target))
             and (
                 len(normalized_label.split()) >= 2
                 or normalized_label in GENERIC_ENGLISH_LINK_LABELS
@@ -1973,21 +1973,100 @@ def cross_article_fragment_targets_match(
     return False
 
 
-def localized_fragment_targets_match(
+def same_path_english_url(source: str, target: str) -> bool:
+    return (
+        target == f"https://simeononsecurity.com{source}"
+        and re.fullmatch(r"/(?:[a-z0-9][a-z0-9_-]*/)+", source) is not None
+    )
+
+
+def english_fallback_target_matches(source: str, target: str, locale: str, content: Path) -> bool:
+    """Recognize a canonical, English-only leaf at the same path."""
+    if (
+        not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", locale)
+        or locale == "en"
+        or not same_path_english_url(source, target)
+    ):
+        return False
+    route = source.strip("/")
+    if route.split("/", 1)[0] == "authors":
+        # Author permalinks use contentbasename instead of the bundle path.
+        return False
+    bundle = content / route
+    english = bundle / "index.en.md"
+    try:
+        if (
+            bundle.resolve(strict=True) != content.resolve(strict=True) / route
+            or english.is_symlink() or not english.is_file()
+            or any(bundle.glob(f"index.{locale}.*"))
+            or any(
+                (bundle / f"index.{ext}").exists()
+                for ext in ("md", "html", "adoc", "rst", "org", "pandoc")
+            )
+            or any(bundle.parent.glob(f"{bundle.name}.{locale}.*"))
+            or any(bundle.glob("_index.*"))
+        ):
+            return False
+        for directory in bundle.parents:
+            if not directory.is_relative_to(content):
+                break
+            for section in directory.glob("_index.*"):
+                page = section.read_text(encoding="utf-8")
+                if re.search(r"(?im)^[ \t]*[\"']?cascade[\"']?[ \t]*[:=]", page):
+                    return False
+        text = english.read_text(encoding="utf-8")
+    except (OSError, RuntimeError, UnicodeError):
+        return False
+    front = re.fullmatch(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
+    if not front:
+        return False
+    header = front[1]
+    key_pattern = r"(?m)^[\"']?([\w-]+)[\"']?[ \t]*:"
+    keys = [key.lower() for key in re.findall(key_pattern, header)]
+    routing_overrides = {
+        "url", "slug", "type", "_build", "build", "headless", "cascade", "publishdate", "expirydate",
+    }
+    if (
+        routing_overrides.intersection(keys)
+        or keys.count("title") != 1 or keys.count("draft") > 1 or keys.count("date") > 1
+        or any(
+            not re.match(key_pattern, line)
+            for line in header.splitlines()
+            if line and not line[0].isspace() and not line.startswith("#")
+        )
+    ):
+        return False
+    metadata, body = parse_page(text)
+    if "date" in keys:
+        date = yaml_front_matter_scalar(header, "date")
+        if date is None:
+            return False
+        try:
+            timestamp = dt.datetime.fromisoformat(date)
+            if timestamp > dt.datetime.now(timestamp.tzinfo):
+                return False
+        except ValueError:
+            return False
+    return bool(
+        metadata.get("title") and body.strip()
+        and ("draft" not in keys or metadata.get("draft") is False)
+    )
+
+
+def localized_link_targets_match(
     source: str,
     target: str,
     destination_articles: Path | None = None,
     locale: str | None = None,
 ) -> bool:
-    """Accept only changed fragments resolved to source-aligned headings."""
+    """Accept source-aligned fragments and exact-path English fallbacks."""
     source_links = markdown_links(source)
     target_links = markdown_links(target)
     if len(source_links) != len(target_links):
         return False
     source_headings = hugo_github_heading_ids(source)
     target_headings = hugo_github_heading_ids(target)
-    if len(source_headings) != len(target_headings):
-        return False
+    aligned_headings = len(source_headings) == len(target_headings)
     target_by_source_id = {
         source_id: target_id
         for (source_id, source_explicit), (target_id, target_explicit)
@@ -1997,13 +2076,17 @@ def localized_fragment_targets_match(
     for (_, source_url), (_, target_url) in zip(source_links, target_links):
         if source_url == target_url:
             continue
+        if destination_articles is not None and locale is not None and english_fallback_target_matches(
+            source_url, target_url, locale, destination_articles.parent
+        ):
+            continue
         try:
             source_parts = urlsplit(source_url)
             target_parts = urlsplit(target_url)
         except ValueError:
             return False
         if (
-            source_parts.scheme or source_parts.netloc
+            not aligned_headings or source_parts.scheme or source_parts.netloc
             or target_parts.scheme or target_parts.netloc
             or source_parts.query != target_parts.query
             or not source_parts.fragment or not target_parts.fragment
@@ -2178,7 +2261,7 @@ def markdown_structure_differences(
             differences["summary_dividers"] = (source_dividers, target_dividers)
     if any(row not in source_crossings for row in target_crossings):
         differences["cross_cell_bold_rows"] = (source_crossings, target_crossings)
-    if "link_targets" in differences and localized_fragment_targets_match(
+    if "link_targets" in differences and localized_link_targets_match(
         source, target, destination_articles=destination_articles, locale=locale
     ):
         differences.pop("link_targets")
