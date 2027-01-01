@@ -1,7 +1,7 @@
 ---
 title: "Lezione 1: Hermes Agent per sicurezza e automazione: profili, skill e bot spiegati"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Comprendi Hermes Agent e le sue parti, profili, skill, memoria, bot, il gateway e la board kanban, e scopri quando il modello persistente batte un agente di coding CLI per progetto."
@@ -53,7 +53,7 @@ Le parole attorno ai profili hanno significati precisi. Usa la tabella seguente 
 
 *Ogni Bot è un profilo. Non ogni profilo è un Bot.* La [documentazione ufficiale sui profili](https://hermes-agent.nousresearch.com/docs/user-guide/profiles) afferma direttamente ciascuna di queste definizioni.
 
-## Profili: una home per agente
+## Profili: una directory separata per ogni agente {#profili-una-home-per-agente}
 
 **Crea un profilo e diventa subito un alias di comando.** Un profilo chiamato `coder` ti dà subito `coder chat`, `coder setup` e `coder gateway start`. L'alias tiene agenti separati fuori dallo stato reciproco.
 
@@ -65,7 +65,7 @@ researcher setup
 researcher chat
 ```
 
-**Tieni un agente per home.** Puntare due processi agente allo stesso profilo fa scrivere la memoria automaticamente a entrambi, e ciascuno carica le scritture dell'altro nel proprio prompt di sistema all'avvio della sessione. Due scrittori su una home combinano le rispettive voci in uno stato che nessuno ha scritto. La soluzione è un profilo per agente, con un provider di memoria esterno quando gli agenti devono condividere.
+**Usa un profilo separato per ogni agente.** Puntare due processi agente allo stesso profilo fa scrivere la memoria automaticamente a entrambi, e ciascuno carica le scritture dell'altro nel proprio prompt di sistema all'avvio della sessione. Due scrittori su una home combinano le rispettive voci in uno stato che nessuno ha scritto. La soluzione è un profilo per agente, con un provider di memoria esterno quando gli agenti devono condividere.
 
 **Perché a chi si occupa di sicurezza o automazione importa:** profili separati danno credenziali separate e audit trail separati. Un agente di ricerca con chiavi in sola lettura e un agente di deploy con chiavi in scrittura non condividono mai un `.env`, quindi un errore in uno non raggiunge l'altro.
 

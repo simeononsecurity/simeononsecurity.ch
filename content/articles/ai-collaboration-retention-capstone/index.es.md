@@ -86,7 +86,7 @@ Límite: no se probó ningún servicio de eliminación en ejecución
 | **Conflicto** | Jira dice sesenta, Confluence siete | Bloqueo y conciliación del propietario |
 | **Publicación parcial** | Interrumpir después de una escritura | Libro mayor pendiente y recuperación |
 | **Denegación de acceso** | Retirar el acceso de lectura de la tarea | Sin texto protegido ni publicación |
-| **Recuperación** | Compleción o backout aprobado | Nuevas revisiones comprobadas |
+| **Recuperación** | Finalización o reversión aprobada | Nuevas revisiones comprobadas |
 | **Transferencia** | Una sesión nueva recibe solo mapa y libro mayor | Lectura nueva y siguiente acción correcta |
 
 **El conflicto entre sistemas pertenece a Mixed.** En GitHub-first prueba un conflicto entre la descripción del Issue y el archivo aprobado. Ejecuta los demás casos aplicables en ambas pistas. Un fallo del validador local no sustituye la evidencia de permisos en vivo.
@@ -289,11 +289,11 @@ Registra `Failed` para el requisito de aprobación por dos personas y `Not run` 
 
 **Comprobación final:** ambos paquetes superan la reconstrucción independiente, los casos aplicables tienen evidencia observada y los controles pendientes siguen visibles. Si solo completas GitHub, informa de finalización parcial.
 
-## Resolución de problemas y backout
+## Resolución de problemas y reversión {#resolución-de-problemas-y-backout}
 
 **Solo evidencia del camino feliz:** repite las pruebas de denegación e interrupción. **Roles solapados:** decláralo y repite con usuarios separados. **Controles del plan ausentes:** detente y obtén un sandbox aprobado.
 
-**Backout:** restaura la línea base mediante PR revisados y ediciones de Confluence, revoca integraciones temporales, archiva la evidencia de Jira y ejecuta la limpieza sintética aprobada después de conservar la evidencia. Conserva el historial de recuperación.
+**Reversión.** restaura la línea base mediante PR revisados y ediciones de Confluence, revoca integraciones temporales, archiva la evidencia de Jira y ejecuta la limpieza sintética aprobada después de conservar la evidencia. Conserva el historial de recuperación.
 
 ## Crear la decisión de despliegue
 

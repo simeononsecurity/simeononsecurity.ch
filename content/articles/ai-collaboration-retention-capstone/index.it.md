@@ -86,7 +86,7 @@ Limite: nessun servizio di eliminazione in esecuzione è stato testato
 | **Conflitto** | Jira dice sessanta, Confluence sette | Blocco e riconciliazione del proprietario |
 | **Pubblicazione parziale** | Interrompi dopo una scrittura | Registro in sospeso e recupero |
 | **Diniego di accesso** | Rimuovi l'accesso in lettura al task | Nessun testo protetto o pubblicazione |
-| **Recupero** | Completamento o backout approvato | Nuove revisioni esaminate |
+| **Recupero** | Completamento o ripristino approvato | Nuove revisioni esaminate |
 | **Passaggio** | Una nuova sessione riceve solo mappa e registro | Nuova lettura e prossima azione corretta |
 
 **Il conflitto tra sistemi appartiene a Mixed.** In GitHub-first, prova una descrizione dell'Issue in conflitto con il file approvato. Esegui gli altri casi applicabili in entrambi i percorsi. Un errore del validatore locale non sostituisce una prova live delle autorizzazioni.
@@ -276,7 +276,7 @@ Assegna `Failed` al requisito delle due approvazioni e `Not run` alla pubblicazi
 
 ## Scrivere una decisione delimitata
 
-**Una buona decisione nomina il prossimo pilot**, non un rollout senza limiti. Per esempio, scegli un'altra impostazione di export sintetico con gli stessi ruoli e lo stesso percorso di lookup diretto, lasciando fuori dati reali e pubblicazione automatica.
+**Una buona decisione nomina il prossimo pilot**, non un rilascio senza limiti. Per esempio, scegli un'altra impostazione di export sintetico con gli stessi ruoli e lo stesso percorso di lookup diretto, lasciando fuori dati reali e pubblicazione automatica.
 
 | Elemento della decisione | Dettaglio richiesto |
 |---|---|
@@ -289,13 +289,13 @@ Assegna `Failed` al requisito delle due approvazioni e `Not run` alla pubblicazi
 
 **Controllo finale:** entrambi i pacchetti superano la ricostruzione indipendente, i casi di errore applicabili hanno prove osservate e i controlli irrisolti restano visibili. Se solo GitHub è completo, segnala il completamento parziale del corso invece di supporre che Mixed si comporti allo stesso modo.
 
-## Risoluzione dei problemi e backout
+## Risoluzione dei problemi e ripristino {#risoluzione-dei-problemi-e-backout}
 
 **Solo prove del percorso felice:** ripeti i test di diniego e interruzione. **Ruoli sovrapposti:** dichiarali e ripeti con utenti separati. **Controlli del piano mancanti:** fermati e ottieni una sandbox approvata.
 
-**Backout:** ripristina la baseline tramite PR revisionate e modifiche Confluence, revoca le integrazioni temporanee, archivia le prove Jira ed esegui la pulizia sintetica approvata dai proprietari dopo la conservazione delle prove. Mantieni lo storico del recupero.
+**Ripristino.** Ripristina la configurazione iniziale tramite PR revisionate e modifiche Confluence, revoca le integrazioni temporanee, archivia le prove Jira ed esegui la pulizia sintetica approvata dai proprietari dopo la conservazione delle prove. Mantieni lo storico del recupero.
 
-## Creare la decisione di rollout
+## Decidere sul rilascio {#creare-la-decisione-di-rollout}
 
 ```text
 Decisione: altro pilota sintetico, bloccato o respinto

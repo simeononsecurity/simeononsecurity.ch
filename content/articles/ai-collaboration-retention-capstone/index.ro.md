@@ -86,7 +86,7 @@ Limită: nu a fost testat niciun serviciu de ștergere în execuție
 | **Conflict** | Jira spune șaizeci, Confluence șapte | Blocare și reconciliere a proprietarilor |
 | **Publicare parțială** | Întrerupe după o scriere | Registru în așteptare și recuperare |
 | **Refuz de acces** | Elimină accesul de citire la sarcină | Fără text protejat sau publicare |
-| **Recuperare** | Finalizare/backout aprobat | Revizii noi evaluate |
+| **Recuperare** | Finalizare sau revenire aprobată | Revizii noi evaluate |
 | **Handoff** | Sesiunea nouă primește doar harta/registrul | Citire proaspătă și acțiune corectă |
 
 **Conflictul între sisteme aparține traseului Mixed.** În GitHub-first testează o descriere Issue care intră în conflict cu fișierul aprobat. Rulează celelalte cazuri aplicabile în ambele trasee. Un eșec al validatorului local nu înlocuiește dovezile live ale permisiunilor.
@@ -287,13 +287,13 @@ Notează `Failed` pentru cerința de aprobare de către două persoane și `Not 
 
 **Verificarea finalizării:** ambele pachete de rulare trec reconstrucția independentă, cazurile aplicabile au dovezi observate, iar controalele nerezolvate rămân vizibile. Dacă doar traseul GitHub este finalizat, raportează finalizare parțială a cursului. Nu presupune că traseul Mixed ar funcționa la fel.
 
-## Depanare și backout
+## Depanare și revenire la starea anterioară {#depanare-și-backout}
 
 **Doar dovezi happy-path:** repetă testele de refuz și întrerupere. **Roluri suprapuse:** declară-le și repetă cu utilizatori separați. **Controale de plan lipsă:** oprește-te și obține un sandbox aprobat.
 
-**Backout:** restabilește baseline-ul prin PR-uri evaluate și editări Confluence, revocă integrările temporare, arhivează dovezile Jira și efectuează curățarea sintetică aprobată de proprietar după retenția dovezilor. Păstrează istoricul recuperării.
+**Revenire.** Restabilește configurația inițială prin PR-uri evaluate și editări Confluence, revocă integrările temporare, arhivează dovezile Jira și efectuează curățarea sintetică aprobată de proprietar după retenția dovezilor. Păstrează istoricul recuperării.
 
-## Creează decizia de rollout
+## Consemnează decizia de implementare {#creează-decizia-de-rollout}
 
 ```text
 Decizie: un alt pilot sintetic, blocat sau respins

@@ -154,8 +154,8 @@ PASS: consistency only, human approval remains required
 |---|---|---|
 | **O que muda?** | Retenção de arquivos de exportação sintéticos | Texto fixo do produto |
 | **O que fica igual?** | Dados de produção, backups, retenções legais | Confirmação do owner sobre exclusões |
-| **Quem aceita a intenção?** | Product owner | Revisão vinculada à revisão |
-| **Quem aceita as operações?** | Operations owner | Revisão da limpeza e da recuperação |
+| **Quem aceita a intenção?** | Responsável pelo produto | Revisão vinculada à revisão |
+| **Quem aceita as operações?** | Responsável pelas operações | Revisão da limpeza e da recuperação |
 | **O que prova a entrega?** | Os registros publicados concordam | Leitura final |
 
 **Escreva uma tarefa limitada** antes de redigir. Peça ao assistente para identificar registros afetados, preservar exclusões e listar perguntas sem resposta. Não peça para ele “update everything”, porque a solicitação não estabelece autoridade de escrita nem identifica destinos de publicação.
@@ -213,11 +213,11 @@ Estado da publicação: não publicado
 
 **Verificação de conclusão:** entregue o pacote a um reviewer e pergunte onde vai uma sugestão de trinta dias, quem a aprova e o que prova a entrega. Se ele precisar de sua explicação oral, revise o pacote. A próxima lição transforma essas decisões em estrutura de repositório e limites de revisão.
 
-## Solução de problemas e backout
+## Solução de problemas e reversão {#solução-de-problemas-e-backout}
 
 **Owners conflitantes:** reduza os escopos de autoridade antes de conectar ferramentas. **Dados privados inesperados:** pare, restrinja o registro e siga o processo de incidentes da organização. **Permissões indisponíveis:** use a trilha do GitHub ou obtenha um sandbox de trabalho aprovado.
 
-**Backout:** desative adaptadores e conectores do piloto, arquive rascunhos e deixe a política de produção intacta. Exclua artefatos sintéticos somente depois da revisão do owner e do período declarado de retenção das evidências. Preserve evidências de testes falhos.
+**Reversão.** Desative adaptadores e conectores do piloto, arquive rascunhos e deixe a política de produção intacta. Exclua artefatos sintéticos somente depois da revisão do owner e do período declarado de retenção das evidências. Preserve evidências de testes falhos.
 
 ## Exercício e autoverificação
 

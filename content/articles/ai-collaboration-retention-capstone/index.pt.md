@@ -86,7 +86,7 @@ Limite: nenhum serviço de exclusão em execução foi testado
 | **Conflito** | Jira diz sessenta, Confluence sete | Bloqueio e reconciliação dos proprietários |
 | **Publicação parcial** | Interromper após uma escrita | Ledger pendente e recuperação |
 | **Negação de acesso** | Remover acesso de leitura da tarefa | Nenhum texto protegido ou publicação |
-| **Recuperação** | Conclusão/backout aprovado | Novas revisões avaliadas |
+| **Recuperação** | Conclusão ou reversão aprovada | Novas revisões avaliadas |
 | **Handoff** | Nova sessão recebe apenas mapa/ledger | Leitura atual e próxima ação correta |
 
 **O conflito entre sistemas pertence à trilha Mixed.** No GitHub-first, teste uma descrição de Issue em conflito com o arquivo aprovado. Execute os demais casos aplicáveis nas duas trilhas. Uma falha do validador local não substitui evidência de permissões ao vivo.
@@ -287,13 +287,13 @@ Registre `Failed` para o requisito de aprovação por duas pessoas e `Not run` p
 
 **Verificação de conclusão:** os dois pacotes sobrevivem à reconstrução independente, os casos aplicáveis têm evidência observada e os controles não resolvidos continuam visíveis. Se apenas a trilha GitHub estiver concluída, relate conclusão parcial do curso. Não presuma que Mixed funcionaria da mesma forma.
 
-## Solução de problemas e backout
+## Solução de problemas e reversão {#solução-de-problemas-e-backout}
 
 **Somente evidência de caminho feliz:** repita testes de negação e interrupção. **Funções sobrepostas:** divulgue e repita com usuários separados. **Controles do plano ausentes:** pare e obtenha uma sandbox aprovada.
 
-**Backout:** restaure a baseline por PRs revisados e edições do Confluence, revogue integrações temporárias, arquive evidências do Jira e execute a limpeza sintética aprovada pelos proprietários depois da retenção das evidências. Preserve o histórico de recuperação.
+**Reversão.** Restaure a configuração inicial por PRs revisados e edições do Confluence, revogue integrações temporárias, arquive evidências do Jira e execute a limpeza sintética aprovada pelos proprietários depois da retenção das evidências. Preserve o histórico de recuperação.
 
-## Crie a decisão de rollout
+## Registre a decisão de implantação {#crie-a-decisão-de-rollout}
 
 ```text
 Decisão: outro piloto sintético, bloqueado ou rejeitado

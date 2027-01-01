@@ -154,8 +154,8 @@ PASS: consistency only, human approval remains required
 |---|---|---|
 | **Ce se schimbă?** | Retenția fișierelor de export sintetice | Formularea fixă a produsului |
 | **Ce rămâne neschimbat?** | Datele de producție, backup-urile, reținerile legale | Confirmarea owner-ului pentru excluderi |
-| **Cine acceptă intenția?** | Product owner | Revizuire legată de revizie |
-| **Cine acceptă operațiunile?** | Operations owner | Revizuirea formulării pentru curățare și recuperare |
+| **Cine acceptă intenția?** | Responsabilul de produs | Revizuire legată de revizie |
+| **Cine acceptă operațiunile?** | Responsabilul de operațiuni | Revizuirea formulării pentru curățare și recuperare |
 | **Ce dovedește livrarea?** | Înregistrările publicate coincid | Citire finală |
 
 **Scrie o sarcină delimitată** înainte de redactare. Cere asistentului să identifice înregistrările afectate, să păstreze excluderile și să listeze întrebările fără răspuns. Nu îi cere să „update everything”, deoarece solicitarea nu stabilește autoritate de scriere și nu identifică destinațiile de publicare.
@@ -213,11 +213,11 @@ Starea publicării: nepublicat
 
 **Verificarea finalizării:** oferă pachetul unui reviewer și întreabă unde ajunge o sugestie pentru treizeci de zile, cine o aprobă și ce dovedește livrarea. Dacă are nevoie de explicația ta orală, revizuiește pachetul. Lecția următoare transformă aceste decizii în structura repository-ului și limite de revizuire.
 
-## Depanare și backout
+## Depanare și revenire la starea anterioară {#depanare-și-backout}
 
 **Owner-i în conflict:** restrânge domeniile de autoritate înainte de conectarea instrumentelor. **Date private neașteptate:** oprește-te, restricționează recordul și urmează procesul de incidente al organizației. **Permisiuni indisponibile:** folosește pista GitHub sau obține un sandbox de lucru aprobat.
 
-**Backout:** dezactivează adaptoarele și conectorii pilotului, arhivează schițele și lasă politica de producție neschimbată. Șterge artefactele sintetice numai după revizuirea owner-ului și după perioada declarată de păstrare a dovezilor. Păstrează dovezile testelor eșuate.
+**Revenire.** Dezactivează adaptoarele și conectorii pilotului, arhivează schițele și lasă politica de producție neschimbată. Șterge artefactele sintetice numai după revizuirea owner-ului și după perioada declarată de păstrare a dovezilor. Păstrează dovezile testelor eșuate.
 
 ## Exercițiu și autoverificare
 

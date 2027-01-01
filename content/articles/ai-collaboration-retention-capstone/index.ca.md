@@ -289,11 +289,11 @@ Marca el requisit d’aprovació de dues persones com a `Failed` i la publicaci�
 
 **Comprovació de compleció:** els dos paquets superen la reconstrucció independent, els casos aplicables tenen evidència observada i els controls pendents continuen visibles. Si només completes GitHub, informa de compleció parcial.
 
-## Resolució de problemes i backout
+## Resolució de problemes i reversió {#resolució-de-problemes-i-backout}
 
 **Només evidència del camí feliç:** repeteix les proves de denegació i interrupció. **Rols solapats:** declara-ho i repeteix amb usuaris separats. **Controls de pla absents:** atura’t i obtén un sandbox aprovat.
 
-**Backout:** restaura la línia base amb PR revisats i edicions de Confluence, revoca integracions temporals, arxiva l’evidència Jira i fes la neteja sintètica aprovada després de conservar l’evidència. Preserva l’historial de recuperació.
+**Reversió.** restaura la línia base amb PR revisats i edicions de Confluence, revoca integracions temporals, arxiva l’evidència Jira i fes la neteja sintètica aprovada després de conservar l’evidència. Preserva l’historial de recuperació.
 
 ## Crea la decisió de desplegament
 
