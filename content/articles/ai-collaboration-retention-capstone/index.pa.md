@@ -274,24 +274,24 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 
 ## ਸੀਮਿਤ ਫੈਸਲਾ ਲਿਖੋ
 
-**ਉਪਯੋਗੀ closing decision ਅਗਲੇ pilot ਦਾ ਨਾਮ ਦਿੰਦਾ ਹੈ**, unrestricted rollout ਦਾ ਨਹੀਂ। ਉਦਾਹਰਨ ਲਈ ਉਹੀ roles ਅਤੇ direct lookup route ਵਰਤਦਿਆਂ ਹੋਰ synthetic export setting ਚੁਣੋ, ਜਦਕਿ real data ਅਤੇ automated publication ਨੂੰ scope ਤੋਂ ਬਾਹਰ ਰੱਖੋ।
+**ਅਗਲੀ ਸੀਮਤ ਅਜ਼ਮਾਇਸ਼ ਦਾ ਘੇਰਾ ਤੈਅ ਕਰੋ।** ਮਿਸਾਲ ਵਜੋਂ ਉਹੀ ਭੂਮਿਕਾਵਾਂ ਅਤੇ ਜਾਣਕਾਰੀ ਸਿੱਧੀ ਲੱਭਣ ਦਾ ਤਰੀਕਾ ਰੱਖ ਕੇ ਬਣਾਵਟੀ ਡਾਟਾ ਨਿਰਯਾਤ ਕਰਨ ਦੀ ਕੋਈ ਹੋਰ ਸੈਟਿੰਗ ਚੁਣੋ। ਅਸਲ ਡਾਟਾ ਅਤੇ ਸਵੈਚਾਲਿਤ ਪ੍ਰਕਾਸ਼ਨ ਇਸ ਅਜ਼ਮਾਇਸ਼ ਦੇ ਘੇਰੇ ਤੋਂ ਬਾਹਰ ਰੱਖੋ।
 
-| Decision element | ਲੋੜੀਂਦਾ ਵੇਰਵਾ |
+| ਫ਼ੈਸਲੇ ਦਾ ਹਿੱਸਾ | ਲੋੜੀਂਦਾ ਵੇਰਵਾ |
 |---|---|
-| **Scope** | ਇੱਕ ਅਗਲਾ ਬਦਲਾਅ ਅਤੇ ਉਸਦੀਆਂ ਸਪਸ਼ਟ exclusions |
-| **ਸਬੂਤ** | Supported cases ਅਤੇ unresolved failures |
-| **Controls** | Platform-enforced ਅਤੇ procedural requirements ਵੱਖਰੇ |
-| **Owners** | ਹਰ ਬਾਕੀ gap ਲਈ accountable role |
-| **Runtime gap** | Untested deletion/deployment behavior |
-| **Stop conditions** | Missing access, changed authority, unauthorized publication |
+| **ਘੇਰਾ** | ਅਗਲਾ ਇੱਕ ਬਦਲਾਅ ਅਤੇ ਸਪਸ਼ਟ ਤੌਰ ’ਤੇ ਬਾਹਰ ਰੱਖੀਆਂ ਚੀਜ਼ਾਂ |
+| **ਸਬੂਤ** | `Supported` ਫ਼ੈਸਲੇ ਵਾਲੇ ਮਾਮਲੇ ਅਤੇ ਬਾਕੀ ਅਸਫਲਤਾਵਾਂ |
+| **ਨਿਯੰਤਰਣ** | ਪਲੇਟਫਾਰਮ ਵੱਲੋਂ ਲਾਗੂ ਨਿਯਮ ਅਤੇ ਕਾਰਜਵਿਧੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਵੱਖਰੀਆਂ ਲਿਖੋ |
+| **ਜ਼ਿੰਮੇਵਾਰ** | ਹਰ ਬਾਕੀ ਘਾਟ ਲਈ ਜਵਾਬਦੇਹ ਭੂਮਿਕਾ |
+| **ਚੱਲਣ ਵੇਲੇ ਦੀ ਘਾਟ** | ਡਾਟਾ ਮਿਟਾਉਣ ਜਾਂ ਤਾਇਨਾਤੀ ਦਾ ਵਿਹਾਰ ਜਿਸ ਦੀ ਜਾਂਚ ਅਜੇ ਬਾਕੀ ਹੈ |
+| **ਰੁਕਣ ਦੀਆਂ ਸ਼ਰਤਾਂ** | ਪਹੁੰਚ ਦੀ ਘਾਟ, ਅਧਿਕਾਰ ਵਿੱਚ ਬਦਲਾਅ ਜਾਂ ਬਿਨਾਂ ਮਨਜ਼ੂਰੀ ਪ੍ਰਕਾਸ਼ਨ |
 
-**Completion check:** ਦੋਵੇਂ run packages independent reconstruction ਤੋਂ ਬਚੇ ਰਹਿਣ, ਲਾਗੂ failure cases ਲਈ observed evidence ਹੋਵੇ ਅਤੇ unresolved controls ਦਿਖਦੇ ਰਹਿਣ। ਜੇ ਸਿਰਫ਼ GitHub track ਪੂਰਾ ਹੈ, ਤਾਂ partial course completion report ਕਰੋ। Mixed track ਵੀ ਅਜਿਹਾ ਹੀ ਵਰਤੇਗਾ, ਇਹ ਨਾ ਮੰਨੋ।
+**ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਜਾਂਚ।** ਸੁਤੰਤਰ ਸਮੀਖਿਅਕ ਦੋਵੇਂ ਅਜ਼ਮਾਇਸ਼ਾਂ ਦੇ ਸਬੂਤਾਂ ਤੋਂ ਨਤੀਜੇ ਮੁੜ ਤਿਆਰ ਕਰੇ। ਅਸਫਲਤਾ ਵਾਲੇ ਹਰ ਲਾਗੂ ਮਾਮਲੇ ਦੇ ਨਿਰੀਖਣ ਦਾ ਸਬੂਤ ਰੱਖੋ ਅਤੇ ਬਾਕੀ ਨਿਯੰਤਰਣਾਂ ਦੀ ਪਛਾਣ ਕਰੋ। ਜੇ ਸਿਰਫ਼ GitHub ਵਾਲਾ ਰਾਹ ਪੂਰਾ ਹੈ, ਤਾਂ ਅੰਸ਼ਕ ਨਤੀਜਾ ਦਰਜ ਕਰੋ ਅਤੇ ਮਿਲੇ-ਜੁਲੇ ਰਾਹ ਦੀ ਵੱਖਰੀ ਜਾਂਚ ਕਰੋ।
 
 ## ਸਮੱਸਿਆ-ਨਿਵਾਰਣ ਅਤੇ ਵਾਪਸੀ ਦੀ ਪ੍ਰਕਿਰਿਆ
 
-**ਸਿਰਫ਼ happy-path evidence:** denial ਅਤੇ interruption tests ਦੁਬਾਰਾ ਚਲਾਓ। **Overlapping roles:** ਦੱਸੋ ਅਤੇ ਵੱਖਰੇ users ਨਾਲ ਦੁਹਰਾਓ। **Missing plan controls:** ਰੁਕੋ ਅਤੇ approved sandbox ਲਵੋ।
+**ਜੇ ਸਿਰਫ਼ ਸਫਲ ਜਾਂਚ ਦਾ ਸਬੂਤ ਮਿਲੇ** ਤਾਂ ਪਹੁੰਚ ਰੱਦ ਹੋਣ ਅਤੇ ਕੰਮ ਵਿੱਚ ਰੁਕਾਵਟ ਦੀਆਂ ਜਾਂਚਾਂ ਮੁੜ ਚਲਾਓ। **ਜੇ ਇੱਕ ਵਿਅਕਤੀ ਕਈ ਭੂਮਿਕਾਵਾਂ ਨਿਭਾਏ** ਤਾਂ ਇਹ ਦਰਜ ਕਰੋ ਅਤੇ ਵੱਖਰੇ ਵਰਤੋਂਕਾਰਾਂ ਨਾਲ ਜਾਂਚ ਦੁਹਰਾਓ। **ਜੇ ਗਾਹਕੀ ਵਿੱਚ ਲੋੜੀਂਦਾ ਨਿਯੰਤਰਣ ਨਾ ਹੋਵੇ** ਤਾਂ ਰੁਕੋ ਅਤੇ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਵਾਤਾਵਰਣ ਲਵੋ।
 
-**Backout:** reviewed PRs ਅਤੇ Confluence edits ਰਾਹੀਂ baseline ਬਹਾਲ ਕਰੋ, temporary integrations revoke ਕਰੋ, Jira evidence archive ਕਰੋ ਅਤੇ evidence retention ਤੋਂ ਬਾਅਦ owner-approved synthetic cleanup ਕਰੋ। recovery history ਸੰਭਾਲੋ।
+**ਪਿਛਲੀ ਸਥਿਤੀ ਬਹਾਲ ਕਰੋ।** ਸਮੀਖਿਆ ਕੀਤੀਆਂ ਪੁਲ ਬੇਨਤੀਆਂ ਅਤੇ Confluence ਸੋਧਾਂ ਰਾਹੀਂ ਪਹਿਲੀ ਸਥਿਤੀ ਬਹਾਲ ਕਰੋ। ਆਰਜ਼ੀ ਜੋੜਾਂ ਦੀ ਪਹੁੰਚ ਰੱਦ ਕਰੋ ਅਤੇ Jira ਦੇ ਸਬੂਤ ਸੰਭਾਲੋ। ਸਬੂਤ ਸੰਭਾਲਣ ਦੀ ਮਿਆਦ ਪੂਰੀ ਹੋਣ ਮਗਰੋਂ ਮਾਲਕ ਦੀ ਮਨਜ਼ੂਰੀ ਨਾਲ ਬਣਾਵਟੀ ਡਾਟਾ ਹਟਾਓ। ਬਹਾਲੀ ਦਾ ਰਿਕਾਰਡ ਰੱਖੋ।
 
 ## ਪੜਾਅਵਾਰ ਰੋਲਆਉਟ ਬਾਰੇ ਫੈਸਲਾ ਤਿਆਰ ਕਰੋ
 
