@@ -1,10 +1,10 @@
 ---
-title: "Linux+ XK0-006 System Management"
+title: "Linux+ XK0-006 System Management and Network Evidence"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Master Linux system management for the CompTIA Linux+ XK0-006 exam. Learn file management, storage and LVM, networking, processes, systemd services, package management, users, cron, and boot loaders with real command examples."
+description: "Practice Linux system management for XK0-006. Work with storage, services, packages, and NetworkManager inventory across releases."
 genre: ["CompTIA Linux+ Course", "Linux System Administration", "System Management", "Storage Management", "Linux Networking", "Process Management", "systemd", "Package Management", "Linux Certification", "DevOps"]
 tags: ["CompTIA Linux+", "XK0-006", "system management", "LVM", "systemd", "file management", "storage", "partitions", "networking", "processes", "cron", "package management", "dnf", "apt", "GRUB2", "kernel modules", "user management", "fstab"]
 cover: "/img/cover/comptia-linux-system-management-illustration.webp"
@@ -355,6 +355,14 @@ An inventory report lists `nmconnect`. Keep that spelling when citing the [XK0-0
 | Active profile report shows a different profile on the device | Evidence of the active connection at the time of collection. Compare its profile ID and device with the saved profile inventory. |
 
 **Worked disposition.** Record `lab-secondary` as saved and the other profile as active. Identify the selector by its upstream name in your notes. Request the original executable path and package ownership before attributing a local entry labeled `nmconnect`. The CompTIA objective supplies the study label without identifying an executable or a file format.
+
+#### Match the connection editor to the installed release {#check-networkmanager-package-ownership}
+
+A supplied Debian 13 amd64 inventory has a ticket labeled `nmconnect`. Its package record lists `/usr/bin/nm-connection-editor` under `nm-connection-editor`. An older Debian 11 amd64 inventory lists the same executable under `network-manager-gnome`. Which tool does the recorded path identify?
+
+Record the graphical connection editor in both inventories and keep each package name with its Debian release and architecture. The package record identifies the installed file. Use the active connection report for evidence of what the device was using. Keep the exam label tied to the CompTIA outline until the issuer identifies it.
+
+[Debian 13 file list](https://packages.debian.org/trixie/amd64/nm-connection-editor/filelist) · [Debian 11 file list](https://packages.debian.org/bullseye/amd64/network-manager-gnome/filelist) · [Graphical editor manual](https://manpages.debian.org/trixie/nm-connection-editor/nm-connection-editor.1.en.html)
 
 ### Compare local listeners and remote service records (1.4)
 

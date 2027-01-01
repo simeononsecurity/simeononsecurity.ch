@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Linux+ XK0-006: Admin Labs and Audit Cases"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Study 29 Linux+ XK0-006 objectives with Ubuntu labs, Python automation, and audit cases on patches, service exposure, and media sanitization."
@@ -96,7 +96,7 @@ Compare [local listeners and remote service records](/linux-plus/linux-system-ma
 
 Use the [security audit case](/linux-plus/linux-security/#reconcile-three-security-audit-reports) to decide whether a patched package is running and whether a management listener respects the approved network boundary.
 
-Review [NetworkManager objective 1.4 terminology](/linux-plus/linux-system-management/#identify-the-networkmanager-selector-and-profile) before comparing a saved profile with an active connection.
+Review [NetworkManager objective 1.4 terminology](/linux-plus/linux-system-management/#identify-the-networkmanager-selector-and-profile) before comparing a saved profile with an active connection. [Match the connection editor to the installed release](/linux-plus/linux-system-management/#check-networkmanager-package-ownership) when recording package ownership.
 
 ## Check Your Work
 
