@@ -198,6 +198,11 @@ ______
 
 Zusammenfassend lässt sich sagen, dass das Verständnis der Netzwerkgrundlagen entscheidend für den Aufbau und die Wartung zuverlässiger und effizienter Netzwerkinfrastrukturen ist. Das **OSI-Modell** bietet einen Rahmen, um zu verstehen, wie Daten über verschiedene Netzwerkschichten übertragen und verarbeitet werden. Darüber hinaus hilft das Wissen über **Netztopologien** beim Entwurf von Netzwerken, die bestimmte Anforderungen an Skalierbarkeit, Fehlertoleranz und Kosteneffizienz erfüllen. Indem wir uns mit verschiedenen **Netzwerktypen**, **virtuellen Netzkonzepten** und **Provider-Links** vertraut machen, können wir bei der Einrichtung und Verwaltung von Netzen fundierte Entscheidungen treffen.
 
+Referenzen:
+- [Cisco-Referenz zum OSI-Modell](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Wie das Internet funktioniert, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Prüfungsziele zu Topologie und Verkehrsrichtung
 
 Im dreistufigen Campusnetz binden Zugangsswitches Endgeräte an. Verteilungsswitches bündeln Zugänge und setzen Richtlinien um. Der Kern transportiert Daten schnell. Ein zusammengefasster Kern vereint Verteilung und Kern. Bei Spine-Leaf verbindet sich jeder Leaf mit jedem Spine. So wird Ost-West-Verkehr zwischen Servern planbar. Nord-Süd-Verkehr verbindet Rechenzentrum und externe Netze. Bei Hub-and-Spoke läuft Zweigstellenverkehr über einen zentralen Knoten. Ein vermaschtes Netz bietet mehrere Wege, erhöht aber Verbindungs- und Verwaltungskosten. Vergleichen Sie im Diagramm Ausfallbereiche, Verkehrswege und Wachstumsbedarf.
@@ -215,11 +220,6 @@ PC-A fordert über R1 eine Seite von SRV1 an. Die Verkabelung bildet um jeden Zu
 **Diagnose prüfen.** Der Browser erhält eine HTTP-Erfolgsmeldung, zeigt aber unlesbare Zeichen. Vergleichen Sie zuerst angegebene und tatsächliche Textkodierung. Die OSI-Darstellungsschicht beschreibt diese Funktion auch dann, wenn die Anwendung selbst dekodiert.
 
 **Zwei Beobachtungen unterscheiden (1.1).** Ein Switch meldet beim Empfang acht neue FCS-Fehler. Bei diesen Rahmen ist die Integritätsprüfung fehlgeschlagen. Vergleichen Sie die Zähler an beiden Enden und prüfen Sie die Verbindung, bevor Sie die Ursache bestimmen. Der vorliegende UDP-Header enthält Portnummern, Länge und Prüfsumme. Ein Feld für die Sequenznummer fehlt bei UDP grundsätzlich. Prüfen Sie gegebenenfalls die Metadaten der Anwendung zur Reihenfolge, bevor Sie auf eine vertauschte Nachrichtenfolge schließen.
-
-Referenzen:
-- [Cisco-Referenz zum OSI-Modell](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [Wie das Internet funktioniert, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Nächste Schritte {#next-steps}
 

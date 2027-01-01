@@ -198,6 +198,11 @@ ______
 
 En conclusión, comprender los fundamentos de las redes es crucial para construir y mantener infraestructuras de red fiables y eficientes. El **modelo OSI** proporciona un marco para comprender cómo se transmiten y procesan los datos a través de las diferentes capas de la red. Además, el conocimiento de las **topologías de red** ayuda a diseñar redes que cumplan requisitos específicos de escalabilidad, tolerancia a fallos y rentabilidad. Si nos familiarizamos con los distintos **tipos de red**, los **conceptos de red virtual** y los **enlaces de proveedor**, podremos tomar decisiones fundamentadas a la hora de configurar y gestionar redes.
 
+Referencias:
+- [Referencia del modelo OSI de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Cómo funciona Internet, Universidad de Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Objetivos del examen sobre topología y dirección del tráfico
 
 En un campus de tres niveles, los conmutadores de acceso conectan equipos, los de distribución agregan accesos y aplican políticas y el núcleo ofrece tránsito rápido. Un núcleo colapsado combina distribución y núcleo. En una arquitectura de hojas y espinas, cada hoja conecta con cada espina, lo que facilita prever el tráfico este-oeste entre servidores. El tráfico norte-sur cruza entre el centro de datos y redes externas. Una topología radial concentra el tráfico de sucursales en un nodo central. La malla ofrece varias rutas con más costes de enlaces y gestión. Al interpretar un diagrama, compara dominios de fallo, recorridos y necesidades de crecimiento.
@@ -215,11 +220,6 @@ PC-A solicita una página a SRV1 por R1. El cableado forma una **estrella** alre
 **Comprueba el diagnóstico.** El navegador recibe una respuesta HTTP de éxito pero muestra caracteres ilegibles. Compara primero la codificación declarada con la real. La capa de presentación OSI describe esta función aunque la aplicación decodifique el texto.
 
 **Distingue dos observaciones (1.1).** Un conmutador registra ocho errores FCS nuevos en recepción. Estos errores indican fallos en la comprobación de integridad. Compara los contadores de ambos extremos e inspecciona el enlace antes de atribuir el fallo a una causa. La cabecera UDP del ejemplo contiene puertos, longitud y suma de comprobación. Es normal que carezca de campo de secuencia. Antes de concluir que los mensajes llegaron desordenados, consulta los metadatos de secuencia de la aplicación, si existen.
-
-Referencias:
-- [Referencia del modelo OSI de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [Cómo funciona Internet, Universidad de Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Próximos pasos {#next-steps}
 

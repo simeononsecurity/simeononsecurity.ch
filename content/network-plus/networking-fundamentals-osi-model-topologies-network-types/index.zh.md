@@ -198,6 +198,11 @@ ______
 
 总之，了解网络基础知识对于构建和维护可靠高效的网络基础设施至关重要。**OSI 模型**为理解数据如何在不同网络层之间传输和处理提供了一个框架。此外，**网络拓扑**的知识有助于设计符合可扩展性、容错性和成本效益等特定要求的网络。通过熟悉各种**网络类型**、**虚拟网络概念**和**提供商链接**，我们可以在建立和管理网络时做出明智的决策。
 
+参考资料
+- [Cisco 的 OSI 模型参考资料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [互联网如何运行（斯坦福大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## 考试要点：拓扑与流量方向
 
 在三层园区网络中，接入交换机连接终端，汇聚交换机汇总接入链路并执行策略，核心设备负责快速转发。折叠核心合并汇聚和核心功能。在脊叶架构中，每台叶交换机连接每台脊交换机，使服务器之间的东西向流量更易预测。南北向流量往返于数据中心与外部网络之间。中心辐射型拓扑让分支流量经过中心节点。网状拓扑提供多条路径，也增加链路和管理成本。读图时比较故障域、流量路径和扩展需求。
@@ -215,11 +220,6 @@ PC-A 经 R1 向 SRV1 请求网页。布线以每台接入交换机为中心形�
 **核对诊断。** 浏览器收到 HTTP 成功应答却显示乱码。先比较声明的文本编码与实际编码。即使由应用程序解码，这项功能仍属于 OSI 表示层。
 
 **区分两项观察结果（1.1）。** 交换机报告接收端新增了 8 次 FCS 错误，表明这些帧未通过完整性校验。判断原因前，先比较链路两端的计数器并检查链路。给出的 UDP 首部包含端口号、长度和校验和。没有序列号字段属于正常情况。如果应用程序提供了表示消息顺序的元数据，请先查看这些数据，再判断消息是否乱序到达。
-
-参考资料
-- [Cisco 的 OSI 模型参考资料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [互联网如何运行（斯坦福大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 后续学习 {#next-steps}
 

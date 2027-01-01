@@ -198,6 +198,11 @@ ______
 
 Tot besluit: inzicht in netwerkfundamenten is cruciaal voor het bouwen en onderhouden van betrouwbare en efficiënte netwerkinfrastructuren. Het **OSI-model** biedt een kader om te begrijpen hoe gegevens over verschillende netwerklagen worden verzonden en verwerkt. Daarnaast helpt kennis van **netwerktopologieën** bij het ontwerpen van netwerken die voldoen aan specifieke eisen voor schaalbaarheid, fouttolerantie en kostenefficiëntie. Door vertrouwd te raken met verschillende **netwerktypes**, **virtuele netwerkconcepten** en **providerlinks** kunnen we weloverwogen beslissingen nemen bij het opzetten en beheren van netwerken.
 
+Referenties:
+- [Cisco-overzicht van het OSI-model](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Hoe internet werkt, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Examendoelen voor topologie en verkeersrichting
 
 In een campusnetwerk met drie lagen verbinden toegangsswitches eindapparaten, bundelen distributieswitches de toegang en passen ze beleid toe, en verzorgt de kern snel transport. Een samengevoegde kern combineert distributie en kern. In een blad-ruggengraatstructuur verbindt elk blad met elke ruggengraatswitch. Zo wordt oost-westverkeer tussen servers voorspelbaar. Noord-zuidverkeer loopt tussen het datacentrum en externe netwerken. Een naaf-en-spaakstructuur leidt vestigingsverkeer via een centraal knooppunt. Een maasnetwerk biedt meerdere paden maar verhoogt verbindings- en beheerkosten. Vergelijk in het diagram storingsdomeinen, verkeerspaden en groeibehoeften.
@@ -215,11 +220,6 @@ PC-A vraagt via R1 een pagina op van SRV1. De bekabeling vormt een **ster** rond
 **Toets je diagnose.** Een browser krijgt een succesvolle HTTP-reactie maar toont onleesbare tekens. Vergelijk eerst de opgegeven tekstcodering met de werkelijke codering. De OSI-presentatielaag beschrijft deze functie, ook als de toepassing zelf decodeert.
 
 **Houd twee waarnemingen uit elkaar (1.1).** Een switch meldt acht nieuwe FCS-fouten bij ontvangst. Deze fouten wijzen op mislukte integriteitscontroles. Vergelijk de tellers aan beide uiteinden en inspecteer de verbinding voordat je de oorzaak vaststelt. De meegeleverde UDP-kop bevat poortnummers, lengte en controlesom. Het ontbreken van een veld voor het volgnummer is normaal. Controleer eerst of de toepassing metadata over de volgorde bijhoudt en raadpleeg die voordat je concludeert dat berichten in de verkeerde volgorde aankwamen.
-
-Referenties:
-- [Cisco-overzicht van het OSI-model](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [Hoe internet werkt, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Volgende stappen {#next-steps}
 

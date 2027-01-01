@@ -198,6 +198,11 @@ ______
 
 Podsumowując, zrozumienie podstaw sieci ma kluczowe znaczenie dla budowania i utrzymywania niezawodnej i wydajnej infrastruktury sieciowej. Model **OSI** zapewnia ramy do zrozumienia, w jaki sposób dane są przesyłane i przetwarzane w różnych warstwach sieci. Dodatkowo, znajomość ** topologii sieci** pomaga w projektowaniu sieci, które spełniają określone wymagania dotyczące skalowalności, odporności na awarie i efektywności kosztowej. Zapoznając się z różnymi **typami sieci**, **koncepcjami sieci wirtualnych** i **łączami dostawców**, możemy podejmować świadome decyzje podczas konfigurowania i zarządzania sieciami.
 
+Odniesienia:
+- [Model OSI według Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Jak działa Internet, Uniwersytet Stanforda](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Cele egzaminu dotyczące topologii i kierunku ruchu
 
 W sieci kampusowej o trzech warstwach przełączniki dostępowe łączą urządzenia końcowe, dystrybucyjne agregują dostęp i stosują zasady, a rdzeń zapewnia szybki tranzyt. Rdzeń scalony łączy dystrybucję z rdzeniem. W układzie liść-kręgosłup każdy przełącznik liścia łączy się z każdym przełącznikiem szkieletowym, co ułatwia przewidywanie ruchu wschód-zachód między serwerami. Ruch północ-południe łączy centrum danych z sieciami zewnętrznymi. Układ promienisty prowadzi ruch oddziałów przez centralny węzeł. Siatka zapewnia wiele ścieżek, ale podnosi koszty łączy i zarządzania. Na schemacie porównaj domeny awarii, ścieżki ruchu i potrzeby rozbudowy.
@@ -215,11 +220,6 @@ PC-A żąda strony z SRV1 przez R1. Okablowanie tworzy **gwiazdę** wokół każ
 **Sprawdź diagnozę.** Przeglądarka otrzymuje potwierdzenie sukcesu HTTP, ale wyświetla nieczytelne znaki. Najpierw porównaj deklarowane i rzeczywiste kodowanie tekstu. Warstwa prezentacji OSI opisuje tę funkcję także wtedy, gdy tekst dekoduje aplikacja.
 
 **Rozróżnij dwie obserwacje (1.1).** Przełącznik zgłasza osiem nowych błędów FCS przy odbiorze. Oznaczają one nieudaną kontrolę integralności. Zanim ustalisz przyczynę, porównaj liczniki na obu końcach łącza i sprawdź stan łącza. Podany nagłówek UDP zawiera numery portów, długość i sumę kontrolną. Brak pola numeru sekwencyjnego jest normalny. Zanim uznasz, że wiadomości dotarły w złej kolejności, sprawdź metadane aplikacji dotyczące kolejności, jeśli są dostępne.
-
-Odniesienia:
-- [Model OSI według Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [Jak działa Internet, Uniwersytet Stanforda](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Następne kroki {#next-steps}
 

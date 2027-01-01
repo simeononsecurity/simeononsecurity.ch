@@ -198,6 +198,11 @@ ______
 
 În concluzie, înțelegerea fundamentelor rețelelor este crucială pentru construirea și menținerea unor infrastructuri de rețea fiabile și eficiente. Modelul **OSI** oferă un cadru pentru înțelegerea modului în care datele sunt transmise și procesate pe diferite straturi de rețea. În plus, cunoașterea **topologiilor de rețea** ajută la proiectarea rețelelor care îndeplinesc cerințe specifice de scalabilitate, toleranță la erori și eficiență a costurilor. Prin familiarizarea cu diferite **tipuri de rețele**, **concepte de rețea virtuală** și **legături de furnizor**, putem lua decizii în cunoștință de cauză atunci când configurăm și gestionăm rețele.
 
+Referințe:
+- [Modelul OSI prezentat de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
+- [Cum funcționează internetul, Universitatea Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Obiective de examen privind topologia și direcția traficului
 
 Într-un campus cu trei niveluri, comutatoarele de acces conectează terminale, cele de distribuție agregă accesul și aplică politici, iar nucleul asigură tranzit rapid. Un nucleu consolidat reunește distribuția cu nucleul. În arhitectura cu frunze și coloane, fiecare frunză se conectează la fiecare coloană, făcând previzibil traficul est-vest între servere. Traficul nord-sud trece între centrul de date și rețelele externe. O topologie radială trimite traficul filialelor printr-un nod central. O plasă oferă căi multiple, dar crește costurile legăturilor și administrării. Pe diagramă compară domeniile de avarie, traseele și cerințele de extindere.
@@ -215,11 +220,6 @@ PC-A solicită o pagină de la SRV1 prin R1. Cablarea formează o **stea** în j
 **Verifică diagnosticul.** Navigatorul primește un răspuns HTTP de succes, dar afișează caractere ilizibile. Compară întâi codarea declarată cu cea reală. Nivelul de prezentare OSI descrie această funcție chiar dacă aplicația face decodarea.
 
 **Deosebește două observații (1.1).** Un comutator raportează opt erori FCS noi la recepție. Aceste erori indică verificări de integritate eșuate. Compară contoarele de la ambele capete și inspectează legătura înainte de a stabili cauza. Antetul UDP din exemplu conține porturile, lungimea și suma de control. Absența unui câmp pentru numărul de secvență este normală. Înainte de a concluziona că mesajele au sosit în altă ordine, verifică metadatele aplicației privind ordinea mesajelor, dacă există.
-
-Referințe:
-- [Modelul OSI prezentat de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
-- [Cum funcționează internetul, Universitatea Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Pașii următori {#next-steps}
 
