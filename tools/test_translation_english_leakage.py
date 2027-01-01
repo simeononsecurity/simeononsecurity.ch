@@ -1414,6 +1414,44 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 1: a"],
         )
 
+    def test_preserves_lab_identifiers_only_in_their_source_aligned_cells(self):
+        source = (
+            "| Lab name | Packet Tracer device | Quantity |\n"
+            "| --- | --- | --- |\n"
+            "| **SRV1** | Server-PT | 1 |\n"
+            "| **PC-A, PC-B** | PC-PT | 2 |\n\n"
+            "| Run | Observations during the fault |\n"
+            "| --- | --- |\n"
+            "| **A** | A description |\n\n"
+            "| Label |\n| --- |\n| A |\n"
+        )
+        target = (
+            "| Nom du labo | Appareil Packet Tracer | Nombre |\n"
+            "| --- | --- | --- |\n"
+            "| **SRV1** | Server-PT | 1 |\n"
+            "| **PC-A、PC-B** | PC-PT | 2 |\n\n"
+            "| Essai | Observations de la panne |\n"
+            "| --- | --- |\n"
+            "| **A** | Résultat observé |\n\n"
+            "| Étiquette |\n| --- |\n| A |\n"
+        )
+        self.assertEqual(
+            copied_english_table_cells(source, target, "fr"),
+            ["table 3, row 2, cell 1: a"],
+        )
+        copied = target.replace(
+            "| **A** | Résultat observé |",
+            "| **A** | A description |\n| **A** | Autre résultat |",
+        )
+        self.assertEqual(
+            copied_english_table_cells(source, copied, "bn"),
+            [
+                "table 2, row 2, cell 2: a description",
+                "table 2, row 3, cell 1: a",
+                "table 3, row 2, cell 1: a",
+            ],
+        )
+
     def test_accepts_openrouter_endpoint_ids_only_in_their_table_context(self):
         source = (
             "| Illustrative endpoint | Input price | Output price |\n"

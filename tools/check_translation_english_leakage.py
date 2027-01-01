@@ -2393,6 +2393,12 @@ TABLE_FIXED_NAMES = {
     "n a bigquery dataplex",
     "cloud platform and infrastructure data management and analytics",
 }
+NETWORK_LAB_TABLE_IDENTIFIERS = {
+    ("lab name", "packet tracer device", "quantity"): {"Server-PT", "PC-A, PC-B"},
+    ("device port", "connected port", "role"): {"PC-A F0"},
+    ("endpoint", "ipv4 address", "mask", "gateway", "dns"): {"PC-A"},
+    ("run", "observations during the fault"): {"A", "B", "C"},
+}
 
 
 def windows_path_only_table_cell(cell: str) -> bool:
@@ -2502,9 +2508,24 @@ def copied_english_table_cells(
     source_labels = {normalize(cell) for cell in source_cells}
     source_code_cells = {cell for cell in source_cells if fixed_code_table_cell(cell)}
     for table_index, target_table in enumerate(target_tables, start=1):
+        source_table = source_tables[table_index - 1] if table_index <= len(source_tables) else []
+        lab_identifiers = NETWORK_LAB_TABLE_IDENTIFIERS.get(
+            tuple(normalize(cell) for cell in source_table[0]) if source_table else (),
+            set(),
+        )
+        aligned_lab_cells = {
+            (row_index, cell_index, cell.strip("*`"))
+            for row_index, row in enumerate(source_table[1:], start=2)
+            for cell_index, cell in enumerate(row, start=1)
+            if cell.strip("*`") in lab_identifiers
+        }
         for row_index, target_row in enumerate(target_table, start=1):
             for cell_index, target_cell in enumerate(target_row, start=1):
                 if target_cell in source_code_cells or windows_path_only_table_cell(target_cell):
+                    continue
+                if aligned_lab_cells and (
+                    row_index, cell_index, re.sub(r"[,、，]\s*", ", ", target_cell.strip("*`")),
+                ) in aligned_lab_cells:
                     continue
                 normalized = normalize(target_cell)
                 words = normalized.split()

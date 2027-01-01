@@ -735,6 +735,10 @@ Latin product names, fixed identifiers, literal data and runtime output.
 
 #### Table cells
 
+- Keep Packet Tracer device names, network lab endpoints, port identifiers and
+  run labels in the corresponding source-aligned cells. The checker recognizes
+  reviewed Network+ inventory, port map, endpoint and fault record identifiers.
+  Translate adjacent role descriptions and fault observations.
 - Inspect the source-aligned row for every `English_reader_table_cell_copy`
   before approval. Strict checks block source-matched descriptive cells such
   as `Split strategy` and `Layer split`. Manually review all other queued cells.
