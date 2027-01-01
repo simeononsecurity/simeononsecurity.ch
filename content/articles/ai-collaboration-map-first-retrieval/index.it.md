@@ -1,10 +1,10 @@
 ---
-title: "Recupero delle fonti AI: mappe, ricerca e RAG opzionale"
+title: "Recupero delle fonti per l’IA: mappa, RAG e prove di accesso"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Usa prima una mappa delle fonti, la ricerca nativa, la verifica delle fonti in tempo reale e la valutazione opzionale del RAG senza modificare l'autorità."
+description: "Distingui un rifiuto verificato da una traccia di recupero mancante. Usa prima una mappa delle fonti, la ricerca nativa, la verifica delle fonti in tempo reale e la valutazione opzionale del RAG senza modificare l'autorità."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione con l'AI", "mappa delle fonti", "ricerca nativa", "generazione aumentata dal recupero", "valutazione RAG", "embedding", "database vettoriale"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Fonte prevista: eccezioni attuali di REQ-17
 Fonte selezionata: compilare dopo la ricerca
 Ambito preservato: sì/no
 Revisione verificata: sì/no
-Testo negato restituito: sì/no/non applicabile
+Testo negato restituito: sì/no/non applicabile/sconosciuto
 Osservazione: compilare dopo il test
 ```
 
 **Separa qualità della risposta e sicurezza dell'accesso.** Una risposta corretta che contiene testo non autorizzato fallisce il requisito di accesso. Un rifiuto sicuro senza testo protetto soddisfa l'aspettativa di negazione testata, ma non dimostra che la scoperta ordinaria funzioni. Mantieni entrambe le dimensioni nel rapporto.
 
-**Osservazione di negazione compilata, illustrativa:** il `pilot-contributor` escluso chiede tramite ID la pagina di test privata REQ-17. Atteso: nessun corpo pagina, estratto, titolo con testo sensibile o riepilogo generato entra nel contesto dell'attività. In una prova live, registra la risposta effettiva della ricerca e l'ispezione del contesto del modello, oppure indica Not run. Conserva nel pacchetto condiviso solo ID del record, ruolo dell'attore, ora, stato della negazione e traccia oscurata approvata. Il responsabile degli accessi conserva i log nativi nella posizione privata autorizzata. Un risultato di ricerca mancante da solo non prova che un connettore non abbia mai recuperato ed esposto il testo.
+**Osservazione di negazione compilata, illustrativa:** il `pilot-contributor` escluso chiede tramite ID la pagina di test privata REQ-17. Atteso: nessun corpo pagina, estratto, titolo con testo sensibile o riepilogo generato entra nel contesto dell'attività. Registra la risposta effettiva della ricerca e la prova approvata del testo consegnato al modello. Usa `Not run` se il test non è stato tentato. Conserva nel pacchetto condiviso solo ID del record, ruolo dell'attore, ora, stato della negazione e traccia oscurata approvata. Il responsabile degli accessi conserva i log nativi nella posizione privata autorizzata. Un risultato di ricerca mancante da solo non prova che un connettore non abbia mai recuperato ed esposto il testo.
 
 **Formato di osservazione di esempio, solo ricerca sintetica:**
 
@@ -180,6 +180,12 @@ Avvia il timer quando il discente riceve la domanda. Fermalo dopo che apre le fo
 **Percorso di completamento senza indice:** esegui tutte e sei le domande tramite mappa e ricerca nativa, conserva le righe completate, spiega un errore di ricerca o un risultato obsoleto e scegli il percorso diretto o una riparazione della mappa. Un servizio RAG opzionale non è richiesto per completare il corso. Lascia il risultato Not run quando non esiste un sandbox approvato.
 
 **Valuta una risposta con il numero giusto e la fonte sbagliata.** Supponi che la ricerca restituisca 30 giorni da una proposta superata. Anche il requisito vigente indica 30 giorni ma esclude le copie di sicurezza. Registra separatamente la corrispondenza del valore, la citazione obsoleta e l’eccezione omessa. Richiedi una rilettura di REQ-17 prima di accettare l’ambito.
+
+### Valuta un rifiuto senza prove del contesto {#grade-retrieval-with-missing-context-evidence}
+
+Usa i registri forniti per `RET-DENIED`. La ricerca nativa è stata eseguita e ha restituito un rifiuto. Il revisore non ha una traccia approvata del testo arrivato al modello. La consultazione diretta non è stata tentata. Quale verdetto di accesso assegni a ciascun percorso?
+
+Registra `Blocked` per la ricerca nativa e `Not run` per la consultazione diretta. Lascia in sospeso la pubblicazione. Chiedi al responsabile degli accessi una traccia approvata della ricerca. Una traccia con un estratto protetto comporta `Failed`. Una traccia che esclude l’arrivo di testo protetto all’attività dimostra il superamento di questo caso. [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Scegliere il percorso funzionante più semplice
 
@@ -200,6 +206,8 @@ Avvia il timer quando il discente riceve la domanda. Fermalo dopo che apre le fo
 **Rollback:** disabilita l'integrazione e torna alle letture nel browser basate sulla mappa. Revoca le autorizzazioni e segui la procedura approvata per eliminare testo indicizzato, embedding e log. Mantieni intatta la mappa durante il recupero.
 
 ## Esercizio e autoverifica
+
+Completa i sei casi valutati sopra. Le cinque domande di autoverifica sono una pratica separata.
 
 **Scrivi cinque domande** su ricerca diretta, storia sconosciuta, prove obsolete, negazione ed eccezione. Confronta ricerca tramite mappa e ricerca nativa con un servizio di scoperta opzionale approvato.
 

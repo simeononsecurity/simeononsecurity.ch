@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [Browser Contributions](/articles/ai-collaboration-github-browser-workflow/) | Issue, reviewed PR, non-coder handoff |
 | **5** | [Confluence and Jira Setup](/articles/ai-collaboration-confluence-jira-setup/) | Authority pages and permission evidence · [Find the restriction on a parent page](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/) | Fixed proposal and publication ledger · [Grade a timeout with an unchanged page](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [Map-First Retrieval](/articles/ai-collaboration-map-first-retrieval/) | Lookup procedure and optional RAG evaluation |
+| **7** | [Map-First Retrieval](/articles/ai-collaboration-map-first-retrieval/) | Lookup procedure and optional RAG evaluation · [Grade a denial with missing evidence](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Drift, Recovery, and Handoffs](/articles/ai-collaboration-drift-recovery-handoffs/) | Recovery decision and fresh verification · [Grade a handoff while recovery is on hold](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [Retention Capstone](/articles/ai-collaboration-retention-capstone/) | Two runs and independent acceptance · [Grade a denial with missing evidence](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 

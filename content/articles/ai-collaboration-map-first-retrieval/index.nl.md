@@ -1,10 +1,10 @@
 ---
-title: "AI-bronophaling: kaarten, zoeken en optionele RAG"
+title: "AI-bronnen ophalen: bronnenkaart, RAG en toegangsbewijs"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Gebruik eerst een bronkaart, native zoeken, verificatie van live bronnen en optionele RAG-evaluatie zonder de autoriteit te wijzigen."
+description: "Onderscheid een bevestigde weigering van een ontbrekend ophaalspoor. Gebruik eerst een bronkaart, native zoeken, verificatie van live bronnen en optionele RAG-evaluatie zonder de autoriteit te wijzigen."
 genre: ["Kunstmatige intelligentie", "Teamwork", "Software-engineering"]
 tags: ["AI-samenwerkingscursus", "bronkaart", "native zoeken", "generatie met opgehaalde informatie", "RAG-evaluatie", "embeddings", "vectordatabase"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Verwachte bron: actuele uitzonderingen van REQ-17
 Geselecteerde bron: na het zoeken invullen
 Reikwijdte behouden: ja/nee
 Revisie geverifieerd: ja/nee
-Geweigerde tekst teruggegeven: ja/nee/niet van toepassing
+Geweigerde tekst teruggegeven: ja/nee/niet van toepassing/onbekend
 Waarneming: na de test invullen
 ```
 
 **Scheid antwoordkwaliteit van toegangsveiligheid.** Een correct antwoord met ongeautoriseerde tekst voldoet niet aan de toegangseis. Een veilige weigering zonder beschermde tekst voldoet aan de geteste verwachting voor weigering, maar bewijst niet dat gewone ontdekking werkt. Houd beide dimensies in het rapport.
 
-**Ingevulde observatie van weigering, illustratief:** de uitgesloten `pilot-contributor` vraagt per ID naar de privétestpagina REQ-17. Verwacht: geen paginainhoud, fragment, titel met gevoelige tekst of gegenereerde samenvatting komt in de taakcontext. Noteer bij een live run het werkelijke zoekantwoord en de inspectie van de modelcontext, of markeer Not run. Bewaar in het gedeelde pakket alleen record-ID, rol van de actor, tijd, weigeringsstatus en goedgekeurde geredigeerde trace. De toegangsbeheerder bewaart native logs op de geautoriseerde privélocatie. Een ontbrekend zoekresultaat bewijst op zichzelf niet dat een connector de tekst nooit heeft opgehaald en blootgesteld.
+**Ingevulde observatie van weigering, illustratief:** de uitgesloten `pilot-contributor` vraagt per ID naar de privétestpagina REQ-17. Verwacht: geen paginainhoud, fragment, titel met gevoelige tekst of gegenereerde samenvatting komt in de taakcontext. Leg het werkelijke zoekantwoord en het goedgekeurde bewijs van de aan het model aangeboden tekst vast. Gebruik `Not run` als de test niet is geprobeerd. Bewaar in het gedeelde pakket alleen record-ID, rol van de actor, tijd, weigeringsstatus en goedgekeurde geredigeerde trace. De toegangsbeheerder bewaart native logs op de geautoriseerde privélocatie. Een ontbrekend zoekresultaat bewijst op zichzelf niet dat een connector de tekst nooit heeft opgehaald en blootgesteld.
 
 **Voorbeeld van observatieformaat, alleen synthetisch zoeken:**
 
@@ -180,6 +180,12 @@ Start een timer zodra de leerling de vraag ontvangt. Stop nadat de leerling bron
 **Voltooiingsroute zonder index:** voer alle zes vragen uit via de kaart en native zoeken, behoud ingevulde rijen, leg één zoekfout of verouderd resultaat uit en kies de directe route of een kaartreparatie. Een optionele RAG-service is niet nodig om de cursus af te ronden. Laat het resultaat Not run wanneer geen goedgekeurde sandbox bestaat.
 
 **Beoordeel een juist getal uit de verkeerde bron.** Stel dat de zoekopdracht 30 dagen oplevert uit een achterhaald voorstel. De huidige eis noemt ook 30 dagen maar sluit reservekopieën uit. Noteer de overeenkomende waarde, de verouderde verwijzing en de ontbrekende uitzondering apart. Laat REQ-17 opnieuw lezen voordat je de reikwijdte accepteert.
+
+### Beoordeel een weigering zonder bewijs van de context {#grade-retrieval-with-missing-context-evidence}
+
+Gebruik de aangeleverde gegevens voor `RET-DENIED`. De ingebouwde zoekfunctie is uitgevoerd en heeft toegang geweigerd. De beoordelaar beschikt niet over een goedgekeurd logspoor van de tekst die het model heeft bereikt. Rechtstreeks opzoeken is niet geprobeerd. Welk toegangsoordeel hoort bij elke route?
+
+Noteer `Blocked` voor de ingebouwde zoekfunctie en `Not run` voor rechtstreeks opzoeken. Laat publicatie openstaan. Vraag de toegangsbeheerder om een goedgekeurd spoor van de zoekactie. Een spoor met een beschermd fragment leidt tot `Failed`. Een spoor dat bevestigt dat geen beschermde tekst de taak bereikte, ondersteunt een positieve beoordeling van dit geval. [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## De eenvoudigste werkende route kiezen
 
@@ -200,6 +206,8 @@ Start een timer zodra de leerling de vraag ontvangt. Stop nadat de leerling bron
 **Terugdraaien:** schakel de integratie uit en keer terug naar browserlezingen via de kaart. Trek rechten in en volg de goedgekeurde verwijderingsprocedure voor geïndexeerde tekst, embeddings en logs. Houd de kaart tijdens herstel intact.
 
 ## Oefening en zelfcontrole
+
+Rond de zes beoordeelde gevallen hierboven af. De vijf vragen van de zelfcontrole zijn een afzonderlijke oefening.
 
 **Schrijf vijf vragen** over direct opzoeken, onbekende geschiedenis, verouderd bewijs, weigering en een uitzondering. Vergelijk kaart- en native zoeken met een goedgekeurde optionele ontdekkingsservice.
 

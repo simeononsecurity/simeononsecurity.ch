@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [ਬ੍ਰਾਊਜ਼ਰ ਯੋਗਦਾਨ](/articles/ai-collaboration-github-browser-workflow/) | Issue, ਸਮੀਖਿਆਸ਼ੁਦਾ PR, ਗੈਰ-ਕੋਡਰ ਹੈਂਡਆਫ |
 | **5** | [Confluence ਅਤੇ Jira ਸੈੱਟਅੱਪ](/articles/ai-collaboration-confluence-jira-setup/) | ਅਧਿਕਾਰ ਪੰਨੇ ਅਤੇ ਇਜਾਜ਼ਤ ਸਬੂਤ · [ਉੱਪਰਲੇ ਪੰਨੇ ਉੱਤੇ ਪਾਬੰਦੀ ਲੱਭੋ](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [ਕ੍ਰਾਸ-ਸਿਸਟਮ ਪ੍ਰਕਾਸ਼ਨ](/articles/ai-collaboration-confluence-jira-publication/) | ਸੋਧਿਆ ਪ੍ਰਸਤਾਵ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਲੈਜਰ · [ਪੰਨਾ ਨਾ ਬਦਲੇ ਤਾਂ ਸਮਾਂ ਮੁੱਕਣ ਦੇ ਨਤੀਜੇ ਦੀ ਜਾਂਚ](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [ਨਕਸ਼ਾ-ਪਹਿਲਾਂ ਰਿਟ੍ਰੀਵਲ](/articles/ai-collaboration-map-first-retrieval/) | ਖੋਜ ਕਾਰਜਵਿਧੀ ਅਤੇ ਵਿਕਲਪਿਕ RAG ਮੁਲਾਂਕਣ |
+| **7** | [ਨਕਸ਼ਾ-ਪਹਿਲਾਂ ਰਿਟ੍ਰੀਵਲ](/articles/ai-collaboration-map-first-retrieval/) | ਖੋਜ ਕਾਰਜਵਿਧੀ ਅਤੇ ਵਿਕਲਪਿਕ RAG ਮੁਲਾਂਕਣ · [ਗੁੰਮ ਸਬੂਤ ਵਾਲੀ ਰੱਦਗੀ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ਡ੍ਰਿਫਟ, ਰਿਕਵਰੀ ਅਤੇ ਹੈਂਡਆਫ](/articles/ai-collaboration-drift-recovery-handoffs/) | ਰਿਕਵਰੀ ਫੈਸਲਾ ਅਤੇ ਨਵੀਂ ਤਸਦੀਕ · [ਰੁਕੀ ਬਹਾਲੀ ਦੌਰਾਨ ਹਵਾਲਗੀ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [ਰੀਟੈਂਸ਼ਨ ਕੈਪਸਟੋਨ](/articles/ai-collaboration-retention-capstone/) | ਦੋ ਦੌਰ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ · [ਅਧੂਰੇ ਸਬੂਤ ਨਾਲ ਰੱਦ ਹੋਈ ਪਹੁੰਚ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 

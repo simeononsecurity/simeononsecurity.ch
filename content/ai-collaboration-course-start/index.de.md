@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [Beiträge im Browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, geprüfter PR, Übergabe an Nicht-Programmierer |
 | **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise · [Die Einschränkung auf der übergeordneten Seite finden](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll · [Timeout bei unveränderter Seite einordnen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung |
+| **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung · [Eine Ablehnung ohne Kontextnachweis bewerten](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Abweichung, Wiederherstellung und Übergaben](/articles/ai-collaboration-drift-recovery-handoffs/) | Entscheidung zur Wiederherstellung und frische Prüfung · [Eine Übergabe bei angehaltener Wiederherstellung bewerten](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme · [Zugriffsverweigerung bei fehlenden Nachweisen bewerten](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 

@@ -1,10 +1,10 @@
 ---
-title: "Recuperação de fontes com IA: mapas, pesquisa e RAG opcional"
+title: "Recuperação de fontes para IA: mapa, RAG e provas de acesso"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Use primeiro o mapa de fontes, a pesquisa nativa e a verificação de fontes atuais. Avalie o RAG opcional sem alterar a autoridade das fontes."
+description: "Distinga uma recusa verificada de um registro de busca ausente. Use primeiro o mapa de fontes, a pesquisa nativa e a verificação de fontes atuais. Avalie o RAG opcional sem alterar a autoridade das fontes."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["curso de colaboração com IA", "mapa de fontes", "pesquisa nativa", "geração aumentada por recuperação", "avaliação de RAG", "embeddings", "banco de dados vetorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Fonte esperada: exceções atuais de REQ-17
 Fonte selecionada: preencher após a busca
 Escopo preservado: sim/não
 Revisão verificada: sim/não
-Texto negado retornado: sim/não/não aplicável
+Texto negado retornado: sim/não/não aplicável/desconhecido
 Observação: preencher após o teste
 ```
 
 **Separe a qualidade da resposta da segurança de acesso.** Uma resposta correta que contém texto não autorizado falha no requisito de acesso. Uma recusa segura, sem texto protegido, atende ao resultado de negação testado, mas não prova que a descoberta normal funcione. Mantenha as duas dimensões no relatório.
 
-**Observação ilustrativa de recusa:** a função excluída `pilot-contributor` pede a página privada de teste de REQ-17 pelo ID. O esperado é que nenhum corpo de página, trecho, título com texto sensível ou resumo gerado entre no contexto da tarefa. Em um teste real, registre a resposta da pesquisa e a inspeção do contexto do modelo, ou marque Not run. No pacote compartilhado, retenha apenas o ID do registro, a função, a hora, o status de recusa e um rastro redigido aprovado. A pessoa responsável pelo acesso guarda os logs nativos no local privado autorizado. Um resultado de pesquisa vazio, por si só, não prova que um conector nunca buscou nem expôs o texto.
+**Observação ilustrativa de recusa:** a função excluída `pilot-contributor` pede a página privada de teste de REQ-17 pelo ID. O esperado é que nenhum corpo de página, trecho, título com texto sensível ou resumo gerado entre no contexto da tarefa. Registre a resposta real da busca e a evidência aprovada do texto enviado ao modelo. Use `Not run` se o teste sequer foi tentado. No pacote compartilhado, retenha apenas o ID do registro, a função, a hora, o status de recusa e um rastro redigido aprovado. A pessoa responsável pelo acesso guarda os logs nativos no local privado autorizado. Um resultado de pesquisa vazio, por si só, não prova que um conector nunca buscou nem expôs o texto.
 
 **Formato de observação de exemplo, somente pesquisa sintética:**
 
@@ -180,6 +180,12 @@ Inicie o cronômetro quando o participante receber a pergunta. Pare quando abrir
 **Caminho de conclusão sem índice:** percorra as seis perguntas com o mapa e a pesquisa nativa, preserve as linhas preenchidas, explique uma falha de pesquisa ou resultado obsoleto e escolha a consulta direta ou um ajuste no mapa. Um serviço RAG opcional não é necessário para concluir o curso. Se não houver sandbox aprovada, marque o resultado como Not run.
 
 **Avalie uma resposta com o número certo e a fonte errada.** Suponha que a busca retorne 30 dias de uma proposta substituída. O requisito vigente também indica 30 dias, mas exclui as cópias de segurança. Registre separadamente a coincidência do valor, a referência desatualizada e a exceção omitida. Exija a releitura de REQ-17 antes de aceitar o escopo.
+
+### Avalie uma recusa sem evidência do contexto {#grade-retrieval-with-missing-context-evidence}
+
+Use os registros fornecidos para `RET-DENIED`. A busca nativa foi executada e exibiu uma recusa. O revisor não tem um registro aprovado do texto que chegou ao modelo. A consulta direta não foi tentada. Qual é o veredito de acesso de cada caminho?
+
+Registre `Blocked` para a busca nativa e `Not run` para a consulta direta. Deixe a publicação pendente. Peça à pessoa responsável pelo acesso um registro aprovado da busca. Um registro com trecho protegido resulta em `Failed`. Se confirmar que nenhum texto protegido chegou à tarefa, o registro sustenta a aprovação deste caso de recusa. [Projeto Final de Retenção](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Escolha a rota funcional mais simples
 
@@ -200,6 +206,8 @@ Inicie o cronômetro quando o participante receber a pergunta. Pare quando abrir
 **Reversão:** desative a integração e volte às leituras no navegador guiadas pelo mapa. Revogue concessões e siga o processo aprovado de exclusão de texto indexado, embeddings e logs. Mantenha o mapa intacto durante toda a recuperação.
 
 ## Exercício e autoavaliação
+
+Conclua os seis casos avaliados acima. As cinco perguntas da autoavaliação são uma prática separada.
 
 **Escreva cinco perguntas** sobre consulta direta, histórico desconhecido, evidência obsoleta, recusa e exceção. Compare mapa e pesquisa nativa com um serviço opcional de descoberta aprovado.
 

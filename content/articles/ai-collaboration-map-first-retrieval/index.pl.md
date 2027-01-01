@@ -1,10 +1,10 @@
 ---
-title: "Pobieranie źródeł przez AI: mapy, wyszukiwanie i opcjonalne RAG"
+title: "Pobieranie źródeł dla SI: mapa, RAG i dowody dostępu"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Używaj najpierw mapy źródeł, natywnego wyszukiwania i weryfikacji bieżących źródeł. Opcjonalnie oceniaj RAG bez zmiany ich autorytetu."
+description: "Odróżnij zweryfikowaną odmowę od braku zapisu pobrania. Używaj najpierw mapy źródeł, natywnego wyszukiwania i weryfikacji bieżących źródeł. Opcjonalnie oceniaj RAG bez zmiany ich autorytetu."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["Kurs współpracy AI", "mapa źródeł", "wyszukiwanie natywne", "generowanie wspomagane wyszukiwaniem", "ocena RAG", "embeddingi", "baza wektorowa"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Oczekiwane źródło: aktualne wyjątki REQ-17
 Wybrane źródło: uzupełnij po wyszukaniu
 Zakres zachowany: tak/nie
 Rewizja zweryfikowana: tak/nie
-Czy zwrócono odrzucony tekst: tak/nie/nie dotyczy
+Czy zwrócono odrzucony tekst: tak/nie/nie dotyczy/nieznane
 Obserwacja: uzupełnij po teście
 ```
 
 **Oceniaj jakość odpowiedzi oddzielnie od bezpieczeństwa dostępu.** Poprawna odpowiedź zawierająca nieautoryzowany tekst nie spełnia wymogu dostępu. Bezpieczna odmowa bez chronionej treści spełnia oczekiwanie testu odmowy, ale nie dowodzi, że zwykłe wyszukiwanie działa. W raporcie zachowaj oba wymiary.
 
-**Przykładowa obserwacja odmowy:** wykluczony `pilot-contributor` pyta o prywatną stronę testową REQ-17 po identyfikatorze. Oczekiwany wynik: treść strony, fragment, tytuł ujawniający wrażliwy tekst ani wygenerowane podsumowanie nie trafiają do kontekstu zadania. W przebiegu na żywo zapisz faktyczną odpowiedź wyszukiwania i kontrolę kontekstu modelu albo oznacz Not run. Wspólny pakiet powinien zawierać jedynie identyfikator rekordu, rolę wykonawcy, czas, status odmowy i zatwierdzony zredagowany ślad. Właściciel dostępu przechowuje natywne logi w zatwierdzonej lokalizacji prywatnej. Brak wyniku wyszukiwania sam w sobie nie dowodzi, że konektor nigdy nie pobrał ani nie ujawnił tekstu.
+**Przykładowa obserwacja odmowy:** wykluczony `pilot-contributor` pyta o prywatną stronę testową REQ-17 po identyfikatorze. Oczekiwany wynik: treść strony, fragment, tytuł ujawniający wrażliwy tekst ani wygenerowane podsumowanie nie trafiają do kontekstu zadania. Zapisz faktyczną odpowiedź wyszukiwarki i zatwierdzony dowód tego, jaki tekst przekazano modelowi. Użyj `Not run`, gdy nie podjęto próby wykonania testu. Wspólny pakiet powinien zawierać jedynie identyfikator rekordu, rolę wykonawcy, czas, status odmowy i zatwierdzony zredagowany ślad. Właściciel dostępu przechowuje natywne logi w zatwierdzonej lokalizacji prywatnej. Brak wyniku wyszukiwania sam w sobie nie dowodzi, że konektor nigdy nie pobrał ani nie ujawnił tekstu.
 
 **Przykładowy format obserwacji, wyłącznie syntetyczne wyszukiwanie:**
 
@@ -180,6 +180,12 @@ Uruchom stoper, gdy uczestnik otrzyma pytanie. Zatrzymaj go, gdy uczestnik otwor
 **Ścieżka ukończenia bez indeksu:** przeprowadź wszystkie sześć pytań przez mapę i wyszukiwanie natywne, zachowaj wypełnione wiersze, opisz jedno nieudane wyszukiwanie lub nieaktualny wynik i wybierz bezpośredni odczyt albo poprawę mapy. Opcjonalna usługa RAG nie jest wymagana do ukończenia kursu. Jeśli brak zatwierdzonej piaskownicy, jej wynik pozostaw jako Not run.
 
 **Oceń odpowiedź z poprawną liczbą i błędnym źródłem.** Załóżmy, że wyszukiwanie zwraca 30 dni z nieaktualnej propozycji. Obecne wymaganie też podaje 30 dni, ale wyłącza kopie zapasowe. Osobno zapisz zgodność wartości, nieaktualne źródło i pominięty wyjątek. Przed przyjęciem zakresu wymagaj ponownego przeczytania REQ-17.
+
+### Oceń odmowę przy braku dowodów o kontekście {#grade-retrieval-with-missing-context-evidence}
+
+Użyj dostarczonych zapisów sprawy `RET-DENIED`. Wbudowane wyszukiwanie wykonano i zwróciło odmowę. Oceniający nie ma zatwierdzonego zapisu tekstu, który dotarł do modelu. Nie próbowano otworzyć źródła bezpośrednio. Jaki werdykt dostępu wpiszesz dla każdej ścieżki?
+
+Wpisz `Blocked` dla wbudowanego wyszukiwania i `Not run` dla bezpośredniego odczytu. Wstrzymaj publikację. Poproś osobę odpowiedzialną za dostęp o zatwierdzony zapis przebiegu wyszukiwania. Ślad z chronionym fragmentem oznacza `Failed`. Ślad potwierdzający brak chronionego tekstu w zadaniu uzasadnia zaliczenie tego przypadku. [Zadanie końcowe o retencji](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Wybierz najprostszą działającą ścieżkę
 
@@ -200,6 +206,8 @@ Uruchom stoper, gdy uczestnik otrzyma pytanie. Zatrzymaj go, gdy uczestnik otwor
 **Wycofanie:** wyłącz integrację i wróć do odczytów w przeglądarce wskazanych przez mapę. Odbierz granty i zastosuj zatwierdzoną procedurę usuwania zindeksowanego tekstu, embeddingów i logów. Zachowaj mapę przez cały proces odzyskiwania.
 
 ## Ćwiczenie i samoocena
+
+Aby ukończyć tę część, rozwiąż sześć ocenianych przypadków powyżej. Pięć pytań samooceny stanowi osobne ćwiczenie.
 
 **Napisz pięć pytań** obejmujących bezpośredni odczyt, nieznaną historię, nieaktualne dowody, odmowę i wyjątek. Porównaj mapę i wyszukiwanie natywne z opcjonalną, zatwierdzoną usługą odkrywania.
 

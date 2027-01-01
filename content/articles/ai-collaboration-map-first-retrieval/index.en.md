@@ -1,10 +1,10 @@
 ---
-title: "AI Source Retrieval: Maps, Search, and Optional RAG"
+title: "AI Source Retrieval: Map Lookup, RAG, and Access Evidence"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Use map-first source lookup, native search, live-source verification, and optional RAG evaluation without changing authority."
+description: "Tell a verified denial from a missing retrieval trace. Use map-first source lookup, native search, live-source verification, and optional RAG evaluation without changing authority."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "source map", "native search", "retrieval-augmented generation", "RAG evaluation", "embeddings", "vector database"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Expected source: current REQ-17 exceptions
 Selected source: fill after lookup
 Scope preserved: yes/no
 Revision verified: yes/no
-Denied text returned: yes/no/not applicable
+Denied text returned: yes/no/not applicable/unknown
 Observation: fill after test
 ```
 
 **Separate answer quality from access safety.** A correct answer containing unauthorized text fails the access requirement. A safe refusal with no protected text passes the tested denial expectation but does not prove ordinary discovery works. Keep both dimensions in the report.
 
-**Filled denial observation, illustrative:** the excluded `pilot-contributor` asks for the private REQ-17 test page by ID. Expected: no page body, excerpt, title carrying sensitive text, or generated summary enters the task context. Observed in a live run: record the actual search response and model context inspection, or mark Not run. Retain only the record ID, actor role, time, denial status, and approved redacted trace in the shared packet. The access owner keeps native logs in the authorized private location. A missing search result alone does not prove that a connector never fetched and exposed the text.
+**Filled denial observation, illustrative:** the excluded `pilot-contributor` asks for the private REQ-17 test page by ID. Expected: no page body, excerpt, title carrying sensitive text, or generated summary enters the task context. Record the actual search response and approved evidence of the text supplied to the model. Use `Not run` if the test was never attempted. Retain only the record ID, actor role, time, denial status, and approved redacted trace in the shared packet. The access owner keeps native logs in the authorized private location. A missing search result alone does not prove that a connector never fetched and exposed the text.
 
 **Example observation format, synthetic lookup only:**
 
@@ -180,6 +180,12 @@ Start a timer when the learner receives the question. Stop after the learner ope
 **No-index completion path:** run all six questions through the map and native search, keep the completed rows, explain one search failure or stale result, and choose the direct route or a map repair. An optional RAG service is not required for course completion. Leave its result Not run when no approved sandbox exists.
 
 **Score an answer with the right number and the wrong source.** Suppose a search returns thirty days from a superseded proposal. The current requirement also says thirty days but excludes backups. Record the value match, the stale citation and the missing exception separately. Require a fresh read of REQ-17 before accepting the scope.
+
+### Grade a denial with missing context evidence {#grade-retrieval-with-missing-context-evidence}
+
+Use these supplied records for `RET-DENIED`. Native search ran and returned a denial. The reviewer has no approved trace showing which text reached the model. Direct lookup was never attempted. Which access verdict belongs to each route?
+
+Record `Blocked` for native search and `Not run` for direct lookup. Leave publication pending. Ask the access owner for an approved trace of the search run. A trace showing a protected excerpt earns `Failed`. A trace confirming no protected text reached the task supports a pass for this denial case. [Retention Capstone](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Choose the Simplest Working Route
 
@@ -200,6 +206,8 @@ Start a timer when the learner receives the question. Stop after the learner ope
 **Rollback:** disable the integration and return to mapped browser reads. Revoke grants and follow approved deletion for indexed text, embeddings, and logs. Keep the map intact throughout recovery.
 
 ## Exercise and Self-Check
+
+Use the six scored cases above for completion. The five questions in this self-check are separate practice.
 
 **Write five questions** covering direct lookup, unknown history, obsolete evidence, denial, and an exception. Compare map/native search with an optional approved discovery service.
 

@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [Contribucions des del navegador](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisada, traspàs per a persones sense codi |
 | **5** | [Configuració de Confluence i Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pàgines d'autoritat i proves de permisos · [Localitza la restricció a la pàgina mare](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicació entre sistemes](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corregida i llibre de publicació · [Avalua un temps d’espera esgotat amb la pàgina intacta](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [Recuperació basada en el mapa](/articles/ai-collaboration-map-first-retrieval/) | Procediment de consulta i avaluació opcional de RAG |
+| **7** | [Recuperació basada en el mapa](/articles/ai-collaboration-map-first-retrieval/) | Procediment de consulta i avaluació opcional de RAG · [Avalua una denegació amb proves incompletes](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Deriva, recuperació i traspassos](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisió de recuperació i verificació nova · [Avalua un traspàs amb la recuperació aturada](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [Projecte final de retenció](/articles/ai-collaboration-retention-capstone/) | Dues execucions i acceptació independent · [Avalua una denegació amb proves incompletes](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 

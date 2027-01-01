@@ -1,10 +1,10 @@
 ---
-title: "Recuperarea surselor cu AI: hărți, căutare și RAG opțional"
+title: "Regăsirea surselor pentru IA: hartă, RAG și dovezi de acces"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Folosește mai întâi harta surselor, căutarea nativă și verificarea surselor curente. Evaluează opțional RAG fără să schimbi autoritatea sursei."
+description: "Deosebește un refuz verificat de o urmă de regăsire lipsă. Folosește mai întâi harta surselor, căutarea nativă și verificarea surselor curente. Evaluează opțional RAG fără să schimbi autoritatea sursei."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "hartă a surselor", "căutare nativă", "generare augmentată prin regăsire", "evaluare RAG", "embeddinguri", "bază de date vectorială"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Sursă așteptată: excepțiile actuale REQ-17
 Sursă selectată: completează după căutare
 Domeniu păstrat: da/nu
 Revizie verificată: da/nu
-Text refuzat returnat: da/nu/nu se aplică
+Text refuzat returnat: da/nu/nu se aplică/necunoscut
 Observație: completează după test
 ```
 
 **Separă calitatea răspunsului de siguranța accesului.** Un răspuns corect care conține text neautorizat eșuează cerința de acces. Un refuz sigur fără text protejat corespunde așteptării testate, dar nu demonstrează că descoperirea obișnuită funcționează. Păstrează ambele dimensiuni în raport.
 
-**Observație ilustrativă de refuz:** rolul exclus `pilot-contributor` cere pagina de test privată REQ-17 după ID. Rezultatul așteptat: nici corpul paginii, fragmentul, titlul care conține text sensibil și nici rezumatul generat nu intră în contextul sarcinii. Într-o rulare reală, înregistrează răspunsul efectiv al căutării și inspecția contextului modelului sau marchează Not run. În pachetul comun păstrează numai ID-ul înregistrării, rolul, ora, starea refuzului și urma redactată aprobată. Proprietarul accesului păstrează jurnalele native în locația privată autorizată. Un rezultat de căutare lipsă nu dovedește singur că un conector nu a preluat și expus textul.
+**Observație ilustrativă de refuz:** rolul exclus `pilot-contributor` cere pagina de test privată REQ-17 după ID. Rezultatul așteptat: nici corpul paginii, fragmentul, titlul care conține text sensibil și nici rezumatul generat nu intră în contextul sarcinii. Înregistrează răspunsul efectiv al căutării și dovada aprobată a textului trimis modelului. Folosește `Not run` dacă nimeni nu a încercat testul. În pachetul comun păstrează numai ID-ul înregistrării, rolul, ora, starea refuzului și urma redactată aprobată. Proprietarul accesului păstrează jurnalele native în locația privată autorizată. Un rezultat de căutare lipsă nu dovedește singur că un conector nu a preluat și expus textul.
 
 **Format de observație demonstrativ, doar căutare sintetică:**
 
@@ -180,6 +180,12 @@ Pornește cronometrul când cursantul primește întrebarea. Oprește-l după ce
 **Cale de finalizare fără index:** parcurge toate cele șase întrebări cu harta și căutarea nativă, păstrează rândurile completate, explică un eșec de căutare sau un rezultat învechit și alege accesul direct ori o reparare a hărții. Un serviciu RAG opțional nu este necesar pentru finalizarea cursului. Lasă rezultatul său la Not run dacă nu există un sandbox aprobat.
 
 **Evaluează un răspuns cu numărul corect și sursa greșită.** Presupune că o căutare returnează 30 de zile dintr-o propunere înlocuită. Cerința actuală indică tot 30 de zile, dar exclude copiile de siguranță. Notează separat valoarea corectă, trimiterea învechită și excepția omisă. Cere recitirea REQ-17 înainte de a accepta domeniul de aplicare.
+
+### Evaluează un refuz fără dovezi despre context {#grade-retrieval-with-missing-context-evidence}
+
+Folosește fișele furnizate pentru `RET-DENIED`. Căutarea nativă a rulat și a refuzat accesul. Evaluatorul nu are o urmă aprobată care să arate ce text a ajuns la model. Consultarea directă nu a fost încercată. Ce verdict de acces revine fiecărei metode?
+
+Notează `Blocked` pentru căutarea nativă și `Not run` pentru consultarea directă. Lasă publicarea în așteptare. Cere responsabilului de acces o urmă aprobată a căutării. O urmă cu un fragment protejat duce la `Failed`. O urmă care confirmă că niciun text protejat nu a ajuns în sarcină susține reușita acestui caz de refuz. [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Alege cel mai simplu traseu funcțional
 
@@ -200,6 +206,8 @@ Pornește cronometrul când cursantul primește întrebarea. Oprește-l după ce
 **Revenire:** dezactivează integrarea și revino la citirile în browser ghidate de hartă. Revocă permisiunile și urmează procedura aprobată de ștergere pentru textul indexat, embeddinguri și jurnale. Păstrează harta pe toată durata recuperării.
 
 ## Exercițiu și autoevaluare
+
+Finalizează cele șase cazuri evaluate de mai sus. Cele cinci întrebări de autoevaluare constituie un exercițiu separat.
 
 **Scrie cinci întrebări** despre acces direct, istoric necunoscut, dovezi învechite, refuz și excepții. Compară harta și căutarea nativă cu un serviciu opțional și aprobat de descoperire.
 

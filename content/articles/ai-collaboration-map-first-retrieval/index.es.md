@@ -1,10 +1,10 @@
 ---
-title: "Recuperación de fuentes de IA: mapas, búsqueda y RAG opcional"
+title: "Recuperación de fuentes para IA: mapa, RAG y pruebas de acceso"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Usa la consulta de fuentes basada primero en mapas, la búsqueda nativa, la verificación de fuentes en vivo y la evaluación opcional de RAG sin cambiar la autoridad."
+description: "Distingue una denegación verificada de un registro ausente. Usa la consulta de fuentes basada primero en mapas, la búsqueda nativa, la verificación de fuentes en vivo y la evaluación opcional de RAG sin cambiar la autoridad."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "mapa de fuentes", "búsqueda nativa", "generación aumentada por recuperación", "evaluación de RAG", "embeddings", "base de datos vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Fuente esperada: excepciones actuales de REQ-17
 Fuente seleccionada: completar tras la búsqueda
 Alcance conservado: sí/no
 Revisión verificada: sí/no
-¿Se devolvió texto denegado?: sí/no/no aplicable
+¿Se devolvió texto denegado?: sí/no/no aplicable/desconocido
 Observación: completar después de la prueba
 ```
 
 **Separa la calidad de la respuesta de la seguridad del acceso.** Una respuesta correcta que contiene texto no autorizado incumple el requisito de acceso. Una negativa segura sin texto protegido cumple la expectativa de denegación probada, pero no demuestra que el descubrimiento normal funcione. Conserva ambas dimensiones en el informe.
 
-**Observación de denegación completada, ilustrativa:** el `pilot-contributor` excluido solicita por ID la página de pruebas privada de REQ-17. Esperado: ningún cuerpo de página, extracto, título con texto sensible ni resumen generado entra en el contexto de la tarea. En una ejecución en vivo, registra la respuesta real de búsqueda y la inspección del contexto del modelo, o marca No ejecutado. Conserva solo el ID del registro, el rol del actor, la hora, el estado de denegación y el rastro redactado aprobado en el paquete compartido. El propietario del acceso conserva los registros nativos en la ubicación privada autorizada. Un resultado de búsqueda ausente por sí solo no demuestra que un conector nunca recuperó ni expuso el texto.
+**Observación de denegación completada, ilustrativa:** el `pilot-contributor` excluido solicita por ID la página de pruebas privada de REQ-17. Esperado: ningún cuerpo de página, extracto, título con texto sensible ni resumen generado entra en el contexto de la tarea. Registra la respuesta real de la búsqueda y la evidencia aprobada del texto que recibió el modelo. Usa `Not run` si no se intentó la prueba. Conserva solo el ID del registro, el rol del actor, la hora, el estado de denegación y el rastro redactado aprobado en el paquete compartido. El propietario del acceso conserva los registros nativos en la ubicación privada autorizada. Un resultado de búsqueda ausente por sí solo no demuestra que un conector nunca recuperó ni expuso el texto.
 
 **Formato de observación de ejemplo, solo consulta sintética:**
 
@@ -180,6 +180,12 @@ Inicia el cronómetro cuando el alumno recibe la pregunta. Deténlo después de 
 **Ruta de finalización sin índice:** ejecuta las seis preguntas mediante el mapa y la búsqueda nativa, conserva las filas completadas, explica un fallo de búsqueda o un resultado obsoleto y elige la ruta directa o una reparación del mapa. Un servicio RAG opcional no es necesario para completar el curso. Deja su resultado como No ejecutado cuando no exista un entorno de pruebas aprobado.
 
 **Evalúa una respuesta con la cifra correcta y la fuente equivocada.** Supón que la búsqueda devuelve 30 días de una propuesta sustituida. El requisito vigente también indica 30 días, pero excluye las copias de seguridad. Registra por separado el valor coincidente, la cita obsoleta y la excepción omitida. Exige releer REQ-17 antes de aceptar el alcance.
+
+### Evalúa una denegación sin evidencia del contexto {#grade-retrieval-with-missing-context-evidence}
+
+Utiliza los registros de `RET-DENIED`. La búsqueda nativa se ejecutó y devolvió una denegación. El revisor carece de un registro aprobado que muestre qué texto llegó al modelo. La consulta directa no se intentó. ¿Qué veredicto de acceso corresponde a cada vía?
+
+Registra `Blocked` para la búsqueda nativa y `Not run` para la consulta directa. Mantén pendiente la publicación. Pide al responsable de acceso un registro aprobado de la ejecución. Si muestra un extracto protegido, registra `Failed`. Si confirma que no llegó texto protegido a la tarea, respalda la aprobación de este caso de denegación. [Proyecto final de retención](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Elige la ruta funcional más sencilla
 
@@ -200,6 +206,8 @@ Inicia el cronómetro cuando el alumno recibe la pregunta. Deténlo después de 
 **Reversión:** desactiva la integración y vuelve a las lecturas del navegador mediante el mapa. Revoca las concesiones y sigue el procedimiento aprobado de eliminación para el texto indexado, los embeddings y los registros. Mantén el mapa intacto durante toda la recuperación.
 
 ## Ejercicio y autoevaluación
+
+Completa los seis casos evaluados de arriba. Las cinco preguntas de la autoevaluación son una práctica aparte.
 
 **Escribe cinco preguntas** sobre consulta directa, historial desconocido, evidencia obsoleta, denegación y una excepción. Compara el mapa y la búsqueda nativa con un servicio opcional de descubrimiento aprobado.
 

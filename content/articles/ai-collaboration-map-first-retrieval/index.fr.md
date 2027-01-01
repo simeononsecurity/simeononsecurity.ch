@@ -1,10 +1,10 @@
 ---
-title: "Récupération des sources d'IA : cartes, recherche et RAG facultatif"
+title: "Récupération de sources pour l’IA : carte, RAG et preuves d’accès"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Utilisez d'abord une carte des sources, la recherche native, la vérification des sources en direct et l'évaluation facultative du RAG sans modifier l'autorité."
+description: "Distinguez un refus vérifié d’une trace de récupération manquante. Utilisez d'abord une carte des sources, la recherche native, la vérification des sources en direct et l'évaluation facultative du RAG sans modifier l'autorité."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration avec l'IA", "carte des sources", "recherche native", "génération augmentée par récupération", "évaluation du RAG", "embeddings", "base de données vectorielle"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Source attendue : exceptions actuelles de REQ-17
 Source sélectionnée : à renseigner après la recherche
 Portée préservée : oui/non
 Révision vérifiée : oui/non
-Texte refusé renvoyé : oui/non/non applicable
+Texte refusé renvoyé : oui/non/non applicable/inconnu
 Observation : à renseigner après le test
 ```
 
 **Séparez la qualité de la réponse de la sécurité des accès.** Une réponse correcte contenant du texte non autorisé échoue à l'exigence d'accès. Un refus sûr sans texte protégé satisfait l'attente de refus testée, mais ne prouve pas que la découverte ordinaire fonctionne. Conservez les deux dimensions dans le rapport.
 
-**Observation de refus remplie, exemple :** le `pilot-contributor` exclu demande par identifiant la page de test privée REQ-17. Attendu : aucun corps de page, extrait, titre portant du texte sensible ou résumé généré n'entre dans le contexte de la tâche. Lors d'une exécution en direct, consignez la réponse réelle de recherche et l'inspection du contexte du modèle, ou indiquez Not run. Conservez seulement dans le paquet partagé l'identifiant de l'enregistrement, le rôle de l'acteur, l'heure, le statut du refus et la trace expurgée approuvée. Le responsable des accès conserve les journaux natifs dans l'emplacement privé autorisé. Un résultat de recherche absent ne prouve pas à lui seul qu'un connecteur n'a jamais récupéré ni exposé le texte.
+**Observation de refus remplie, exemple :** le `pilot-contributor` exclu demande par identifiant la page de test privée REQ-17. Attendu : aucun corps de page, extrait, titre portant du texte sensible ou résumé généré n'entre dans le contexte de la tâche. Consignez la réponse réelle de la recherche et la preuve approuvée du texte transmis au modèle. Inscrivez `Not run` si le test n’a jamais été tenté. Conservez seulement dans le paquet partagé l'identifiant de l'enregistrement, le rôle de l'acteur, l'heure, le statut du refus et la trace expurgée approuvée. Le responsable des accès conserve les journaux natifs dans l'emplacement privé autorisé. Un résultat de recherche absent ne prouve pas à lui seul qu'un connecteur n'a jamais récupéré ni exposé le texte.
 
 **Format d'observation d'exemple, recherche synthétique uniquement :**
 
@@ -180,6 +180,12 @@ Démarrez le chronomètre quand l'apprenant reçoit la question. Arrêtez-le apr
 **Parcours d'achèvement sans index :** exécutez les six questions avec la carte et la recherche native, conservez les lignes terminées, expliquez un échec de recherche ou un résultat obsolète et choisissez le parcours direct ou une réparation de la carte. Un service RAG facultatif n'est pas requis pour terminer le cours. Laissez son résultat à Not run lorsqu'aucun sandbox approuvé n'existe.
 
 **Évaluez une réponse au chiffre juste mais à la source erronée.** Supposez que la recherche donne 30 jours d’après une proposition remplacée. L’exigence actuelle indique aussi 30 jours mais exclut les sauvegardes. Notez séparément la concordance du chiffre, la référence périmée et l’exception omise. Exigez une relecture de REQ-17 avant d’accepter le périmètre.
+
+### Évaluer un refus sans preuve du contexte {#grade-retrieval-with-missing-context-evidence}
+
+Utilisez les relevés fournis pour `RET-DENIED`. La recherche native s’est exécutée et a renvoyé un refus. Le réviseur ne dispose pas d’une trace approuvée du texte qui a atteint le modèle. La consultation directe n’a jamais été tentée. Quel verdict d’accès correspond à chaque méthode ?
+
+Inscrivez `Blocked` pour la recherche native et `Not run` pour la consultation directe. Laissez la publication en attente. Demandez au responsable des accès une trace approuvée de l’exécution. Une trace montrant un extrait protégé entraîne `Failed`. Une trace confirmant qu’aucun texte protégé n’a atteint la tâche permet d’étayer la réussite de ce cas de refus. [Projet final sur la rétention](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Choisir le parcours fonctionnel le plus simple
 
@@ -200,6 +206,8 @@ Démarrez le chronomètre quand l'apprenant reçoit la question. Arrêtez-le apr
 **Retour arrière :** désactivez l'intégration et revenez aux lectures dans le navigateur à partir de la carte. Révoquez les autorisations et suivez la procédure approuvée de suppression du texte indexé, des embeddings et des journaux. Gardez la carte intacte pendant toute la récupération.
 
 ## Exercice et auto-évaluation
+
+Terminez les six cas évalués ci-dessus. Les cinq questions d’auto-évaluation constituent une pratique distincte.
 
 **Écrivez cinq questions** couvrant la recherche directe, l'historique inconnu, les preuves obsolètes, le refus et une exception. Comparez la recherche par carte et la recherche native avec un service de découverte facultatif approuvé.
 

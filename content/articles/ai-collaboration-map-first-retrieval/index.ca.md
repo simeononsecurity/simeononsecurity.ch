@@ -1,10 +1,10 @@
 ---
-title: "Recuperació de fonts d'IA: mapes, cerca i RAG opcional"
+title: "Recuperació de fonts per a IA: mapa, RAG i proves d’accés"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Fes servir la consulta de fonts basada primer en mapes, la cerca nativa, la verificació de fonts en viu i l'avaluació opcional de RAG sense canviar l'autoritat."
+description: "Distingeix una denegació verificada d’una traça absent. Fes servir la consulta de fonts basada primer en mapes, la cerca nativa, la verificació de fonts en viu i l'avaluació opcional de RAG sense canviar l'autoritat."
 genre: ["Intel·ligència artificial", "Col·laboració d'equip", "Enginyeria de programari"]
 tags: ["curs de col·laboració amb IA", "mapa de fonts", "cerca nativa", "generació augmentada per recuperació", "avaluació de RAG", "embeddings", "base de dades vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Font esperada: excepcions actuals de REQ-17
 Font seleccionada: omple-la després de consultar
 Abast preservat: sí/no
 Revisió verificada: sí/no
-S’ha retornat text denegat: sí/no/no aplicable
+S’ha retornat text denegat: sí/no/no aplicable/desconegut
 Observació: omple-la després de la prova
 ```
 
 **Separa la qualitat de la resposta de la seguretat de l'accés.** Una resposta correcta que conté text no autoritzat incompleix el requisit d'accés. Una negativa segura sense text protegit compleix l'expectativa de denegació provada, però no demostra que la descoberta ordinària funcioni. Conserva totes dues dimensions a l'informe.
 
-**Observació de denegació completada, il·lustrativa:** el `pilot-contributor` exclòs demana per ID la pàgina de proves privada de REQ-17. Esperat: cap cos de pàgina, extracte, títol amb text sensible ni resum generat entra al context de la tasca. En una execució en viu, registra la resposta real de cerca i la inspecció del context del model, o marca No executat. Conserva només l'ID del registre, el rol de l'actor, l'hora, l'estat de denegació i la traça redactada aprovada al paquet compartit. El propietari de l'accés conserva els registres natius a la ubicació privada autoritzada. Un resultat de cerca absent per si sol no demostra que un connector mai no hagi recuperat ni exposat el text.
+**Observació de denegació completada, il·lustrativa:** el `pilot-contributor` exclòs demana per ID la pàgina de proves privada de REQ-17. Esperat: cap cos de pàgina, extracte, títol amb text sensible ni resum generat entra al context de la tasca. Registra la resposta real de la cerca i les proves aprovades del text lliurat al model. Utilitza `Not run` si la prova no es va arribar a intentar. Conserva només l'ID del registre, el rol de l'actor, l'hora, l'estat de denegació i la traça redactada aprovada al paquet compartit. El propietari de l'accés conserva els registres natius a la ubicació privada autoritzada. Un resultat de cerca absent per si sol no demostra que un connector mai no hagi recuperat ni exposat el text.
 
 **Format d'observació d'exemple, només consulta sintètica:**
 
@@ -180,6 +180,12 @@ Inicia el temporitzador quan l'alumne rep la pregunta. Atura'l després que obri
 **Ruta de finalització sense índex:** executa les sis preguntes amb el mapa i la cerca nativa, conserva les files completades, explica un error de cerca o un resultat obsolet i tria la ruta directa o una reparació del mapa. Un servei RAG opcional no és necessari per completar el curs. Deixa el seu resultat com No executat quan no hi hagi cap entorn de proves aprovat.
 
 **Avalua una resposta amb la xifra correcta i la font equivocada.** Suposa que la cerca retorna 30 dies d’una proposta substituïda. El requisit vigent també diu 30 dies però exclou les còpies de seguretat. Anota per separat la coincidència del valor, la citació obsoleta i l’excepció omesa. Exigeix rellegir REQ-17 abans d’acceptar l’abast.
+
+### Avalua una denegació sense proves del context {#grade-retrieval-with-missing-context-evidence}
+
+Fes servir els registres facilitats per a `RET-DENIED`. La cerca nativa s’ha executat i ha retornat una denegació. La persona que revisa el cas no disposa d’una traça aprovada del text que ha arribat al model. La consulta directa no s’ha intentat. Quin veredicte correspon a cada via?
+
+Registra `Blocked` per a la cerca nativa i `Not run` per a la consulta directa. Deixa pendent la publicació. Demana una traça aprovada a la persona responsable de l’accés. Una traça amb un extracte protegit dona `Failed`. Una traça que confirma que cap text protegit ha arribat a la tasca avala la superació d’aquest cas. [Projecte final de retenció](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Tria la ruta funcional més senzilla
 
@@ -200,6 +206,8 @@ Inicia el temporitzador quan l'alumne rep la pregunta. Atura'l després que obri
 **Reversió:** desactiva la integració i torna a les lectures del navegador mitjançant el mapa. Revoca les concessions i segueix el procediment aprovat d'eliminació per al text indexat, els embeddings i els registres. Mantén el mapa intacte durant tota la recuperació.
 
 ## Exercici i autoavaluació
+
+Completa els sis casos avaluats de més amunt. Les cinc preguntes de l’autoavaluació són una pràctica a part.
 
 **Escriu cinc preguntes** sobre consulta directa, historial desconegut, evidència obsoleta, denegació i una excepció. Compara el mapa i la cerca nativa amb un servei opcional de descoberta aprovat.
 

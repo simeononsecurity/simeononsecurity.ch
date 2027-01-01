@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [ब्राउज़र योगदान](/articles/ai-collaboration-github-browser-workflow/) | Issue, समीक्षित PR, गैर-कोडर हैंडऑफ़ |
 | **5** | [Confluence और Jira सेटअप](/articles/ai-collaboration-confluence-jira-setup/) | अधिकार पेज और अनुमति साक्ष्य · [मूल पृष्ठ पर पहुँच का प्रतिबंध ढूँढें](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर · [पृष्ठ न बदले तो समय-सीमा पार होने के परिणाम को परखें](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [मैप-फ़र्स्ट रिट्रीवल](/articles/ai-collaboration-map-first-retrieval/) | लुकअप प्रक्रिया और वैकल्पिक RAG मूल्यांकन |
+| **7** | [मैप-फ़र्स्ट रिट्रीवल](/articles/ai-collaboration-map-first-retrieval/) | लुकअप प्रक्रिया और वैकल्पिक RAG मूल्यांकन · [गुम प्रमाण वाली अस्वीकृति का मूल्यांकन करें](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ड्रिफ़्ट, रिकवरी और हैंडऑफ़](/articles/ai-collaboration-drift-recovery-handoffs/) | रिकवरी निर्णय और नया सत्यापन · [रुकी हुई पुनर्प्राप्ति के दौरान हैंडऑफ़ का मूल्यांकन](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति · [अधूरे साक्ष्य के साथ अस्वीकृति का मूल्यांकन](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 

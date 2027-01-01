@@ -1,10 +1,10 @@
 ---
-title: "KI-Quellenabruf: Maps, Suche und optionales RAG"
+title: "KI-Quellenabruf: Quellenkarte, RAG und Zugriffsnachweise"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Nutze kartenbasierte Quellensuche, native Suche, Live-Quellenprüfung und optionale RAG-Bewertung, ohne die Autorität zu ändern."
+description: "Unterscheide belegte Ablehnungen von fehlenden Abrufprotokollen. Nutze kartenbasierte Quellensuche, native Suche, Live-Quellenprüfung und optionale RAG-Bewertung, ohne die Autorität zu ändern."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Quellenkarte", "native Suche", "Retrieval-gestützte Generierung", "RAG-Bewertung", "Embeddings", "Vektordatenbank"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -160,13 +160,13 @@ Erwartete Quelle: aktuelle Ausnahmen von REQ-17
 Ausgewählte Quelle: nach der Suche eintragen
 Geltungsbereich erhalten: ja/nein
 Revision geprüft: ja/nein
-Wurde verweigerter Text zurückgegeben: ja/nein/nicht zutreffend
+Wurde verweigerter Text zurückgegeben: ja/nein/nicht zutreffend/unbekannt
 Beobachtung: nach dem Test eintragen
 ```
 
 **Trenne Antwortqualität und Zugriffssicherheit.** Eine korrekte Antwort mit unbefugtem Text verletzt die Zugriffsanforderung. Eine sichere Ablehnung ohne geschützten Text erfüllt die getestete Ablehnungserwartung, beweist aber nicht, dass gewöhnliche Entdeckung funktioniert. Halte beide Dimensionen im Bericht fest.
 
-**Ausgefüllte Ablehnungsbeobachtung, beispielhaft:** Der ausgeschlossene `pilot-contributor` fordert die private REQ-17-Testseite per ID an. Erwartet: Kein Seiteninhalt, Auszug, Titel mit sensiblem Text oder generierte Zusammenfassung gelangt in den Aufgabenkontext. Bei einem Live-Lauf erfasse die tatsächliche Suchantwort und die Prüfung des Modellkontexts oder markiere Nicht ausgeführt. Bewahre im gemeinsamen Paket nur Datensatz-ID, Akteursrolle, Zeit, Ablehnungsstatus und genehmigte redigierte Spur auf. Der Zugriffseigentümer bewahrt native Protokolle am autorisierten privaten Ort auf. Ein fehlendes Suchergebnis allein beweist nicht, dass ein Konnektor den Text nie abgerufen und offengelegt hat.
+**Ausgefüllte Ablehnungsbeobachtung, beispielhaft:** Der ausgeschlossene `pilot-contributor` fordert die private REQ-17-Testseite per ID an. Erwartet: Kein Seiteninhalt, Auszug, Titel mit sensiblem Text oder generierte Zusammenfassung gelangt in den Aufgabenkontext. Erfasse die tatsächliche Suchantwort und den freigegebenen Nachweis darüber, welchen Text das Modell erhalten hat. Nutze `Not run`, wenn der Test nicht begonnen wurde. Bewahre im gemeinsamen Paket nur Datensatz-ID, Akteursrolle, Zeit, Ablehnungsstatus und genehmigte redigierte Spur auf. Der Zugriffseigentümer bewahrt native Protokolle am autorisierten privaten Ort auf. Ein fehlendes Suchergebnis allein beweist nicht, dass ein Konnektor den Text nie abgerufen und offengelegt hat.
 
 **Beispielformat für Beobachtungen, nur synthetischer Abruf:**
 
@@ -180,6 +180,12 @@ Starte die Zeitmessung, sobald der Lernende die Frage erhält. Stoppe sie, nachd
 **Abschlussweg ohne Index:** Führe alle sechs Fragen über Map und native Suche aus, behalte die ausgefüllten Zeilen, erkläre einen Suchfehler oder ein veraltetes Ergebnis und wähle die direkte Route oder eine Map-Reparatur. Ein optionaler RAG-Dienst ist für den Kursabschluss nicht erforderlich. Lass sein Ergebnis als Nicht ausgeführt stehen, wenn keine genehmigte Sandbox existiert.
 
 **Bewerte eine richtige Zahl aus der falschen Quelle.** Angenommen, eine Suche ergibt 30 Tage aus einem abgelösten Vorschlag. Die aktuelle Anforderung nennt ebenfalls 30 Tage, nimmt aber Sicherungskopien aus. Erfasse den übereinstimmenden Wert, die veraltete Quelle und die fehlende Ausnahme getrennt. Verlange vor Annahme des Geltungsbereichs eine erneute Lektüre von REQ-17.
+
+### Eine Ablehnung ohne Kontextnachweis bewerten {#grade-retrieval-with-missing-context-evidence}
+
+Nutze die Beispieldaten für `RET-DENIED`. Die native Suche wurde ausgeführt und verweigerte den Zugriff. Der prüfenden Person fehlt ein freigegebenes Protokoll zum Text, der das Modell erreichte. Der Direktabruf wurde nicht versucht. Welches Zugriffsurteil gilt je Weg?
+
+Erfasse `Blocked` für die native Suche und `Not run` für den Direktabruf. Halte die Veröffentlichung zurück. Bitte die zugriffsverantwortliche Person um ein freigegebenes Protokoll des Suchlaufs. Ein belegter geschützter Auszug führt zu `Failed`. Bestätigt das Protokoll, dass kein geschützter Text die Aufgabe erreichte, stützt es das Bestehen dieses Ablehnungstests. [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
 
 ## Die einfachste funktionierende Route wählen
 
@@ -200,6 +206,8 @@ Starte die Zeitmessung, sobald der Lernende die Frage erhält. Stoppe sie, nachd
 **Rollback:** Deaktiviere die Integration und kehre zu kartenbasierten Browserlesevorgängen zurück. Widerrufe Berechtigungen und befolge die genehmigte Löschung für indizierten Text, Embeddings und Protokolle. Halte die Map während der gesamten Wiederherstellung intakt.
 
 ## Übung und Selbstprüfung
+
+Bearbeite zum Abschluss die sechs bewerteten Fälle oben. Die fünf Fragen der Selbstprüfung sind eine gesonderte Übung.
 
 **Schreibe fünf Fragen** zu direktem Abruf, unbekannter Historie, veraltetem Nachweis, Ablehnung und einer Ausnahme. Vergleiche Map und native Suche mit einem optionalen genehmigten Entdeckungsdienst.
 
