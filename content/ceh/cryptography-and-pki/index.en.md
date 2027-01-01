@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Cryptography, PKI, and Advisory Verification"
+title: "CEH v13: Cryptography, PKI, and Key Incident Response"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 cryptography and PKI. Use advisory records to verify signing policy, archive access, and running patches."
+description: "Verify CEH v13 cryptographic advisories, signing policy, running patches, certificate revocation, and session containment."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -125,6 +125,14 @@ A fictional vendor advisory reports incorrect certificate expiration checks in l
 | Recovery worker | The deployment receipt lists `LIB-B`. No current worker record or client result is available. | Leave recovery unverified. Request both records before signing off. |
 
 Attach the advisory revision, the running build from each worker, and the two client results to the change record. Use the same client policy on every path. In the supplied checks, both certificates share the approved issuer and expected service name. Require an expiration error for the expired certificate. [NIST guidance on patch verification](https://csrc.nist.gov/pubs/sp/800/40/r4/final)
+
+### Verify revocation and active sessions after a key compromise {#verify-revocation-and-active-sessions}
+
+A fictional incident confirms exposure of one client authentication private key. The issuer revokes the associated certificate at 14:02 UTC. The gateway rejects a fresh connection with the revoked certificate at 14:04. At 14:06, the application accepts a request under a session issued to the same client before revocation. An approved replacement client signs in at 14:07. Which observations support closing the incident?
+
+**Disposition.** Record the issuer, certificate serial, and gateway decision for the fresh connection. Leave containment open because the existing application session still authorizes requests. Ask the application owner to end sessions tied to the affected client identity. Repeat three checks before closing: deny a fresh connection with the revoked certificate, deny a request from the old session, and accept a new request from the approved client. Keep a timestamp and result for each check.
+
+[RFC 5280 certificate revocation list profile](https://www.rfc-editor.org/rfc/rfc5280.html#section-5)
 
 ## Next Steps
 
