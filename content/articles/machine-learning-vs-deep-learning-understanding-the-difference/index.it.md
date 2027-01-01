@@ -1,6 +1,7 @@
 ---
 title: "Apprendimento automatico e apprendimento profondo: Distinguere le differenze"
 date: 2023-06-05
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scoprite le distinzioni tra apprendimento automatico e apprendimento profondo, due potenti branche dell'IA con caratteristiche e applicazioni uniche."
@@ -70,13 +71,23 @@ Sia l'apprendimento automatico che l'apprendimento profondo hanno un'ampia gamma
 
 ### Applicazioni del Machine Learning:
 - **Rilevamento delle frodi**: Gli algoritmi di apprendimento automatico possono analizzare grandi volumi di dati transazionali per identificare modelli indicativi di attività fraudolente.
-- Sistemi di raccomandazione**: Gli algoritmi di apprendimento automatico possono analizzare le preferenze degli utenti e i dati storici per fornire raccomandazioni personalizzate su prodotti, film o musica.
-- Manutenzione predittiva**: I modelli di apprendimento automatico possono analizzare i dati dei sensori dei macchinari per prevedere e prevenire potenziali guasti alle apparecchiature.
+- **Sistemi di raccomandazione**: Gli algoritmi di apprendimento automatico possono analizzare le preferenze degli utenti e i dati storici per fornire raccomandazioni personalizzate su prodotti, film o musica.
+- **Manutenzione predittiva**: I modelli di apprendimento automatico possono analizzare i dati dei sensori dei macchinari per prevedere e prevenire potenziali guasti alle apparecchiature.
 
 ### Applicazioni del Deep Learning:
 - **Riconoscimento delle immagini**: I modelli di apprendimento profondo possono classificare e riconoscere con precisione gli oggetti nelle immagini, consentendo applicazioni come veicoli autonomi e sistemi di riconoscimento facciale.
-- Elaborazione del linguaggio naturale**: Gli algoritmi di apprendimento profondo possono elaborare e comprendere il linguaggio umano, consentendo applicazioni come i chatbot e la traduzione linguistica.
-- Scoperta di farmaci**: I modelli di apprendimento profondo possono analizzare grandi database di composti chimici per prevederne l'efficacia nello sviluppo di farmaci.
+- **Elaborazione del linguaggio naturale**: Gli algoritmi di apprendimento profondo possono elaborare e comprendere il linguaggio umano, consentendo applicazioni come i chatbot e la traduzione linguistica.
+- **Scoperta di farmaci**: I modelli di apprendimento profondo possono analizzare grandi database di composti chimici per prevederne l'efficacia nello sviluppo di farmaci.
+
+### Confrontare due modelli di allerta per i guasti delle apparecchiature
+
+Un gruppo di manutenzione deve rilevare almeno 8 guasti su 10 e verificare al massimo 10 falsi allarmi. Usa una calcolatrice e i conteggi sintetici qui sotto per scegliere un modello da sottoporre a ulteriori prove.
+
+1. Confronta una regressione logistica basata su riepiloghi delle misure di vibrazione con una rete neurale profonda che usa le sequenze di vibrazione campionate. Valuta entrambi sui medesimi 100 cicli di funzionamento etichettati, 10 dei quali con guasti. Escludi questi cicli dall'addestramento e dalla regolazione della soglia. Consulta le [indicazioni di scikit-learn sulla contaminazione dei dati](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. Nell'esempio la regressione logistica rileva 8 guasti e genera 6 falsi allarmi. La rete neurale rileva 9 guasti e genera 14 falsi allarmi. Verifica quanti guasti sfuggono sottraendo da 10 il numero di guasti rilevati per ciascun modello. I risultati sono rispettivamente 2 e 1.
+3. Prosegui con la regressione logistica. Rispetta entrambi i limiti. La rete neurale supera di 4 il limite dei falsi allarmi, anche se rileva un guasto in più.
+
+Se nessun modello rispetta entrambi i limiti, esamina i guasti sfuggiti e i falsi allarmi. Effettua le regolazioni su dati di validazione separati e conferma la nuova scelta su un insieme di prova inedito. Questi conteggi illustrano la regola di decisione.
 
 ______
 

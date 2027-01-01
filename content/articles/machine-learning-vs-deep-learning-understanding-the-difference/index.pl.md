@@ -1,6 +1,7 @@
 ---
 title: "Uczenie maszynowe a uczenie głębokie: Rozwikłanie różnic"
 date: 2023-06-05
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Odkryj różnice między uczeniem maszynowym a głębokim uczeniem, dwiema potężnymi gałęziami sztucznej inteligencji o unikalnych cechach i zastosowaniach."
@@ -77,6 +78,16 @@ Zarówno uczenie maszynowe, jak i uczenie głębokie mają szeroki zakres zastos
 - **Rozpoznawanie obrazów**: Modele głębokiego uczenia mogą dokładnie klasyfikować i rozpoznawać obiekty na obrazach, umożliwiając takie zastosowania jak autonomiczne pojazdy i systemy rozpoznawania twarzy.
 - **Przetwarzanie języka naturalnego**: Algorytmy głębokiego uczenia mogą przetwarzać i rozumieć ludzki język, umożliwiając aplikacje takie jak chatboty i tłumaczenia językowe.
 - **Drug Discovery**: Modele głębokiego uczenia mogą analizować duże bazy danych związków chemicznych w celu przewidywania ich skuteczności w opracowywaniu leków.
+
+### Porównaj dwa modele ostrzegania o awariach urządzeń
+
+Zespół utrzymania ruchu musi wykrywać co najmniej 8 z 10 awarii i analizować najwyżej 10 fałszywych alarmów. Użyj kalkulatora i przykładowych danych poniżej, aby wybrać model do dalszych testów.
+
+1. Porównaj regresję logistyczną na podsumowaniach pomiarów drgań z głęboką siecią neuronową na sekwencjach próbek drgań. Oceń oba modele na tych samych 100 oznaczonych cyklach pracy urządzeń, z czego 10 obejmuje awarię. Wyłącz te cykle z treningu i dostrajania progu decyzji. Zobacz [zalecenia scikit-learn dotyczące wycieku danych](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. W przykładzie regresja logistyczna wykrywa 8 awarii i zgłasza 6 fałszywych alarmów. Sieć neuronowa wykrywa 9 awarii i zgłasza 14 fałszywych alarmów. Odejmij wykryte awarie każdego modelu od 10, aby sprawdzić liczbę przeoczonych. Wyniki to odpowiednio 2 i 1.
+3. Skieruj regresję logistyczną do dalszych testów. Spełnia oba warunki. Sieć neuronowa przekracza limit fałszywych alarmów o 4, choć wykrywa o jedną awarię więcej.
+
+Jeśli żaden model nie spełnia obu warunków, przejrzyj przeoczone awarie i fałszywe alarmy. Dostrój model na oddzielnych danych walidacyjnych i potwierdź nowy wybór na świeżym zbiorze testowym. Te liczby służą do przećwiczenia reguły wyboru.
 
 ______
 

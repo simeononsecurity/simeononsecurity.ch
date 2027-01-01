@@ -1,7 +1,7 @@
 ---
 title: "Învățare automată și învățare profundă"
 date: 2023-06-05
-lastmod: 2026-11-16
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Află diferențele dintre învățarea automată și învățarea profundă, două ramuri ale inteligenței artificiale cu caracteristici și aplicații distincte."
@@ -78,6 +78,16 @@ Ambele metode au numeroase aplicații în diverse industrii. Iată câteva exemp
 - **Recunoașterea imaginilor**: clasifică și identifică obiecte în imagini, permițând aplicații precum vehicule autonome și recunoaștere facială.
 - **Procesarea limbajului natural**: procesează și înțelege limbajul uman, pentru aplicații precum chatboți și traducerea limbilor.
 - **Descoperirea medicamentelor**: analizează baze mari de date cu compuși chimici pentru a le estima eficacitatea în dezvoltarea medicamentelor.
+
+### Compară două modele de alertare pentru defecțiunile echipamentelor
+
+O echipă de mentenanță trebuie să detecteze cel puțin 8 dintre 10 defecțiuni și să verifice cel mult 10 alerte false. Folosește un calculator și valorile fictive de mai jos pentru a alege un model de testat în continuare.
+
+1. Compară o regresie logistică bazată pe rezumate ale măsurătorilor de vibrație cu o rețea neuronală profundă bazată pe secvențe de eșantioane de vibrație. Evaluează ambele pe aceleași 100 de cicluri de funcționare etichetate, dintre care 10 cu defecțiuni. Exclude aceste cicluri din antrenare și din reglarea pragului de decizie. Consultă [recomandările scikit-learn privind scurgerile de date](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. În exemplu, regresia logistică detectează 8 defecțiuni și emite 6 alerte false. Rețeaua neuronală detectează 9 defecțiuni și emite 14 alerte false. Scade din 10 numărul de defecțiuni detectate de fiecare model pentru a verifica numărul de cazuri ratate. Rezultatele sunt 2, respectiv 1.
+3. Continuă testarea cu regresia logistică. Ea respectă ambele limite. Rețeaua neuronală depășește limita alertelor false cu 4, deși detectează o defecțiune în plus.
+
+Dacă niciun model nu respectă ambele limite, examinează defecțiunile ratate și alertele false. Ajustează modelul pe date de validare separate și confirmă alegerea revizuită pe un set de test nou. Valorile sunt ilustrative și servesc la verificarea regulii de decizie.
 
 ______
 

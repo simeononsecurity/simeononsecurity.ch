@@ -1,6 +1,7 @@
 ---
 title: "Aprendizaje automático frente a aprendizaje profundo: Desentrañando las diferencias"
 date: 2023-06-05
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Descubra las diferencias entre el aprendizaje automático y el aprendizaje profundo, dos potentes ramas de la IA con características y aplicaciones únicas."
@@ -69,14 +70,24 @@ ______
 Tanto el aprendizaje automático como el aprendizaje profundo tienen una amplia gama de aplicaciones en diversos sectores. He aquí algunos ejemplos:
 
 ### Aplicaciones del aprendizaje automático:
-- Detección de fraudes**: Los algoritmos de aprendizaje automático pueden analizar grandes volúmenes de datos transaccionales para identificar patrones indicativos de actividades fraudulentas.
-- Sistemas de recomendación**: Los algoritmos de aprendizaje automático pueden analizar las preferencias de los usuarios y los datos históricos para ofrecer recomendaciones personalizadas de productos, películas o música.
-- Mantenimiento predictivo**: Los modelos de aprendizaje automático pueden analizar los datos de los sensores de la maquinaria para predecir y prevenir posibles fallos de los equipos.
+- **Detección de fraudes**: Los algoritmos de aprendizaje automático pueden analizar grandes volúmenes de datos transaccionales para identificar patrones indicativos de actividades fraudulentas.
+- **Sistemas de recomendación**: Los algoritmos de aprendizaje automático pueden analizar las preferencias de los usuarios y los datos históricos para ofrecer recomendaciones personalizadas de productos, películas o música.
+- **Mantenimiento predictivo**: Los modelos de aprendizaje automático pueden analizar los datos de los sensores de la maquinaria para predecir y prevenir posibles fallos de los equipos.
 
 ### Aplicaciones de aprendizaje profundo:
 - **Reconocimiento de imágenes**: Los modelos de aprendizaje profundo pueden clasificar y reconocer con precisión objetos en imágenes, lo que permite aplicaciones como vehículos autónomos y sistemas de reconocimiento facial.
-- Procesamiento del lenguaje natural**: Los algoritmos de aprendizaje profundo pueden procesar y comprender el lenguaje humano, lo que permite aplicaciones como chatbots y traducción de idiomas.
-- Descubrimiento de fármacos**: Los modelos de aprendizaje profundo pueden analizar grandes bases de datos de compuestos químicos para predecir su eficacia en el desarrollo de fármacos.
+- **Procesamiento del lenguaje natural**: Los algoritmos de aprendizaje profundo pueden procesar y comprender el lenguaje humano, lo que permite aplicaciones como chatbots y traducción de idiomas.
+- **Descubrimiento de fármacos**: Los modelos de aprendizaje profundo pueden analizar grandes bases de datos de compuestos químicos para predecir su eficacia en el desarrollo de fármacos.
+
+### Compara dos modelos de alertas de averías
+
+Un equipo de mantenimiento necesita detectar al menos 8 de 10 averías y revisar como máximo 10 falsas alarmas. Con una calculadora y los recuentos sintéticos de abajo, elige un modelo para seguir probándolo.
+
+1. Compara una regresión logística que usa resúmenes de mediciones de vibración con una red neuronal profunda que usa secuencias de muestras de vibración. Evalúa ambas con las mismas 100 ejecuciones etiquetadas, de las cuales 10 presentan averías. Excluye esas ejecuciones del entrenamiento y del ajuste del umbral de decisión. Consulta la [guía de scikit-learn sobre la fuga de datos](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. En el ejemplo, la regresión logística detecta 8 averías y genera 6 falsas alarmas. La red neuronal detecta 9 averías y genera 14 falsas alarmas. Para comprobar las averías omitidas, resta de 10 la cantidad detectada por cada modelo. El resultado es 2 y 1, respectivamente.
+3. Pasa la regresión logística a la siguiente fase de pruebas. Cumple ambos límites. La red neuronal supera por 4 el límite de falsas alarmas, aunque detecta una avería más.
+
+Si ninguno cumple ambos límites, revisa las averías omitidas y las falsas alarmas. Ajusta el modelo con datos de validación separados y confirma la elección revisada con un conjunto de prueba nuevo. Estos recuentos ilustran la regla de decisión.
 
 ______
 

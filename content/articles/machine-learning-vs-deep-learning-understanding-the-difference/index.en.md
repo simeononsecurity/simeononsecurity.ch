@@ -1,7 +1,7 @@
 ---
 title: "Machine Learning vs. Deep Learning"
 date: 2023-06-05
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Discover the distinctions between machine learning and deep learning, two powerful branches of AI with unique characteristics and applications."
@@ -78,6 +78,16 @@ Both machine learning and deep learning have many applications across various in
 - **Image Recognition**: Deep learning models can accurately classify and recognize objects in images, enabling applications such as autonomous vehicles and facial recognition systems.
 - **Natural Language Processing**: Deep learning algorithms can process and understand human language, enabling applications like chatbots and language translation.
 - **Drug Discovery**: Deep learning models can analyze large databases of chemical compounds to predict their efficacy in drug development.
+
+### Compare two models for equipment fault alerts
+
+A maintenance team needs to detect at least 8 of 10 faults and review no more than 10 false alerts. Use a calculator and the synthetic counts below to choose a model for further testing.
+
+1. Compare a logistic regression using summaries of vibration readings with a deep neural network using the sampled vibration sequences. Score both against the same 100 labeled equipment runs, including 10 with faults. Keep those runs out of model training and threshold tuning. See [scikit-learn's guidance on data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. In this example, logistic regression catches 8 faults and raises 6 false alerts. The neural network catches 9 faults and raises 14 false alerts. Check the missed faults by subtracting each detection count from 10. The results are 2 and 1, respectively.
+3. Advance logistic regression to further testing. It meets both limits. The neural network exceeds the alert limit by 4, even though it catches one more fault.
+
+If neither meets both limits, inspect the missed faults and false alerts. Tune on separate validation data and confirm the revised choice on a fresh test set. These illustrative counts are for checking the decision rule.
 
 ______
 

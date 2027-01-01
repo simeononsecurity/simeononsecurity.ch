@@ -1,6 +1,7 @@
 ---
 title: "Maschinelles Lernen vs. Deep Learning: Enträtseln der Unterschiede"
 date: 2023-06-05
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Entdecken Sie die Unterschiede zwischen maschinellem Lernen und Deep Learning, zwei leistungsstarken Zweigen der KI mit einzigartigen Eigenschaften und Anwendungen."
@@ -77,6 +78,16 @@ Sowohl maschinelles Lernen als auch Deep Learning haben ein breites Spektrum an 
 - **Bilderkennung**: Deep-Learning-Modelle können Objekte in Bildern genau klassifizieren und erkennen und ermöglichen so Anwendungen wie autonome Fahrzeuge und Gesichtserkennungssysteme.
 - **Natürliche Sprachverarbeitung**: Deep-Learning-Algorithmen können menschliche Sprache verarbeiten und verstehen und ermöglichen so Anwendungen wie Chatbots und Sprachübersetzung.
 - **Wirkstoffentdeckung**: Deep-Learning-Modelle können große Datenbanken mit chemischen Verbindungen analysieren, um deren Wirksamkeit für die Arzneimittelentwicklung vorherzusagen.
+
+### Zwei Modelle für Störmeldungen an Maschinen vergleichen
+
+Ein Wartungsteam muss mindestens 8 von 10 Störungen erkennen und darf höchstens 10 Fehlalarme prüfen müssen. Wähle mit einem Taschenrechner und den folgenden künstlichen Zahlen ein Modell für weitere Tests aus.
+
+1. Vergleiche eine logistische Regression mit zusammengefassten Schwingungsmessungen und ein tiefes neuronales Netz mit den abgetasteten Schwingungsfolgen. Bewerte beide anhand derselben 100 gekennzeichneten Maschinenläufe, davon 10 mit Störung. Verwende diese Läufe weder für das Training noch zur Abstimmung des Schwellenwerts. Siehe die [Hinweise von scikit-learn zu Datenlecks bei der Modellentwicklung](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. Im Beispiel erkennt die logistische Regression 8 Störungen und löst 6 Fehlalarme aus. Das neuronale Netz erkennt 9 Störungen und löst 14 Fehlalarme aus. Ziehe die erkannten Störungen jeweils von 10 ab, um die übersehenen Fälle zu prüfen. Das ergibt 2 beziehungsweise 1.
+3. Teste die logistische Regression weiter. Sie erfüllt beide Vorgaben. Das neuronale Netz überschreitet die Fehlalarmgrenze um 4, obwohl es eine Störung mehr erkennt.
+
+Falls keines der Modelle beide Vorgaben erfüllt, untersuche die übersehenen Störungen und die Fehlalarme. Passe das Modell anhand separater Validierungsdaten an und bestätige die neue Wahl mit einem frischen Testsatz. Die Beispielzahlen dienen zur Prüfung der Entscheidungsregel.
 
 ______
 

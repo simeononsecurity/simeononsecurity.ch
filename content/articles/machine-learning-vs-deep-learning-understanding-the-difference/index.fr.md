@@ -1,6 +1,7 @@
 ---
 title: "Apprentissage automatique et apprentissage profond : Les différences entre l'apprentissage automatique et l'apprentissage profond"
 date: 2023-06-05
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Découvrez les distinctions entre l'apprentissage automatique et l'apprentissage profond, deux branches puissantes de l'IA avec des caractéristiques et des applications uniques."
@@ -22,13 +23,13 @@ Avant de nous pencher sur les différences, nous allons présenter brièvement l
 
 ### Qu'est-ce que l'apprentissage automatique ?
 
-**L'apprentissage automatique est une branche de l'IA qui permet aux ordinateurs d'apprendre à partir de données et de faire des prédictions ou de prendre des décisions sans être explicitement programmés. Il se concentre sur le développement d'algorithmes capables d'apprendre automatiquement et de s'améliorer à partir de l'expérience. Les algorithmes d'apprentissage automatique apprennent des modèles et des relations dans les données, ce qui leur permet de faire des prédictions ou de prendre des décisions précises sur de nouvelles données inédites.
+**L'apprentissage automatique** est une branche de l'IA qui permet aux ordinateurs d'apprendre à partir de données et de faire des prédictions ou de prendre des décisions sans être explicitement programmés. Il se concentre sur le développement d'algorithmes capables d'apprendre automatiquement et de s'améliorer à partir de l'expérience. Les algorithmes d'apprentissage automatique apprennent des modèles et des relations dans les données, ce qui leur permet de faire des prédictions ou de prendre des décisions précises sur de nouvelles données inédites.
 
 {{< youtube id="HcqpanDadyQ" >}}
 
 ### Qu'est-ce que l'apprentissage profond ?
 
-**L'apprentissage profond est un sous-ensemble de l'apprentissage automatique qui imite les réseaux neuronaux du cerveau humain. Il s'inspire de la structure et de la fonction des neurones interconnectés du cerveau. Les algorithmes d'apprentissage en profondeur, connus sous le nom de réseaux neuronaux artificiels, sont conçus pour traiter et interpréter des données complexes en apprenant des représentations hiérarchiques des données d'entrée. Les modèles d'apprentissage profond comportent plusieurs couches de neurones interconnectés, ce qui leur permet d'apprendre des modèles complexes et d'extraire des caractéristiques significatives des données.
+**L'apprentissage profond** est un sous-ensemble de l'apprentissage automatique qui imite les réseaux neuronaux du cerveau humain. Il s'inspire de la structure et de la fonction des neurones interconnectés du cerveau. Les algorithmes d'apprentissage en profondeur, connus sous le nom de réseaux neuronaux artificiels, sont conçus pour traiter et interpréter des données complexes en apprenant des représentations hiérarchiques des données d'entrée. Les modèles d'apprentissage profond comportent plusieurs couches de neurones interconnectés, ce qui leur permet d'apprendre des modèles complexes et d'extraire des caractéristiques significatives des données.
 
 {{< youtube id="6M5VXKLf4D4" >}}
 
@@ -70,13 +71,23 @@ L'apprentissage automatique et l'apprentissage profond ont un large éventail d'
 
 ### Applications de l'apprentissage automatique :
 - **Détection de la fraude** : Les algorithmes d'apprentissage automatique peuvent analyser de grands volumes de données transactionnelles afin d'identifier des modèles indiquant des activités frauduleuses.
-- Systèmes de recommandation** : Les algorithmes d'apprentissage automatique peuvent analyser les préférences des utilisateurs et les données historiques afin de fournir des recommandations personnalisées pour des produits, des films ou de la musique.
-- Maintenance prédictive** : Les modèles d'apprentissage automatique peuvent analyser les données des capteurs des machines afin de prédire et de prévenir les défaillances potentielles de l'équipement.
+- **Systèmes de recommandation** : Les algorithmes d'apprentissage automatique peuvent analyser les préférences des utilisateurs et les données historiques afin de fournir des recommandations personnalisées pour des produits, des films ou de la musique.
+- **Maintenance prédictive** : Les modèles d'apprentissage automatique peuvent analyser les données des capteurs des machines afin de prédire et de prévenir les défaillances potentielles de l'équipement.
 
 ### Applications de l'apprentissage profond :
 - **Reconnaissance d'images** : Les modèles d'apprentissage profond peuvent classer et reconnaître avec précision des objets dans des images, ce qui permet des applications telles que les véhicules autonomes et les systèmes de reconnaissance faciale.
-- Traitement du langage naturel** : Les algorithmes d'apprentissage profond peuvent traiter et comprendre le langage humain, ce qui permet des applications telles que les chatbots et la traduction linguistique.
-- Découverte de médicaments** : Les modèles d'apprentissage profond peuvent analyser de grandes bases de données de composés chimiques pour prédire leur efficacité dans le développement de médicaments.
+- **Traitement du langage naturel** : Les algorithmes d'apprentissage profond peuvent traiter et comprendre le langage humain, ce qui permet des applications telles que les chatbots et la traduction linguistique.
+- **Découverte de médicaments** : Les modèles d'apprentissage profond peuvent analyser de grandes bases de données de composés chimiques pour prédire leur efficacité dans le développement de médicaments.
+
+### Comparer deux modèles d'alerte de panne
+
+Une équipe de maintenance doit détecter au moins 8 pannes sur 10 et examiner au plus 10 fausses alertes. Utilise une calculatrice et les chiffres fictifs ci-dessous pour choisir le modèle à tester ensuite.
+
+1. Compare une régression logistique fondée sur des résumés de mesures vibratoires à un réseau neuronal profond qui utilise les séquences de vibrations échantillonnées. Évalue les deux sur les mêmes 100 cycles de fonctionnement étiquetés, dont 10 avec une panne. Réserve ces cycles hors de l'entraînement et du réglage du seuil. Consulte les [conseils de scikit-learn sur les fuites de données](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. Dans cet exemple, la régression logistique détecte 8 pannes et déclenche 6 fausses alertes. Le réseau neuronal détecte 9 pannes et déclenche 14 fausses alertes. Soustrais de 10 le nombre de détections de chaque modèle pour vérifier les pannes manquées. Les résultats sont respectivement 2 et 1.
+3. Poursuis les essais avec la régression logistique. Elle respecte les deux limites. Le réseau neuronal dépasse le seuil de fausses alertes de 4, même s'il détecte une panne de plus.
+
+Si aucun modèle ne respecte les deux limites, examine les pannes manquées et les fausses alertes. Procède aux réglages avec des données de validation distinctes et confirme le nouveau choix sur un jeu de test inédit. Ces chiffres illustrent la règle de décision.
 
 ______
 

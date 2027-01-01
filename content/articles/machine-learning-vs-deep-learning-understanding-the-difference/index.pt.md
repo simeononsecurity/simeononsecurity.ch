@@ -1,7 +1,7 @@
 ---
 title: "Aprendizado de máquina e aprendizado profundo"
 date: 2023-06-05
-lastmod: 2026-11-16
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Conheça as diferenças entre aprendizado de máquina e aprendizado profundo, dois ramos da IA com características e aplicações próprias."
@@ -78,6 +78,16 @@ Os dois têm muitas aplicações em vários setores. Veja alguns exemplos:
 - **Reconhecimento de imagens**: classifica e identifica objetos em imagens, viabilizando aplicações como veículos autônomos e reconhecimento facial.
 - **Processamento de linguagem natural**: processa e compreende a linguagem humana para aplicações como robôs de conversa e tradução de idiomas.
 - **Descoberta de medicamentos**: analisa grandes bancos de dados de compostos químicos para prever sua eficácia no desenvolvimento de medicamentos.
+
+### Compare dois modelos de alerta de falhas de equipamentos
+
+Uma equipe de manutenção precisa detectar pelo menos 8 de 10 falhas e revisar no máximo 10 falsos alertas. Use uma calculadora e as contagens fictícias abaixo para escolher um modelo para testes adicionais.
+
+1. Compare uma regressão logística baseada em resumos das medições de vibração com uma rede neural profunda baseada em sequências de amostras de vibração. Avalie os dois modelos nos mesmos 100 ciclos de operação rotulados, dos quais 10 apresentam falhas. Deixe esses ciclos fora do treinamento e do ajuste do limiar de decisão. Consulte a [orientação do scikit-learn sobre vazamento de dados](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. No exemplo, a regressão logística detecta 8 falhas e gera 6 falsos alertas. A rede neural detecta 9 falhas e gera 14 falsos alertas. Subtraia de 10 as detecções de cada modelo para verificar quantas falhas passaram despercebidas. Os resultados são 2 e 1, respectivamente.
+3. Leve a regressão logística à próxima etapa de testes. Ela atende aos dois limites. A rede neural excede em 4 o limite de falsos alertas, embora detecte uma falha a mais.
+
+Se nenhum modelo atender aos dois limites, analise as falhas não detectadas e os falsos alertas. Faça ajustes com dados separados de validação e confirme a nova escolha em um conjunto de teste inédito. As contagens são ilustrativas e servem para conferir a regra de decisão.
 
 ______
 

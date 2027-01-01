@@ -1,7 +1,7 @@
 ---
 title: "Machinaal leren versus diep leren: De verschillen ontrafelen"
 date: 2023-06-05
-lastmod: 2026-11-16
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Ontdek het onderscheid tussen machine learning en deep learning, twee krachtige takken van AI met unieke kenmerken en toepassingen."
@@ -78,6 +78,16 @@ Zowel machinaal leren als diep leren hebben een breed scala aan toepassingen in 
 - **Beeldherkenning**: Deep learning-modellen kunnen objecten in beelden nauwkeurig classificeren en herkennen, waardoor toepassingen zoals autonome voertuigen en gezichtsherkenningssystemen mogelijk worden.
 - **Natuurlijke taalverwerking**: Deep learning-algoritmen kunnen menselijke taal verwerken en begrijpen, waardoor toepassingen zoals chatbots en taalvertaling mogelijk worden.
 - **Ontdekking van geneesmiddelen**: Deep learning-modellen kunnen grote databases met chemische verbindingen analyseren om hun doeltreffendheid bij de ontwikkeling van geneesmiddelen te voorspellen.
+
+### Vergelijk twee modellen voor waarschuwingen bij machinestoringen
+
+Een onderhoudsteam wil minstens 8 van de 10 storingen detecteren en hoogstens 10 valse meldingen beoordelen. Gebruik een rekenmachine en de fictieve aantallen hieronder om een model voor verder onderzoek te kiezen.
+
+1. Vergelijk een logistische regressie op samenvattingen van trillingsmetingen met een diep neuraal netwerk op bemonsterde trillingsreeksen. Beoordeel beide op dezelfde 100 gelabelde machineruns, waarvan 10 met storingen. Houd die runs buiten de training en de afstelling van de beslisdrempel. Zie de [richtlijnen van scikit-learn over datalekkage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. In dit voorbeeld herkent logistische regressie 8 storingen en geeft 6 valse meldingen. Het neurale netwerk herkent 9 storingen en geeft 14 valse meldingen. Trek per model het gedetecteerde aantal van 10 af om gemiste storingen te controleren. De uitkomsten zijn respectievelijk 2 en 1.
+3. Test de logistische regressie verder. Die voldoet aan beide grenzen. Het neurale netwerk overschrijdt de grens voor valse meldingen met 4, ook al herkent het één storing meer.
+
+Als geen van beide modellen aan beide grenzen voldoet, bekijk dan de gemiste storingen en valse meldingen. Stel het model af met aparte validatiegegevens en bevestig de nieuwe keuze met een nieuwe testset. De fictieve aantallen dienen om de beslisregel te controleren.
 
 ______
 

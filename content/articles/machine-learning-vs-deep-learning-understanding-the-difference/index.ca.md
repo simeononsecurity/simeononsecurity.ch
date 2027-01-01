@@ -1,7 +1,7 @@
 ---
 title: "Aprenentatge automàtic i aprenentatge profund"
 date: 2023-06-05
-lastmod: 2026-11-16
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Coneix les diferències entre l’aprenentatge automàtic i l’aprenentatge profund, dues branques de la IA amb característiques i aplicacions pròpies."
@@ -78,6 +78,16 @@ Tots dos tenen moltes aplicacions en diferents sectors. Aquests en són alguns e
 - **Reconeixement d’imatges**: classifica i identifica objectes en imatges, fet que permet aplicacions com els vehicles autònoms i el reconeixement facial.
 - **Processament del llenguatge natural**: processa i entén el llenguatge humà, amb aplicacions com els bots conversacionals i la traducció.
 - **Descobriment de fàrmacs**: analitza grans bases de dades de compostos químics per predir-ne l’eficàcia en el desenvolupament de fàrmacs.
+
+### Compara dos models d'alerta d'avaries d'equip
+
+Un equip de manteniment vol detectar almenys 8 de cada 10 avaries i revisar com a màxim 10 falses alarmes. Amb una calculadora i els recomptes sintètics següents, tria un model per fer més proves.
+
+1. Compara una regressió logística que usa resums de lectures de vibració amb una xarxa neuronal profunda que usa seqüències de mostres de vibració. Avalua els dos models amb els mateixos 100 registres de funcionament etiquetats, 10 dels quals tenen avaries. Reserva els registres fora de l'entrenament i de l'ajust del llindar. Consulta les [recomanacions de scikit-learn sobre la fuga de dades](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage).
+2. En aquest exemple, la regressió logística detecta 8 avaries i genera 6 falses alarmes. La xarxa neuronal detecta 9 avaries i genera 14 falses alarmes. Resta de 10 les deteccions de cada model per comprovar les avaries omeses. El resultat és 2 i 1, respectivament.
+3. Porta la regressió logística a la fase de proves següent. Compleix tots dos límits. La xarxa neuronal supera el límit d'alarmes per 4 tot i detectar una avaria més.
+
+Si cap model compleix els dos límits, revisa les avaries omeses i les falses alarmes. Fes l'ajust amb dades de validació separades i confirma la tria revisada amb un conjunt de prova nou. Són recomptes il·lustratius per comprovar la regla de decisió.
 
 ______
 
