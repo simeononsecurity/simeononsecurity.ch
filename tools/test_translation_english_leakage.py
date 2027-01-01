@@ -2858,6 +2858,21 @@ class FencedProseTests(unittest.TestCase):
             ],
         )
 
+    def test_retains_course_plan_names_and_acronyms_in_localized_headings(self):
+        source = (
+            "## Observed in ChatGPT Pro\n## Ethernet Switching\n## Multi-GPU Control\n"
+            "## How ATS Systems Work\n## Read CLI Output\n## Grounding with RAG\n## VRAM for Local Models"
+        )
+        localized = (
+            "## ChatGPT Pro 実測結果\n## Ethernet のスイッチング\n## 複数の GPU を制御\n"
+            "## ATS の仕組み\n## CLI の出力を確認\n## RAG で出典を参照\n## ローカルモデル用の VRAM"
+        )
+        self.assertEqual(copied_english_headings(source, localized), [])
+        self.assertEqual(
+            copied_english_headings(source, "## Observed in ChatGPT Pro\n## CLI Output を確認"),
+            ["observed in chatgpt pro", "output in cli output を確認"],
+        )
+
     def test_explicit_heading_ids_do_not_count_as_visible_english(self):
         source = "## Find the code owner {#find-code-owner}"
         localized = "## Trouver le responsable {#find-code-owner}"
