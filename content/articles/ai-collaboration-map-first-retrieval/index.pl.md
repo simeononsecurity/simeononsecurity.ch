@@ -1,10 +1,10 @@
 ---
-title: "Pobieranie źródeł dla SI: mapa, RAG i dowody dostępu"
+title: "Wyszukiwanie źródeł dla AI z mapą, RAG i dowodami odmowy"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Odróżnij zweryfikowaną odmowę od braku zapisu pobrania. Używaj najpierw mapy źródeł, natywnego wyszukiwania i weryfikacji bieżących źródeł. Opcjonalnie oceniaj RAG bez zmiany ich autorytetu."
+description: "Powiąż odmowę dostępu z odpowiednim śladem wyszukiwania. Używaj najpierw mapy źródeł, natywnego wyszukiwania i weryfikacji bieżących źródeł. Opcjonalnie oceniaj RAG bez zmiany ich autorytetu."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["Kurs współpracy AI", "mapa źródeł", "wyszukiwanie natywne", "generowanie wspomagane wyszukiwaniem", "ocena RAG", "embeddingi", "baza wektorowa"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Uruchom stoper, gdy uczestnik otrzyma pytanie. Zatrzymaj go, gdy uczestnik otwor
 Użyj dostarczonych zapisów sprawy `RET-DENIED`. Wbudowane wyszukiwanie wykonano i zwróciło odmowę. Oceniający nie ma zatwierdzonego zapisu tekstu, który dotarł do modelu. Nie próbowano otworzyć źródła bezpośrednio. Jaki werdykt dostępu wpiszesz dla każdej ścieżki?
 
 Wpisz `Blocked` dla wbudowanego wyszukiwania i `Not run` dla bezpośredniego odczytu. Wstrzymaj publikację. Poproś osobę odpowiedzialną za dostęp o zatwierdzony zapis przebiegu wyszukiwania. Ślad z chronionym fragmentem oznacza `Failed`. Ślad potwierdzający brak chronionego tekstu w zadaniu uzasadnia zaliczenie tego przypadku. [Zadanie końcowe o retencji](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+Ślad `RET-OTHER` nie zawiera chronionego tekstu, lecz odmowa dotyczyła żądania `RET-DENIED`. Pozostaw ocenę wyszukiwania natywnego jako `Blocked`. Poproś właściciela dostępu o zatwierdzony ślad tego samego żądania, tej samej metody, tożsamości testowej i wersji zasad. Jeśli go brakuje, powtórz test odmowy w zatwierdzonym środowisku i zapisz te pola.
 
 ## Wybierz najprostszą działającą ścieżkę
 

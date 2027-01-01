@@ -1,10 +1,10 @@
 ---
-title: "AI 来源检索中的映射、RAG 与访问证据"
+title: "AI 源检索：地图查询、RAG 与拒绝访问证据"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "区分经过验证的拒绝和检索记录缺失。先用来源地图查找，再用原生搜索并核验当前来源。可选评估 RAG，但不要改变来源的权威性。"
+description: "将访问拒绝与对应的检索记录匹配。先用来源地图查找，再用原生搜索并核验当前来源。可选评估 RAG，但不要改变来源的权威性。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "来源地图", "原生搜索", "检索增强生成", "RAG 评估", "嵌入向量", "向量数据库"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ coverCaption: ""
 使用为 `RET-DENIED` 提供的记录。平台自带的搜索已执行并返回拒绝。评审者没有获批记录来确认哪些文本进入了模型。直接查阅从未尝试。应如何记录各条路径的访问结论？
 
 将平台自带的搜索记为 `Blocked`，将直接查阅记为 `Not run`。暂缓发布，并向访问负责人索取获批的搜索运行记录。若记录显示受保护的摘录进入了任务，则记为 `Failed`。若记录确认任务没有收到受保护文本，则支持判定此拒绝案例通过。 [留存期结业项目](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+`RET-OTHER` 的记录未显示受保护文本，但遭拒的请求是 `RET-DENIED`。原生搜索的判定继续记为 `Blocked`。请访问负责人提供已批准的记录，且请求、检索路径、测试身份和策略版本均应一致。若没有匹配记录，请在获准的沙箱中重复拒绝测试，并记录这些字段。
 
 ## 选择最简单的可行路径
 

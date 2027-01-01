@@ -84,7 +84,7 @@ coverCaption: ""
 | **4** | [浏览器贡献](/articles/ai-collaboration-github-browser-workflow/) | Issue、经审阅的 PR、非编码者交接 |
 | **5** | [Confluence 与 Jira 搭建](/articles/ai-collaboration-confluence-jira-setup/) | 权威页面与权限证据 · [定位父页面上的访问限制](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) · [核查 Jira 中重叠的角色授权](/articles/ai-collaboration-confluence-jira-setup/#check-overlapping-jira-role-grants) |
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
-| **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 · [评估缺少证据的拒绝](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
+| **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 · [将拒绝访问与检索记录匹配](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 · [评估恢复暂停时的交接](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
 | **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [核实负责人审批的是哪一个修订版本](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) · [核验审核人是否为不同人员](/articles/ai-collaboration-retention-capstone/#check-that-approvals-come-from-separate-reviewers) |
 

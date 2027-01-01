@@ -1,10 +1,10 @@
 ---
-title: "AI-bronnen ophalen: bronnenkaart, RAG en toegangsbewijs"
+title: "AI-bronnen ophalen met een kaart, RAG en bewijs van weigering"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Onderscheid een bevestigde weigering van een ontbrekend ophaalspoor. Gebruik eerst een bronkaart, native zoeken, verificatie van live bronnen en optionele RAG-evaluatie zonder de autoriteit te wijzigen."
+description: "Koppel een geweigerde aanvraag aan het bijbehorende opvraaglog. Gebruik eerst een bronkaart, native zoeken, verificatie van live bronnen en optionele RAG-evaluatie zonder de autoriteit te wijzigen."
 genre: ["Kunstmatige intelligentie", "Teamwork", "Software-engineering"]
 tags: ["AI-samenwerkingscursus", "bronkaart", "native zoeken", "generatie met opgehaalde informatie", "RAG-evaluatie", "embeddings", "vectordatabase"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Start een timer zodra de leerling de vraag ontvangt. Stop nadat de leerling bron
 Gebruik de aangeleverde gegevens voor `RET-DENIED`. De ingebouwde zoekfunctie is uitgevoerd en heeft toegang geweigerd. De beoordelaar beschikt niet over een goedgekeurd logspoor van de tekst die het model heeft bereikt. Rechtstreeks opzoeken is niet geprobeerd. Welk toegangsoordeel hoort bij elke route?
 
 Noteer `Blocked` voor de ingebouwde zoekfunctie en `Not run` voor rechtstreeks opzoeken. Laat publicatie openstaan. Vraag de toegangsbeheerder om een goedgekeurd spoor van de zoekactie. Een spoor met een beschermd fragment leidt tot `Failed`. Een spoor dat bevestigt dat geen beschermde tekst de taak bereikte, ondersteunt een positieve beoordeling van dit geval. [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+Het log van `RET-OTHER` toont geen beschermde tekst, maar de geweigerde aanvraag was `RET-DENIED`. Houd het oordeel over de ingebouwde zoekfunctie op `Blocked`. Vraag de toegangsbeheerder om een goedgekeurd log voor dezelfde aanvraag, zoekroute, testidentiteit en beleidsversie. Als dit ontbreekt, herhaal dan de weigeringstest in de goedgekeurde testomgeving en leg deze gegevens vast.
 
 ## De eenvoudigste werkende route kiezen
 

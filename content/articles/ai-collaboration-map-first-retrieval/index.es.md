@@ -1,10 +1,10 @@
 ---
-title: "Recuperación de fuentes para IA: mapa, RAG y pruebas de acceso"
+title: "Recuperación de fuentes con IA: mapa, RAG y pruebas de denegación"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Distingue una denegación verificada de un registro ausente. Usa la consulta de fuentes basada primero en mapas, la búsqueda nativa, la verificación de fuentes en vivo y la evaluación opcional de RAG sin cambiar la autoridad."
+description: "Vincula cada denegación de acceso con su registro de recuperación. Usa la consulta de fuentes basada primero en mapas, la búsqueda nativa, la verificación de fuentes en vivo y la evaluación opcional de RAG sin cambiar la autoridad."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "mapa de fuentes", "búsqueda nativa", "generación aumentada por recuperación", "evaluación de RAG", "embeddings", "base de datos vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Inicia el cronómetro cuando el alumno recibe la pregunta. Deténlo después de 
 Utiliza los registros de `RET-DENIED`. La búsqueda nativa se ejecutó y devolvió una denegación. El revisor carece de un registro aprobado que muestre qué texto llegó al modelo. La consulta directa no se intentó. ¿Qué veredicto de acceso corresponde a cada vía?
 
 Registra `Blocked` para la búsqueda nativa y `Not run` para la consulta directa. Mantén pendiente la publicación. Pide al responsable de acceso un registro aprobado de la ejecución. Si muestra un extracto protegido, registra `Failed`. Si confirma que no llegó texto protegido a la tarea, respalda la aprobación de este caso de denegación. [Proyecto final de retención](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+El registro de `RET-OTHER` no muestra texto protegido, pero la solicitud denegada fue `RET-DENIED`. Mantén el resultado de la búsqueda nativa en `Blocked`. Pide a la persona responsable del acceso un registro autorizado de la misma solicitud, vía, identidad de prueba y versión de la política. Si no existe, repite la prueba de denegación en el entorno autorizado y registra esos campos.
 
 ## Elige la ruta funcional más sencilla
 

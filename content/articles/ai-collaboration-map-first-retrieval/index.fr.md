@@ -1,10 +1,10 @@
 ---
-title: "Récupération de sources pour l’IA : carte, RAG et preuves d’accès"
+title: "Récupération des sources par IA, carte, RAG et preuve du refus"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Distinguez un refus vérifié d’une trace de récupération manquante. Utilisez d'abord une carte des sources, la recherche native, la vérification des sources en direct et l'évaluation facultative du RAG sans modifier l'autorité."
+description: "Associez chaque refus d’accès à sa trace de récupération. Utilisez d'abord une carte des sources, la recherche native, la vérification des sources en direct et l'évaluation facultative du RAG sans modifier l'autorité."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration avec l'IA", "carte des sources", "recherche native", "génération augmentée par récupération", "évaluation du RAG", "embeddings", "base de données vectorielle"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Démarrez le chronomètre quand l'apprenant reçoit la question. Arrêtez-le apr
 Utilisez les relevés fournis pour `RET-DENIED`. La recherche native s’est exécutée et a renvoyé un refus. Le réviseur ne dispose pas d’une trace approuvée du texte qui a atteint le modèle. La consultation directe n’a jamais été tentée. Quel verdict d’accès correspond à chaque méthode ?
 
 Inscrivez `Blocked` pour la recherche native et `Not run` pour la consultation directe. Laissez la publication en attente. Demandez au responsable des accès une trace approuvée de l’exécution. Une trace montrant un extrait protégé entraîne `Failed`. Une trace confirmant qu’aucun texte protégé n’a atteint la tâche permet d’étayer la réussite de ce cas de refus. [Projet final sur la rétention](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+La trace de `RET-OTHER` ne montre aucun texte protégé, mais la requête refusée était `RET-DENIED`. Gardez le verdict `Blocked` pour la recherche native. Demandez au responsable des accès une trace approuvée pour la même requête, la même méthode, la même identité de test et la même version de la politique. Si aucune trace ne correspond, répétez le test de refus dans l’environnement de test approuvé et consignez ces champs.
 
 ## Choisir le parcours fonctionnel le plus simple
 

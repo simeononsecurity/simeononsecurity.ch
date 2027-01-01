@@ -1,10 +1,10 @@
 ---
-title: "KI-Quellenabruf: Quellenkarte, RAG und Zugriffsnachweise"
+title: "KI-Quellenabruf mit Karte, RAG und Nachweisen zur Zugriffsverweigerung"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Unterscheide belegte Ablehnungen von fehlenden Abrufprotokollen. Nutze kartenbasierte Quellensuche, native Suche, Live-Quellenprüfung und optionale RAG-Bewertung, ohne die Autorität zu ändern."
+description: "Ordnen Sie einer Zugriffsverweigerung das zugehörige Abrufprotokoll zu. Nutze kartenbasierte Quellensuche, native Suche, Live-Quellenprüfung und optionale RAG-Bewertung, ohne die Autorität zu ändern."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Quellenkarte", "native Suche", "Retrieval-gestützte Generierung", "RAG-Bewertung", "Embeddings", "Vektordatenbank"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Starte die Zeitmessung, sobald der Lernende die Frage erhält. Stoppe sie, nachd
 Nutze die Beispieldaten für `RET-DENIED`. Die native Suche wurde ausgeführt und verweigerte den Zugriff. Der prüfenden Person fehlt ein freigegebenes Protokoll zum Text, der das Modell erreichte. Der Direktabruf wurde nicht versucht. Welches Zugriffsurteil gilt je Weg?
 
 Erfasse `Blocked` für die native Suche und `Not run` für den Direktabruf. Halte die Veröffentlichung zurück. Bitte die zugriffsverantwortliche Person um ein freigegebenes Protokoll des Suchlaufs. Ein belegter geschützter Auszug führt zu `Failed`. Bestätigt das Protokoll, dass kein geschützter Text die Aufgabe erreichte, stützt es das Bestehen dieses Ablehnungstests. [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+Das Protokoll für `RET-OTHER` zeigt keinen geschützten Text. Die verweigerte Anfrage war `RET-DENIED`. Belassen Sie den Befund für die integrierte Suche bei `Blocked`. Fordern Sie beim Zugriffsverantwortlichen ein freigegebenes Protokoll für dieselbe Anfrage, denselben Abrufweg, dieselbe Testidentität und dieselbe Richtlinienversion an. Fehlt es, wiederholen Sie die Verweigerungsprüfung in der freigegebenen Testumgebung und erfassen Sie diese Felder.
 
 ## Die einfachste funktionierende Route wählen
 

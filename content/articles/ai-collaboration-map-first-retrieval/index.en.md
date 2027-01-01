@@ -1,10 +1,10 @@
 ---
-title: "AI Source Retrieval: Map Lookup, RAG, and Access Evidence"
+title: "AI Source Retrieval: Map Lookup, RAG, and Denial Evidence"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Tell a verified denial from a missing retrieval trace. Use map-first source lookup, native search, live-source verification, and optional RAG evaluation without changing authority."
+description: "Match an access denial to its retrieval trace. Use map-first source lookup, native search, live-source verification, and optional RAG evaluation without changing authority."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "source map", "native search", "retrieval-augmented generation", "RAG evaluation", "embeddings", "vector database"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Start a timer when the learner receives the question. Stop after the learner ope
 Use these supplied records for `RET-DENIED`. Native search ran and returned a denial. The reviewer has no approved trace showing which text reached the model. Direct lookup was never attempted. Which access verdict belongs to each route?
 
 Record `Blocked` for native search and `Not run` for direct lookup. Leave publication pending. Ask the access owner for an approved trace of the search run. A trace showing a protected excerpt earns `Failed`. A trace confirming no protected text reached the task supports a pass for this denial case. [Retention Capstone](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+A trace for `RET-OTHER` shows no protected text, but the denied request was `RET-DENIED`. Keep the native-search verdict `Blocked`. Ask the access owner for an approved trace of the same request, route, test identity, and policy revision. If none exists, repeat the denial test in the approved sandbox with those fields recorded.
 
 ## Choose the Simplest Working Route
 

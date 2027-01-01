@@ -1,10 +1,10 @@
 ---
-title: "Recuperació de fonts per a IA: mapa, RAG i proves d’accés"
+title: "Recuperació de fonts amb IA: mapa, RAG i proves de denegació"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Distingeix una denegació verificada d’una traça absent. Fes servir la consulta de fonts basada primer en mapes, la cerca nativa, la verificació de fonts en viu i l'avaluació opcional de RAG sense canviar l'autoritat."
+description: "Associa cada denegació d’accés amb el seu registre de recuperació. Fes servir la consulta de fonts basada primer en mapes, la cerca nativa, la verificació de fonts en viu i l'avaluació opcional de RAG sense canviar l'autoritat."
 genre: ["Intel·ligència artificial", "Col·laboració d'equip", "Enginyeria de programari"]
 tags: ["curs de col·laboració amb IA", "mapa de fonts", "cerca nativa", "generació augmentada per recuperació", "avaluació de RAG", "embeddings", "base de dades vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Inicia el temporitzador quan l'alumne rep la pregunta. Atura'l després que obri
 Fes servir els registres facilitats per a `RET-DENIED`. La cerca nativa s’ha executat i ha retornat una denegació. La persona que revisa el cas no disposa d’una traça aprovada del text que ha arribat al model. La consulta directa no s’ha intentat. Quin veredicte correspon a cada via?
 
 Registra `Blocked` per a la cerca nativa i `Not run` per a la consulta directa. Deixa pendent la publicació. Demana una traça aprovada a la persona responsable de l’accés. Una traça amb un extracte protegit dona `Failed`. Una traça que confirma que cap text protegit ha arribat a la tasca avala la superació d’aquest cas. [Projecte final de retenció](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+El registre de `RET-OTHER` no mostra text protegit, però la sol·licitud denegada era `RET-DENIED`. Mantén el veredicte de cerca nativa en `Blocked`. Demana al responsable d’accés un registre aprovat de la mateixa sol·licitud, via, identitat de prova i revisió de la política. Si no n’hi ha cap, repeteix la prova de denegació a l’entorn de proves autoritzat i registra aquests camps.
 
 ## Tria la ruta funcional més senzilla
 

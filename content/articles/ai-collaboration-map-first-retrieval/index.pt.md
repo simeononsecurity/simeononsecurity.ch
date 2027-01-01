@@ -1,10 +1,10 @@
 ---
-title: "Recuperação de fontes para IA: mapa, RAG e provas de acesso"
+title: "Recuperação de fontes com IA: mapa, RAG e evidências de recusa"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Distinga uma recusa verificada de um registro de busca ausente. Use primeiro o mapa de fontes, a pesquisa nativa e a verificação de fontes atuais. Avalie o RAG opcional sem alterar a autoridade das fontes."
+description: "Associe cada recusa de acesso ao registro de recuperação correspondente. Use primeiro o mapa de fontes, a pesquisa nativa e a verificação de fontes atuais. Avalie o RAG opcional sem alterar a autoridade das fontes."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["curso de colaboração com IA", "mapa de fontes", "pesquisa nativa", "geração aumentada por recuperação", "avaliação de RAG", "embeddings", "banco de dados vetorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Inicie o cronômetro quando o participante receber a pergunta. Pare quando abrir
 Use os registros fornecidos para `RET-DENIED`. A busca nativa foi executada e exibiu uma recusa. O revisor não tem um registro aprovado do texto que chegou ao modelo. A consulta direta não foi tentada. Qual é o veredito de acesso de cada caminho?
 
 Registre `Blocked` para a busca nativa e `Not run` para a consulta direta. Deixe a publicação pendente. Peça à pessoa responsável pelo acesso um registro aprovado da busca. Um registro com trecho protegido resulta em `Failed`. Se confirmar que nenhum texto protegido chegou à tarefa, o registro sustenta a aprovação deste caso de recusa. [Projeto Final de Retenção](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+O registro de `RET-OTHER` não mostra texto protegido, mas a solicitação recusada era `RET-DENIED`. Mantenha o resultado da busca nativa como `Blocked`. Peça à pessoa responsável pelo acesso um registro aprovado da mesma solicitação, rota de busca, identidade de teste e versão da política. Caso não exista, repita o teste de recusa no ambiente aprovado e anote esses campos.
 
 ## Escolha a rota funcional mais simples
 

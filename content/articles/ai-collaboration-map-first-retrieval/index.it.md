@@ -1,10 +1,10 @@
 ---
-title: "Recupero delle fonti per l’IA: mappa, RAG e prove di accesso"
+title: "Recupero di fonti con IA: mappa, RAG e prove del rifiuto"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Distingui un rifiuto verificato da una traccia di recupero mancante. Usa prima una mappa delle fonti, la ricerca nativa, la verifica delle fonti in tempo reale e la valutazione opzionale del RAG senza modificare l'autorità."
+description: "Collega ogni rifiuto di accesso alla relativa traccia di recupero. Usa prima una mappa delle fonti, la ricerca nativa, la verifica delle fonti in tempo reale e la valutazione opzionale del RAG senza modificare l'autorità."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione con l'AI", "mappa delle fonti", "ricerca nativa", "generazione aumentata dal recupero", "valutazione RAG", "embedding", "database vettoriale"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Avvia il timer quando il discente riceve la domanda. Fermalo dopo che apre le fo
 Usa i registri forniti per `RET-DENIED`. La ricerca nativa è stata eseguita e ha restituito un rifiuto. Il revisore non ha una traccia approvata del testo arrivato al modello. La consultazione diretta non è stata tentata. Quale verdetto di accesso assegni a ciascun percorso?
 
 Registra `Blocked` per la ricerca nativa e `Not run` per la consultazione diretta. Lascia in sospeso la pubblicazione. Chiedi al responsabile degli accessi una traccia approvata della ricerca. Una traccia con un estratto protetto comporta `Failed`. Una traccia che esclude l’arrivo di testo protetto all’attività dimostra il superamento di questo caso. [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+La traccia di `RET-OTHER` non mostra testo protetto, ma la richiesta rifiutata era `RET-DENIED`. Mantieni l’esito della ricerca nativa su `Blocked`. Chiedi al responsabile degli accessi una traccia approvata con la stessa richiesta, lo stesso percorso, la stessa identità di prova e la stessa versione della regola. Se manca, ripeti il test di rifiuto nell’ambiente autorizzato e registra questi campi.
 
 ## Scegliere il percorso funzionante più semplice
 

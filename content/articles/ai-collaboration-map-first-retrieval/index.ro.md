@@ -1,10 +1,10 @@
 ---
-title: "Regăsirea surselor pentru IA: hartă, RAG și dovezi de acces"
+title: "Recuperarea surselor cu AI, hartă, RAG și dovezi de refuz"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Deosebește un refuz verificat de o urmă de regăsire lipsă. Folosește mai întâi harta surselor, căutarea nativă și verificarea surselor curente. Evaluează opțional RAG fără să schimbi autoritatea sursei."
+description: "Asociază refuzul de acces cu urma de recuperare corespunzătoare. Folosește mai întâi harta surselor, căutarea nativă și verificarea surselor curente. Evaluează opțional RAG fără să schimbi autoritatea sursei."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "hartă a surselor", "căutare nativă", "generare augmentată prin regăsire", "evaluare RAG", "embeddinguri", "bază de date vectorială"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,6 +186,8 @@ Pornește cronometrul când cursantul primește întrebarea. Oprește-l după ce
 Folosește fișele furnizate pentru `RET-DENIED`. Căutarea nativă a rulat și a refuzat accesul. Evaluatorul nu are o urmă aprobată care să arate ce text a ajuns la model. Consultarea directă nu a fost încercată. Ce verdict de acces revine fiecărei metode?
 
 Notează `Blocked` pentru căutarea nativă și `Not run` pentru consultarea directă. Lasă publicarea în așteptare. Cere responsabilului de acces o urmă aprobată a căutării. O urmă cu un fragment protejat duce la `Failed`. O urmă care confirmă că niciun text protejat nu a ajuns în sarcină susține reușita acestui caz de refuz. [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence)
+
+Urma pentru `RET-OTHER` nu arată text protejat, dar cererea refuzată a fost `RET-DENIED`. Menține verdictul căutării native la `Blocked`. Cere responsabilului de acces o urmă aprobată pentru aceeași cerere, cale de căutare, identitate de test și versiune a politicii. Dacă lipsește, repetă testul de refuz în mediul aprobat și consemnează aceste câmpuri.
 
 ## Alege cel mai simplu traseu funcțional
 
