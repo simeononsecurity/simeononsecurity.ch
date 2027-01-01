@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Pilotgrundlage](/articles/ai-collaboration-pilot-foundation/) | Charta, Zuständigkeitsregister, Richtlinie, Testmatrix |
 | **2** | [GitHub-Repository einrichten](/articles/ai-collaboration-github-repository/) | Quellenübersicht, Eigentümer, geschützte Grenze · [Code-Owner im Zielbranch ermitteln](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Agent-Adapter und Actions](/articles/ai-collaboration-github-agents-actions/) | Adapter, Manifest, Prüfung der vertrauenswürdigen Basis |
+| **3** | [Agent-Adapter und Actions](/articles/ai-collaboration-github-agents-actions/) | Adapter, Manifest, Prüfung der vertrauenswürdigen Basis · [Den geprüften PR-Stand bestimmen](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Beiträge im Browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, geprüfter PR, Übergabe an Nicht-Programmierer |
 | **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise · [Die Einschränkung auf der übergeordneten Seite finden](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll · [Timeout bei unveränderter Seite einordnen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

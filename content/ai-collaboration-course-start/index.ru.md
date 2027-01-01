@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Основа пилота](/articles/ai-collaboration-pilot-foundation/) | Устав, реестр полномочий, политика, матрица тестов |
 | **2** | [Настройка репозитория GitHub](/articles/ai-collaboration-github-repository/) | Карта источников, владельцы, защищённая граница · [Определите владельца по базовой ветке](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Адаптеры агентов и Actions](/articles/ai-collaboration-github-agents-actions/) | Адаптеры, манифест, проверка доверенной базы |
+| **3** | [Адаптеры агентов и Actions](/articles/ai-collaboration-github-agents-actions/) | Адаптеры, манифест, проверка доверенной базы · [Определите ревизию, проверенную CI](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Вклад через браузер](/articles/ai-collaboration-github-browser-workflow/) | Issue, проверенный PR, передача без программирования |
 | **5** | [Настройка Confluence и Jira](/articles/ai-collaboration-confluence-jira-setup/) | Страницы полномочий и доказательства разрешений · [Найдите ограничение на родительской странице](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Публикация между системами](/articles/ai-collaboration-confluence-jira-publication/) | Исправленное предложение и реестр публикации · [Оцените тайм-аут, если страница осталась неизменной](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

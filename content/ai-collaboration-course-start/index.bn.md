@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [পাইলটের ভিত্তি](/articles/ai-collaboration-pilot-foundation/) | সনদ, কর্তৃত্বের নিবন্ধ, নীতি, পরীক্ষার ম্যাট্রিক্স |
 | **2** | [GitHub রিপোজিটরি সেটআপ](/articles/ai-collaboration-github-repository/) | সূত্রের মানচিত্র, মালিক, সুরক্ষিত সীমানা · [ভিত্তি শাখা থেকে মালিক শনাক্ত করুন](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [এজেন্ট অ্যাডাপ্টার ও Actions](/articles/ai-collaboration-github-agents-actions/) | অ্যাডাপ্টার, ম্যানিফেস্ট, বিশ্বস্ত-ভিত্তি যাচাই |
+| **3** | [এজেন্ট অ্যাডাপ্টার ও Actions](/articles/ai-collaboration-github-agents-actions/) | অ্যাডাপ্টার, ম্যানিফেস্ট, বিশ্বস্ত-ভিত্তি যাচাই · [CI কোন সংশোধন যাচাই করেছে দেখুন](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [ব্রাউজার থেকে অবদান](/articles/ai-collaboration-github-browser-workflow/) | Issue, পর্যালোচিত PR, কোড না জানা অবদানকারীর হ্যান্ডঅফ |
 | **5** | [Confluence ও Jira সেটআপ](/articles/ai-collaboration-confluence-jira-setup/) | কর্তৃত্বের পাতা ও অনুমতির সাক্ষ্য · [মূল পৃষ্ঠায় প্রবেশাধিকারের বাধা খুঁজুন](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [আন্তঃসিস্টেম প্রকাশ](/articles/ai-collaboration-confluence-jira-publication/) | সংশোধিত প্রস্তাব ও প্রকাশের লেজার · [পৃষ্ঠা অপরিবর্তিত থাকলে সময়সীমা ফুরোনোর ফল মূল্যায়ন](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

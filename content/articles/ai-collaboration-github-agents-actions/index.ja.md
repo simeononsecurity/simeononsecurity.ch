@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI エージェントワークフロー: AGENTS.md、マニフェスト、Actions"
+title: "GitHub の AI エージェントのポリシー、マニフェスト、CI の証跡"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "コンテキストマニフェストを取得し、エージェントポリシーを読み込み、信頼できるベースとの GitHub Actions チェックで保持期間の提案を検証します。"
+description: "Actions の実行を現在の PR リビジョンと照合します。コンテキストマニフェストを取得し、エージェントポリシーを読み込み、信頼できるベースとの GitHub Actions チェックで保持期間の提案を検証します。"
 genre: ["人工知能", "チームコラボレーション", "ソフトウェア工学"]
 tags: ["AI コラボレーションコース", "GitHub Actions", "コーディングエージェント", "エージェント指示", "コンテキストマニフェスト", "信頼できるベース", "整合性チェック"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ FAIL: IMPLEMENTATION_CONFLICT
 **CI の実行をレビュー済みコミットと比較します。** 過去の成功実行は元のリビジョンに属します。PR の現在のコミット、ワークフローの diff、信頼できる checkout の参照、選択した必須ジョブを確認します。検証をスキップした後に成功を報告するワークフローは、意図した整合性チェックではありません。
 
 **完了チェック:** 整合した候補、再現した競合、古いベースの拒否を保存します。どれも所有者の承認を証明しない理由を説明します。続くブラウザレッスンでは、コントリビューターにローカルコマンドを要求せず、同じ境界を使います。
+
+### CI が検証した PR のリビジョンを確認する {#match-ci-to-current-pr-revision}
+
+提示された PR の記録では、`head-041` の `pilot-consistency` が合格しています。新しいコミットで PR の先端は `head-042` になり、このリビジョンのワークフローは承認待ちです。現在のリビジョンについて `consistency-results.txt` に何を記録しますか？
+
+`head-042` は `Not run` と記録し、PR は保留します。合格した実行は `head-041` の証跡として残します。現在の実行が完了したら、承認済みのベースと検証ステップを確認して結果を記録します。
+
+`pull_request` イベントでは、`GITHUB_SHA` は GitHub が作成するテスト用マージコミットを指します。実行記録の PR の先端とベースをレビュー済みのリビジョンと照合します。`github.event.pull_request.head.sha` で PR の先端を別に識別します。 [プルリクエストイベントの GitHub ドキュメント](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## トラブルシューティングとロールバック
 

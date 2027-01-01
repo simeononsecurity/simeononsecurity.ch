@@ -1,10 +1,10 @@
 ---
-title: "Flujo de trabajo de agentes de IA en GitHub: AGENTS.md, manifiestos y Actions"
+title: "Agentes de IA en GitHub: políticas, manifiestos y evidencia de CI"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Registra manifiestos de contexto, carga políticas de agentes y valida propuestas de retención con comprobaciones de GitHub Actions sobre una base confiable."
+description: "Vincula una ejecución de Actions con la revisión actual del PR. Registra manifiestos de contexto, carga políticas de agentes y valida propuestas de retención con comprobaciones de GitHub Actions sobre una base confiable."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["Curso de colaboración con IA", "GitHub Actions", "agentes de programación", "instrucciones para agentes", "manifiesto de contexto", "base confiable", "comprobación de coherencia"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Devuelve:
 **Compara la ejecución de CI con el commit revisado.** Una ejecución anterior correcta pertenece a su revisión original. Comprueba el commit actual del PR, el diff del flujo, la referencia del checkout confiable y el trabajo obligatorio seleccionado. Un flujo que informa de éxito tras omitir la validación no ejecutó la prueba de coherencia prevista.
 
 **Comprobación final:** conserva un candidato coherente, un conflicto reproducido y el rechazo de una base obsoleta. Explica por qué ninguno demuestra la aprobación del propietario. La lección del navegador usa este mismo límite sin exigir que quienes colaboran ejecuten comandos locales.
+
+### Comprueba qué revisión del PR validó CI {#match-ci-to-current-pr-revision}
+
+El registro del PR muestra una ejecución correcta de `pilot-consistency` para `head-041`. Un nuevo commit movió la cabecera del PR a `head-042`, y el flujo de esta revisión aún espera aprobación. ¿Qué veredicto corresponde a la revisión actual en `consistency-results.txt`?
+
+Registra `Not run` para `head-042` y deja el PR pendiente. Conserva la ejecución correcta como evidencia de `head-041`. Cuando termine la ejecución actual, comprueba la base aprobada y el paso de validación antes de registrar el resultado.
+
+En el evento `pull_request`, `GITHUB_SHA` identifica el commit de fusión de prueba de GitHub. Compara la cabecera y la base del PR registradas para la ejecución con la revisión examinada. `github.event.pull_request.head.sha` identifica la cabecera por separado. [Documentación de GitHub sobre el evento de solicitud de cambios](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Solución de problemas y reversión
 

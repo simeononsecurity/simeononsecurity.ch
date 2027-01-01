@@ -1,10 +1,10 @@
 ---
-title: "Fluxul de lucru pentru agenți AI în GitHub: AGENTS.md, manifeste și Actions"
+title: "Agenți IA în GitHub: politici, manifeste și dovezi CI"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Înregistrează manifeste de context, încarcă politici pentru agenți și validează propuneri de retenție cu verificări GitHub Actions pe o bază de încredere."
+description: "Asociază o rulare Actions cu revizia curentă a PR-ului. Înregistrează manifeste de context, încarcă politici pentru agenți și validează propuneri de retenție cu verificări GitHub Actions pe o bază de încredere."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["Curs de colaborare cu AI", "GitHub Actions", "agenți de programare", "instrucțiuni pentru agenți", "manifest de context", "bază de încredere", "verificare de consecvență"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Returnează:
 **Compară rularea CI cu commitul revizuit.** O rulare veche reușită aparține reviziei sale inițiale. Verifică commitul actual al PR-ului, diff-ul fluxului, referința checkoutului de încredere și jobul obligatoriu selectat. Un flux care raportează succes după ce a sărit validarea nu efectuează testul de consecvență urmărit.
 
 **Verificare de finalizare:** păstrează un candidat consecvent, un conflict reprodus și o respingere a bazei învechite. Explică de ce niciunul nu stabilește aprobarea proprietarului. Lecția în browser folosește aceeași limită fără să ceară colaboratorilor să execute comenzi locale.
+
+### Verifică revizia PR validată de CI {#match-ci-to-current-pr-revision}
+
+Fișa PR-ului arată o rulare reușită a `pilot-consistency` pentru `head-041`. Un commit nou a mutat vârful PR-ului la `head-042`. Fluxul acestei revizii încă așteaptă aprobarea. Ce verdict înscrii pentru revizia curentă în `consistency-results.txt`?
+
+Înscrie `Not run` pentru `head-042` și lasă PR-ul în așteptare. Păstrează rularea reușită ca dovadă pentru `head-041`. După încheierea rulării curente, verifică baza aprobată și pasul de validare înainte de a nota rezultatul.
+
+La evenimentul `pull_request`, `GITHUB_SHA` indică acel commit de îmbinare de test creat de GitHub. Compară vârful și baza PR-ului înregistrate pentru rulare cu revizia examinată. `github.event.pull_request.head.sha` identifică separat vârful. [Documentația GitHub despre evenimentul de cerere de integrare](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Depanare și revenire
 

@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [试点基础](/articles/ai-collaboration-pilot-foundation/) | 章程、权威登记表、策略、测试矩阵 |
 | **2** | [GitHub 仓库搭建](/articles/ai-collaboration-github-repository/) | 来源地图、所有者、受保护边界 · [从目标分支确定代码所有者](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [智能体适配器与 Actions](/articles/ai-collaboration-github-agents-actions/) | 适配器、清单、可信基线检查 |
+| **3** | [智能体适配器与 Actions](/articles/ai-collaboration-github-agents-actions/) | 适配器、清单、可信基线检查 · [确认 CI 检查的修订版本](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [浏览器贡献](/articles/ai-collaboration-github-browser-workflow/) | Issue、经审阅的 PR、非编码者交接 |
 | **5** | [Confluence 与 Jira 搭建](/articles/ai-collaboration-confluence-jira-setup/) | 权威页面与权限证据 · [定位父页面上的访问限制](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

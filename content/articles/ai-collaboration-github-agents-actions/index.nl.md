@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI-agentworkflow: AGENTS.md, manifesten en Actions"
+title: "GitHub AI-agents: beleid, manifesten en CI-bewijs"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Leg contextmanifesten vast, laad agentbeleid en valideer voorstellen voor bewaartermijnen met GitHub Actions-controles tegen een vertrouwde basis."
+description: "Koppel een Actions-uitvoering aan de huidige PR-revisie. Leg contextmanifesten vast, laad agentbeleid en valideer voorstellen voor bewaartermijnen met GitHub Actions-controles tegen een vertrouwde basis."
 genre: ["Kunstmatige intelligentie", "Teamwerk", "Softwareontwikkeling"]
 tags: ["cursus AI-samenwerking", "GitHub Actions", "codeeragents", "agentinstructies", "contextmanifest", "vertrouwde basis", "consistentiecontrole"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Retourneer:
 **Vergelijk de CI-run met de gereviewde commit.** Een oude geslaagde run hoort bij de oorspronkelijke revisie. Controleer de huidige PR-commit, workflowdiff, trusted-checkoutreferentie en gekozen verplichte job. Een workflow die succes rapporteert nadat validatie is overgeslagen, is niet de bedoelde consistentietest.
 
 **Voltooiingscontrole:** bewaar een consistente kandidaat, een gereproduceerd conflict en een afwijzing van een verouderde basis. Leg uit waarom geen daarvan goedkeuring door de eigenaar bewijst. De browserles gebruikt dezelfde grens zonder lokale opdrachten van bijdragers te eisen.
+
+### Controleer welke PR-revisie CI heeft gevalideerd {#match-ci-to-current-pr-revision}
+
+Het PR-verslag toont een geslaagde `pilot-consistency`-uitvoering voor `head-041`. Een nieuwe commit verplaatst de PR-kop naar `head-042`. De workflow voor die revisie wacht nog op goedkeuring. Welk oordeel noteer je voor de huidige revisie in `consistency-results.txt`?
+
+Noteer `Not run` voor `head-042` en laat de PR openstaan. Bewaar de geslaagde uitvoering als bewijs voor `head-041`. Controleer na de huidige uitvoering de goedgekeurde basis en de validatiestap voordat je het resultaat vastlegt.
+
+Bij het evenement `pull_request` verwijst `GITHUB_SHA` naar de test-mergecommit van GitHub. Vergelijk de vastgelegde PR-kop en basis van de uitvoering met de beoordeelde revisie. `github.event.pull_request.head.sha` verwijst afzonderlijk naar de PR-kop. [GitHub-documentatie over het pullrequest-evenement](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Problemen oplossen en terugdraaien
 

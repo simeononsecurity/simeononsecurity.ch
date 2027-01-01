@@ -1,10 +1,10 @@
 ---
-title: "GitHub-KI-Agenten-Workflow: AGENTS.md, Manifeste und Actions"
+title: "GitHub-KI-Agenten: Richtlinien, Manifeste und CI-Nachweise"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Erfasse Kontextmanifeste, lade Agentenrichtlinien und prüfe Vorschläge zur Aufbewahrungsdauer mit GitHub-Actions-Prüfungen auf vertrauenswürdiger Basis."
+description: "Ordne einen Actions-Lauf dem aktuellen PR-Stand zu. Erfasse Kontextmanifeste, lade Agentenrichtlinien und prüfe Vorschläge zur Aufbewahrungsdauer mit GitHub-Actions-Prüfungen auf vertrauenswürdiger Basis."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "GitHub Actions", "Coding-Agenten", "Agentenanweisungen", "Kontextmanifest", "vertrauenswürdige Basis", "Konsistenzprüfung"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Zurückzugeben:
 **Vergleiche den CI-Lauf mit dem geprüften Commit.** Ein alter erfolgreicher Lauf gehört zu seiner ursprünglichen Revision. Prüfe den aktuellen Commit des PR, den Workflow-Diff, die Referenz des vertrauenswürdigen Checkouts und den ausgewählten erforderlichen Job. Ein Workflow, der nach übersprungener Validierung Erfolg meldet, führt nicht den vorgesehenen Konsistenztest aus.
 
 **Abschlussprüfung:** Bewahre einen konsistenten Kandidaten, einen reproduzierten Konflikt und eine Ablehnung der veralteten Basis auf. Erkläre, warum keiner dieser Nachweise eine Genehmigung durch den Besitzer belegt. Die Browserlektion nutzt dieselbe Grenze, ohne dass Beitragende lokale Befehle ausführen müssen.
+
+### Den von CI geprüften PR-Stand bestimmen {#match-ci-to-current-pr-revision}
+
+Der vorliegende PR-Nachweis zeigt einen erfolgreichen `pilot-consistency`-Lauf für `head-041`. Ein neuer Commit verschiebt den PR-Stand auf `head-042`. Der Workflow für diesen Stand wartet noch auf Freigabe. Welches Ergebnis gehört für den aktuellen Stand in `consistency-results.txt`?
+
+Erfasse für `head-042` den Status `Not run` und lass den PR offen. Behalte den erfolgreichen Lauf als Nachweis für `head-041`. Prüfe nach Abschluss des aktuellen Laufs die freigegebene Basis und den Validierungsschritt, bevor du das Ergebnis einträgst.
+
+Beim Ereignis `pull_request` bezeichnet `GITHUB_SHA` den Test-Merge-Commit von GitHub. Vergleiche den protokollierten PR-Stand und die Basis des Laufs mit dem geprüften Stand. `github.event.pull_request.head.sha` bezeichnet separat den letzten Commit des PR-Zweigs. [GitHub-Dokumentation zum Pull-Request-Ereignis](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Fehlerbehebung und Zurücksetzen
 

@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Fundamentos del piloto](/articles/ai-collaboration-pilot-foundation/) | Carta, registro de autoridad, política, matriz de pruebas |
 | **2** | [Configuración del repositorio de GitHub](/articles/ai-collaboration-github-repository/) | Mapa de fuentes, propietarios, límite protegido · [Identificar al propietario en la rama base](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Adaptadores y Actions para agentes](/articles/ai-collaboration-github-agents-actions/) | Adaptadores, manifiesto, comprobación de base confiable |
+| **3** | [Adaptadores y Actions para agentes](/articles/ai-collaboration-github-agents-actions/) | Adaptadores, manifiesto, comprobación de base confiable · [Comprueba qué revisión validó CI](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Contribuciones desde el navegador](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisado, traspaso sin código |
 | **5** | [Configuración de Confluence y Jira](/articles/ai-collaboration-confluence-jira-setup/) | Páginas de autoridad y pruebas de permisos · [Localizar la restricción en la página superior](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicación entre sistemas](/articles/ai-collaboration-confluence-jira-publication/) | Propuesta corregida y libro de publicación · [Evalúa un tiempo de espera agotado con la página intacta](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

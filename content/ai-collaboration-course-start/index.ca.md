@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Fonaments del pilot](/articles/ai-collaboration-pilot-foundation/) | Carta, registre d'autoritat, política, matriu de proves |
 | **2** | [Configuració del repositori de GitHub](/articles/ai-collaboration-github-repository/) | Mapa de fonts, propietaris, límit protegit · [Identifica el propietari a partir de la branca base](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Adaptadors d'agent i Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptadors, manifest, comprovació de base de confiança |
+| **3** | [Adaptadors d'agent i Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptadors, manifest, comprovació de base de confiança · [Comprova quina revisió ha validat el CI](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Contribucions des del navegador](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisada, traspàs per a persones sense codi |
 | **5** | [Configuració de Confluence i Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pàgines d'autoritat i proves de permisos · [Localitza la restricció a la pàgina mare](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicació entre sistemes](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corregida i llibre de publicació · [Avalua un temps d’espera esgotat amb la pàgina intacta](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

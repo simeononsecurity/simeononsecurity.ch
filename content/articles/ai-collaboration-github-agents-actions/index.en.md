@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI Agent Workflow: AGENTS.md, Manifests, and Actions"
+title: "GitHub AI Agents: Policies, Manifests, and CI Evidence"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Capture context manifests, load agent policies, and validate retention proposals with trusted-base GitHub Actions checks."
+description: "Match an Actions run to the current PR revision. Capture context manifests, load agent policies, and validate retention proposals with trusted-base GitHub Actions checks."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "GitHub Actions", "coding agents", "agent instructions", "context manifest", "trusted base", "consistency check"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Return:
 **Compare the CI run with the reviewed commit.** An old successful run belongs to its original revision. Check the PR's current commit, workflow diff, trusted checkout reference, and selected required job. A workflow reporting success after skipping validation is not the intended consistency test.
 
 **Completion check:** preserve a consistent candidate, a reproduced conflict, and a stale-base rejection. Explain why none establishes owner approval. The browser lesson then uses this same boundary without requiring contributors to execute local commands.
+
+### Check which PR revision CI validated {#match-ci-to-current-pr-revision}
+
+The supplied PR record shows a passing `pilot-consistency` run for head `head-041`. A new commit moved the PR head to `head-042`, and the workflow for this revision still awaits approval. What verdict belongs in `consistency-results.txt` for the current revision?
+
+Record `Not run` for `head-042` and keep the PR pending. Retain the successful run as evidence for `head-041`. When the current run finishes, verify the approved base and the validation step before recording its result.
+
+For `pull_request`, `GITHUB_SHA` identifies GitHub’s test merge commit. Match the run’s recorded PR head and base to the reviewed revision. `github.event.pull_request.head.sha` identifies the head separately. [GitHub documentation on the pull request event](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Troubleshooting and Rollback
 

@@ -1,10 +1,10 @@
 ---
-title: "Flux d'agents IA GitHub : AGENTS.md, manifestes et Actions"
+title: "Agents IA sur GitHub : politiques, manifestes et preuves de CI"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Capturez les manifestes de contexte, chargez les politiques des agents et validez les propositions de conservation avec des contrôles GitHub Actions fondés sur une base fiable."
+description: "Associez une exécution Actions à la révision actuelle du PR. Capturez les manifestes de contexte, chargez les politiques des agents et validez les propositions de conservation avec des contrôles GitHub Actions fondés sur une base fiable."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Ingénierie logicielle"]
 tags: ["cours de collaboration IA", "GitHub Actions", "agents de codage", "instructions pour agents", "manifeste de contexte", "base fiable", "contrôle de cohérence"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ FAIL: IMPLEMENTATION_CONFLICT
 **Comparez l'exécution CI au commit révisé.** Une ancienne exécution réussie appartient à sa révision d'origine. Vérifiez le commit actuel de la PR, le diff du workflow, la référence du checkout fiable et le job obligatoire sélectionné. Un workflow qui signale un succès après avoir ignoré la validation n'est pas le contrôle de cohérence attendu.
 
 **Contrôle de fin :** préservez un candidat cohérent, un conflit reproduit et un rejet de base obsolète. Expliquez pourquoi aucun de ces éléments n'établit l'approbation du propriétaire. La leçon du navigateur reprend ensuite cette limite sans obliger les contributeurs à exécuter des commandes locales.
+
+### Vérifier la révision du PR contrôlée par la CI {#match-ci-to-current-pr-revision}
+
+Le relevé du PR indique un succès de `pilot-consistency` pour `head-041`. Un nouveau commit porte la tête du PR à `head-042`. Le workflow de cette révision attend encore une autorisation. Quel verdict du contrôle actuel entrez-vous dans `consistency-results.txt` ?
+
+Inscrivez `Not run` pour `head-042` et laissez le PR en attente. Conservez l’exécution réussie comme preuve pour `head-041`. Une fois l’exécution actuelle terminée, vérifiez la base approuvée et l’étape de validation avant de consigner le résultat.
+
+Pour l’événement `pull_request`, `GITHUB_SHA` désigne le commit de fusion de test créé par GitHub. Alignez la tête et la base du PR consignées pour l’exécution sur la révision examinée. `github.event.pull_request.head.sha` identifie séparément la tête. [Documentation GitHub sur l’événement de demande de fusion](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Dépannage et retour arrière
 

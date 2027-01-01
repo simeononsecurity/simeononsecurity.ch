@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Fondamenti del pilota](/articles/ai-collaboration-pilot-foundation/) | Charter, registro delle autorità, politica, matrice dei test |
 | **2** | [Configurazione del repository GitHub](/articles/ai-collaboration-github-repository/) | Mappa delle fonti, proprietari, confine protetto · [Individua il proprietario dal ramo di base](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Adattatori e Actions per gli agenti](/articles/ai-collaboration-github-agents-actions/) | Adattatori, manifest, controllo della base attendibile |
+| **3** | [Adattatori e Actions per gli agenti](/articles/ai-collaboration-github-agents-actions/) | Adattatori, manifest, controllo della base attendibile · [Identifica la revisione controllata dalla CI](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Contributi dal browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisionata, passaggio di consegne per chi non scrive codice |
 | **5** | [Configurazione di Confluence e Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagine delle autorità e prove sui permessi · [Individua la restrizione nella pagina padre](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corretta e registro delle pubblicazioni · [Valuta un timeout con la pagina invariata](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

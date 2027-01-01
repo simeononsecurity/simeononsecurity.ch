@@ -1,10 +1,10 @@
 ---
-title: "Fluxo de trabalho de agentes de IA no GitHub: AGENTS.md, manifestos e Actions"
+title: "Agentes de IA no GitHub: políticas, manifestos e evidências de CI"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Registre manifestos de contexto, carregue políticas de agentes e valide propostas de retenção com verificações do GitHub Actions em uma base confiável."
+description: "Vincule uma execução do Actions à revisão atual do PR. Registre manifestos de contexto, carregue políticas de agentes e valide propostas de retenção com verificações do GitHub Actions em uma base confiável."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["Curso de colaboração com IA", "GitHub Actions", "agentes de programação", "instruções para agentes", "manifesto de contexto", "base confiável", "verificação de consistência"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Retorne:
 **Compare a execução do CI com o commit revisado.** Uma execução antiga aprovada pertence à sua revisão original. Verifique o commit atual do PR, o diff do fluxo, a referência do checkout confiável e o trabalho obrigatório selecionado. Um fluxo que informa sucesso após ignorar a validação não executou o teste de consistência pretendido.
 
 **Verificação de conclusão:** mantenha um candidato coerente, um conflito reproduzido e uma rejeição de base desatualizada. Explique por que nenhum deles estabelece a aprovação da pessoa responsável. A lição de navegador usa o mesmo limite sem exigir que colaboradores executem comandos locais.
+
+### Verifique qual revisão do PR a CI validou {#match-ci-to-current-pr-revision}
+
+O registro do PR mostra uma execução bem-sucedida de `pilot-consistency` para `head-041`. Um novo commit moveu a ponta do PR para `head-042`. O fluxo desta revisão ainda aguarda aprovação. Qual resultado registrar para a revisão atual em `consistency-results.txt`?
+
+Registre `Not run` para `head-042` e deixe o PR pendente. Guarde a execução bem-sucedida como evidência de `head-041`. Quando a execução atual terminar, verifique a base aprovada e a etapa de validação antes de registrar o resultado.
+
+No evento `pull_request`, `GITHUB_SHA` identifica o commit de mesclagem de teste criado pelo GitHub. Compare a ponta e a base do PR registradas para a execução com a revisão analisada. `github.event.pull_request.head.sha` identifica a ponta separadamente. [Documentação do GitHub sobre o evento de solicitação de mesclagem](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Solução de problemas e reversão
 

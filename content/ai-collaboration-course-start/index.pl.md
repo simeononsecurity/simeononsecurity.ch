@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [Podstawa pilota](/articles/ai-collaboration-pilot-foundation/) | Karta projektu, rejestr własności, polityka, macierz testów |
 | **2** | [Konfiguracja repozytorium GitHub](/articles/ai-collaboration-github-repository/) | Mapa źródeł, właściciele, chroniona granica · [Ustal właściciela na podstawie gałęzi bazowej](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [Adaptery agenta i Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptery, manifest, kontrola zaufanej podstawy |
+| **3** | [Adaptery agenta i Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptery, manifest, kontrola zaufanej podstawy · [Sprawdź wersję zweryfikowaną przez CI](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [Wkład przez przeglądarkę](/articles/ai-collaboration-github-browser-workflow/) | Zgłoszenie, sprawdzony PR, przekazanie dla osoby bez kodu |
 | **5** | [Konfiguracja Confluence i Jira](/articles/ai-collaboration-confluence-jira-setup/) | Strony własności i dowody uprawnień · [Znajdź ograniczenie na stronie nadrzędnej](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publikacja między systemami](/articles/ai-collaboration-confluence-jira-publication/) | Poprawiona propozycja i rejestr publikacji · [Oceń przekroczenie czasu oczekiwania przy niezmienionej stronie](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

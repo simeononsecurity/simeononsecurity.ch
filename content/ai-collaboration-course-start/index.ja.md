@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [パイロットの基盤](/articles/ai-collaboration-pilot-foundation/) | 憲章、権限の台帳、ポリシー、テストマトリクス |
 | **2** | [GitHubリポジトリの設定](/articles/ai-collaboration-github-repository/) | 情報源マップ、所有者、保護された境界 · [ベースブランチからコードオーナーを特定する](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [エージェントアダプターとActions](/articles/ai-collaboration-github-agents-actions/) | アダプター、マニフェスト、信頼済みベースの確認 |
+| **3** | [エージェントアダプターとActions](/articles/ai-collaboration-github-agents-actions/) | アダプター、マニフェスト、信頼済みベースの確認 · [CI が検証したリビジョンを確認する](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [ブラウザーからの貢献](/articles/ai-collaboration-github-browser-workflow/) | Issue、レビュー済みPR、コードを書かない人の引き継ぎ |
 | **5** | [ConfluenceとJiraの設定](/articles/ai-collaboration-confluence-jira-setup/) | 権限のページと権限の証拠 · [親ページの制限を特定する](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [システム横断の公開](/articles/ai-collaboration-confluence-jira-publication/) | 修正済みの提案と公開台帳 · [ページが変わらないタイムアウトを評価する](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

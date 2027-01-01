@@ -1,10 +1,10 @@
 ---
-title: "Przepływ pracy agentów AI w GitHub: AGENTS.md, manifesty i Actions"
+title: "Agenci SI na GitHubie: zasady, manifesty i dowody CI"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Zapisuj manifesty kontekstu, ładuj zasady dla agentów i sprawdzaj propozycje zmian okresu przechowywania za pomocą zaufanych kontroli GitHub Actions."
+description: "Dopasuj uruchomienie Actions do bieżącej wersji PR. Zapisuj manifesty kontekstu, ładuj zasady dla agentów i sprawdzaj propozycje zmian okresu przechowywania za pomocą zaufanych kontroli GitHub Actions."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["Kurs współpracy z AI", "GitHub Actions", "agenty kodujące", "instrukcje agentów", "manifest kontekstu", "zaufana baza", "kontrola spójności"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ Zwróć:
 **Porównaj uruchomienie CI z przejrzanym commitem.** Stary udany przebieg dotyczy swojej pierwotnej wersji. Sprawdź bieżący commit PR, różnicę przepływu, odniesienie zaufanego checkoutu i wybrane wymagane zadanie. Przepływ, który zgłasza powodzenie po pominięciu walidacji, nie wykonuje zamierzonego testu spójności.
 
 **Kontrola zakończenia:** zachowaj spójnego kandydata, odtworzony konflikt i odrzucenie nieaktualnej bazy. Wyjaśnij, dlaczego żaden z tych elementów nie stanowi zatwierdzenia przez właściciela. Lekcja przeglądarkowa używa tej samej granicy bez wymagania od współtwórców uruchamiania lokalnych poleceń.
+
+### Sprawdź, którą wersję PR zweryfikowało CI {#match-ci-to-current-pr-revision}
+
+Rejestr PR pokazuje udane uruchomienie `pilot-consistency` dla `head-041`. Nowy commit zmienił wierzchołek PR na `head-042`. Przepływ dla tej wersji wciąż czeka na zatwierdzenie. Jaki wynik należy zapisać dla bieżącej wersji w `consistency-results.txt`?
+
+Zapisz `Not run` dla `head-042` i pozostaw PR w oczekiwaniu. Zachowaj udane uruchomienie jako dowód dla `head-041`. Kiedy bieżące uruchomienie się zakończy, przed zapisaniem wyniku sprawdź zatwierdzoną podstawę i krok weryfikacji.
+
+Dla zdarzenia `pull_request` zmienna `GITHUB_SHA` wskazuje testowy commit scalenia utworzony przez GitHub. Porównaj zapisany wierzchołek i podstawę PR z ocenianą wersją. `github.event.pull_request.head.sha` oddzielnie wskazuje wierzchołek. [Dokumentacja GitHub o zdarzeniu żądania scalenia](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## Rozwiązywanie problemów i wycofanie
 

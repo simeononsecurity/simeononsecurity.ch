@@ -80,7 +80,7 @@ coverCaption: ""
 |---|---|---|
 | **1** | [पायलट आधार](/articles/ai-collaboration-pilot-foundation/) | चार्टर, अधिकार रजिस्टर, नीति, परीक्षण मैट्रिक्स |
 | **2** | [GitHub रिपॉज़िटरी सेटअप](/articles/ai-collaboration-github-repository/) | स्रोत मैप, स्वामी, संरक्षित सीमा · [आधार शाखा से कोड स्वामी पहचानें](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
-| **3** | [एजेंट एडाप्टर और Actions](/articles/ai-collaboration-github-agents-actions/) | एडाप्टर, मैनिफ़ेस्ट, विश्वसनीय-आधार जाँच |
+| **3** | [एजेंट एडाप्टर और Actions](/articles/ai-collaboration-github-agents-actions/) | एडाप्टर, मैनिफ़ेस्ट, विश्वसनीय-आधार जाँच · [CI से सत्यापित संशोधन पहचानें](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [ब्राउज़र योगदान](/articles/ai-collaboration-github-browser-workflow/) | Issue, समीक्षित PR, गैर-कोडर हैंडऑफ़ |
 | **5** | [Confluence और Jira सेटअप](/articles/ai-collaboration-confluence-jira-setup/) | अधिकार पेज और अनुमति साक्ष्य · [मूल पृष्ठ पर पहुँच का प्रतिबंध ढूँढें](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर · [पृष्ठ न बदले तो समय-सीमा पार होने के परिणाम को परखें](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |

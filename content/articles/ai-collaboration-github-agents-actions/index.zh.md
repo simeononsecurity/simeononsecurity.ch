@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI 智能体工作流：AGENTS.md、清单与 Actions"
+title: "GitHub AI 代理的策略、清单与 CI 证据"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "记录上下文清单，加载智能体策略，并通过基于可信基线的 GitHub Actions 检查验证保留期限提案。"
+description: "将 Actions 运行与 PR 的当前修订版本对应起来。记录上下文清单，加载智能体策略，并通过基于可信基线的 GitHub Actions 检查验证保留期限提案。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "GitHub Actions", "编程智能体", "智能体指令", "上下文清单", "可信基线", "一致性检查"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -275,6 +275,14 @@ FAIL: IMPLEMENTATION_CONFLICT
 **将 CI 运行与已审查的提交进行比较。**较早的成功运行只对应其原始版本。检查 PR 当前提交、工作流差异、可信检出的引用和所选必需作业。如果工作流跳过验证后仍报告成功，它就没有执行预期的一致性测试。
 
 **完成检查：**保留一致的候选内容、重现的冲突和过时基线拒绝记录。解释为什么这些内容都不能证明所有者已批准。浏览器课程也使用相同边界，但不要求贡献者运行本地命令。
+
+### 确认 CI 验证了哪个 PR 修订版本 {#match-ci-to-current-pr-revision}
+
+给定的 PR 记录显示，`head-041` 的 `pilot-consistency` 检查已通过。一次新提交将 PR 分支的最新提交更新为 `head-042`，该版本的工作流仍在等待批准。当前版本在 `consistency-results.txt` 中应记录什么结论？
+
+将 `head-042` 记为 `Not run`，让 PR 保持待处理。保留通过的运行，作为 `head-041` 的证据。当前运行完成后，核对已批准的基线和验证步骤，再记录结果。
+
+在 `pull_request` 事件中，`GITHUB_SHA` 指向 GitHub 生成的测试合并提交。将运行记录中的 PR 分支最新提交及基线与已审查的版本核对。`github.event.pull_request.head.sha` 单独标识 PR 分支的最新提交。 [GitHub 拉取请求事件文档](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request)
 
 ## 故障排除和回退
 
