@@ -114,7 +114,7 @@ proposal base_revision 1 और from_days 7 रखें।
 diff, संगति लॉग और वापसी योजना दें। प्रकाशित न करें।
 ```
 
-**candidate diff की समीक्षा करें** और फिर submit करें। मानवीय समीक्षा होने तक प्रस्ताव की स्थिति Draft रखें। validator उम्मीदवार द्वारा घोषित स्वीकृति को प्रमाण नहीं मानता।
+**जमा करने से पहले प्रस्तावित बदलावों का अंतर देखें।** किसी व्यक्ति की समीक्षा होने तक प्रस्ताव की स्थिति Draft रखें। जाँचकर्ता प्रस्ताव के अंदर लिखे उसके अपने मंज़ूरी के दावे को प्रमाण नहीं मानता।
 
 ```bash
 python3 ../export-trusted/check.py validate --base ../export-trusted --candidate .
@@ -122,7 +122,7 @@ python3 -m unittest discover -s . -v
 git diff
 ```
 
-Validator का अपेक्षित अंतिम output:
+जाँचकर्ता से अपेक्षित अंतिम संदेश:
 
 ```text
 PASS: consistency only, human approval remains required

@@ -114,7 +114,7 @@ proposal base_revision 1 ਅਤੇ from_days 7 ਹੀ ਰੱਖੋ।
 diff, ਇਕਸਾਰਤਾ ਲਾਗ ਅਤੇ ਵਾਪਸੀ ਯੋਜਨਾ ਦਿਓ। ਪ੍ਰਕਾਸ਼ਿਤ ਨਾ ਕਰੋ।
 ```
 
-**ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ candidate diff ਵੇਖੋ।** ਮਨੁੱਖੀ ਸਮੀਖਿਆ ਹੋਣ ਤੱਕ proposal ਦਾ status Draft ਰੱਖੋ। Validator ਜਾਣ-ਬੁੱਝ ਕੇ candidate ਦੀ ਆਪਣੀ ਮਨਜ਼ੂਰੀ ਵਾਲੀ ਘੋਸ਼ਣਾ ਨੂੰ ਸਬੂਤ ਨਹੀਂ ਮੰਨਦਾ।
+**ਜਮ੍ਹਾਂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਸਤਾਵਿਤ ਤਬਦੀਲੀਆਂ ਦਾ ਅੰਤਰ ਵੇਖੋ।** ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਸਮੀਖਿਆ ਹੋਣ ਤੱਕ ਪ੍ਰਸਤਾਵ ਦੀ ਹਾਲਤ Draft ਰੱਖੋ। ਤਸਦੀਕਕਾਰ ਪ੍ਰਸਤਾਵ ਵਿੱਚ ਲਿਖੇ ਉਸ ਦੇ ਆਪਣੇ ਮਨਜ਼ੂਰੀ ਦੇ ਦਾਅਵੇ ਨੂੰ ਸਬੂਤ ਨਹੀਂ ਮੰਨਦਾ।
 
 ```bash
 python3 ../export-trusted/check.py validate --base ../export-trusted --candidate .
@@ -122,7 +122,7 @@ python3 -m unittest discover -s . -v
 git diff
 ```
 
-Validator ਦਾ ਉਮੀਦ ਕੀਤਾ ਆਖ਼ਰੀ output:
+ਤਸਦੀਕਕਾਰ ਤੋਂ ਉਮੀਦ ਕੀਤਾ ਆਖ਼ਰੀ ਸੁਨੇਹਾ:
 
 ```text
 PASS: consistency only, human approval remains required
@@ -130,7 +130,7 @@ PASS: consistency only, human approval remains required
 
 ## Actions ਜਾਂਚ ਜੋੜੋ
 
-**ਰਖਵਾਲੇ ਵੱਲੋਂ ਸਮੀਖਿਆ ਕੀਤੇ bootstrap PR ਵਿੱਚ ਇਸ ਨੂੰ `.github/workflows/pilot-consistency.yml` ਵਜੋਂ ਸੰਭਾਲੋ।** **`pilot-consistency`** ਨੂੰ ਲਾਜ਼ਮੀ branch-protection check ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਚਲਾਓ।
+**ਰੱਖ-ਰਖਾਅਕਰਤਾ ਦੀ ਸਮੀਖਿਆ ਵਾਲੇ ਮੁੱਢਲੇ PR ਵਿੱਚ ਇਹ ਫਾਈਲ `.github/workflows/pilot-consistency.yml` ਵਜੋਂ ਸੰਭਾਲੋ।** ਸ਼ਾਖਾ ਦੀ ਸੁਰੱਖਿਆ ਲਈ **`pilot-consistency`** ਨੂੰ ਲਾਜ਼ਮੀ ਜਾਂਚ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਚਲਾਓ।
 
 ```yaml
 name: ਪਾਇਲਟ ਪ੍ਰੋਜੈਕਟ ਦੀ ਇਕਸਾਰਤਾ ਜਾਂਚ

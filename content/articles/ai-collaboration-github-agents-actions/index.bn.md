@@ -114,7 +114,7 @@ proposal base_revision 1 এবং from_days 7 রাখুন।
 ডিফ, সামঞ্জস্য লগ ও রোলব্যাক পরিকল্পনা দিন। প্রকাশ করবেন না।
 ```
 
-**পাঠানোর আগে candidate diff পর্যালোচনা করুন।** মানুষের review না হওয়া পর্যন্ত প্রস্তাবের status Draft রাখুন। Validator ইচ্ছাকৃতভাবেই candidate-এর নিজের ঘোষিত অনুমোদনকে প্রমাণ হিসেবে ধরে না।
+**জমা দেওয়ার আগে প্রস্তাবিত পরিবর্তনের পার্থক্য পর্যালোচনা করুন।** একজন মানুষ পর্যালোচনা না করা পর্যন্ত প্রস্তাবের অবস্থা Draft রাখুন। প্রস্তাবের ভেতরে লেখা নিজের অনুমোদনের দাবিকে যাচাইকারী প্রমাণ হিসেবে নেয় না।
 
 ```bash
 python3 ../export-trusted/check.py validate --base ../export-trusted --candidate .
@@ -122,7 +122,7 @@ python3 -m unittest discover -s . -v
 git diff
 ```
 
-Validator-এর প্রত্যাশিত শেষ output:
+যাচাইকারীর প্রত্যাশিত শেষ বার্তা:
 
 ```text
 PASS: consistency only, human approval remains required
@@ -130,7 +130,7 @@ PASS: consistency only, human approval remains required
 
 ## Actions যাচাই যোগ করুন
 
-**রক্ষণাবেক্ষণকারীর review করা bootstrap PR-এ ফাইলটি `.github/workflows/pilot-consistency.yml` নামে সংরক্ষণ করুন।** **`pilot-consistency`**-কে আবশ্যিক branch-protection check করার আগে workflow চালান।
+**রক্ষণাবেক্ষণকারী পর্যালোচনা করেছেন এমন প্রস্তুতির PR-এ ফাইলটি `.github/workflows/pilot-consistency.yml` নামে রাখুন।** শাখা সুরক্ষার আবশ্যিক যাচাই হিসেবে **`pilot-consistency`** বেছে নেওয়ার আগে কর্মপ্রবাহটি একবার চালান।
 
 ```yaml
 name: পাইলট প্রকল্পের সামঞ্জস্য যাচাই
