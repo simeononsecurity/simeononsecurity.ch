@@ -4974,6 +4974,22 @@ print('She said "Continue before saving"')
 
         self.assertFalse(copied_reader_fenced_lines(mapping, mapping))
 
+    def test_preserves_radio_link_device_identifiers_and_flags_adjacent_prose(self):
+        source = (
+            "```text\n"
+            "Internet cloud\n"
+            "   PC-A      PC-B AP1 )) LAP1\n"
+            "                  AP2 )) IOT1\n"
+            "                  AP3 )) Test client endpoint\n"
+            "```"
+        )
+        target = source.replace("Internet cloud", "Nuage Internet")
+
+        self.assertEqual(
+            copied_reader_fenced_lines(source, target),
+            {"ap3 test client endpoint"},
+        )
+
     def test_only_ignores_explicit_directories_in_rooted_reader_fences(self):
         source = (
             "```text\n"

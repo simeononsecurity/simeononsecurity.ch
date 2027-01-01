@@ -760,6 +760,10 @@ Latin product names, fixed identifiers, literal data and runtime output.
   Keep the root at the first line and indent its child directories. Translate
   reader instructions in the same fence. Check that copied prose still fails
   when the directory tree renders correctly.
+- Preserve device identifiers and the `))` radio-link connector in text
+  topology diagrams. The checker excludes a complete row of device identifiers
+  joined by this connector. Translate descriptive labels on those rows and
+  elsewhere in the diagram.
 - In unlabeled fences inspect `copied_unlabeled_fence_line`. Translate
   explanatory placeholders and labels alongside addresses, model identifiers
   and literal values. Preserve those fixed values.

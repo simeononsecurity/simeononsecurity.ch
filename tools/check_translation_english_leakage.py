@@ -1265,6 +1265,13 @@ def copied_reader_fenced_lines(source: str, target: str) -> set[str]:
                 ):
                     # Identifier/path mappings carry structural evidence, not prose.
                     continue
+                wired, radio_link, wireless = stripped.partition("))")
+                if radio_link and wired.strip() and wireless.strip() and all(
+                    re.fullmatch(r"[A-Z]{2,}(?:[0-9]+|-[A-Z])", identifier)
+                    for identifier in wired.split() + wireless.split()
+                ):
+                    # Preserve device identifiers on both sides of a radio link.
+                    continue
                 normalized = normalize(line)
                 words = normalized.split()
                 # Ignore short proper names and numeric or identifier-only data.
