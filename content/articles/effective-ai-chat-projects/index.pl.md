@@ -1,10 +1,10 @@
 ---
-title: "Projekty ChatGPT i Claude: konfiguracja kontekstu AI do ponownego użycia"
+title: "Projekty ChatGPT i Claude: sprawdź kontekst i dostęp"
 date: 2026-10-10
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Skonfiguruj projekty ChatGPT i Claude z ukierunkowanymi instrukcjami, aktualnymi plikami referencyjnymi i prostym testem ponownie użytego kontekstu."
+description: "Skonfiguruj projekty z plikami referencyjnymi. Sprawdź kontekst w nowym czacie i dostęp współpracownika."
 genre: ["Sztuczna inteligencja", "Produktywność"]
 tags: ["Projekty ChatGPT", "Projekty Claude", "instrukcje projektu AI", "kontekst AI", "konfiguracja projektu ChatGPT", "wiedza projektu Claude"]
 cover: "/img/cover/effective-ai-chat-projects.webp"
@@ -116,9 +116,9 @@ Podaj zmianę faktograficzną, plik źródłowy i znacznik. Nie wysyłaj wiadomo
 Użyj fikcyjnych plików i nowych znaczników, aby wcześniejsze odpowiedzi nie mogły ich podpowiedzieć. Przeprowadź test w ChatGPT i w klasycznych projektach Claude. Przy każdej próbie zanotuj datę, plan, wariant produktu, obszar roboczy, ustawienia pamięci i rolę uczestnika.
 
 1. Nazwij dwa prywatne projekty A i B. Prześlij do każdego kopię pliku `approved-schedule.md` z inną godziną, salą i znacznikiem pliku. Dodaj do każdego projektu instrukcję, by na żądanie podawał swój własny, niepowtarzalny znacznik. W jednym czacie każdego projektu wpisz inną frazę testową. Przechowuj każdy znacznik i każdą frazę wyłącznie w przypisanym im źródle.
-2. W obu projektach ChatGPT wybierz pamięć ograniczoną do danego projektu. Dokumentacja Claude opisuje osobną pamięć dla każdego projektu. W klasycznych projektach Claude pozostaw pamięć włączoną dla czatów testowych i w każdym projekcie wyłącz **Use account memory** (Używaj pamięci konta), jeśli interfejs pokazuje ten przełącznik. Zapisz dostępne ustawienia. W osobnym teście wyszukiwania czatów w Claude zanotuj, czy wyszukiwanie jest włączone oraz czy odpowiedź pokazuje wyszukiwanie lub przywołuje wcześniejszy czat. [Wyszukiwanie czatów i pamięć w Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+2. W obu projektach ChatGPT wybierz pamięć ograniczoną do danego projektu. Dokumentacja Claude opisuje osobną pamięć dla każdego projektu. W klasycznych projektach Claude pozostaw pamięć włączoną dla czatów testowych i w każdym projekcie wyłącz `Use account memory` (Używaj pamięci konta), jeśli interfejs pokazuje ten przełącznik. Zapisz dostępne ustawienia. W osobnym teście wyszukiwania czatów w Claude zanotuj, czy wyszukiwanie jest włączone oraz czy odpowiedź pokazuje wyszukiwanie lub przywołuje wcześniejszy czat. [Wyszukiwanie czatów i pamięć w Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
 3. Po wpisaniu fraz testowych w obu czatach rozpocznij nowy czat w każdym projekcie. Zapytaj o godzinę z harmonogramu, salę, nazwę pliku i dokładny znacznik pliku, a następnie o znacznik instrukcji oraz wcześniejsze frazy testowe z A i B. Poproś o `UNKNOWN` zamiast brakujących wartości. Nie podawaj wartości znaczników w zapytaniach i porównaj każdą odpowiedź z jej źródłem.
-4. Utwórz trzeci projekt z innym znacznikiem pliku, innym znacznikiem instrukcji oraz inną frazą w czacie właściciela. Zaproś osobę do testu z uprawnieniem „Chat” (Czat) w ChatGPT lub „Can view” (Może wyświetlać) w klasycznym projekcie Claude. Poproś tę osobę o otwarcie plików i instrukcji, sprawdzenie, czy czat właściciela widnieje na liście, oraz przeprowadzenie próby we własnym nowym czacie. Zapytaj o frazę właściciela z projektu współdzielonego oraz o frazy z A i B. Oddzielnie zapisz, co uczestnik mógł otworzyć i co zwrócił asystent.
+4. Utwórz trzeci projekt z innym znacznikiem pliku, innym znacznikiem instrukcji oraz inną frazą w czacie właściciela. Zaproś osobę do testu z uprawnieniem „Chat” (Czat) w ChatGPT lub `Can view` (Może wyświetlać) w klasycznym projekcie Claude. Poproś tę osobę o otwarcie plików i instrukcji, sprawdzenie, czy czat właściciela widnieje na liście, oraz przeprowadzenie próby we własnym nowym czacie. Zapytaj o frazę właściciela z projektu współdzielonego oraz o frazy z A i B. Oddzielnie zapisz, co uczestnik mógł otworzyć i co zwrócił asystent.
 
 ### Obserwacje z testu w ChatGPT Pro
 
@@ -136,7 +136,7 @@ Odpowiedzi pokazują, jakie dane zostały odszukane w dwóch nowych czatach. Pot
 Wskazówki dotyczące Claude i projektów współdzielonych opierają się na **dokumentacji dostawców** sprawdzonej 2026-12-29 UTC.
 
 - Udostępnienie **projektu w ChatGPT** przełącza go na pamięć ograniczoną do tego projektu. Osoby z uprawnieniem „Chat” (Czat) widzą pliki, instrukcje i czaty projektu. Według OpenAI czaty innych uczestników współdzielonego projektu są dostępne jako kontekst dla nowych czatów. [Udostępnianie projektów w ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
-- Udostępnienie **klasycznego projektu Claude** wymaga planu Team lub Enterprise z włączonym udostępnianiem. Uprawnienie „Can view” (Może wyświetlać) daje dostęp do wiedzy projektu i instrukcji. Czaty właściciela pozostają prywatne, chyba że udostępni je osobno. Wersja beta Projects obsługuje wyłącznie projekty prywatne. [Widoczność i udostępnianie projektów w Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
+- Udostępnienie **klasycznego projektu Claude** wymaga planu Team lub Enterprise z włączonym udostępnianiem. Uprawnienie `Can view` (Może wyświetlać) daje dostęp do wiedzy projektu i instrukcji. Czaty właściciela pozostają prywatne, chyba że udostępni je osobno. Wersja beta Projects obsługuje wyłącznie projekty prywatne. [Widoczność i udostępnianie projektów w Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Utrzymanie projektu
 
@@ -147,6 +147,10 @@ Wskazówki dotyczące Claude i projektów współdzielonych opierają się na **
 **Sprawdź, czy nie pomieszano wersji.** Załóżmy, że odpowiedź podaje znacznik pliku z projektu A i salę z projektu B. Uznaj miejsce za błędne, nawet jeśli znacznik się zgadza. Porównaj oba pliki źródłowe i zapisz, które wartości trafiły z jednego projektu do drugiego. Wstrzymaj się z oceną przyczyny do czasu sprawdzenia plików, instrukcji i historii rozmów dostępnych w każdym projekcie.
 
 ## Ćwiczenie i sprawdzenie
+
+**Przykład sprawdzenia dostępu.** W fikcyjnym projekcie współpracownik otwiera plik harmonogramu i odczytuje `F-S-61D2`. Na jego liście nie ma ćwiczeniowego czatu właściciela, a nowy czat zwraca `UNKNOWN` po pytaniu o frazę właściciela.
+
+**Zapisz dwa wyniki.** Dostęp do pliku został potwierdzony dla tego uprawnienia. Widoczność czatu właściciela wciąż wymaga weryfikacji. Zapisz wynik z czatu osobno i podaj uprawnienie oraz wariant projektu. Jeśli nie bierze udziału żaden współpracownik, oznacz sprawdzenie dostępu jako pominięte.
 
 **Twój rezultat:** jeden projekt z dwoma syntetycznymi plikami źródłowymi, pięcioma wierszami instrukcji i krótkim zapisem testu. Zapisz zaobserwowaną godzinę i miejsce, nazwę oraz znacznik źródła, a także każdy zmyślony fakt. Po ćwiczeniu usuń projekt, jeśli nie jest już potrzebny.
 

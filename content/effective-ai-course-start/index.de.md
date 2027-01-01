@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Kurslabor einrichten](/articles/effective-ai-course-setup/) | Sichere Übungsmappe und bestandene Basislinie |
 | **1** | [KI mit einem verlässlichen Workflow nutzen](/articles/effective-ai-workflow-foundations/) | Korrigierte E-Mail und Prüfprotokoll |
-| **2** | [ChatGPT- und Claude-Projekte einrichten](/articles/effective-ai-chat-projects/) | Projektquellen und Test mit frischem Chat |
+| **2** | [ChatGPT- und Claude-Projekte: Kontext und Freigabe prüfen](/articles/effective-ai-chat-projects/) | Projektquellen, Tests in neuen Chats und Freigabeprüfung |
 | **3** | [Repository-Kontext mit AGENTS.md schreiben](/articles/effective-ai-agents-md-context/) | Projektübersicht und Quellengrenze |
 | **4** | [Aufgabenpakete schreiben](/articles/effective-ai-task-packets/) | Begrenzte Anfrage für eine Code-Aufgabe |
 | **5** | [Erste Aufgabe eines Coding-Agent ausführen](/articles/effective-ai-coding-agent-first-task/) | Abgegrenzte Bearbeitung, Diff und Testergebnis |

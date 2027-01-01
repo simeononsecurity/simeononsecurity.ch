@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [搭建课程实验环境](/articles/effective-ai-course-setup/) | 安全的练习文件夹与通过的基线 |
 | **1** | [以可靠的工作流使用 AI](/articles/effective-ai-workflow-foundations/) | 修正后的邮件与审阅记录 |
-| **2** | [设置 ChatGPT 与 Claude 项目](/articles/effective-ai-chat-projects/) | 项目来源与新建聊天测试 |
+| **2** | [ChatGPT 和 Claude 项目：验证上下文与共享权限](/articles/effective-ai-chat-projects/) | 项目资料、新聊天测试和共享权限检查 |
 | **3** | [用 AGENTS.md 编写仓库上下文](/articles/effective-ai-agents-md-context/) | 项目地图与来源边界 |
 | **4** | [编写任务包](/articles/effective-ai-task-packets/) | 有边界的代码任务请求 |
 | **5** | [运行第一个编码智能体任务](/articles/effective-ai-coding-agent-first-task/) | 限定范围的修改、差异与测试结果 |

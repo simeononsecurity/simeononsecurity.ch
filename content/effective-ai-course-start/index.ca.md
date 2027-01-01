@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Configura el laboratori del curs](/articles/effective-ai-course-setup/) | Carpeta de pràctica segura i línia base superada |
 | **1** | [Fes servir la IA amb un flux de treball fiable](/articles/effective-ai-workflow-foundations/) | Correu corregit i registre de revisió |
-| **2** | [Configura els projectes de ChatGPT i Claude](/articles/effective-ai-chat-projects/) | Fonts del projecte i prova en xat nou |
+| **2** | [Projectes de ChatGPT i Claude: prova el context i l’accés](/articles/effective-ai-chat-projects/) | Fonts del projecte, prova en un xat nou i verificació de l’accés |
 | **3** | [Escriu el context del repositori amb AGENTS.md](/articles/effective-ai-agents-md-context/) | Mapa del projecte i límit de fonts |
 | **4** | [Redacta paquets de tasca](/articles/effective-ai-task-packets/) | Sol·licitud de tasca de codi acotada |
 | **5** | [Executa la teva primera tasca d'agent de codi](/articles/effective-ai-coding-agent-first-task/) | Edició acotada, diff i resultat de les proves |

@@ -1,10 +1,10 @@
 ---
-title: "ChatGPT- en Claude-projecten: herbruikbare AI-context instellen"
+title: "ChatGPT- en Claude-projecten: context en toegang testen"
 date: 2026-10-10
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Stel ChatGPT- en Claude-projecten in met gerichte instructies, actuele referentiebestanden en een eenvoudige test voor hergebruikte context."
+description: "Richt projecten in met referentiebestanden. Test de context in een nieuw gesprek en controleer de toegang van een gast."
 genre: ["Kunstmatige intelligentie", "Productiviteit"]
 tags: ["ChatGPT-projecten", "Claude-projecten", "AI-projectinstructies", "AI-context", "ChatGPT-project instellen", "Claude-projectkennis"]
 cover: "/img/cover/effective-ai-chat-projects.webp"
@@ -116,9 +116,9 @@ Noem de feitelijke wijziging, het bronbestand en de markering. Verstuur het beri
 Gebruik fictieve bestanden en nieuwe markeringen, zodat eerdere antwoorden ze niet kunnen leveren. Voer de test uit in ChatGPT en in klassieke Claude-projecten. Noteer voor elke testronde de datum, het abonnement, de productvariant, de werkruimte, de geheugeninstellingen en de rol van de deelnemer.
 
 1. Noem twee privéprojecten A en B. Upload naar beide projecten een kopie van `approved-schedule.md`, elk met een andere tijd, ruimte en bestandsmarkering. Geef elk project de instructie om op verzoek zijn eigen unieke markering terug te geven. Voer in één chat per project een andere testzin in. Bewaar iedere markering of zin uitsluitend in de bron waaraan je die hebt toegewezen.
-2. Kies voor beide ChatGPT-projecten geheugen dat alleen voor het eigen project geldt. Volgens de Claude-documentatie heeft elk project een apart geheugen. Laat in klassieke Claude-projecten het geheugen aan voor de testchats en schakel in elk project **Use account memory** (Accountgeheugen gebruiken) uit als je deze schakelaar ziet. Noteer welke instellingen je aantreft. Test zoeken in Claude-chats afzonderlijk. Noteer of zoeken aanstaat en of het antwoord toont dat er is gezocht of een eerdere chat citeert. [Chats zoeken en geheugen gebruiken in Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+2. Kies voor beide ChatGPT-projecten geheugen dat alleen voor het eigen project geldt. Volgens de Claude-documentatie heeft elk project een apart geheugen. Laat in klassieke Claude-projecten het geheugen aan voor de testchats en schakel in elk project `Use account memory` (Accountgeheugen gebruiken) uit als je deze schakelaar ziet. Noteer welke instellingen je aantreft. Test zoeken in Claude-chats afzonderlijk. Noteer of zoeken aanstaat en of het antwoord toont dat er is gezocht of een eerdere chat citeert. [Chats zoeken en geheugen gebruiken in Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
 3. Open na het invoeren van beide testzinnen een nieuwe chat in elk project. Vraag naar de geplande tijd, de ruimte, de bestandsnaam en de exacte bestandsmarkering. Vraag daarna naar de instructiemarkering en de eerdere testzinnen uit A en B. Vraag om `UNKNOWN` voor ontbrekende waarden. Neem de markeringswaarden niet op in je prompts en vergelijk elk antwoord met de bijbehorende bron.
-4. Maak een derde project met een andere bestandsmarkering, instructiemarkering en testzin in een chat van de projecteigenaar. Nodig iemand uit om te testen met de rechten ‘Chat’ (Chatten) in ChatGPT of ‘Can view’ (Mag bekijken) in een klassiek Claude-project. Laat de deelnemer de bestanden en instructies openen, nagaan of de chat van de eigenaar in de lijst staat en de testvragen in een eigen nieuwe chat stellen. Vraag naar de zin van de eigenaar uit het gedeelde project en naar de zinnen uit A en B. Leg afzonderlijk vast wat de deelnemer kon openen en welk antwoord de assistent gaf.
+4. Maak een derde project met een andere bestandsmarkering, instructiemarkering en testzin in een chat van de projecteigenaar. Nodig iemand uit om te testen met de rechten ‘Chat’ (Chatten) in ChatGPT of `Can view` (Mag bekijken) in een klassiek Claude-project. Laat de deelnemer de bestanden en instructies openen, nagaan of de chat van de eigenaar in de lijst staat en de testvragen in een eigen nieuwe chat stellen. Vraag naar de zin van de eigenaar uit het gedeelde project en naar de zinnen uit A en B. Leg afzonderlijk vast wat de deelnemer kon openen en welk antwoord de assistent gaf.
 
 ### Waarnemingen in ChatGPT Pro
 
@@ -136,7 +136,7 @@ Deze antwoorden laten zien welke gegevens twee nieuwe chats ophaalden. Behandel 
 De uitleg over Claude en gedeelde projecten volgt de **documentatie van de aanbieders**, gecontroleerd op 2026-12-29 UTC.
 
 - Als je een **project in ChatGPT** deelt, schakelt het over op geheugen dat alleen voor dat project geldt. Mensen met de rechten ‘Chat’ (Chatten) zien de bestanden, instructies en chats van het project. Volgens OpenAI zijn de chats van andere deelnemers in het gedeelde project beschikbaar als context voor nieuwe chats. [Projecten delen in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
-- Voor het delen van een **klassiek Claude-project** heb je Team of Enterprise nodig met delen ingeschakeld. Met ‘Can view’ (Mag bekijken) heb je toegang tot de projectkennis en de instructies. De chats van de eigenaar blijven privé, tenzij de eigenaar ze afzonderlijk deelt. De Projects-bèta ondersteunt uitsluitend privéprojecten. [Zichtbaarheid en delen van projecten in Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
+- Voor het delen van een **klassiek Claude-project** heb je Team of Enterprise nodig met delen ingeschakeld. Met `Can view` (Mag bekijken) heb je toegang tot de projectkennis en de instructies. De chats van de eigenaar blijven privé, tenzij de eigenaar ze afzonderlijk deelt. De Projects-bèta ondersteunt uitsluitend privéprojecten. [Zichtbaarheid en delen van projecten in Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Het project onderhouden
 
@@ -147,6 +147,10 @@ De uitleg over Claude en gedeelde projecten volgt de **documentatie van de aanbi
 **Controleer of versies door elkaar lopen.** Stel dat een antwoord de bestandsmarkering van project A en de zaal van project B noemt. Reken de locatie fout, ook als de markering klopt. Vergelijk beide bronbestanden en noteer welke waarden van het ene project in het andere terechtkwamen. Laat de oorzaak open tot je per project de beschikbare bestanden, instructies en chatgeschiedenis hebt gecontroleerd.
 
 ## Oefenen en controleren
+
+**Voorbeeld van een toegangscontrole.** In een fictief project opent een genodigde het planningbestand en leest `F-S-61D2`. Het oefengesprek van de eigenaar ontbreekt in de lijst. Een nieuw gesprek geeft `UNKNOWN` terug bij de vraag naar de testzin van de eigenaar.
+
+**Leg twee resultaten vast.** De toegang tot het bestand is bevestigd voor deze rol. De zichtbaarheid van het gesprek van de eigenaar is nog niet vastgesteld. Leg het gespreksresultaat apart vast en noteer de rol en projectvariant. Is er geen deelnemer beschikbaar, noteer dan dat de toegangscontrole is overgeslagen.
 
 **Je resultaat:** één project met twee synthetische bronbestanden, vijf instructieregels en een korte testnotitie. Leg de waargenomen tijd, plaats, bronnaam, markering en elk verzonnen feit vast. Verwijder het oefenproject na afloop als je het niet nodig hebt.
 

@@ -1,10 +1,10 @@
 ---
-title: "ChatGPT and Claude Projects: Set Up Reusable AI Context"
+title: "ChatGPT and Claude Projects: Test Context and Sharing"
 date: 2026-10-10
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Create ChatGPT and Claude projects with focused instructions, current reference files, and a simple test for reused context."
+description: "Set up projects with reference files. Test context in a fresh chat and verify what a collaborator can open."
 genre: ["Artificial Intelligence", "Productivity"]
 tags: ["ChatGPT Projects", "Claude Projects", "AI project instructions", "AI context", "ChatGPT project setup", "Claude project knowledge"]
 cover: "/img/cover/effective-ai-chat-projects.webp"
@@ -116,9 +116,9 @@ Name the factual change, source file, and source marker. Do not send the message
 Use synthetic files and fresh markers so earlier answers cannot supply them. Run the test in ChatGPT and classic Claude Projects. Record the date, plan, product variant, workspace, memory settings, and participant role for each run.
 
 1. Name two private projects A and B. Upload `approved-schedule.md` to each, with a different time, room, and file marker in each copy. Give each project an instruction to return its own distinct marker when asked. In one chat per project, enter a different rehearsal phrase. Store each marker or phrase only at its assigned source.
-2. Select project-only memory for both ChatGPT projects. Claude documents separate memory for each project. In classic Claude, leave memory on for the test chats and turn off **Use account memory** in each project if your interface shows this switch. Record the actual controls. For a separate Claude chat search test, record whether search is enabled and whether the answer shows a search or cites a previous chat. [Claude chat search and memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+2. Select project-only memory for both ChatGPT projects. Claude documents separate memory for each project. In classic Claude, leave memory on for the test chats and turn off `Use account memory` in each project if your interface shows this switch. Record the actual controls. For a separate Claude chat search test, record whether search is enabled and whether the answer shows a search or cites a previous chat. [Claude chat search and memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
 3. After seeding both chats, start a fresh chat in each project. Ask for the schedule time, room, filename, and exact file marker, then the instruction marker and the earlier rehearsal phrases from A and B. Ask for `UNKNOWN` for missing values. Keep the marker values out of the prompts and compare each answer with its source.
-4. Create a third project with a different file marker, instruction marker, and owner chat phrase. Invite a test collaborator with Chat access in ChatGPT or Can view access in classic Claude. Have the collaborator open the files and instructions, check whether the owner’s chat is listed, and run the probe in their own fresh chat. Ask for the owner’s phrase from the shared project as well as the phrases from A and B. Record what they opened and what the assistant returned as separate observations.
+4. Create a third project with a different file marker, instruction marker, and owner chat phrase. Invite a test collaborator with Chat access in ChatGPT or `Can view` access in classic Claude. Have the collaborator open the files and instructions, check whether the owner’s chat is listed, and run the probe in their own fresh chat. Ask for the owner’s phrase from the shared project as well as the phrases from A and B. Record what they opened and what the assistant returned as separate observations.
 
 ### Observed in ChatGPT Pro
 
@@ -136,7 +136,7 @@ These answers record retrieval for two fresh chats. Treat a missing marker as a 
 The Claude and shared-project guidance follows the **vendor documentation** checked on 2026-12-29 UTC.
 
 - Sharing a **ChatGPT project** switches the project to project-only memory. People with Chat access see the project's files, instructions, and chats. OpenAI lists other members’ chats in the shared project as available context for fresh chats. [ChatGPT Projects sharing](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
-- Sharing a **classic Claude project** requires Team or Enterprise with sharing enabled. Can view access exposes project knowledge and instructions. The owner’s chats stay private unless the owner shares them separately. The Projects beta supports private projects only. [Claude project visibility and sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
+- Sharing a **classic Claude project** requires Team or Enterprise with sharing enabled. `Can view` access exposes project knowledge and instructions. The owner’s chats stay private unless the owner shares them separately. The Projects beta supports private projects only. [Claude project visibility and sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Maintain the Project
 
@@ -147,6 +147,10 @@ The Claude and shared-project guidance follows the **vendor documentation** chec
 **Check for mixed revisions.** Suppose a response gives project A’s file marker and project B’s room. Score the location as wrong even with a matching marker. Compare the two source files and record which values crossed projects. Leave the cause open until you check the files, instructions and chat history available in each project.
 
 ## Practice and Check
+
+**Worked sharing check.** A collaborator in a fictional project opens the schedule file and reads `F-S-61D2`. The owner’s practice chat is absent from the collaborator’s list, and a fresh chat returns `UNKNOWN` for the owner’s phrase.
+
+**Record two results.** File access is verified for this role. Visibility of the owner’s chat is unverified. Keep the chat result separate and record the role and project variant. If you have no test collaborator, mark the sharing check as skipped.
 
 **Your artifact:** one project with two synthetic source files, five instruction lines, and a short test record. Capture the observed time, place, source name, marker, and any invented fact. Delete the practice project when finished if you do not need it.
 

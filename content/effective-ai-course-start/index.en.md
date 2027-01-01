@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Set Up the Course Lab](/articles/effective-ai-course-setup/) | Safe practice folder and passing baseline |
 | **1** | [Use AI with a Reliable Workflow](/articles/effective-ai-workflow-foundations/) | Corrected email and review record |
-| **2** | [Set Up ChatGPT and Claude Projects](/articles/effective-ai-chat-projects/) | Project sources and fresh-chat test |
+| **2** | [ChatGPT and Claude Projects: Test Context and Sharing](/articles/effective-ai-chat-projects/) | Project sources, fresh-chat tests, and sharing checks |
 | **3** | [Write Repository Context with AGENTS.md](/articles/effective-ai-agents-md-context/) | Project map and source boundary |
 | **4** | [Write Task Packets](/articles/effective-ai-task-packets/) | Bounded code-task request |
 | **5** | [Run Your First Coding Agent Task](/articles/effective-ai-coding-agent-first-task/) | Scoped edit, diff, and test result |

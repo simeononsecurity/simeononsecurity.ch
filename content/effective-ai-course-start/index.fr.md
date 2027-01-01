@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Configurer le laboratoire du cours](/articles/effective-ai-course-setup/) | Dossier de pratique sûr et base de référence validée |
 | **1** | [Utiliser l'IA avec un workflow fiable](/articles/effective-ai-workflow-foundations/) | Courriel corrigé et relevé de revue |
-| **2** | [Configurer les projets ChatGPT et Claude](/articles/effective-ai-chat-projects/) | Sources du projet et test en chat neuf |
+| **2** | [Projets ChatGPT et Claude : tester le contexte et le partage](/articles/effective-ai-chat-projects/) | Sources du projet, test dans une nouvelle conversation et vérification du partage |
 | **3** | [Écrire le contexte du dépôt avec AGENTS.md](/articles/effective-ai-agents-md-context/) | Carte du projet et périmètre des sources |
 | **4** | [Rédiger des paquets de tâche](/articles/effective-ai-task-packets/) | Demande de tâche de code délimitée |
 | **5** | [Lancer votre première tâche d'agent de codage](/articles/effective-ai-coding-agent-first-task/) | Modification cadrée, diff et résultat de test |

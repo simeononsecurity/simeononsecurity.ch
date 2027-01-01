@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Configurează laboratorul cursului](/articles/effective-ai-course-setup/) | Un dosar sigur de practică și o linie de bază care trece |
 | **1** | [Folosește AI cu un flux de lucru de încredere](/articles/effective-ai-workflow-foundations/) | E-mail corectat și înregistrare a revizuirii |
-| **2** | [Configurează proiecte ChatGPT și Claude](/articles/effective-ai-chat-projects/) | Surse de proiect și test cu chat nou |
+| **2** | [Proiecte ChatGPT și Claude: testează contextul și accesul](/articles/effective-ai-chat-projects/) | Sursele proiectului, probă într-o conversație nouă și verificarea accesului |
 | **3** | [Scrie contextul depozitului cu AGENTS.md](/articles/effective-ai-agents-md-context/) | Harta proiectului și granița surselor |
 | **4** | [Scrie pachete de sarcini](/articles/effective-ai-task-packets/) | Cerere limitată de sarcină de cod |
 | **5** | [Rulează prima sarcină a agentului de codare](/articles/effective-ai-coding-agent-first-task/) | Editare delimitată, diff și rezultat al testelor |

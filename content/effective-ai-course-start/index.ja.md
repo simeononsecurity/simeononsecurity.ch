@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [コースラボの準備](/articles/effective-ai-course-setup/) | 安全な練習フォルダーと合格する基準状態 |
 | **1** | [信頼できるワークフローでAIを使う](/articles/effective-ai-workflow-foundations/) | 修正済みのメールとレビュー記録 |
-| **2** | [ChatGPTとClaudeのプロジェクトを設定する](/articles/effective-ai-chat-projects/) | プロジェクトの情報源と新しいチャットでのテスト |
+| **2** | [ChatGPTとClaudeのプロジェクト：コンテキストと共有を検証する](/articles/effective-ai-chat-projects/) | プロジェクトの情報源、新しいチャットでのテスト、共有の確認 |
 | **3** | [AGENTS.mdでリポジトリのコンテキストを書く](/articles/effective-ai-agents-md-context/) | プロジェクトマップと情報源の境界 |
 | **4** | [タスクパケットを書く](/articles/effective-ai-task-packets/) | 範囲を限定したコードタスクの依頼 |
 | **5** | [最初のコーディングエージェント作業を実行する](/articles/effective-ai-coding-agent-first-task/) | 範囲を絞った編集、差分、テスト結果 |

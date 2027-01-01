@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [إعداد مختبر الدورة](/articles/effective-ai-course-setup/) | مجلد تدريب آمن وخط أساس ناجح |
 | **1** | [استخدام الذكاء الاصطناعي بسير عمل موثوق](/articles/effective-ai-workflow-foundations/) | بريد إلكتروني مصحح وسجل مراجعة |
-| **2** | [إعداد مشاريع ChatGPT وClaude](/articles/effective-ai-chat-projects/) | مصادر المشروع واختبار محادثة جديدة |
+| **2** | [مشروعات ChatGPT وClaude: اختبار السياق والمشاركة](/articles/effective-ai-chat-projects/) | مصادر المشروع واختبار محادثة جديدة والتحقق من المشاركة |
 | **3** | [كتابة سياق المستودع باستخدام AGENTS.md](/articles/effective-ai-agents-md-context/) | خريطة مشروع وحدود مصادر |
 | **4** | [كتابة حزم المهام](/articles/effective-ai-task-packets/) | طلب مهمة برمجة محدود النطاق |
 | **5** | [تشغيل أول مهمة لوكيل برمجة](/articles/effective-ai-coding-agent-first-task/) | تعديل محدد النطاق وفرق ونتيجة اختبار |

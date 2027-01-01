@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Het cursuslab inrichten](/articles/effective-ai-course-setup/) | Veilige oefenmap en geslaagde basislijn |
 | **1** | [AI gebruiken met een betrouwbare workflow](/articles/effective-ai-workflow-foundations/) | Gecorrigeerde e-mail en beoordelingsverslag |
-| **2** | [ChatGPT- en Claude-projecten inrichten](/articles/effective-ai-chat-projects/) | Projectbronnen en test in een nieuwe chat |
+| **2** | [ChatGPT- en Claude-projecten: context en toegang testen](/articles/effective-ai-chat-projects/) | Projectbronnen, test in een nieuw gesprek en controle van de toegang |
 | **3** | [Repositorycontext schrijven met AGENTS.md](/articles/effective-ai-agents-md-context/) | Projectkaart en grens van de bron |
 | **4** | [Taakpakketten schrijven](/articles/effective-ai-task-packets/) | Afgebakende aanvraag voor een codetaak |
 | **5** | [Je eerste taak met een codingagent uitvoeren](/articles/effective-ai-coding-agent-first-task/) | Afgebakende bewerking, diff en testresultaat |

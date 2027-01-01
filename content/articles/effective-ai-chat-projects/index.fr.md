@@ -1,10 +1,10 @@
 ---
-title: "Projets ChatGPT et Claude : configurer un contexte d’IA réutilisable"
+title: "Projets ChatGPT et Claude : tester le contexte et le partage"
 date: 2026-10-10
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configurez des projets ChatGPT et Claude avec des consignes ciblées, des fichiers de référence à jour et un test simple du contexte réutilisé."
+description: "Configurez les projets avec des fichiers de référence. Testez le contexte dans un nouveau chat et l’accès collaborateur."
 genre: ["Intelligence artificielle", "Productivité"]
 tags: ["Projets ChatGPT", "Projets Claude", "consignes de projet IA", "contexte IA", "configuration de projet ChatGPT", "connaissances de projet Claude"]
 cover: "/img/cover/effective-ai-chat-projects.webp"
@@ -116,9 +116,9 @@ Indique le changement factuel, le fichier source et son marqueur. N’envoie pas
 Utilisez des fichiers fictifs et de nouveaux marqueurs pour éviter que des réponses antérieures les fournissent. Effectuez le test dans ChatGPT et dans les projets Claude classiques. Pour chaque essai, notez la date, l’offre, la variante du produit, l’espace de travail, les réglages de mémoire et le rôle du participant.
 
 1. Nommez deux projets privés A et B. Téléversez une copie du fichier `approved-schedule.md` dans chaque projet, avec une heure, une salle et un marqueur de fichier propres à chaque copie. Ajoutez dans chaque projet une consigne demandant de restituer son propre marqueur distinct sur demande. Saisissez une phrase de test différente dans une conversation de chaque projet. Conservez chaque marqueur ou phrase uniquement dans la source qui lui est assignée.
-2. Sélectionnez une mémoire limitée au projet pour les deux projets ChatGPT. La documentation de Claude indique que chaque projet possède une mémoire distincte. Dans les projets Claude classiques, laissez la mémoire active pour les conversations de test et désactivez **Use account memory** (Utiliser la mémoire du compte) dans chaque projet si votre interface affiche ce bouton. Relevez les commandes disponibles. Pour un test distinct de la recherche dans les conversations Claude, notez si la recherche est activée et si la réponse indique une recherche ou cite une conversation antérieure. [Recherche et mémoire des conversations dans Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+2. Sélectionnez une mémoire limitée au projet pour les deux projets ChatGPT. La documentation de Claude indique que chaque projet possède une mémoire distincte. Dans les projets Claude classiques, laissez la mémoire active pour les conversations de test et désactivez `Use account memory` (Utiliser la mémoire du compte) dans chaque projet si votre interface affiche ce bouton. Relevez les commandes disponibles. Pour un test distinct de la recherche dans les conversations Claude, notez si la recherche est activée et si la réponse indique une recherche ou cite une conversation antérieure. [Recherche et mémoire des conversations dans Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
 3. Après avoir saisi les deux phrases de test, ouvrez une nouvelle conversation dans chaque projet. Demandez l’heure prévue, la salle, le nom du fichier et le marqueur exact du fichier, puis le marqueur des consignes et les phrases de test précédentes des projets A et B. Demandez `UNKNOWN` pour les valeurs manquantes. Gardez les valeurs des marqueurs hors de vos requêtes et comparez chaque réponse à sa source.
-4. Créez un troisième projet avec un autre marqueur de fichier, un autre marqueur de consignes et une autre phrase dans une conversation du propriétaire. Invitez une personne à participer au test avec l’accès « Chat » (Conversation) dans ChatGPT ou « Can view » (Consultation autorisée) dans un projet Claude classique. Demandez-lui d’ouvrir les fichiers et les consignes, de vérifier si la conversation du propriétaire figure dans la liste et de lancer le test dans sa propre nouvelle conversation. Demandez la phrase du propriétaire dans le projet partagé ainsi que celles des projets A et B. Consignez séparément les éléments que la personne a pu ouvrir et les réponses de l’assistant.
+4. Créez un troisième projet avec un autre marqueur de fichier, un autre marqueur de consignes et une autre phrase dans une conversation du propriétaire. Invitez une personne à participer au test avec l’accès « Chat » (Conversation) dans ChatGPT ou `Can view` (Consultation autorisée) dans un projet Claude classique. Demandez-lui d’ouvrir les fichiers et les consignes, de vérifier si la conversation du propriétaire figure dans la liste et de lancer le test dans sa propre nouvelle conversation. Demandez la phrase du propriétaire dans le projet partagé ainsi que celles des projets A et B. Consignez séparément les éléments que la personne a pu ouvrir et les réponses de l’assistant.
 
 ### Observations dans ChatGPT Pro
 
@@ -136,7 +136,7 @@ Ces réponses indiquent les données récupérées dans deux nouvelles conversat
 Les indications sur Claude et sur les projets partagés reposent sur la **documentation des fournisseurs** consultée le 2026-12-29 UTC.
 
 - Le partage d’un **projet ChatGPT** fait basculer le projet vers une mémoire limitée à ce projet. Les personnes disposant de l’accès « Chat » (Conversation) voient les fichiers, les consignes et les conversations du projet. D’après OpenAI, les conversations des autres membres du projet partagé font partie du contexte accessible aux nouvelles conversations. [Partage des projets ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
-- Le partage d’un **projet Claude classique** exige une offre Team ou Enterprise avec le partage activé. L’accès « Can view » (Consultation autorisée) permet de consulter les connaissances et les consignes du projet. Les conversations du propriétaire restent privées à moins que celui-ci les partage séparément. La bêta de Projects prend uniquement en charge les projets privés. [Visibilité et partage des projets Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
+- Le partage d’un **projet Claude classique** exige une offre Team ou Enterprise avec le partage activé. L’accès `Can view` (Consultation autorisée) permet de consulter les connaissances et les consignes du projet. Les conversations du propriétaire restent privées à moins que celui-ci les partage séparément. La bêta de Projects prend uniquement en charge les projets privés. [Visibilité et partage des projets Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Entretenir le projet
 
@@ -147,6 +147,10 @@ Les indications sur Claude et sur les projets partagés reposent sur la **docume
 **Repérez les mélanges de versions.** Supposons qu’une réponse donne le marqueur du fichier du projet A et la salle du projet B. Comptez le lieu comme erroné même si le marqueur est correct. Comparez les deux fichiers sources et notez les valeurs passées d’un projet à l’autre. Avant de conclure sur la cause, vérifiez les fichiers, les consignes et l’historique des conversations accessibles dans chaque projet.
 
 ## Pratiquer et vérifier
+
+**Exemple de vérification du partage.** Dans un projet fictif, une personne invitée ouvre le fichier des horaires et lit `F-S-61D2`. La conversation d’exercice du propriétaire ne figure pas dans sa liste. Une nouvelle conversation renvoie `UNKNOWN` à la demande de la phrase du propriétaire.
+
+**Consignez deux résultats.** L’accès au fichier est vérifié pour ce rôle. La visibilité de la conversation du propriétaire reste à vérifier. Notez séparément le résultat de la conversation, avec le rôle et la variante du projet. Sans personne pour participer au test, indiquez que la vérification du partage n’a pas été effectuée.
 
 **Votre livrable :** un projet contenant deux fichiers sources synthétiques, cinq lignes de consignes et un bref compte rendu du test. Notez l’heure et le lieu observés, le nom de la source, son marqueur et tout fait inventé. Supprimez le projet d’exercice lorsque vous avez terminé, si vous n’en avez plus besoin.
 

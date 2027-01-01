@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [Настройте лабораторию курса](/articles/effective-ai-course-setup/) | Безопасная папка для практики и проходной базовый результат |
 | **1** | [Работайте с ИИ по надёжному процессу](/articles/effective-ai-workflow-foundations/) | Исправленное письмо и запись о проверке |
-| **2** | [Настройте проекты в ChatGPT и Claude](/articles/effective-ai-chat-projects/) | Источники проекта и тест в новом чате |
+| **2** | [Проекты ChatGPT и Claude: проверка контекста и доступа](/articles/effective-ai-chat-projects/) | Источники проекта, проверка в новом чате и проверка доступа |
 | **3** | [Опишите контекст репозитория в AGENTS.md](/articles/effective-ai-agents-md-context/) | Карта проекта и граница источников |
 | **4** | [Составляйте пакеты задач](/articles/effective-ai-task-packets/) | Ограниченный запрос на задачу по коду |
 | **5** | [Выполните первую задачу агента для кода](/articles/effective-ai-coding-agent-first-task/) | Ограниченная правка, дифф и результат тестов |

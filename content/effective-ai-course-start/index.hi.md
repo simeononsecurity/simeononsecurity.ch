@@ -51,7 +51,7 @@ coverCaption: ""
 |---|---|---|
 | **0** | [कोर्स लैब सेट करें](/articles/effective-ai-course-setup/) | सुरक्षित अभ्यास फ़ोल्डर और पास होता बेसलाइन |
 | **1** | [भरोसेमंद वर्कफ़्लो के साथ AI का उपयोग करें](/articles/effective-ai-workflow-foundations/) | सुधरा हुआ ईमेल और समीक्षा रिकॉर्ड |
-| **2** | [ChatGPT और Claude प्रोजेक्ट सेट करें](/articles/effective-ai-chat-projects/) | प्रोजेक्ट स्रोत और नई चैट परीक्षण |
+| **2** | [ChatGPT और Claude प्रोजेक्ट: संदर्भ और साझाकरण जाँचें](/articles/effective-ai-chat-projects/) | प्रोजेक्ट स्रोत, नई चैट में परीक्षण और साझाकरण की जाँच |
 | **3** | [AGENTS.md से रिपॉज़िटरी कॉन्टेक्स्ट लिखें](/articles/effective-ai-agents-md-context/) | प्रोजेक्ट मैप और स्रोत सीमा |
 | **4** | [टास्क पैकेट लिखें](/articles/effective-ai-task-packets/) | सीमित कोड-कार्य अनुरोध |
 | **5** | [अपना पहला कोडिंग एजेंट कार्य चलाएं](/articles/effective-ai-coding-agent-first-task/) | सीमित संपादन, diff और टेस्ट परिणाम |
