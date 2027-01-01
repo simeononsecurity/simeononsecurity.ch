@@ -136,7 +136,7 @@ La arquitectura de columna vertebral y hoja es una solución escalable y de gran
 - **Control definido por software**: La topología spine-leaf describe cómo se conectan los conmutadores. Un controlador SDN opcional permite gestionar políticas de forma centralizada.
 - **Conmutación en la parte superior del rack**: Cada bastidor del centro de datos está conectado a un conmutador en la parte superior del bastidor, que proporciona conectividad a los servidores y otros dispositivos.
 - **Cableado troncal**: La capa troncal está formada por conmutadores de alta velocidad que interconectan todos los conmutadores de hoja.
-- Flujos de tráfico En la arquitectura spine y leaf, los flujos de tráfico se producen tanto de norte a sur (entre el centro de datos y las redes externas) como de este a oeste (entre servidores dentro del centro de datos).
+- **Flujos de tráfico**: En la arquitectura spine y leaf, los flujos de tráfico se producen tanto de norte a sur (entre el centro de datos y las redes externas) como de este a oeste (entre servidores dentro del centro de datos).
 
 Esta arquitectura ofrece mayor rendimiento, escalabilidad y tolerancia a fallos para entornos de centros de datos.
 

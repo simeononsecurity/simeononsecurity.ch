@@ -55,7 +55,7 @@ lastmod: 2027-01-01
 
 [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
 
-În domeniul rețelisticii, a avea uneltele software potrivite pentru rețea și uneltele din linia de comandă poate face o diferență semnificativă în depanarea și gestionarea eficientă a rețelelor. Indiferent dacă te pregătești pentru examenul de certificare CompTIA Network+ sau pur și simplu dorești să-ți îmbunătățești abilitățile de rețelistică, înțelegerea acestor unelte și comenzi este esențială. În acest articol, vom explora principalele unelte software de rețea și uneltele din linia de comandă cu care orice profesionist în rețea ar trebui să fie familiarizat.
+În domeniul rețelisticii, a avea **uneltele software potrivite pentru rețea** și **uneltele din linia de comandă** poate face o diferență semnificativă în depanarea și gestionarea eficientă a rețelelor. Indiferent dacă te pregătești pentru examenul de certificare CompTIA Network+ sau pur și simplu dorești să-ți îmbunătățești abilitățile de rețelistică, înțelegerea acestor unelte și comenzi este esențială. În acest articol, vom explora principalele unelte software de rețea și uneltele din linia de comandă cu care orice profesionist în rețea ar trebui să fie familiarizat.
 
 ## Introducere
 
@@ -155,7 +155,7 @@ Uneltele software de rețea și utilitarele din linia de comandă dispun adesea 
 | **Ce a trecut prin interfață?** | Wireshark, `tcpdump` | Salvează o captură scurtă în format pcapng și notează filtrul. |
 | **Ce gazde expun serviciul?** | Nmap | Limitează verificarea la sistemele autorizate. |
 
-Al treilea salt tace. Al patrulea și destinația răspund. Traficul din acest exemplu a mers mai departe. Routerele limitează uneori răspunsurile ICMP. Testează serviciul înainte să declari o întrerupere. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+**Interpretează o trasare salvată.** Al treilea salt nu răspunde la sondele din această trasare. Al patrulea și destinația răspund. Notează răspunsul lipsă și verifică serviciul la destinație înainte să declari o întrerupere. Routerele limitează uneori răspunsurile ICMP. Răspunsul de la un salt ulterior arată că traficul din acest exemplu a mers mai departe. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
 [Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manualul oficial Nmap](https://nmap.org/book/man.html). Notează ora observației, interfața, adresa sursă, destinația, comanda și rezultatul.
 
@@ -244,7 +244,7 @@ Predă **`26-tool-transcript.txt`** cu scopul, nodurile, riscul, revenirea, dove
 
 ### Procedură repetabilă
 
-Rulează `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` și `nslookup app.lab.example` la consola PC-A din Packet Tracer. Folosește comenzile `show` de pe router și comutator din topologia comună. Înregistrează pachetele în **modul de simulare**. Linia furnizată `10.10.30.10 tcp/80 open http` descrie un serviciu observat. Pentru a confirma o vulnerabilitate trebuie examinate dovezi separate.
+Rulează `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` și `nslookup app.lab.example` la consola PC-A din Packet Tracer. Folosește comenzile `show` de pe router și comutator din topologia comună. Packet Tracer nu include Nmap sau Wireshark pe stația simulată. Înregistrează pachetele din această probă în modul de simulare. Linia furnizată `10.10.30.10 tcp/80 open http` descrie un serviciu observat. Pentru a confirma o vulnerabilitate trebuie examinate dovezi separate.
 
 ### Referințe de examen
 

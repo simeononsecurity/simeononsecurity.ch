@@ -164,7 +164,7 @@ Les réseaux de stockage (SAN) offrent une connectivité de stockage haute perfo
 
 - **Fibre Channel over Ethernet (FCoE)** : FCoE permet de transporter le trafic de stockage Fibre Channel sur des réseaux Ethernet, réduisant ainsi le besoin de réseaux séparés spécifiques au stockage.
 - **Fibre Channel** : Fibre Channel est un protocole de stockage à grande vitesse qui facilite les transferts de données rapides et fiables entre les serveurs et les dispositifs de stockage.
-- iSCSI (Internet Small Computer Systems Interface) : iSCSI permet un accès au stockage au niveau du bloc sur les réseaux IP, ce qui en fait une alternative abordable et flexible à Fibre Channel.
+- **iSCSI (Internet Small Computer Systems Interface)** : iSCSI permet un accès au stockage au niveau du bloc sur les réseaux IP, ce qui en fait une alternative abordable et flexible à Fibre Channel.
 
 Les réseaux de stockage SAN sont essentiels pour les applications nécessitant un accès rapide et à faible latence aux ressources de stockage.
 
