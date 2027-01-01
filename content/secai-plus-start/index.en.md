@@ -1,10 +1,10 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Defensive AI and Release Lab"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Review 15 SecAI+ CY0-001 objectives. Verify source lineage, input permissions, workflow actions, and independent approval in an offline lab."
+description: "Review 15 SecAI+ CY0-001 objectives. Use positive and negative lab tests to verify source lineage, access, workflow actions, and independent approval."
 genre: ["CompTIA SecAI+ Course", "CY0-001 Certification", "AI Security", "Machine Learning Security", "LLM Security", "AI Governance Risk Compliance", "CompTIA Certification", "Artificial Intelligence", "Adversarial Machine Learning", "Responsible AI"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI security", "machine learning security", "LLM security", "prompt injection", "model poisoning", "data poisoning", "AI governance", "MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "EU AI Act", "responsible AI", "AI risk management", "CompTIA certification"]
 course_landing: true
@@ -127,7 +127,7 @@ For each numbered objective, write one explanation, scenario decision, or test r
 | What to verify | Lesson |
 |---|---|
 | Approved source and revision | [Verify the retrieved source revision](/secai-plus/basic-ai-concepts/#verify-the-retrieved-source-revision) |
-| Caller permissions and context at the model boundary | [Check access before inference](/secai-plus/securing-ai-systems/#check-access-before-model-inference) |
+| Caller permissions and context at the model boundary | [Check access before inference](/secai-plus/securing-ai-systems/#check-access-before-model-inference) · [Distinguish missing coverage from a failed allowed test](/secai-plus/securing-ai-systems/#compare-authorized-retrieval-controls) |
 | Draft versus published action | [Compare workflow actions](/secai-plus/ai-assisted-security/#compare-approved-and-recorded-workflow-action) |
 | Authorized independent approval for the specific candidate and evaluation | [Bind approval to the evaluation](/secai-plus/ai-governance-risk-compliance/#bind-independent-approval-to-the-evaluation) |
 

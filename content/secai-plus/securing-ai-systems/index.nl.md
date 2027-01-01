@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI-systemen beveiligen en toegang regelen"
+title: "CompTIA SecAI+ CY0-001: AI-toegangscontrole en releasetests"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Bestudeer de beveiliging van AI-systemen voor SecAI+ CY0-001. Inspecteer de modelcontext en controleer toegestane en beperkte verzoeken."
+description: "Controleer de modelcontext voor toegestane en beperkte verzoeken. Bestudeer de beveiliging van AI-systemen voor SecAI+ CY0-001. Inspecteer de modelcontext en controleer toegestane en beperkte verzoeken."
 genre: ["CompTIA SecAI+ cursus", "AI-systemen beveiligen", "Adversariële machine learning", "LLM-beveiliging", "AI-dreigingen", "MITRE ATLAS", "OWASP", "AI-beveiliging", "CY0-001", "Cyberbeveiliging"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "promptinjectie", "jailbreaking", "modelvergiftiging", "datavergiftiging", "backdoor-aanval", "trojaanse aanval", "modelinversie", "modeldiefstal", "membership inference", "model-skewing", "transfer-learning-aanval", "aanval op uitvoerintegriteit", "onveilige uitvoerverwerking", "overmatige agency", "overreliance", "model-guardrails", "promptfirewall", "AI-toeleveringsketen", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Verdedig AI-systemen tegen adversariële aanvallen voor het CY0-0
 
 [Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina (in het Engels)](https://simeononsecurity.com/secai-plus-start/)
 
-**AI-systemen beveiligen** vormt **40%** van het **CompTIA SecAI+ (CY0-001)**-examen en is daarmee veruit het zwaarst wegende domein. Dit domein behandelt hoe u AI-systemen modelleert op dreigingen, beheerst en monitort, en daarna hoe u aanvallen onderzoekt en compenserende controles kiest. *Besteed het grootste deel van uw studietijd hier. Beheers de namen van de dreigingen en de ene controle die elke dreiging stopt.*
+**AI-systemen beveiligen** vormt **40%** van het **CompTIA SecAI+ (CY0-001)**-examen en is daarmee veruit het zwaarst wegende domein. Dit domein behandelt hoe u AI-systemen modelleert op dreigingen, beheerst en monitort, en daarna hoe u aanvallen onderzoekt en compenserende controles kiest. *Besteed het grootste deel van uw studietijd hier. Koppel meerdere beschermingsmaatregelen aan elke dreiging en bepaal welk bewijs je bij een hertest nodig hebt.*
 
 AI-systemen vergroten het aanvalsoppervlak. Het model, de trainingsdata, de prompts, de uitvoer, de agents die op die uitvoer handelen en de toeleveringsketen die het model leverde, zijn allemaal doelwitten. U verdedigt elke laag met controles die voor AI zijn gebouwd, niet alleen met de netwerkcontroles die u al kent. Dit domein heeft zes doelstellingen, en de meeste examenvragen zijn scenario's waarin u de juiste controle moet kiezen of de aanval moet benoemen die u ziet.
 
@@ -250,6 +250,12 @@ Een assistent citeert een afgeschermd salarisdocument in een antwoord aan een se
 In het [offline vrijgavelab (Engelstalig)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) wordt het antwoord op `restricted-guide` uitgesteld. Uit het invoerlogboek blijkt toch dat versie r4 van `review-guide` naar het model is gestuurd. Vergelijk de toegang bij de modelinvoer met het zichtbare antwoord. Uitstel beperkt wat de gebruiker ziet. Het invoerlogboek toont de eerdere fout.
 
 Eis een lege context voor het beperkte verzoek. Controleer ook of een gemachtigde beoordelaar de goedgekeurde bron ontvangt en het verwachte toegestane resultaat krijgt. Voer beide tests uit. Als beide contexten leeg zijn, faalt de test voor toegestane toegang.
+
+### Onderscheid een ontbrekende toegestane test van een mislukte test {#compare-authorized-retrieval-controls}
+
+Laat in een kopie van `release-retested.json` het verzoek `restricted-guide` ongewijzigd en stel de context van `reviewer-draft` in op `{}`. Verwijder in een aparte kopie het hele verzoek `reviewer-draft`. Draai de offline controle op beide kopieën.
+
+Beide controles geven afsluitcode `1`. De eerste meldt dat de context van het toegestane verzoek afwijkt. De tweede meldt een ontbrekende test. Herstel het toegestane verzoek met `review-guide` op revisie `r4`, controleer de verwachte conceptactie en bevestig dat de context van het beperkte verzoek leeg blijft.
 
 ## Volgende stappen
 

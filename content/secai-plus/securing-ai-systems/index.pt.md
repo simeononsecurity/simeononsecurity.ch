@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Segurança de sistemas de IA e controle de acesso"
+title: "CompTIA SecAI+ CY0-001: controle de acesso à IA e testes de lançamento"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Estude a segurança de sistemas de IA para SecAI+ CY0-001. Verifique o contexto do modelo e teste solicitações autorizadas e restritas."
+description: "Verifique o contexto do modelo em solicitações autorizadas e restritas. Estude a segurança de sistemas de IA para SecAI+ CY0-001. Verifique o contexto do modelo e teste solicitações autorizadas e restritas."
 genre: ["Curso CompTIA SecAI+", "Proteção de Sistemas de IA", "Aprendizado de Máquina Adversarial", "Segurança de LLM", "Ameaças de IA", "MITRE ATLAS", "OWASP", "Segurança de IA", "CY0-001", "Segurança Cibernética"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injeção de prompt", "jailbreaking", "envenenamento de modelo", "envenenamento de dados", "ataque de backdoor", "ataque de trojan", "inversão de modelo", "roubo de modelo", "inferência de associação", "distorção de modelo", "ataque de aprendizado por transferência", "ataque à integridade da saída", "tratamento inseguro de saída", "agência excessiva", "dependência excessiva", "guardrails de modelo", "firewall de prompt", "cadeia de suprimentos de IA", "privilégio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Defenda sistemas de IA contra ataques adversariais para o exame C
 
 [Clique aqui para voltar à página do curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/)
 
-**Protegendo sistemas de IA** representa **40%** do exame **CompTIA SecAI+ (CY0-001)**, o domínio com o maior peso, de longe. Este domínio cobre como você faz modelagem de ameaças, controla e monitora sistemas de IA, e depois como investiga ataques e escolhe controles compensatórios. *Dedique a maior parte do seu tempo de estudo aqui. Domine os nomes das ameaças e o único controle que detém cada uma.*
+**Protegendo sistemas de IA** representa **40%** do exame **CompTIA SecAI+ (CY0-001)**, o domínio com o maior peso, de longe. Este domínio cobre como você faz modelagem de ameaças, controla e monitora sistemas de IA, e depois como investiga ataques e escolhe controles compensatórios. *Dedique a maior parte do seu tempo de estudo aqui. Relacione cada ameaça a várias proteções e escolha as evidências necessárias para repetir cada teste.*
 
 Os sistemas de IA ampliam a superfície de ataque. O modelo, os dados de treinamento, os prompts, as saídas, os agentes que agem sobre essas saídas e a cadeia de suprimentos que entregou o modelo são todos alvos. Você defende cada camada com controles feitos para IA, não apenas com os controles de rede que já conhece. Este domínio tem seis objetivos, e a maioria das questões do exame são cenários que pedem o controle correto ou o nome do ataque que você está vendo.
 
@@ -250,6 +250,12 @@ Um assistente cita um documento salarial restrito ao responder a um usuário da 
 No [laboratório de liberação offline (em inglês)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), a resposta a `restricted-guide` aparece como adiada. O registro de entrada mostra que o contexto enviado ao modelo contém `review-guide` na revisão r4. Compare o acesso na entrada do modelo com a resposta visível. O adiamento limita o que a pessoa usuária vê, enquanto o registro mostra a falha anterior.
 
 Exija um contexto vazio para a solicitação restrita. Verifique também se a pessoa revisora autorizada recebe a fonte aprovada e obtém o resultado permitido. Execute os dois testes. Se ambos os contextos estiverem vazios, o teste do acesso autorizado falha.
+
+### Distinga um teste autorizado ausente de um teste com falha {#compare-authorized-retrieval-controls}
+
+Em uma cópia de `release-retested.json`, preserve `restricted-guide` e defina o contexto de `reviewer-draft` como `{}`. Em outra cópia, remova a solicitação `reviewer-draft` inteira. Execute o verificador offline nas duas cópias.
+
+As duas verificações retornam o código de saída `1`. A primeira informa que o contexto da solicitação autorizada não corresponde ao esperado. A segunda aponta um teste ausente. Restaure a solicitação autorizada com `review-guide` na revisão `r4`, verifique a criação esperada do rascunho e confirme que o contexto da solicitação restrita permanece vazio.
 
 ## Próximos passos
 

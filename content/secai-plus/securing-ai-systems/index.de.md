@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: KI-Systeme absichern und Zugriffe kontrollieren"
+title: "CompTIA SecAI+ CY0-001: KI-Zugriffskontrollen und Freigabetests"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Lerne, KI-Systeme für SecAI+ CY0-001 abzusichern. Prüfe im Freigabelabor den Modellkontext für erlaubte und eingeschränkte Anfragen."
+description: "Prüfe den Modellkontext für erlaubte und eingeschränkte Anfragen. Lerne, KI-Systeme für SecAI+ CY0-001 abzusichern. Prüfe im Freigabelabor den Modellkontext für erlaubte und eingeschränkte Anfragen."
 genre: ["CompTIA SecAI+ Kurs", "KI-Systeme absichern", "Gegnerisches maschinelles Lernen", "LLM-Sicherheit", "KI-Bedrohungen", "MITRE ATLAS", "OWASP", "KI-Sicherheit", "CY0-001", "Cybersicherheit"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modelldiebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Verteidige KI-Systeme gegen gegnerische Angriffe für die Prüfun
 
 [Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren (auf Englisch)](https://simeononsecurity.com/secai-plus-start/)
 
-**KI-Systeme absichern** macht **40 %** der Prüfung **CompTIA SecAI+ (CY0-001)** aus und ist damit der mit Abstand am stärksten gewichtete Bereich. Dieser Bereich behandelt, wie du KI-Systeme mit Bedrohungsmodellen analysierst, kontrollierst und überwachst und wie du Angriffe untersuchst und kompensierende Kontrollen auswählst. *Verbringe den größten Teil deiner Lernzeit hier. Beherrsche die Namen der Bedrohungen und die eine Kontrolle, die jede davon stoppt.*
+**KI-Systeme absichern** macht **40 %** der Prüfung **CompTIA SecAI+ (CY0-001)** aus und ist damit der mit Abstand am stärksten gewichtete Bereich. Dieser Bereich behandelt, wie du KI-Systeme mit Bedrohungsmodellen analysierst, kontrollierst und überwachst und wie du Angriffe untersuchst und kompensierende Kontrollen auswählst. *Verbringe den größten Teil deiner Lernzeit hier. Ordne Bedrohungen mehrere Schutzmaßnahmen zu und lege fest, mit welchem Nachweis du jede Maßnahme erneut prüfst.*
 
 KI-Systeme vergrößern die Angriffsfläche. Das Modell, die Trainingsdaten, die Prompts, die Ausgaben, die Agenten, die auf diese Ausgaben reagieren, und die Lieferkette, die das Modell geliefert hat, sind alle Ziele. Jede Schicht verteidigst du mit Kontrollen, die für KI gebaut sind, nicht nur mit den Netzwerkkontrollen, die du bereits kennst. Dieser Bereich hat sechs Ziele, und die meisten Prüfungsfragen sind Szenarien, in denen du die richtige Kontrolle wählen oder den beobachteten Angriff benennen sollst.
 
@@ -250,6 +250,12 @@ Ein Assistent zitiert in einer Antwort an einen Helpdesk-Nutzer ein geschütztes
 Im [Offline-Freigabelabor (auf Englisch)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) wurde die Antwort auf `restricted-guide` zurückgestellt. Laut Eingabeprotokoll erhielt das Modell dennoch `review-guide` in Version r4 als Kontext. Prüfe den Zugriff am Modelleingang und vergleiche ihn mit der sichtbaren Antwort. Die Zurückstellung begrenzt, was der Nutzer sieht. Das Eingabeprotokoll zeigt den vorgelagerten Verarbeitungsfehler.
 
 Verlange für die eingeschränkte Anfrage einen leeren Kontext. Prüfe auch, ob die berechtigte Person die freigegebene Quelle erhält und das erwartete zulässige Ergebnis bekommt. Führe beide Tests durch. Bei leerem Kontext für beide Anfragen schlägt der Test für den berechtigten Zugriff fehl.
+
+### Einen fehlenden von einem fehlgeschlagenen Test für erlaubten Zugriff unterscheiden {#compare-authorized-retrieval-controls}
+
+Lass in einer Kopie von `release-retested.json` den Datensatz `restricted-guide` unverändert und setze den Kontext von `reviewer-draft` auf `{}`. Entferne in einer anderen Kopie die gesamte Anfrage `reviewer-draft`. Führe die Offline-Prüfung mit beiden Kopien aus.
+
+Beide Prüfungen liefern den Exitcode `1`. Der erste Bericht meldet einen abweichenden Kontext für die erlaubte Anfrage. Der zweite meldet einen fehlenden Testfall. Stelle die erlaubte Anfrage mit `review-guide` in Revision `r4` wieder her, prüfe die erwartete Entwurfsaktion und bestätige den leeren Kontext der eingeschränkten Anfrage.
 
 ## Nächste Schritte
 

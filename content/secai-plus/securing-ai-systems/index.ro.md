@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Securizarea sistemelor IA și controlul accesului"
+title: "CompTIA SecAI+ CY0-001: controlul accesului la IA și testele de lansare"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Studiază securizarea sistemelor IA pentru SecAI+ CY0-001. Verifică ce context ajunge la model pentru cereri autorizate și pentru cele restricționate."
+description: "Verifică ce context ajunge la model pentru cererile autorizate și restricționate. Studiază securizarea sistemelor IA pentru SecAI+ CY0-001. Verifică ce context ajunge la model pentru cereri autorizate și pentru cele restricționate."
 genre: ["Curs CompTIA SecAI+", "Securizarea sistemelor de IA", "Învățare automată adversarială", "Securitatea LLM", "Amenințări IA", "MITRE ATLAS", "OWASP", "Securitatea IA", "CY0-001", "Securitate cibernetică"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecție de prompt", "jailbreaking", "otrăvirea modelului", "otrăvirea datelor", "atac cu backdoor", "atac troian", "inversarea modelului", "furtul modelului", "inferența de apartenență", "denaturarea modelului", "atac prin învățare prin transfer", "atac asupra integrității rezultatelor", "gestionarea nesigură a rezultatelor", "agenție excesivă", "supraîncredere", "garduri de protecție ale modelului", "firewall de prompturi", "lanțul de aprovizionare al IA", "privilegiu minim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Apărați sistemele de IA împotriva atacurilor adversariale pent
 
 [Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/)
 
-**Securizarea sistemelor de IA** reprezintă **40%** din examenul **CompTIA SecAI+ (CY0-001)**, ceea ce îl face de departe cel mai ponderat domeniu. Acest domeniu acoperă modul în care modelați amenințările, controlați și monitorizați sistemele de IA, apoi modul în care investigați atacurile și alegeți controale compensatorii. *Petreceți cea mai mare parte a timpului de studiu aici. Stăpâniți numele amenințărilor și singurul control care oprește fiecare dintre ele.*
+**Securizarea sistemelor de IA** reprezintă **40%** din examenul **CompTIA SecAI+ (CY0-001)**, ceea ce îl face de departe cel mai ponderat domeniu. Acest domeniu acoperă modul în care modelați amenințările, controlați și monitorizați sistemele de IA, apoi modul în care investigați atacurile și alegeți controale compensatorii. *Petreceți cea mai mare parte a timpului de studiu aici. Asociază amenințările cu mai multe măsuri de protecție și stabilește ce dovezi trebuie strânse la fiecare retestare.*
 
 Sistemele de IA extind suprafața de atac. Modelul, datele de antrenament, prompturile, rezultatele, agenții care acționează pe baza acestor rezultate și lanțul de aprovizionare care a livrat modelul sunt toate ținte. Apărați fiecare strat cu controale construite pentru IA, nu doar cu controalele de rețea pe care le cunoașteți deja. Acest domeniu are șase obiective, iar majoritatea întrebărilor de examen sunt scenarii care vă cer să alegeți controlul potrivit sau să numiți atacul pe care îl vedeți.
 
@@ -250,6 +250,12 @@ Un asistent citează un document salarial restricționat într-un răspuns cătr
 În [laboratorul de lansare offline (în engleză)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), răspunsul la `restricted-guide` apare ca amânat. Jurnalul de intrare arată totuși că modelul a primit `review-guide` în versiunea r4. Compară accesul la intrarea modelului cu răspunsul vizibil. Amânarea limitează ce vede utilizatorul, iar jurnalul arată eroarea anterioară.
 
 Cere un context gol pentru cererea restricționată. Verifică și dacă evaluatorul autorizat primește sursa aprobată și obține rezultatul permis. Rulează ambele teste. Dacă ambele contexte sunt goale, testul pentru accesul autorizat eșuează.
+
+### Deosebește un test autorizat lipsă de un test eșuat {#compare-authorized-retrieval-controls}
+
+Într-o copie a fișierului `release-retested.json`, lasă `restricted-guide` neschimbat și setează contextul `reviewer-draft` la `{}`. În altă copie, elimină întreaga cerere `reviewer-draft`. Rulează verificatorul offline pe ambele copii.
+
+Ambele verificări returnează codul de ieșire `1`. Prima indică un context diferit de cel așteptat pentru cererea autorizată. A doua indică un test lipsă. Restaurează cererea autorizată cu `review-guide` la revizia `r4`, verifică acțiunea așteptată de creare a unei ciorne și confirmă că cererea restricționată are în continuare contextul gol.
 
 ## Pașii următori
 

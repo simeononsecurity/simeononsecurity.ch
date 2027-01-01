@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI 系统安全与访问控制"
+title: "CompTIA SecAI+ CY0-001：AI 访问控制与发布测试"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "学习 SecAI+ CY0-001 的 AI 系统安全知识。检查模型上下文，验证获准请求和受限请求的处理结果。"
+description: "检查授权请求和受限请求的模型上下文。学习 SecAI+ CY0-001 的 AI 系统安全知识。检查模型上下文，验证获准请求和受限请求的处理结果。"
 genre: ["CompTIA SecAI+ 课程", "保护 AI 系统", "对抗性机器学习", "LLM 安全", "AI 威胁", "MITRE ATLAS", "OWASP", "AI 安全", "CY0-001", "网络安全"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "提示注入", "越狱", "模型投毒", "数据投毒", "后门攻击", "木马攻击", "模型反演", "模型窃取", "成员推断", "模型偏斜", "迁移学习攻击", "输出完整性攻击", "不安全的输出处理", "过度代理", "过度依赖", "模型护栏", "提示防火墙", "AI 供应链", "最小权限"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "为 CY0-001 考试防御 AI 系统免受对抗性攻击"
 
 [点击此处返回 CompTIA SecAI+ 课程页面 (英语)](https://simeononsecurity.com/secai-plus-start/)
 
-**保护 AI 系统**占 **CompTIA SecAI+ (CY0-001)** 考试的 **40%**，是权重最高的领域。本领域涵盖如何对 AI 系统进行威胁建模、控制和监控，以及如何调查攻击并选择补偿控制。*把大部分学习时间用在这里。掌握威胁名称以及阻止每种威胁的那项控制。*
+**保护 AI 系统**占 **CompTIA SecAI+ (CY0-001)** 考试的 **40%**，是权重最高的领域。本领域涵盖如何对 AI 系统进行威胁建模、控制和监控，以及如何调查攻击并选择补偿控制。*把大部分学习时间用在这里。为每种威胁匹配多层防护，并明确复测需要哪些证据。*
 
 AI 系统扩大了攻击面。模型、训练数据、提示、输出、对输出采取行动的代理，以及交付模型的供应链，都是目标。你用为 AI 构建的控制保护每一层，而不只是你已经熟悉的网络控制。本领域有六个目标，大多数考题是场景题，要求你选择正确的控制或指出你看到的是哪种攻击。
 
@@ -250,6 +250,12 @@ AI 系统扩大了攻击面。模型、训练数据、提示、输出、对输�
 在[离线发布实验（英文）](https://simeononsecurity.com/secai-plus-start/#offline-release-lab)中，`restricted-guide` 的回答显示为暂缓。输入记录却显示，送入模型的上下文包含 r4 版的 `review-guide`。比较模型入口处的访问情况与用户看到的答案。暂缓回答限制了用户看到的信息，输入记录则揭示了前一环节的处理错误。
 
 要求受限请求的上下文为空，同时检查获授权的审核者是否收到获批来源并得到预期的允许结果。运行两项测试。如果两个请求的上下文都为空，则授权访问测试失败。
+
+### 区分授权测试缺失与授权测试失败 {#compare-authorized-retrieval-controls}
+
+在 `release-retested.json` 的一份副本中，保留 `restricted-guide`，将 `reviewer-draft` 的上下文设为 `{}`。在另一份副本中删除整条 `reviewer-draft` 请求。对两份副本分别运行离线检查器。
+
+两项检查都返回退出码 `1`。第一份报告指出授权请求的上下文与预期不符。第二份报告指出缺少必测请求。恢复授权请求及 `review-guide` 的 `r4` 版本，检查是否执行了预期的草稿操作，并确认受限请求的上下文仍为空。
 
 ## 下一步
 

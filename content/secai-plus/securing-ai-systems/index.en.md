@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI System Security and Access Controls"
+title: "CompTIA SecAI+ CY0-001: AI Access Controls and Release Testing"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Study AI system security for CompTIA SecAI+ CY0-001. Inspect model context and test authorized and restricted requests in an offline release lab."
+description: "Test whether authorized and restricted requests receive the right model context. Study AI system security for CompTIA SecAI+ CY0-001. Inspect model context and test authorized and restricted requests in an offline release lab."
 genre: ["CompTIA SecAI+ Course", "Securing AI Systems", "Adversarial Machine Learning", "LLM Security", "AI Threats", "MITRE ATLAS", "OWASP", "AI Security", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "prompt injection", "jailbreaking", "model poisoning", "data poisoning", "backdoor attack", "trojan attack", "model inversion", "model theft", "membership inference", "model skewing", "transfer learning attack", "output integrity attack", "insecure output handling", "excessive agency", "overreliance", "model guardrails", "prompt firewall", "AI supply chain", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Defend AI Systems Against Adversarial Attacks for the CY0-001 Exa
 
 [Click Here to Return To the CompTIA SecAI+ Course Page](/secai-plus-start/)
 
-**Securing AI Systems** is **40%** of the **CompTIA SecAI+ (CY0-001)** exam, making it the most heavily weighted domain by far. This domain covers how you threat-model, control, and monitor AI systems, then how you investigate attacks and pick compensating controls. *Spend the bulk of your study time here. Master the threat names and the single control that stops each one.*
+**Securing AI Systems** is **40%** of the **CompTIA SecAI+ (CY0-001)** exam, making it the most heavily weighted domain by far. This domain covers how you threat-model, control, and monitor AI systems, then how you investigate attacks and pick compensating controls. *Spend the bulk of your study time here. Use this domain to connect threats to layered safeguards and choose evidence for each retest.*
 
 AI systems expand the attack surface. The model, the training data, the prompts, the outputs, the agents that act on those outputs, and the supply chain that delivered the model are all targets. You defend each layer with controls built for AI, not just the network controls you already know. This domain has six objectives, and most exam questions are scenarios that ask you to pick the right control or name the attack you are seeing.
 
@@ -250,6 +250,12 @@ A support assistant cites a restricted payroll document in a response to a servi
 In the [offline release lab](/secai-plus-start/#offline-release-lab), the support request `restricted-guide` reports a deferred answer. The input record still shows `review-guide` at r4 in the context sent to the model. Compare access at the model boundary with the visible response. The defer result limits what the user sees, while the context record shows the earlier handling failure.
 
 Require empty context for the restricted support request. Also require the authorized reviewer to receive the approved source and produce the expected allowed result. Run both checks. A workflow with empty context for both callers fails the authorized control.
+
+### Distinguish a missing authorized test from a failed one {#compare-authorized-retrieval-controls}
+
+In one copy of `release-retested.json`, leave `restricted-guide` unchanged and set the `reviewer-draft` context to `{}`. In a separate copy, remove the entire `reviewer-draft` request. Run the offline checker on both copies.
+
+Both reports return exit code `1`. The first reports a context mismatch for the authorized request. The second reports missing coverage. Restore the authorized request with `review-guide` at `r4`, check its expected draft action, and confirm the restricted request still has empty context.
 
 ## Next Steps
 

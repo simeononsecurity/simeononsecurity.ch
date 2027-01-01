@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Sicurezza dei sistemi di IA e controllo degli accessi"
+title: "CompTIA SecAI+ CY0-001: controlli di accesso per l’IA e test di rilascio"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Studia la sicurezza dei sistemi di IA per SecAI+ CY0-001. Esamina il contesto del modello e verifica le richieste autorizzate e soggette a restrizioni."
+description: "Controlla il contesto del modello per le richieste autorizzate e limitate. Studia la sicurezza dei sistemi di IA per SecAI+ CY0-001. Esamina il contesto del modello e verifica le richieste autorizzate e soggette a restrizioni."
 genre: ["Corso CompTIA SecAI+", "Protezione dei sistemi di IA", "Machine learning avversariale", "Sicurezza degli LLM", "Minacce all'IA", "MITRE ATLAS", "OWASP", "Sicurezza dell'IA", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "iniezione di prompt", "jailbreaking", "avvelenamento del modello", "avvelenamento dei dati", "attacco backdoor", "attacco trojan", "inversione del modello", "furto del modello", "inferenza di appartenenza", "distorsione del modello", "attacco con transfer learning", "attacco all'integrità dell'output", "gestione non sicura dell'output", "agenzia eccessiva", "affidamento eccessivo", "guardrail del modello", "firewall per prompt", "catena di fornitura dell'IA", "privilegio minimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Difendi i sistemi di IA dagli attacchi avversariali per l'esame C
 
 [Clicca qui per tornare alla pagina del corso CompTIA SecAI+ (in inglese)](https://simeononsecurity.com/secai-plus-start/)
 
-**Proteggere i sistemi di IA** è il **40%** dell'esame **CompTIA SecAI+ (CY0-001)** ed è di gran lunga il dominio con il peso maggiore. Questo dominio copre come modellare le minacce, controllare e monitorare i sistemi di IA, poi come indagare sugli attacchi e scegliere controlli compensativi. *Dedica qui la maggior parte del tempo di studio. Padroneggia i nomi delle minacce e l'unico controllo che ferma ciascuna.*
+**Proteggere i sistemi di IA** è il **40%** dell'esame **CompTIA SecAI+ (CY0-001)** ed è di gran lunga il dominio con il peso maggiore. Questo dominio copre come modellare le minacce, controllare e monitorare i sistemi di IA, poi come indagare sugli attacchi e scegliere controlli compensativi. *Dedica qui la maggior parte del tempo di studio. Associa più misure di protezione a ogni minaccia e scegli quali prove raccogliere durante la ripetizione del test.*
 
 I sistemi di IA ampliano la superficie di attacco. Il modello, i dati di addestramento, i prompt, gli output, gli agenti che agiscono su quegli output e la catena di fornitura che ha consegnato il modello sono tutti bersagli. Difendi ogni livello con controlli pensati per l'IA, non solo con i controlli di rete che già conosci. Questo dominio ha sei obiettivi e la maggior parte delle domande d'esame sono scenari che ti chiedono di scegliere il controllo giusto o di nominare l'attacco che stai vedendo.
 
@@ -250,6 +250,12 @@ Un assistente cita un documento salariale riservato rispondendo a un utente del 
 Nel [laboratorio di rilascio offline (in inglese)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la risposta a `restricted-guide` risulta rinviata. Il registro di input mostra comunque `review-guide` alla revisione r4 nel contesto inviato al modello. Confronta l’accesso all’ingresso del modello con la risposta visibile. Il rinvio limita ciò che vede l’utente, mentre il registro mostra l’errore precedente.
 
 Richiedi un contesto vuoto per la richiesta soggetta a restrizioni. Controlla anche che chi ha i permessi di revisione riceva la fonte approvata e ottenga l’esito consentito. Esegui entrambe le prove. Se entrambi i contesti sono vuoti, la prova per l’accesso autorizzato fallisce.
+
+### Distingui un test autorizzato mancante da uno fallito {#compare-authorized-retrieval-controls}
+
+In una copia di `release-retested.json`, lascia invariato `restricted-guide` e imposta a `{}` il contesto di `reviewer-draft`. In una copia separata elimina l’intera richiesta `reviewer-draft`. Esegui lo strumento di verifica offline su entrambe le copie.
+
+Entrambe le verifiche restituiscono il codice di uscita `1`. La prima segnala un contesto errato per la richiesta autorizzata. La seconda segnala un test mancante. Ripristina la richiesta autorizzata con `review-guide` alla revisione `r4`, controlla l’azione di bozza prevista e conferma che il contesto della richiesta limitata resti vuoto.
 
 ## Passi successivi
 

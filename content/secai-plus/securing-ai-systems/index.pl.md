@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Zabezpieczanie systemów AI i kontrola dostępu"
+title: "CompTIA SecAI+ CY0-001: kontrola dostępu do SI i testy wydania"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Poznaj zabezpieczenia systemów AI do egzaminu SecAI+ CY0-001. Sprawdź kontekst modelu oraz żądania z uprawnieniami i ograniczeniami."
+description: "Sprawdź kontekst modelu dla żądań dozwolonych i ograniczonych. Poznaj zabezpieczenia systemów AI do egzaminu SecAI+ CY0-001. Sprawdź kontekst modelu oraz żądania z uprawnieniami i ograniczeniami."
 genre: ["Kurs CompTIA SecAI+", "Zabezpieczanie systemów AI", "Przeciwstawne uczenie maszynowe", "Bezpieczeństwo LLM", "Zagrożenia AI", "MITRE ATLAS", "OWASP", "Bezpieczeństwo AI", "CY0-001", "Cyberbezpieczeństwo"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "wstrzykiwanie promptów", "jailbreak", "zatruwanie modelu", "zatruwanie danych", "atak backdoor", "atak trojański", "inwersja modelu", "kradzież modelu", "wnioskowanie o członkostwie", "przekrzywianie modelu", "atak przez uczenie transferowe", "atak na integralność wyników", "niebezpieczna obsługa wyników", "nadmierna autonomia", "nadmierne zaufanie", "zabezpieczenia modelu", "firewall promptów", "łańcuch dostaw AI", "zasada najmniejszych uprawnień"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Broń systemów AI przed atakami przeciwstawnymi na egzaminie CY0
 
 [Kliknij tutaj, aby wrócić do strony kursu CompTIA SecAI+ (po angielsku)](https://simeononsecurity.com/secai-plus-start/)
 
-**Zabezpieczanie systemów AI** to **40%** egzaminu **CompTIA SecAI+ (CY0-001)**, co czyni je zdecydowanie najważniejszą dziedziną. Ta dziedzina obejmuje modelowanie zagrożeń, kontrolę i monitorowanie systemów AI, a następnie badanie ataków i wybór kontroli kompensujących. *Poświęć większość czasu na naukę tutaj. Opanuj nazwy zagrożeń i pojedynczą kontrolę, która zatrzymuje każde z nich.*
+**Zabezpieczanie systemów AI** to **40%** egzaminu **CompTIA SecAI+ (CY0-001)**, co czyni je zdecydowanie najważniejszą dziedziną. Ta dziedzina obejmuje modelowanie zagrożeń, kontrolę i monitorowanie systemów AI, a następnie badanie ataków i wybór kontroli kompensujących. *Poświęć większość czasu na naukę tutaj. Powiąż zagrożenia z kilkoma zabezpieczeniami i ustal, jakie dowody będą potrzebne podczas ponownego testu.*
 
 Systemy AI powiększają powierzchnię ataku. Model, dane treningowe, prompty, wyniki, agenci działający na tych wynikach i łańcuch dostaw, który dostarczył model, to cele. Bronisz każdej warstwy kontrolami zbudowanymi dla AI, nie tylko znanymi Ci kontrolami sieciowymi. Ta dziedzina ma sześć celów, a większość pytań egzaminacyjnych to scenariusze, w których musisz wybrać właściwą kontrolę lub nazwać widoczny atak.
 
@@ -250,6 +250,12 @@ Asystent cytuje chroniony dokument płacowy w odpowiedzi użytkownikowi pomocy t
 W [ćwiczeniu wdrożeniowym offline (po angielsku)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) odpowiedź na `restricted-guide` ma status odroczonej. Rejestr wejścia pokazuje mimo to, że kontekst modelu zawiera dokument `review-guide` w wersji r4. Porównaj dostęp na wejściu modelu z widoczną odpowiedzią. Odroczenie ogranicza informacje wyświetlone użytkownikowi, a rejestr ujawnia wcześniejszy błąd.
 
 Wymagaj pustego kontekstu dla żądania z ograniczonym dostępem. Sprawdź też, czy uprawniony recenzent otrzyma zatwierdzone źródło i uzyska dozwolony wynik. Wykonaj oba testy. Jeśli oba konteksty są puste, test dla uprawnionego dostępu kończy się niepowodzeniem.
+
+### Odróżnij brak testu dozwolonego żądania od jego niepowodzenia {#compare-authorized-retrieval-controls}
+
+W kopii `release-retested.json` pozostaw `restricted-guide` bez zmian i ustaw kontekst `reviewer-draft` na `{}`. W osobnej kopii usuń całe żądanie `reviewer-draft`. Uruchom narzędzie weryfikujące bez dostępu do sieci dla obu kopii.
+
+Obie próby zwracają kod wyjścia `1`. Pierwszy raport wskazuje niezgodność kontekstu dozwolonego żądania. Drugi wskazuje brak wymaganego testu. Przywróć dozwolone żądanie z `review-guide` w wersji `r4`, sprawdź oczekiwaną akcję utworzenia szkicu i potwierdź pusty kontekst ograniczonego żądania.
 
 ## Następne kroki
 

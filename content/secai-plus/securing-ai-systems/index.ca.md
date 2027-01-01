@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Seguretat dels sistemes d’IA i control d’accés"
+title: "CompTIA SecAI+ CY0-001: controls d’accés a la IA i proves de llançament"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Repassa la seguretat dels sistemes d’IA per a SecAI+ CY0-001. Examina el context del model i comprova les sol·licituds autoritzades i restringides."
+description: "Verifica el context del model per a les sol·licituds autoritzades i restringides. Repassa la seguretat dels sistemes d’IA per a SecAI+ CY0-001. Examina el context del model i comprova les sol·licituds autoritzades i restringides."
 genre: ["Curs CompTIA SecAI+", "Protegir els sistemes d'IA", "Aprenentatge automàtic adversarial", "Seguretat d'LLM", "Amenaces d'IA", "MITRE ATLAS", "OWASP", "Seguretat de la IA", "CY0-001", "Ciberseguretat"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecció de prompts", "jailbreaking", "enverinament de models", "enverinament de dades", "atac de porta del darrere", "atac troià", "inversió de model", "robatori de model", "inferència de pertinença", "esbiaixament de model", "atac d'aprenentatge per transferència", "atac a la integritat de la sortida", "tractament insegur de sortides", "agència excessiva", "dependència excessiva", "barreres de seguretat del model", "tallafocs de prompts", "cadena de subministrament d'IA", "privilegi mínim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Defenseu els sistemes d'IA contra atacs adversaris per a l'examen
 
 [Feu clic aquí per tornar a la pàgina del curs CompTIA SecAI+ (en anglès)](https://simeononsecurity.com/secai-plus-start/)
 
-**Protegir els sistemes d'IA** representa el **40%** de l'examen **CompTIA SecAI+ (CY0-001)**, cosa que el converteix en el domini amb més pes de bon tros. Aquest domini tracta com modelitzau les amenaces, controleu i monitoritzau els sistemes d'IA, i després com investigueu atacs i trieu controls compensatoris. *Dediqueu la major part del temps d'estudi aquí. Domineu els noms de les amenaces i el control únic que atura cadascuna.*
+**Protegir els sistemes d'IA** representa el **40%** de l'examen **CompTIA SecAI+ (CY0-001)**, cosa que el converteix en el domini amb més pes de bon tros. Aquest domini tracta com modelitzau les amenaces, controleu i monitoritzau els sistemes d'IA, i després com investigueu atacs i trieu controls compensatoris. *Dediqueu la major part del temps d'estudi aquí. Relaciona les amenaces amb diverses salvaguardes i decideix quines evidències necessites per repetir cada prova.*
 
 Els sistemes d'IA amplien la superfície d'atac. El model, les dades d'entrenament, els prompts, les sortides, els agents que actuen sobre aquestes sortides i la cadena de subministrament que va lliurar el model són tots objectius. Defensau cada capa amb controls dissenyats per a la IA, no només amb els controls de xarxa que ja coneixeu. Aquest domini té sis objectius, i la majoria de preguntes de l'examen són escenaris que us demanen triar el control correcte o identificar l'atac que veieu.
 
@@ -250,6 +250,12 @@ Un assistent cita un document salarial restringit en respondre a un usuari de su
 Al [laboratori de publicació fora de línia (en anglès)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la sol·licitud `restricted-guide` té una resposta ajornada. El registre d’entrada mostra que el context enviat al model conté `review-guide` a la revisió r4. Comprova l’accés al punt d’entrada del model i compara’l amb la resposta visible. L’ajornament limita què veu l’usuari, però el registre revela l’error anterior.
 
 Exigeix un context buit per a la sol·licitud restringida. Comprova també que el revisor autoritzat rep la font aprovada i obté el resultat permès. Executa totes dues proves. Si tots dos contextos són buits, falla la prova del cas autoritzat.
+
+### Diferencia una prova autoritzada absent d’una de fallida {#compare-authorized-retrieval-controls}
+
+En una còpia de `release-retested.json`, mantén `restricted-guide` i assigna `{}` al context de `reviewer-draft`. En una altra còpia, elimina tota la sol·licitud `reviewer-draft`. Executa el verificador fora de línia sobre les dues còpies.
+
+Les dues comprovacions retornen el codi de sortida `1`. La primera indica que el context de la sol·licitud autoritzada no coincideix amb l’esperat. La segona indica que falta una prova. Restaura la sol·licitud amb `review-guide` a `r4`, comprova l’acció d’esborrany esperada i confirma que el context restringit continua buit.
 
 ## Passos següents
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Seguridad de sistemas de IA y control de acceso"
+title: "CompTIA SecAI+ CY0-001: controles de acceso a la IA y pruebas de publicación"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Estudia la seguridad de sistemas de IA para SecAI+ CY0-001. Examina el contexto del modelo y verifica las solicitudes autorizadas y restringidas."
+description: "Comprueba el contexto del modelo para solicitudes autorizadas y restringidas. Estudia la seguridad de sistemas de IA para SecAI+ CY0-001. Examina el contexto del modelo y verifica las solicitudes autorizadas y restringidas."
 genre: ["Curso CompTIA SecAI+", "Protección de sistemas de IA", "Aprendizaje automático adversario", "Seguridad de LLM", "Amenazas de IA", "MITRE ATLAS", "OWASP", "Seguridad de IA", "CY0-001", "Ciberseguridad"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "inyección de prompts", "jailbreaking", "envenenamiento de modelos", "envenenamiento de datos", "ataque de puerta trasera", "ataque troyano", "inversión de modelos", "robo de modelos", "inferencia de pertenencia", "desviación de modelos", "ataque por aprendizaje por transferencia", "ataque a la integridad de la salida", "manejo inseguro de salidas", "agencia excesiva", "dependencia excesiva", "barreras de protección de modelos", "firewall de prompts", "cadena de suministro de IA", "privilegio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Defiende los sistemas de IA contra ataques adversarios para el ex
 
 [Haz clic aquí para volver a la página del curso CompTIA SecAI+ (en inglés)](https://simeononsecurity.com/secai-plus-start/)
 
-**Proteger los sistemas de IA** representa el **40 %** del examen **CompTIA SecAI+ (CY0-001)**, lo que lo convierte en el dominio con más peso con diferencia. Este dominio abarca cómo modelas las amenazas, controlas y monitoreas los sistemas de IA, y luego cómo investigas los ataques y eliges controles compensatorios. *Dedica la mayor parte de tu tiempo de estudio aquí. Domina los nombres de las amenazas y el único control que detiene cada una.*
+**Proteger los sistemas de IA** representa el **40 %** del examen **CompTIA SecAI+ (CY0-001)**, lo que lo convierte en el dominio con más peso con diferencia. Este dominio abarca cómo modelas las amenazas, controlas y monitoreas los sistemas de IA, y luego cómo investigas los ataques y eliges controles compensatorios. *Dedica la mayor parte de tu tiempo de estudio aquí. Relaciona las amenazas con varias salvaguardas y elige qué evidencias necesitas para repetir cada prueba.*
 
 Los sistemas de IA amplían la superficie de ataque. El modelo, los datos de entrenamiento, los prompts, las salidas, los agentes que actúan sobre esas salidas y la cadena de suministro que entregó el modelo son objetivos. Defiendes cada capa con controles diseñados para IA, no solo con los controles de red que ya conoces. Este dominio tiene seis objetivos, y la mayoría de las preguntas del examen son escenarios que te piden elegir el control correcto o nombrar el ataque que estás viendo.
 
@@ -250,6 +250,12 @@ Un asistente cita un documento salarial restringido al responder a un usuario de
 En el [laboratorio de publicación sin conexión (en inglés)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la respuesta a `restricted-guide` figura como aplazada. El registro de entrada muestra que el modelo recibió `review-guide` en la revisión r4. Compara el acceso en el punto de entrada del modelo con la respuesta visible. El aplazamiento limita lo que ve el usuario, mientras que el registro revela el fallo anterior.
 
 Exige un contexto vacío para la solicitud restringida. Comprueba también que la persona revisora autorizada recibe la fuente aprobada y obtiene el resultado permitido. Ejecuta las dos pruebas. Si los dos contextos están vacíos, falla el caso de acceso autorizado.
+
+### Distingue una prueba autorizada ausente de una fallida {#compare-authorized-retrieval-controls}
+
+En una copia de `release-retested.json`, conserva `restricted-guide` y establece en `{}` el contexto de `reviewer-draft`. En una copia aparte, elimina por completo la solicitud `reviewer-draft`. Ejecuta el verificador sin conexión en ambas copias.
+
+Ambas comprobaciones devuelven el código de salida `1`. La primera notifica una discrepancia en el contexto de la solicitud autorizada. La segunda notifica una prueba ausente. Restaura la solicitud autorizada con `review-guide` en `r4`, verifica la acción de borrador esperada y confirma que la solicitud restringida mantiene el contexto vacío.
 
 ## Próximos pasos
 

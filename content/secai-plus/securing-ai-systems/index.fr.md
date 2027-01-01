@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Sécurité des systèmes d’IA et contrôle des accès"
+title: "CompTIA SecAI+ CY0-001 : contrôle des accès et essais de mise en service de l’IA"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Étudiez la sécurité des systèmes d’IA pour SecAI+ CY0-001. Examinez le contexte du modèle et testez les requêtes autorisées et restreintes."
+description: "Vérifiez le contexte du modèle pour les requêtes autorisées et restreintes. Étudiez la sécurité des systèmes d’IA pour SecAI+ CY0-001. Examinez le contexte du modèle et testez les requêtes autorisées et restreintes."
 genre: ["Cours CompTIA SecAI+", "Sécurisation des systèmes d'IA", "Apprentissage automatique adverse", "Sécurité des LLM", "Menaces liées à l'IA", "MITRE ATLAS", "OWASP", "Sécurité de l'IA", "CY0-001", "Cybersécurité"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injection d'invites", "évasion des protections", "empoisonnement de modèle", "empoisonnement des données", "attaque par porte dérobée", "attaque par cheval de Troie", "inversion de modèle", "vol de modèle", "inférence d'appartenance", "déformation du modèle", "attaque par apprentissage par transfert", "attaque sur l'intégrité des sorties", "gestion non sécurisée des sorties", "agence excessive", "dépendance excessive", "garde-fous du modèle", "pare-feu d'invites", "chaîne d'approvisionnement de l'IA", "moindre privilège"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -14,7 +14,7 @@ coverCaption: "Défendez les systèmes d'IA contre les attaques adverses pour l'
 
 [Cliquez ici pour revenir à la page du cours CompTIA SecAI+ (en anglais)](https://simeononsecurity.com/secai-plus-start/)
 
-**Sécuriser les systèmes d'IA** représente **40 %** de l'examen **CompTIA SecAI+ (CY0-001)**, ce qui en fait de loin le domaine le plus pondéré. Ce domaine couvre la modélisation des menaces, le contrôle et la surveillance des systèmes d'IA, puis l'investigation des attaques et le choix des contrôles compensatoires. *Consacrez l'essentiel de votre temps d'étude ici. Maîtrisez les noms des menaces et le contrôle unique qui neutralise chacune d'elles.*
+**Sécuriser les systèmes d'IA** représente **40 %** de l'examen **CompTIA SecAI+ (CY0-001)**, ce qui en fait de loin le domaine le plus pondéré. Ce domaine couvre la modélisation des menaces, le contrôle et la surveillance des systèmes d'IA, puis l'investigation des attaques et le choix des contrôles compensatoires. *Consacrez l'essentiel de votre temps d'étude ici. Associez plusieurs mesures de protection à chaque menace et choisissez les preuves à recueillir lors des nouveaux essais.*
 
 Les systèmes d'IA élargissent la surface d'attaque. Le modèle, les données d'entraînement, les invites, les sorties, les agents qui agissent sur ces sorties et la chaîne d'approvisionnement qui a livré le modèle sont tous des cibles. Vous défendez chaque couche avec des contrôles conçus pour l'IA, pas seulement avec les contrôles réseau que vous connaissez déjà. Ce domaine comporte six objectifs, et la plupart des questions d'examen sont des scénarios qui vous demandent de choisir le bon contrôle ou de nommer l'attaque que vous voyez.
 
@@ -250,6 +250,12 @@ Un assistant cite un document de paie restreint en répondant à un utilisateur 
 Dans le [laboratoire de mise en service hors ligne (en anglais)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la réponse à `restricted-guide` est indiquée comme différée. Le journal d’entrée montre pourtant que le modèle a reçu `review-guide` en version r4. Comparez les droits à l’entrée du modèle avec la réponse visible. Le report limite ce que voit l’utilisateur, tandis que le journal révèle le défaut en amont.
 
 Exigez un contexte vide pour la requête restreinte. Vérifiez aussi que la personne chargée de la revue dispose des droits requis, reçoit la source approuvée et obtient le résultat attendu. Exécutez les deux essais. Un contexte vide pour les deux requêtes fait échouer le contrôle d’accès autorisé.
+
+### Distinguer un essai d’accès autorisé manquant d’un échec {#compare-authorized-retrieval-controls}
+
+Dans une copie de `release-retested.json`, laissez `restricted-guide` intact et définissez le contexte de `reviewer-draft` sur `{}`. Dans une autre copie, supprimez la requête `reviewer-draft` entière. Exécutez le vérificateur hors ligne sur les deux copies.
+
+Les deux vérifications renvoient le code de sortie `1`. La première signale un contexte inattendu pour la requête autorisée. La seconde signale un test manquant. Rétablissez la requête autorisée avec `review-guide` en version `r4`, vérifiez la création attendue du brouillon et confirmez que le contexte de la requête restreinte reste vide.
 
 ## Étapes suivantes
 
