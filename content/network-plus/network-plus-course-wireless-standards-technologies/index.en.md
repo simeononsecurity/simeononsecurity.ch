@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "Compare Wi-Fi standards, PHY rates and measured throughput. Plan RF channels and verify roaming with the N10-009 lab evidence."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Wireless Standards", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -102,6 +102,8 @@ ______
 In conclusion, understanding wireless standards and technologies is vital for network professionals aiming to excel in the **CompTIA Network+ Certification Exam**. By exploring different 802.11 standards, frequencies, range, channel bonding, antenna types, encryption standards, and SSID configurations, individuals can build a strong foundation in wireless networking principles.
 
 Remember to stay up to date with the latest advancements and government regulations related to wireless technologies, as they evolve rapidly. By mastering these concepts, you will be well-equipped to design, deploy, and troubleshoot wireless networks effectively.
+
+When comparing channel plans, use the same floor-plan area and busy-hour interval. Include neighboring APs in the survey and account for shared airtime. [Planning Wi-Fi for high client density](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## References
 

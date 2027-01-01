@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "N10-009 ਲਈ Wi-Fi ਮਿਆਰਾਂ, ਬੈਂਡਾਂ, PHY ਦਰਾਂ ਅਤੇ ਚੈਨਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਦਿੱਤੇ ਮਾਪਾਂ ਨਾਲ ਚੈਨਲ ਯੋਜਨਾ ਬਣਾਓ ਅਤੇ ਰੋਮਿੰਗ ਦੀ ਜਾਂਚ ਕਰੋ।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "ਕੰਪਿਊਟਰ ਨੈੱਟਵਰਕਿੰਗ", "ਪ੍ਰਮਾਣੀਕਰਨ ਕੋਰਸ"]
 tags: ["CompTIA Network+", "N10-009", "Wi-Fi ਮਿਆਰ", "ਨੈੱਟਵਰਕ ਲੈਬ", "ਨੈੱਟਵਰਕ ਸਮੱਸਿਆਵਾਂ ਦੀ ਜਾਂਚ", "ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 **CompTIA Network+ ਪ੍ਰਮਾਣੀਕਰਨ ਪ੍ਰੀਖਿਆ** ਲਈ ਉਪਕਰਨ ਅਤੇ ਥਾਂ ਮੁਤਾਬਕ ਬੈਂਡ, ਚੈਨਲ, ਐਂਟੀਨਾ ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਚੁਣਨ ਦਾ ਅਭਿਆਸ ਕਰੋ।
 
 ਸੈਟਿੰਗਾਂ ਬਦਲਣ ਮਗਰੋਂ ਸਥਾਨਕ ਨਿਯਮ ਅਤੇ ਉਪਕਰਨਾਂ ਦੀ ਅਨੁਕੂਲਤਾ ਦੁਬਾਰਾ ਜਾਂਚੋ। ਮੌਕੇ ਉੱਤੇ ਮਾਪ ਲੈ ਕੇ ਕਵਰੇਜ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।
+
+ਚੈਨਲ ਯੋਜਨਾਵਾਂ ਦੀ ਤੁਲਨਾ ਲਈ ਫ਼ਲੋਰ ਪਲਾਨ ਦਾ ਉਹੀ ਇਲਾਕਾ ਅਤੇ ਰੁਝੇਵੇਂ ਵਾਲੇ ਸਮੇਂ ਦਾ ਉਹੀ ਅੰਤਰਾਲ ਲਵੋ। ਸਰਵੇਖਣ ਵਿੱਚ ਨੇੜਲੇ ਐਕਸੈੱਸ ਪੁਆਇੰਟ ਅਤੇ ਸਾਂਝਾ ਏਅਰਟਾਈਮ ਧਿਆਨ ਵਿੱਚ ਰੱਖੋ। [ਸੰਘਣੀ Wi-Fi ਵਰਤੋਂ ਲਈ Cisco Meraki ਦੀ ਹਦਾਇਤ](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## ਹਵਾਲੇ
 

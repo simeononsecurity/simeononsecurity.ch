@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "Compara els estàndards Wi-Fi, les velocitats PHY, les bandes, els canals i la itinerància en una pràctica de planificació de radiofreqüència per a N10-009."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Estàndards Wi-Fi", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 Per preparar la **certificació CompTIA Network+**, practica la tria de banda, amplada, antena i autenticació segons els dispositius i el lloc.
 
 Revisa la normativa i la compatibilitat de l’equip quan es modifiqui la configuració. L’estudi de cobertura permet comprovar el resultat.
+
+Quan comparis plans de canals, estudia la mateixa zona de la planta i la mateixa franja de màxima càrrega. Inclou els punts d’accés veïns a l’estudi i tingues en compte el temps d’ús del medi compartit. [Guia de Cisco Meraki per a Wi-Fi d’alta densitat](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referències
 

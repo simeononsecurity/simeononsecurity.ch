@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: standarde Wi-Fi și planificarea canalelor"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compară standardele Wi-Fi, ratele PHY și debitul măsurat. Planifică frecvențele și evaluează trecerea între punctele de acces cu măsurători pentru N10-009."
@@ -105,6 +105,8 @@ ______
 În concluzie, înțelegerea standardelor și tehnologiilor wireless este vitală pentru profesioniștii din domeniul rețelelor care doresc să exceleze la examenul de certificare **CompTIA Network+**. Prin explorarea diferitelor standarde 802.11, frecvențe, rază de acțiune, legarea canalelor, tipuri de antene, standarde de criptare și configurații SSID, indivizii își pot construi o bază solidă în ceea ce privește principiile rețelelor wireless.
 
 Nu uitați să vă țineți la curent cu cele mai recente progrese și reglementări guvernamentale legate de tehnologiile wireless, deoarece acestea evoluează rapid. Stăpânind aceste concepte, veți fi bine echipat pentru a proiecta, implementa și depana eficient rețelele wireless.
+
+[Obiectivele arhivate pentru N10-009, versiunea 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

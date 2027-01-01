@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "N10-009 के लिए Wi-Fi मानक, बैंड, PHY दर और चैनल की तुलना करें। दिए गए माप से रेडियो योजना बनाएँ और रोमिंग जाँचें।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "कंप्यूटर नेटवर्किंग", "प्रमाणन कोर्स"]
 tags: ["CompTIA Network+", "N10-009", "Wi-Fi मानक", "नेटवर्क लैब", "नेटवर्क समस्या निवारण", "परीक्षा की तैयारी"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 **CompTIA Network+ प्रमाणन परीक्षा** के लिए उपकरण और स्थान के हिसाब से बैंड, चैनल, एंटेना और प्रमाणीकरण चुनने की तैयारी करें।
 
 सेटिंग बदलते समय स्थानीय नियम और उपकरणों की अनुकूलता दोबारा जाँचें। स्थल पर माप लेकर कवरेज की पुष्टि करें।
+
+चैनल योजनाओं की तुलना करते समय फ़्लोर प्लान का वही क्षेत्र और व्यस्त समय का वही अंतराल लें। सर्वेक्षण में पास के AP शामिल करें और साझा एयरटाइम को ध्यान में रखें। [सघन Wi-Fi के लिए Cisco Meraki की मार्गदर्शिका](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## संदर्भ
 

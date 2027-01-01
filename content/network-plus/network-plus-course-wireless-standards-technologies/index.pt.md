@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "Compare padrões Wi-Fi, bandas, taxas PHY, canais e roaming em um exercício de planejamento de rádio para o Network+ N10-009."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Padrões Wi-Fi", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 Para se preparar para a **certificação CompTIA Network+**, pratique como selecionar a banda, o canal, a antena e a autenticação conforme a instalação e os dispositivos.
 
 Confira a regulamentação e a compatibilidade ao mudar a configuração. Valide o resultado com uma vistoria de cobertura.
+
+Ao comparar planos de canais, observe a mesma área da planta e o mesmo intervalo de maior movimento. Inclua os pontos de acesso vizinhos na análise e considere o tempo de uso compartilhado do meio. [Guia da Cisco Meraki para Wi-Fi de alta densidade](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## Referências
 

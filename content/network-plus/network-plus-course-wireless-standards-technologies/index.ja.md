@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：無線LAN規格とチャネル設計"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Wi-Fi 規格、物理層速度、実効スループットを比較し、測定値を使ったチャネル設計とローミングの確認を N10-009 向けに学びます。"
@@ -105,6 +105,8 @@ ______
 結論として、ワイヤレス規格と技術を理解することは、**CompTIA Network+認定試験**で優秀な成績を目指すネットワークプロフェッショナルにとって不可欠です。さまざまな 802.11 規格、周波数、範囲、チャネルボンディング、アンテナタイプ、暗号化規格、SSID コンフィギュレーションを調べることで、ワイヤレスネッ トワーキングの原則の基礎を固めることができます。
 
 ワイヤレス技術は急速に進化しているため、ワイヤレス技術に関連する最新の進歩や政府規制を常に把握することを忘れないでください。これらの概念を習得することで、ワイヤレスネットワークを効果的に設計、展開、トラブルシューティングできるようになります。
+
+[N10-009 の旧版試験目標、バージョン 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

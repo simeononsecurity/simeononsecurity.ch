@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "N10-009-এর জন্য Wi-Fi মান, ব্যান্ড, PHY গতি ও চ্যানেল তুলনা করুন। প্রদত্ত পরিমাপ দিয়ে রেডিও চ্যানেল পরিকল্পনা ও রোমিং যাচাই করুন।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "কম্পিউটার নেটওয়ার্ক", "সনদ পরীক্ষার কোর্স"]
 tags: ["CompTIA Network+", "N10-009", "Wi-Fi মান", "নেটওয়ার্ক ল্যাব", "নেটওয়ার্কের ত্রুটি নির্ণয়", "পরীক্ষার প্রস্তুতি"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 **CompTIA Network+ সনদ পরীক্ষার** প্রস্তুতিতে ডিভাইস ও সাইট অনুযায়ী ব্যান্ড, চ্যানেল, অ্যান্টেনা ও প্রমাণীকরণ বেছে নেওয়ার অনুশীলন করুন।
 
 সেটিং বদলালে স্থানীয় নিয়ম ও যন্ত্রের সামঞ্জস্য আবার দেখুন। সাইটের মাপ দিয়ে কভারেজ নিশ্চিত করুন।
+
+চ্যানেল পরিকল্পনা তুলনা করতে মেঝের নকশার একই এলাকা ও ব্যস্ত সময়ের একই ব্যবধান নিন। জরিপে পাশের অ্যাক্সেস পয়েন্টগুলো রাখুন এবং ভাগ করা এয়ারটাইম বিবেচনা করুন। [ঘন Wi-Fi স্থাপনের জন্য Cisco Meraki নির্দেশিকা](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## তথ্যসূত্র
 

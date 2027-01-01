@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: estándares inalámbricos y planificación de canales"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compara los estándares Wi-Fi, las tasas PHY y el rendimiento. Planifica canales y evalúa la itinerancia con mediciones para N10-009."
@@ -105,6 +105,8 @@ ______
 En conclusión, comprender los estándares y las tecnologías inalámbricas es vital para los profesionales de redes que aspiran a sobresalir en el **Examen de Certificación CompTIA Network+**. Al explorar diferentes estándares 802.11, frecuencias, rango, enlace de canales, tipos de antena, estándares de encriptación y configuraciones SSID, las personas pueden construir una base sólida en los principios de redes inalámbricas.
 
 Recuerde mantenerse al día de los últimos avances y normativas gubernamentales relacionadas con las tecnologías inalámbricas, ya que evolucionan rápidamente. Al dominar estos conceptos, estará bien equipado para diseñar, implementar y solucionar problemas de redes inalámbricas de forma eficaz.
+
+[Objetivos archivados de N10-009, versión 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

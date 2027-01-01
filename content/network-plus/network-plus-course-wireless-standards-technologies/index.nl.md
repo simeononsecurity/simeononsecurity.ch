@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: wifi-standaarden en kanaalplanning"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Vergelijk wifi-standaarden, PHY-snelheden en gemeten doorvoer. Plan kanalen en beoordeel roaming met meetgegevens voor N10-009."
@@ -105,6 +105,8 @@ ______
 Kortom, het begrijpen van draadloze standaarden en technologieën is van vitaal belang voor netwerkprofessionals die willen uitblinken in het **CompTIA Network+ certificeringsexamen**. Door verschillende 802.11 standaarden, frequenties, bereik, kanaalbinding, antennetypen, encryptiestandaarden en SSID-configuraties te onderzoeken, kunnen mensen een sterke basis leggen in draadloze netwerkprincipes.
 
 Vergeet niet om op de hoogte te blijven van de nieuwste ontwikkelingen en overheidsvoorschriften met betrekking tot draadloze technologieën, aangezien deze snel evolueren. Als je deze concepten onder de knie hebt, ben je goed uitgerust om draadloze netwerken effectief te ontwerpen, te implementeren en problemen op te lossen.
+
+[Gearchiveerde N10-009-examendoelen, versie 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

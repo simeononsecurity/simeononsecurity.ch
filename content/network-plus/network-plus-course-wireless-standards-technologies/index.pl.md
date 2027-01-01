@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: standardy Wi-Fi i planowanie kanałów"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009."
@@ -105,6 +105,8 @@ ______
 Podsumowując, zrozumienie standardów i technologii bezprzewodowych jest niezbędne dla profesjonalistów sieciowych, którzy chcą osiągnąć sukces w **CompTIA Network+ Certification Exam**. Badając różne standardy 802.11, częstotliwości, zasięg, łączenie kanałów, typy anten, standardy szyfrowania i konfiguracje SSID, osoby mogą zbudować solidne podstawy zasad sieci bezprzewodowych.
 
 Pamiętaj, aby być na bieżąco z najnowszymi osiągnięciami i przepisami rządowymi związanymi z technologiami bezprzewodowymi, ponieważ szybko ewoluują. Opanowując te koncepcje, będziesz dobrze przygotowany do skutecznego projektowania, wdrażania i rozwiązywania problemów z sieciami bezprzewodowymi.
+
+[Archiwalne cele egzaminu N10-009, wersja 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

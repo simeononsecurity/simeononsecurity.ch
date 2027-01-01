@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009 : normes Wi-Fi et planification des canaux"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Comparez les normes Wi-Fi, les débits PHY et le débit mesuré. Planifiez les canaux et évaluez l’itinérance à partir de mesures pour N10-009."
@@ -105,6 +105,8 @@ ______
 En conclusion, la compréhension des normes et des technologies sans fil est essentielle pour les professionnels des réseaux qui souhaitent exceller dans l'examen de certification **CompTIA Network+**. En explorant les différentes normes 802.11, les fréquences, la portée, la liaison des canaux, les types d'antennes, les normes de cryptage et les configurations SSID, les individus peuvent construire une base solide dans les principes des réseaux sans fil.
 
 N'oubliez pas de vous tenir au courant des dernières avancées et réglementations gouvernementales liées aux technologies sans fil, car elles évoluent rapidement. En maîtrisant ces concepts, vous serez bien équipé pour concevoir, déployer et dépanner efficacement les réseaux sans fil.
+
+[Objectifs archivés du N10-009, version 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

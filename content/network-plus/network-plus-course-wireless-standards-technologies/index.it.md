@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: standard Wi-Fi e pianificazione dei canali"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Confronta standard Wi-Fi, velocità PHY e traffico effettivo. Pianifica i canali e valuta il roaming con misurazioni per N10-009."
@@ -105,6 +105,8 @@ ______
 In conclusione, la comprensione degli standard e delle tecnologie wireless è fondamentale per i professionisti di rete che desiderano eccellere nell'esame di certificazione **CompTIA Network+**. Esplorando i diversi standard 802.11, le frequenze, la portata, il channel bonding, i tipi di antenna, gli standard di crittografia e le configurazioni SSID, gli individui possono costruire una solida base nei principi della rete wireless.
 
 Ricordate di rimanere aggiornati sugli ultimi progressi e sulle normative governative relative alle tecnologie wireless, che si evolvono rapidamente. Padroneggiando questi concetti, sarete ben attrezzati per progettare, implementare e risolvere i problemi delle reti wireless in modo efficace.
+
+[Obiettivi archiviati N10-009, versione 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

@@ -4,7 +4,7 @@ date: 2023-07-11
 toc: true
 draft: false
 description: "قارن معايير Wi-Fi والحزم والقنوات ومعدل الطبقة الفيزيائية. خطط للقنوات وتحقق من التجوال ببيانات تمرين N10-009."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "شبكات الحاسوب", "دورة للحصول على الشهادة"]
 tags: ["CompTIA Network+", "N10-009", "معايير الشبكات اللاسلكية", "مختبر الشبكات", "تشخيص أعطال الشبكات", "التحضير للاختبار"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -101,6 +101,8 @@ ______
 استعداداً لـ **شهادة CompTIA Network+**، تدرب على اختيار الحزمة والقناة والهوائي والمصادقة وفق الأجهزة والموقع.
 
 راجع قواعد التشغيل وتوافق المعدات عند تغيير الإعدادات. استخدم قياسات الموقع للتحقق من التغطية بعد التغيير.
+
+عند مقارنة خطط القنوات، استخدم منطقة الطابق نفسها وفترة الذروة نفسها. أدرج نقاط الوصول المجاورة في المسح وراعِ وقت الإرسال المشترك. [دليل Cisco Meraki لنشر Wi-Fi عالي الكثافة](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
 ## المراجع
 

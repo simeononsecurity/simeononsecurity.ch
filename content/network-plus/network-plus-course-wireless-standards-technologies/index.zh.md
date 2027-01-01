@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：Wi-Fi 标准与信道规划"
 date: 2023-07-11
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "比较 Wi-Fi 标准、PHY 速率和实测吞吐量。根据测量数据规划信道并核查漫游，准备 N10-009 考试。"
@@ -105,6 +105,8 @@ ______
 总之，了解无线标准和技术对于希望在**CompTIA Network+ 认证考试**中取得优异成绩的网络专业人员来说至关重要。通过探索不同的 802.11 标准、频率、范围、信道绑定、天线类型、加密标准和 SSID 配置，个人可以在无线网络原理方面打下坚实的基础。
 
 请记住，随着无线技术的快速发展，要随时了解与无线技术相关的最新进展和政府法规。掌握了这些概念，您就具备了有效设计、部署无线网络并排除故障的能力。
+
+[N10-009 考试目标归档版 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 
 - [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
