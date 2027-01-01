@@ -53,7 +53,7 @@ Cuvintele din jurul profilurilor au sensuri precise. Folosiți tabelul de mai jo
 
 *Fiecare Bot este un profil. Nu fiecare profil este un Bot.* [Documentația oficială a profilurilor](https://hermes-agent.nousresearch.com/docs/user-guide/profiles) enunță direct fiecare dintre aceste definiții.
 
-## Profiluri: un home per agent
+## Profiluri: un director separat pentru fiecare agent {#profiluri-un-home-per-agent}
 
 **Creați un profil și acesta devine propriul alias de comandă.** Un profil numit `coder` vă oferă imediat `coder chat`, `coder setup` și `coder gateway start`. Aliasul ține agenții separați departe de starea celuilalt.
 
@@ -65,7 +65,7 @@ researcher setup
 researcher chat
 ```
 
-**Păstrați un agent per home.** Direcționarea a două procese de agent către același profil face ca ambele să scrie automat în memorie, iar fiecare încarcă scrierile celuilalt în promptul de sistem la începutul sesiunii. Doi scriitori pe un singur home își combină intrările într-o stare pe care nu a creat-o nimeni. Soluția este un profil per agent, cu un furnizor de memorie extern când agenții trebuie să partajeze.
+**Folosiți un profil separat pentru fiecare agent.** Direcționarea a două procese de agent către același profil face ca ambele să scrie automat în memorie, iar fiecare încarcă scrierile celuilalt în promptul de sistem la începutul sesiunii. Cele două procese își amestecă astfel înregistrările în memoria profilului. Dacă agenții trebuie să partajeze memorie, folosiți profiluri separate și un serviciu extern de memorie.
 
 **De ce îi pasă unui cititor de securitate sau automatizare:** profilurile separate oferă credențiale separate și piste de audit separate. Un agent de cercetare cu chei doar pentru citire și un agent de implementare cu chei de scriere nu împart niciodată un `.env`, așa că o greșeală într-unul nu ajunge la celălalt.
 
@@ -119,9 +119,9 @@ Dispatcher-ul este o buclă, implicit la fiecare 60 de secunde, cu un set consta
 
 **Responsabil necunoscut înseamnă abandon silențios.** Un card al cărui responsabil nu este un nume real de profil nu este niciodată dispecerizat și rămâne în așteptare fără eroare. Fundamentați fiecare card pe un profil din `hermes profile list` înainte de a-l crea. Acest singur mod de eșec cauzează mai multe board-uri blocate decât oricare altul.
 
-## Board-ul kanban: lucru coordonat
+## Tabloul kanban: coordonarea sarcinilor {#board-ul-kanban-lucru-coordonat}
 
-**Board-ul transformă mai multe profiluri într-o conductă de lucru.** Fiecare unitate de lucru este un **card**, cu un responsabil, o stare, părinți, copii, comentarii și o predare. Dispatcher-ul potrivește responsabilul unui card cu un profil și rulează profilul potrivit în spațiul de lucru fixat al cardului, cu identitatea sarcinii setată în mediul său și un bloc de îndrumare adăugat în promptul de sistem.
+**Tabloul permite coordonarea mai multor profiluri.** Fiecare unitate de lucru este un **card**, cu un responsabil, o stare, părinți, copii, comentarii și o predare. Dispatcher-ul potrivește responsabilul unui card cu un profil și rulează profilul potrivit în spațiul de lucru fixat al cardului, cu identitatea sarcinii setată în mediul său și un bloc de îndrumare adăugat în promptul de sistem.
 
 Dependențele controlează fluxul. Un card copil așteaptă în backlog până când fiecare părinte ajunge la **done**, apoi este promovat la **ready**. Sarcina descompusă inițial rămâne activă ca părinte, astfel încât orchestratorul ei se trezește să judece rezultatul după ce copiii se termină.
 
