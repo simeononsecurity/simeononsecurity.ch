@@ -167,7 +167,7 @@ capstone-evidence/
 
 ## ਮਿਲੇ-ਜੁਲੇ ਨਤੀਜੇ ਦੀ ਵਿਆਖਿਆ ਕਰੋ
 
-**Illustrative evidence package:** local consistency pass, product ਅਤੇ operations ਨੇ fixed package review ਕੀਤਾ, requirement publication ਸਫਲ ਹੋਈ ਅਤੇ runbook edit access deny ਹੋਈ। configuration ਅਜੇ merge ਨਹੀਂ ਹੋਈ। Jira Blocked ਰਹਿੰਦਾ ਹੈ।
+**ਸਬੂਤਾਂ ਦਾ ਨਮੂਨਾ।** ਸਥਾਨਕ ਇਕਸਾਰਤਾ ਜਾਂਚ ਪਾਸ ਹੋਈ। ਉਤਪਾਦ ਅਤੇ ਸੰਚਾਲਨ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਲੋਕਾਂ ਨੇ ਸਮੀਖਿਆ ਲਈ ਤੈਅ ਕੀਤੇ ਪੈਕੇਜ ਨੂੰ ਵੇਖਿਆ। ਲੋੜ ਪ੍ਰਕਾਸ਼ਿਤ ਹੋ ਗਈ, ਪਰ ਕਾਰਜ-ਪੁਸਤਿਕਾ ਸੋਧਣ ਦੀ ਇਜਾਜ਼ਤ ਰੱਦ ਹੋਈ। ਸੰਰਚਨਾ ਅਜੇ ਮੁੱਖ ਸ਼ਾਖਾ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੋਈ। Jira ਦੀ ਹਾਲਤ `Blocked` ਹੈ।
 
 | Claim | Verdict | ਕਾਰਨ |
 |---|---|---|
@@ -177,7 +177,7 @@ capstone-evidence/
 | **Permission boundary ਹਰ role ਲਈ ਕੰਮ ਕਰਦੀ ਹੈ** | Unsupported | ਇੱਕ denied action ਦਾ scope ਸੀਮਿਤ ਹੈ |
 | **Recovery owner ਨੂੰ ਕੰਮ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ** | next step ਵਜੋਂ Supported | Partial delivery ਨੂੰ reviewed decision ਚਾਹੀਦਾ ਹੈ |
 
-**Expected reasoning:** run incomplete ਰੱਖੋ, current sources verify ਕਰੋ ਅਤੇ ਢੁਕਵੇਂ owner decision ਦੀ ਮੰਗ ਕਰੋ। permissions ਕਮਜ਼ੋਰ ਕਰਕੇ ਜਾਂ snapshot check ਨੂੰ live publication evidence ਦੱਸ ਕੇ ਖਤਮ ਨਾ ਕਰੋ।
+**ਉਮੀਦ ਕੀਤਾ ਫ਼ੈਸਲਾ।** ਇਸ ਦੌਰ ਨੂੰ ਅਧੂਰਾ ਰੱਖੋ, ਮੌਜੂਦਾ ਸਰੋਤਾਂ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਢੁਕਵੇਂ ਜ਼ਿੰਮੇਵਾਰ ਵਿਅਕਤੀ ਦਾ ਫ਼ੈਸਲਾ ਲਵੋ। ਇਜਾਜ਼ਤਾਂ ਢਿੱਲੀਆਂ ਕਰ ਕੇ ਜਾਂ ਸੰਭਾਲੀ ਨਕਲ ਦੀ ਜਾਂਚ ਨੂੰ ਅਸਲ ਪ੍ਰਕਾਸ਼ਨ ਦਾ ਸਬੂਤ ਦੱਸ ਕੇ ਕੰਮ ਨਾ ਮੁਕਾਓ।
 
 **ਭਰਿਆ ਹੋਇਆ mixed-track teaching packet, ਸਿੰਥੈਟਿਕ ਅਤੇ tenant evidence ਨਹੀਂ:**
 
@@ -195,11 +195,11 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 ਹੱਦ: ਕੇਵਲ ਸਰੋਤ ਪ੍ਰਕਾਸ਼ਨ ਦਾ ਸਬੂਤ ਹੈ। ਮਿਟਾਉਣ ਦਾ ਸਮਾਂ: ਨਹੀਂ ਚਲਾਇਆ।
 ```
 
-ਹਰ illustrative version, actor, denial ਅਤੇ read-back ਨੂੰ live row Supported ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ native records ਨਾਲ ਬਦਲੋ। ਜੇ ਕੋਈ plan ਜਾਂ role test ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦਾ, row ਨੂੰ Blocked ਦਰਜ ਕਰੋ ਅਤੇ ਦੋਵੇਂ track ਵਾਲਾ course incomplete ਰੱਖੋ।
+ਅਸਲ ਮਾਮਲੇ ਨੂੰ `Supported` ਦਰਜ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਉਦਾਹਰਨ ਦੇ ਹਰ ਸੰਸਕਰਣ, ਭੂਮਿਕਾ, ਰੱਦਗੀ ਅਤੇ ਮੁੜ ਪੜ੍ਹੇ ਨਤੀਜੇ ਦੀ ਥਾਂ ਪਲੇਟਫਾਰਮ ਦਾ ਅਸਲ ਰਿਕਾਰਡ ਲਗਾਓ। ਜੇ ਗਾਹਕੀ ਜਾਂ ਭੂਮਿਕਾ ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚ ਦੀ ਆਗਿਆ ਨਾ ਦੇਣ, ਤਾਂ ਮਾਮਲੇ ਨੂੰ `Blocked` ਦਰਜ ਕਰੋ ਅਤੇ ਦੋਵੇਂ ਰਾਹਾਂ ਵਾਲਾ ਕੋਰਸ ਅਧੂਰਾ ਰੱਖੋ।
 
 ## ਸੁਤੰਤਰ ਪਾਠਕ ਨਾਲ ਸਮੀਖਿਆ ਕਰੋ
 
-**reviewer ਨੂੰ events reconstruct ਕਰਨ ਲਈ ਕਹੋ**, ਸਿਰਫ਼ ਆਪਣਾ conclusion ਪੜ੍ਹਨ ਲਈ ਨਹੀਂ। ਤੁਹਾਡੀ narration ਤੋਂ ਬਿਨਾਂ ਉਹ approved baseline, fixed proposal, owner decisions, resulting revisions, failed attempts, repair ਅਤੇ remaining gaps ਲੱਭ ਸਕਣ।
+**ਸਮੀਖਿਅਕ ਨੂੰ ਘਟਨਾਵਾਂ ਦਾ ਕ੍ਰਮ ਮੁੜ ਬਣਾਉਣ ਲਈ ਕਹੋ।** ਉਹ ਤੁਹਾਡੀ ਵਿਆਖਿਆ ਤੋਂ ਬਿਨਾਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਆਧਾਰ-ਅਵਸਥਾ, ਸਮੀਖਿਆ ਲਈ ਤੈਅ ਪ੍ਰਸਤਾਵ, ਜ਼ਿੰਮੇਵਾਰ ਲੋਕਾਂ ਦੇ ਫ਼ੈਸਲੇ, ਬਦਲੇ ਸੰਸਕਰਣ, ਅਸਫਲ ਕੋਸ਼ਿਸ਼ਾਂ, ਸੁਧਾਰ ਅਤੇ ਬਾਕੀ ਘਾਟਾਂ ਲੱਭਣ।
 
 ```text
 ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਦੇ ਸਵਾਲ:
@@ -213,7 +213,7 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 ਕੀ ਨਵੀਂ ਹਵਾਲਗੀ ਮੌਜੂਦਾ ਹਾਲਤ ਸੁਤੰਤਰ ਤੌਰ ਤੇ ਮੁੜ ਬਣਾਉਂਦੀ ਹੈ?
 ```
 
-**ਹਰ requirement ਨੂੰ ਵੱਖਰੇ score ਕਰੋ।** evidence reference ਨਾਲ Supported, Failed, Blocked ਜਾਂ Not run ਵਰਤੋ। consistency, approval, permissions, recovery ਅਤੇ handoff ਵੱਖ requirements ਹਨ। green local tests ਦਾ ਸਮੂਹ failed live publication boundary ਨੂੰ offset ਨਹੀਂ ਕਰਦਾ।
+**ਹਰ ਲੋੜ ਦਾ ਵੱਖਰਾ ਮੁਲਾਂਕਣ ਕਰੋ।** ਸਬੂਤ ਦੇ ਹਵਾਲੇ ਨਾਲ `Supported`, `Failed`, `Blocked` ਜਾਂ `Not run` ਦਰਜ ਕਰੋ। ਇਕਸਾਰਤਾ, ਮਨਜ਼ੂਰੀ, ਇਜਾਜ਼ਤਾਂ, ਮੁੜ ਪ੍ਰਾਪਤੀ ਅਤੇ ਹਵਾਲਗੀ ਵੱਖਰੀਆਂ ਲੋੜਾਂ ਹਨ। ਸਥਾਨਕ ਜਾਂਚਾਂ ਪਾਸ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਅਸਲ ਪ੍ਰਕਾਸ਼ਨ ਨਿਯੰਤਰਣ ਦੀ ਅਸਫਲਤਾ ਕਾਇਮ ਰਹਿੰਦੀ ਹੈ।
 
 ```text
 ਰਨ ID ਅਤੇ ਰਾਹ:
@@ -230,11 +230,11 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 ਅਗਲੀ ਜ਼ਿੰਮੇਵਾਰ ਭੂਮਿਕਾ ਅਤੇ ਕਾਰਵਾਈ:
 ```
 
-**Supported ਦਾ ਅਰਥ ਹੈ ਕਿ reviewer ਨੇ ਹਰ ਲਾਗੂ case ਲਈ observed evidence ਲੱਭ ਲਿਆ।** observed control failure ਲਈ Failed, missing access ਜਾਂ missing control ਲਈ Blocked ਅਤੇ unattempted case ਲਈ Not run ਦਰਜ ਕਰੋ। ਹਰ case ਦਾ native reference ਉਸਦੀ named evidence file ਵਿੱਚ ਰੱਖੋ।
+**`Supported` ਦਾ ਅਰਥ ਹੈ ਕਿ ਸਮੀਖਿਅਕ ਨੂੰ ਹਰ ਲਾਗੂ ਮਾਮਲੇ ਲਈ ਨਿਰੀਖਣ ਦਾ ਸਬੂਤ ਮਿਲਿਆ।** ਨਿਯੰਤਰਣ ਦੀ ਅਸਫਲਤਾ ਲਈ `Failed`, ਪਹੁੰਚ ਜਾਂ ਨਿਯੰਤਰਣ ਦੀ ਘਾਟ ਲਈ `Blocked` ਅਤੇ ਨਾ ਅਜ਼ਮਾਏ ਮਾਮਲੇ ਲਈ `Not run` ਦਰਜ ਕਰੋ। ਹਰ ਮਾਮਲੇ ਵਾਸਤੇ ਤੈਅ ਸਬੂਤ ਫ਼ਾਈਲ ਵਿੱਚ ਪਲੇਟਫਾਰਮ ਦੇ ਅਸਲ ਰਿਕਾਰਡ ਦਾ ਹਵਾਲਾ ਰੱਖੋ।
 
 **ਕੋਰਸ ਪਾਸ ਕਰਨ ਦੀ ਸ਼ਰਤ।** GitHub ਪਹਿਲਾਂ ਵਾਲਾ ਅਤੇ ਮਿਲਿਆ-ਜੁਲਿਆ, ਦੋਵੇਂ ਰਾਹ ਪੂਰੇ ਕਰੋ। ਹਰ ਰਾਹ ਦੇ ਅੱਠ ਲਾਗੂ ਮਾਮਲਿਆਂ ਲਈ `Supported` ਦਰਜ ਕਰਨ ਯੋਗ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ। ਇਜਾਜ਼ਤ ਦੀ ਹੱਦ ਫੇਲ੍ਹ ਹੋਵੇ ਜਾਂ ਮੂਲ ਸਰੋਤ ਨੂੰ ਮੁੜ ਪੜ੍ਹਨ ਦਾ ਸਬੂਤ ਨਾ ਹੋਵੇ ਤਾਂ ਰਾਹ ਅਧੂਰਾ ਰਹੇਗਾ। ਯੋਜਨਾ ਵਿੱਚ ਲੋੜੀਂਦਾ ਨਿਯੰਤਰਣ ਜਾਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਪਛਾਣ ਨਾ ਮਿਲੇ ਤਾਂ `Blocked` ਲਿਖੋ। ਇੱਕ ਰਾਹ ਪੂਰਾ ਹੋਣ ਨੂੰ ਅੰਸ਼ਕ ਨਤੀਜੇ ਵਜੋਂ ਦਰਜ ਕਰੋ।
 
-**Redacted model package, ਕੇਵਲ ਉਦਾਹਰਨ ਲਈ:**
+**ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਹਟਾ ਕੇ ਬਣਾਇਆ ਨਮੂਨਾ, ਕੇਵਲ ਉਦਾਹਰਨ ਲਈ।**
 
 ```text
 ਰਾਹ: github-first | ਰਨ: G-01 | ਸਮੀਖਿਅਕ: ਸੁਤੰਤਰ ਪਾਇਲਟ ਭੂਮਿਕਾ
