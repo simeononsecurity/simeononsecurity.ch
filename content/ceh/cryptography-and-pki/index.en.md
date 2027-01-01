@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Verify Encryption, PKI, and Key Recovery"
+title: "CEH v13: Verify Encryption, PKI, and Key Compromise Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 authenticated encryption, S/MIME recipient certificates, cryptographic advisories, and disk recovery."
+description: "Verify CEH v13 encryption, recipient certificates, and release policy after a signing key compromise. Check disk recovery after key rotation."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -161,6 +161,21 @@ A fictional advisory applies to release family `V7` when the service uses its le
 **Disposition.** Record the primary configuration as outside the affected condition at the time checked. Treat the standby as affected and withhold fallback approval. Leave recovery under investigation until its effective policy is observed. Ask the service owner to apply the approved policy and verify that approved imports still succeed and the disabled option stays unavailable after restart on each applicable path.
 
 **Evidence to retain.** Track the advisory revision, deployed release and policy revision, tested path, service response, and timestamp. Carry forward an exception only for the configuration supported by the evidence.
+
+### Verify releases after a signing key compromise {#verify-release-after-signing-key-compromise}
+
+The release team confirms that the software signing key `KEY-A` may have been exposed from 12:00 UTC. The certificate is revoked at 13:15 UTC. The incident policy stops all new installs under `KEY-A` and authorizes `KEY-B` for independently reviewed builds. A separate archive policy permits historical verification only when trusted evidence places the exact signature before the possible exposure window.
+
+| Path or record | Supplied evidence | Disposition |
+|---|---|---|
+| Managed installer | The effective policy rejects `KEY-A` and accepts a reviewed release signed by `KEY-B`. | Record both outcomes for this path. |
+| Offline recovery installer | The recovery image still accepts a signature under `KEY-A`. | Keep that image out of service until the verifier policy is updated and retested. |
+| Archive package A | A trusted timestamp bound to the exact signature places it at 11:30 UTC. | Evaluate it under the archive exception. The timestamp establishes timing. Approval to install is a separate policy decision. |
+| Archive package B | The signature verifies, and the package lists 11:30 UTC as its build time. There is no trusted timing evidence for the signature. | Keep historical trust unverified. A build label supplied by the package does not establish when the signature existed. |
+
+**Decision.** Leave release recovery open while any supported install path accepts `KEY-A`. Ask the distribution owner to update the recovery medium through an approved channel. Test an independently reviewed build signed by `KEY-B` and a supplied artifact signed by `KEY-A` on each supported path. Record the signer ID, effective verifier policy, and outcome on each path. Keep historical verification separate from the decision to authorize a new install.
+
+[NIST SP 800-57 Part 1 Rev. 5, section 7.5 on compromised keys](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) · [RFC 3161, section 2.1 on trusted timestamps](https://www.rfc-editor.org/rfc/rfc3161.html#section-2.1)
 
 ### Verify revocation and active sessions after a key compromise {#verify-revocation-and-active-sessions}
 
