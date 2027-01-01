@@ -1,10 +1,10 @@
 ---
-title: "Projecte final del flux de treball amb IA: crea i verifica un informe JSON"
+title: "Projecte final d’IA: verifica els recomptes i errors de JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea un informe JSON amb context del projecte, una petició acotada per a l’agent, proves independents, revisió de les fonts i un traspàs a una sessió nova."
+description: "Crea un informe JSON. Comprova els recomptes per a estats nous i compara la sortida de text amb la de JSON."
 genre: ["Intel·ligència artificial", "Enginyeria del programari", "Educació"]
 tags: ["projecte final de flux de treball amb IA", "projecte amb agent de programació", "verificació de tasques amb IA", "AGENTS.md", "pràctica de MCP", "traspàs entre agents"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Traspàs** | Una sessió nova reconstrueix l’estat | Afegeix la font o el resultat que falta |
 
 **Fes servir una extracció nova per reiniciar amb seguretat.** Desa les notes fora del laboratori, descarta només la còpia extreta d’un sol ús i torna a extreure el ZIP original. No facis un reinici ampli de Git en un repositori amb feina que vulguis conservar.
+
+### Verifica els recomptes d’un estat nou {#verify-unfamiliar-status-counts}
+
+Desa les dades següents com a `extra-status.json` al directori superior al del laboratori. Executa l’ordre JSON. Els únics recomptes esperats són `open` 1 i `deferred` 2, amb `total` 3. Executa l’ordre per defecte amb les mateixes dades i espera `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Un informe amb `total` 3, `open` 1 i `done` 2 suma bé, però assigna registres a l’estat equivocat. Anota un error en el recompte per estat i revisa la lògica d’agrupació. Mantén intacte el fitxer inicial `tasks.json`.
 
 ## Fase del recorregut 7: Traspàs a una sessió nova
 

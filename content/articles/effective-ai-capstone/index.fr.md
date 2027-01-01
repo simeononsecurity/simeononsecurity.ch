@@ -1,10 +1,10 @@
 ---
-title: "Projet final de workflow IA : créer et vérifier un rapport JSON"
+title: "Projet final IA : vérifier les comptages et erreurs JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Créez un rapport JSON avec le contexte du projet, une demande d’agent au périmètre défini, des tests indépendants, une vérification des sources et un transfert vers une nouvelle session."
+description: "Créez un rapport JSON. Vérifiez le comptage des nouveaux statuts et comparez la sortie texte avec la sortie JSON."
 genre: ["Intelligence artificielle", "Génie logiciel", "Éducation"]
 tags: ["projet final de workflow IA", "projet d’agent de programmation", "vérification de tâche IA", "AGENTS.md", "exercice MCP", "transfert d’agent"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Transfert** | Une nouvelle session reconstitue l’état | Ajouter la source ou le résultat manquant |
 
 **Utilisez une nouvelle extraction pour une réinitialisation sûre.** Enregistrez vos notes hors du labo, supprimez uniquement la copie jetable extraite et extrayez à nouveau le ZIP d’origine. N’utilisez pas de réinitialisation Git globale dans un dépôt qui contient du travail à conserver.
+
+### Vérifier le comptage d’un nouveau statut {#verify-unfamiliar-status-counts}
+
+Enregistrez les données ci-dessous sous `extra-status.json` dans le répertoire parent du laboratoire. Exécutez la commande JSON. Les seuls comptages attendus sont `open` 1 et `deferred` 2, avec `total` 3. Exécutez la commande par défaut avec les mêmes données et attendez `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Avec `total` 3, `open` 1 et `done` 2, la somme est correcte, mais les éléments sont classés sous le mauvais statut. Consignez un échec du comptage par statut et examinez la logique de regroupement. Conservez le fichier initial `tasks.json` intact.
 
 ## Point 7 : Transfert vers une nouvelle session
 

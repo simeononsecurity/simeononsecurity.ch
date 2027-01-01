@@ -26,6 +26,10 @@ Exclude certification domain weights and quiz banks.
 - **Separate capstone**. Add `--format text|json` and keep the specification in `docs/capstone-requirements.md`.
   Run the complete answer key and tests on a fresh extraction. Verify default text
   `Total tasks: 4`, JSON counts `total` and `by_status`, empty input, missing status and invalid format.
+- Run the capstone's extra-status example outside the extracted lab. Verify
+  the exact typed counts `open: 1` and `deferred: 2` with `total: 3`, then
+  check the default text output. Preserve the starter `tasks.json`. A matching
+  sum alone does not establish correct status grouping.
 
 ## Lesson State
 

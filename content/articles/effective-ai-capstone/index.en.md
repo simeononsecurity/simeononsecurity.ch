@@ -1,10 +1,10 @@
 ---
-title: "AI Workflow Capstone: Build and Verify a JSON Report"
+title: "AI Workflow Capstone: Verify JSON Counts and Errors"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Build a new JSON task report with project context, a scoped agent request, independent tests, source review, and a fresh-session handoff."
+description: "Build a JSON task report. Verify counts for new status values, compare text and JSON output, and hand off tested results."
 genre: ["Artificial Intelligence", "Software Engineering", "Education"]
 tags: ["AI workflow capstone", "coding agent project", "AI task verification", "AGENTS.md", "MCP practice", "agent handoff"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Handoff** | Fresh session reconstructs state | Add missing source or result |
 
 **Use a fresh extraction as the safe reset.** Save your notes outside the lab, discard only the disposable extracted copy, and extract the original ZIP again. Do not use a broad Git reset in a repository with work you need to keep.
+
+### Verify counts for an unfamiliar status {#verify-unfamiliar-status-counts}
+
+Save the input below as `extra-status.json` one directory above the lab. Run the JSON command. The only expected counts are `open` 1 and `deferred` 2, with `total` 3. Run the default command on the same input and expect `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+A report with `total` 3, `open` 1, and `done` 2 adds up, but assigns records to the wrong status. Record a failure for the per-status counts and inspect the grouping logic. Keep the starter `tasks.json` file unchanged.
 
 ## Checkpoint 7: Fresh Handoff
 

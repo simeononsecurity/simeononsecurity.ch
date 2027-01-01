@@ -1,7 +1,7 @@
 ---
 title: "Corso pratico sui flussi con l’IA: codice, test e passaggio di consegne"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Usa ChatGPT e gli agenti di programmazione per delimitare un compito, provare una modifica in un laboratorio locale e verificare il passaggio a una nuova sessione tramite sorgente e output."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delega agli agenti](/articles/effective-ai-agent-delegation/) | Un report indipendente dell'operatore e una nota di integrazione |
 | **10** | [Esegui cicli di obiettivi delimitati](/articles/effective-ai-bounded-agent-loops/) | Contratto di retry e passaggio di consegne in caso di errore |
 | **11** | [Valuta gli agenti specializzati](/articles/effective-ai-specialized-agent-evaluation/) | Foglio di lavoro facoltativo sugli accessi e decisione sul pilota |
-| **12** | [Completa il progetto finale](/articles/effective-ai-capstone/) | Report JSON verificato e passaggio di consegne nuovo |
+| **12** | [Completa il progetto finale](/articles/effective-ai-capstone/) | Report JSON verificato e passaggio di consegne nuovo · [Prova uno stato assente nei dati iniziali](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **Segui l'ordine al primo passaggio.** La lezione facoltativa sugli agenti specializzati ti aiuta a valutare strumenti persistenti come OpenClaw e Hermes Agent. Non serve per eseguire il progetto finale.
 

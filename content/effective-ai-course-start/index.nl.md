@@ -1,7 +1,7 @@
 ---
 title: "Praktische AI-workflowcursus: programmeren, testen en overdragen"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Gebruik ChatGPT en programmeeragenten om een taak af te bakenen, een wijziging lokaal te testen en de overdracht naar een nieuwe sessie te toetsen aan de broncode en uitvoer."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Taken delegeren aan agents](/articles/effective-ai-agent-delegation/) | Eén onafhankelijk workerrapport en één integratienotitie |
 | **10** | [Afgebakende doellussen uitvoeren](/articles/effective-ai-bounded-agent-loops/) | Contract voor opnieuw proberen en overdracht bij falen |
 | **11** | [Gespecialiseerde agents beoordelen](/articles/effective-ai-specialized-agent-evaluation/) | Optioneel toegangswerkblad en pilotbesluit |
-| **12** | [De eindopdracht afronden](/articles/effective-ai-capstone/) | Geverifieerd JSON-rapport en nieuwe overdracht |
+| **12** | [De eindopdracht afronden](/articles/effective-ai-capstone/) | Geverifieerd JSON-rapport en nieuwe overdracht · [Test een status die ontbreekt in de startgegevens](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **Volg de volgorde bij je eerste doorloop.** De optionele les over gespecialiseerde agents helpt je persistente tools zoals OpenClaw en Hermes Agent te beoordelen. Die les is niet nodig om de eindopdracht uit te voeren.
 

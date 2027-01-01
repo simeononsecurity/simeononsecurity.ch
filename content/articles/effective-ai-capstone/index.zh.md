@@ -1,10 +1,10 @@
 ---
-title: "AI 工作流综合实践：构建并验证 JSON 报告"
+title: "AI 工作流综合练习：核实 JSON 计数和错误"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "创建一份新的 JSON 任务报告，包含项目背景、范围明确的代理请求、独立测试、来源审查，以及交给新会话的交接记录。"
+description: "生成 JSON 任务报告，核对新状态的计数，比较文本与 JSON 输出，并交接已测试的结果。"
 genre: ["人工智能", "软件工程", "教育"]
 tags: ["AI 工作流综合实践", "编程代理项目", "AI 任务验证", "AGENTS.md", "MCP 练习", "代理交接"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **交接** | 新会话能还原状态 | 补充缺失的来源或结果 |
 
 **用新的解压副本安全重置。** 将笔记保存在实验目录外，只删除一次性解压副本，然后重新解压原始 ZIP。不要在包含需要保留工作的仓库中执行大范围 Git 重置。
+
+### 核实新状态的计数 {#verify-unfamiliar-status-counts}
+
+把下方输入保存为实验目录上一级的 `extra-status.json`，然后运行 JSON 命令。预期只有 `open` 1 和 `deferred` 2，总数 `total` 为 3。用相同输入运行默认命令，预期看到 `Total tasks: 3`。
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+如果报告为 `total` 3、`open` 1 和 `done` 2，虽然加总正确，记录却归入了错误的状态。将按状态计数记为失败并检查分组逻辑。保持初始文件 `tasks.json` 不变。
 
 ## 检查点 7：交接给新会话
 

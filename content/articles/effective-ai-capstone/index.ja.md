@@ -1,10 +1,10 @@
 ---
-title: "AIワークフロー実践課題: JSONレポートを作成して検証する"
+title: "AI ワークフロー総合演習：JSON の集計とエラーを検証する"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "プロジェクトの背景、範囲を限定したエージェントへの依頼、独立したテスト、ソース確認、新しいセッションへの引き継ぎを含むJSONタスクレポートを作成します。"
+description: "JSON タスクレポートを作り、新しい状態値の件数を検証します。テキストと JSON の出力を比較して結果を引き継ぎます。"
 genre: ["人工知能", "ソフトウェアエンジニアリング", "教育"]
 tags: ["AIワークフロー実践課題", "コーディングエージェントのプロジェクト", "AIタスクの検証", "AGENTS.md", "MCP演習", "エージェント間の引き継ぎ"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **引き継ぎ** | 新しいセッションが状態を再構成できる | 不足しているソースや結果を追加する |
 
 **安全なリセットには新しい展開先を使います。** メモをラボ外に保存し、使い捨ての展開済みコピーだけを削除して、元のZIPを再展開します。残したい作業があるリポジトリで、広範囲のGitリセットをしないでください。
+
+### 新しい状態の件数を検証する {#verify-unfamiliar-status-counts}
+
+下の入力をラボの一つ上のディレクトリに `extra-status.json` として保存し、JSON コマンドを実行します。状態別の期待値は `open` が 1 件、`deferred` が 2 件だけで、`total` は 3 です。同じ入力で既定のコマンドを実行すると `Total tasks: 3` になります。
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+`total` が 3、`open` が 1、`done` が 2 の出力は、合計が一致しても項目を誤った状態に分類しています。状態別集計の失敗を記録し、分類の処理を確認します。初期ファイルの `tasks.json` は変更しません。
 
 ## チェックポイント7: 新しいセッションへの引き継ぎ
 

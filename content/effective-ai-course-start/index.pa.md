@@ -1,7 +1,7 @@
 ---
 title: "ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ: ਕੋਡਿੰਗ, ਜਾਂਚ ਅਤੇ ਕੰਮ ਸੌਂਪਣਾ"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "ChatGPT ਅਤੇ ਕੋਡਿੰਗ ਏਜੰਟਾਂ ਨਾਲ ਕੰਮ ਦਾ ਦਾਇਰਾ ਤੈਅ ਕਰੋ, ਸਥਾਨਕ ਲੈਬ ਵਿੱਚ ਸੋਧ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਸਰੋਤ ਤੇ ਨਤੀਜੇ ਨਾਲ ਨਵੇਂ ਸੈਸ਼ਨ ਨੂੰ ਸੌਂਪੇ ਕੰਮ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।"
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [ਕੰਮ ਏਜੰਟਾਂ ਨੂੰ ਸੌਂਪੋ](/articles/effective-ai-agent-delegation/) | ਇੱਕ ਸੁਤੰਤਰ ਵਰਕਰ ਰਿਪੋਰਟ ਅਤੇ ਇੱਕ ਏਕੀਕਰਨ ਨੋਟ |
 | **10** | [ਸੀਮਤ ਟੀਚਾ ਲੂਪ ਚਲਾਓ](/articles/effective-ai-bounded-agent-loops/) | ਰੀਟ੍ਰਾਈ ਕਾਂਟਰੈਕਟ ਅਤੇ ਅਸਫਲਤਾ ਦਾ ਹੈਂਡਆਫ |
 | **11** | [ਵਿਸ਼ੇਸ਼ ਏਜੰਟਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ](/articles/effective-ai-specialized-agent-evaluation/) | ਵਿਕਲਪਿਕ ਪਹੁੰਚ ਵਰਕਸ਼ੀਟ ਅਤੇ ਪਾਇਲਟ ਫੈਸਲਾ |
-| **12** | [ਕੈਪਸਟੋਨ ਪੂਰਾ ਕਰੋ](/articles/effective-ai-capstone/) | ਤਸਦੀਕਸ਼ੁਦਾ JSON ਰਿਪੋਰਟ ਅਤੇ ਨਵਾਂ ਹੈਂਡਆਫ |
+| **12** | [ਕੈਪਸਟੋਨ ਪੂਰਾ ਕਰੋ](/articles/effective-ai-capstone/) | ਤਸਦੀਕਸ਼ੁਦਾ JSON ਰਿਪੋਰਟ ਅਤੇ ਨਵਾਂ ਹੈਂਡਆਫ · [ਸ਼ੁਰੂਆਤੀ ਡਾਟੇ ਵਿੱਚ ਨਾ ਦਿੱਤੀ ਸਥਿਤੀ ਜਾਂਚੋ](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **ਪਹਿਲੇ ਦੌਰ ਲਈ ਕ੍ਰਮ ਦੀ ਪਾਲਣਾ ਕਰੋ।** ਵਿਕਲਪਿਕ ਵਿਸ਼ੇਸ਼-ਏਜੰਟ ਪਾਠ ਤੁਹਾਨੂੰ OpenClaw ਅਤੇ Hermes Agent ਵਰਗੇ ਸਥਾਈ ਟੂਲਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਕੈਪਸਟੋਨ ਚਲਾਉਣ ਲਈ ਇਹ ਲਾਜ਼ਮੀ ਨਹੀਂ।
 

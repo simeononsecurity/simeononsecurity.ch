@@ -1,10 +1,10 @@
 ---
-title: "Proiect final pentru fluxul de lucru AI: construiește și verifică un raport JSON"
+title: "Proiect final IA: verifică numărătorile și erorile JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Creează un raport JSON pentru sarcini, cu contextul proiectului, o solicitare clar delimitată pentru agent, teste independente, verificarea surselor și predarea către o sesiune nouă."
+description: "Creează un raport JSON. Verifică numărătorile pentru stări noi, compară textul cu JSON și predă rezultatele testate."
 genre: ["Inteligență artificială", "Inginerie software", "Educație"]
 tags: ["proiect final flux de lucru AI", "proiect cu agent de programare", "verificarea sarcinilor AI", "AGENTS.md", "exercițiu MCP", "predare către agent"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Predare** | O sesiune nouă reconstruiește starea | Adaugă sursa sau rezultatul lipsă |
 
 **Folosește o extragere nouă pentru resetarea sigură.** Salvează notițele în afara laboratorului, șterge numai copia extrasă de unică folosință și extrage din nou arhiva ZIP originală. Nu folosi o resetare Git amplă într-un depozit cu lucru de păstrat.
+
+### Verifică numărătorile pentru o stare nouă {#verify-unfamiliar-status-counts}
+
+Salvează datele de mai jos ca `extra-status.json` în directorul părinte al laboratorului. Rulează comanda JSON. Rezultatele așteptate sunt doar `open` 1 și `deferred` 2, cu `total` 3. Rulează comanda implicită cu aceleași date și așteaptă `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Cu `total` 3, `open` 1 și `done` 2, suma este corectă, dar înregistrările au fost atribuite stării greșite. Notează o eroare pentru numărarea pe stări și verifică logica de grupare. Păstrează fișierul inițial `tasks.json` neschimbat.
 
 ## Punctul de control 7: Predarea către o sesiune nouă
 

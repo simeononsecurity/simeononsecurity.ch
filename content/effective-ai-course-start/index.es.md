@@ -1,7 +1,7 @@
 ---
 title: "Curso práctico de flujos con IA: programación, pruebas y traspaso"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Usa ChatGPT y agentes de programación para delimitar una tarea, probar un cambio en un laboratorio local y verificar el traspaso a una nueva sesión con el código fuente y la salida."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delega en agentes](/articles/effective-ai-agent-delegation/) | Un informe de trabajador independiente y una nota de integración |
 | **10** | [Ejecuta bucles de objetivos acotados](/articles/effective-ai-bounded-agent-loops/) | Contrato de reintento y traspaso de fallos |
 | **11** | [Evalúa agentes especializados](/articles/effective-ai-specialized-agent-evaluation/) | Hoja de acceso opcional y decisión del piloto |
-| **12** | [Completa el proyecto final](/articles/effective-ai-capstone/) | Informe JSON verificado y traspaso nuevo |
+| **12** | [Completa el proyecto final](/articles/effective-ai-capstone/) | Informe JSON verificado y traspaso nuevo · [Prueba un estado que no aparezca en los datos iniciales](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **Sigue el orden en tu primera pasada.** La lección opcional sobre agentes especializados te ayuda a evaluar herramientas persistentes como OpenClaw y Hermes Agent. No es necesaria para ejecutar el proyecto final.
 

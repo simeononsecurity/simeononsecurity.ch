@@ -1,10 +1,10 @@
 ---
-title: "Proyecto final de flujo de trabajo con IA: crear y verificar un informe JSON"
+title: "Proyecto final de IA: verifica recuentos y errores en JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea un informe JSON nuevo con contexto del proyecto, una solicitud acotada para un agente, pruebas independientes, revisión de fuentes y una transferencia para una sesión nueva."
+description: "Crea un informe JSON. Verifica los recuentos de estados nuevos y compara la salida de texto con la de JSON."
 genre: ["Inteligencia artificial", "Ingeniería de software", "Educación"]
 tags: ["proyecto final de flujo de trabajo con IA", "proyecto con agente de programación", "verificación de tareas con IA", "AGENTS.md", "práctica de MCP", "transferencia entre agentes"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Transferencia** | Una sesión nueva reconstruye el estado | Añade la fuente o el resultado que falta |
 
 **Usa una extracción nueva como reinicio seguro.** Guarda tus notas fuera del laboratorio, descarta solo la copia extraída desechable y extrae de nuevo el ZIP original. No uses un reinicio amplio de Git en un repositorio con trabajo que quieras conservar.
+
+### Verifica los recuentos de un estado nuevo {#verify-unfamiliar-status-counts}
+
+Guarda los datos de abajo como `extra-status.json` en el directorio por encima del laboratorio. Ejecuta el comando JSON. Los únicos recuentos esperados son `open` 1 y `deferred` 2, con `total` 3. Ejecuta el comando predeterminado con los mismos datos y espera `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Un informe con `total` 3, `open` 1 y `done` 2 suma bien, pero asigna registros al estado equivocado. Registra un fallo en los recuentos por estado y revisa la lógica de agrupación. Mantén intacto el archivo inicial `tasks.json`.
 
 ## Punto de control 7: Transferencia a una sesión nueva
 

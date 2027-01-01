@@ -1,7 +1,7 @@
 ---
 title: "Praxiskurs für KI-Workflows: Programmieren, Testen und Übergabe"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Grenze mit ChatGPT und Programmieragenten eine Aufgabe ein, teste eine Änderung im lokalen Labor und prüfe die Übergabe an eine neue Sitzung anhand von Quellcode und Ausgabe."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Aufgaben an Agents delegieren](/articles/effective-ai-agent-delegation/) | Ein unabhängiger Worker-Bericht und eine Integrationsnotiz |
 | **10** | [Begrenzte Zielschleifen ausführen](/articles/effective-ai-bounded-agent-loops/) | Wiederholungsvertrag und Übergabe bei Fehlschlag |
 | **11** | [Spezialisierte Agents bewerten](/articles/effective-ai-specialized-agent-evaluation/) | Optionale Zugangsübersicht und Pilotentscheidung |
-| **12** | [Abschlussarbeit abschließen](/articles/effective-ai-capstone/) | Geprüfter JSON-Bericht und frische Übergabe |
+| **12** | [Abschlussarbeit abschließen](/articles/effective-ai-capstone/) | Geprüfter JSON-Bericht und frische Übergabe · [Einen Status prüfen, der in den Ausgangsdaten fehlt](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **Folge beim ersten Durchgang der Reihenfolge.** Die optionale Lektion zu spezialisierten Agents hilft dir, dauerhafte Werkzeuge wie OpenClaw und Hermes Agent zu beurteilen. Sie ist für die Abschlussarbeit nicht erforderlich.
 

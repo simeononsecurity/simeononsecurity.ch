@@ -1,10 +1,10 @@
 ---
-title: "Projeto final de fluxo de trabalho com IA: crie e verifique um relatório JSON"
+title: "Projeto final de IA: verificar contagens e erros JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crie um relatório JSON com contexto do projeto, uma solicitação de agente com escopo definido, testes independentes, revisão das fontes e uma transferência para uma nova sessão."
+description: "Crie um relatório JSON. Verifique a contagem de novos estados, compare as saídas de texto e JSON e entregue os resultados."
 genre: ["Inteligência artificial", "Engenharia de software", "Educação"]
 tags: ["projeto final de fluxo de trabalho com IA", "projeto de agente de programação", "verificação de tarefas com IA", "AGENTS.md", "prática de MCP", "transferência de agente"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Transferência** | Nova sessão reconstrói o estado | Acrescente fonte ou resultado ausente |
 
 **Use uma extração nova como restauração segura.** Salve suas notas fora do laboratório, descarte apenas a cópia extraída descartável e extraia o ZIP original novamente. Não use uma reinicialização ampla do Git em um repositório com trabalho a preservar.
+
+### Verifique as contagens para um novo estado {#verify-unfamiliar-status-counts}
+
+Salve a entrada abaixo como `extra-status.json` no diretório acima do laboratório. Execute o comando JSON. As únicas contagens esperadas são `open` 1 e `deferred` 2, com `total` 3. Execute o comando padrão com a mesma entrada e espere `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Um relatório com `total` 3, `open` 1 e `done` 2 soma corretamente, mas atribui registros ao estado errado. Registre uma falha na contagem por estado e examine a lógica de agrupamento. Mantenha o arquivo inicial `tasks.json` intacto.
 
 ## Fase 7: Transferência para uma nova sessão
 

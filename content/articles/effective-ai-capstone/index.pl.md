@@ -1,10 +1,10 @@
 ---
-title: "Projekt końcowy przepływu pracy z AI: zbuduj i zweryfikuj raport JSON"
+title: "Projekt końcowy AI: sprawdzanie zliczeń i błędów JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Utwórz raport zadań JSON z kontekstem projektu, ograniczonym zakresem polecenia dla agenta, niezależnymi testami, kontrolą źródeł i przekazaniem pracy do nowej sesji."
+description: "Utwórz raport JSON. Sprawdź zliczenia nowych statusów, porównaj tekst z JSON i przekaż sprawdzone wyniki."
 genre: ["Sztuczna inteligencja", "Inżynieria oprogramowania", "Edukacja"]
 tags: ["projekt końcowy przepływu pracy AI", "projekt agenta programistycznego", "weryfikacja zadań AI", "AGENTS.md", "ćwiczenie MCP", "przekazanie agentowi"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Przekazanie** | Nowa sesja odtwarza stan | Dodaj brakujące źródło lub wynik |
 
 **Do bezpiecznego resetu użyj nowego rozpakowania.** Zachowaj notatki poza laboratorium, usuń tylko kopię roboczą i ponownie rozpakuj oryginalny ZIP. Nie wykonuj szerokiego resetu Git w repozytorium z pracą do zachowania.
+
+### Sprawdź zliczenie dla nowego statusu {#verify-unfamiliar-status-counts}
+
+Zapisz poniższe dane jako `extra-status.json` w katalogu nadrzędnym laboratorium. Uruchom polecenie JSON. Oczekiwane zliczenia to tylko `open` 1 i `deferred` 2 przy `total` 3. Uruchom polecenie domyślne z tymi samymi danymi. Oczekiwany wynik to `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Przy `total` 3, `open` 1 i `done` 2 suma jest poprawna, ale pozycje trafiły do niewłaściwego statusu. Zapisz błąd zliczania według statusu i sprawdź logikę grupowania. Nie zmieniaj początkowego pliku `tasks.json`.
 
 ## Punkt kontrolny 7: Przekazanie nowej sesji
 

@@ -1,10 +1,10 @@
 ---
-title: "Capstone del flusso di lavoro IA: creare e verificare un rapporto JSON"
+title: "Progetto finale IA: verifica conteggi ed errori JSON"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea un nuovo rapporto JSON con il contesto del progetto, una richiesta circoscritta per l’agente, test indipendenti, revisione delle fonti e passaggio a una nuova sessione."
+description: "Crea un report JSON. Verifica i conteggi di nuovi stati, confronta l’output testuale e JSON e consegna i risultati."
 genre: ["Intelligenza artificiale", "Ingegneria del software", "Istruzione"]
 tags: ["capstone del flusso di lavoro IA", "progetto con agente di programmazione", "verifica delle attività IA", "AGENTS.md", "esercitazione MCP", "passaggio tra agenti"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Passaggio** | Una nuova sessione ricostruisce lo stato | Aggiungi la fonte o il risultato mancante |
 
 **Usa una nuova estrazione per un ripristino sicuro.** Salva gli appunti fuori dal laboratorio, elimina solo la copia estratta usa e getta ed estrai di nuovo lo ZIP originale. Non usare un ripristino Git generale in un repository con lavoro da conservare.
+
+### Verifica il conteggio di uno stato nuovo {#verify-unfamiliar-status-counts}
+
+Salva i dati qui sotto come `extra-status.json` nella directory superiore a quella del laboratorio. Esegui il comando JSON. I soli conteggi attesi sono `open` 1 e `deferred` 2, con `total` 3. Esegui il comando predefinito con gli stessi dati e attenditi `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Un report con `total` 3, `open` 1 e `done` 2 ha la somma corretta, ma assegna alcune voci allo stato sbagliato. Registra un errore nei conteggi per stato e controlla la logica di raggruppamento. Lascia intatto il file iniziale `tasks.json`.
 
 ## Verifica 7: Consegna a una nuova sessione
 

@@ -1,10 +1,10 @@
 ---
-title: "AI-workflowcapstone: een JSON-rapport bouwen en controleren"
+title: "AI-workflow als eindopdracht: JSON-tellingen en fouten testen"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Bouw een nieuw JSON-taakrapport met projectcontext, een afgebakende agentopdracht, onafhankelijke tests, broncontrole en een overdracht voor een nieuwe sessie."
+description: "Maak een JSON-taakrapport. Controleer tellingen voor nieuwe statussen, vergelijk tekst met JSON en draag de resultaten over."
 genre: ["Kunstmatige intelligentie", "Softwareontwikkeling", "Onderwijs"]
 tags: ["AI-workflowcapstone", "codeeragentproject", "AI-taakverificatie", "AGENTS.md", "MCP-oefening", "agentoverdracht"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Overdracht** | Nieuwe sessie reconstrueert de status | Voeg ontbrekende bron of resultaat toe |
 
 **Gebruik een nieuwe uitpakmap als veilige reset.** Bewaar je notities buiten het lab, verwijder alleen de wegwerpkopie en pak de oorspronkelijke ZIP opnieuw uit. Gebruik geen brede Git-reset in een repository met werk dat je wilt behouden.
+
+### Controleer de telling voor een nieuwe taakstatus {#verify-unfamiliar-status-counts}
+
+Sla de invoer hieronder op als `extra-status.json` in de map boven de labmap. Voer de JSON-opdracht uit. De enige verwachte tellingen zijn `open` 1 en `deferred` 2, met `total` 3. Voer de standaardopdracht uit met dezelfde invoer en verwacht `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Met `total` 3, `open` 1 en `done` 2 klopt de som, maar staan de records bij de verkeerde status. Noteer een fout bij de telling per status en bekijk de groepslogica. Laat het oorspronkelijke bestand `tasks.json` ongemoeid.
 
 ## Controlepunt 7: Overdracht naar een nieuwe sessie
 

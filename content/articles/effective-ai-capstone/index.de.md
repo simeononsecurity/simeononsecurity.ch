@@ -1,10 +1,10 @@
 ---
-title: "KI-Workflow-Capstone: Einen JSON-Bericht erstellen und prüfen"
+title: "KI-Abschlussprojekt: JSON-Zählungen und Fehler prüfen"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Erstelle einen neuen JSON-Aufgabenbericht mit Projektkontext, klar begrenztem Agentenauftrag, unabhängigen Tests, Quellenprüfung und Übergabe an eine neue Sitzung."
+description: "Erstelle einen JSON-Aufgabenbericht. Prüfe neue Statuswerte, vergleiche Text und JSON und übergib getestete Ergebnisse."
 genre: ["Künstliche Intelligenz", "Softwareentwicklung", "Bildung"]
 tags: ["KI-Workflow-Capstone", "Coding-Agent-Projekt", "KI-Aufgabenprüfung", "AGENTS.md", "MCP-Übung", "Agentenübergabe"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -115,6 +115,21 @@ python3 task_report.py tasks.json --format invalid
 | **Übergabe** | Neue Sitzung rekonstruiert den Stand | Fehlende Quelle oder Ergebnis ergänzen |
 
 **Nutze eine frische Entpackung als sicheren Reset.** Sichere deine Notizen außerhalb des Labs, verwerfe nur die entbehrliche entpackte Kopie und entpacke das ursprüngliche ZIP erneut. Verwende keinen umfassenden Git-Reset in einem Repository mit Arbeit, die du behalten musst.
+
+### Zählungen für einen neuen Aufgabenstatus prüfen {#verify-unfamiliar-status-counts}
+
+Speichere die Eingabe unten als `extra-status.json` im Verzeichnis oberhalb des Labors. Führe den JSON-Befehl aus. Erwartet sind ausschließlich `open` 1 und `deferred` 2 bei `total` 3. Führe den Standardbefehl mit derselben Eingabe aus und erwarte `Total tasks: 3`.
+
+```json
+[{"status":"open"},{"status":"deferred"},{"status":"deferred"}]
+```
+
+```bash
+python3 task_report.py ../extra-status.json --format json
+python3 task_report.py ../extra-status.json
+```
+
+Bei `total` 3, `open` 1 und `done` 2 stimmt die Summe, aber die Einträge landen beim falschen Status. Erfasse einen Fehler bei den Statuszählungen und prüfe die Gruppierungslogik. Lasse die Ausgangsdatei `tasks.json` unverändert.
 
 ## Prüfschritt 7: Übergabe an eine neue Sitzung
 

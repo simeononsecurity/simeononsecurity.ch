@@ -1,7 +1,7 @@
 ---
 title: "Cours pratique de travail avec l’IA : code, tests et passation"
 date: 2026-10-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Utilisez ChatGPT et des agents de programmation pour délimiter une tâche, tester une modification en local et vérifier la passation à une nouvelle session à partir du code source et de la sortie."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Déléguer à des agents](/articles/effective-ai-agent-delegation/) | Un rapport de travailleur indépendant et une note d'intégration |
 | **10** | [Exécuter des boucles d'objectif bornées](/articles/effective-ai-bounded-agent-loops/) | Contrat de nouvelle tentative et passation en cas d'échec |
 | **11** | [Évaluer les agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/) | Fiche d'accès facultative et décision de pilote |
-| **12** | [Réaliser le projet final](/articles/effective-ai-capstone/) | Rapport JSON vérifié et passation en session neuve |
+| **12** | [Réaliser le projet final](/articles/effective-ai-capstone/) | Rapport JSON vérifié et passation en session neuve · [Tester un statut absent des données initiales](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
 **Suivez l'ordre pour votre premier passage.** La leçon facultative sur les agents spécialisés vous aide à évaluer des outils persistants comme OpenClaw et Hermes Agent. Elle n'est pas nécessaire pour réaliser le projet final.
 
