@@ -485,6 +485,10 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
 
 #### Links, tables and figures
 
+- Preserve a standalone RFC number when a citation points to the same numbered
+  document at the RFC Editor. Translate any descriptive link wording beside the
+  number. Check the URL's document number before accepting the citation.
+
 - On first-party links to the exact subject, preserve standalone names including
   bold `Ansible`, `PowerShell` and `Python`. Accept German `Setup` in translated
   labels. Translate surrounding descriptors. Copied phrases still trigger findings.

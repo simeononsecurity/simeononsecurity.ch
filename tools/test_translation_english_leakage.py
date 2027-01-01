@@ -3332,6 +3332,25 @@ class FencedProseTests(unittest.TestCase):
             ["here => here => https://example.com/help"],
         )
 
+    def test_keeps_rfc_identifiers_at_the_matching_rfc_editor_destination(self):
+        source = (
+            "[RFC 768](https://www.rfc-editor.org/rfc/rfc768) "
+            "[RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html) "
+            "[RFC 8915 time security](https://www.rfc-editor.org/rfc/rfc8915) "
+            "[RFC 768](https://www.rfc-editor.org/rfc/rfc769) "
+            "[RFC 768](https://example.test/notes)"
+        )
+        translated = source.replace("[RFC 768]", "[RFC 768 – UDP]")
+
+        self.assertEqual(
+            copied_english_link_labels(source, translated),
+            [
+                "RFC 8915 time security => RFC 8915 time security => https://www.rfc-editor.org/rfc/rfc8915",
+                "RFC 768 => RFC 768 – UDP => https://www.rfc-editor.org/rfc/rfc769",
+                "RFC 768 => RFC 768 – UDP => https://example.test/notes",
+            ],
+        )
+
     def test_generic_link_gate_accepts_exact_locale_dictionary_words(self):
         url = "https://example.com/reference"
         for locale, source_label, target_label in (

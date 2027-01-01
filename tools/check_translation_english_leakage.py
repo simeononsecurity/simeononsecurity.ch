@@ -1458,6 +1458,12 @@ def copied_english_link_labels(source: str, target: str) -> list[str]:
         target_label, target_target = target_link
         normalized_label = normalize(source_label)
         normalized_target_label = normalize(target_label)
+        rfc = re.fullmatch(r"rfc ([0-9]+)", normalized_label)
+        if rfc and re.fullmatch(
+            rf"https://www\.rfc-editor\.org/rfc/rfc{rfc[1]}(?:\.html|\.txt)?(?:#[^\s]+)?",
+            source_target,
+        ):
+            continue
         copied_phrase = bool(
             normalized_label
             and re.search(
