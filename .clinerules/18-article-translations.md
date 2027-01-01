@@ -823,6 +823,11 @@ Latin product names, fixed identifiers, literal data and runtime output.
 
 #### Literal teaching examples
 
+The Actions lesson preserves the exact unittest command, first-line retention
+value, and success message in its text fences. The mixed-phrase check masks
+these three literals only in the Actions lesson's text fences. Translate
+adjacent prompt instructions and check the literals against the lab archive.
+
 When prompts target exact English words or sentences, preserve them in every
 locale and translate instructions. Compare quoted removal or matching rules
 against example text, preserving order and duplicates.
@@ -913,6 +918,10 @@ systems” and “context window” while preserving ATS.
   Still inspect the sentence for English.
 
 #### Acronym detection and thresholds
+
+- Treat parenthetical exam objective numbers in ATX headings as heading
+  annotations. Review their localized wording and section anchors through the
+  heading checks. Continue screening acronym expansions in lesson prose.
 
 - Check repeated keys independently. Strict mode blocks unchanged glossary
   expansions even without English stopwords. Inspect substantial copied phrases

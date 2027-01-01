@@ -808,6 +808,23 @@ class FencedProseTests(unittest.TestCase):
             ([], []),
         )
 
+    def test_inline_acronym_review_distinguishes_objective_heading_annotations(self):
+        source = (
+            "### Verify split DNS (objective 3.4)\n\n"
+            "NFC (Near Field Communication) needs a separate check."
+        )
+        target = (
+            "### अलग DNS दृश्य जाँचें (लक्ष्य 3.4)\n\n"
+            "एनएफसी (नियर फील्ड कम्युनिकेशन) की अलग जाँच करें।"
+        )
+        self.assertEqual(
+            copied_english_inline_acronym_expansions(source, target, "hi"),
+            ([], [
+                "nfc: possible noncanonical target key एनएफसी; map this occurrence "
+                "and verify expansion meaning"
+            ]),
+        )
+
     def test_inline_acronym_screen_reviews_transliterated_repeat_in_same_paragraph(self):
         source = (
             "NFC (Near Field Communication) is useful, and NFC "
@@ -5351,6 +5368,34 @@ print('She said "Continue before saving"')
                     with_reader_prose = audit_bundle(source, ["ar"])[0]["copied_english_mixed_phrases"]
                     self.assertIn("dive deep", with_reader_prose)
                     self.assertIn("It's important to note that", with_reader_prose.split(" | "))
+
+    def test_actions_lab_literals_keep_adjacent_reader_phrases_visible(self):
+        fixed_examples = (
+            "```text\n"
+            "Run python3 -m unittest discover -s . -v.\n"
+            "Input: Retention days: 30\n"
+            "PASS: consistency only, human approval remains required\n"
+            "Read the approval policy before publishing.\n"
+            "```\n"
+        )
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            for bundle_name in ("ai-collaboration-github-agents-actions", "other-lesson"):
+                with self.subTest(bundle=bundle_name):
+                    bundle = root / bundle_name
+                    bundle.mkdir()
+                    source = bundle / "index.en.md"
+                    target = bundle / "index.bn.md"
+                    source.write_text("---\ntitle: Lab\n---\n" + fixed_examples, encoding="utf-8")
+                    target.write_text("---\ntitle: অনুশীলন\n---\n" + fixed_examples, encoding="utf-8")
+                    row, = audit_bundle(source, ["bn"])
+                    findings = row["copied_english_mixed_phrases"]
+                    self.assertIn("approval policy before", findings)
+                    for literal in ("Retention days", "human approval remains", "unittest discover"):
+                        if bundle_name == "ai-collaboration-github-agents-actions":
+                            self.assertNotIn(literal, findings)
+                        else:
+                            self.assertIn(literal, findings)
 
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:

@@ -148,6 +148,11 @@ MIXED_PHRASE_FIXED_TITLES = {
     "under secretary of defense for intelligence and security",
 }
 MIXED_PHRASE_STRICT_BLOCKER_THRESHOLD = 20
+ACTIONS_LAB_TEXT_LITERALS = re.compile(
+    r"(?m)\bpython3 -m unittest discover -s \. -v(?=$|[.\s])"
+    r"|\bRetention days: 30\b"
+    r"|^PASS: consistency only, human approval remains required$"
+)
 ATS_FILTER_EXAMPLE_TERMS = (
     "leverage", "utilize", "dive deep", "delve", "embark", "game-changer",
     "groundbreaking", "cutting-edge", "pivotal", "tapestry", "harness",
@@ -789,13 +794,22 @@ def copied_english_inline_acronym_expansions(
     # A locale can transliterate the acronym itself, which hides the source key
     # from the matcher (for example, NFC -> एनएफसी). Queue those parentheticals
     # for semantic review instead of silently treating them as localized.
+    def parenthetical_prose(paragraph: str) -> str:
+        # Exam objective labels and other heading annotations have their own
+        # heading checks and are not inline acronym expansions.
+        lines = [
+            line for line in paragraph.splitlines()
+            if not re.match(r"^ {0,3}#{1,6}(?:[ \t]|$)", line)
+        ]
+        return visible_text("\n".join(lines), include_link_labels=False)
+
     source_keys_by_paragraph: list[set[str]] = []
     for paragraph in re.split(r"\n\s*\n", strip_fenced_blocks(source)):
         source_keys_by_paragraph.append(
             {
                 normalize(match.group("key"))
                 for match in pattern.finditer(
-                    visible_text(paragraph, include_link_labels=False)
+                    parenthetical_prose(paragraph)
                 )
             }
         )
@@ -808,7 +822,7 @@ def copied_english_inline_acronym_expansions(
         )
         if not source_keys:
             continue
-        visible_paragraph = visible_text(paragraph, include_link_labels=False)
+        visible_paragraph = parenthetical_prose(paragraph)
         for match in target_parenthetical.finditer(visible_paragraph):
             target_key = match.group("key").strip().lower()
             if target_key.isascii():
@@ -3001,6 +3015,17 @@ def copied_english_prose_spans(source: str, target: str) -> set[str]:
     }
 
 
+def mask_actions_lab_text_literals(text: str) -> str:
+    """Keep runnable commands, input fields, and exact output out of phrase counts."""
+    for block in reversed(fenced_blocks(text)):
+        if block["language"] != "text":
+            continue
+        start, end = block["start"], block["end"]
+        excerpt = ACTIONS_LAB_TEXT_LITERALS.sub(" | ", text[start:end])
+        text = text[:start] + excerpt + text[end:]
+    return text
+
+
 def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[str]:
     """Find exact English source phrases embedded in non-Latin translations."""
     if locale not in SCRIPT_RANGES:
@@ -3431,6 +3456,9 @@ def audit_bundle(
             # Keep equivalent words elsewhere subject to the prose screen.
             mixed_source = ATS_FILTER_EXAMPLES.sub(" | ", source_body)
             mixed_target = ATS_FILTER_EXAMPLES.sub(" | ", body)
+        elif source.parent.name == "ai-collaboration-github-agents-actions":
+            mixed_source = mask_actions_lab_text_literals(source_body)
+            mixed_target = mask_actions_lab_text_literals(body)
         else:
             mixed_source, mixed_target = source_body, body
         copied_mixed_phrases = copied_english_mixed_phrases(mixed_source, mixed_target, locale)
