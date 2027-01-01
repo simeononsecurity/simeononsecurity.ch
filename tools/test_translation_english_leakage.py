@@ -2273,6 +2273,46 @@ class FencedProseTests(unittest.TestCase):
                     copied_english_internal_link_labels(source, translated, "es")
                 )
 
+    def test_localized_course_hub_fragment_keeps_independent_structure_checks(self):
+        with TemporaryDirectory() as temporary_directory:
+            content = Path(temporary_directory) / "content"
+            articles = content / "articles"
+            hub = content / "network-start"
+            hub.mkdir(parents=True)
+            front = "---\ntitle: Network course\ndate: 2020-01-01\ndraft: false\ncourse_landing: true\n---\n\n"
+            english = hub / "index.en.md"
+            spanish = hub / "index.es.md"
+            english.write_text(front + "## Lab topology\n\n## Assessment\n", encoding="utf-8")
+            localized = front + "## Topología del laboratorio\n\n## Evaluación\n"
+            spanish.write_text(localized, encoding="utf-8")
+            source = "Read [the topology](/network-start/#lab-topology).\n"
+            target = "## Nota adicional\n\nConsulta [la topología](/network-start/#topolog%C3%ADa-del-laboratorio).\n"
+
+            def differences(candidate=target, source_text=source):
+                return markdown_structure_differences(
+                    source_text, candidate, destination_articles=articles, locale="es"
+                )
+
+            self.assertNotIn("link_targets", differences())
+            self.assertIn("heading_levels", differences())
+            self.assertIn("link_targets", differences(target.replace("topolog%C3%ADa-del-laboratorio", "evaluación")))
+            self.assertIn("link_targets", differences(target.replace("/network-start/", "https://example.test/network-start/")))
+            self.assertIn("link_targets", differences(target.replace("/network-start/#", "/network-start/?view=lab#"),
+                                                       source.replace("/network-start/#", "/network-start/?view=lab#")))
+            for candidate in (
+                localized.replace("course_landing: true", "course_landing: false"),
+                localized.replace("course_landing: true", "course_landing: true\nurl: /other-start/"),
+                localized.replace("draft: false", "draft: true"),
+                localized.replace("## Evaluación\n", ""),
+                localized.replace("## Topología del laboratorio", "### Topología del laboratorio"),
+                localized.replace("## Topología del laboratorio", "## Topología del laboratorio {#topología-del-laboratorio}"),
+            ):
+                with self.subTest(candidate=candidate):
+                    spanish.write_text(candidate, encoding="utf-8")
+                    self.assertIn("link_targets", differences())
+            spanish.unlink()
+            self.assertIn("link_targets", differences())
+
     def test_localized_cross_article_fragment_rejects_bad_destination_evidence(self):
         with TemporaryDirectory() as temporary_directory:
             articles = Path(temporary_directory) / "content" / "articles"

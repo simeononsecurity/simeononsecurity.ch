@@ -1880,8 +1880,8 @@ def hugo_github_heading_ids(text: str) -> list[tuple[str, bool]]:
     return result
 
 
-def published_article_leaf_body(path: Path, slug: str) -> str | None:
-    """Read a direct published article leaf, failing closed on malformed metadata."""
+def published_fragment_leaf_body(path: Path, canonical_path: str, *, course_hub: bool) -> str | None:
+    """Read a published leaf used to verify a link fragment."""
     try:
         if path.is_symlink() or not path.is_file():
             return None
@@ -1908,22 +1908,37 @@ def published_article_leaf_body(path: Path, slug: str) -> str | None:
         return None
     custom_slug = yaml_front_matter_scalar(header, "slug")
     custom_url = yaml_front_matter_scalar(header, "url")
-    if custom_slug is not None and custom_slug != slug:
+    if custom_slug is not None and custom_slug != path.parent.name:
         return None
-    if custom_url is not None and custom_url.rstrip("/") != f"/articles/{slug}":
+    if custom_url is not None and custom_url.rstrip("/") != canonical_path.rstrip("/"):
         return None
+    if course_hub:
+        landing = re.findall(r"(?m)^course_landing[ \t]*:[ \t]*(.*)$", header)
+        key_pattern = r"(?m)^[\"']?([\w-]+)[\"']?[ \t]*:"
+        keys = [key.lower() for key in re.findall(key_pattern, header)]
+        overrides = {"url", "slug", "type", "_build", "build", "headless", "cascade", "publishdate", "expirydate"}
+        if (
+            landing != ["true"] or overrides.intersection(keys)
+            or any(keys.count(key) != 1 for key in ("title", "date", "draft", "course_landing"))
+            or any(
+                not re.match(key_pattern, line)
+                for line in header.splitlines()
+                if line and not line[0].isspace() and not line.startswith("#")
+            )
+        ):
+            return None
     if not body.strip():
         return None
     return body
 
 
-def cross_article_fragment_targets_match(
+def cross_page_fragment_targets_match(
     source_parts,
     target_parts,
     locale: str,
     destination_articles: Path,
 ) -> bool:
-    """Confirm a canonical cross-article fragment against published locale leaves."""
+    """Resolve a translated article or course hub heading against its source."""
     if (
         not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", locale)
         or source_parts.scheme or source_parts.netloc
@@ -1934,13 +1949,22 @@ def cross_article_fragment_targets_match(
         or not source_parts.fragment or not target_parts.fragment
     ):
         return False
-    slug = canonical_root_article_slug(source_parts.path)
-    if not slug:
+    path = source_parts.path
+    slug = canonical_root_article_slug(path)
+    course_hub = slug is None
+    if course_hub and (
+        not re.fullmatch(r"/[a-z0-9]+(?:-[a-z0-9]+)*-start/", path) or source_parts.query
+    ):
         return False
+    parent = destination_articles.parent if course_hub else destination_articles
+    bundle = parent / (path.strip("/") if course_hub else slug)
     try:
-        articles = destination_articles.resolve(strict=True)
-        bundle = destination_articles / slug
-        if bundle.is_symlink() or not bundle.is_dir() or bundle.resolve(strict=True).parent != articles:
+        if (
+            bundle.is_symlink() or not bundle.is_dir()
+            or bundle.resolve(strict=True).parent != parent.resolve(strict=True)
+            or (course_hub and any(bundle.glob("_index.*")))
+            or (course_hub and any(parent.glob("_index.*")))
+        ):
             return False
     except OSError:
         return False
@@ -1948,8 +1972,8 @@ def cross_article_fragment_targets_match(
     target_path = bundle / f"index.{locale}.md"
     if any(path.is_symlink() for path in (source_path, target_path)):
         return False
-    source_body = published_article_leaf_body(source_path, slug)
-    target_body = published_article_leaf_body(target_path, slug)
+    source_body = published_fragment_leaf_body(source_path, path, course_hub=course_hub)
+    target_body = published_fragment_leaf_body(target_path, path, course_hub=course_hub)
     if source_body is None or target_body is None:
         return False
 
@@ -2090,7 +2114,7 @@ def localized_link_targets_match(
         except ValueError:
             return False
         if (
-            not aligned_headings or source_parts.scheme or source_parts.netloc
+            source_parts.scheme or source_parts.netloc
             or target_parts.scheme or target_parts.netloc
             or source_parts.query != target_parts.query
             or not source_parts.fragment or not target_parts.fragment
@@ -2099,16 +2123,14 @@ def localized_link_targets_match(
         source_fragment = unquote(source_parts.fragment)
         target_fragment = unquote(target_parts.fragment)
         if not source_parts.path and not target_parts.path:
-            if target_by_source_id.get(source_fragment) == target_fragment:
+            if aligned_headings and target_by_source_id.get(source_fragment) == target_fragment:
                 continue
             return False
         if (
             destination_articles is not None
             and locale is not None
-            and source_url.startswith("/articles/")
-            and target_url.startswith("/articles/")
-            and source_parts.path == target_parts.path
-            and cross_article_fragment_targets_match(
+            and (aligned_headings or not source_parts.path.startswith("/articles/"))
+            and cross_page_fragment_targets_match(
                 source_parts, target_parts, locale, destination_articles
             )
         ):

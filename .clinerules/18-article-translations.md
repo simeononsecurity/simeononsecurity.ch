@@ -1018,6 +1018,11 @@ test blocking identical English bodies despite localized filenames and front mat
   requested-locale leaf files and aligned generated headings. Strict checks
   still block changed paths or queries, unresolved destinations, changed
   external or noncanonical links and changed explicit heading IDs.
+- Course hub fragments follow the same heading comparison for canonical
+  root-relative `/<course>-start/` links without queries. Both hub editions
+  must declare `course_landing: true`. The hub heading evidence only clears
+  the target URL difference. Review heading or list mismatches in the linking
+  lesson separately.
 - For an English-only destination, change the root-relative URL to the same
   path on `https://simeononsecurity.com` and identify English in the
   localized link label. The strict structure checker accepts this change
