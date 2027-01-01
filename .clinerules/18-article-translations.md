@@ -699,6 +699,9 @@ Latin product names, fixed identifiers, literal data and runtime output.
 
 #### Headings and glossary
 
+- The heading-copy screen compares visible labels. It ignores a trailing
+  explicit heading ID such as `{#find-code-owner}`. Preserve existing IDs
+  and continue verifying incoming fragments in rendered Hugo output.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.

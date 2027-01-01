@@ -2489,6 +2489,15 @@ class FencedProseTests(unittest.TestCase):
     def test_flags_short_generic_heading_copies(self):
         self.assertEqual(copied_english_headings("## Switches", "## Switches"), ["switches"])
 
+    def test_explicit_heading_ids_do_not_count_as_visible_english(self):
+        source = "## Find the code owner {#find-code-owner}"
+        localized = "## Trouver le responsable {#find-code-owner}"
+        unchanged = "## Find the code owner {#owner-review}"
+
+        self.assertEqual(copied_english_headings(source, localized), [])
+        self.assertEqual(copied_english_headings(source, unchanged), ["find the code owner"])
+        self.assertEqual(hugo_github_heading_ids(localized), [("find-code-owner", True)])
+
     def test_blocks_an_unchanged_english_acronym_expansion(self):
         source = "- **BaaS**: Backend as a Service\n"
         unchanged = "- **BaaS**: Backend as a Service\n"

@@ -1827,13 +1827,17 @@ def normalize_underlined_headings(text: str, *, final_line_only: bool = False) -
     return "".join(parts)
 
 
+EXPLICIT_HEADING_ID = re.compile(r"\s*\{#([^}\s]+)\}\s*$")
+
+
 def markdown_headings(text: str) -> list[tuple[int, str]]:
     """Return Markdown heading levels and normalized visible labels."""
     text = normalize_underlined_headings(text)
     text = re.sub(r"(?s)(`{3,}|~{3,}).*?\1", " ", text)
     headings = []
     for match in re.finditer(r"(?m)^\s{0,3}(#{1,6})[ \t]+(.+?)\s*#*\s*$", text):
-        label = re.sub(r"!?(?:\[([^\]]*)\]\([^)]*\))", r"\1", match.group(2))
+        heading = EXPLICIT_HEADING_ID.sub("", match.group(2))
+        label = re.sub(r"!?(?:\[([^\]]*)\]\([^)]*\))", r"\1", heading)
         headings.append((len(match.group(1)), normalize(label)))
     return headings
 
@@ -1847,7 +1851,7 @@ def hugo_github_heading_ids(text: str) -> list[tuple[str, bool]]:
     seen: dict[str, int] = {}
     for match in re.finditer(r"(?m)^\s{0,3}(#{1,6})[ \t]+(.+?)\s*#*\s*$", text):
         raw_heading = match.group(2)
-        explicit = re.search(r"\s*\{#([^}\s]+)\}\s*$", raw_heading)
+        explicit = EXPLICIT_HEADING_ID.search(raw_heading)
         if explicit:
             result.append((explicit.group(1), True))
             continue
