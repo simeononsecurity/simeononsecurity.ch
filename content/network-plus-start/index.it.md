@@ -38,7 +38,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Grafica informativa con nodi di rete interconnessi che illustra i livelli del modello OSI e le loro funzioni. Ogni livello è colorato ed etichettato, creando una guida visiva per comprendere i livelli e le loro interazioni." caption="Orientarsi tra i livelli di rete: guida visiva ai fondamenti del modello OSI." >}}
 
-### [Tracciamento dei pacchetti OSI e progettazione di rete](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduzione-ai-fondamenti-delle-reti}
+### [tracciamento dei pacchetti OSI e reti virtuali](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduzione-ai-fondamenti-delle-reti}
 
 - Introduzione all'importanza dei fondamenti delle reti
 - Panoramica del modello OSI e dei concetti di incapsulamento
@@ -53,6 +53,8 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Comprensione dell'ambito e dei casi d'uso tipici di ogni tipo di rete
 - Differenza tra reti client-server e peer-to-peer
 - Seguire ICMP e HTTP attraverso un router, verificare il ripristino del collegamento e confrontare progetti di rete moderni
+
+[Individua una VLAN errata sullo switch virtuale](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Cavi, connettori e indirizzamento IP (in inglese)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cavi-connettori-e-indirizzamento-ip}
 

@@ -38,7 +38,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un grafic informativ care afișează noduri de rețea interconectate și ilustrează straturile modelului OSI și funcțiile lor. Fiecare strat are un cod de culoare și o etichetă, creând un ghid vizual pentru înțelegerea straturilor și a interacțiunilor lor." caption="Parcurgerea straturilor de rețea: un ghid vizual al fundamentelor modelului OSI." >}}
 
-### [Urmărirea pachetelor OSI și proiectarea rețelelor](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducere-în-fundamentele-rețelisticii}
+### [urmărirea pachetelor OSI și rețele virtuale](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducere-în-fundamentele-rețelisticii}
 
 - Introducere în importanța fundamentelor rețelisticii
 - Prezentare generală a modelului OSI și a conceptelor de încapsulare
@@ -53,6 +53,8 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Înțelegerea sferei și a cazurilor de utilizare tipice pentru fiecare tip de rețea
 - Diferențierea între rețelele client-server și peer-to-peer
 - Urmărirea ICMP și HTTP printr-un router, verificarea restabilirii legăturii și compararea proiectelor de rețea moderne
+
+[Identifică o atribuire VLAN greșită](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Cabluri, conectori și adresare IP (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabluri-conectori-și-adresare-ip}
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : Suivi des paquets OSI et conception réseau"
+title: "CompTIA Network+ N10-009 : suivi des paquets OSI et réseaux virtuels"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Suivez ICMP et HTTP sur un routeur, vérifiez le rétablissement d’une liaison et comparez les architectures pour le N10-009."
+description: "Diagnostiquez un trajet de commutation virtuelle à partir des relevés VLAN. Suivez ICMP et HTTP sur un routeur, vérifiez le rétablissement d’une liaison et comparez les architectures pour le N10-009."
 genre: ["Technologie", "Mise en réseau", "Infrastructure informatique", "Architecture du réseau", "Informatique", "Communication de données", "Technologie de l'information", "Sécurité des réseaux", "Gestion du réseau", "Internet"]
 tags: ["principes fondamentaux de la mise en réseau", "Modèle OSI", "topologies de réseaux", "types de réseaux", "encapsulation des données", "couches du réseau", "topologie du maillage", "topologie en étoile", "topologie du bus", "topologie en anneau", "topologie hybride", "réseau peer-to-peer", "réseau client-serveur", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hyperviseur", "liens satellites", "DSL", "internet par câble", "ligne louée", "métro-optique"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Un **réseau de stockage (SAN)** est un réseau spécialisé conçu à des fins 
 
 Les technologies de virtualisation ont révolutionné la façon dont les réseaux sont conçus et gérés. Voici quelques concepts de réseaux virtuels :
 
-### vSwitch
+### Commutateur virtuel (vSwitch) {#vswitch}
 
 Un **vSwitch**, ou commutateur virtuel, est un commutateur réseau logiciel qui fonctionne dans un environnement virtualisé, tel qu'un hyperviseur. Il permet la communication entre les machines virtuelles (VM) et les connecte au réseau physique.
 
@@ -159,6 +159,12 @@ Une **carte d'interface réseau virtuelle (vNIC)** est une carte d'interface ré
 ### Hyperviseur
 
 Un **hyperviseur** est une couche logicielle qui permet la création et la gestion de machines virtuelles. Il fournit une abstraction matérielle, permettant à plusieurs machines virtuelles de fonctionner sur un seul serveur physique.
+
+### Repérer une mauvaise affectation VLAN sur un commutateur virtuel {#find-virtual-switch-vlan-mismatch}
+
+Analysez ces relevés fournis, sans simulateur. Le commutateur virtuel du laboratoire ne dispose pas de liaison physique montante. Deux machines virtuelles du `VLAN 20` communiquent. Une troisième utilise le même sous-réseau IPv4, mais se trouve dans le `VLAN 30` et ne les atteint pas. Le laboratoire ne route pas le trafic entre ces VLAN.
+
+Comparez le raccordement de l’interface virtuelle de la troisième machine à son affectation approuvée au `VLAN 20`. Après une correction approuvée, vérifiez que les machines prévues communiquent et qu’une autre machine du `VLAN 30` reste isolée. Le trajet sur le même hôte fonctionne ici sans liaison physique montante. [Guide du NIST sur la segmentation des réseaux virtuels](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Liens vers les fournisseurs
 

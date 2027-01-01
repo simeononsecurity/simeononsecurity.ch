@@ -38,7 +38,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="परस्पर जुड़े नेटवर्क नोड्स दिखाने वाला एक जानकारीपूर्ण ग्राफ़िक, जो OSI मॉडल की परतों और उनके कार्यों को दर्शाता है। हर परत रंग-कोडित और लेबल की गई है, जिससे परतों और उनकी परस्पर क्रियाओं को समझने का दृश्य मार्गदर्शन बनता है।" caption="नेटवर्क परतों को समझना: OSI मॉडल की मूल बातों का दृश्य मार्गदर्शन।" >}}
 
-### [OSI पैकेट ट्रेसिंग और नेटवर्क डिज़ाइन](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#नटवरकग-मल-बत-क-परचय}
+### [OSI पैकेट ट्रेसिंग और वर्चुअल नेटवर्क](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#नटवरकग-मल-बत-क-परचय}
 
 - नेटवर्किंग मूल बातों के महत्व का परिचय
 - OSI मॉडल और एनकैप्सुलेशन अवधारणाओं का अवलोकन
@@ -53,6 +53,8 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - हर नेटवर्क प्रकार के दायरे और सामान्य उपयोग की समझ
 - क्लाइंट-सर्वर और पीयर-टू-पीयर नेटवर्क में अंतर
 - राउटर पर ICMP और HTTP का सफ़र देखें, लिंक की बहाली जाँचें और नेटवर्क डिज़ाइन की तुलना करें
+
+[वर्चुअल स्विच पर बेमेल VLAN पहचानें](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#कबल-कनकटर-और-ip-एडरसग}
 

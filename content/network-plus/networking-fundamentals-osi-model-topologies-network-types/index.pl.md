@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Śledzenie pakietów OSI i projektowanie sieci"
+title: "CompTIA Network+ N10-009: śledzenie pakietów OSI i sieci wirtualne"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Prześledź ICMP i HTTP przez router, sprawdź przywrócenie łącza i porównaj nowoczesne projekty sieci przed egzaminem N10-009."
+description: "Rozpoznaj problem na przełączniku wirtualnym z użyciem danych VLAN. Prześledź ICMP i HTTP przez router, sprawdź przywrócenie łącza i porównaj nowoczesne projekty sieci przed egzaminem N10-009."
 genre: ["Technologia", "Tworzenie sieci", "Infrastruktura IT", "Architektura sieci", "Informatyka", "Transmisja danych", "Technologia informacyjna", "Bezpieczeństwo sieci", "Zarządzanie siecią", "Internet"]
 tags: ["podstawy sieci", "Model OSI", "topologie sieci", "typy sieci", "enkapsulacja danych", "warstwy sieci", "Topologia siatki", "topologia gwiazdy", "topologia magistrali", "topologia pierścienia", "topologia hybrydowa", "sieć peer-to-peer", "sieć klient-serwer", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hiperwizor", "łącza satelitarne", "DSL", "internet kablowy", "linia dzierżawiona", "metro-optyczny"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Sieć SAN (Storage Area Network) jest wyspecjalizowaną siecią przeznaczoną do
 
 Technologie wirtualizacji zrewolucjonizowały sposób projektowania i zarządzania sieciami. Oto kilka koncepcji sieci wirtualnych:
 
-### vSwitch
+### Przełącznik wirtualny (vSwitch) {#vswitch}
 
 **vSwitch**, czyli wirtualny przełącznik, to oparty na oprogramowaniu przełącznik sieciowy, który działa w zwirtualizowanym środowisku, takim jak hiperwizor. Umożliwia on komunikację między maszynami wirtualnymi (VM) i łączy je z siecią fizyczną.
 
@@ -159,6 +159,12 @@ Technologie wirtualizacji zrewolucjonizowały sposób projektowania i zarządzan
 ### Hiperwizor
 
 **Hiperwizor** to warstwa oprogramowania, która umożliwia tworzenie i zarządzanie maszynami wirtualnymi. Zapewnia abstrakcję sprzętową, umożliwiając uruchamianie wielu maszyn wirtualnych na jednym serwerze fizycznym.
+
+### Znajdź nieprawidłowe przypisanie VLAN na przełączniku wirtualnym {#find-virtual-switch-vlan-mismatch}
+
+Wykonaj ćwiczenie na dostarczonych zapisach, bez symulatora. Przełącznik wirtualny w laboratorium nie ma fizycznego łącza nadrzędnego. Dwie maszyny wirtualne w `VLAN 20` komunikują się. Trzecia korzysta z tej samej podsieci IPv4, ale jest podłączona do `VLAN 30` i nie może się z nimi połączyć. Laboratorium nie zapewnia routingu między tymi VLAN-ami.
+
+Porównaj podłączenie wirtualnego interfejsu trzeciej maszyny z zatwierdzonym przydziałem do `VLAN 20`. Po zatwierdzonej korekcie sprawdź komunikację właściwych maszyn. Potwierdź, że osobna maszyna pozostawiona w `VLAN 30` nadal nie może się z nimi połączyć. Ścieżka w obrębie tego hosta działa bez fizycznego łącza nadrzędnego. [Przewodnik NIST po segmentacji sieci wirtualnych](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Linki do dostawców
 

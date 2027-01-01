@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Urmărirea pachetelor OSI și proiectarea rețelelor"
+title: "CompTIA Network+ N10-009: urmărirea pachetelor OSI și rețele virtuale"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Urmărește ICMP și HTTP printr-un router, verifică restabilirea unei legături și compară proiecte de rețea pentru N10-009."
+description: "Diagnostichează o cale pe comutatorul virtual folosind dovezi despre VLAN. Urmărește ICMP și HTTP printr-un router, verifică restabilirea unei legături și compară proiecte de rețea pentru N10-009."
 genre: ["Tehnologie", "Rețea", "Infrastructura IT", "Arhitectura de rețea", "Informatică", "Comunicarea datelor", "Tehnologia informației", "Securitatea rețelelor", "Managementul rețelei", "Internet"]
 tags: ["fundamentele rețelelor", "Modelul OSI", "topologii de rețea", "tipuri de rețele", "încapsularea datelor", "straturi de rețea", "topologie de plasă", "topologie în stea", "topologie bus", "topologie în inel", "topologie hibridă", "rețea peer-to-peer", "rețea client-server", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervizor", "legături prin satelit", "DSL", "internet prin cablu", "linie închiriată", "metro-optic"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ O **rețea de stocare (SAN)** este o rețea specializată concepută în scopuri
 
 Tehnologiile de virtualizare au revoluționat modul în care sunt proiectate și gestionate rețelele. Iată câteva concepte de rețea virtuală:
 
-### vSwitch
+### Comutator virtual (vSwitch) {#vswitch}
 
 Un **vSwitch**, sau comutator virtual, este un comutator de rețea bazat pe software care funcționează într-un mediu virtualizat, cum ar fi un hipervizor. Acesta permite comunicarea între mașinile virtuale (VM) și le conectează la rețeaua fizică.
 
@@ -159,6 +159,12 @@ O **carte de interfață de rețea virtuală (vNIC)** este o placă de interfaț
 ### Hypervisor
 
 Un **hipervizor** este un strat software care permite crearea și gestionarea mașinilor virtuale. Acesta asigură abstractizarea hardware, permițând rularea mai multor mașini virtuale pe un singur server fizic.
+
+### Identifică atribuirea VLAN greșită pe un comutator virtual {#find-virtual-switch-vlan-mismatch}
+
+Rezolvă cazul folosind fișele furnizate, fără simulator. Comutatorul virtual din laborator nu are legătură fizică ascendentă. Două mașini virtuale din `VLAN 20` comunică. O a treia folosește aceeași subrețea IPv4, dar este conectată la `VLAN 30` și nu ajunge la celelalte. În laborator nu există rutare între aceste VLAN-uri.
+
+Compară conectarea interfeței virtuale a celei de-a treia mașini cu atribuirea aprobată la `VLAN 20`. După o corecție aprobată, verifică dacă mașinile prevăzute comunică și dacă un dispozitiv separat din `VLAN 30` rămâne izolat. În acest laborator, calea din aceeași gazdă funcționează fără legătură fizică ascendentă. [Ghidul NIST privind segmentarea rețelelor virtuale](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Legături cu furnizorii
 

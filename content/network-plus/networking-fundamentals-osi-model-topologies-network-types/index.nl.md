@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI-pakketanalyse en netwerkontwerp"
+title: "CompTIA Network+ N10-009: OSI-pakkettracering en virtuele netwerken"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Volg ICMP en HTTP via een router, controleer herstel van een uplink en vergelijk moderne netwerkontwerpen voor N10-009."
+description: "Diagnosticeer een pad via de virtuele switch met VLAN-gegevens. Volg ICMP en HTTP via een router, controleer herstel van een uplink en vergelijk moderne netwerkontwerpen voor N10-009."
 genre: ["Technologie", "Netwerken", "IT-infrastructuur", "Netwerkarchitectuur", "Informatica", "Datacommunicatie", "Informatie Technologie", "Netwerkbeveiliging", "Netwerkbeheer", "Internet"]
 tags: ["netwerkbeginselen", "OSI-model", "netwerktopologieën", "netwerktypes", "gegevensinkapseling", "netwerklagen", "netwerktopologie", "stertopologie", "bustopologie", "ringtopologie", "hybride topologie", "peer-to-peer netwerk", "client-server-netwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "KAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellietverbindingen", "DSL", "kabelinternet", "huurlijn", "metro-optisch"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen 
 
 Virtualisatietechnologieën hebben een revolutie teweeggebracht in de manier waarop netwerken worden ontworpen en beheerd. Hier zijn enkele virtuele netwerkconcepten:
 
-### vSwitch
+### Virtuele switch (vSwitch) {#vswitch}
 
 Een **vSwitch**, of virtuele switch, is een op software gebaseerde netwerkswitch die binnen een gevirtualiseerde omgeving werkt, zoals een hypervisor. Het maakt communicatie tussen virtuele machines (VM's) mogelijk en verbindt ze met het fysieke netwerk.
 
@@ -159,6 +159,12 @@ Een **virtuele netwerkinterfacekaart (vNIC)** is een gevirtualiseerde netwerkint
 ### Hypervisor
 
 Een **hypervisor** is een softwarelaag die het creëren en beheren van virtuele machines mogelijk maakt. Het biedt hardware-abstractie, waardoor meerdere VM's op één fysieke server kunnen draaien.
+
+### Vind een verkeerde VLAN-toewijzing op een virtuele switch {#find-virtual-switch-vlan-mismatch}
+
+Gebruik deze gegevens voor een oefening zonder simulator. De virtuele switch in het lab heeft geen fysieke uplink. Twee virtuele machines in `VLAN 20` bereiken elkaar. Een derde gebruikt hetzelfde IPv4-subnet, maar is aangesloten op `VLAN 30` en bereikt de andere machines niet. Er is geen routering tussen deze VLAN’s in het lab.
+
+Vergelijk de aansluiting van de virtuele netwerkinterface van de derde machine met haar goedgekeurde toewijzing aan `VLAN 20`. Controleer na een goedgekeurde correctie of de bedoelde machines communiceren en of een apart systeem in `VLAN 30` nog steeds geïsoleerd is. Op dezelfde host werkt dit pad zonder fysieke uplink. [NIST-richtlijn voor de segmentatie van virtuele netwerken](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Provider koppelingen
 

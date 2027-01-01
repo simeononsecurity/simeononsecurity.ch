@@ -38,7 +38,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Um gráfico informativo que mostra nós de rede interconectados e ilustra as camadas do modelo OSI e suas funções. Cada camada tem código de cor e rótulo, formando um guia visual para entender as camadas e suas interações." caption="Navegando pelas camadas de rede: um guia visual dos fundamentos do modelo OSI." >}}
 
-### [Rastreamento de pacotes no modelo OSI e projeto de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introdução-aos-fundamentos-de-redes}
+### [rastreamento de pacotes OSI e redes virtuais](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introdução-aos-fundamentos-de-redes}
 
 - Introdução à importância dos fundamentos de redes
 - Visão geral do modelo OSI e dos conceitos de encapsulamento
@@ -53,6 +53,8 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Entendimento do escopo e dos casos de uso típicos de cada tipo de rede
 - Diferenciação entre redes cliente-servidor e ponto a ponto
 - Rastrear ICMP e HTTP por um roteador, verificar a recuperação do enlace e comparar projetos de redes modernas
+
+[Identifique uma VLAN incorreta no comutador virtual](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabos-conectores-e-endereçamento-ip}
 

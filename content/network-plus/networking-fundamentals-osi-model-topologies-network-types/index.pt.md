@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Rastreamento de pacotes no modelo OSI e projeto de redes"
+title: "CompTIA Network+ N10-009: rastreamento de pacotes OSI e redes virtuais"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Rastreie ICMP e HTTP em um roteador, comprove a recuperação do enlace e escolha projetos de rede para a prova N10-009."
+description: "Diagnostique um caminho no comutador virtual com evidências de VLAN. Rastreie ICMP e HTTP em um roteador, comprove a recuperação do enlace e escolha projetos de rede para a prova N10-009."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Rastreamento de pacotes no modelo OSI e projeto de redes", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -159,6 +159,12 @@ A **virtualização de funções de rede (NFV)** executa funções como roteador
 ### Hipervisor
 
 Um **hipervisor** fornece recursos virtuais e administra máquinas virtuais. A abstração do hardware permite que várias máquinas compartilhem o servidor físico.
+
+### Identifique a VLAN incorreta em um comutador virtual {#find-virtual-switch-vlan-mismatch}
+
+Resolva o caso com os registros fornecidos, sem simulador. O comutador virtual do laboratório não tem enlace físico ascendente. Duas máquinas virtuais na `VLAN 20` se comunicam. Uma terceira usa a mesma sub-rede IPv4, mas está conectada à `VLAN 30` e não alcança as outras. O laboratório não roteia tráfego entre essas VLANs.
+
+Compare a conexão da interface virtual da terceira máquina com sua atribuição aprovada à `VLAN 20`. Após a correção aprovada, verifique a comunicação entre as máquinas previstas e confirme que outra máquina na `VLAN 30` continua isolada. Neste laboratório, o caminho no mesmo host funciona sem enlace físico ascendente. [Guia do NIST sobre segmentação de redes virtuais](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Conexões de provedores
 

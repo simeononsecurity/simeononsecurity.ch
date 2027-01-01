@@ -38,7 +38,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un gráfico informativo que muestra nodos de red interconectados e ilustra las capas del modelo OSI y sus funciones. Cada capa tiene un código de color y una etiqueta, lo que crea una guía visual para entender las capas y sus interacciones." caption="Recorrer las capas de red: una guía visual de los fundamentos del modelo OSI." >}}
 
-### [Rastreo de paquetes OSI y diseño de redes](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducción-a-los-fundamentos-de-redes}
+### [seguimiento de paquetes OSI y redes virtuales](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducción-a-los-fundamentos-de-redes}
 
 - Introducción a la importancia de los fundamentos de redes
 - Panorama del modelo OSI y los conceptos de encapsulación
@@ -53,6 +53,8 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Comprensión del alcance y los casos de uso típicos de cada tipo de red
 - Diferenciación entre redes cliente-servidor y entre pares
 - Rastrear ICMP y HTTP a través de un router, verificar la recuperación del enlace y comparar diseños de red modernos
+
+[Identifica una asignación de VLAN incorrecta](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Cables, conectores y direccionamiento IP (en inglés)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-conectores-y-direccionamiento-ip}
 

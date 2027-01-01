@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI-Paketanalyse und Netzwerkentwurf"
+title: "CompTIA Network+ N10-009: OSI-Paketverfolgung und virtuelle Netze"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verfolgen Sie ICMP und HTTP über einen Router, prüfen Sie die Wiederherstellung und wählen Sie Netzwerkentwürfe für N10-009."
+description: "Diagnostiziere den Pfad am virtuellen Switch anhand von VLAN-Nachweisen. Verfolgen Sie ICMP und HTTP über einen Router, prüfen Sie die Wiederherstellung und wählen Sie Netzwerkentwürfe für N10-009."
 genre: ["Technologie", "Vernetzung", "IT-Infrastruktur", "Netzarchitektur", "Informatik", "Datenkommunikation", "Informationstechnologie", "Netzwerksicherheit", "Netzwerk-Management", "Internet"]
 tags: ["Netzwerk-Grundlagen", "OSI-Modell", "Netzwerktopologien", "Netzwerktypen", "Datenkapselung", "Netzwerkschichten", "Maschentopologie", "Sterntopologie", "Bus-Topologie", "Ringtopologie", "Hybridtopologie", "Peer-to-Peer-Netzwerk", "Client-Server-Netzwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "Hypervisor", "Satellitenverbindungen", "DSL", "Kabelinternet", "Mietleitung", "metro-optisch"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Ein **Storage Area Network (SAN)** ist ein spezielles Netzwerk für Speicherzwec
 
 Virtualisierungstechnologien haben die Art und Weise, wie Netzwerke entworfen und verwaltet werden, revolutioniert. Hier sind einige Konzepte für virtuelle Netzwerke:
 
-### vSwitch
+### Virtueller Switch (vSwitch) {#vswitch}
 
 Ein **vSwitch** oder virtueller Switch ist ein softwarebasierter Netzwerk-Switch, der in einer virtualisierten Umgebung, z. B. einem Hypervisor, arbeitet. Er ermöglicht die Kommunikation zwischen virtuellen Maschinen (VMs) und verbindet sie mit dem physischen Netzwerk.
 
@@ -159,6 +159,12 @@ Eine **virtuelle Netzwerkschnittstellenkarte (vNIC)** ist eine virtualisierte Ne
 ### Hypervisor
 
 Ein **Hypervisor** ist eine Softwareschicht, die die Erstellung und Verwaltung von virtuellen Maschinen ermöglicht. Er bietet eine Abstraktion der Hardware, so dass mehrere virtuelle Maschinen auf einem einzigen physischen Server laufen können.
+
+### Eine falsche VLAN-Zuweisung am virtuellen Switch finden {#find-virtual-switch-vlan-mismatch}
+
+Bearbeite den Fall anhand der vorgegebenen Protokolle ohne Simulator. Der virtuelle Switch im Labor hat keinen physischen Uplink. Zwei virtuelle Maschinen in `VLAN 20` erreichen sich gegenseitig. Eine dritte verwendet dasselbe IPv4-Subnetz, hängt aber in `VLAN 30` und erreicht die anderen nicht. Im Labor gibt es kein Routing zwischen diesen VLANs.
+
+Vergleiche den Anschluss der virtuellen Netzwerkkarte der dritten Maschine mit ihrer freigegebenen Zuweisung zu `VLAN 20`. Prüfe nach der genehmigten Korrektur den Verkehr zwischen den vorgesehenen Maschinen. Bestätige, dass ein getrenntes System in `VLAN 30` sie weiterhin nicht erreicht. Der Pfad auf demselben Host benötigt hier keinen physischen Uplink. [NIST-Leitfaden zur Segmentierung virtueller Netze](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Anbieter-Links
 

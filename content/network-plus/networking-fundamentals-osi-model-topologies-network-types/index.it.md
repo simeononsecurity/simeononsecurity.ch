@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Tracciamento dei pacchetti OSI e progettazione di rete"
+title: "CompTIA Network+ N10-009: tracciamento dei pacchetti OSI e reti virtuali"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Segui ICMP e HTTP attraverso un router, verifica il ripristino di un collegamento e valuta progetti di rete per N10-009."
+description: "Diagnostica un percorso sullo switch virtuale tramite i dati VLAN. Segui ICMP e HTTP attraverso un router, verifica il ripristino di un collegamento e valuta progetti di rete per N10-009."
 genre: ["Tecnologia", "Collegamento in rete", "Infrastruttura IT", "Architettura di rete", "Informatica", "Comunicazione dati", "Tecnologia dell'informazione", "Sicurezza di rete", "Gestione della rete", "Internet"]
 tags: ["fondamenti di rete", "OSI model", "topologie di rete", "Tipi di rete", "incapsulamento dei dati", "Livelli di rete", "topologia di rete", "topologia a stella", "topologia bus", "topologia ad anello", "topologia ibrida", "rete peer-to-peer", "rete client-server", "LAN", "UOMO", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellite link", "DSL", "Internet via cavo", "linea affittata", "metro-ottico"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Il **Multipoint Generic Routing Encapsulation (mGRE)** è una tecnica utilizzata
 
 Le tecnologie di virtualizzazione hanno rivoluzionato il modo di progettare e gestire le reti. Ecco alcuni concetti di rete virtuale:
 
-### vSwitch
+### Switch virtuale (vSwitch) {#vswitch}
 
 Un **vSwitch**, o switch virtuale, è uno switch di rete basato su software che opera in un ambiente virtualizzato, come un hypervisor. Consente la comunicazione tra le macchine virtuali (VM) e le collega alla rete fisica.
 
@@ -159,6 +159,12 @@ La **Virtualizzazione delle funzioni di rete (NFV)** è un approccio che virtual
 ### Ipervisore
 
 Un **hypervisor** è un livello software che consente la creazione e la gestione di macchine virtuali. Fornisce l'astrazione dell'hardware, consentendo l'esecuzione di più macchine virtuali su un singolo server fisico.
+
+### Individua una VLAN errata sullo switch virtuale {#find-virtual-switch-vlan-mismatch}
+
+Analizza questi registri senza eseguire un simulatore. Lo switch virtuale del laboratorio non ha un collegamento fisico di uplink. Due macchine virtuali in `VLAN 20` comunicano. Una terza usa la stessa sottorete IPv4 ma è collegata a `VLAN 30`, quindi non le raggiunge. Il laboratorio non instrada il traffico tra queste VLAN.
+
+Confronta il collegamento dell’interfaccia virtuale della terza macchina con l’assegnazione approvata a `VLAN 20`. Dopo una correzione approvata, controlla che le macchine previste comunichino e che un altro dispositivo in `VLAN 30` resti isolato. In questo laboratorio il percorso sullo stesso host funziona senza uplink fisico. [Guida NIST alla segmentazione delle reti virtuali](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Link al provider
 

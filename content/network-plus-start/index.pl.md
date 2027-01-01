@@ -38,7 +38,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Przejrzysty graf przedstawiający połączone węzły sieci i warstwy modelu OSI wraz z ich funkcjami. Każda warstwa ma własny kolor i etykietę, co tworzy wizualny przewodnik po warstwach i ich wzajemnych relacjach." caption="Przechodzenie przez warstwy sieci: wizualny przewodnik po podstawach modelu OSI." >}}
 
-### [Śledzenie pakietów OSI i projektowanie sieci](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#wprowadzenie-do-podstaw-sieci}
+### [śledzenie pakietów OSI i sieci wirtualne](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#wprowadzenie-do-podstaw-sieci}
 
 - Wprowadzenie do znaczenia podstaw sieci
 - Omówienie modelu OSI i koncepcji enkapsulacji
@@ -53,6 +53,8 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Zrozumienie zasięgu i typowych zastosowań każdego typu sieci
 - Rozróżnienie sieci klient-serwer i sieci równorzędnych
 - Śledzenie ICMP i HTTP przez router, sprawdzenie naprawy łącza i porównanie nowoczesnych projektów sieci
+
+[Znajdź nieprawidłowe przypisanie VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Kable, złącza i adresowanie IP (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kable-złącza-i-adresowanie-ip}
 

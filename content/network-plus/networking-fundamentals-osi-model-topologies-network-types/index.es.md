@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Rastreo de paquetes OSI y diseño de redes"
+title: "CompTIA Network+ N10-009: seguimiento de paquetes OSI y redes virtuales"
 date: 2023-07-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Rastrea ICMP y HTTP a través de un router, comprueba la recuperación de un enlace y evalúa diseños de red para N10-009."
+description: "Diagnostica una ruta de conmutación virtual con evidencia de VLAN. Rastrea ICMP y HTTP a través de un router, comprueba la recuperación de un enlace y evalúa diseños de red para N10-009."
 genre: ["Tecnología", "Red", "Infraestructura informática", "Arquitectura de red", "Informática", "Comunicación de datos", "Tecnologías de la información", "Seguridad de las redes", "Gestión de redes", "Internet"]
 tags: ["fundamentos de redes", "Modelo OSI", "topologías de red", "tipos de red", "data encapsulation", "capas de red", "topología de malla", "topología en estrella", "topología de bus", "topología de anillo", "topología híbrida", "red de pares", "red cliente-servidor", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervisor", "enlaces por satélite", "DSL", "internet por cable", "línea arrendada", "metro-óptico"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ Una **red de área de almacenamiento (SAN)** es una red especializada diseñada 
 
 Las tecnologías de virtualización han revolucionado la forma de diseñar y gestionar las redes. He aquí algunos conceptos de red virtual:
 
-### vSwitch
+### Conmutador virtual (vSwitch) {#vswitch}
 
 Un **vSwitch**, o conmutador virtual, es un conmutador de red basado en software que opera dentro de un entorno virtualizado, como un hipervisor. Permite la comunicación entre máquinas virtuales (VMs) y las conecta a la red física.
 
@@ -159,6 +159,12 @@ Una **tarjeta de interfaz de red virtual (vNIC)** es una tarjeta de interfaz de 
 ### Hipervisor
 
 Un **hipervisor** es una capa de software que permite la creación y gestión de máquinas virtuales. Proporciona abstracción de hardware, permitiendo la ejecución de múltiples máquinas virtuales en un único servidor físico.
+
+### Identifica una asignación de VLAN incorrecta en un conmutador virtual {#find-virtual-switch-vlan-mismatch}
+
+Resuelve el caso con los registros facilitados, sin simulador. El conmutador virtual del laboratorio carece de enlace físico ascendente. Dos máquinas virtuales de `VLAN 20` se comunican. Una tercera utiliza la misma subred IPv4, pero está conectada a `VLAN 30` y no llega a las otras. En este laboratorio no hay enrutamiento entre esas VLAN.
+
+Compara la conexión de la interfaz virtual de la tercera máquina con su asignación aprobada a `VLAN 20`. Tras una corrección aprobada, comprueba la comunicación entre las máquinas previstas. Confirma que otro equipo en `VLAN 30` sigue aislado. En este laboratorio, la ruta dentro del mismo anfitrión funciona sin enlace físico ascendente. [Guía de NIST sobre segmentación de redes virtuales](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Enlaces de proveedores
 

@@ -38,7 +38,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Een informatieve afbeelding met onderling verbonden netwerkknooppunten die de lagen van het OSI-model en hun functies tonen. Elke laag heeft een eigen kleur en label, als visuele gids voor de lagen en hun onderlinge werking." caption="De netwerklagen doorgronden: een visuele gids voor de basis van het OSI-model." >}}
 
-### [OSI-pakketanalyse en netwerkontwerp](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#inleiding-tot-netwerkfundamenten}
+### [OSI-pakkettracering en virtuele netwerken](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#inleiding-tot-netwerkfundamenten}
 
 - Inleiding tot het belang van netwerkfundamenten
 - Overzicht van het OSI-model en encapsulatieconcepten
@@ -53,6 +53,8 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Reikwijdte en typische toepassingen per netwerktype
 - Het verschil tussen client-server- en peer-to-peernetwerken
 - ICMP en HTTP via een router volgen, herstel van de uplink controleren en moderne netwerkontwerpen vergelijken
+
+[Vind een verkeerde VLAN-toewijzing](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Kabels, connectoren en IP-adressering (in het Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabels-connectoren-en-ip-adressering}
 

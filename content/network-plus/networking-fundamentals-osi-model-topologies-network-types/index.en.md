@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI Packet Tracing and Network Design"
+title: "CompTIA Network+ N10-009: OSI Packet Tracing and Virtual Networks"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Trace ICMP and HTTP across a router, test an uplink failure, and choose modern network designs for CompTIA Network+ N10-009."
+description: "Diagnose a virtual switch path using VLAN evidence. Trace ICMP and HTTP across a router, test an uplink failure, and choose modern network designs for CompTIA Network+ N10-009."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "OSI and Modern Networks", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -144,7 +144,7 @@ A **storage area network (SAN)** is a specialized network designed for storage p
 
 Virtualization technologies have revolutionized the way networks are designed and managed. Here are some virtual network concepts:
 
-### vSwitch
+### Virtual switch (vSwitch) {#vswitch}
 
 A **vSwitch**, or virtual switch, is a software-based network switch that operates within a virtualized environment, such as a hypervisor. It enables communication between virtual machines (VMs) and connects them to the physical network.
 
@@ -159,6 +159,12 @@ A **virtual network interface card (vNIC)** is a virtualized network interface c
 ### Hypervisor
 
 A **hypervisor** is a software layer that enables the creation and management of virtual machines. It provides hardware abstraction, allowing multiple VMs to run on a single physical server.
+
+### Find the VLAN mismatch on a virtual switch {#find-virtual-switch-vlan-mismatch}
+
+Use these supplied records for a paper exercise. A virtual switch has no physical uplink in this lab. Two virtual machines on `VLAN 20` reach each other. A third, configured in the same IPv4 subnet, attaches to `VLAN 30` and cannot reach them. The lab has no routing between these VLANs.
+
+Compare the third machine’s virtual NIC attachment with its approved `VLAN 20` assignment. After an approved correction, verify the intended peers communicate. Confirm a separate peer that remains on `VLAN 30` still cannot reach them. The same-host path needs no physical uplink in this lab. [NIST guidance on virtual network segmentation](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Provider Links
 

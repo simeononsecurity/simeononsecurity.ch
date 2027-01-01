@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Seguiment de paquets OSI i disseny de xarxa"
+title: "CompTIA Network+ N10-009: traça de paquets OSI i xarxes virtuals"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Segueix ICMP i HTTP per un encaminador, comprova la recuperació d’un enllaç i tria dissenys de xarxa per al N10-009."
+description: "Diagnostica el camí d’un commutador virtual amb proves de VLAN. Segueix ICMP i HTTP per un encaminador, comprova la recuperació d’un enllaç i tria dissenys de xarxa per al N10-009."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Seguiment de paquets OSI i disseny de xarxa", "Laboratori de xarxa", "Diagnòstic de xarxes", "Preparació de l’examen"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -159,6 +159,12 @@ La **virtualització de funcions de xarxa (NFV)** executa encaminadors, tallafoc
 ### Hipervisor
 
 Un **hipervisor** assigna recursos i administra màquines virtuals. L’abstracció del maquinari permet que diverses màquines comparteixin un servidor físic.
+
+### Localitza una assignació de VLAN incorrecta en un commutador virtual {#find-virtual-switch-vlan-mismatch}
+
+Resol aquest cas amb els registres facilitats, sense simulador. El commutador virtual del laboratori no té enllaç físic de pujada. Dues màquines virtuals a `VLAN 20` es comuniquen. Una tercera, a la mateixa subxarxa IPv4, es connecta a `VLAN 30` i no les pot contactar. El laboratori no encamina trànsit entre aquestes VLAN.
+
+Compara la connexió de la interfície virtual de la tercera màquina amb l’assignació aprovada a `VLAN 20`. Després d’una correcció aprovada, comprova la comunicació entre les màquines previstes. Confirma que una altra màquina a `VLAN 30` continua aïllada. En aquest laboratori, el camí dins del mateix amfitrió funciona sense enllaç físic. [Guia del NIST sobre segmentació de xarxes virtuals](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
 ## Connexions dels operadors
 

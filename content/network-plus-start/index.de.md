@@ -38,7 +38,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Eine informative Grafik mit verbundenen Netzwerkknoten, die die Schichten des OSI-Modells und ihre Funktionen zeigt. Jede Schicht ist farbcodiert und beschriftet und dient als visueller Leitfaden zum Verständnis der Schichten und ihrer Wechselwirkungen." caption="Durch die Netzwerkschichten navigieren: ein visueller Leitfaden zu den Grundlagen des OSI-Modells." >}}
 
-### [OSI-Paketanalyse und Netzwerkentwurf](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#einführung-in-netzwerkgrundlagen}
+### [OSI-Paketverfolgung und virtuelle Netze](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#einführung-in-netzwerkgrundlagen}
 
 - Einführung in die Bedeutung von Netzwerkgrundlagen
 - Überblick über das OSI-Modell und Kapselungskonzepte
@@ -53,6 +53,8 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Umfang und typische Einsatzfälle der einzelnen Netzwerktypen
 - Unterschied zwischen Client-Server- und Peer-to-Peer-Netzen
 - ICMP und HTTP über einen Router verfolgen, die Wiederherstellung des Uplinks prüfen und moderne Netzwerkentwürfe vergleichen
+
+[Eine falsche VLAN-Zuweisung am virtuellen Switch finden](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabel-steckverbinder-und-ip-adressierung}
 

@@ -38,7 +38,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un graphique informatif présentant des nœuds réseau interconnectés et illustrant les couches du modèle OSI et leurs fonctions. Chaque couche est codée par couleur et étiquetée, ce qui forme un guide visuel pour comprendre les couches et leurs interactions." caption="Parcourir les couches réseau : un guide visuel des fondamentaux du modèle OSI." >}}
 
-### [Suivi des paquets OSI et conception réseau](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduction-aux-fondamentaux-des-réseaux}
+### [suivi des paquets OSI et réseaux virtuels](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduction-aux-fondamentaux-des-réseaux}
 
 - Introduction à l'importance des fondamentaux des réseaux
 - Panorama du modèle OSI et des concepts d'encapsulation
@@ -53,6 +53,8 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Compréhension de la portée et des cas d'usage typiques de chaque type de réseau
 - Distinction entre les réseaux client-serveur et pair à pair
 - Suivre ICMP et HTTP sur un routeur, vérifier le rétablissement de la liaison et comparer des architectures réseau modernes
+
+[Repérer une mauvaise affectation VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Câbles, connecteurs et adressage IP (en anglais)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#câbles-connecteurs-et-adressage-ip}
 

@@ -38,7 +38,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਨੈੱਟਵਰਕ ਨੋਡ ਦਿਖਾਉਂਦਾ ਇੱਕ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਗ੍ਰਾਫਿਕ, ਜੋ OSI ਮਾਡਲ ਦੀਆਂ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ। ਹਰ ਪਰਤ ਰੰਗ-ਕੋਡਿਤ ਅਤੇ ਲੇਬਲ ਕੀਤੀ ਹੋਈ ਹੈ, ਜੋ ਪਰਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਪਸੀ ਤਾਲਮੇਲ ਨੂੰ ਸਮਝਣ ਲਈ ਇੱਕ ਦ੍ਰਿਸ਼ ਗਾਈਡ ਬਣਾਉਂਦੀ ਹੈ।" caption="ਨੈੱਟਵਰਕ ਪਰਤਾਂ ਨੂੰ ਸਮਝਣਾ: OSI ਮਾਡਲ ਦੀਆਂ ਬੁਨਿਆਦਾਂ ਦੀ ਦ੍ਰਿਸ਼ ਗਾਈਡ।" >}}
 
-### [OSI ਪੈਕੇਟ ਟ੍ਰੇਸਿੰਗ ਅਤੇ ਨੈੱਟਵਰਕ ਡਿਜ਼ਾਈਨ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ਨਟਵਰਕਗ-ਬਨਆਦ-ਦ-ਪਰਚ}
+### [OSI ਪੈਕੇਟਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਵਰਚੁਅਲ ਨੈੱਟਵਰਕ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ਨਟਵਰਕਗ-ਬਨਆਦ-ਦ-ਪਰਚ}
 
 - ਨੈੱਟਵਰਕਿੰਗ ਬੁਨਿਆਦਾਂ ਦੀ ਮਹੱਤਤਾ ਦਾ ਪਰਿਚੈ
 - OSI ਮਾਡਲ ਅਤੇ ਐਨਕੈਪਸੂਲੇਸ਼ਨ ਸੰਕਲਪਾਂ ਦਾ ਸੰਖੇਪ
@@ -53,6 +53,8 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਹਰ ਨੈੱਟਵਰਕ ਕਿਸਮ ਦਾ ਦਾਇਰਾ ਅਤੇ ਆਮ ਵਰਤੋਂ ਦੇ ਕੇਸ ਸਮਝਣਾ
 - ਕਲਾਇੰਟ-ਸਰਵਰ ਅਤੇ ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਫ਼ਰਕ
 - ਰਾਊਟਰ ਰਾਹੀਂ ICMP ਅਤੇ HTTP ਵੇਖੋ, ਲਿੰਕ ਦੀ ਬਹਾਲੀ ਜਾਂਚੋ ਅਤੇ ਆਧੁਨਿਕ ਨੈੱਟਵਰਕ ਡਿਜ਼ਾਈਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ
+
+[ਵਰਚੁਅਲ ਸਵਿੱਚ ਉੱਤੇ ਬੇਮੇਲ VLAN ਲੱਭੋ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ਕਬਲ-ਕਨਕਟਰ-ਅਤ-ip-ਐਡਰਸਗ}
 

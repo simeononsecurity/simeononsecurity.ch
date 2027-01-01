@@ -38,7 +38,7 @@ coverCaption: "Укрепите свою карьеру в сетях"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Информативный график с взаимосвязанными сетевыми узлами, показывающий уровни модели OSI и их функции. Каждый уровень имеет свой цвет и подпись, что создаёт наглядное руководство для понимания уровней и их взаимодействия." caption="Ориентирование в сетевых уровнях: наглядное руководство по основам модели OSI." >}}
 
-### [Трассировка пакетов OSI и проектирование сетей](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#введение-в-основы-сетей}
+### [трассировка пакетов OSI и виртуальные сети](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#введение-в-основы-сетей}
 
 - Введение в важность основ сетей
 - Обзор модели OSI и концепций инкапсуляции
@@ -53,6 +53,8 @@ coverCaption: "Укрепите свою карьеру в сетях"
 - Понимание масштаба и типичных вариантов применения каждого типа сети
 - Различение сетей клиент-сервер и одноранговых сетей
 - Трассировка ICMP и HTTP через маршрутизатор, проверка восстановления канала и сравнение современных сетевых решений
+
+[Найдите ошибочное назначение VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Кабели, разъёмы и IP-адресация (на английском)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#кабели-разъёмы-и-ip-адресация}
 

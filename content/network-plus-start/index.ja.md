@@ -38,7 +38,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="相互接続されたネットワークノードを表示し、OSIモデルの層とその機能を説明する情報図。各層は色分けしてラベル付けされ、層とその相互作用を理解するための視覚的なガイドになっています。" caption="ネットワーク層をたどる: OSIモデルの基礎を学ぶ視覚ガイド。" >}}
 
-### [OSIパケット追跡とネットワーク設計](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ネットワーキングの基礎入門}
+### [OSI パケット追跡と仮想ネットワーク](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#ネットワーキングの基礎入門}
 
 - ネットワーキングの基礎の重要性の紹介
 - OSIモデルとカプセル化の概念の概要
@@ -53,6 +53,8 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 各ネットワーク種別の範囲と典型的なユースケースの理解
 - クライアントサーバー型ネットワークとピアツーピア型ネットワークの違い
 - ルーターを通過するICMPとHTTPを追跡し、リンク復旧を確認し、現代のネットワーク方式を比較
+
+[仮想スイッチで VLAN 割り当ての違いを見つける](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ケーブルコネクターipアドレス指定}
 

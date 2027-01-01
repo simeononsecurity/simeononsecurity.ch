@@ -38,7 +38,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="رسم معلوماتي يعرض عقد شبكة مترابطة، يوضح طبقات نموذج OSI ووظائفها. كل طبقة مرمزة بلون وموسومة، ليشكل دليلاً بصرياً لفهم الطبقات وتفاعلها." caption="التنقل بين طبقات الشبكة: دليل بصري لأساسيات نموذج OSI." >}}
 
-### [تتبّع الحزم عبر نموذج OSI وتصميم الشبكات](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#مقدمة-في-أساسيات-الشبكات}
+### [تتبّع حزم OSI والشبكات الافتراضية](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#مقدمة-في-أساسيات-الشبكات}
 
 - مقدمة في أهمية أساسيات الشبكات
 - نظرة عامة على نموذج OSI ومفاهيم التغليف
@@ -53,6 +53,8 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - فهم النطاق وحالات الاستخدام النموذجية لكل نوع شبكة
 - التمييز بين شبكات الخادم والعميل وشبكات الند للند
 - تتبّع ICMP وHTTP عبر موجّه، والتحقق من استعادة الوصلة، ومقارنة تصاميم الشبكات الحديثة
+
+[حدّد تعيين VLAN غير المطابق على محوّل افتراضي](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#الكابلات-والموصلات-وعنونة-ip}
 

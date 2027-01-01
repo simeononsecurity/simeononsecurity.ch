@@ -38,7 +38,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="আন্তঃসংযুক্ত নেটওয়ার্ক নোড দেখানো একটি তথ্যবহুল গ্রাফিক, যা OSI মডেলের স্তর ও তাদের কাজ ব্যাখ্যা করে। প্রতিটি স্তর রঙে আলাদা ও লেবেলযুক্ত, যা স্তরগুলো ও তাদের পারস্পরিক ক্রিয়া বোঝার ভিজ্যুয়াল গাইড তৈরি করে।" caption="নেটওয়ার্ক স্তরগুলো বোঝা: OSI মডেলের মৌলিক বিষয়ের ভিজ্যুয়াল গাইড।" >}}
 
-### [OSI প্যাকেট অনুসরণ ও নেটওয়ার্ক নকশা](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#নটওযরক-মলক-বষযর-ভমক}
+### [OSI প্যাকেট অনুসরণ ও ভার্চুয়াল নেটওয়ার্ক](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#নটওযরক-মলক-বষযর-ভমক}
 
 - নেটওয়ার্কিং মৌলিক বিষয়ের গুরুত্বের ভূমিকা
 - OSI মডেল ও এনক্যাপসুলেশন ধারণার সংক্ষিপ্ত পরিচয়
@@ -53,6 +53,8 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - প্রতিটি নেটওয়ার্ক ধরনের পরিধি ও সাধারণ ব্যবহারের ক্ষেত্র বোঝা
 - ক্লায়েন্ট-সার্ভার ও পিয়ার-টু-পিয়ার নেটওয়ার্কের পার্থক্য
 - রাউটার দিয়ে ICMP ও HTTP অনুসরণ, লিংক পুনরুদ্ধার যাচাই এবং আধুনিক নেটওয়ার্ক নকশা তুলনা
+
+[ভার্চুয়াল সুইচে VLAN-এর অমিল খুঁজুন](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#কবল-কনকটর-ও-ip-ঠকন}
 

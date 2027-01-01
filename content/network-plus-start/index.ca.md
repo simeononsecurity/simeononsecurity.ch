@@ -38,7 +38,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="Un gràfic informatiu que mostra nodes de xarxa interconnectats i il·lustra les capes del model OSI i les seves funcions. Cada capa té un codi de color i una etiqueta, cosa que crea una guia visual per entendre les capes i les seves interaccions." caption="Recórrer les capes de xarxa: una guia visual dels fonaments del model OSI." >}}
 
-### [Seguiment de paquets OSI i disseny de xarxa](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducció-als-fonaments-de-xarxes}
+### [traça de paquets OSI i xarxes virtuals](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introducció-als-fonaments-de-xarxes}
 
 - Introducció a la importància dels fonaments de xarxes
 - Visió general del model OSI i dels conceptes d'encapsulació
@@ -53,6 +53,8 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Comprensió de l'abast i dels casos d'ús típics de cada tipus de xarxa
 - Diferència entre xarxes client-servidor i d'igual a igual
 - Seguiment d’ICMP i HTTP per un encaminador, comprovació de la recuperació de l’enllaç i comparació de dissenys de xarxa
+
+[Localitza una assignació de VLAN incorrecta](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
 ### [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-connectors-i-adreçament-ip}
 
