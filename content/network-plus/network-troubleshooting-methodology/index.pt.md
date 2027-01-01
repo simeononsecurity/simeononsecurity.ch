@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: diagnóstico de redes e verificação da recuperação"
+title: "CompTIA Network+ N10-009: Diagnóstico de rede e escopo da mudança"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Pratique o diagnóstico para N10-009 com hipóteses concorrentes, uma falha controlada de gateway e evidências de recuperação antes de fechar o chamado."
+description: "Teste uma hipótese, limite o reparo e verifique o serviço para usuários afetados e não afetados."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Método de diagnóstico", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Com a causa confirmada, **estabeleça um plano de ação** com os passos e recursos necessários. Avalie os **efeitos possíveis** para a rede e os usuários.
 
 A solução pode exigir uma mudança de configuração, troca de hardware ou atualização. Siga as **boas práticas**, as **regras aplicáveis** e os **padrões do setor**. Aplique **PCI DSS** aos sistemas de pagamento dentro do escopo e as obrigações de **HIPAA** ou **GDPR** pertinentes aos dados tratados. Registre os controles e verifique-os depois da mudança. [Requisitos do PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regra de segurança da HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artigo 32 do GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Planeje um reparo de escopo limitado e sua reversão {#plan-a-scoped-repair}
+
+O registro aprovado do laboratório mostra que um escopo DHCP entrega o resolvedor DNS incorreto. Um escopo vizinho no mesmo servidor ainda entrega o resolvedor aprovado. A equipe de suporte tem autorização para corrigir o escopo afetado. Quais usuários podem ser afetados por uma alteração em todo o servidor? Qual evidência exigiria a reversão?
+
+Registre o valor anterior da opção e o escopo afetado. Altere apenas esse escopo. Confira uma nova concessão, a resolução de nomes e a tarefa original do usuário. Repita o teste de serviço a partir do escopo não afetado. Se o serviço piorar ali, pare e siga a reversão aprovada. Registre os dois resultados antes de encerrar o chamado.
 
 ______
 

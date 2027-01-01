@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: diagnóstico de redes y verificación de la recuperación"
+title: "CompTIA Network+ N10-009: Diagnóstico de red y alcance del cambio"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Practica el diagnóstico para N10-009. Prueba hipótesis, corrige el fallo de puerta de enlace y verifica el servicio antes de cerrar el caso."
+description: "Comprueba una hipótesis, limita la reparación y verifica el servicio para usuarios afectados y no afectados."
 genre: ["Educación en TI", "Solución de problemas de red", "Certificación de redes", "Formación en TI", "Redes informáticas", "Competencias informáticas", "Conocimientos técnicos", "Profesionales de TI", "Conceptos de red", "Soporte de red"]
 tags: ["metodología de resolución de problemas de red", "problemas de red", "Profesionales informáticos", "Modelo OSI", "herramientas de red", "pasos para solucionar problemas", "rendimiento de la red", "Conocimientos informáticos", "resolución de problemas", "diagnóstico de redes", "documentar la resolución de problemas", "configuración de red", "colaboración entre usuarios", "normativa gubernamental", "normas del sector", "PCI DSS", "HIPAA", "GDPR", "documentación de la red", "mejora continua", "base de conocimientos de la red", "funcionalidad del sistema", "medidas preventivas", "optimización del rendimiento de la red", "herramientas de solución de problemas de red", "conectividad de red", "Curso de formación en TI", "proceso de solución de problemas de red", "técnicas de solución de problemas de red", "mejores prácticas de soporte de red", "guía de solución de problemas de red"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Con una teoría confirmada de la causa, el siguiente paso es **establecer un plan de acción** para resolver el problema. Este plan debe incluir los pasos, procedimientos y recursos necesarios para solucionar el problema. Es importante tener en cuenta los **efectos potenciales** de la solución propuesta sobre la red y sus usuarios.
 
 En algunos casos, la solución puede implicar realizar cambios de configuración, sustituir el hardware defectuoso o actualizar el firmware o el software. Es crucial seguir las **mejores prácticas** y adherirse a cualquier **normativa gubernamental** o **estándar industrial** relevante durante el proceso de resolución de problemas. Aplica **PCI DSS** a los sistemas de pago dentro de su alcance y las obligaciones de **HIPAA** o **RGPD** que correspondan a los datos. Documenta los controles y compruébalos después del cambio. [Requisitos de PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regla de seguridad de HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artículo 32 del RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Planifica una reparación acotada y su reversión {#plan-a-scoped-repair}
+
+El registro aprobado del laboratorio indica que un ámbito DHCP ofrece el resolutor DNS incorrecto. Un ámbito vecino del mismo servidor sigue ofreciendo el resolutor aprobado. El equipo de soporte tiene permiso para corregir el ámbito afectado. ¿A qué usuarios podría afectar un cambio en todo el servidor? ¿Qué evidencia justificaría una reversión?
+
+Registra el valor anterior de la opción y el ámbito afectado. Modifica solo ese ámbito. Comprueba una concesión nueva, la resolución de nombres y la tarea original del usuario. Repite la prueba del servicio desde el ámbito no afectado. Si el servicio empeora allí, detente y aplica la reversión aprobada. Registra ambos resultados antes de cerrar la incidencia.
 
 ______
 

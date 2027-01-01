@@ -259,6 +259,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - De oplossing toepassen of escaleren: het probleem verhelpen of zo nodig escaleren
 - De volledige werking van het systeem controleren: bevestigen dat het probleem is opgelost en preventieve maatregelen nemen
 - Bevindingen, acties, resultaten en lessen documenteren. Controleer of de gebruiker de oorspronkelijke taak voltooit voordat je de melding sluit.
+- [Plan een reparatie die je kunt terugdraaien](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Kabelconnectiviteitsproblemen oplossen (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#kabelconnectiviteitsproblemen-oplossen}
 - Veelvoorkomende kabelaspecten: doorvoer, snelheid en afstand

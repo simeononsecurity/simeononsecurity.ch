@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : diagnostic réseau et vérification du rétablissement"
+title: "CompTIA Network+ N10-009 : Diagnostic réseau et périmètre du changement"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Préparez N10-009 avec des hypothèses concurrentes et une panne contrôlée de passerelle. Vérifiez le rétablissement avant de clore le ticket."
+description: "Testez une hypothèse, limitez la correction et vérifiez le service pour les utilisateurs concernés et non concernés."
 genre: ["Enseignement des technologies de l'information", "Dépannage du réseau", "Certification de réseau", "Formation informatique", "Réseaux informatiques", "Compétences informatiques", "Connaissances techniques", "Professionnels de l'informatique", "Concepts de mise en réseau", "Soutien au réseau"]
 tags: ["méthodologie de dépannage des réseaux", "problèmes de réseau", "Professionnels de l'informatique", "Modèle OSI", "outils de réseau", "étapes de dépannage", "performance du réseau", "Compétences informatiques", "résolution de problèmes", "diagnostic du réseau", "documenter le dépannage", "configuration du réseau", "collaboration des utilisateurs", "les réglementations gouvernementales", "normes industrielles", "PCI DSS", "HIPAA", "GDPR", "documentation du réseau", "l'amélioration continue", "base de connaissances du réseau", "fonctionnalité du système", "mesures préventives", "optimisation des performances du réseau", "outils de dépannage du réseau", "connectivité du réseau", "Cours de formation en informatique", "processus de dépannage du réseau", "techniques de dépannage des réseaux", "meilleures pratiques en matière de soutien au réseau", "guide de dépannage du réseau"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 La théorie de la cause étant confirmée, l'étape suivante consiste à **établir un plan d'action** pour résoudre le problème. Ce plan doit inclure les étapes, les procédures et les ressources nécessaires pour résoudre le problème. Il est important de prendre en compte les **effets potentiels** de la solution proposée sur le réseau et ses utilisateurs.
 
 Dans certains cas, la résolution peut impliquer des changements de configuration, le remplacement de matériel défectueux ou la mise à jour de micrologiciels ou de logiciels. Il est essentiel de suivre les **meilleures pratiques** et d'adhérer à toutes les **réglementations gouvernementales** ou **normes industrielles** pertinentes au cours du processus de dépannage. Appliquez **PCI DSS** aux systèmes de paiement concernés et les obligations **HIPAA** ou **RGPD** applicables aux données. Consignez les contrôles requis et vérifiez-les après la modification. [Exigences de PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Règle de sécurité HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Article 32 du RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Planifier une correction limitée et son retour arrière {#plan-a-scoped-repair}
+
+Le relevé approuvé du laboratoire indique qu’une étendue DHCP distribue un mauvais résolveur DNS. Une étendue voisine sur le même serveur distribue toujours le résolveur approuvé. Le support est autorisé à corriger l’étendue touchée. Quels utilisateurs risquent d’être affectés par une modification du serveur entier ? Quel résultat déclencherait le retour arrière ?
+
+Consignez l’ancienne valeur de l’option et l’étendue touchée. Modifiez uniquement cette étendue. Vérifiez un nouveau bail, la résolution des noms et la tâche initiale de l’utilisateur. Répétez le test de service depuis l’étendue non touchée. Si le service s’y dégrade, arrêtez-vous et appliquez le retour arrière approuvé. Notez les deux résultats avant de fermer le ticket.
 
 ______
 

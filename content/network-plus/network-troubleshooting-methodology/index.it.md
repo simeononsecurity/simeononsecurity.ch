@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: diagnosi di rete e verifica del ripristino"
+title: "CompTIA Network+ N10-009: Diagnosi di rete e ambito della modifica"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Preparati a N10-009 con ipotesi concorrenti e un guasto controllato del gateway. Verifica il ripristino prima di chiudere il ticket."
+description: "Verifica un’ipotesi, limita la correzione e controlla il servizio per gli utenti coinvolti e per quelli non coinvolti."
 genre: ["Formazione IT", "Risoluzione dei problemi di rete", "Certificazione di rete", "Formazione IT", "Reti di computer", "Competenze informatiche", "Conoscenze tecniche", "Professionisti IT", "Concetti di rete", "Supporto di rete"]
 tags: ["metodologia di risoluzione dei problemi di rete", "problemi di rete", "Professionisti IT", "OSI model", "strumenti di rete", "Fasi di risoluzione dei problemi", "prestazioni della rete", "Competenze informatiche", "risoluzione dei problemi", "diagnostica di rete", "documentare la risoluzione dei problemi", "configurazione di rete", "collaborazione con gli utenti", "regolamenti governativi", "standard di settore", "PCI DSS", "HIPAA", "GDPR", "Documentazione di rete", "miglioramento continuo", "base di conoscenza della rete", "funzionalità del sistema", "misure preventive", "ottimizzazione delle prestazioni di rete", "Strumenti per la risoluzione dei problemi di rete", "connettività di rete", "Corso di formazione IT", "processo di risoluzione dei problemi di rete", "tecniche di risoluzione dei problemi di rete", "Le migliori pratiche di supporto alla rete", "Guida alla risoluzione dei problemi di rete"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Una volta confermata la teoria della causa, il passo successivo è quello di **stabilire un piano d'azione** per risolvere il problema. Questo piano deve includere le fasi, le procedure e le risorse necessarie per risolvere il problema. È importante considerare i **potenziali effetti** della soluzione proposta sulla rete e sui suoi utenti.
 
 In alcuni casi, la soluzione può comportare modifiche alla configurazione, la sostituzione dell'hardware difettoso o l'aggiornamento del firmware o del software. È fondamentale seguire le **migliori pratiche** e aderire a qualsiasi **regolamento governativo** o **standard industriale** pertinente durante il processo di risoluzione dei problemi. Applica **PCI DSS** ai sistemi di pagamento interessati e gli obblighi di **HIPAA** o **GDPR** pertinenti ai dati. Documenta i controlli richiesti e verificali dopo la modifica. [Requisiti PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regola di sicurezza HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Articolo 32 del GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Pianifica una correzione circoscritta e il suo ripristino {#plan-a-scoped-repair}
+
+Il registro approvato del laboratorio mostra che un ambito DHCP distribuisce il resolver DNS sbagliato. Un ambito vicino sullo stesso server distribuisce ancora il resolver approvato. L’assistenza è autorizzata a correggere l’ambito interessato. Quali utenti potrebbero risentire di una modifica all’intero server? Quale evidenza richiederebbe il ripristino?
+
+Registra il valore precedente dell’opzione e l’ambito interessato. Modifica solo quell’ambito. Controlla un nuovo lease, la risoluzione dei nomi e l’attività iniziale dell’utente. Ripeti il controllo del servizio dall’ambito non interessato. Se il servizio peggiora, fermati e usa la procedura di ripristino approvata. Registra entrambi i risultati prima di chiudere il ticket.
 
 ______
 

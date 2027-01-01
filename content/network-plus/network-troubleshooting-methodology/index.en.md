@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Troubleshooting and Recovery Verification"
+title: "CompTIA Network+ N10-009: Troubleshooting and Change Scope"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Practice N10-009 troubleshooting with competing theories, a controlled gateway fault, and evidence to verify recovery before closing a ticket."
+description: "Test a network hypothesis, limit a repair to the affected scope, and verify recovery for both affected and unaffected users."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Troubleshooting Method", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 With a confirmed theory of the cause, the next step is to **establish a plan of action** to resolve the problem. This plan should include the necessary steps, procedures, and resources required to fix the issue. It's important to consider the **potential effects** of the proposed solution on the network and its users.
 
 In some cases, the resolution may involve making configuration changes, replacing faulty hardware, or updating firmware or software. It's crucial to follow **best practices** and adhere to any relevant **government regulations** or **industry standards** during the troubleshooting process. Apply **PCI DSS** to in-scope payment-card systems and follow applicable **HIPAA** or **GDPR** obligations for the data involved. Record the required controls and verify their operation after the change. [PCI DSS requirements](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [GDPR Article 32](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Plan a scoped repair and its rollback {#plan-a-scoped-repair}
+
+The approved lab record shows one DHCP scope offering the wrong DNS resolver. A neighboring scope on the same server still offers the approved resolver. Support has permission to correct the affected scope. Which users could a server-wide change affect? What evidence would trigger a rollback?
+
+Record the old option value and the affected scope. Change only that scope. Check a fresh lease, name resolution, and the original user task. Repeat the same service check from the unaffected scope. If it regresses, stop and use the approved rollback. Record both test results before closing the ticket.
 
 ______
 

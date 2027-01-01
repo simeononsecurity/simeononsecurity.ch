@@ -259,6 +259,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Implemente a solução ou escale: corrigir o problema ou escalar conforme necessário
 - Verifique a funcionalidade completa do sistema: garantir que o problema foi resolvido e implementar medidas preventivas
 - Documente descobertas, ações, resultados e lições aprendidas. Confirme que o usuário concluiu a tarefa original antes de fechar o chamado.
+- [Planeje um reparo com reversão clara](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Solução de problemas de conectividade de cabos (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#solução-de-problemas-de-conectividade-de-cabos}
 - Considerações comuns sobre cabos: taxa de transferência, velocidade e distância

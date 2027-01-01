@@ -259,6 +259,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 解決策の実装またはエスカレーション: 問題の修正、必要に応じたエスカレーション
 - システム全体の機能の検証: 問題が解決したことの確認と予防策の実装
 - 調査結果、行動、結果、学んだ教訓の文書化。チケットを閉じる前に、利用者が当初の作業を完了できたことを確認します。
+- [切り戻し手順を含めて修正を計画する](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [ケーブル接続の問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#ケーブル接続の問題のトラブルシューティング}
 - 一般的なケーブルの考慮事項: スループット、速度、距離

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: diagnozowanie sieci i weryfikacja przywrócenia usługi"
+title: "CompTIA Network+ N10-009: Diagnozowanie sieci i zakres zmian"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Przećwicz konkurencyjne hipotezy i kontrolowaną usterkę bramy do N10-009. Zweryfikuj przywrócenie usługi przed zamknięciem zgłoszenia."
+description: "Sprawdź hipotezę, ogranicz naprawę i przetestuj usługę dla użytkowników objętych awarią i grupy kontrolnej."
 genre: ["Edukacja informatyczna", "Rozwiązywanie problemów z siecią", "Certyfikacja sieci", "Szkolenie IT", "Sieci komputerowe", "Umiejętności informatyczne", "Wiedza techniczna", "Specjaliści IT", "Koncepcje sieciowe", "Wsparcie sieciowe"]
 tags: ["metodologia rozwiązywania problemów z siecią", "problemy z siecią", "Specjaliści IT", "Model OSI", "narzędzia sieciowe", "kroki rozwiązywania problemów", "wydajność sieci", "Umiejętności informatyczne", "rozwiązywanie problemów", "diagnostyka sieci", "dokumentowanie rozwiązywania problemów", "konfiguracja sieci", "współpraca użytkowników", "regulacje rządowe", "standardy branżowe", "PCI DSS", "HIPAA", "RODO", "dokumentacja sieciowa", "ciągłe doskonalenie", "sieciowa baza wiedzy", "funkcjonalność systemu", "środki zapobiegawcze", "optymalizacja wydajności sieci", "narzędzia do rozwiązywania problemów z siecią", "łączność sieciowa", "Szkolenie IT", "proces rozwiązywania problemów z siecią", "techniki rozwiązywania problemów z siecią", "najlepsze praktyki wsparcia sieciowego", "przewodnik rozwiązywania problemów z siecią"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Mając potwierdzoną teorię przyczyny, następnym krokiem jest **ustalenie planu działania** w celu rozwiązania problemu. Plan ten powinien zawierać niezbędne kroki, procedury i zasoby wymagane do rozwiązania problemu. Ważne jest, aby wziąć pod uwagę **potencjalne skutki** proponowanego rozwiązania dla sieci i jej użytkowników.
 
 W niektórych przypadkach rozwiązanie może wymagać wprowadzenia zmian w konfiguracji, wymiany wadliwego sprzętu lub aktualizacji oprogramowania układowego lub oprogramowania. Kluczowe jest przestrzeganie **najlepszych praktyk** i wszelkich odpowiednich **przepisów rządowych** lub **standardów branżowych** podczas procesu rozwiązywania problemów. Stosuj **PCI DSS** w objętych nim systemach płatności kartą i przestrzegaj obowiązków **HIPAA** lub **RODO** mających zastosowanie do danych. Zapisz wymagane zabezpieczenia i sprawdź je po zmianie. [Wymagania PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Reguła bezpieczeństwa HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artykuł 32 RODO](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Zaplanuj naprawę w ustalonym zakresie i jej wycofanie {#plan-a-scoped-repair}
+
+Zatwierdzony zapis laboratorium pokazuje, że jeden zakres DHCP podaje błędny resolver DNS. Sąsiedni zakres tego samego serwera wciąż podaje zatwierdzony resolver. Dział wsparcia ma zgodę na poprawienie zakresu dotkniętego błędem. Których użytkowników mogłaby dotknąć zmiana całego serwera? Jaki wynik uzasadniłby wycofanie zmiany?
+
+Zapisz poprzednią wartość opcji i zakres dotknięty błędem. Zmień tylko ten zakres. Sprawdź nową dzierżawę, rozwiązywanie nazw i pierwotne zadanie użytkownika. Powtórz test usługi z zakresu niedotkniętego awarią. Jeśli usługa w nim się pogorszy, zatrzymaj pracę i zastosuj zatwierdzone wycofanie. Zapisz oba wyniki przed zamknięciem zgłoszenia.
 
 ______
 

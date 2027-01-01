@@ -259,6 +259,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Implementar la solució o escalar: arreglar el problema o escalar-lo si cal
 - Verificar la funcionalitat completa del sistema: assegurar que el problema està resolt i implementar mesures preventives
 - Documentar les troballes, les accions, els resultats i les lliçons apreses. Verifica que l’usuari completa l’operació original abans de tancar la incidència.
+- [Planifica una reparació amb una reversió clara](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Resolució de problemes de connectivitat de cables (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#resolució-de-problemes-de-connectivitat-de-cables}
 - Consideracions habituals sobre cables: rendiment, velocitat i distància

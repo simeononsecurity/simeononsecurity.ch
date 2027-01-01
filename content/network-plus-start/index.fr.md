@@ -259,6 +259,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Mettre en œuvre la solution ou escalader : corriger le problème ou escalader si nécessaire
 - Vérifier le fonctionnement complet du système : s'assurer que le problème est résolu et appliquer des mesures préventives
 - Documenter les constats, les actions, les résultats et les enseignements tirés. Vérifiez que l’utilisateur termine sa tâche initiale avant de clore le ticket.
+- [Préparer une correction et un retour arrière](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Dépannage des problèmes de connectivité des câbles (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#dépannage-des-problèmes-de-connectivité-des-câbles}
 - Considérations courantes sur les câbles : débit, vitesse et distance

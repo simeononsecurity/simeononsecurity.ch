@@ -259,6 +259,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Implementare la soluzione o escalare: correggere il problema o escalare se necessario
 - Verificare la piena funzionalità del sistema: assicurarsi che il problema sia risolto e implementare misure preventive
 - Documentare risultati, azioni, esiti e lezioni apprese. Verifica che l’utente completi l’attività iniziale prima di chiudere il ticket.
+- [Pianifica una correzione con un ripristino chiaro](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Risoluzione dei problemi di connettività dei cavi (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#risoluzione-dei-problemi-di-connettività-dei-cavi}
 - Considerazioni comuni sui cavi: throughput, velocità e distanza

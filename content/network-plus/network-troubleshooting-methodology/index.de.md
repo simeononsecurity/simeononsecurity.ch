@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Fehlersuche im Netzwerk und Kontrolle der Wiederherstellung"
+title: "CompTIA Network+ N10-009: Netzwerkfehler und Änderungsumfang"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Prüfe für N10-009 konkurrierende Hypothesen und einen kontrollierten Gateway-Fehler. Belege die Wiederherstellung vor dem Abschluss des Tickets."
+description: "Prüfe eine Hypothese, begrenze die Reparatur und verifiziere den Dienst für betroffene und unbetroffene Nutzer."
 genre: ["IT-Ausbildung", "Netzwerk-Fehlerbehebung", "Netzwerk-Zertifizierung", "IT-Ausbildung", "Computer-Netzwerke", "IT-Kenntnisse", "Technische Kenntnisse", "IT-Fachleute", "Vernetzungskonzepte", "Netzwerk-Unterstützung"]
 tags: ["Methodik der Fehlersuche im Netzwerk", "Netzwerkfragen", "IT-Fachleute", "OSI-Modell", "Netzwerk-Tools", "Schritte zur Fehlerbehebung", "Netzleistung", "IT-Kenntnisse", "Problemlösung", "Netzwerkdiagnose", "Dokumentation der Fehlersuche", "Netzwerkkonfiguration", "Benutzerkollaboration", "staatliche Vorschriften", "Industriestandards", "PCI DSS", "HIPAA", "GDPR", "Netzdokumentation", "ständige Verbesserung", "Netzwerk-Wissensbasis", "Systemfunktionalität", "Vorbeugende Maßnahmen", "Optimierung der Netzleistung", "Tools zur Fehlersuche im Netzwerk", "Netzwerkkonnektivität", "IT-Schulung", "Prozess der Fehlersuche im Netzwerk", "Techniken zur Fehlersuche im Netzwerk", "Bewährte Praktiken der Netzwerkunterstützung", "Leitfaden zur Fehlersuche im Netzwerk"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Nach der Bestätigung der Theorie über die Ursache besteht der nächste Schritt in der **Aufstellung eines Aktionsplans** zur Lösung des Problems. Dieser Plan sollte die notwendigen Schritte, Verfahren und Ressourcen enthalten, die zur Behebung des Problems erforderlich sind. Es ist wichtig, die **potenziellen Auswirkungen** der vorgeschlagenen Lösung auf das Netzwerk und seine Benutzer zu berücksichtigen.
 
 In einigen Fällen kann die Lösung Konfigurationsänderungen, den Austausch fehlerhafter Hardware oder die Aktualisierung von Firmware oder Software erfordern. Es ist von entscheidender Bedeutung, während des Fehlerbehebungsprozesses **beste Praktiken** zu befolgen und alle relevanten **Regierungsvorschriften** oder **Industriestandards** einzuhalten. Wende **PCI DSS** auf Zahlungssysteme im Geltungsbereich an und beachte die für die Daten geltenden Pflichten aus **HIPAA** oder **DSGVO**. Dokumentiere die Kontrollen und prüfe sie nach der Änderung. [Anforderungen nach PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA-Sicherheitsregel](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artikel 32 der DSGVO](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Eine begrenzte Reparatur und die Rücknahme planen {#plan-a-scoped-repair}
+
+Laut freigegebenem Labornachweis verteilt ein DHCP-Bereich den falschen DNS-Resolver. Ein benachbarter Bereich auf demselben Server liefert weiterhin den freigegebenen Resolver. Der Support darf den betroffenen Bereich korrigieren. Welche Nutzer könnte eine serverweite Änderung betreffen? Welcher Befund löst die Rücknahme aus?
+
+Halte den alten Optionswert und den betroffenen Bereich fest. Ändere nur diesen Bereich. Prüfe einen neuen Lease, die Namensauflösung und die ursprüngliche Nutzeraufgabe. Wiederhole den Diensttest im unbetroffenen Bereich. Verschlechtert sich der Dienst dort, stoppe und nutze die freigegebene Rücknahme. Halte beide Testergebnisse fest, bevor du das Ticket schließt.
 
 ______
 

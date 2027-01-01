@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: netwerkproblemen oplossen en herstel verifiëren"
+title: "CompTIA Network+ N10-009: Probleemoplossing en bereik van netwerkwijzigingen"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Oefen voor N10-009 met concurrerende hypotheses en een gecontroleerde gatewaystoring. Toon herstel aan voordat je een melding sluit."
+description: "Toets een hypothese, beperk de reparatie en controleer de dienst voor getroffen én niet-getroffen gebruikers."
 genre: ["IT-onderwijs", "Problemen met netwerken oplossen", "Netwerkcertificering", "IT-opleiding", "Computernetwerken", "IT-vaardigheden", "Technische kennis", "IT-professionals", "Netwerkconcepten", "Netwerkondersteuning"]
 tags: ["methodologie voor het oplossen van netwerkproblemen", "netwerkproblemen", "IT-professionals", "OSI-model", "netwerkgereedschappen", "stappen voor probleemoplossing", "netwerkprestaties", "IT-vaardigheden", "probleemoplossend", "netwerkdiagnostiek", "probleemoplossing documenteren", "netwerkconfiguratie", "samenwerking tussen gebruikers", "overheidsvoorschriften", "industrienormen", "PCI DSS", "HIPAA", "GDPR", "netwerkdocumentatie", "voortdurende verbetering", "kennisbank netwerk", "systeemfunctionaliteit", "preventieve maatregelen", "optimalisatie van netwerkprestaties", "tools voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "IT-opleiding", "Proces voor probleemoplossing bij netwerken", "technieken voor probleemoplossing in netwerken", "aanbevolen werkwijzen voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Met een bevestigde theorie over de oorzaak is de volgende stap het **vaststellen van een actieplan** om het probleem op te lossen. Dit plan moet de noodzakelijke stappen, procedures en middelen bevatten die nodig zijn om het probleem op te lossen. Het is belangrijk om rekening te houden met de **potentiële effecten** van de voorgestelde oplossing op het netwerk en de gebruikers.
 
 In sommige gevallen kan de oplossing bestaan uit het wijzigen van de configuratie, het vervangen van defecte hardware of het updaten van firmware of software. Het is van cruciaal belang om **beproefde werkwijzen** te volgen en te voldoen aan alle relevante **overheidsvoorschriften** of **industrienormen** tijdens het oplossen van problemen. Pas **PCI DSS** toe op betaalsystemen die binnen het toepassingsgebied vallen. Volg de **HIPAA**- of **AVG**-verplichtingen voor de betrokken gegevens. Leg de vereiste maatregelen vast en controleer ze na de wijziging. [PCI DSS-vereisten](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA-beveiligingsregel](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artikel 32 van de AVG](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Plan een afgebakende reparatie en de terugdraaiing {#plan-a-scoped-repair}
+
+De goedgekeurde labregistratie toont dat één DHCP-bereik de verkeerde DNS-resolver aanbiedt. Een ander bereik op dezelfde server biedt nog de goedgekeurde resolver aan. Het supportteam mag het getroffen bereik herstellen. Voor welke gebruikers zou een serverbrede wijziging gevolgen hebben? Welk resultaat vraagt om terugdraaiing?
+
+Noteer de oude optiewaarde en het getroffen bereik. Wijzig alleen dat bereik. Controleer een nieuwe lease, naamomzetting en de oorspronkelijke taak van de gebruiker. Herhaal de servicetest vanuit het niet-getroffen bereik. Verslechtert de dienst daar, stop dan en gebruik de goedgekeurde procedure voor terugdraaiing. Leg beide testresultaten vast voordat je het ticket sluit.
 
 ______
 

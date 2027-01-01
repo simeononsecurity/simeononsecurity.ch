@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: depanarea rețelelor și verificarea restabilirii serviciului"
+title: "CompTIA Network+ N10-009: Depanarea rețelei și domeniul schimbării"
 date: 2023-07-27
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Exersează depanarea pentru N10-009. Testează ipoteze, corectează poarta de acces și verifică serviciul înainte de închiderea tichetului."
+description: "Testează o ipoteză, limitează remedierea și verifică serviciul pentru utilizatorii afectați și cei neafectați."
 genre: ["Educație IT", "Depanarea rețelei", "Certificare de rețea", "Formare IT", "Rețele de calculatoare", "Competențe IT", "Cunoștințe tehnice", "Profesioniști IT", "Concepte de rețea", "Suport de rețea"]
 tags: ["metodologia de depanării rețelelor", "probleme de rețea", "Profesioniști IT", "Modelul OSI", "instrumente de rețea", "măsuri de depanare", "performanța rețelei", "Competențe IT", "rezolvarea problemelor", "diagnosticarea rețelei", "documentarea depanării", "configurația rețelei", "colaborarea între utilizatori", "reglementări guvernamentale", "standarde industriale", "PCI DSS", "HIPAA", "GDPR", "documentația rețelei", "îmbunătățire continuă", "baza de cunoștințe a rețelei", "funcționalitatea sistemului", "măsuri preventive", "optimizarea performanței rețelei", "instrumente de depanare a rețelei", "conectivitatea rețelei", "Curs de formare IT", "procesul de depanării rețelei", "tehnici de depanare a rețelei", "cele mai bune practici de asistență în rețea", "ghid de depanare a rețelei"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Cu o teorie confirmată a cauzei, următorul pas este să **stabiliți un plan de acțiune** pentru a rezolva problema. Acest plan trebuie să includă pașii, procedurile și resursele necesare pentru a rezolva problema. Este important să luați în considerare **efectele potențiale** ale soluției propuse asupra rețelei și a utilizatorilor acesteia.
 
 În unele cazuri, rezolvarea poate implica efectuarea unor modificări de configurare, înlocuirea hardware-ului defect sau actualizarea firmware-ului sau a software-ului. Este esențial să urmați **cele mai bune practici** și să respectați orice **reglementări guvernamentale** sau **standarde industriale** relevante în timpul procesului de depanare. Aplică **PCI DSS** în sistemele de plăți cu cardul aflate în domeniul standardului și obligațiile **HIPAA** sau **RGPD** care se aplică datelor în cauză. Documentează măsurile obligatorii și verifică-le după modificare. [Cerințele PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regula de securitate HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Articolul 32 din RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Planifică o remediere limitată și revenirea la configurația anterioară {#plan-a-scoped-repair}
+
+Înregistrarea aprobată din laborator arată că un domeniu DHCP oferă un rezolvator DNS greșit. Domeniul vecin de pe același server oferă în continuare rezolvatorul aprobat. Echipa de suport are permisiunea să corecteze domeniul afectat. Ce utilizatori ar putea fi afectați de o schimbare aplicată întregului server? Ce rezultat ar impune revenirea la configurația anterioară?
+
+Notează valoarea veche a opțiunii și domeniul afectat. Modifică numai acel domeniu. Verifică o alocare nouă, rezolvarea numelor și sarcina inițială a utilizatorului. Repetă testul din domeniul neafectat. Dacă serviciul se degradează acolo, oprește-te și aplică procedura aprobată de revenire. Consemnează ambele rezultate înainte de a închide tichetul.
 
 ______
 

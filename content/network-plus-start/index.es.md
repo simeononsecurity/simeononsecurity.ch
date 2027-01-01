@@ -259,6 +259,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Implementar la solución o escalar: corregir el problema o escalarlo según sea necesario
 - Verificar la funcionalidad completa del sistema: asegurar que el problema esté resuelto e implementar medidas preventivas
 - Documentar los hallazgos, las acciones, los resultados y las lecciones aprendidas. Comprueba que el usuario completa la tarea original antes de cerrar la incidencia.
+- [Planifica una reparación con reversión clara](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Solución de problemas de conectividad de cables (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) {#solución-de-problemas-de-conectividad-de-cables}
 - Consideraciones comunes de los cables: rendimiento, velocidad y distancia

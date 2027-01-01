@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: diagnòstic de xarxa i verificació de la recuperació"
+title: "CompTIA Network+ N10-009: Diagnòstic de xarxa i abast del canvi"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Practica el diagnòstic per a N10-009. Contrasta hipòtesis, corregeix una fallada de passarel·la i verifica el servei abans de tancar el cas."
+description: "Verifica una hipòtesi, limita la reparació i comprova el servei per als usuaris afectats i no afectats."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Mètode de diagnòstic", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -53,6 +53,12 @@ ______
 Quan la causa quedi confirmada, **estableix un pla d’acció** amb els passos i recursos necessaris. Avalua els **efectes possibles** del canvi en la xarxa i en els usuaris.
 
 La reparació pot requerir una modificació de la configuració, un recanvi o una actualització. Segueix les **bones pràctiques**, la **normativa aplicable** i les **normes del sector**. Aplica **PCI DSS** als sistemes de pagament inclosos en l’abast i les obligacions de **HIPAA** o **RGPD** quan corresponguin a les dades tractades. Registra els controls i verifica’ls després del canvi. [Requisits de PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Norma de seguretat de HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Article 32 del RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
+
+### Planifica una reparació limitada i la seva reversió {#plan-a-scoped-repair}
+
+El registre aprovat del laboratori mostra que un àmbit DHCP ofereix el resolutor DNS equivocat. Un àmbit veí del mateix servidor encara ofereix el resolutor aprovat. El personal de suport té permís per corregir l’àmbit afectat. Quins usuaris podria afectar un canvi de tot el servidor? Quina prova activaria la reversió?
+
+Anota el valor anterior de l’opció i l’àmbit afectat. Canvia només aquest àmbit. Comprova una concessió nova, la resolució de noms i la tasca original de l’usuari. Repeteix la prova de servei des de l’àmbit no afectat. Si el servei empitjora, atura’t i aplica la reversió aprovada. Registra els dos resultats abans de tancar el tiquet.
 
 ______
 

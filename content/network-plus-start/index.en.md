@@ -259,6 +259,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Implement the solution or escalate: Fixing the problem or escalating as necessary
 - Verify full system functionality: Ensuring the problem is resolved and implementing preventive measures
 - Document findings, actions, outcomes, and lessons learned. Verify the original user task before closing the incident.
+- [Plan a repair with a clear rollback](/network-plus/network-troubleshooting-methodology/#plan-a-scoped-repair)
 
 ### [Troubleshooting Cable Connectivity Issues](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 - Common cable considerations: Throughput, speed, and distance
