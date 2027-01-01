@@ -262,7 +262,9 @@ Le relevé de rétablissement montre que l’hôte utilise son adresse autorisé
 
 ### Travail à remettre et critère de réussite
 
-Remettez **`08-arp-ndp-capture.md`** avec l’objectif, les nœuds, le risque, le retour arrière, les preuves avant, pendant et après l’incident et la confirmation du nettoyage. Distinguez résolution d’adresses, joignabilité du voisin, découverte du routeur et sélection de la route.
+Remettez **`08-arp-ndp-capture.md`** avec l’objectif, les nœuds, le risque, le retour arrière, les preuves avant, pendant et après l’incident et la confirmation du nettoyage.
+
+**Réussite :** Distinguez résolution d’adresses, joignabilité du voisin, découverte du routeur et sélection de la route.
 
 [Étape précédente (en anglais)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Étape suivante](/network-plus/network-plus-course-wireless-standards-technologies/)
 

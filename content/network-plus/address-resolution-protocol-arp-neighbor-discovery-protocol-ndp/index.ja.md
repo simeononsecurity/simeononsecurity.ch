@@ -262,7 +262,9 @@ Catalyst の `DAI` が有効な VLAN で、2台の機器が検査対象のアク
 
 ### 提出物と合格基準
 
-**`08-arp-ndp-capture.md`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。アドレス解決、近隣への到達性、ルーター探索、経路選択を区別します。
+**`08-arp-ndp-capture.md`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。
+
+**合格：** アドレス解決、近隣への到達性、ルーター探索、経路選択を区別します。
 
 [前の段階（英語）](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [次の段階](/network-plus/network-plus-course-wireless-standards-technologies/)
 

@@ -262,7 +262,9 @@ Catalyst ਦੇ `DAI` ਵਾਲੇ VLAN ਵਿੱਚ ਦੋ ਯੰਤਰ ਜਾ�
 
 ### ਜਮ੍ਹਾਂ ਕਰਨਾ ਅਤੇ ਪਾਸ ਹੋਣ ਦੀ ਸ਼ਰਤ
 
-**`08-arp-ndp-capture.md`** ਵਿੱਚ ਮਕਸਦ, ਨੋਡ, ਜੋਖ਼ਮ, ਪਿਛਲੀ ਸਥਿਤੀ ਉੱਤੇ ਵਾਪਸੀ, ਸ਼ੁਰੂਆਤੀ ਸਬੂਤ, ਖ਼ਰਾਬੀ, ਬਹਾਲੀ ਤੇ ਸਫ਼ਾਈ ਲਿਖੋ। ਪਤਾ ਲੱਭਣਾ, ਗੁਆਂਢੀ ਤੱਕ ਪਹੁੰਚ, ਰਾਊਟਰ ਖੋਜ ਅਤੇ ਰੂਟ ਚੋਣ ਵੱਖਰੇ ਦਿਖਾਓ।
+**`08-arp-ndp-capture.md`** ਵਿੱਚ ਮਕਸਦ, ਨੋਡ, ਜੋਖ਼ਮ, ਪਿਛਲੀ ਸਥਿਤੀ ਉੱਤੇ ਵਾਪਸੀ, ਸ਼ੁਰੂਆਤੀ ਸਬੂਤ, ਖ਼ਰਾਬੀ, ਬਹਾਲੀ ਤੇ ਸਫ਼ਾਈ ਲਿਖੋ।
+
+**ਪਾਸ:** ਪਤਾ ਲੱਭਣਾ, ਗੁਆਂਢੀ ਤੱਕ ਪਹੁੰਚ, ਰਾਊਟਰ ਖੋਜ ਅਤੇ ਰੂਟ ਚੋਣ ਵੱਖਰੇ ਦਿਖਾਓ।
 
 [ਪਿਛਲਾ ਪੜਾਅ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [ਅਗਲਾ ਪੜਾਅ](/network-plus/network-plus-course-wireless-standards-technologies/)
 

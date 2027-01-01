@@ -262,7 +262,9 @@ Das Wiederherstellungsprotokoll zeigt, dass der Host seine freigegebene Adresse 
 
 ### Abgabe und Bestehensgrenze
 
-Reichen Sie **`08-arp-ndp-capture.md`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangs-, Fehler- und Wiederherstellungsnachweis und Bereinigung ein. Trennen Sie darin Adressauflösung, Nachbarerreichbarkeit, Routererkennung und Routenwahl.
+Reichen Sie **`08-arp-ndp-capture.md`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangs-, Fehler- und Wiederherstellungsnachweis und Bereinigung ein.
+
+**Bestanden:** Trennen Sie darin Adressauflösung, Nachbarerreichbarkeit, Routererkennung und Routenwahl.
 
 [Vorherige Station (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Nächste Station](/network-plus/network-plus-course-wireless-standards-technologies/)
 

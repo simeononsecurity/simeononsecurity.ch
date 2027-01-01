@@ -262,7 +262,9 @@ Il registro del ripristino mostra che l’host usa l’indirizzo autorizzato al 
 
 ### Consegna e criterio di superamento
 
-Consegna **`08-arp-ndp-capture.md`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia. Distingui risoluzione degli indirizzi, raggiungibilità del vicino, rilevamento dei router e selezione delle rotte.
+Consegna **`08-arp-ndp-capture.md`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia.
+
+**Superato:** Distingui risoluzione degli indirizzi, raggiungibilità del vicino, rilevamento dei router e selezione delle rotte.
 
 [Tappa precedente (in inglese)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Tappa successiva](/network-plus/network-plus-course-wireless-standards-technologies/)
 

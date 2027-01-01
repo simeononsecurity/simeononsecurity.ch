@@ -262,7 +262,9 @@ El registro de recuperación muestra que el equipo usa su dirección autorizada 
 
 ### Entrega y criterio de aprobación
 
-Entrega **`08-arp-ndp-capture.md`** con propósito, nodos, riesgo, reversión, evidencia inicial, de fallo y de recuperación y confirmación de limpieza. Distingue resolución de direcciones, alcance de vecinos, descubrimiento de routers y selección de rutas.
+Entrega **`08-arp-ndp-capture.md`** con propósito, nodos, riesgo, reversión, evidencia inicial, de fallo y de recuperación y confirmación de limpieza.
+
+**Aprobado:** Distingue resolución de direcciones, alcance de vecinos, descubrimiento de routers y selección de rutas.
 
 [Etapa anterior (en inglés)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa siguiente](/network-plus/network-plus-course-wireless-standards-technologies/)
 

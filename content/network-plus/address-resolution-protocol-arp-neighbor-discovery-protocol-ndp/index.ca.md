@@ -262,7 +262,9 @@ El registre de recuperació mostra que l’equip usa l’adreça autoritzada un 
 
 ### Lliurament i criteri de superació
 
-Lliura **`08-arp-ndp-capture.md`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja. Distingeix resolució d’adreces, accessibilitat dels veïns, detecció d’encaminadors i selecció de rutes.
+Lliura **`08-arp-ndp-capture.md`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja.
+
+**Superat:** Distingeix resolució d’adreces, accessibilitat dels veïns, detecció d’encaminadors i selecció de rutes.
 
 [Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa següent](/network-plus/network-plus-course-wireless-standards-technologies/)
 

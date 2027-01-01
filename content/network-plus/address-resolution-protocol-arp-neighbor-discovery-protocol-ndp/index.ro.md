@@ -262,7 +262,9 @@ Folosește înregistrările furnizate. La început, adresa gazdei este provizori
 
 ### Livrabil și criteriu de promovare
 
-Predă **`08-arp-ndp-capture.md`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării. Separă rezoluția adreselor, accesibilitatea vecinilor, descoperirea routerelor și alegerea rutelor.
+Predă **`08-arp-ndp-capture.md`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării.
+
+**Promovat:** Separă rezoluția adreselor, accesibilitatea vecinilor, descoperirea routerelor și alegerea rutelor.
 
 [Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa următoare](/network-plus/network-plus-course-wireless-standards-technologies/)
 

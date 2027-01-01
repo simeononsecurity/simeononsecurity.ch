@@ -262,7 +262,9 @@ O registro de recuperação mostra que o host usa seu endereço autorizado após
 
 ### Entrega e critério de aprovação
 
-Entregue **`08-arp-ndp-capture.md`** com objetivo, nós, risco, reversão, evidências iniciais, da falha e da recuperação e confirmação da limpeza. Distinga resolução de endereços, alcance de vizinhos, descoberta de roteadores e escolha de rotas.
+Entregue **`08-arp-ndp-capture.md`** com objetivo, nós, risco, reversão, evidências iniciais, da falha e da recuperação e confirmação da limpeza.
+
+**Aprovado:** Distinga resolução de endereços, alcance de vizinhos, descoberta de roteadores e escolha de rotas.
 
 [Etapa anterior (em inglês)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Etapa seguinte](/network-plus/network-plus-course-wireless-standards-technologies/)
 

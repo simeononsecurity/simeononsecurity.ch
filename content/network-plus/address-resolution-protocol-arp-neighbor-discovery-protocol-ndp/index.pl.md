@@ -262,7 +262,9 @@ Zapis przywrócenia łączności pokazuje, że host używa zatwierdzonego adresu
 
 ### Wynik do oddania i warunek zaliczenia
 
-Oddaj **`08-arp-ndp-capture.md`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania. Rozróżnij rozwiązywanie adresów, osiągalność sąsiadów, wykrywanie routerów i wybór tras.
+Oddaj **`08-arp-ndp-capture.md`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania.
+
+**Zaliczenie:** Rozróżnij rozwiązywanie adresów, osiągalność sąsiadów, wykrywanie routerów i wybór tras.
 
 [Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Następny etap](/network-plus/network-plus-course-wireless-standards-technologies/)
 

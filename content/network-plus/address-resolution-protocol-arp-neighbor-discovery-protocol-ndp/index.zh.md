@@ -262,7 +262,9 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 
 ### 交付要求与通过标准
 
-提交 **`08-arp-ndp-capture.md`**，说明目标、节点、风险、回滚、变更前证据、故障证据、恢复证据及清理结果。区分地址解析、邻居可达性、路由器发现和路由选择。
+提交 **`08-arp-ndp-capture.md`**，说明目标、节点、风险、回滚、变更前证据、故障证据、恢复证据及清理结果。
+
+**通过：** 区分地址解析、邻居可达性、路由器发现和路由选择。
 
 [上一站（英语）](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [下一站](/network-plus/network-plus-course-wireless-standards-technologies/)
 

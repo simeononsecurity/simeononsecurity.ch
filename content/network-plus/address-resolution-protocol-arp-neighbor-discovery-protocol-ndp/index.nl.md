@@ -262,7 +262,9 @@ De herstelregistratie laat zien dat de host zijn goedgekeurde adres gebruikt nad
 
 ### Inleveren en slaagcriterium
 
-Lever **`08-arp-ndp-capture.md`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs voor, tijdens en na de storing en bevestiging van opruimen. Onderscheid adresresolutie, bereikbaarheid van buren, routerdetectie en routeselectie.
+Lever **`08-arp-ndp-capture.md`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs voor, tijdens en na de storing en bevestiging van opruimen.
+
+**Geslaagd:** Onderscheid adresresolutie, bereikbaarheid van buren, routerdetectie en routeselectie.
 
 [Vorige stap (Engels)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) | [Volgende stap](/network-plus/network-plus-course-wireless-standards-technologies/)
 
