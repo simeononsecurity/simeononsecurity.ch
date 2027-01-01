@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Cryptography, PKI, and Key Recovery"
+title: "CEH v13: Verify Encryption, PKI, and Key Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 authenticated encryption, signing policy, advisory scope, certificate revocation, and disk recovery."
+description: "Verify CEH v13 authenticated encryption, S/MIME recipient certificates, cryptographic advisories, and disk recovery."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -104,6 +104,16 @@ Strong key management matters more than the algorithm, since a leaked key defeat
 A traveler carries a laptop and emails a confidential attachment. **Full-disk encryption** protects stored files on a powered-off device while the keys remain protected. Once the user unlocks the disk, applications running with the user’s permissions still have access to readable files.
 
 **Transport Layer Security (TLS)** protects individual mail connections. For message confidentiality through intermediate mail systems, use an approved end-to-end option such as S/MIME encryption with a verified recipient certificate. *Signing alone provides integrity and evidence about the signer while leaving the message readable.*
+
+### Check an S/MIME recipient certificate {#check-an-smime-recipient-certificate}
+
+A case worker needs to send a synthetic attachment to an approved review mailbox. Two directory entries show the same team display name. Both certificate chains validate under the organization’s trust policy.
+
+The first certificate identifies the approved mailbox. Its key usage permits signing only. The second permits S/MIME encryption, but the verified mailbox binding belongs to a different team. Hold the message. Ask the directory owner for a currently valid certificate that binds the approved mailbox to a key permitted for encryption under the mail policy.
+
+**Retest and record.** Send a synthetic attachment after the directory owner corrects the entry. Record the approved mailbox, certificate serial number, and key-usage decision. Verify that the approved recipient opens the attachment and the account outside the recipient set cannot. Keep the synthetic test result with the delivery approval.
+
+[S/MIME certificate handling and key usage](https://www.rfc-editor.org/rfc/rfc8550.html#section-4.4.2)
 
 ## Choose the tool for the evidence
 

@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course and Defensive Verification Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incident evidence, cryptographic advisory scope, revocation, and disk recovery."
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incidents, cryptographic advisories, recipient certificates, and disk recovery."
 lastmod: 2027-01-01
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -56,7 +56,7 @@ Match the domain number in your answer explanation to its lesson section. Use th
 | 6 | [Which wireless authentication mode uses client certificates?](/ceh/hacking-wireless-networks/#distinguish-personal-and-enterprise-authentication) |
 | 7 | [What evidence shows the state of the physical process?](/ceh/iot-ot-hacking/#compare-unexpected-device-activity-with-process-evidence) |
 | 8 | [What shows a cloud access correction reached production?](/ceh/cloud-computing-threats/#separate-cspm-findings-from-automated-remediation) |
-| 9 | [Which protection follows an attachment across services?](/ceh/cryptography-and-pki/#choose-protection-for-a-traveling-employee) |
+| 9 | [Which protection follows an attachment across services?](/ceh/cryptography-and-pki/#choose-protection-for-a-traveling-employee) · [Check an S/MIME recipient certificate](/ceh/cryptography-and-pki/#check-an-smime-recipient-certificate) |
 
 ### Defensive evidence cases {#defensive-evidence-cases}
 
