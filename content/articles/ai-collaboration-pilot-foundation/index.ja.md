@@ -1,7 +1,7 @@
 ---
 title: "AIエージェントガバナンスパイロット: 憲章、権限、テスト"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "AIツールを接続する前に、パイロットの役割、権威ある情報源、ポリシーテンプレート、受け入れテストを定義します。"
@@ -70,7 +70,7 @@ stop_conditions:
 | **DEC-12** | `docs/decisions/DEC-12.md` | Confluence決定レジスター |
 | **実装** | 保護された `config.json` | 同じリポジトリ設定 |
 
-すべてのソースについて、**場所、所有者、リビジョン、状態、スコープを `docs/project-map.md` に記録します**。リポジトリのコミットIDはスナップショットを識別します。Confluenceの数値バージョンはページを識別します。Jiraキーは作業項目を識別しますが、不変の説明を識別するものではありません。レビューを固定した提案エクスポートまたはリポジトリコミットに結び付けます。
+すべてのソースについて、**場所、所有者、リビジョン、状態、スコープ** を **`docs/project-map.md`** に記録します。リポジトリのコミットIDはスナップショットを識別します。Confluenceの数値バージョンはページを識別します。Jiraキーは作業項目を識別しますが、不変の説明を識別するものではありません。レビューを固定した提案エクスポートまたはリポジトリコミットに結び付けます。
 
 **混合トラックのリポジトリコピーはスナップショットであり、要件の権威ではありません。** Jiraは提供を予定します。GitHubは実装済みの動作を記録します。Confluenceは承認済み要件の文言を管理します。チャットの要約が追加の権威になることはありません。
 
@@ -117,7 +117,7 @@ python3 check.py validate --base baseline --candidate candidate
 PASS: consistency only, human approval remains required
 ```
 
-**`candidate/`を編集している間、`baseline/`は変更しないでください。** マニフェストはポリシーと要件のバイト列をハッシュします。ハッシュは内容の変更を検出しますが、身元や承認は検出しません。GitHub Actionsのレッスンでは、候補のbaselineディレクトリを信頼せず、別に取得した保護済みベースを使います。
+**`candidate/`** を編集します。 **`baseline/` は変更しないでください。** マニフェストはポリシーと要件のバイト列をハッシュします。ハッシュは内容の変更を検出しますが、身元や承認は検出しません。GitHub Actionsのレッスンでは、候補のbaselineディレクトリを信頼せず、別に取得した保護済みベースを使います。
 
 **次へ進む前にテスト証拠を保存します。** POSIXシェルでは `python3 -m unittest discover -s . -v > lab-tests.txt 2>&1` を実行し、直後に `echo $?` を実行します。PowerShellでは `py -3 -m unittest discover -s . -v *> lab-tests.txt` を実行し、直後に `$LASTEXITCODE` を実行します。終了ステータス `0`、`Ran 10 tests`、`OK` はローカルテストの成功を裏付けます。保存した `lab-tests.txt` を開き、非公開のパイロット資料に保管します。最後の表示行が良好に見えても、ゼロ以外のステータスは調査が必要です。バリデーターの出力は `lab-validation.txt` に別保存し、`candidate/context.json` は取得したマニフェストとして保管します。
 

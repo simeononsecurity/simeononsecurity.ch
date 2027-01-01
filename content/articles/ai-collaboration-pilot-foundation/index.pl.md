@@ -1,7 +1,7 @@
 ---
 title: "Pilotaż zarządzania agentami AI: karta, źródła nadrzędne i testy"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Zdefiniuj role pilota, autorytatywne źródła, szablony zasad i testy akceptacyjne przed podłączeniem narzędzi AI."
@@ -70,7 +70,7 @@ stop_conditions:
 | **DEC-12** | `docs/decisions/DEC-12.md` | Rejestr decyzji w Confluence |
 | **Implementacja** | Chroniony `config.json` | Ta sama konfiguracja repozytorium |
 
-**Zapisz lokalizację, właściciela, rewizję, status i zakres każdego źródła** w `docs/project-map.md`. Identyfikatory commitów repozytorium wskazują migawki. Wersje liczbowe Confluence wskazują strony. Klucz Jira wskazuje element pracy, a nie niezmienny opis. Powiąż recenzję ze stałym eksportem propozycji albo z commitem repozytorium.
+**Zapisz lokalizację, właściciela, rewizję, status i zakres każdego źródła** w **`docs/project-map.md`**. Identyfikatory commitów repozytorium wskazują migawki. Wersje liczbowe Confluence wskazują strony. Klucz Jira wskazuje element pracy, a nie niezmienny opis. Powiąż recenzję ze stałym eksportem propozycji albo z commitem repozytorium.
 
 **Kopie repozytorium w torze mieszanym są migawkami**, a nie źródłem wymagań. Jira planuje dostawę. GitHub zapisuje zaimplementowane zachowanie. Confluence przechowuje zatwierdzone brzmienie wymagań. Podsumowanie z czatu nigdy nie staje się dodatkowym źródłem wymagań.
 

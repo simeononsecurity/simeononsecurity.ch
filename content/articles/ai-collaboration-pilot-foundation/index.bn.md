@@ -1,7 +1,7 @@
 ---
 title: "এআই এজেন্ট গভর্ন্যান্স পাইলট: সনদ, কর্তৃত্ব এবং পরীক্ষা"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "এআই টুল সংযুক্ত করার আগে পাইলটের ভূমিকা, কর্তৃত্বপূর্ণ উৎস, নীতি টেমপ্লেট এবং গ্রহণযোগ্যতা পরীক্ষা নির্ধারণ করুন।"
@@ -117,7 +117,7 @@ python3 check.py validate --base baseline --candidate candidate
 PASS: consistency only, human approval remains required
 ```
 
-**`candidate/` সম্পাদনার সময় `baseline/` অপরিবর্তিত রাখুন।** ম্যানিফেস্ট নীতি ও প্রয়োজনের byte-এর hash তৈরি করে। Hash কনটেন্ট পরিবর্তন শনাক্ত করে, পরিচয় বা অনুমোদন নয়। GitHub Actions পাঠটি প্রার্থী বেসলাইন ডিরেক্টরির ওপর নির্ভর না করে আলাদা করে আনা সুরক্ষিত বেস ব্যবহার করে।
+**`candidate/`** সম্পাদনা করুন। **`baseline/` অপরিবর্তিত রাখুন।** ম্যানিফেস্ট নীতি ও প্রয়োজনের byte-এর hash তৈরি করে। Hash কনটেন্ট পরিবর্তন শনাক্ত করে, পরিচয় বা অনুমোদন নয়। GitHub Actions পাঠটি প্রার্থী বেসলাইন ডিরেক্টরির ওপর নির্ভর না করে আলাদা করে আনা সুরক্ষিত বেস ব্যবহার করে।
 
 **এগোনোর আগে পরীক্ষার প্রমাণ সংরক্ষণ করুন।** POSIX shell-এ `python3 -m unittest discover -s . -v > lab-tests.txt 2>&1` চালিয়ে সঙ্গে সঙ্গে `echo $?` চালান। PowerShell-এ `py -3 -m unittest discover -s . -v *> lab-tests.txt` চালিয়ে সঙ্গে সঙ্গে `$LASTEXITCODE` চালান। Exit status `0`, `Ran 10 tests` এবং `OK` সফল স্থানীয় পরীক্ষার প্রমাণ। `lab-tests.txt` খুলে ব্যক্তিগত পাইলট প্যাকেটে রাখুন। শেষ দৃশ্যমান লাইন ভালো দেখালেও শূন্য নয় এমন status তদন্ত করুন। ভ্যালিডেটরের আউটপুট `lab-validation.txt`-এ আলাদা রাখুন এবং `candidate/context.json`-কে ধরা ম্যানিফেস্ট হিসেবে সংরক্ষণ করুন।
 

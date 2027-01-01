@@ -1,7 +1,7 @@
 ---
 title: "Pilot de guvernanță pentru agenți AI: cartă, autoritate și teste"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Definește rolurile pilotului, sursele autorizate, șabloanele de politici și testele de acceptare înainte de conectarea instrumentelor AI."
@@ -70,7 +70,7 @@ stop_conditions:
 | **DEC-12** | `docs/decisions/DEC-12.md` | Registru de decizii Confluence |
 | **Implementare** | `config.json` protejat | Aceeași configurație a repository-ului |
 
-**Înregistrează locația, owner-ul, revizia, starea și scopul fiecărei surse** în `docs/project-map.md`. ID-urile commiturilor identifică snapshot-urile. Versiunile numerice Confluence identifică paginile. O cheie Jira identifică un element de lucru, nu o descriere imuabilă. Leagă revizuirea de un export fix al propunerii sau de un commit al repository-ului.
+**Înregistrează locația, owner-ul, revizia, starea și scopul fiecărei surse** în **`docs/project-map.md`**. ID-urile commiturilor identifică snapshot-urile. Versiunile numerice Confluence identifică paginile. O cheie Jira identifică un element de lucru, nu o descriere imuabilă. Leagă revizuirea de un export fix al propunerii sau de un commit al repository-ului.
 
 **Copiile repository-ului din pista mixtă sunt snapshot-uri**, nu autoritate pentru cerințe. Jira programează livrarea. GitHub înregistrează comportamentul implementat. Confluence deține formularea aprobată a cerințelor. Un rezumat din chat nu devine niciodată o autoritate suplimentară.
 

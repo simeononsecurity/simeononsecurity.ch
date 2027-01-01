@@ -1,7 +1,7 @@
 ---
 title: "Piloto de governança de agentes de IA: charter, autoridade e testes"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Defina funções do piloto, fontes autoritativas, modelos de política e testes de aceitação antes de conectar ferramentas de IA."
@@ -70,7 +70,7 @@ stop_conditions:
 | **DEC-12** | `docs/decisions/DEC-12.md` | Registro de decisões do Confluence |
 | **Implementação** | `config.json` protegido | A mesma configuração do repositório |
 
-**Registre localização, owner, revisão, status e escopo de cada fonte** em `docs/project-map.md`. IDs de commits do repositório identificam snapshots. Versões numéricas do Confluence identificam páginas. Uma chave do Jira identifica um item de trabalho, não uma descrição imutável. Vincule a revisão a uma exportação fixa da proposta ou a um commit do repositório.
+**Registre localização, owner, revisão, status e escopo de cada fonte** em **`docs/project-map.md`**. IDs de commits do repositório identificam snapshots. Versões numéricas do Confluence identificam páginas. Uma chave do Jira identifica um item de trabalho, não uma descrição imutável. Vincule a revisão a uma exportação fixa da proposta ou a um commit do repositório.
 
 **As cópias do repositório na trilha mista são snapshots**, não autoridade de requisitos. O Jira agenda a entrega. O GitHub registra o comportamento implementado. O Confluence mantém o texto aprovado dos requisitos. Um resumo de chat nunca se torna uma autoridade adicional.
 
