@@ -3,7 +3,7 @@ title: "CEH v13: Cryptography, PKI, and Key Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 authenticated encryption, signing policy, certificate revocation, cryptographic patches, and disk recovery after key rotation."
+description: "Verify CEH v13 authenticated encryption, signing policy, advisory scope, certificate revocation, and disk recovery."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -141,6 +141,16 @@ A fictional vendor advisory reports incorrect certificate expiration checks in l
 | Recovery worker | The deployment receipt lists `LIB-B`. No current worker record or client result is available. | Leave recovery unverified. Request both records before signing off. |
 
 Attach the advisory revision, the running build from each worker, and the two client results to the change record. Use the same client policy on every path. In the supplied checks, both certificates share the approved issuer and expected service name. Require an expiration error for the expired certificate. [NIST guidance on patch verification](https://csrc.nist.gov/pubs/sp/800/40/r4/final)
+
+### Match advisory conditions to deployed profiles {#match-advisory-conditions-to-deployed-profiles}
+
+A fictional advisory applies to release family `V7` when the service uses its legacy import verifier. A service inventory groups three deployments under `V7`. The advisory also supplies the revision of the policy that disables the legacy verifier on affected releases.
+
+**Current records.** The primary service reports the approved policy revision. Its audit log records that the legacy import option is unavailable. The standby reports the same application release, but its effective policy still enables the legacy verifier. The recovery image lists `V7` without identifying the policy that it loads on startup.
+
+**Disposition.** Record the primary configuration as outside the affected condition at the time checked. Treat the standby as affected and withhold fallback approval. Leave recovery under investigation until its effective policy is observed. Ask the service owner to apply the approved policy and verify that approved imports still succeed and the disabled option stays unavailable after restart on each applicable path.
+
+**Evidence to retain.** Track the advisory revision, deployed release and policy revision, tested path, service response, and timestamp. Carry forward an exception only for the configuration supported by the evidence.
 
 ### Verify revocation and active sessions after a key compromise {#verify-revocation-and-active-sessions}
 
