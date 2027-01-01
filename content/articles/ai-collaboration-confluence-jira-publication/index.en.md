@@ -1,10 +1,10 @@
 ---
-title: "GitHub, Confluence, and Jira AI Publication Workflow"
+title: "Publication Evidence and Safe Retries · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publish a fixed retention proposal across Confluence, GitHub, and Jira with version checks and partial-publication recovery."
+description: "Interpret read-back evidence and decide whether to hold, verify, or retry a publication step. Publish a fixed retention proposal across Confluence, GitHub, and Jira with version checks and partial-publication recovery."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "Confluence Cloud", "Jira Cloud", "cross-system publication", "version check", "publication ledger", "partial publication"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ The labels above are illustrative, not tenant evidence. Your ledger needs native
 1. **Pause the next step:** keep delivery incomplete.
 2. **Read the destination:** compare current wording, version, and scope with the fixed package.
 3. **Record the observation:** completed, unchanged, conflicting, or inaccessible.
-4. **Choose the next action:** continue from verified completion, retry an authorized unchanged step, or escalate a conflict.
+4. **Choose the next action:** continue from verified completion, retry an authorized unchanged step, or escalate a conflict. Retry an unchanged step only after confirming the prior attempt ended without applying the change.
 5. **Retain the uncertainty:** keep the failed/unknown attempt alongside the later read-back.
 
 **Do not replay the whole sequence blindly.** Repeating an already completed step adds revisions and risks overwriting unrelated edits. Resume from verified state. If source access is unavailable, choose Hold rather than guessing from the old ledger.
+
+### Hold an unresolved write after a timeout {#hold-an-unresolved-write}
+
+A publisher submits the approved thirty-day change to `REQ-17` from `v4`. The request times out. The first read still shows `v4` and seven days. The result of that read records what was visible at one moment.
+
+Record the attempt as `Unknown` and the next action as `Hold`. Keep delivery pending and retain the page ID, approved base, time, and observed version. Ask the authorized publisher to resolve the earlier attempt using platform records and Page History. Once the outcome is known, compare the current sources with the approved package before any authorized retry. [Confluence Cloud page version history](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Compare Recovery Decisions
 

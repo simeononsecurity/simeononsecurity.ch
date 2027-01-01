@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [एजेंट एडाप्टर और Actions](/articles/ai-collaboration-github-agents-actions/) | एडाप्टर, मैनिफ़ेस्ट, विश्वसनीय-आधार जाँच |
 | **4** | [ब्राउज़र योगदान](/articles/ai-collaboration-github-browser-workflow/) | Issue, समीक्षित PR, गैर-कोडर हैंडऑफ़ |
 | **5** | [Confluence और Jira सेटअप](/articles/ai-collaboration-confluence-jira-setup/) | अधिकार पेज और अनुमति साक्ष्य |
-| **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर |
+| **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर · [पृष्ठ न बदले तो समय-सीमा पार होने के परिणाम को परखें](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [मैप-फ़र्स्ट रिट्रीवल](/articles/ai-collaboration-map-first-retrieval/) | लुकअप प्रक्रिया और वैकल्पिक RAG मूल्यांकन |
 | **8** | [ड्रिफ़्ट, रिकवरी और हैंडऑफ़](/articles/ai-collaboration-drift-recovery-handoffs/) | रिकवरी निर्णय और नया सत्यापन |
 | **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति · [अधूरे साक्ष्य के साथ अस्वीकृति का मूल्यांकन](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

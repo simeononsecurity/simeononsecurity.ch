@@ -1,10 +1,10 @@
 ---
-title: "GitHub、Confluence 与 Jira 的 AI 发布工作流"
+title: "发布证据与安全重试 · GitHub、Confluence、Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "通过版本检查和部分发布恢复，在 Confluence、GitHub 与 Jira 中发布固定的保留期限提案。"
+description: "解读回读证据，判断应该暂停、核验还是重试发布步骤。通过版本检查和部分发布恢复，在 Confluence、GitHub 与 Jira 中发布固定的保留期限提案。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "Confluence Cloud", "Jira Cloud", "跨系统发布", "版本检查", "发布台账", "部分发布"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ GitHub config.json，相对于 base-001 的提议更改：
 1. **暂停下一步：**保持交付未完成。
 2. **读取目标：**将当前措辞、版本和范围与固定资料包比较。
 3. **记录观察结果：**已完成、未变化、冲突或无法访问。
-4. **选择下一步：**从已验证的完成状态继续，重试未变化且已获授权的步骤，或上报冲突。
+4. **选择下一步：**从已验证的完成状态继续，重试未变化且已获授权的步骤，或上报冲突。只有确认上次尝试已结束且未应用变更，才重试仍未变化的步骤。
 5. **保留不确定性：**将失败/未知尝试与后续回读一起保留。
 
 **不要盲目重放整个流程。**重复已完成的步骤会增加修订版，并可能覆盖无关编辑。应从已验证状态继续。如果无法访问来源，选择 `Hold`，不要根据旧台账猜测。
+
+### 超时后暂停结果未明的写入 {#hold-an-unresolved-write}
+
+发布者基于 `v4` 提交已批准的 `REQ-17` 留存期变更，将期限改为 30 天。请求超时。首次回读仍看到 `v4` 和 7 天。回读只记录了那个时刻可见的状态。
+
+将尝试结果记为 `Unknown`，下一步记为 `Hold`。保留交付待处理状态，记录页面 ID、获批的基准版本、时间及观察到的版本。请授权发布者根据平台记录和页面历史查清先前尝试的结果。结果明确后，先将当前来源与获批材料核对，再执行获准的重试。 [Confluence Cloud 页面版本历史](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## 比较恢复决策
 

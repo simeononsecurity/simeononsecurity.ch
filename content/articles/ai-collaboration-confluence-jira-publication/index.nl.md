@@ -1,10 +1,10 @@
 ---
-title: "AI-publicatieworkflow voor GitHub, Confluence en Jira"
+title: "Publicatiebewijs en veilige nieuwe pogingen · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publiceer een vast retentievoorstel in Confluence, GitHub en Jira met versiecontroles en herstel na gedeeltelijke publicatie."
+description: "Beoordeel het resultaat van een herlezing en kies tussen wachten, controleren of opnieuw proberen. Publiceer een vast retentievoorstel in Confluence, GitHub en Jira met versiecontroles en herstel na gedeeltelijke publicatie."
 genre: ["Kunstmatige intelligentie", "Teamwerk", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "Confluence Cloud", "Jira Cloud", "publicatie tussen systemen", "versiecontrole", "publicatielogboek", "gedeeltelijke publicatie"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ De labels hierboven zijn illustratief, geen tenantbewijs. Je logboek heeft koppe
 1. **Pauzeer de volgende stap:** houd de levering onvolledig.
 2. **Lees de bestemming:** vergelijk de huidige tekst, versie en reikwijdte met het vaste pakket.
 3. **Leg de waarneming vast:** voltooid, ongewijzigd, conflicterend of ontoegankelijk.
-4. **Kies de volgende actie:** ga door vanaf een geverifieerde voltooiing, probeer een bevoegde ongewijzigde stap opnieuw of escaleer een conflict.
+4. **Kies de volgende actie:** ga door vanaf een geverifieerde voltooiing, probeer een bevoegde ongewijzigde stap opnieuw of escaleer een conflict. Probeer een ongewijzigde stap pas opnieuw nadat vaststaat dat de eerdere poging zonder toegepaste wijziging is geëindigd.
 5. **Bewaar de onzekerheid:** houd de mislukte of onbekende poging naast de latere teruglezing.
 
 **Speel niet blind de hele reeks opnieuw af.** Een reeds voltooide stap herhalen maakt extra revisies en kan niet-gerelateerde wijzigingen overschrijven. Hervat vanaf de geverifieerde status. Is de bron niet toegankelijk, kies dan voor `Hold` in plaats van te gissen op basis van het oude logboek.
+
+### Zet een schrijfpoging met onbekende uitkomst stil na een time-out {#hold-an-unresolved-write}
+
+De publicerende medewerker dient de goedgekeurde wijziging van `REQ-17` naar dertig dagen in vanaf `v4`. Het verzoek krijgt een time-out. De eerste herlezing toont nog `v4` en zeven dagen. Daarmee leg je de zichtbare toestand van dat ene moment vast.
+
+Noteer `Unknown` voor de poging en `Hold` als volgende actie. Laat de levering openstaan en bewaar de pagina-ID, de goedgekeurde basis, het tijdstip en de waargenomen versie. Vraag de bevoegde medewerker de eerdere poging op te helderen via platformregistraties en de paginageschiedenis. Zodra de uitkomst bekend is, vergelijk je de actuele bronnen met het goedgekeurde pakket vóór een toegestane nieuwe poging. [Paginaversiegeschiedenis in Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Herstelbesluiten vergelijken
 

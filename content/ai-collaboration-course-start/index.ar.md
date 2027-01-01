@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [محولات الوكيل وActions](/articles/ai-collaboration-github-agents-actions/) | محولات، وبيان، وفحص قاعدة موثوقة |
 | **4** | [المساهمات من المتصفح](/articles/ai-collaboration-github-browser-workflow/) | مشكلة، وطلب سحب مراجَع، وتسليم لغير المبرمجين |
 | **5** | [إعداد Confluence وJira](/articles/ai-collaboration-confluence-jira-setup/) | صفحات سلطة وأدلة أذونات |
-| **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر |
+| **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر · [تقييم انتهاء المهلة مع بقاء الصفحة كما هي](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [الاسترجاع من الخريطة أولاً](/articles/ai-collaboration-map-first-retrieval/) | إجراء بحث وتقييم RAG اختياري |
 | **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد |
 | **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل · [تقييم رفض الوصول عند غياب الأدلة](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

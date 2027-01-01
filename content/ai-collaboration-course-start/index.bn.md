@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [এজেন্ট অ্যাডাপ্টার ও Actions](/articles/ai-collaboration-github-agents-actions/) | অ্যাডাপ্টার, ম্যানিফেস্ট, বিশ্বস্ত-ভিত্তি যাচাই |
 | **4** | [ব্রাউজার থেকে অবদান](/articles/ai-collaboration-github-browser-workflow/) | Issue, পর্যালোচিত PR, কোড না জানা অবদানকারীর হ্যান্ডঅফ |
 | **5** | [Confluence ও Jira সেটআপ](/articles/ai-collaboration-confluence-jira-setup/) | কর্তৃত্বের পাতা ও অনুমতির সাক্ষ্য |
-| **6** | [আন্তঃসিস্টেম প্রকাশ](/articles/ai-collaboration-confluence-jira-publication/) | সংশোধিত প্রস্তাব ও প্রকাশের লেজার |
+| **6** | [আন্তঃসিস্টেম প্রকাশ](/articles/ai-collaboration-confluence-jira-publication/) | সংশোধিত প্রস্তাব ও প্রকাশের লেজার · [পৃষ্ঠা অপরিবর্তিত থাকলে সময়সীমা ফুরোনোর ফল মূল্যায়ন](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [মানচিত্র-প্রথম রিট্রিভাল](/articles/ai-collaboration-map-first-retrieval/) | অনুসন্ধান পদ্ধতি ও ঐচ্ছিক RAG মূল্যায়ন |
 | **8** | [ড্রিফট, পুনরুদ্ধার ও হ্যান্ডঅফ](/articles/ai-collaboration-drift-recovery-handoffs/) | পুনরুদ্ধারের সিদ্ধান্ত ও নতুন করে যাচাই |
 | **9** | [ধারণকাল ক্যাপস্টোন](/articles/ai-collaboration-retention-capstone/) | দুটি রান ও স্বাধীন গ্রহণযোগ্যতা · [প্রমাণ ছাড়া প্রত্যাখ্যানের মূল্যায়ন করুন](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

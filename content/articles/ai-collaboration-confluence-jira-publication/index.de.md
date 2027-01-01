@@ -1,10 +1,10 @@
 ---
-title: "KI-Publikationsablauf für GitHub, Confluence und Jira"
+title: "Veröffentlichungsnachweise und sichere Wiederholungen · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Veröffentliche einen festen Aufbewahrungsvorschlag in Confluence, GitHub und Jira, prüfe Versionen und plane die Wiederherstellung nach einer Teilveröffentlichung."
+description: "Werte die erneute Abfrage aus und entscheide, ob du wartest, prüfst oder einen Schritt wiederholst. Veröffentliche einen festen Aufbewahrungsvorschlag in Confluence, GitHub und Jira, prüfe Versionen und plane die Wiederherstellung nach einer Teilveröffentlichung."
 genre: ["Künstliche Intelligenz", "Teamarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Confluence Cloud", "Jira Cloud", "systemübergreifende Veröffentlichung", "Versionsprüfung", "Veröffentlichungsprotokoll", "Teil-Veröffentlichung"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Die obigen Bezeichnungen sind Beispiele und keine Mandantennachweise. Dein Proto
 1. **Pausiere den nächsten Schritt:** Lass die Bereitstellung unvollständig.
 2. **Lies das Ziel erneut aus:** Vergleiche den aktuellen Wortlaut, die Version und den Umfang mit dem festen Paket.
 3. **Dokumentiere die Beobachtung:** abgeschlossen, unverändert, widersprüchlich oder nicht zugänglich.
-4. **Wähle die nächste Aktion:** Setze bei verifiziertem Abschluss fort, wiederhole einen autorisierten unveränderten Schritt oder eskaliere einen Konflikt.
+4. **Wähle die nächste Aktion:** Setze bei verifiziertem Abschluss fort, wiederhole einen autorisierten unveränderten Schritt oder eskaliere einen Konflikt. Wiederhole einen unveränderten Schritt erst, wenn feststeht, dass der frühere Versuch ohne Übernahme der Änderung beendet wurde.
 5. **Bewahre die Unsicherheit:** Halte den fehlgeschlagenen oder unbekannten Versuch neben dem späteren erneuten Auslesen fest.
 
 **Spiele nicht blind die ganze Abfolge erneut ab.** Ein bereits abgeschlossener Schritt erzeugt zusätzliche Revisionen und kann nicht zusammenhängende Änderungen überschreiben. Setze bei einem verifizierten Zustand fort. Ist die Quelle nicht erreichbar, wähle `Hold`, statt aus dem alten Protokoll zu raten.
+
+### Einen ungeklärten Schreibvorgang nach einem Timeout anhalten {#hold-an-unresolved-write}
+
+Eine autorisierte Person sendet die freigegebene Änderung auf dreißig Tage für `REQ-17` auf Basis von `v4`. Die Anfrage endet wegen Zeitüberschreitung. Die erste Abfrage zeigt weiterhin `v4` und sieben Tage. Sie erfasst den sichtbaren Stand zu diesem Zeitpunkt.
+
+Erfasse für den Versuch `Unknown` und als nächsten Schritt `Hold`. Lass die Auslieferung offen und speichere Seiten-ID, freigegebene Basis, Zeitpunkt und beobachtete Version. Bitte die für die Veröffentlichung zuständige Person, den Versuch anhand der Plattformprotokolle und des Seitenverlaufs zu klären. Sobald das Ergebnis feststeht, vergleiche die aktuellen Quellen vor einer autorisierten Wiederholung mit dem freigegebenen Paket. [Seitenversionsverlauf in Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Wiederherstellungsentscheidungen vergleichen
 

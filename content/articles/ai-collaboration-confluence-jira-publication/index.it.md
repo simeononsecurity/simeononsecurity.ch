@@ -1,10 +1,10 @@
 ---
-title: "Flusso di pubblicazione AI per GitHub, Confluence e Jira"
+title: "Prove di pubblicazione e tentativi sicuri · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Pubblica una proposta di conservazione fissa su Confluence, GitHub e Jira, con controlli di versione e procedure per recuperare una pubblicazione parziale."
+description: "Interpreta le prove di rilettura e decidi se sospendere, verificare o ritentare. Pubblica una proposta di conservazione fissa su Confluence, GitHub e Jira, con controlli di versione e procedure per recuperare una pubblicazione parziale."
 genre: ["Intelligenza artificiale", "Collaborazione di squadra", "Ingegneria del software"]
 tags: ["corso di collaborazione AI", "Confluence Cloud", "Jira Cloud", "pubblicazione tra sistemi", "controllo delle versioni", "registro di pubblicazione", "pubblicazione parziale"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Le etichette sono illustrative e non costituiscono prove di un tenant. Il regist
 1. **Metti in pausa il passaggio successivo:** mantieni incompleta la consegna.
 2. **Leggi la destinazione:** confronta il testo, la versione e l'ambito correnti con il pacchetto fisso.
 3. **Registra l'osservazione:** completato, invariato, in conflitto o inaccessibile.
-4. **Scegli l'azione successiva:** continua da un completamento verificato, ripeti un passaggio autorizzato e invariato oppure segnala un conflitto.
+4. **Scegli l'azione successiva:** continua da un completamento verificato, ripeti un passaggio autorizzato e invariato oppure segnala un conflitto. Ripeti un passaggio invariato solo dopo aver confermato che il tentativo precedente è terminato senza applicare la modifica.
 5. **Mantieni traccia dell'incertezza:** conserva il tentativo fallito o sconosciuto insieme alla rilettura successiva.
 
 **Non ripetere alla cieca l'intera sequenza.** Ripetere un passaggio già completato crea revisioni aggiuntive e rischia di sovrascrivere modifiche indipendenti. Riprendi dallo stato verificato. Se la fonte non è accessibile, scegli `Hold` invece di basarti sul vecchio registro.
+
+### Sospendi una scrittura dall’esito incerto dopo un timeout {#hold-an-unresolved-write}
+
+Chi pubblica invia la modifica approvata a trenta giorni per `REQ-17` partendo da `v4`. La richiesta scade. La prima lettura mostra ancora `v4` e sette giorni. Registra lo stato visibile in quel momento.
+
+Segna `Unknown` per il tentativo e `Hold` per la prossima azione. Lascia la pubblicazione in sospeso. Conserva l’ID della pagina, la base approvata, l’ora e la versione osservata. Chiedi alla persona autorizzata a pubblicare di chiarire l’esito tramite i registri della piattaforma e la cronologia della pagina. Una volta accertato l’esito, confronta le fonti attuali con il pacchetto approvato prima di un nuovo tentativo autorizzato. [Cronologia delle versioni delle pagine in Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Confronta le decisioni di recupero
 

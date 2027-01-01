@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Adaptateurs d'agent et Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptateurs, manifeste, contrôle de base de confiance |
 | **4** | [Contributions dans le navigateur](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revue, passation pour non-codeur |
 | **5** | [Installation de Confluence et Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pages d'autorité et preuves de permissions |
-| **6** | [Publication inter-systèmes](/articles/ai-collaboration-confluence-jira-publication/) | Proposition corrigée et registre de publication |
+| **6** | [Publication inter-systèmes](/articles/ai-collaboration-confluence-jira-publication/) | Proposition corrigée et registre de publication · [Évaluer un dépassement de délai avec une page inchangée](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Récupération par la carte d'abord](/articles/ai-collaboration-map-first-retrieval/) | Procédure de recherche et évaluation RAG facultative |
 | **8** | [Dérive, reprise et passations](/articles/ai-collaboration-drift-recovery-handoffs/) | Décision de reprise et vérification en session neuve |
 | **9** | [Projet final sur la rétention](/articles/ai-collaboration-retention-capstone/) | Deux exécutions et acceptation indépendante · [Évaluer un refus quand les preuves manquent](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

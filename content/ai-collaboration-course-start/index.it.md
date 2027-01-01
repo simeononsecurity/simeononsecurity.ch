@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Adattatori e Actions per gli agenti](/articles/ai-collaboration-github-agents-actions/) | Adattatori, manifest, controllo della base attendibile |
 | **4** | [Contributi dal browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisionata, passaggio di consegne per chi non scrive codice |
 | **5** | [Configurazione di Confluence e Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagine delle autorità e prove sui permessi |
-| **6** | [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corretta e registro delle pubblicazioni |
+| **6** | [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corretta e registro delle pubblicazioni · [Valuta un timeout con la pagina invariata](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recupero con la mappa prima](/articles/ai-collaboration-map-first-retrieval/) | Procedura di ricerca e valutazione RAG facoltativa |
 | **8** | [Deriva, ripristino e passaggi di consegne](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisione di ripristino e verifica nuova |
 | **9** | [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/) | Due esecuzioni e accettazione indipendente · [Valuta un rifiuto con prove mancanti](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

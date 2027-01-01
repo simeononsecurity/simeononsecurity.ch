@@ -1,10 +1,10 @@
 ---
-title: "Flujo de publicación con IA en GitHub, Confluence y Jira"
+title: "Evidencia de publicación y reintentos seguros · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publica una propuesta fija de retención en Confluence, GitHub y Jira con controles de versión y recuperación ante una publicación parcial."
+description: "Interpreta la relectura y decide si debes pausar, verificar o repetir un paso de publicación. Publica una propuesta fija de retención en Confluence, GitHub y Jira con controles de versión y recuperación ante una publicación parcial."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "Confluence Cloud", "Jira Cloud", "publicación entre sistemas", "control de versiones", "registro de publicación", "publicación parcial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Las etiquetas anteriores son ilustrativas, no pruebas del tenant. Tu registro ne
 1. **Pausa el paso siguiente:** mantén incompleta la entrega.
 2. **Lee el destino:** compara el texto actual, la versión y el alcance con el paquete fijo.
 3. **Registra la observación:** completado, sin cambios, en conflicto o inaccesible.
-4. **Elige el siguiente paso:** continúa desde una finalización verificada, reintenta un paso autorizado sin cambios o eleva el conflicto.
+4. **Elige el siguiente paso:** continúa desde una finalización verificada, reintenta un paso autorizado sin cambios o eleva el conflicto. Reintenta un paso sin cambios solo después de confirmar que el intento anterior terminó sin aplicar la modificación.
 5. **Conserva la incertidumbre:** mantén el intento fallido o desconocido junto a la lectura posterior.
 
 **No repitas toda la secuencia a ciegas.** Repetir un paso ya completado añade revisiones y arriesga sobrescribir ediciones ajenas. Reanuda desde el estado verificado. Si no hay acceso a la fuente, elige `Hold` en vez de deducir su estado a partir del registro antiguo.
+
+### Detén una escritura sin resolver tras un tiempo de espera agotado {#hold-an-unresolved-write}
+
+La persona que publica envía a `REQ-17` el cambio aprobado a treinta días a partir de `v4`. La solicitud agota el tiempo de espera. La primera lectura aún muestra `v4` y siete días. La lectura registra lo que era visible en ese momento.
+
+Anota `Unknown` para el intento y `Hold` como siguiente acción. Deja pendiente la entrega y conserva el ID de página, la base aprobada, la hora y la versión observada. Pide a la persona autorizada para publicar que aclare el resultado con los registros de la plataforma y el historial de la página. Cuando se conozca el resultado, compara las fuentes actuales con el paquete aprobado antes de un nuevo intento autorizado. [Historial de versiones de páginas en Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Comparar decisiones de recuperación
 

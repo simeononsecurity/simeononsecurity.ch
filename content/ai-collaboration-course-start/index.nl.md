@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Agentadapters en Actions](/articles/ai-collaboration-github-agents-actions/) | Adapters, manifest, controle op vertrouwde basis |
 | **4** | [Bijdragen in de browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, beoordeelde PR, overdracht voor niet-programmeurs |
 | **5** | [Confluence en Jira inrichten](/articles/ai-collaboration-confluence-jira-setup/) | Bevoegdheidspagina's en bewijs van machtigingen |
-| **6** | [Publicatie over systemen heen](/articles/ai-collaboration-confluence-jira-publication/) | Vastgesteld voorstel en publicatiegrootboek |
+| **6** | [Publicatie over systemen heen](/articles/ai-collaboration-confluence-jira-publication/) | Vastgesteld voorstel en publicatiegrootboek · [Beoordeel een time-out bij een ongewijzigde pagina](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Zoeken vanaf een kaart](/articles/ai-collaboration-map-first-retrieval/) | Opzoekprocedure en optionele RAG-beoordeling |
 | **8** | [Drift, herstel en overdrachten](/articles/ai-collaboration-drift-recovery-handoffs/) | Herstelbesluit en nieuwe verificatie |
 | **9** | [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/) | Twee runs en onafhankelijke acceptatie · [Beoordeel een weigering met ontbrekend bewijs](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

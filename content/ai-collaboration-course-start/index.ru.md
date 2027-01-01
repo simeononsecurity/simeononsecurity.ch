@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Адаптеры агентов и Actions](/articles/ai-collaboration-github-agents-actions/) | Адаптеры, манифест, проверка доверенной базы |
 | **4** | [Вклад через браузер](/articles/ai-collaboration-github-browser-workflow/) | Issue, проверенный PR, передача без программирования |
 | **5** | [Настройка Confluence и Jira](/articles/ai-collaboration-confluence-jira-setup/) | Страницы полномочий и доказательства разрешений |
-| **6** | [Публикация между системами](/articles/ai-collaboration-confluence-jira-publication/) | Исправленное предложение и реестр публикации |
+| **6** | [Публикация между системами](/articles/ai-collaboration-confluence-jira-publication/) | Исправленное предложение и реестр публикации · [Оцените тайм-аут, если страница осталась неизменной](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Поиск с приоритетом карты](/articles/ai-collaboration-map-first-retrieval/) | Процедура поиска и необязательная оценка RAG |
 | **8** | [Расхождения, восстановление и передача](/articles/ai-collaboration-drift-recovery-handoffs/) | Решение о восстановлении и новая проверка |
 | **9** | [Итоговый проект по хранению](/articles/ai-collaboration-retention-capstone/) | Два прогона и независимая приёмка · [Оцените отказ при неполных доказательствах](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

@@ -1,10 +1,10 @@
 ---
-title: "Flux de publicare AI în GitHub, Confluence și Jira"
+title: "Dovezi de publicare și reluări sigure · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publică o propunere fixă de retenție în Confluence, GitHub și Jira, cu verificări de versiune și recuperare după publicarea parțială."
+description: "Interpretează recitirea și decide dacă oprești, verifici sau repeți o etapă de publicare. Publică o propunere fixă de retenție în Confluence, GitHub și Jira, cu verificări de versiune și recuperare după publicarea parțială."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "Confluence Cloud", "Jira Cloud", "publicare între sisteme", "verificare versiune", "registru de publicare", "publicare parțială"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Etichetele de mai sus sunt ilustrative, nu dovezi din tenant. Registrul tău are
 1. **Oprește pasul următor:** menține livrarea incompletă.
 2. **Citește destinația:** compară textul actual, versiunea și domeniul cu pachetul fix.
 3. **Înregistrează observația:** finalizată, neschimbată, în conflict sau inaccesibilă.
-4. **Alege pasul următor:** continuă de la o stare de finalizare verificată, reîncearcă un pas autorizat neschimbat sau escaladează conflictul.
+4. **Alege pasul următor:** continuă de la o stare de finalizare verificată, reîncearcă un pas autorizat neschimbat sau escaladează conflictul. Repetă o etapă neschimbată doar după ce confirmi că încercarea anterioară s-a încheiat fără să aplice modificarea.
 5. **Păstrează incertitudinea:** menține încercarea eșuată/necunoscută alături de recitirea ulterioară.
 
 **Nu relua orbește întreaga secvență.** Repetarea unui pas deja finalizat adaugă revizii și riscă să suprascrie modificări fără legătură. Reia dintr-o stare verificată. Dacă nu ai acces la sursă, alege `Hold` în loc să ghicești pe baza registrului vechi.
+
+### Suspendă scrierea rămasă neclară după expirarea timpului de răspuns {#hold-an-unresolved-write}
+
+Persoana care publică trimite modificarea aprobată la treizeci de zile pentru `REQ-17`, pornind de la `v4`. Timpul de răspuns expiră. Prima recitire arată tot `v4` și șapte zile. Citirea surprinde starea vizibilă în acel moment.
+
+Scrie `Unknown` pentru încercare și `Hold` pentru acțiunea următoare. Lasă livrarea în așteptare și păstrează ID-ul paginii, baza aprobată, ora și versiunea observată. Cere persoanei autorizate să clarifice rezultatul încercării folosind înregistrările platformei și istoricul paginii. După clarificare, compară sursele actuale cu pachetul aprobat înainte de o nouă încercare autorizată. [Istoricul versiunilor paginilor în Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Compară deciziile de recuperare
 

@@ -1,10 +1,10 @@
 ---
-title: "Processus de publication IA pour GitHub, Confluence et Jira"
+title: "Preuves de publication et nouvelles tentatives sûres · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publiez une proposition fixe de durée de conservation dans Confluence, GitHub et Jira, avec contrôle des versions et reprise après publication partielle."
+description: "Interprétez les preuves de relecture et décidez de suspendre, vérifier ou répéter une étape. Publiez une proposition fixe de durée de conservation dans Confluence, GitHub et Jira, avec contrôle des versions et reprise après publication partielle."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration IA", "Confluence Cloud", "Jira Cloud", "publication intersystème", "contrôle des versions", "journal de publication", "publication partielle"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Les étiquettes ci-dessus sont illustratives et ne constituent pas des preuves d
 1. **Mettez l'étape suivante en pause :** gardez la livraison incomplète.
 2. **Relisez la destination :** comparez le texte, la version et le périmètre actuels au dossier fixe.
 3. **Consignez l'observation :** terminée, inchangée, contradictoire ou inaccessible.
-4. **Choisissez la suite :** continuez depuis une étape vérifiée, réessayez une étape autorisée et inchangée, ou faites remonter un conflit.
+4. **Choisissez la suite :** continuez depuis une étape vérifiée, réessayez une étape autorisée et inchangée, ou faites remonter un conflit. Ne relancez une étape inchangée qu’après avoir confirmé que la tentative précédente s’est terminée sans appliquer la modification.
 5. **Conservez l'incertitude :** gardez la tentative échouée ou inconnue avec la relecture ultérieure.
 
 **Ne rejouez pas toute la séquence à l'aveugle.** Répéter une étape déjà terminée ajoute des révisions et risque d'écraser des modifications sans rapport. Reprenez depuis l'état vérifié. Si la source est inaccessible, choisissez `Hold` plutôt que de déduire l'état de l'ancien journal.
+
+### Suspendre une écriture dont l’issue reste incertaine {#hold-an-unresolved-write}
+
+La personne chargée de la publication soumet la modification approuvée de `REQ-17` à trente jours à partir de `v4`. Le délai de la requête expire. La première lecture affiche toujours `v4` et sept jours. Cette lecture consigne l’état visible à un instant donné.
+
+Consignez `Unknown` pour la tentative et `Hold` pour la suite. Laissez la livraison en attente. Conservez l’identifiant de la page, la base approuvée, l’heure et la version observée. Demandez à la personne habilitée à publier de clarifier l’issue à partir des traces de la plateforme et de l’historique de la page. Une fois l’issue connue, comparez les sources actuelles au dossier approuvé avant toute nouvelle tentative autorisée. [Historique des versions de page dans Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Comparer les décisions de reprise
 

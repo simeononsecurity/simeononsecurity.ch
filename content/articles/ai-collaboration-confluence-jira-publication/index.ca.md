@@ -1,10 +1,10 @@
 ---
-title: "Flux de publicació amb IA a GitHub, Confluence i Jira"
+title: "Evidència de publicació i reintents segurs · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Publica una proposta fixa de retenció a Confluence, GitHub i Jira amb comprovacions de versions i recuperació davant d'una publicació parcial."
+description: "Interpreta les relectures i decideix si cal aturar, verificar o repetir un pas de publicació. Publica una proposta fixa de retenció a Confluence, GitHub i Jira amb comprovacions de versions i recuperació davant d'una publicació parcial."
 genre: ["Intel·ligència artificial", "Col·laboració en equip", "Enginyeria del programari"]
 tags: ["curs de col·laboració amb IA", "Confluence Cloud", "Jira Cloud", "publicació entre sistemes", "comprovació de versions", "registre de publicació", "publicació parcial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Les etiquetes anteriors són il·lustratives, no proves del tenant. El teu regis
 1. **Posposa el pas següent:** mantén el lliurament incomplet.
 2. **Llegeix la destinació:** compara el text actual, la versió i l'abast amb el paquet fix.
 3. **Registra l'observació:** completada, sense canvis, conflictiva o inaccessible.
-4. **Tria l'acció següent:** continua des d'una finalització verificada, torna a provar un pas autoritzat sense canvis o escala un conflicte.
+4. **Tria l'acció següent:** continua des d'una finalització verificada, torna a provar un pas autoritzat sense canvis o escala un conflicte. Reintenta un pas sense canvis només després de confirmar que l’intent anterior ha acabat sense aplicar la modificació.
 5. **Conserva la incertesa:** mantén l'intent fallit/desconegut al costat de la relectura posterior.
 
 **No repeteixis tota la seqüència a cegues.** Repetir un pas ja complet afegeix revisions i arrisca sobreescriure edicions alienes. Reprèn des d'un estat verificat. Si no tens accés a la font, tria `Hold` en lloc de deduir l'estat a partir del registre antic.
+
+### Atura una escriptura pendent després d’un temps d’espera esgotat {#hold-an-unresolved-write}
+
+Una persona publicadora envia a `REQ-17` el canvi aprovat a trenta dies a partir de `v4`. La petició supera el temps d’espera. La primera lectura encara mostra `v4` i set dies. La lectura registra el que era visible en aquell instant.
+
+Anota `Unknown` per a l’intent i `Hold` per a l’acció següent. Deixa pendent el lliurament i conserva l’identificador de la pàgina, la base aprovada, l’hora i la versió observada. Demana a la persona publicadora autoritzada que aclareixi el resultat amb els registres de la plataforma i l’historial de la pàgina. Quan se sàpiga el resultat, compara les fonts actuals amb el paquet aprovat abans d’un reintent autoritzat. [Historial de versions de pàgines a Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Comparar decisions de recuperació
 

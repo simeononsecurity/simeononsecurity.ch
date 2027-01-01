@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [智能体适配器与 Actions](/articles/ai-collaboration-github-agents-actions/) | 适配器、清单、可信基线检查 |
 | **4** | [浏览器贡献](/articles/ai-collaboration-github-browser-workflow/) | Issue、经审阅的 PR、非编码者交接 |
 | **5** | [Confluence 与 Jira 搭建](/articles/ai-collaboration-confluence-jira-setup/) | 权威页面与权限证据 |
-| **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 |
+| **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 |
 | **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

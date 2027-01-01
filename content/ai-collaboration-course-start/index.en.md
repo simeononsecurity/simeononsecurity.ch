@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Agent Adapters and Actions](/articles/ai-collaboration-github-agents-actions/) | Adapters, manifest, trusted-base check |
 | **4** | [Browser Contributions](/articles/ai-collaboration-github-browser-workflow/) | Issue, reviewed PR, non-coder handoff |
 | **5** | [Confluence and Jira Setup](/articles/ai-collaboration-confluence-jira-setup/) | Authority pages and permission evidence |
-| **6** | [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/) | Fixed proposal and publication ledger |
+| **6** | [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/) | Fixed proposal and publication ledger · [Grade a timeout with an unchanged page](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Map-First Retrieval](/articles/ai-collaboration-map-first-retrieval/) | Lookup procedure and optional RAG evaluation |
 | **8** | [Drift, Recovery, and Handoffs](/articles/ai-collaboration-drift-recovery-handoffs/) | Recovery decision and fresh verification |
 | **9** | [Retention Capstone](/articles/ai-collaboration-retention-capstone/) | Two runs and independent acceptance · [Grade a denial with missing evidence](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |

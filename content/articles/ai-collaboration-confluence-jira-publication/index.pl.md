@@ -1,10 +1,10 @@
 ---
-title: "Proces publikacji AI w GitHub, Confluence i Jira"
+title: "Dowody publikacji i bezpieczne ponawianie · GitHub, Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Opublikuj stałą propozycję retencji w Confluence, GitHub i Jira, sprawdzając wersje i przygotowując się na częściową publikację."
+description: "Zinterpretuj ponowny odczyt i zdecyduj, czy wstrzymać, zweryfikować lub powtórzyć krok publikacji. Opublikuj stałą propozycję retencji w Confluence, GitHub i Jira, sprawdzając wersje i przygotowując się na częściową publikację."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "Confluence Cloud", "Jira Cloud", "publikacja między systemami", "kontrola wersji", "rejestr publikacji", "częściowa publikacja"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -189,10 +189,16 @@ Powyższe etykiety są przykładowe, a nie stanowią dowodów z dzierżawy. Reje
 1. **Wstrzymaj następny krok:** pozostaw dostawę nieukończoną.
 2. **Odczytaj miejsce docelowe:** porównaj aktualne brzmienie, wersję i zakres ze stałym pakietem.
 3. **Zapisz obserwację:** ukończono, bez zmian, konflikt lub brak dostępu.
-4. **Wybierz następne działanie:** kontynuuj od zweryfikowanego zakończenia, ponów upoważniony krok bez zmian albo eskaluj konflikt.
+4. **Wybierz następne działanie:** kontynuuj od zweryfikowanego zakończenia, ponów upoważniony krok bez zmian albo eskaluj konflikt. Ponów niezmieniony krok wyłącznie po potwierdzeniu, że poprzednia próba zakończyła się bez wprowadzenia zmiany.
 5. **Zachowaj niepewność:** zapisz nieudaną lub nieznaną próbę wraz z późniejszym odczytem zwrotnym.
 
 **Nie odtwarzaj całej sekwencji bez sprawdzenia.** Powtórzenie ukończonego kroku tworzy dodatkowe wersje i może nadpisać niezwiązane zmiany. Wznów pracę od zweryfikowanego stanu. Gdy nie masz dostępu do źródła, wybierz Hold zamiast zgadywać na podstawie starego rejestru.
+
+### Wstrzymaj zapis, którego wynik jest nieznany {#hold-an-unresolved-write}
+
+Publikujący wysyła zatwierdzoną zmianę na trzydzieści dni dla `REQ-17` na podstawie `v4`. Mija limit czasu żądania. Pierwszy odczyt wciąż pokazuje `v4` i siedem dni. Odczyt rejestruje stan widoczny w danej chwili.
+
+Zapisz `Unknown` dla próby oraz `Hold` dla następnego działania. Pozostaw dostarczenie zmiany w toku. Zachowaj identyfikator strony, zatwierdzoną podstawę, czas i zaobserwowaną wersję. Poproś upoważnionego publikującego o ustalenie wyniku próby na podstawie logów platformy i historii strony. Po ustaleniu wyniku porównaj aktualne źródła z zatwierdzonym pakietem przed dozwolonym powtórzeniem próby. [Historia wersji stron w Confluence Cloud](https://developer.atlassian.com/cloud/confluence/rest/v2/api-group-version/)
 
 ## Porównaj decyzje dotyczące odzyskiwania
 

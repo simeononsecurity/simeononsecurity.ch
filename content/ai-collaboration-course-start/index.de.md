@@ -83,7 +83,7 @@ coverCaption: ""
 | **3** | [Agent-Adapter und Actions](/articles/ai-collaboration-github-agents-actions/) | Adapter, Manifest, Prüfung der vertrauenswürdigen Basis |
 | **4** | [Beiträge im Browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, geprüfter PR, Übergabe an Nicht-Programmierer |
 | **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise |
-| **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll |
+| **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll · [Timeout bei unveränderter Seite einordnen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung |
 | **8** | [Abweichung, Wiederherstellung und Übergaben](/articles/ai-collaboration-drift-recovery-handoffs/) | Entscheidung zur Wiederherstellung und frische Prüfung |
 | **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme · [Zugriffsverweigerung bei fehlenden Nachweisen bewerten](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
