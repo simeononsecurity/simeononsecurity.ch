@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Encryption, PKI, and Cryptographic Advisory Response"
+title: "CEH v13: Encryption, PKI, and Cryptographic Recovery Checks"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify encryption, PKI, and signing key recovery for CEH v13. Match cryptographic advisories to deployed packages and verify remediation on each supported path."
+description: "Practice CEH v13 encryption and PKI. Verify advisory fixes, signing key recovery, and encrypted archive restoration."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -173,6 +173,18 @@ A fictional upstream advisory lists release `7.4` as fixed. The distributor's ad
 | Recovery image | The image manifest lists `7.2-r9`, with no publisher or running service evidence. | Leave this path unverified. Confirm publisher and release family, then verify the running component after a recovery rehearsal. |
 
 **Close by path.** Attach the advisory revision, package origin, deployed release, running build, and check result. A distributor's backport applies to its identified package and release. [NIST SP 800-40 Rev. 4 on enterprise patch management](https://csrc.nist.gov/pubs/sp/800/40/r4/final) · [Red Hat guidance on security backports](https://access.redhat.com/security/updates/backporting)
+
+### Verify archive recovery after an encryption migration {#verify-archive-recovery-after-encryption-migration}
+
+A fictional advisory ends new encryption under profile `ARCHIVE-1`. The archive owner approves `ARCHIVE-2` for new writes. Policy allows authorized recovery of retained legacy records until the archive owner verifies migration. The team reports three results. Decide whether to retire the legacy recovery path.
+
+| Check | Supplied record | Decision |
+|---|---|---|
+| New write | The current writer records `ARCHIVE-2` and a synthetic record restores under the approved recovery policy. | Record a pass for new writes and the tested restore. |
+| Migrated archive | The job reports 120 successful items. The approved pre-migration inventory contains 121 record IDs. | Compare the expected and migrated IDs. Keep migration open until the missing record is reconciled. |
+| Recovery rehearsal | The primary restored a sample from the migrated archive. The standby reports an unavailable key when restoring a retained snapshot. | Hold retirement. Ask the recovery owner to verify the standby's approved key access and repeat the restore. |
+
+**Evidence for retirement.** Reconcile each retained record against the migration inventory. Restore representative records on the primary and standby using approved identities. Confirm the restored samples match the trusted pre-migration inventory and that test access is logged. Record which snapshots and recovery paths passed. Remove legacy recovery access only after the remaining retention obligations are satisfied and the archive owner approves retirement.
 
 ### Verify releases after a signing key compromise {#verify-release-after-signing-key-compromise}
 

@@ -1,9 +1,9 @@
 ---
-title: "EC-Council CEH v13 Course and Defensive Verification Cases"
+title: "EC-Council CEH v13 Course with Defensive Verification and Recovery Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Practice defensive verification of incidents, signing key recovery, and cryptographic advisory fixes."
+description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify incidents, recover keys, and restore archives."
 lastmod: 2027-01-01
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -71,7 +71,7 @@ For each supplied record, name the affected asset or identity, the observation t
 | 6. Wireless Network Hacking | [Wireless incident observations](/ceh/hacking-wireless-networks/#reconcile-wireless-incident-with-policy) |
 | 7. Mobile Platform, IoT, and OT Hacking | [Mobile integrity](/ceh/hacking-mobile-platforms/#review-two-mobile-integrity-results), [device and process evidence](/ceh/iot-ot-hacking/#escalate-device-identity-and-process-visibility) |
 | 8. Cloud Computing | [Cloud access verification](/ceh/cloud-computing-threats/#verify-affected-cloud-access-decision) |
-| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verify the running library](/ceh/cryptography-and-pki/#verify-running-crypto-patch), [Match advisory conditions to deployed profiles](/ceh/cryptography-and-pki/#match-advisory-conditions-to-deployed-profiles), [Verify disk recovery after key rotation](/ceh/cryptography-and-pki/#verify-disk-recovery-after-rotation) |
+| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verify the running library](/ceh/cryptography-and-pki/#verify-running-crypto-patch), [Match advisory conditions to deployed profiles](/ceh/cryptography-and-pki/#match-advisory-conditions-to-deployed-profiles), [Verify disk recovery after key rotation](/ceh/cryptography-and-pki/#verify-disk-recovery-after-rotation), [Verify archive recovery after encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration) |
 
 Record these results as defensive evidence practice. Use the official blueprint to track remaining exam topics and the kind of assessment each requires.
 
@@ -270,6 +270,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify a backported cryptographic fix](/ceh/cryptography-and-pki/#verify-a-backported-cryptographic-fix) by checking the distributor advisory, package origin, and deployed build
+- [Verify archive recovery after an encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration) by reconciling retained records and restoring a standby snapshot
 - [Verify releases after a signing key compromise](/ceh/cryptography-and-pki/#verify-release-after-signing-key-compromise) by checking the replacement key and current policy on each install path
 - [Verify revocation and active sessions](/ceh/cryptography-and-pki/#verify-revocation-and-active-sessions) after a client key compromise
 - [Choose verification without sharing a signing secret](/ceh/cryptography-and-pki/#choose-verification-without-a-signing-secret) when an independent auditor must verify a release
