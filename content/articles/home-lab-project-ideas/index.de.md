@@ -1,7 +1,7 @@
 ---
 title: 'Ideen für Heimlaborprojekte: Entdecken Sie neue Möglichkeiten'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Entdecken Sie spannende und innovative Projektideen für Ihr Heimlabor, um Ihr Wissen zu erweitern und Ihre IT-Fähigkeiten zu verbessern."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Projektideen für das Heimlabor**
 
-Wenn Sie nach spannenden **Heimlabor-Projektideen** suchen, sind Sie hier richtig. Heimlaborprojekte bieten eine gute Gelegenheit, Wissen zu erweitern, verschiedene Technologien auszuprobieren und IT-Kenntnisse zu verbessern. Ob Hobbybastler, Student oder Profi: Ein [Heimlabor](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) ermöglicht praktisches Lernen. Dieser Artikel stellt einige Projektideen für den Einstieg vor.
+Wenn Sie nach spannenden **Heimlabor-Projektideen** suchen, sind Sie hier richtig. Heimlaborprojekte bieten eine gute Gelegenheit, Wissen zu erweitern, verschiedene Technologien auszuprobieren und IT-Kenntnisse zu verbessern. Ob Hobbybastler, Student oder Profi: Ein [Heimlabor](/articles/what-is-a-homelab-and-should-you-have-one/) ermöglicht praktisches Lernen. Dieser Artikel stellt einige Projektideen für den Einstieg vor.
 
 _____
 

@@ -1,7 +1,7 @@
 ---
 title: "精选家庭实验室项目创意：探索更多可能"
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "了解创新的家庭实验室项目创意，拓展知识并提升 IT 技能。"
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **家庭实验室项目创意**
 
-如果你正在寻找有趣的**家庭实验室项目创意**，这里正适合你。家庭实验室项目能让你拓展知识、尝试不同技术并提升 IT 技能。无论你是爱好者、学生还是专业人士，搭建[家庭实验室](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/)都能带来动手学习的机会。本文介绍一些适合入门的家庭实验室项目创意。
+如果你正在寻找有趣的**家庭实验室项目创意**，这里正适合你。家庭实验室项目能让你拓展知识、尝试不同技术并提升 IT 技能。无论你是爱好者、学生还是专业人士，搭建[家庭实验室](/articles/what-is-a-homelab-and-should-you-have-one/)都能带来动手学习的机会。本文介绍一些适合入门的家庭实验室项目创意。
 
 _____
 

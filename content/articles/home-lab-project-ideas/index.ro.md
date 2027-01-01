@@ -1,7 +1,7 @@
 ---
 title: "Idei de top pentru proiecte de laborator acasă: explorează posibilități noi"
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Descoperă idei inovatoare de proiecte pentru laboratorul de acasă, extinde-ți cunoștințele și îmbunătățește-ți competențele IT."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Idei de proiecte pentru laboratorul de acasă**
 
-Dacă ești în căutarea unor **idei de proiecte pentru laboratorul de acasă**, ai ajuns unde trebuie. Aceste proiecte oferă o ocazie excelentă de a-ți extinde cunoștințele, de a experimenta cu tehnologii variate și de a-ți îmbunătăți competențele IT. Fie că ești pasionat, student sau profesionist, configurarea unui [laborator de acasă](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) îți oferă experiență practică de învățare. În acest articol găsești câteva idei care te ajută să începi.
+Dacă ești în căutarea unor **idei de proiecte pentru laboratorul de acasă**, ai ajuns unde trebuie. Aceste proiecte oferă o ocazie excelentă de a-ți extinde cunoștințele, de a experimenta cu tehnologii variate și de a-ți îmbunătăți competențele IT. Fie că ești pasionat, student sau profesionist, configurarea unui [laborator de acasă](/articles/what-is-a-homelab-and-should-you-have-one/) îți oferă experiență practică de învățare. În acest articol găsești câteva idei care te ajută să începi.
 
 _____
 

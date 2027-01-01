@@ -1,7 +1,7 @@
 ---
 title: "Ideias definitivas de projetos para laboratório doméstico: explore novas possibilidades"
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Conheça ideias inovadoras de projetos para laboratório doméstico, amplie seus conhecimentos e aprimore suas habilidades de TI."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Ideias de projetos para laboratório doméstico**
 
-Se você procura **ideias de projetos para laboratório doméstico**, chegou ao lugar certo. Esses projetos oferecem uma ótima oportunidade para ampliar seus conhecimentos, experimentar diferentes tecnologias e aprimorar suas habilidades de TI. Seja você um entusiasta, estudante ou profissional, montar um [laboratório doméstico](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) proporciona uma experiência prática de aprendizado. Neste artigo, apresentamos algumas ideias para você começar.
+Se você procura **ideias de projetos para laboratório doméstico**, chegou ao lugar certo. Esses projetos oferecem uma ótima oportunidade para ampliar seus conhecimentos, experimentar diferentes tecnologias e aprimorar suas habilidades de TI. Seja você um entusiasta, estudante ou profissional, montar um [laboratório doméstico](/articles/what-is-a-homelab-and-should-you-have-one/) proporciona uma experiência prática de aprendizado. Neste artigo, apresentamos algumas ideias para você começar.
 
 _____
 

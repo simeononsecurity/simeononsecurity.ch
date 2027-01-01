@@ -1,7 +1,7 @@
 ---
 title: 'ホームラボのプロジェクト案：新しい可能性を探る'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "あなたの知識を広げ、ITスキルを向上させる、エキサイティングで革新的なホームラボプロジェクトアイデアを発見してください。"
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **ホームラボプロジェクトのアイデア**
 
-興味深い**ホームラボプロジェクトのアイデア**を探しているなら、この記事が役立ちます。ホームラボのプロジェクトは、知識を広げ、さまざまな技術を試し、ITスキルを高める機会になります。趣味として取り組む人、学生、専門家のいずれにも、[ホームラボ](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/)は実践的に学べる環境です。この記事では、始めやすいプロジェクトを紹介します。
+興味深い**ホームラボプロジェクトのアイデア**を探しているなら、この記事が役立ちます。ホームラボのプロジェクトは、知識を広げ、さまざまな技術を試し、ITスキルを高める機会になります。趣味として取り組む人、学生、専門家のいずれにも、[ホームラボ](/articles/what-is-a-homelab-and-should-you-have-one/)は実践的に学べる環境です。この記事では、始めやすいプロジェクトを紹介します。
 
 _____
 
@@ -36,7 +36,7 @@ _____
   - {{< youtube id="lUzSsX4T4WQ" >}}
 - [**Metasploit**](https://www.metasploit.com/)：Metasploitは、実世界の攻撃をシミュレートし、ネットワークのセキュリティをテストすることができる、人気のある侵入テストフレームワークです。脆弱性を特定し、悪用するためのエクスプロイト、ペイロード、および補助モジュールの広範なコレクションを提供します。
   - {{< youtube id="8lR27r8Y_ik" >}}
-- [**Security Onion**](https://securityonion.net/)：Security Onionは、ネットワークセキュリティ監視のために設計されたLinuxディストリビューションです。Suricata、Snort、Elasticsearchなどの様々なオープンソースツールを統合し、リアルタイムの脅威検出、分析、インシデントレスポンス機能を提供します。
+- [**Security Onion**](https://securityonion.net/)：Security Onionは、ネットワークセキュリティ監視のために設計されたLinuxディストリビューションです。Suricata、Snort、Elasticsearchなどの様々なオープンソースツールを統合し、リアルタイムの脅威検出、分析、インシデント対応機能を提供します。
   - {{< youtube id="TG-pPm7KVro" >}}
 
 _____

@@ -1,7 +1,7 @@
 ---
 title: 'Idées de projets pour un laboratoire à domicile : explorez de nouvelles possibilités'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Découvrez des idées de projets de laboratoire à domicile passionnants et innovants pour élargir vos connaissances et améliorer vos compétences en informatique."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Idées de projets de laboratoire à domicile**
 
-Si vous cherchez des **idées de projets de laboratoire à domicile**, vous êtes au bon endroit. Ces projets offrent une excellente occasion d'élargir vos connaissances, d'expérimenter différentes technologies et d'améliorer vos compétences informatiques. Que vous soyez amateur, étudiant ou professionnel, installer un [laboratoire à domicile](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) vous permet d'apprendre par la pratique. Cet article propose quelques idées pour commencer.
+Si vous cherchez des **idées de projets de laboratoire à domicile**, vous êtes au bon endroit. Ces projets offrent une excellente occasion d'élargir vos connaissances, d'expérimenter différentes technologies et d'améliorer vos compétences informatiques. Que vous soyez amateur, étudiant ou professionnel, installer un [laboratoire à domicile](/articles/what-is-a-homelab-and-should-you-have-one/) vous permet d'apprendre par la pratique. Cet article propose quelques idées pour commencer.
 
 _____
 

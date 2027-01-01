@@ -1,7 +1,7 @@
 ---
 title: "Idees definitives per a projectes de laboratori domèstic: explora noves possibilitats"
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Descobreix idees innovadores de projectes per al teu laboratori domèstic, amplia els coneixements i millora les habilitats informàtiques."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Idees de projectes per al laboratori domèstic**
 
-Si busques **idees per a projectes de laboratori domèstic**, has arribat al lloc adequat. Aquests projectes ofereixen una gran oportunitat per ampliar els coneixements, experimentar amb diverses tecnologies i millorar les habilitats informàtiques. Tant si ets aficionat, estudiant o professional, muntar un [laboratori domèstic](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) t'ofereix una experiència pràctica d'aprenentatge. En aquest article trobaràs idees per començar.
+Si busques **idees per a projectes de laboratori domèstic**, has arribat al lloc adequat. Aquests projectes ofereixen una gran oportunitat per ampliar els coneixements, experimentar amb diverses tecnologies i millorar les habilitats informàtiques. Tant si ets aficionat, estudiant o professional, muntar un [laboratori domèstic](/articles/what-is-a-homelab-and-should-you-have-one/) t'ofereix una experiència pràctica d'aprenentatge. En aquest article trobaràs idees per començar.
 
 _____
 

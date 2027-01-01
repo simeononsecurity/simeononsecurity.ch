@@ -1,7 +1,7 @@
 ---
 title: 'Ideas de proyectos para un laboratorio en casa: nuevas posibilidades'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Descubre ideas apasionantes e innovadoras de proyectos de laboratorio caseros para ampliar tus conocimientos y mejorar tus habilidades informáticas."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Ideas para proyectos de laboratorio en casa**
 
-Si buscas **ideas interesantes para proyectos de laboratorio en casa**, estás en el lugar adecuado. Estos proyectos ofrecen una gran oportunidad para ampliar tus conocimientos, experimentar con distintas tecnologías y mejorar tus habilidades informáticas. Tanto si eres aficionado, estudiante o profesional, montar un [laboratorio en casa](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) te permite aprender de forma práctica. En este artículo encontrarás algunas ideas para empezar.
+Si buscas **ideas interesantes para proyectos de laboratorio en casa**, estás en el lugar adecuado. Estos proyectos ofrecen una gran oportunidad para ampliar tus conocimientos, experimentar con distintas tecnologías y mejorar tus habilidades informáticas. Tanto si eres aficionado, estudiante o profesional, montar un [laboratorio en casa](/articles/what-is-a-homelab-and-should-you-have-one/) te permite aprender de forma práctica. En este artículo encontrarás algunas ideas para empezar.
 
 _____
 

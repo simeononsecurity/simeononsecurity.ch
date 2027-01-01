@@ -1,7 +1,7 @@
 ---
 title: 'Pomysły na projekty do domowego laboratorium: odkryj nowe możliwości'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Odkryj ekscytujące i innowacyjne pomysły na projekty w domowym laboratorium, aby poszerzyć swoją wiedzę i rozwinąć umiejętności informatyczne."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Pomysły na projekty domowego laboratorium**
 
-Jeśli szukasz ciekawych **pomysłów na projekty domowego laboratorium**, jesteś we właściwym miejscu. Takie projekty pozwalają poszerzać wiedzę, eksperymentować z różnymi technologiami i rozwijać umiejętności informatyczne. Niezależnie od tego, czy jesteś hobbystą, studentem czy specjalistą, [domowe laboratorium](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) zapewnia praktyczną naukę. W tym artykule znajdziesz kilka pomysłów na początek.
+Jeśli szukasz ciekawych **pomysłów na projekty domowego laboratorium**, jesteś we właściwym miejscu. Takie projekty pozwalają poszerzać wiedzę, eksperymentować z różnymi technologiami i rozwijać umiejętności informatyczne. Niezależnie od tego, czy jesteś hobbystą, studentem czy specjalistą, [domowe laboratorium](/articles/what-is-a-homelab-and-should-you-have-one/) zapewnia praktyczną naukę. W tym artykule znajdziesz kilka pomysłów na początek.
 
 _____
 

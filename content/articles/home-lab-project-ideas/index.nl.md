@@ -1,7 +1,7 @@
 ---
 title: 'Ideeën voor thuislabprojecten: ontdek nieuwe mogelijkheden'
 date: 2023-05-30
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Ontdek spannende en innovatieve projectideeën voor thuis om uw kennis uit te breiden en uw IT-vaardigheden te verbeteren."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Ideeën voor thuislabprojecten**
 
-Zoek je **interessante ideeën voor thuislabprojecten**, dan ben je hier aan het juiste adres. Thuislabprojecten bieden een goede kans om je kennis uit te breiden, met verschillende technologieën te experimenteren en je IT-vaardigheden te verbeteren. Of je nu hobbyist, student of professional bent, met een [thuislab](https://simeononsecurity.com/articles/what-is-a-homelab-and-should-you-have-one/) doe je praktische leerervaring op. Dit artikel geeft ideeën om mee te beginnen.
+Zoek je **interessante ideeën voor thuislabprojecten**, dan ben je hier aan het juiste adres. Thuislabprojecten bieden een goede kans om je kennis uit te breiden, met verschillende technologieën te experimenteren en je IT-vaardigheden te verbeteren. Of je nu hobbyist, student of professional bent, met een [thuislab](/articles/what-is-a-homelab-and-should-you-have-one/) doe je praktische leerervaring op. Dit artikel geeft ideeën om mee te beginnen.
 
 _____
 
@@ -36,7 +36,7 @@ Nu cyberbeveiligingsbedreigingen toenemen, is het opzetten van een netwerkbeveil
   - {{< youtube id="lUzSsX4T4WQ" >}}
 - [**Metasploit**](https://www.metasploit.com/) Metasploit is een populair raamwerk voor penetratietests waarmee u echte aanvallen kunt simuleren en de beveiliging van uw netwerk kunt testen. Het biedt een uitgebreide verzameling exploits, payloads en hulpmodules om kwetsbaarheden te identificeren en te misbruiken.
   - {{< youtube id="8lR27r8Y_ik" >}}
-- [**Security Onion**](https://securityonion.net/) Security Onion is een Linux distributie ontworpen voor het monitoren van netwerkbeveiliging. Het integreert verschillende open-source tools zoals Suricata, Snort, en Elasticsearch om real-time dreigingsdetectie, analyse en incident response mogelijkheden te bieden.
+- [**Security Onion**](https://securityonion.net/) Security Onion is een Linux distributie ontworpen voor het monitoren van netwerkbeveiliging. Het integreert verschillende open-source tools zoals Suricata, Snort, en Elasticsearch om dreigingen in realtime te detecteren en te analyseren en op incidenten te reageren.
   - {{< youtube id="TG-pPm7KVro" >}}
 
 _____
