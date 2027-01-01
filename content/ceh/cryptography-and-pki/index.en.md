@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Cryptography, PKI, and Key Incident Response"
+title: "CEH v13: Cryptography, PKI, and Verification Evidence"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 cryptographic advisories, signing policy, running patches, certificate revocation, and session containment."
+description: "Compare message authentication and digital signatures. Verify CEH v13 signing policy, running patches, certificate revocation, and session containment."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -39,6 +39,14 @@ A **cryptographic hash** maps input to a fixed-length digest. Preimage resistanc
 A **digital signature** uses a private signing key to sign a message or its digest under a defined algorithm. The verifier uses the public key to check the signature. A valid signature supports message integrity and control of the signing key. It establishes a named signer's identity only when the verifier also trusts the key-to-identity binding, such as a validated certificate. ECDSA and EdDSA do not work by encrypting a hash.
 
 You can generate and compare hashes with the [hash calculator](/hash-calculator/) or follow the [Linux hashing guide](/guides/how-to-get-hashes-of-files-on-linux/) and the [Windows hashing guide](/guides/how-to-get-hashes-of-files-in-windows/).
+
+### Choose verification without sharing a signing secret {#choose-verification-without-a-signing-secret}
+
+A release service and a deployment gateway share an HMAC key. A valid HMAC gives the gateway evidence of integrity and possession of the shared key. The internal audit team needs to verify release records independently. Its policy prohibits holding any key used to create release authenticators.
+
+Use a digital signature for the audit record. Give the audit team an approved verification key and evidence linking it to the authorized release signer. Keep the private key with the signing service. The supplied verification report accepts the approved release and rejects a changed copy. Record the signer identifier, release revision, and both results.
+
+[HMAC definition](https://www.rfc-editor.org/rfc/rfc2104#section-2) · [NIST digital signature standard](https://csrc.nist.gov/pubs/fips/186-5/final)
 
 ## Public Key Infrastructure
 

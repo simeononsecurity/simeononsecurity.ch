@@ -270,6 +270,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify revocation and active sessions](/ceh/cryptography-and-pki/#verify-revocation-and-active-sessions) after a client key compromise
+- [Choose verification without sharing a signing secret](/ceh/cryptography-and-pki/#choose-verification-without-a-signing-secret) when an independent auditor must verify a release
 
 -----
 
