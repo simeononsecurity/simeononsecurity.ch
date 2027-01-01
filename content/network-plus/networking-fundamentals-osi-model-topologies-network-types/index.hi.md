@@ -199,6 +199,7 @@ ______
 संदर्भ
 - [Cisco का OSI मॉडल संदर्भ](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [इंटरनेट कैसे काम करता है, स्टैनफ़र्ड यूनिवर्सिटी](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [वर्तमान N10-009 लक्ष्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## टोपोलॉजी और ट्रैफ़िक की दिशा से जुड़े परीक्षा लक्ष्य

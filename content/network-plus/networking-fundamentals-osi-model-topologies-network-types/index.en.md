@@ -199,6 +199,7 @@ In conclusion, understanding networking fundamentals is crucial for building and
 References:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Current Network+ N10-009 objectives (version 6.0 PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## Exam objective expansion: topology and traffic direction

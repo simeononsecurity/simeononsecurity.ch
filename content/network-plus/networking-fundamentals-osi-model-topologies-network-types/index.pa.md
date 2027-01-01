@@ -199,6 +199,7 @@ ______
 ਹਵਾਲੇ
 - [Cisco ਦਾ OSI ਮਾਡਲ ਹਵਾਲਾ](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [ਇੰਟਰਨੈੱਟ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ, ਸਟੈਨਫੋਰਡ ਯੂਨੀਵਰਸਿਟੀ](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [ਮੌਜੂਦਾ N10-009 ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## ਟੋਪੋਲੋਜੀ ਅਤੇ ਟ੍ਰੈਫਿਕ ਦੀ ਦਿਸ਼ਾ ਦੇ ਪ੍ਰੀਖਿਆ ਉਦੇਸ਼

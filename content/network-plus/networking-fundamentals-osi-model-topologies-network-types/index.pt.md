@@ -199,6 +199,7 @@ O **modelo OSI** ajuda a localizar funções de comunicação. Compare **topolog
 Referências
 - [Modelo OSI, Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Como funciona a internet, Universidade Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Objetivos vigentes do N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## Objetivos da prova sobre topologia e direção do tráfego

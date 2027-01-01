@@ -199,6 +199,7 @@ ______
 المراجع
 - [مرجع نموذج OSI من Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [كيف يعمل الإنترنت، جامعة ستانفورد](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [أهداف N10-009 الحالية، الإصدار 6.0 بصيغة PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## أهداف الاختبار المتعلقة بالطوبولوجيا واتجاه الحركة

@@ -199,6 +199,7 @@ El **model OSI** ajuda a identificar funcions i proves. Les **topologies** perme
 Referències
 - [Model OSI, Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Com funciona Internet, Universitat de Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Objectius vigents del N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## Objectius d’examen sobre topologia i direcció del trànsit

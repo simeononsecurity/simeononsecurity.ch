@@ -199,6 +199,7 @@ ______
 তথ্যসূত্র
 - [Cisco-এর OSI মডেল নির্দেশিকা](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [ইন্টারনেট কীভাবে কাজ করে, স্ট্যানফোর্ড বিশ্ববিদ্যালয়](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [বর্তমান N10-009 লক্ষ্য, সংস্করণ ৬.০ (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## টপোলজি ও ট্রাফিকের দিক নিয়ে পরীক্ষার লক্ষ্য
