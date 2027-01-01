@@ -1,7 +1,7 @@
 ---
 title: "Implementar el Marc de Ciberseguretat del NIST"
 date: 2023-03-18
-lastmod: 2026-11-08
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprèn a implementar el Marc de Ciberseguretat del NIST i protegir la teva organització de les ciberamenaces amb aquesta guia pas a pas."
@@ -18,7 +18,7 @@ El National Institute of Standards and Technology (**NIST**) ha desenvolupat un 
 
 El [Marc de Ciberseguretat del NIST](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) és voluntari i ofereix directrius, bones pràctiques i normes per ajudar les organitzacions a gestionar els riscos de ciberseguretat. Es va desenvolupar a partir de les opinions d'organismes governamentals, experts del sector i altres parts interessades.
 
-El marc s'organitza en **cinc funcions bàsiques**:
+El [Marc de Ciberseguretat 2.0 del NIST](https://doi.org/10.6028/NIST.CSWP.29) agrupa els resultats en **sis funcions bàsiques**. El CSF 1.1 anterior en tenia cinc.
 
 1. **Identificar**: Aquesta funció se centra a entendre els riscos de ciberseguretat de l'organització i establir una base per gestionar-los. Inclou identificar els actius, sistemes i dades crítics, avaluar-ne el valor i l'impacte potencial d'un incident. Alguns exemples són inventariar maquinari i programari, fer una avaluació de riscos i identificar els requisits legals i normatius.
 
@@ -30,7 +30,7 @@ El marc s'organitza en **cinc funcions bàsiques**:
 
 5. **Recuperar**: Aquesta funció consisteix a desenvolupar i aplicar un pla per recuperar-se dels incidents de ciberseguretat. Inclou procediments de còpia de seguretat i recuperació de dades, un pla de continuïtat del negoci i revisions posteriors a l'incident. Alguns exemples són provar les còpies de seguretat, identificar processos empresarials crítics i fer avaluacions posteriors a l'incident per trobar àrees de millora.
 
-La implementació de les cinc funcions bàsiques del Marc de Ciberseguretat del NIST permet a les organitzacions gestionar els riscos de ciberseguretat amb un enfocament integral i protegir millor la informació i els actius de les ciberamenaces.
+6. La **governança (GV)** fixa l’estratègia, la política, les responsabilitats i la supervisió dels riscos. Feu servir aquestes decisions per prioritzar els resultats de les altres cinc funcions. Per exemple, assigneu un responsable a les còpies de seguretat, acordeu un objectiu de recuperació i compareu-hi els resultats de les proves de restauració.
 
 Cada funció bàsica es divideix en categories i subcategories que ofereixen directrius més detallades sobre activitats i bones pràctiques específiques.
 
@@ -58,7 +58,7 @@ Fes una avaluació de riscos per identificar amenaces, vulnerabilitats i possibl
 
 #### Pas 5: Crea un pla
 
-Desenvolupa un pla per prioritzar i implementar millores en les pràctiques de gestió dels riscos de ciberseguretat. El pla s'ha de basar en les mancances del perfil actual i en els resultats de l'avaluació de riscos.
+Elaboreu un pla per prioritzar i executar millores en la gestió dels riscos de ciberseguretat. Compareu el **perfil actual** i el **perfil objectiu** i prioritzeu les mancances segons l’avaluació de riscos. Si l’equip mai no ha restaurat la còpia dins del temps objectiu, encarregueu al responsable una prova cronometrada i anoteu el resultat en el perfil actual següent. Vegeu la [guia de perfils del NIST](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Pas 6: Implementa el pla
 

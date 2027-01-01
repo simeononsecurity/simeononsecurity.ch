@@ -1,7 +1,7 @@
 ---
 title: "Het NIST-cyberbeveiligingsraamwerk implementeren"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer hoe je het NIST Cybersecurity Framework implementeert en je organisatie beschermt tegen cyberbedreigingen met onze stapsgewijze handleiding."
@@ -12,13 +12,13 @@ coverCaption: ""
 ---
 **Gids voor de implementatie van het NIST Cybersecurity Framework voor uw organisatie**
 
-Het National Institute of Standards and Technology (**NIST**) heeft een raamwerk voor cyberbeveiliging ontwikkeld dat organisaties voorziet van richtlijnen en best practices voor het beheren en verminderen van risico's op het gebied van cyberbeveiliging. **Het implementeren van het NIST Cybersecurity Framework** kan organisaties van alle soorten en maten helpen om hun informatie en bedrijfsmiddelen te beschermen tegen cyberbedreigingen.
+Het National Institute of Standards and Technology (**NIST**) heeft een raamwerk voor cyberbeveiliging ontwikkeld dat organisaties voorziet van richtlijnen en beproefde werkwijzen voor het beheren en verminderen van risico's op het gebied van cyberbeveiliging. **Het implementeren van het NIST Cybersecurity Framework** kan organisaties van alle soorten en maten helpen om hun informatie en bedrijfsmiddelen te beschermen tegen cyberbedreigingen.
 
 ## Inzicht in het NIST-raamwerk voor cyberbeveiliging
 
-Het [NIST-cyberbeveiligingsraamwerk](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) is een vrijwillig raamwerk dat een reeks richtlijnen, best practices en normen biedt om organisaties te helpen bij het beheren van risico's op het gebied van cyberbeveiliging. Het is ontwikkeld op basis van feedback van overheidsinstanties, experts uit de sector en andere belanghebbenden.
+Het [NIST-cyberbeveiligingsraamwerk](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) is een vrijwillig raamwerk dat een reeks richtlijnen, beproefde werkwijzen en normen biedt om organisaties te helpen bij het beheren van risico's op het gebied van cyberbeveiliging. Het is ontwikkeld op basis van feedback van overheidsinstanties, experts uit de sector en andere belanghebbenden.
 
-Het raamwerk is onderverdeeld in **vijf kernfuncties**:
+Het [cyberbeveiligingsraamwerk 2.0 van NIST](https://doi.org/10.6028/NIST.CSWP.29) groepeert de uitkomsten in **zes kernfuncties**. Het eerdere CSF 1.1 had er vijf.
 
 1. **Identificeren**: Deze functie richt zich op het ontwikkelen van inzicht in de cyberbeveiligingsrisico's van een organisatie en het vaststellen van een basislijn om die risico's te beheren. Dit omvat het identificeren van kritieke bedrijfsmiddelen, systemen en gegevens, evenals het beoordelen van hun waarde en de potentiële impact van een cyberbeveiligingsincident. Voorbeelden van activiteiten in deze functie zijn het maken van een inventaris van hardware- en software-assets, het uitvoeren van een risicobeoordeling en het identificeren van wettelijke en regelgevende vereisten.
 
@@ -26,14 +26,14 @@ Het raamwerk is onderverdeeld in **vijf kernfuncties**:
 
 3. **Opsporen**: Deze functie omvat het implementeren van maatregelen om cyberbeveiligingsgebeurtenissen en -incidenten te detecteren. Dit omvat het implementeren van inbraakdetectie- en preventiesystemen, het implementeren van tools voor beveiligingsmonitoring en het uitvoeren van kwetsbaarheidsscans en penetratietests. Voorbeelden van activiteiten in deze functie zijn het controleren van systeemlogs, het implementeren van antivirussoftware en het regelmatig uitvoeren van kwetsbaarheidsbeoordelingen.
 
-4. **Respond**: Deze functie richt zich op het ontwikkelen en implementeren van een plan om te reageren op cyberbeveiligingsincidenten. Dit omvat het opzetten van een incident response team, het ontwikkelen van incident response plannen en procedures, en het uitvoeren van regelmatige incident response oefeningen. Voorbeelden van activiteiten in deze functie zijn het ontwikkelen van communicatieprotocollen, het implementeren van draaiboeken voor incidentenrespons en het uitvoeren van tableop-oefeningen.
+4. **Respond**: Deze functie richt zich op het ontwikkelen en implementeren van een plan om te reageren op cyberbeveiligingsincidenten. Dit omvat het opzetten van een team voor incidentrespons, het ontwikkelen van plannen en procedures voor incidentrespons, en het uitvoeren van regelmatige oefeningen voor incidentrespons. Voorbeelden van activiteiten in deze functie zijn het ontwikkelen van communicatieprotocollen, het implementeren van draaiboeken voor incidentenrespons en het uitvoeren van tafeloefeningen.
 
 5. **Recover**: Deze functie omvat het ontwikkelen en implementeren van een plan om te herstellen van cyberbeveiligingsincidenten. Dit omvat het ontwikkelen van procedures voor gegevensback-up en -herstel, het ontwikkelen van een bedrijfscontinuïteitsplan en het uitvoeren van beoordelingen na een incident. Voorbeelden van activiteiten in deze functie zijn het testen van gegevensback-ups, het identificeren van kritieke bedrijfsprocessen en het uitvoeren van beoordelingen na een incident om verbeterpunten vast te stellen.
 
-Door de vijf kernfuncties van het NIST Cybersecurity Framework te implementeren, kunnen organisaties een allesomvattende aanpak voor het beheren van cyberbeveiligingsrisico's vaststellen en hun informatie en bedrijfsmiddelen beter beschermen tegen cyberbedreigingen.
+6. **Besturen (GV)** legt risicostrategie, beleid, rollen en toezicht vast. Gebruik die besluiten om de uitkomsten van de andere vijf functies te prioriteren. Wijs bijvoorbeeld een eigenaar aan voor de back-updienst, leg een hersteldoel vast en toets het bewijs uit hersteltests aan dat doel.
 
 
-Elke kernfunctie is verder onderverdeeld in categorieën en subcategorieën die meer gedetailleerde richtlijnen bieden voor specifieke activiteiten en best practices.
+Elke kernfunctie is verder onderverdeeld in categorieën en subcategorieën die meer gedetailleerde richtlijnen bieden voor specifieke activiteiten en beproefde werkwijzen.
 
 ______
 
@@ -59,7 +59,7 @@ Voer een risicobeoordeling uit om bedreigingen, kwetsbaarheden en potentiële ge
 
 #### Stap 5: Een plan opstellen
 
-Ontwikkel een plan voor het prioriteren en implementeren van verbeteringen aan de cyberrisicobeheerpraktijken van uw organisatie. Het plan moet gebaseerd zijn op de hiaten die zijn geïdentificeerd in uw huidige profiel en de resultaten van de risicobeoordeling.
+Maak een plan om verbeteringen in het beheer van cyberrisico’s te prioriteren en uit te voeren. Vergelijk je **huidige profiel** met je **doelprofiel** en rangschik de verschillen volgens je risicobeoordeling. Is een back-up nog nooit binnen de doeltijd hersteld, laat de eigenaar dan een getimede hersteltest uitvoeren en noteer het resultaat in het volgende huidige profiel. Zie de [profielhandleiding van NIST](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Stap 6: Het plan uitvoeren
 

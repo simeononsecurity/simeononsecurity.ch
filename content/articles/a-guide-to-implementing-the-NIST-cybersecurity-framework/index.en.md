@@ -1,7 +1,7 @@
 ---
 title: "Implementing the NIST Cybersecurity Framework"
 date: 2023-03-18
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn how to implement the NIST Cybersecurity Framework and protect your organization from cyber threats with our step-by-step guide."
@@ -18,7 +18,7 @@ The National Institute of Standards and Technology (**NIST**) has developed a cy
 
 The [NIST Cybersecurity Framework](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) is a voluntary framework that provides a set of guidelines, best practices, and standards to help organizations manage cybersecurity risks. It was developed based on feedback from government agencies, industry experts, and other stakeholders.
 
-The framework is organized into **five core functions**:
+NIST’s [Cybersecurity Framework 2.0](https://doi.org/10.6028/NIST.CSWP.29) groups outcomes into **six core functions**. The earlier CSF 1.1 had five.
 
 1. **Identify**: This function focuses on developing an understanding of an organization's cybersecurity risks and establishing a baseline to manage those risks. This includes identifying critical assets, systems, and data, as well as assessing their value and the potential impact of a cybersecurity incident. Examples of activities in this function include creating an inventory of hardware and software assets, conducting a risk assessment, and identifying legal and regulatory requirements.
 
@@ -30,7 +30,7 @@ The framework is organized into **five core functions**:
 
 5. **Recover**: This function involves developing and implementing a plan to recover from cybersecurity incidents. This includes developing data backup and recovery procedures, developing a business continuity plan, and conducting post-incident reviews. Examples of activities in this function include testing data backups, identifying critical business processes, and conducting post-incident assessments to identify areas for improvement.
 
-By implementing the five core functions of the NIST Cybersecurity Framework, organizations can establish a comprehensive approach to managing cybersecurity risks and better protect their information and assets from cyber threats.
+6. **Govern (GV)** sets risk strategy, policy, roles, and oversight. Use those decisions to prioritize outcomes across the other five functions. For example, give the backup service an owner, agree on a recovery target, and review restore-test evidence against that target.
 
 
 Each core function is further divided into categories and subcategories that provide more detailed guidance on specific activities and best practices.
@@ -59,7 +59,7 @@ Conduct a risk assessment to identify threats, vulnerabilities, and potential im
 
 #### Step 5: Create a Plan
 
-Develop a plan to prioritize and implement improvements to your organization's cybersecurity risk management practices. The plan should be based on the gaps identified in your current profile and the results of the risk assessment.
+Develop a plan to prioritize and implement improvements to your organization's cybersecurity risk management practices. Compare your **Current Profile** with your **Target Profile** and prioritize the gaps using your risk assessment. For example, if the team has never restored the backup within its target time, assign a timed restore test to the owner and record the result in the next Current Profile. See the [NIST profile guide](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Step 6: Implement the Plan
 

@@ -1,7 +1,7 @@
 ---
 title: "Wdrażanie ram bezpieczeństwa cybernetycznego NIST"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Dowiedz się, jak wdrożyć NIST Cybersecurity Framework i chronić swoją organizację przed cyberzagrożeniami, korzystając z naszego przewodnika krok po kroku."
@@ -18,7 +18,7 @@ Narodowy Instytut Standardów i Technologii (**NIST**) opracował ramy cyberbezp
 
 [Ramy cyberbezpieczeństwa NIST](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) to dobrowolne ramy, które zapewniają zestaw wytycznych, najlepszych praktyk i standardów, aby pomóc organizacjom w zarządzaniu ryzykiem cyberbezpieczeństwa. Zostały one opracowane na podstawie opinii agencji rządowych, ekspertów branżowych i innych zainteresowanych stron.
 
-Ramy są podzielone na **pięć podstawowych funkcji**:
+[Ramy cyberbezpieczeństwa NIST 2.0](https://doi.org/10.6028/NIST.CSWP.29) grupują wyniki w **sześć podstawowych funkcji**. Wcześniejsza wersja CSF 1.1 miała ich pięć.
 
 1. **Identyfikacja**: Funkcja ta koncentruje się na zrozumieniu zagrożeń cyberbezpieczeństwa organizacji i ustanowieniu linii bazowej do zarządzania tymi zagrożeniami. Obejmuje to identyfikację krytycznych zasobów, systemów i danych, a także ocenę ich wartości i potencjalnego wpływu incydentu cyberbezpieczeństwa. Przykłady działań w ramach tej funkcji obejmują tworzenie inwentaryzacji zasobów sprzętowych i oprogramowania, przeprowadzanie oceny ryzyka oraz identyfikowanie wymogów prawnych i regulacyjnych.
 
@@ -30,7 +30,7 @@ Ramy są podzielone na **pięć podstawowych funkcji**:
 
 5. **Odzyskiwanie**: Funkcja ta obejmuje opracowanie i wdrożenie planu odzyskiwania danych po incydentach związanych z cyberbezpieczeństwem. Obejmuje to opracowywanie procedur tworzenia kopii zapasowych i odzyskiwania danych, opracowywanie planu ciągłości działania i przeprowadzanie przeglądów po incydencie. Przykłady działań w ramach tej funkcji obejmują testowanie kopii zapasowych danych, identyfikowanie krytycznych procesów biznesowych i przeprowadzanie ocen po incydencie w celu zidentyfikowania obszarów wymagających poprawy.
 
-Wdrażając pięć podstawowych funkcji NIST Cybersecurity Framework, organizacje mogą ustanowić kompleksowe podejście do zarządzania ryzykiem cyberbezpieczeństwa i lepiej chronić swoje informacje i aktywa przed zagrożeniami cybernetycznymi.
+6. **Nadzór (GV)** określa strategię zarządzania ryzykiem, zasady, role i sposób nadzoru. Ustal na tej podstawie priorytety dla pozostałych pięciu funkcji. Na przykład wyznacz właściciela usługi kopii zapasowych, uzgodnij cel odtwarzania i porównaj z nim dowody z prób odtworzenia.
 
 
 Każda podstawowa funkcja jest dalej podzielona na kategorie i podkategorie, które zapewniają bardziej szczegółowe wytyczne dotyczące konkretnych działań i najlepszych praktyk.
@@ -59,7 +59,7 @@ Przeprowadź ocenę ryzyka, aby zidentyfikować zagrożenia, słabe punkty i pot
 
 #### Krok 5: Stwórz plan
 
-Opracuj plan ustalania priorytetów i wdrażania ulepszeń w praktykach zarządzania ryzykiem cyberbezpieczeństwa w organizacji. Plan powinien opierać się na lukach zidentyfikowanych w bieżącym profilu i wynikach oceny ryzyka.
+Zaplanuj priorytety i wdrożenie usprawnień zarządzania ryzykiem cyberbezpieczeństwa. Porównaj **profil bieżący** z **profilem docelowym** i ustal priorytety luk zgodnie z oceną ryzyka. Jeśli zespół nigdy nie odtworzył kopii w docelowym czasie, zleć właścicielowi próbę z pomiarem czasu i zapisz wynik w kolejnym profilu bieżącym. Zobacz [przewodnik NIST po profilach](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Krok 6: Wdrożenie planu
 

@@ -1,7 +1,7 @@
 ---
 title: "Implementação do NIST Cybersecurity Framework"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprenda a implementar o NIST Cybersecurity Framework e proteger sua organização contra ameaças cibernéticas com este guia passo a passo."
@@ -18,7 +18,7 @@ O National Institute of Standards and Technology (**NIST**) desenvolveu um frame
 
 A [Estrutura de Cibersegurança do NIST](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) é um framework voluntário que reúne diretrizes, melhores práticas e padrões para ajudar organizações a gerenciar riscos de cibersegurança. Ele foi desenvolvido com base em comentários de órgãos governamentais, especialistas do setor e outras partes interessadas.
 
-O framework está organizado em **cinco funções principais**:
+O [modelo de cibersegurança 2.0 do NIST](https://doi.org/10.6028/NIST.CSWP.29) agrupa os resultados em **seis funções principais**. O CSF 1.1 anterior tinha cinco.
 
 1. **Identificar**: Esta função busca compreender os riscos cibernéticos da organização e estabelecer uma referência para gerenciá-los. Isso inclui identificar ativos, sistemas e dados críticos, avaliar seu valor e determinar o impacto potencial de um incidente cibernético. Entre as atividades estão inventariar hardware e software, avaliar riscos e identificar requisitos legais e regulatórios.
 
@@ -30,7 +30,7 @@ O framework está organizado em **cinco funções principais**:
 
 5. **Recuperar**: Esta função envolve desenvolver e executar um plano de recuperação após incidentes cibernéticos. Isso inclui procedimentos de backup e recuperação de dados, um plano de continuidade dos negócios e revisões pós-incidente. Entre as atividades estão testar backups, identificar processos de negócios críticos e avaliar incidentes para encontrar pontos de melhoria.
 
-Ao implementar as cinco funções principais do NIST Cybersecurity Framework, as organizações estabelecem uma abordagem abrangente para gerenciar riscos cibernéticos e proteger melhor suas informações e ativos contra ameaças.
+6. A **governança (GV)** estabelece a estratégia de risco, as políticas, os papéis e a supervisão. Use essas decisões para priorizar os resultados das outras cinco funções. Por exemplo, designe um responsável pelo serviço de cópias de segurança, combine uma meta de recuperação e compare os resultados dos testes de restauração com essa meta.
 
 Cada função principal se divide em categorias e subcategorias que oferecem orientações mais detalhadas sobre atividades e melhores práticas específicas.
 
@@ -58,7 +58,7 @@ Faça uma avaliação de riscos para identificar ameaças, vulnerabilidades e im
 
 #### Etapa 5: Crie um plano
 
-Desenvolva um plano para priorizar e implementar melhorias nas práticas de gerenciamento de riscos cibernéticos. Baseie o plano nas lacunas do perfil atual e nos resultados da avaliação de riscos.
+Elabore um plano para priorizar e implementar melhorias na gestão de riscos de cibersegurança. Compare o **perfil atual** com o **perfil-alvo** e priorize as lacunas segundo a avaliação de riscos. Se a equipe nunca restaurou a cópia dentro da meta de tempo, atribua ao responsável um teste cronometrado e registre o resultado no próximo perfil atual. Consulte o [guia de perfis do NIST](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Etapa 6: Implemente o plano
 

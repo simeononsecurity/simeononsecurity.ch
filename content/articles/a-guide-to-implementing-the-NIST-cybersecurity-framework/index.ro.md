@@ -1,7 +1,7 @@
 ---
 title: "Implementarea Cadrului de securitate cibernetică NIST"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aflați cum să implementați Cadrul de securitate cibernetică NIST și cum să vă protejați organizația de amenințările cibernetice cu ajutorul ghidului nostru pas cu pas."
@@ -18,7 +18,7 @@ Institutul Național de Standarde și Tehnologie (**NIST**) a elaborat un cadru 
 
 Site-ul [Cadrului de securitate cibernetică NIST](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) este un cadru voluntar care oferă un set de orientări, bune practici și standarde pentru a ajuta organizațiile să gestioneze riscurile de securitate cibernetică. Acesta a fost elaborat pe baza feedback-ului primit de la agențiile guvernamentale, experții din industrie și alte părți interesate.
 
-Cadrul este organizat în **cinci funcții de bază**:
+[Cadrul de securitate cibernetică 2.0 al NIST](https://doi.org/10.6028/NIST.CSWP.29) grupează rezultatele în **șase funcții de bază**. Versiunea anterioară, CSF 1.1, avea cinci.
 
 1. **Identificarea**: Această funcție se concentrează pe dezvoltarea unei înțelegeri a riscurilor de securitate cibernetică ale unei organizații și pe stabilirea unei baze de referință pentru gestionarea acestor riscuri. Aceasta include identificarea activelor, sistemelor și datelor critice, precum și evaluarea valorii acestora și a impactului potențial al unui incident de securitate cibernetică. Exemple de activități din cadrul acestei funcții includ crearea unui inventar al activelor hardware și software, efectuarea unei evaluări a riscurilor și identificarea cerințelor legale și de reglementare.
 
@@ -30,7 +30,7 @@ Cadrul este organizat în **cinci funcții de bază**:
 
 5. **Recuperare**: Această funcție presupune elaborarea și punerea în aplicare a unui plan de recuperare în urma incidentelor de securitate cibernetică. Aceasta include elaborarea unor proceduri de backup și de recuperare a datelor, elaborarea unui plan de continuitate a activității și efectuarea de analize post-incident. Printre exemplele de activități din cadrul acestei funcții se numără testarea copiilor de rezervă a datelor, identificarea proceselor de afaceri critice și efectuarea de evaluări post-incident pentru a identifica domeniile care trebuie îmbunătățite.
 
-Prin punerea în aplicare a celor cinci funcții de bază ale Cadrului de securitate cibernetică NIST, organizațiile pot stabili o abordare cuprinzătoare pentru gestionarea riscurilor de securitate cibernetică și își pot proteja mai bine informațiile și activele împotriva amenințărilor cibernetice.
+6. **Guvernanța (GV)** stabilește strategia pentru riscuri, politicile, rolurile și supravegherea. Folosiți aceste decizii pentru a ordona după prioritate rezultatele celorlalte cinci funcții. De exemplu, desemnați un responsabil pentru copiile de siguranță, conveniți asupra unei ținte de recuperare și verificați dovezile testelor de restaurare în raport cu ținta.
 
 
 Fiecare funcție de bază este împărțită ulterior în categorii și subcategorii care oferă îndrumări mai detaliate privind activități specifice și cele mai bune practici.
@@ -59,7 +59,7 @@ Efectuați o evaluare a riscurilor pentru a identifica amenințările, vulnerabi
 
 #### Etapa 5: Creați un plan
 
-Elaborați un plan pentru a prioritiza și implementa îmbunătățirile aduse practicilor de gestionare a riscurilor de securitate cibernetică ale organizației dumneavoastră. Planul ar trebui să se bazeze pe lacunele identificate în profilul dumneavoastră actual și pe rezultatele evaluării riscurilor.
+Faceți un plan pentru prioritizarea și aplicarea îmbunătățirilor în gestionarea riscurilor de securitate cibernetică. Comparați **profilul actual** cu **profilul țintă** și prioritizați diferențele pe baza evaluării riscurilor. Dacă echipa nu a restaurat niciodată copia în timpul țintă, atribuiți responsabilului un test cronometrat și consemnați rezultatul în următorul profil actual. Vedeți [ghidul NIST privind profilurile](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Etapa 6: Implementarea planului
 

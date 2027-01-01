@@ -1,7 +1,7 @@
 ---
 title: "Implementazione del quadro di riferimento per la sicurezza informatica del NIST"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scoprite come implementare il NIST Cybersecurity Framework e proteggere la vostra organizzazione dalle minacce informatiche con la nostra guida passo passo."
@@ -18,7 +18,7 @@ Il National Institute of Standards and Technology (**NIST**) ha sviluppato un fr
 
 Il [Quadro per la cybersicurezza del NIST](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) è un quadro volontario che fornisce una serie di linee guida, best practice e standard per aiutare le organizzazioni a gestire i rischi di cybersecurity. È stato sviluppato sulla base del feedback di agenzie governative, esperti del settore e altre parti interessate.
 
-Il framework è organizzato in **cinque funzioni fondamentali**:
+Il [quadro di cybersicurezza 2.0 del NIST](https://doi.org/10.6028/NIST.CSWP.29) raggruppa i risultati in **sei funzioni fondamentali**. Il precedente CSF 1.1 ne aveva cinque.
 
 1. **Identificazione**: Questa funzione si concentra sullo sviluppo di una comprensione dei rischi di cybersecurity di un'organizzazione e sulla definizione di una linea di base per la gestione di tali rischi. Ciò include l'identificazione di asset, sistemi e dati critici, nonché la valutazione del loro valore e del potenziale impatto di un incidente di cybersecurity. Esempi di attività di questa funzione sono la creazione di un inventario delle risorse hardware e software, l'esecuzione di una valutazione dei rischi e l'identificazione dei requisiti legali e normativi.
 
@@ -30,7 +30,7 @@ Il framework è organizzato in **cinque funzioni fondamentali**:
 
 5. **Recupero**: Questa funzione prevede lo sviluppo e l'implementazione di un piano di recupero da incidenti di cybersecurity. Ciò include lo sviluppo di procedure di backup e ripristino dei dati, lo sviluppo di un piano di continuità operativa e la conduzione di revisioni post-incidente. Esempi di attività in questa funzione sono la verifica dei backup dei dati, l'identificazione dei processi aziendali critici e la conduzione di valutazioni post-incidente per identificare le aree da migliorare.
 
-Implementando le cinque funzioni fondamentali del NIST Cybersecurity Framework, le organizzazioni possono stabilire un approccio completo alla gestione dei rischi di cybersecurity e proteggere meglio le informazioni e le risorse dalle minacce informatiche.
+6. Il **governo (GV)** definisce strategia dei rischi, politiche, ruoli e supervisione. Usa queste decisioni per dare priorità ai risultati delle altre cinque funzioni. Ad esempio, assegna un responsabile al servizio di backup, concorda un obiettivo di ripristino e confronta i risultati delle prove con tale obiettivo.
 
 
 Ogni funzione principale è ulteriormente suddivisa in categorie e sottocategorie che forniscono indicazioni più dettagliate su attività specifiche e best practice.
@@ -59,7 +59,7 @@ Eseguire una valutazione dei rischi per identificare le minacce, le vulnerabilit
 
 #### Fase 5: Creare un piano
 
-Sviluppare un piano per definire le priorità e implementare i miglioramenti alle pratiche di gestione del rischio di cybersecurity dell'organizzazione. Il piano deve basarsi sulle lacune identificate nel profilo attuale e sui risultati della valutazione del rischio.
+Prepara un piano per dare priorità ai miglioramenti nella gestione dei rischi di cybersicurezza e attuarli. Confronta il **profilo attuale** con il **profilo obiettivo** e ordina le lacune in base alla valutazione dei rischi. Se il gruppo non ha mai ripristinato il backup entro il tempo prefissato, assegna al responsabile una prova cronometrata e registra il risultato nel prossimo profilo attuale. Consulta la [guida NIST ai profili](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Fase 6: implementare il piano
 
@@ -75,15 +75,15 @@ ______
 
 L'implementazione del NIST Cybersecurity Framework può fornire diversi vantaggi alla vostra organizzazione, tra cui:
 
-1. **Il NIST Cybersecurity Framework fornisce un approccio completo alla gestione dei rischi di cybersecurity, che aiuta le organizzazioni a identificare, valutare e dare priorità ai rischi. Implementando il framework, le organizzazioni possono migliorare le pratiche di gestione del rischio e proteggere meglio le informazioni e le risorse dalle minacce informatiche.
+1. **Migliore gestione dei rischi**: Il NIST Cybersecurity Framework fornisce un approccio completo alla gestione dei rischi di cybersecurity, che aiuta le organizzazioni a identificare, valutare e dare priorità ai rischi. Implementando il framework, le organizzazioni possono migliorare le pratiche di gestione del rischio e proteggere meglio le informazioni e le risorse dalle minacce informatiche.
 
-2. **Il framework fornisce un linguaggio comune alle organizzazioni per discutere dei rischi di cybersecurity, migliorando la comunicazione e la comprensione tra gli stakeholder. Questa maggiore visibilità può aiutare le organizzazioni a identificare e affrontare i rischi di cybersecurity in modo più efficace.
+2. **Maggiore visibilità dei rischi**: Il framework fornisce un linguaggio comune alle organizzazioni per discutere dei rischi di cybersecurity, migliorando la comunicazione e la comprensione tra gli stakeholder. Questa maggiore visibilità può aiutare le organizzazioni a identificare e affrontare i rischi di cybersecurity in modo più efficace.
 
-3. **Il framework sottolinea l'importanza della collaborazione tra diversi dipartimenti e stakeholder nella gestione dei rischi di cybersecurity. Implementando il framework, le organizzazioni possono migliorare la comunicazione e la collaborazione, il che può portare a un migliore processo decisionale e a una gestione più efficace dei rischi.
+3. **Migliore comunicazione e collaborazione**: Il framework sottolinea l'importanza della collaborazione tra diversi dipartimenti e stakeholder nella gestione dei rischi di cybersecurity. Implementando il framework, le organizzazioni possono migliorare la comunicazione e la collaborazione, il che può portare a un migliore processo decisionale e a una gestione più efficace dei rischi.
 
-4. **Il framework è stato progettato per essere flessibile e adattabile a diverse organizzazioni e obiettivi aziendali. Implementando il framework, le organizzazioni possono allineare le loro attività di cybersecurity con gli obiettivi aziendali generali, migliorando così l'efficienza e l'efficacia.
+4. **Allineamento agli obiettivi aziendali**: Il framework è stato progettato per essere flessibile e adattabile a diverse organizzazioni e obiettivi aziendali. Implementando il framework, le organizzazioni possono allineare le loro attività di cybersecurity con gli obiettivi aziendali generali, migliorando così l'efficienza e l'efficacia.
 
-5. **Il framework è progettato per aiutare le organizzazioni a conformarsi alle normative e agli standard di cybersecurity esistenti. Implementando il framework, le organizzazioni possono dimostrare la propria conformità ed evitare potenziali sanzioni o responsabilità legali.
+5. **Supporto alla conformità normativa**: Il framework è progettato per aiutare le organizzazioni a conformarsi alle normative e agli standard di cybersecurity esistenti. Implementando il framework, le organizzazioni possono dimostrare la propria conformità ed evitare potenziali sanzioni o responsabilità legali.
 
 Nel complesso, l'implementazione del NIST Cybersecurity Framework può aiutare le organizzazioni a proteggere meglio le informazioni e le risorse dalle minacce informatiche, a migliorare le pratiche di gestione del rischio e a migliorare la collaborazione e la comunicazione tra gli stakeholder.
 

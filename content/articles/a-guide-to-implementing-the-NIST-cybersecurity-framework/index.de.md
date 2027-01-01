@@ -1,7 +1,7 @@
 ---
 title: "Implementierung des NIST Cybersecurity Framework"
 date: 2023-03-18
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie das NIST Cybersecurity Framework implementieren und Ihr Unternehmen vor Cyber-Bedrohungen schützen können."
@@ -18,7 +18,7 @@ Das National Institute of Standards and Technology (**NIST**) hat ein Rahmenwerk
 
 Das [NIST-Rahmenwerk für Cybersicherheit](https://www.nist.gov/itl/smallbusinesscyber/planning-guides/nist-cybersecurity-framework) ist ein freiwilliges Rahmenwerk, das eine Reihe von Richtlinien, bewährten Praktiken und Standards enthält, die Organisationen beim Umgang mit Cybersicherheitsrisiken helfen sollen. Er wurde auf der Grundlage von Rückmeldungen von Regierungsbehörden, Branchenexperten und anderen Interessengruppen entwickelt.
 
-Der Rahmen ist in **fünf Kernfunktionen** unterteilt:
+Das [Cybersicherheitsrahmenwerk 2.0 des NIST](https://doi.org/10.6028/NIST.CSWP.29) ordnet die Ergebnisse in **sechs Kernfunktionen** ein. Beim früheren CSF 1.1 waren es fünf.
 
 1. **Identifizieren**: Diese Funktion konzentriert sich auf die Entwicklung eines Verständnisses der Cybersicherheitsrisiken einer Organisation und die Festlegung einer Basislinie für das Management dieser Risiken. Dazu gehört die Identifizierung kritischer Vermögenswerte, Systeme und Daten sowie die Bewertung ihres Wertes und der potenziellen Auswirkungen eines Cybersicherheitsvorfalls. Beispiele für Aktivitäten in dieser Funktion sind die Erstellung eines Inventars von Hardware- und Softwarebeständen, die Durchführung einer Risikobewertung und die Identifizierung rechtlicher und regulatorischer Anforderungen.
 
@@ -30,10 +30,10 @@ Der Rahmen ist in **fünf Kernfunktionen** unterteilt:
 
 5. **Wiederherstellung**: Diese Funktion umfasst die Entwicklung und Umsetzung eines Plans zur Wiederherstellung nach Cybersicherheitsvorfällen. Dazu gehören die Entwicklung von Verfahren zur Datensicherung und -wiederherstellung, die Entwicklung eines Plans zur Aufrechterhaltung des Geschäftsbetriebs und die Durchführung von Überprüfungen nach einem Vorfall. Beispiele für Aktivitäten in dieser Funktion sind das Testen von Datensicherungen, die Identifizierung kritischer Geschäftsprozesse und die Durchführung von Bewertungen nach einem Vorfall, um Bereiche mit Verbesserungsbedarf zu ermitteln.
 
-Durch die Umsetzung der fünf Kernfunktionen des NIST Cybersecurity Framework können Unternehmen einen umfassenden Ansatz zur Verwaltung von Cybersicherheitsrisiken entwickeln und ihre Informationen und Vermögenswerte besser vor Cyberbedrohungen schützen.
+6. Die **Steuerung (GV)** legt Risikostrategie, Richtlinien, Zuständigkeiten und Aufsicht fest. Priorisieren Sie anhand dieser Entscheidungen die Ergebnisse der anderen fünf Funktionen. Benennen Sie für den Sicherungsdienst eine verantwortliche Person, vereinbaren Sie ein Wiederherstellungsziel und prüfen Sie die Testergebnisse daran.
 
 
-Jede Kernfunktion ist weiter in Kategorien und Unterkategorien unterteilt, die detailliertere Anleitungen zu spezifischen Aktivitäten und Best Practices bieten.
+Jede Kernfunktion ist weiter in Kategorien und Unterkategorien unterteilt, die detailliertere Anleitungen zu spezifischen Aktivitäten und bewährte Verfahren bieten.
 
 ______
 
@@ -59,7 +59,7 @@ Führen Sie eine Risikobewertung durch, um Bedrohungen, Schwachstellen und mögl
 
 #### Schritt 5: Erstellen eines Plans
 
-Entwickeln Sie einen Plan für die Priorisierung und Umsetzung von Verbesserungen im Cybersecurity-Risikomanagement in Ihrem Unternehmen. Der Plan sollte auf den in Ihrem aktuellen Profil identifizierten Lücken und den Ergebnissen der Risikobewertung basieren.
+Planen und priorisieren Sie Verbesserungen beim Management der Cybersicherheitsrisiken. Vergleichen Sie **Istprofil** und **Zielprofil** und priorisieren Sie die Lücken nach der Risikobewertung. Wurde eine Sicherung bisher nie innerhalb der Zielzeit wiederhergestellt, beauftragen Sie die zuständige Person mit einem zeitgemessenen Test und erfassen Sie das Ergebnis im nächsten Istprofil. Siehe den [NIST-Leitfaden für Organisationsprofile](https://csrc.nist.gov/pubs/sp/1301/final).
 
 #### Schritt 6: Umsetzen des Plans
 
