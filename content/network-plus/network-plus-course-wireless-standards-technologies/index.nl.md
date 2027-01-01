@@ -90,6 +90,11 @@ Kies authenticatie en versleuteling samen. Geef bij nieuwe netwerken de voorkeur
 
 **WPA/WPA2 Enterprise** Vroege WPA-Enterprise-netwerken gebruikten ook TKIP, met 802.1X en een authenticatieserver. Gebruik bij WPA2-Enterprise CCMP met AES.
 
+Gebruik de aanbevolen authenticatie en versleuteling ook als je de SSID verbergt of MAC-adressen filtert.
+
+[Gearchiveerde N10-009-examendoelen, versie 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### SSID-configuraties
 
 De Service Set Identifier (SSID) is een unieke identificatie die het ene draadloze netwerk van het andere onderscheidt. Er bestaan verschillende SSID-configuraties om aan specifieke netwerkvereisten te voldoen:
@@ -107,10 +112,6 @@ ______
 Kortom, het begrijpen van draadloze standaarden en technologieën is van vitaal belang voor netwerkprofessionals die willen uitblinken in het **CompTIA Network+ certificeringsexamen**. Door verschillende 802.11 standaarden, frequenties, bereik, kanaalbinding, antennetypen, encryptiestandaarden en SSID-configuraties te onderzoeken, kunnen mensen een sterke basis leggen in draadloze netwerkprincipes.
 
 Vergeet niet om op de hoogte te blijven van de nieuwste ontwikkelingen en overheidsvoorschriften met betrekking tot draadloze technologieën, aangezien deze snel evolueren. Als je deze concepten onder de knie hebt, ben je goed uitgerust om draadloze netwerken effectief te ontwerpen, te implementeren en problemen op te lossen.
-
-[Gearchiveerde N10-009-examendoelen, versie 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **Welk kanaal kies je?** Metingen van signaalsterkte en ruis geven de ontvangstkwaliteit weer. Controleer de kanaalbezetting met een spectrumanalyse en zoek in de AP-inventaris op welke kanalen aan naburige AP’s zijn toegewezen. In een ander fictief voorbeeld beschikken vier naburige AP’s over vier toegestane, aaneengesloten kanalen van elk 20 MHz in één blok van 80 MHz. Als je elk AP het hele blok toewijst, moeten alle vier hetzelfde kanaal gebruiken. Begin met een apart kanaal van 20 MHz per AP. Vergelijk vóór goedkeuring van het plan de effectieve doorvoersnelheid, het aantal hertransmissies en de kanaalbezetting tijdens het drukste uur. [Handleiding van Cisco Meraki voor wifinetwerken met een hoge apparaatdichtheid](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

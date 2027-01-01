@@ -90,6 +90,11 @@ Wähle Authentifizierung und Verschlüsselung gemeinsam. Bevorzuge WPA3 für neu
 
 **WPA/WPA2 Enterprise** Auch frühe WPA-Enterprise-Netze nutzten TKIP, hier mit 802.1X und einem Authentifizierungsserver. Für WPA2-Enterprise verwende AES-basiertes CCMP.
 
+Behalten Sie die empfohlene WLAN-Authentifizierung und -Verschlüsselung bei, auch wenn Sie die SSID verbergen oder MAC-Adressen filtern.
+
+[Archivierte Prüfungsziele für N10-009, Version 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### SSID-Konfigurationen
 
 Der Service Set Identifier (SSID) ist eine eindeutige Kennung, die ein drahtloses Netzwerk von einem anderen unterscheidet. Es gibt verschiedene SSID-Konfigurationen, um spezifischen Netzwerkanforderungen gerecht zu werden:
@@ -107,10 +112,6 @@ ______
 Zusammenfassend lässt sich sagen, dass das Verständnis von Wireless-Standards und -Technologien für Netzwerkexperten, die bei der **CompTIA Network+ Zertifizierungsprüfung** glänzen wollen, von entscheidender Bedeutung ist. Durch die Erforschung der verschiedenen 802.11-Standards, Frequenzen, Reichweiten, Kanalbündelung, Antennentypen, Verschlüsselungsstandards und SSID-Konfigurationen können Einzelpersonen eine solide Grundlage für die Prinzipien drahtloser Netzwerke schaffen.
 
 Vergessen Sie nicht, sich über die neuesten Entwicklungen und gesetzlichen Vorschriften im Zusammenhang mit drahtlosen Technologien auf dem Laufenden zu halten, da sich diese schnell weiterentwickeln. Wenn Sie diese Konzepte beherrschen, sind Sie gut gerüstet, um drahtlose Netzwerke effektiv zu entwerfen, einzurichten und Fehler zu beheben.
-
-[Archivierte Prüfungsziele für N10-009, Version 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **Welcher Kanal eignet sich am besten?** Die Messwerte für Signalstärke und Rauschen beschreiben die Empfangsqualität. Prüfen Sie die Kanalbelegung mit einer Spektrumanalyse und die Kanalzuweisungen benachbarter APs im AP-Inventar. In einem weiteren fiktiven Beispiel stehen vier benachbarten APs vier zugelassene, direkt aneinandergrenzende Kanäle mit je 20 MHz in einem Block von 80 MHz zur Verfügung. Weisen Sie jedem AP den gesamten Block zu, nutzen alle vier zwangsläufig denselben Kanal. Beginnen Sie mit einem eigenen Kanal von 20 MHz pro AP. Vergleichen Sie vor der Freigabe den Datendurchsatz, die Zahl der Übertragungswiederholungen und die belegte Funkzeit zur Hauptverkehrszeit. [Leitfaden von Cisco Meraki für WLANs mit hoher Gerätedichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

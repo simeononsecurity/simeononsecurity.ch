@@ -90,6 +90,11 @@ Alege împreună autentificarea și criptarea. Preferă WPA3 într-o rețea nou�
 
 **WPA/WPA2 Enterprise** Primele rețele WPA-Enterprise foloseau și ele TKIP, împreună cu 802.1X și un server de autentificare. Pentru WPA2-Enterprise folosește CCMP cu AES.
 
+Păstrează autentificarea și criptarea recomandate chiar dacă ascunzi SSID-ul sau filtrezi adresele MAC.
+
+[Obiectivele arhivate pentru N10-009, versiunea 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### Configurații SSID
 
 Service Set Identifier (SSID) este un identificator unic care distinge o rețea fără fir de alta. Există diferite configurații SSID pentru a răspunde cerințelor specifice ale rețelei:
@@ -107,10 +112,6 @@ ______
 În concluzie, înțelegerea standardelor și tehnologiilor wireless este vitală pentru profesioniștii din domeniul rețelelor care doresc să exceleze la examenul de certificare **CompTIA Network+**. Prin explorarea diferitelor standarde 802.11, frecvențe, rază de acțiune, legarea canalelor, tipuri de antene, standarde de criptare și configurații SSID, indivizii își pot construi o bază solidă în ceea ce privește principiile rețelelor wireless.
 
 Nu uitați să vă țineți la curent cu cele mai recente progrese și reglementări guvernamentale legate de tehnologiile wireless, deoarece acestea evoluează rapid. Stăpânind aceste concepte, veți fi bine echipat pentru a proiecta, implementa și depana eficient rețelele wireless.
-
-[Obiectivele arhivate pentru N10-009, versiunea 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **Ce canal alegi?** Nivelurile măsurate ale semnalului și zgomotului descriu condițiile de recepție. Folosește analiza spectrului și inventarul AP-urilor pentru a verifica gradul de ocupare a canalelor și alocările AP-urilor vecine. Într-un alt exemplu fictiv, 4 AP-uri apropiate au la dispoziție 4 canale adiacente permise, fiecare de 20 MHz, într-un singur bloc de 80 MHz. Dacă aloci întregul bloc fiecărui AP, toate vor reutiliza aceleași canale. Alocă mai întâi fiecărui AP câte un canal diferit de 20 MHz. Înainte de a aproba planul, compară debitul efectiv, numărul de retransmisii și timpul de ocupare a canalului în ora de vârf. [Ghidul Cisco Meraki pentru rețele Wi-Fi cu densitate mare de clienți](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

@@ -90,6 +90,11 @@ ______
 
 **WPA/WPA2 企业** 早期 WPA-Enterprise 也使用 TKIP，并通过 802.1X 和认证服务器验证身份。WPA2-Enterprise 应使用基于 AES 的 CCMP。
 
+即使隐藏 SSID 或筛选 MAC 地址，也应保留推荐的身份验证和加密设置。
+
+[N10-009 考试目标归档版 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### SSID 配置
 
 服务集标识符（SSID）是区分一个无线网络和另一个无线网络的唯一标识符。不同的 SSID 配置可满足特定的网络要求：
@@ -107,10 +112,6 @@ ______
 总之，了解无线标准和技术对于希望在**CompTIA Network+ 认证考试**中取得优异成绩的网络专业人员来说至关重要。通过探索不同的 802.11 标准、频率、范围、信道绑定、天线类型、加密标准和 SSID 配置，个人可以在无线网络原理方面打下坚实的基础。
 
 请记住，随着无线技术的快速发展，要随时了解与无线技术相关的最新进展和政府法规。掌握了这些概念，您就具备了有效设计、部署无线网络并排除故障的能力。
-
-[N10-009 考试目标归档版 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **该选哪个信道？** 信号和噪声的测量值反映接收状况。结合频谱调查结果和 AP 清单，检查各信道的占用情况以及附近 AP 的信道分配。另举一个假设的例子。4 台相邻的 AP 可使用同一个 80 MHz 频块内的 4 个相邻信道，每个信道的带宽为 20 MHz。如果给每台 AP 分配整个频块，4 台 AP 就必须复用相同的信道。先给每台 AP 分配一个不同的 20 MHz 信道，再比较繁忙时段的吞吐量、重传次数和空口占用时间，然后决定是否采用该方案。 [Cisco Meraki 高密度 Wi-Fi 部署指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

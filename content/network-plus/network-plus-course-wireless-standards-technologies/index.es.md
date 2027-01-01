@@ -90,6 +90,11 @@ Elige juntos la autenticación y el cifrado. Da preferencia a WPA3 en redes nuev
 
 **WPA/WPA2 Enterprise** Las primeras redes WPA-Enterprise también usaban TKIP, con 802.1X y un servidor de autenticación. En WPA2-Enterprise, usa CCMP con AES.
 
+Mantén la autenticación y el cifrado recomendados aunque ocultes el SSID o filtres las direcciones MAC.
+
+[Objetivos archivados de N10-009, versión 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### Configuraciones SSID
 
 El identificador de conjunto de servicios (SSID) es un identificador único que distingue una red inalámbrica de otra. Existen diferentes configuraciones de SSID para satisfacer requisitos de red específicos:
@@ -107,10 +112,6 @@ ______
 En conclusión, comprender los estándares y las tecnologías inalámbricas es vital para los profesionales de redes que aspiran a sobresalir en el **Examen de Certificación CompTIA Network+**. Al explorar diferentes estándares 802.11, frecuencias, rango, enlace de canales, tipos de antena, estándares de encriptación y configuraciones SSID, las personas pueden construir una base sólida en los principios de redes inalámbricas.
 
 Recuerde mantenerse al día de los últimos avances y normativas gubernamentales relacionadas con las tecnologías inalámbricas, ya que evolucionan rápidamente. Al dominar estos conceptos, estará bien equipado para diseñar, implementar y solucionar problemas de redes inalámbricas de forma eficaz.
-
-[Objetivos archivados de N10-009, versión 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **¿Qué canal conviene elegir?** Las mediciones de señal y ruido describen la calidad de la recepción. Usa un análisis del espectro para comprobar la ocupación de los canales y consulta el inventario de AP para ver los canales asignados a los AP cercanos. En otro ejemplo ficticio, cuatro AP próximos disponen de cuatro canales contiguos permitidos de 20 MHz cada uno dentro de un bloque de 80 MHz. Si asignas el bloque completo a cada AP, los cuatro tendrán que reutilizar el mismo canal. Empieza con un canal distinto de 20 MHz por AP. Antes de aprobar el plan, compara la tasa de transferencia efectiva, los reintentos y el tiempo de ocupación del canal en hora punta. [Guía de Cisco Meraki para redes Wi-Fi de alta densidad](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

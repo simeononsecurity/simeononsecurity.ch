@@ -90,6 +90,11 @@ ______
 
 **WPA/WPA2 Enterprise** 初期の WPA-Enterprise は TKIP と 802.1X、認証サーバーを使用しました。WPA2-Enterprise では AES ベースの CCMP を使用します。
 
+SSID を非表示にする場合や MAC アドレスをフィルタリングする場合も、推奨する認証と暗号化を維持します。
+
+[N10-009 の旧版試験目標、バージョン 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### SSID コンフィギュレーション
 
 サービスセット識別子 (SSID) は、1 つのワイヤレスネットワークを他のネットワークから区別する一意の識別子です。特定のネ ッ トワーク要件に対応する ために、 さ ま ざ ま な SSID 設定が存在 し ます：
@@ -107,10 +112,6 @@ ______
 結論として、ワイヤレス規格と技術を理解することは、**CompTIA Network+認定試験**で優秀な成績を目指すネットワークプロフェッショナルにとって不可欠です。さまざまな 802.11 規格、周波数、範囲、チャネルボンディング、アンテナタイプ、暗号化規格、SSID コンフィギュレーションを調べることで、ワイヤレスネッ トワーキングの原則の基礎を固めることができます。
 
 ワイヤレス技術は急速に進化しているため、ワイヤレス技術に関連する最新の進歩や政府規制を常に把握することを忘れないでください。これらの概念を習得することで、ワイヤレスネットワークを効果的に設計、展開、トラブルシューティングできるようになります。
-
-[N10-009 の旧版試験目標、バージョン 4.0（PDF）](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **どのチャネルを選びますか？** 信号と雑音の測定値は受信状態を示します。スペクトル調査の結果と AP の一覧を照らし合わせて、各チャネルの使用状況と周辺の AP への割り当てを確認します。別の架空の例では、近接する 4 台の AP に対し、幅 80 MHz の 1 ブロック内で隣り合う 4 つの 20 MHz チャネルが使用可能です。各 AP にブロック全体を割り当てると、どの AP も同じチャネルを使うことになります。まず各 AP に異なる 20 MHz チャネルを 1 つずつ割り当て、混雑時のスループット、再送回数、電波の占有時間を比較してから計画を採用するか決めます。 [Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

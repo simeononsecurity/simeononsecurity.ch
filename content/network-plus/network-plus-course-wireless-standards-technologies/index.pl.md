@@ -90,6 +90,11 @@ Dobierz razem uwierzytelnianie i szyfrowanie. W nowej sieci wybierz WPA3, jeśli
 
 **WPA/WPA2 Enterprise** Wczesne sieci WPA-Enterprise również korzystały z TKIP, wraz z 802.1X i serwerem uwierzytelniającym. W WPA2-Enterprise stosuj CCMP z AES.
 
+Zachowaj zalecane uwierzytelnianie i szyfrowanie także wtedy, gdy ukrywasz SSID lub filtrujesz adresy MAC.
+
+[Archiwalne cele egzaminu N10-009, wersja 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### Konfiguracje SSID
 
 Identyfikator zestawu usług (SSID) to unikalny identyfikator, który odróżnia jedną sieć bezprzewodową od drugiej. Istnieją różne konfiguracje SSID, aby zaspokoić określone wymagania sieciowe:
@@ -107,10 +112,6 @@ ______
 Podsumowując, zrozumienie standardów i technologii bezprzewodowych jest niezbędne dla profesjonalistów sieciowych, którzy chcą osiągnąć sukces w **CompTIA Network+ Certification Exam**. Badając różne standardy 802.11, częstotliwości, zasięg, łączenie kanałów, typy anten, standardy szyfrowania i konfiguracje SSID, osoby mogą zbudować solidne podstawy zasad sieci bezprzewodowych.
 
 Pamiętaj, aby być na bieżąco z najnowszymi osiągnięciami i przepisami rządowymi związanymi z technologiami bezprzewodowymi, ponieważ szybko ewoluują. Opanowując te koncepcje, będziesz dobrze przygotowany do skutecznego projektowania, wdrażania i rozwiązywania problemów z sieciami bezprzewodowymi.
-
-[Archiwalne cele egzaminu N10-009, wersja 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **Który kanał wybrać?** Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 

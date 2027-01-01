@@ -90,6 +90,11 @@ Choisissez ensemble l’authentification et le chiffrement. Privilégiez WPA3 po
 
 **WPA/WPA2 Enterprise** Les premiers réseaux WPA-Enterprise utilisaient aussi TKIP, avec 802.1X et un serveur d’authentification. En WPA2-Enterprise, utilisez CCMP avec AES.
 
+Gardez l’authentification et le chiffrement recommandés même si vous masquez le SSID ou filtrez les adresses MAC.
+
+[Objectifs archivés du N10-009, version 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ### Configurations SSID
 
 Le SSID (Service Set Identifier) est un identifiant unique qui distingue un réseau sans fil d'un autre. Il existe différentes configurations SSID pour répondre aux besoins spécifiques des réseaux :
@@ -107,10 +112,6 @@ ______
 En conclusion, la compréhension des normes et des technologies sans fil est essentielle pour les professionnels des réseaux qui souhaitent exceller dans l'examen de certification **CompTIA Network+**. En explorant les différentes normes 802.11, les fréquences, la portée, la liaison des canaux, les types d'antennes, les normes de cryptage et les configurations SSID, les individus peuvent construire une base solide dans les principes des réseaux sans fil.
 
 N'oubliez pas de vous tenir au courant des dernières avancées et réglementations gouvernementales liées aux technologies sans fil, car elles évoluent rapidement. En maîtrisant ces concepts, vous serez bien équipé pour concevoir, déployer et dépanner efficacement les réseaux sans fil.
-
-[Objectifs archivés du N10-009, version 4.0 (PDF)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
-
-- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 **Quel canal choisir ?** Les mesures du signal et du bruit indiquent la qualité de réception. Vérifiez l’occupation des canaux par une analyse du spectre et consultez l’inventaire des AP pour connaître les canaux attribués aux AP voisins. Dans un autre scénario fictif, quatre AP voisins disposent de quatre canaux contigus autorisés de 20 MHz chacun dans un bloc de 80 MHz. Attribuer le bloc entier à chaque AP oblige les quatre à réutiliser le même canal. Commencez par attribuer un canal distinct de 20 MHz à chaque AP. Avant de valider le plan, comparez le débit utile, le nombre de retransmissions et le temps d’occupation du canal à l’heure de pointe. [Guide Cisco Meraki des réseaux Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
 
