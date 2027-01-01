@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: ਰੂਟ ਦੀ ਚੋਣ ਅਤੇ ਗੇਟਵੇ ਬਦਲ ਕੇ ਸੇਵਾ ਬਹਾਲ ਕਰਨਾ"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009 ਲਈ ਰੂਟ ਦੀ ਤਰਜੀਹ, ਸਭ ਤੋਂ ਲੰਬੇ ਪ੍ਰੀਫ਼ਿਕਸ ਅਤੇ ਗੇਟਵੇ ਬਦਲਣ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਲੈਬ ਵਿੱਚ OSPF ਅਤੇ ਪੈਕੇਟ ਅੱਗੇ ਭੇਜਣ ਦੀ ਜਾਂਚ ਕਰੋ।"
@@ -78,7 +78,7 @@ BGP ਸੰਸਥਾਵਾਂ ਜਾਂ ਸੇਵਾ ਪ੍ਰਦਾਤਾਵਾ�
 
 IPv4 ਦਾ ਟਾਈਮ ਟੂ ਲਿਵ (TTL) ਪੈਕੇਟ ਦੇ ਰਸਤੇ ਵਿੱਚ ਰਹਿਣ ਦਾ ਸਮਾਂ ਸੀਮਤ ਕਰਦਾ ਹੈ। ਹਰ IPv4 ਰਾਊਟਰ ਪੈਕੇਟ ਅੱਗੇ ਭੇਜਣ ਵੇਲੇ TTL ਨੂੰ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਘਟਾਉਂਦਾ ਹੈ। IPv6 ਦੀ ਹੌਪ ਹੱਦ ਅੱਗੇ ਭੇਜਣ ਵਾਲੇ ਹਰ ਨੋਡ ਉੱਤੇ ਇੱਕ ਘਟਦੀ ਹੈ। ਮੁੱਲ ਸਿਫ਼ਰ ਹੋਣ ਉੱਤੇ ਪੈਕੇਟ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਰੂਟਿੰਗ ਲੂਪ ਦਾ ਅਸਰ ਸੀਮਤ ਹੁੰਦਾ ਹੈ। [IPv4 ਪੈਕੇਟ ਭੇਜਣ ਦੀਆਂ ਲੋੜਾਂ](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 ਹੈਡਰ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-ਰੂਟਿੰਗ ਰਸਤਾ ਚੁਣਦੀ ਹੈ। ਸੇਵਾ ਦੀ ਗੁਣਵੱਤਾ (QoS) ਦੀਆਂ ਨੀਤੀਆਂ ਟ੍ਰੈਫ਼ਿਕ ਨੂੰ ਵੰਡਦੀਆਂ, ਚਿੰਨ੍ਹਦੀਆਂ, ਦਰ ਸੀਮਤ ਕਰਦੀਆਂ ਜਾਂ ਭੇਜਣ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਦੀਆਂ ਹਨ। ਕ੍ਰਮ ਉਪਕਰਨ ਅਤੇ ਨੀਤੀ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਦਰ ਕਾਬੂ ਕਰਨ, ਸੀਮਾ ਲਾਉਣ, ਚਿੰਨ੍ਹ ਲਾਉਣ ਅਤੇ ਕਤਾਰਾਂ ਲਈ [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) ਵੇਖੋ।
+ਰੂਟਿੰਗ ਰਸਤਾ ਚੁਣਦੀ ਹੈ। ਸੇਵਾ ਦੀ ਗੁਣਵੱਤਾ (QoS) ਦੀਆਂ ਨੀਤੀਆਂ ਟ੍ਰੈਫ਼ਿਕ ਨੂੰ ਵੰਡਦੀਆਂ, ਚਿੰਨ੍ਹਦੀਆਂ, ਦਰ ਸੀਮਤ ਕਰਦੀਆਂ ਜਾਂ ਭੇਜਣ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਦੀਆਂ ਹਨ। ਕ੍ਰਮ ਉਪਕਰਨ ਅਤੇ ਨੀਤੀ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਦਰ ਕਾਬੂ ਕਰਨ, ਸੀਮਾ ਲਾਉਣ, ਚਿੰਨ੍ਹ ਲਾਉਣ ਅਤੇ ਕਤਾਰਾਂ ਲਈ [ਬੈਂਡਵਿਡਥ ਪ੍ਰਬੰਧਨ ਅਤੇ QoS (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) ਵੇਖੋ।
 
 ## ਉਪਕਰਨਾਂ ਦੀ ਤੁਲਨਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ
 
@@ -164,4 +164,4 @@ AD 1 ਨਾਲ ਚੁਣਿਆ ਸਥਿਰ ਡਿਫ਼ਾਲਟ ਰੂਟ ਵ�
 
 ### ਮੁੱਖ ਹਵਾਲਾ
 
-- [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [ਮੌਜੂਦਾ N10-009 ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

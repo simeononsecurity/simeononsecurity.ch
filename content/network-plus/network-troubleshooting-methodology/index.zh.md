@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：网络故障排除与服务恢复验证"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "通过竞争假设、受控的网关故障和恢复验证为 N10-009 做准备。取得恢复证据后再关闭工单。"
@@ -104,9 +104,6 @@ ping 失败有多种解释。将无应答视为路径中断的证据之前，先
 
 第一张工单中，换上已知正常的跳线后链路恢复，用户完成了一笔交易。记录更换情况，标记故障线缆并更新布线表。第二张工单中，配置的解析器返回意外应答。如果修改区域超出你的权限，请转交 DNS 负责人。附上查询、预期记录、实际应答、时间戳和业务影响。用户通过名称完成原任务后，再关闭第二张工单。
 
-
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## 后续学习
 
 继续阅读[排查线缆连接问题（英语）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)，或返回 [Network+ 课程](/network-plus-start/)。
@@ -142,3 +139,4 @@ DNS 管理员更正测试记录。PC-A 通过名称解析到 SRV1，用户完成
 ### 主要参考资料
 
 - [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

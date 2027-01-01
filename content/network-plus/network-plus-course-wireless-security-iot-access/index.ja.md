@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：無線ネットワークの保護とIoT端末の接続"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Network+ N10-009 に向けて、WPA2、WPA3、PSK、802.1X、IoT の分離を学びます。演習で障害を記録し、復旧を確認します。"
@@ -95,7 +95,6 @@ ______
 
 - [NIST SP 800-48 Rev. 1（廃止済みの参考資料）](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ 認定試験](https://www.comptia.org/certifications/network)
-- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 次の学習項目
 
@@ -126,3 +125,4 @@ AP1 と AP2 を使い、WPA2-PSK のネットワークを分けます。LAP1 か
 ### 主な資料
 
 - [CompTIA Network+ N10-009 の試験目標、第4.0版](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

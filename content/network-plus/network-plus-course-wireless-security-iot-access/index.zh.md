@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：无线网络安全与物联网设备接入"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "为 Network+ N10-009 练习 WPA2、WPA3、PSK、802.1X 和物联网分段。记录实验中的故障并验证服务恢复。"
@@ -95,7 +95,6 @@ ______
 
 - [NIST SP 800-48 Rev. 1（已撤回，历史参考）](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 后续学习
 
@@ -126,3 +125,4 @@ ______
 ### 主要参考资料
 
 - [CompTIA Network+ N10-009 考试目标，第 4.0 版](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

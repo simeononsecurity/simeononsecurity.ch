@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: netwerkproblemen oplossen en herstel verifiëren"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Oefen voor N10-009 met concurrerende hypotheses en een gecontroleerde gatewaystoring. Toon herstel aan voordat je een melding sluit."
@@ -104,9 +104,6 @@ Na een bureauverhuizing bellen twee gebruikers. Bij de eerste brandt het verbind
 
 Bij de eerste herstelt een geteste patchkabel de verbinding en voltooit de gebruiker een transactie. Noteer de vervanging, label de defecte kabel en werk het kabelschema bij. Bij de tweede geeft de ingestelde resolver een onverwacht antwoord. Schakel de DNS-beheerder in als je geen zones mag wijzigen. Vermeld vraag, verwacht record, ontvangen antwoord, tijdstip en gevolgen voor de bedrijfsvoering. Houd de tweede melding open tot de gebruiker de oorspronkelijke taak via de naam voltooit.
 
-
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Volgende stappen
 
 Ga verder met [Problemen met kabelverbindingen opsporen (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) of keer terug naar de [Network+-cursus](/network-plus-start/).
@@ -142,3 +139,4 @@ De DNS-beheerder herstelt het testrecord. PC-A vindt het adres van SRV1 bij de n
 ### Belangrijkste bron
 
 - [Doelstellingen voor het CompTIA Network+ N10-009-examen](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

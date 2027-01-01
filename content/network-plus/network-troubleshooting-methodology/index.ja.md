@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：ネットワーク障害の調査と復旧確認"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009 に向けて、複数の仮説を検証し、ゲートウェイ障害を調べます。チケットを閉じる前に復旧を確認する演習です。"
@@ -104,9 +104,6 @@ ping の失敗には複数の原因があります。無応答から経路障害
 
 一件目は正常なパッチケーブルでリンクが戻り、利用者が取引を完了しました。交換を記録し、不良ケーブルに印を付け、配線表を更新します。二件目は設定済みリゾルバーの応答が想定外です。ゾーン変更の権限がなければ DNS 担当へ引き継ぎます。問い合わせ、想定レコード、実際の応答、日時、業務への影響を添えます。利用者が名前を使って元の作業を完了するまで二件目は閉じません。
 
-
-- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## 次の学習項目
 
 [ケーブル接続障害の調査（英語）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)に進むか、[Network+ コース](/network-plus-start/)に戻ります。
@@ -142,3 +139,4 @@ DNS 担当者がテスト用レコードを修正します。PC-A は名前か�
 ### 主な資料
 
 - [CompTIA Network+ N10-009 の試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

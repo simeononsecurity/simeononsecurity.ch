@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: रूट का चयन और गेटवे बदलकर सेवा बहाल करना"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009 के लिए रूट की प्राथमिकता, सबसे लंबे प्रीफ़िक्स और गेटवे फ़ेलओवर की तुलना करें। लैब में OSPF और फ़ॉरवर्डिंग जाँचें।"
@@ -78,7 +78,7 @@ BGP संगठनों और सेवा प्रदाताओं जै
 
 IPv4 में टाइम टु लिव (TTL) पैकेट को रास्ते में रहने की सीमा देता है। पैकेट आगे भेजने वाला हर IPv4 राउटर TTL को कम से कम एक घटाता है। IPv6 में हर फ़ॉरवर्डिंग नोड हॉप सीमा एक घटाता है। मान शून्य होने पर पैकेट छोड़ दिया जाता है, जिससे रूटिंग लूप का असर सीमित रहता है। [IPv4 फ़ॉरवर्डिंग की आवश्यकताएँ](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 हेडर का विनिर्देश](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-रूटिंग रास्ता चुनती है। सेवा की गुणवत्ता (QoS) की नीतियाँ ट्रैफ़िक को वर्गीकृत करती हैं, उस पर निशान लगाती हैं, दर सीमित करती हैं या उसे भेजने का समय तय करती हैं। क्रम डिवाइस और नीति पर निर्भर है। ट्रैफ़िक की दर सँभालने, सीमित करने, मार्किंग और कतारों के लिए [बैंडविड्थ प्रबंधन और QoS (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) देखें।
+रूटिंग रास्ता चुनती है। सेवा की गुणवत्ता (QoS) की नीतियाँ ट्रैफ़िक को वर्गीकृत करती हैं, उस पर निशान लगाती हैं, दर सीमित करती हैं या उसे भेजने का समय तय करती हैं। क्रम डिवाइस और नीति पर निर्भर है। ट्रैफ़िक की दर सँभालने, सीमित करने, मार्किंग और कतारों के लिए [बैंडविड्थ प्रबंधन और QoS (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) देखें।
 
 ## उपकरणों की तुलना और जगह
 
@@ -164,4 +164,4 @@ AD 1 वाला स्थिर डिफ़ॉल्ट रूट भी इ�
 
 ### मुख्य संदर्भ
 
-- [CompTIA Network+ N10-009 परीक्षा के लक्ष्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [मौजूदा N10-009 उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

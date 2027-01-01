@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Routing Decisions and Gateway Failover"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compare route preference, longest-prefix forwarding and gateway failover for N10-009. Verify OSPF and forwarding in a lab."
@@ -78,7 +78,7 @@ Exterior routing protocols, like BGP, are used to exchange routing information b
 
 IPv4 Time to Live (TTL) bounds how long a packet can remain in transit. Each IPv4 router that forwards a packet decrements TTL by at least one. IPv6 uses the Hop Limit field, decremented by one per forwarding node. Packets that reach zero are discarded, which limits the effect of routing loops. [IPv4 forwarding requirements](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 header specification](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-Routing selects the path. QoS policies classify, mark, police, shape or schedule traffic. Processing order depends on the device and policy. Study shaping, policing, marking, and queues in [QoS and Bandwidth](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/).
+Routing selects the path. QoS policies classify, mark, police, shape or schedule traffic. Processing order depends on the device and policy. Study shaping, policing, marking, and queues in [QoS and Bandwidth](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst).
 
 ## Device Comparison and Placement
 
@@ -169,4 +169,4 @@ Use the hub subinterfaces and routes. Add OSPF with `router ospf 1`, `network 10
 
 ### Primary reference
 
-- [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

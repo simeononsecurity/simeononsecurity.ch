@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: seleção de rotas e redundância de gateways"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compare a preferência de rotas, o prefixo mais longo e a comutação de gateway. Verifique OSPF no laboratório N10-009."
@@ -78,7 +78,7 @@ O BGP troca rotas entre sistemas autônomos, como redes de provedores e organiza
 
 O TTL do IPv4 limita a permanência do pacote em trânsito. Cada roteador que encaminha um pacote IPv4 decrementa o campo em pelo menos uma unidade. O IPv6 usa o limite de saltos (Hop Limit), decrementado em uma unidade por nó de encaminhamento. Descartar pacotes quando o valor chega a zero limita o impacto dos loops. [Requisitos de encaminhamento IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Especificação do cabeçalho IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-O roteamento escolhe o caminho. As políticas de qualidade de serviço classificam, marcam, limitam ou programam o tráfego. A ordem depende do dispositivo e da política. Veja [Gerenciamento de largura de banda e QoS (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) para estudar condicionamento, policiamento, marcação e filas.
+O roteamento escolhe o caminho. As políticas de qualidade de serviço classificam, marcam, limitam ou programam o tráfego. A ordem depende do dispositivo e da política. Veja [Gerenciamento de largura de banda e QoS (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) para estudar condicionamento, policiamento, marcação e filas.
 
 ## Comparação e posicionamento dos equipamentos
 
@@ -164,4 +164,4 @@ Use as subinterfaces e rotas do curso. Em R1, adicione OSPF com `router ospf 1`,
 
 ### Referência principal
 
-- [Objetivos do exame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos vigentes do N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

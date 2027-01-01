@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: bezpieczeństwo sieci bezprzewodowej i dostęp urządzeń IoT"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Przećwicz WPA2, WPA3, PSK, 802.1X i segmentację IoT przed egzaminem Network+ N10-009. Udokumentuj usterkę w laboratorium i sprawdź przywrócenie usługi."
@@ -95,7 +95,6 @@ Przy **zalewie adresów MAC** przełącznik z pełną tablicą może przestać p
 
 - [NIST SP 800-48 Rev. 1 (wycofana, źródło historyczne)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Dalsza nauka
 
@@ -126,3 +125,4 @@ Do segmentacji z WPA2-PSK wykorzystaj AP1 i AP2. Sprawdź połączenia z LAP1 do
 ### Główne źródło
 
 - [Cele egzaminu CompTIA Network+ N10-009, wersja 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: diagnóstico de redes y verificación de la recuperación"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Practica el diagnóstico para N10-009. Prueba hipótesis, corrige el fallo de puerta de enlace y verifica el servicio antes de cerrar el caso."
@@ -104,9 +104,6 @@ Dos usuarios llaman tras un cambio de escritorio. Uno no ve luz de enlace. El ot
 
 En el primer caso, un cable de conexión probado restablece el enlace y el usuario completa una transacción. Registra la sustitución, etiqueta el cable defectuoso y actualiza el plano de cableado. En el segundo, el resolutor configurado da una respuesta inesperada. Escala al responsable de DNS si modificar la zona excede tus permisos. Incluye consulta, registro esperado, respuesta observada, hora e impacto operativo. Mantén abierta la incidencia hasta que el usuario complete la tarea original por nombre.
 
-
-- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Siguientes pasos
 
 Continúa con [Diagnóstico de problemas de conectividad por cable (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) o vuelve al [curso Network+](/network-plus-start/).
@@ -142,3 +139,4 @@ El responsable de DNS corrige el registro de prueba. PC-A resuelve el nombre a S
 ### Referencia principal
 
 - [Objetivos del examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

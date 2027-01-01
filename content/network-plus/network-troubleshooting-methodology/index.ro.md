@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: depanarea rețelelor și verificarea restabilirii serviciului"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Exersează depanarea pentru N10-009. Testează ipoteze, corectează poarta de acces și verifică serviciul înainte de închiderea tichetului."
@@ -104,9 +104,6 @@ Doi utilizatori sună după mutarea birourilor. Primul raportează un indicator 
 
 În primul caz, un cablu de legătură verificat restabilește conexiunea, iar utilizatorul finalizează o tranzacție. Notează înlocuirea, etichetează cablul defect și actualizează planul cablării. În al doilea caz, rezolvatorul configurat răspunde neașteptat. Dacă modificarea zonei depășește drepturile tale, transmite cazul responsabilului DNS. Include interogarea, înregistrarea așteptată, răspunsul observat, data, ora și impactul operațional. Ține cazul deschis până când utilizatorul finalizează sarcina inițială folosind numele.
 
-
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Pașii următori
 
 Continuă cu [Depanarea conexiunilor prin cablu (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) sau revino la [cursul Network+](/network-plus-start/).
@@ -142,3 +139,4 @@ Responsabilul DNS corectează înregistrarea de test. PC-A rezolvă numele la ad
 ### Sursa principală
 
 - [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

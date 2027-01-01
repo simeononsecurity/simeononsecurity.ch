@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Fehlersuche im Netzwerk und Kontrolle der Wiederherstellung"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Prüfe für N10-009 konkurrierende Hypothesen und einen kontrollierten Gateway-Fehler. Belege die Wiederherstellung vor dem Abschluss des Tickets."
@@ -104,9 +104,6 @@ Nach einem Arbeitsplatzwechsel melden sich zwei Nutzer. Bei einem leuchtet die V
 
 Beim ersten Fall stellt ein geprüftes Patchkabel die Verbindung wieder her und der Nutzer schließt eine Transaktion ab. Dokumentieren Sie den Tausch, markieren Sie das defekte Kabel und aktualisieren Sie den Kabelplan. Im zweiten Fall antwortet der eingestellte Resolver unerwartet. Fehlt Ihnen die Berechtigung für Zonenänderungen, übergeben Sie an die DNS-Verantwortlichen. Nennen Sie Anfrage, erwarteten Eintrag, erhaltene Antwort, Zeitpunkt und Geschäftsauswirkung. Schließen Sie erst, wenn der Nutzer die ursprüngliche Aufgabe über den Namen erledigt.
 
-
-- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Nächste Schritte
 
 Lies [Kabelverbindungen prüfen (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) oder kehre zum [Network+-Kurs](/network-plus-start/) zurück.
@@ -142,3 +139,4 @@ Die DNS-Verantwortlichen korrigieren den Testeintrag. PC-A löst den Namen zu SR
 ### Zentrale Quellen
 
 - [CompTIA Network+: Prüfungsziele für N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

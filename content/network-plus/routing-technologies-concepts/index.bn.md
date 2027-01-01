@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: রুট বাছাই ও গেটওয়ে বদল"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009-এর জন্য রুটের অগ্রাধিকার, দীর্ঘতম প্রিফিক্স ও গেটওয়ে বদল তুলনা করুন। ল্যাবে OSPF ও প্যাকেট পাঠানোর পথ যাচাই করুন।"
@@ -78,7 +78,7 @@ BGP প্রতিষ্ঠান বা সেবা প্রদানকা�
 
 IPv4-এর টাইম টু লিভ (TTL) প্যাকেট কতক্ষণ পথে থাকতে পারে তার সীমা দেয়। যে রাউটার IPv4 প্যাকেট এগিয়ে পাঠায়, সে মান অন্তত এক কমায়। IPv6-এর হপ সীমা প্রতিটি পাঠানো নোডে এক কমে। শূন্যে পৌঁছালে প্যাকেট বাদ পড়ে, ফলে রাউটিং লুপের প্রভাব সীমিত হয়। [IPv4 প্যাকেট পাঠানোর শর্ত](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 হেডারের বিবরণ](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-রাউটিং পথ বেছে নেয়। সেবার গুণমানের নীতি (QoS) ট্র্যাফিক ভাগ করে, চিহ্নিত করে, দর সীমিত করে বা পাঠানোর সময় ঠিক করে। কাজের ক্রম রাউটার ও নীতির ওপর নির্ভর করে। ট্র্যাফিকের হার সামলানো, সীমা দেওয়া, চিহ্নিত করা ও সারি পরিচালনা জানতে [ব্যান্ডউইডথ ব্যবস্থাপনা ও QoS (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) পড়ুন।
+রাউটিং পথ বেছে নেয়। সেবার গুণমানের নীতি (QoS) ট্র্যাফিক ভাগ করে, চিহ্নিত করে, দর সীমিত করে বা পাঠানোর সময় ঠিক করে। কাজের ক্রম রাউটার ও নীতির ওপর নির্ভর করে। ট্র্যাফিকের হার সামলানো, সীমা দেওয়া, চিহ্নিত করা ও সারি পরিচালনা জানতে [ব্যান্ডউইডথ ব্যবস্থাপনা ও QoS (ইংরেজিতে)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) পড়ুন।
 
 ## সরঞ্জামের তুলনা ও অবস্থান
 
@@ -164,4 +164,4 @@ AD 1 দিয়ে একটি স্ট্যাটিক ডিফল্ট
 
 ### প্রধান তথ্যসূত্র
 
-- [CompTIA Network+ N10-009 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [বর্তমান N10-009 লক্ষ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

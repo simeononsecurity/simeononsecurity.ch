@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: защита беспроводной сети и подключение IoT"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Разберите WPA2, WPA3, PSK, 802.1X и сегментацию IoT для Network+ N10-009. Зафиксируйте сбой в лаборатории и проверьте восстановление."
@@ -95,7 +95,6 @@ ______
 
 - [NIST SP 800-48 Rev. 1 (отозванная публикация, исторический источник)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Сертификационный экзамен CompTIA Network+](https://www.comptia.org/certifications/network)
-- [Действующие цели экзамена N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Дальнейшие шаги
 
@@ -126,3 +125,4 @@ ______
 ### Основной источник
 
 - [Цели экзамена CompTIA Network+ N10-009, версия 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Действующие цели экзамена N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

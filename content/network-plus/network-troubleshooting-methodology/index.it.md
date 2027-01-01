@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: diagnosi di rete e verifica del ripristino"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Preparati a N10-009 con ipotesi concorrenti e un guasto controllato del gateway. Verifica il ripristino prima di chiudere il ticket."
@@ -104,9 +104,6 @@ Due utenti chiamano dopo uno spostamento di scrivanie. Il primo non vede accesa 
 
 Nel primo caso un cavetto di rete verificato ripristina il collegamento e l’utente completa una transazione. Registra la sostituzione, etichetta il cavo guasto e aggiorna il piano di cablaggio. Nel secondo il risolutore configurato restituisce una risposta inattesa. Se modificare la zona supera i tuoi permessi, coinvolgi il responsabile DNS. Includi richiesta, record previsto, risposta ottenuta, data e ora e impatto operativo. Tieni aperta la segnalazione finché l’utente non completa l’attività iniziale tramite il nome.
 
-
-- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Passaggi successivi
 
 Prosegui con [Risoluzione dei problemi di collegamento via cavo (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) o torna al [corso Network+](/network-plus-start/).
@@ -142,3 +139,4 @@ Il responsabile del DNS corregge il record di prova. PC-A risolve il nome nell�
 ### Riferimento principale
 
 - [Obiettivi dell’esame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

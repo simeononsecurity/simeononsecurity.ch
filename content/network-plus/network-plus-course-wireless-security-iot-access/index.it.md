@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: sicurezza wireless e accesso dei dispositivi IoT"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Esercitati con WPA2, WPA3, PSK, 802.1X e la segmentazione IoT per Network+ N10-009. Documenta un guasto di laboratorio e verifica il ripristino."
@@ -95,7 +95,6 @@ Con l’**inondazione di MAC**, uno switch con tabella piena rischia di non appr
 
 - [NIST SP 800-48 Rev. 1 (ritirata, riferimento storico)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Esame di certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
-- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Passaggi successivi
 
@@ -126,3 +125,4 @@ Usa AP1 e AP2 per la segmentazione con WPA2-PSK. Verifica la connessione da LAP1
 ### Riferimento principale
 
 - [Obiettivi dell’esame CompTIA Network+ N10-009, versione 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009 : diagnostic réseau et vérification du rétablissement"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Préparez N10-009 avec des hypothèses concurrentes et une panne contrôlée de passerelle. Vérifiez le rétablissement avant de clore le ticket."
@@ -104,9 +104,6 @@ Deux utilisateurs appellent après un déplacement de bureaux. Le premier ne voi
 
 Pour le premier, un cordon de brassage vérifié rétablit la liaison et l’utilisateur effectue une transaction. Consignez le remplacement, étiquetez le cordon défectueux et actualisez le plan de câblage. Pour le second, le résolveur configuré donne une réponse inattendue. Transmettez au responsable DNS si modifier la zone dépasse vos droits. Joignez la requête, l’enregistrement attendu, la réponse obtenue, l’horodatage et les conséquences métier. Gardez le dossier ouvert jusqu’à la réussite de la tâche initiale par nom.
 
-
-- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Étapes suivantes
 
 Poursuivez avec [Diagnostic des problèmes de connexion par câble (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) ou revenez au [cours Network+](/network-plus-start/).
@@ -142,3 +139,4 @@ Le responsable du DNS corrige l’enregistrement de test. PC-A résout le nom ve
 ### Référence principale
 
 - [Objectifs de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: اختيار المسارات والتحويل عند تعطل البوابة"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "قارن تفضيل المسارات وإعادة التوجيه حسب أطول بادئة والتحويل عند تعطل البوابة. اختبر OSPF وإعادة التوجيه في مختبر N10-009."
@@ -78,7 +78,7 @@ coverCaption: "اختيار المسار وإعادة توجيه حركة الش
 
 يحد حقل مدة البقاء (TTL) في IPv4 من مدة بقاء الحزمة في الطريق. يخفض كل موجّه يعيد توجيهها القيمة بمقدار واحد على الأقل. في IPv6 ينقص حقل حد القفزات بمقدار واحد في كل عقدة تعيد التوجيه. عند بلوغ الصفر تُسقط الحزمة للحد من أثر حلقات التوجيه. [متطلبات إعادة توجيه IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [مواصفة رأس IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-يختار التوجيه المسار. وتصنّف سياسات جودة الخدمة (QoS) حركة البيانات وتضع العلامات عليها وتقيّدها أو تجدولها. يختلف ترتيب الخطوات باختلاف الجهاز والسياسة. راجع [إدارة عرض النطاق وجودة الخدمة (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) لدراسة تشكيل الحركة وتقييدها ووضع العلامات وإدارة الطوابير.
+يختار التوجيه المسار. وتصنّف سياسات جودة الخدمة (QoS) حركة البيانات وتضع العلامات عليها وتقيّدها أو تجدولها. يختلف ترتيب الخطوات باختلاف الجهاز والسياسة. راجع [إدارة عرض النطاق وجودة الخدمة (بالإنجليزية)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) لدراسة تشكيل الحركة وتقييدها ووضع العلامات وإدارة الطوابير.
 
 ## مقارنة الأجهزة ومواقعها
 
@@ -164,4 +164,4 @@ ______
 
 ### المرجع الرئيس
 
-- [أهداف اختبار CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [أهداف N10-009 الحالية، الإصدار 6.0 (ملف PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

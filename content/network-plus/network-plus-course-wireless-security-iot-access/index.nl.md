@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: draadloze beveiliging en toegang voor IoT-apparaten"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Oefen WPA2, WPA3, PSK, 802.1X en IoT-segmentatie voor Network+ N10-009. Leg een labstoring vast en controleer het herstel."
@@ -95,7 +95,6 @@ Bij **overbelasting met MAC-adressen** leert een switch met volle tabel soms gee
 
 - [NIST SP 800-48 Rev. 1 (ingetrokken, historische bron)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+-certificeringsexamen](https://www.comptia.org/certifications/network)
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Volgende stappen
 
@@ -126,3 +125,4 @@ Gebruik AP1 en AP2 om het netwerk met WPA2-PSK te segmenteren. Test de verbindin
 ### Belangrijkste bron
 
 - [Doelstellingen voor het CompTIA Network+ N10-009-examen, versie 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

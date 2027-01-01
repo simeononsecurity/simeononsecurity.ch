@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: diagnozowanie sieci i weryfikacja przywrócenia usługi"
 date: 2023-07-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Przećwicz konkurencyjne hipotezy i kontrolowaną usterkę bramy do N10-009. Zweryfikuj przywrócenie usługi przed zamknięciem zgłoszenia."
@@ -104,9 +104,6 @@ Po przeniesieniu biurek dzwoni dwóch użytkowników. Pierwszy zgłasza zgaszon�
 
 W pierwszej sprawie sprawny przewód krosowy przywraca łącze, a użytkownik kończy transakcję. Zapisz wymianę, oznacz wadliwy przewód i zaktualizuj plan okablowania. W drugiej skonfigurowany serwer DNS zwraca nieoczekiwaną odpowiedź. Jeśli zmiana strefy przekracza twoje uprawnienia, przekaż sprawę administratorowi DNS. Podaj zapytanie, oczekiwany rekord, uzyskaną odpowiedź, czas i skutki biznesowe. Zamknij sprawę dopiero po wykonaniu pierwotnego zadania przez użytkownika z użyciem nazwy.
 
-
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
-
 ## Dalsza nauka
 
 Przejdź do [diagnozowania problemów z połączeniami kablowymi (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) lub wróć do [kursu Network+](/network-plus-start/).
@@ -142,3 +139,4 @@ Administrator DNS poprawia rekord testowy. PC-A znajduje adres SRV1 na podstawie
 ### Główne źródło
 
 - [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: selecció de rutes i redundància de passarel·les"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compara la preferència de rutes, el prefix més llarg i la commutació de passarel·la. Verifica OSPF al laboratori de N10-009."
@@ -78,7 +78,7 @@ BGP intercanvia rutes entre sistemes autònoms, com ara xarxes de proveïdors i 
 
 El camp TTL d’IPv4 limita el temps d’un paquet en trànsit. Cada encaminador que el reenvia redueix el TTL almenys una unitat. IPv6 utilitza el límit de salts (Hop Limit), que minva una unitat per node de reenviament. Els paquets amb el valor a zero es descarten per limitar els efectes d’un bucle. [Requisits de reenviament IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Especificació de la capçalera IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-L’encaminament tria el camí. Les polítiques de qualitat de servei (QoS) classifiquen, marquen, regulen o programen el trànsit. L’ordre depèn del dispositiu i la política. Consulta [Gestió de l’amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) per estudiar la regulació i el condicionament del trànsit, el marcatge i les cues.
+L’encaminament tria el camí. Les polítiques de qualitat de servei (QoS) classifiquen, marquen, regulen o programen el trànsit. L’ordre depèn del dispositiu i la política. Consulta [Gestió de l’amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) per estudiar la regulació i el condicionament del trànsit, el marcatge i les cues.
 
 ## Comparació i ubicació d’equips
 
@@ -164,4 +164,4 @@ Fes servir les subinterfícies i rutes del curs. Afegeix OSPF a R1 amb `router o
 
 ### Referència principal
 
-- [Objectius de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectius vigents de N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

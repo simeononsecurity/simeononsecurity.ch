@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: securitatea rețelelor fără fir și accesul dispozitivelor IoT"
 date: 2023-07-24
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Exersează WPA2, WPA3, PSK, 802.1X și segmentarea IoT pentru Network+ N10-009. Documentează o defecțiune în laborator și verifică restabilirea serviciului."
@@ -95,7 +95,6 @@ La **inundarea cu adrese MAC**, un comutator cu tabela plină riscă să nu mai 
 
 - [NIST SP 800-48 Rev. 1 (retrasă, referință istorică)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Examenul de certificare CompTIA Network+](https://www.comptia.org/certifications/network)
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Pașii următori
 
@@ -126,3 +125,4 @@ Folosește AP1 și AP2 pentru segmentarea cu WPA2-PSK. Verifică legăturile de 
 ### Sursa principală
 
 - [Obiectivele examenului CompTIA Network+ N10-009, versiunea 4.0](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
