@@ -1152,6 +1152,22 @@ test blocking identical English bodies despite localized filenames and front mat
 
 ## Commit and Integrate Reviewed Bundles
 
+### Authorized solo article refreshes
+
+- An active request or saved task authorizing a solo refresh of existing
+  published articles and local commits supplies standing approval for routine
+  edits and integration. Complete the refresh without asking the owner to
+  approve article selection, individual edits, or each local commit.
+- For this scope, the solo editor may complete the source-aligned review and
+  local integration after all required checks pass. Record the frozen English
+  and locale hashes, primary sources, preservation checks, strict checker
+  result, and targeted renders of every changed locale. Report the verdict as
+  self-review. An explicitly required independent review, assigned reviewer,
+  or separate review gate still applies.
+- A failed check blocks integration. Fix the issue within scope or move to
+  another eligible bundle. Apply the same exclusions for reserved or dirty
+  bundles, preserve unrelated work, and keep publication authorization separate.
+
 ### Validate scope and whitespace
 
 - Before copying or staging a completed bundle, derive non-English codes in
@@ -1169,14 +1185,15 @@ test blocking identical English bodies despite localized filenames and front mat
   but backslashes keep `git diff --check` clean. Verify preserved rendered
   breaks in the changed candidate.
 - After approval, **any edit** requires preserving the snapshot, creating
-  a new versioned candidate with a new frozen manifest and obtaining approval
-  of the exact new hashes before commit. This includes whitespace from
-  `git diff --cached --check`.
+  a new versioned candidate with a new frozen manifest and repeating the
+  applicable review on the exact new hashes before commit. This includes
+  whitespace from `git diff --cached --check`.
 
 ### Serialize shared Git operations
 
-After assigned peer approval and coordinator validation, create one local
-commit per article containing only its reviewed translation files.
+After the applicable review and coordinator validation, create one local
+commit per article containing only the reviewed files in its bundle. Obtain
+assigned peer approval outside the authorized solo scope above.
 
 - Ask other shared-index writers to pause Git writes before staging. If they
   cannot pause, defer until they finish. Never amend if another writer
