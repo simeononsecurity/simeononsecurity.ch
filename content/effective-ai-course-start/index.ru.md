@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Подключите и проверьте MCP](/articles/effective-ai-mcp-server-setup/) | Чтение инструмента и запись об удалении |
 | **8** | [Проверяйте вывод ИИ](/articles/effective-ai-output-verification/) | Запись об источнике, диффе, тестах, приватности и стоимости |
 | **9** | [Делегируйте работу агентам](/articles/effective-ai-agent-delegation/) | Один независимый отчёт исполнителя и одна заметка об интеграции |
-| **10** | [Запускайте ограниченные циклы целей](/articles/effective-ai-bounded-agent-loops/) | Договор о повторах и передача при сбое |
+| **10** | [Запускайте ограниченные циклы целей](/articles/effective-ai-bounded-agent-loops/) | Договор о повторах и передача при сбое · [Проверьте, какая команда завершилась успешно](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Оценивайте специализированные агенты](/articles/effective-ai-specialized-agent-evaluation/) | Необязательный лист доступа и решение о пилоте |
 | **12** | [Завершите итоговый проект](/articles/effective-ai-capstone/) | Проверенный отчёт JSON и передача в новый сеанс · [Проверьте статус, которого нет в исходных данных](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

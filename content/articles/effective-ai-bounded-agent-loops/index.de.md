@@ -1,10 +1,10 @@
 ---
-title: "Begrenzte KI-Agentenschleifen: Prüfungen, Wiederholungen und Stoppregeln"
+title: "Begrenzte KI-Agentenschleifen: Prüfungen, Exitstatus und Stoppregeln"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Definieren Sie eine KI-Zielschleife mit beobachtbarem Zustand, Prüfungen, Wiederholungsgrenzen, Stoppbedingungen und klarer Übergabe an einen Menschen."
+description: "Legen Sie Wiederholungsgrenzen und Stoppregeln fest. Prüfen Sie den Exitstatus des Programms bei ungültigen Eingaben."
 genre: ["Künstliche Intelligenz", "Softwareentwicklung", "Produktivität"]
 tags: ["KI-Zielschleifen", "Agenten-Wiederholungsschleife", "Stoppregeln für KI-Automatisierung", "Agentenüberwachung", "KI-Übergabe an Menschen", "begrenzter KI-Arbeitsablauf"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Prüfen Sie den ersten Fehler, bevor Sie einen Versuch verbrauchen.** Ein Nutzungshinweis des Ausgangsprogramms passt zum fehlenden Filter. Fehlt eine Datei, hat der Test das geforderte Verhalten gar nicht erreicht. Korrigieren Sie den Laborpfad und wiederholen Sie den Ausgangstest, bevor Sie die Bearbeitungsversuche zählen. Halten Sie beide Ergebnisse fest.
 
+### Vor der Abnahme den Exitstatus des Programms prüfen {#check-the-program-exit-status}
+
+Führen Sie diese Bash-Prüfung im Laborordner aus, sobald die üblichen Prüfungen für open und done in Ihrer Kopie aus Lektion 5 bestehen. Die drei Werte zeigen den Status der Pipeline, von Python und von tee in dieser Reihenfolge. Die Subshell beschränkt die vorübergehenden Einstellungen auf dieses Beispiel.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+Die Referenzlösung gibt nach der Fehlermeldung `0 | 2 0` aus. Bei deaktiviertem pipefail stammt die Gesamtnull vom letzten Befehl tee. Python liefert 2, daher besteht die Prüfung auf ungültige Eingaben. Liefert Python null, protokollieren Sie die Prüfung auch bei passender Fehlermeldung als fehlgeschlagen. Halten Sie alle drei Statuswerte im Versuchsprotokoll fest.
+
+[Exitstatus von Pipelines in GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Üben und prüfen
 
 **Ihr Artefakt:** der kontrollierte fehlgeschlagene Test, die beobachteten Ausgaben vor und nach der Änderung, ein Versuchsprotokoll und eine abschließende Annahme- oder Stoppentscheidung. Besteht die erste Bearbeitung, protokollieren Sie einen Versuch. Erfinden Sie keinen zweiten Fehler, nur um das Protokoll zu füllen.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Nächste Schritte
 
-Arbeiten Sie mit der optionalen [Bewertung spezialisierter Agenten](/articles/effective-ai-specialized-agent-evaluation/) weiter oder gehen Sie direkt zum [Abschlussprojekt des KI-Workflow-Kurses](/articles/effective-ai-capstone/). Weitere Optionen für Laufzeitumgebungen finden Sie im [Leitfaden zu Agenten-Frameworks](/articles/best-ai-agent-harnesses/).
+Arbeiten Sie mit der optionalen **[Bewertung spezialisierter Agenten](/articles/effective-ai-specialized-agent-evaluation/)** weiter oder gehen Sie direkt zum [Abschlussprojekt des KI-Workflow-Kurses](/articles/effective-ai-capstone/). Weitere Optionen für Laufzeitumgebungen finden Sie im [Leitfaden zu Agenten-Frameworks](/articles/best-ai-agent-harnesses/).
 
 **Kursnavigation:** [Zurück: Agentendelegation](/articles/effective-ai-agent-delegation/), [Kursübersicht](/effective-ai-course-start/).

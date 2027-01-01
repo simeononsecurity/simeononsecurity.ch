@@ -1,10 +1,10 @@
 ---
-title: "Loops limitados de agentes de IA: verificações, novas tentativas e regras de parada"
+title: "Loops limitados de agentes de IA: verificações, código de saída e regras de parada"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Defina um loop de objetivo de IA com estado observável, verificações, limites de tentativas, condições de parada e uma transferência clara para uma pessoa."
+description: "Defina limites de tentativas e regras de parada. Verifique o código de saída do programa antes de aceitar um teste de entrada inválida."
 genre: ["Inteligência artificial", "Engenharia de software", "Produtividade"]
 tags: ["loops de objetivos de IA", "loop de nova tentativa de agente", "regras de parada de automação de IA", "monitoramento de agentes", "transferência humana de IA", "fluxo de trabalho de IA limitado"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Examine a primeira falha antes de gastar uma tentativa.** Uma mensagem de uso do programa inicial é compatível com a ausência do filtro. Um erro de arquivo não encontrado indica que o teste nem chegou a avaliar o comportamento solicitado. Corrija o caminho do laboratório e repita o teste inicial antes de começar a contar as tentativas de edição. Anote os dois resultados.
 
+### Verifique o código de saída do programa antes de aceitar o resultado {#check-the-program-exit-status}
+
+Quando os testes normais de open e done passarem na cópia da lição 5, execute este teste Bash na pasta do laboratório. Os três valores são os códigos do pipeline, do Python e do tee, nessa ordem. O subshell restringe as configurações temporárias a este exemplo.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+A solução de referência exibe `0 | 2 0` após o diagnóstico. Com pipefail desativado, o zero geral vem do último comando, tee. O Python retorna 2, então o teste de entrada inválida passa. Se o Python retornar zero, registre uma falha mesmo que o diagnóstico pareça correto. Guarde os três códigos no registro de tentativas.
+
+[Código de saída de pipelines no GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Pratique e verifique
 
 **Seu artefato:** o teste controlado que falha, as saídas observadas antes e depois, um registro de tentativas e uma decisão final de aceitar ou parar. Se a primeira edição passar, registre uma tentativa. Não invente uma segunda falha para preencher o registro.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Próximas etapas
 
-Continue com a [Avaliação de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), que é opcional, ou vá direto ao [projeto final do curso de fluxos de trabalho com IA](/articles/effective-ai-capstone/). Para outras opções de runtime, leia o [guia de ambientes de agentes](/articles/best-ai-agent-harnesses/).
+Continue com a **[Avaliação de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/)**, que é opcional, ou vá direto ao [projeto final do curso de fluxos de trabalho com IA](/articles/effective-ai-capstone/). Para outras opções de runtime, leia o [guia de ambientes de agentes](/articles/best-ai-agent-harnesses/).
 
 **Navegação do curso:** [Anterior: Delegação de agentes](/articles/effective-ai-agent-delegation/), [Visão geral do curso](/effective-ai-course-start/).

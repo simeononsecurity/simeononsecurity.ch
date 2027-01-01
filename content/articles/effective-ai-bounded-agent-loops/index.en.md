@@ -1,10 +1,10 @@
 ---
-title: "Bounded AI Agent Loops: Checks, Retries, and Stop Rules"
+title: "Bounded AI Agent Loops: Checks, Exit Status, and Stop Rules"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Define an AI goal loop with observable state, checks, retry limits, stop conditions, and a clear human handoff."
+description: "Set retry limits and stop rules for AI agent loops. Verify the program exit status before accepting an invalid-input check."
 genre: ["Artificial Intelligence", "Software Engineering", "Productivity"]
 tags: ["AI goal loops", "agent retry loop", "AI automation stop rules", "agent monitoring", "AI human handoff", "bounded AI workflow"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -127,6 +127,23 @@ if __name__ == "__main__":
 | **At budget end** | Record remaining failure and current diff | Handoff without another retry |
 
 **Read the first failure before spending an attempt.** A usage message from the starter fits the missing filter. A missing-file error means the check never reached the requested behavior. Fix the lab location and repeat the baseline before starting the edit budget. Preserve both outcomes in your notes.
+
+### Check the program exit status before accepting a result {#check-the-program-exit-status}
+
+After the normal open and done checks pass in your lesson 5 copy, run this Bash check from the lab folder. The three values report the pipeline, Python, and tee statuses in that order. The subshell keeps the temporary shell settings inside this example.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+The reference solution prints `0 | 2 0` after the diagnostic. With pipefail disabled, the overall zero belongs to the last command, tee. Python returned 2, so the invalid-input check passes. If Python returns zero, record a failed check even if the diagnostic looks correct. Keep the three statuses in the attempt log.
+
+[GNU Bash pipeline status](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
 
 ## Practice and Check
 

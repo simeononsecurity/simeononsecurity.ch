@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [توصيل MCP واختباره](/articles/effective-ai-mcp-server-setup/) | سجل قراءة أداة وإزالتها |
 | **8** | [التثبت من مخرجات الذكاء الاصطناعي](/articles/effective-ai-output-verification/) | سجل المصدر والفرق والاختبار والخصوصية والتكلفة |
 | **9** | [التفويض إلى الوكلاء](/articles/effective-ai-agent-delegation/) | تقرير عامل مستقل واحد وملاحظة دمج واحدة |
-| **10** | [تشغيل حلقات أهداف محدودة](/articles/effective-ai-bounded-agent-loops/) | عقد إعادة المحاولة وتسليم الفشل |
+| **10** | [تشغيل حلقات أهداف محدودة](/articles/effective-ai-bounded-agent-loops/) | عقد إعادة المحاولة وتسليم الفشل · [تحقّق من الأمر الذي أعاد حالة النجاح](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [تقييم الوكلاء المتخصصين](/articles/effective-ai-specialized-agent-evaluation/) | ورقة وصول اختيارية وقرار تجربة |
 | **12** | [إكمال المشروع الختامي](/articles/effective-ai-capstone/) | تقرير JSON متحقق منه وتسليم جلسة جديدة · [اختبر حالة غير موجودة في البيانات الأولية](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

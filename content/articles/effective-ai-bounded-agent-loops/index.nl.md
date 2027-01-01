@@ -1,10 +1,10 @@
 ---
-title: "Begrensde AI-agentlussen: controles, nieuwe pogingen en stopregels"
+title: "Begrensde AI-agentlussen: controles, afsluitstatus en stopregels"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Definieer een AI-doellus met een waarneembare status, controles, limieten voor nieuwe pogingen, stopvoorwaarden en een duidelijke overdracht aan een mens."
+description: "Bepaal grenzen voor nieuwe pogingen en stopregels. Controleer de afsluitstatus van het programma bij een test met ongeldige invoer."
 genre: ["Kunstmatige intelligentie", "Software-engineering", "Productiviteit"]
 tags: ["AI-doellussen", "agent-herhalingslus", "stopregels voor AI-automatisering", "agentbewaking", "AI-overdracht aan mens", "begrensde AI-workflow"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Bekijk de eerste fout voordat je een poging verbruikt.** Een gebruiksmelding van het startprogramma past bij het ontbreken van het filter. Een melding over een ontbrekend bestand betekent dat de test het gevraagde gedrag nooit heeft bereikt. Corrigeer het pad naar het lab en herhaal de nulmeting voordat je de bewerkingspogingen telt. Noteer beide uitkomsten.
 
+### Controleer de afsluitstatus van het programma vóór je het resultaat accepteert {#check-the-program-exit-status}
+
+Voer deze Bash-controle uit vanuit de labmap nadat de gewone tests voor open en done in je kopie van les 5 slagen. De drie waarden geven achtereenvolgens de status van de pipeline, Python en tee weer. De tijdelijke shellinstellingen gelden alleen in de subshell van dit voorbeeld.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+De referentieoplossing toont `0 | 2 0` na de diagnose. Zonder pipefail komt de algemene nul van de laatste opdracht, tee. Python geeft 2 terug, dus de test met ongeldige invoer slaagt. Geeft Python nul, noteer dan een mislukte controle, ook als de diagnose klopt. Leg de drie statussen vast in het pogingenlogboek.
+
+[Afsluitstatus van pipelines in GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Oefen en controleer
 
 **Je resultaat:** de gecontroleerde test die faalt, waargenomen uitvoer voor en na de wijziging, een pogingenlogboek en een definitieve keuze om te accepteren of te stoppen. Als de eerste wijziging slaagt, leg dan één poging vast. Verzin geen tweede fout om het logboek te vullen.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Volgende stappen
 
-Ga verder met de optionele [Evaluatie van gespecialiseerde agents](/articles/effective-ai-specialized-agent-evaluation/) of ga direct naar het [eindproject voor de AI-workflowcursus](/articles/effective-ai-capstone/). Lees voor meer runtime-opties de [gids voor agentharnassen](/articles/best-ai-agent-harnesses/).
+Ga verder met de optionele **[Evaluatie van gespecialiseerde agents](/articles/effective-ai-specialized-agent-evaluation/)** of ga direct naar het [eindproject voor de AI-workflowcursus](/articles/effective-ai-capstone/). Lees voor meer runtime-opties de [gids voor agentharnassen](/articles/best-ai-agent-harnesses/).
 
 **Cursusnavigatie:** [Vorige: Agentdelegering](/articles/effective-ai-agent-delegation/), [Cursusoverzicht](/effective-ai-course-start/).

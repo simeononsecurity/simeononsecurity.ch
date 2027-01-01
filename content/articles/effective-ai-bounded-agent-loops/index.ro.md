@@ -1,10 +1,10 @@
 ---
-title: "Bucle limitate pentru agenții AI: verificări, reîncercări și reguli de oprire"
+title: "Bucle limitate ale agenților IA: verificări, cod de ieșire și reguli de oprire"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Definește o buclă de obiectiv AI cu stare observabilă, verificări, limite pentru reîncercări, condiții de oprire și predare clară către o persoană."
+description: "Stabilește limitele reîncercărilor și regulile de oprire. Verifică rezultatul programului la testarea unei intrări nevalide."
 genre: ["Inteligență artificială", "Inginerie software", "Productivitate"]
 tags: ["bucle de obiectiv AI", "buclă de reîncercare a agentului", "reguli de oprire pentru automatizarea AI", "monitorizarea agenților", "predare umană pentru AI", "flux de lucru AI limitat"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Examinează prima eroare înainte de a consuma o încercare.** Un mesaj de utilizare al programului inițial este compatibil cu lipsa filtrului. O eroare de fișier lipsă înseamnă că testul nici nu a ajuns la comportamentul cerut. Corectează calea către laborator și repetă testul inițial înainte de a începe să numeri încercările de editare. Notează ambele rezultate.
 
+### Verifică ieșirea programului înainte de a accepta rezultatul {#check-the-program-exit-status}
+
+După ce testele normale pentru open și done trec în copia lecției 5, rulează această verificare Bash din folderul laboratorului. Cele trei valori reprezintă, în ordine, codurile pentru lanțul de comenzi, Python și tee. Subshell-ul păstrează setările temporare în acest exemplu.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+Soluția de referință afișează `0 | 2 0` după diagnostic. Cu pipefail dezactivat, codul zero al lanțului provine de la ultima comandă, tee. Python întoarce 2, deci testul intrării nevalide trece. Dacă Python întoarce zero, consemnează un eșec chiar dacă diagnosticul pare corect. Păstrează cele trei coduri în jurnalul încercărilor.
+
+[Codurile de ieșire ale comenzilor înlănțuite din GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Exersează și verifică
 
 **Artefactul tău:** testul controlat care eșuează, rezultatele observate înainte și după, un jurnal al încercărilor și o decizie finală de acceptare sau oprire. Dacă prima editare reușește, înregistrează o singură încercare. Nu inventa o a doua eroare ca să umpli jurnalul.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Pașii următori
 
-Continuă cu [Evaluarea agenților specializați](/articles/effective-ai-specialized-agent-evaluation/), lecție opțională, sau treci direct la [proiectul final al cursului despre fluxuri de lucru AI](/articles/effective-ai-capstone/). Pentru alte opțiuni de runtime, consultă [ghidul mediilor pentru agenți](/articles/best-ai-agent-harnesses/).
+Continuă cu **[Evaluarea agenților specializați](/articles/effective-ai-specialized-agent-evaluation/)**, lecție opțională, sau treci direct la [proiectul final al cursului despre fluxuri de lucru AI](/articles/effective-ai-capstone/). Pentru alte opțiuni de runtime, consultă [ghidul mediilor pentru agenți](/articles/best-ai-agent-harnesses/).
 
 **Navigarea cursului:** [Anterioară: Delegarea agenților](/articles/effective-ai-agent-delegation/), [Programa cursului](/effective-ai-course-start/).

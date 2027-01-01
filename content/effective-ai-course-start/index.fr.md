@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Connecter et tester MCP](/articles/effective-ai-mcp-server-setup/) | Relevé de lecture d'outil et de retrait |
 | **8** | [Vérifier la sortie de l'IA](/articles/effective-ai-output-verification/) | Relevé de source, diff, test, confidentialité et coût |
 | **9** | [Déléguer à des agents](/articles/effective-ai-agent-delegation/) | Un rapport de travailleur indépendant et une note d'intégration |
-| **10** | [Exécuter des boucles d'objectif bornées](/articles/effective-ai-bounded-agent-loops/) | Contrat de nouvelle tentative et passation en cas d'échec |
+| **10** | [Exécuter des boucles d'objectif bornées](/articles/effective-ai-bounded-agent-loops/) | Contrat de nouvelle tentative et passation en cas d'échec · [Vérifier quelle commande a réussi](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Évaluer les agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/) | Fiche d'accès facultative et décision de pilote |
 | **12** | [Réaliser le projet final](/articles/effective-ai-capstone/) | Rapport JSON vérifié et passation en session neuve · [Tester un statut absent des données initiales](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

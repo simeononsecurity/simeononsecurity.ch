@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Conectar e Testar o MCP](/articles/effective-ai-mcp-server-setup/) | Registro de leitura e de remoção de ferramenta |
 | **8** | [Verificar a Saída da IA](/articles/effective-ai-output-verification/) | Registro de fonte, diff, teste, privacidade e custo |
 | **9** | [Delegar para Agentes](/articles/effective-ai-agent-delegation/) | Um relatório independente de trabalhador e uma nota de integração |
-| **10** | [Executar Ciclos de Objetivo Delimitados](/articles/effective-ai-bounded-agent-loops/) | Contrato de nova tentativa e transferência em caso de falha |
+| **10** | [Executar Ciclos de Objetivo Delimitados](/articles/effective-ai-bounded-agent-loops/) | Contrato de nova tentativa e transferência em caso de falha · [Verifique qual comando terminou com sucesso](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Avaliar Agentes Especializados](/articles/effective-ai-specialized-agent-evaluation/) | Planilha opcional de acesso e decisão de piloto |
 | **12** | [Concluir o Projeto Final](/articles/effective-ai-capstone/) | Relatório JSON verificado e transferência em sessão nova · [Teste um estado ausente nos dados iniciais](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

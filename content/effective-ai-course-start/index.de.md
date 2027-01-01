@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [MCP verbinden und testen](/articles/effective-ai-mcp-server-setup/) | Werkzeug-Leseprotokoll und Entfernungsnachweis |
 | **8** | [KI-Ausgabe prüfen](/articles/effective-ai-output-verification/) | Nachweis zu Quelle, Diff, Test, Datenschutz und Kosten |
 | **9** | [Aufgaben an Agents delegieren](/articles/effective-ai-agent-delegation/) | Ein unabhängiger Worker-Bericht und eine Integrationsnotiz |
-| **10** | [Begrenzte Zielschleifen ausführen](/articles/effective-ai-bounded-agent-loops/) | Wiederholungsvertrag und Übergabe bei Fehlschlag |
+| **10** | [Begrenzte Zielschleifen ausführen](/articles/effective-ai-bounded-agent-loops/) | Wiederholungsvertrag und Übergabe bei Fehlschlag · [Den erfolgreichen Befehl im Protokoll ermitteln](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Spezialisierte Agents bewerten](/articles/effective-ai-specialized-agent-evaluation/) | Optionale Zugangsübersicht und Pilotentscheidung |
 | **12** | [Abschlussarbeit abschließen](/articles/effective-ai-capstone/) | Geprüfter JSON-Bericht und frische Übergabe · [Einen Status prüfen, der in den Ausgangsdaten fehlt](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

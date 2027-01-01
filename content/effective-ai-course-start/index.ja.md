@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [MCPを接続してテストする](/articles/effective-ai-mcp-server-setup/) | ツールの読み取りと削除の記録 |
 | **8** | [AIの出力を検証する](/articles/effective-ai-output-verification/) | 情報源、差分、テスト、プライバシー、コストの記録 |
 | **9** | [エージェントに委任する](/articles/effective-ai-agent-delegation/) | 独立した作業者レポート1件と統合メモ1件 |
-| **10** | [範囲を限定したゴールループを実行する](/articles/effective-ai-bounded-agent-loops/) | 再試行の契約と失敗時の引き継ぎ |
+| **10** | [範囲を限定したゴールループを実行する](/articles/effective-ai-bounded-agent-loops/) | 再試行の契約と失敗時の引き継ぎ · [成功したコマンドを特定する](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [専門エージェントを評価する](/articles/effective-ai-specialized-agent-evaluation/) | 任意のアクセス調査シートとパイロットの判断 |
 | **12** | [最終課題を完了する](/articles/effective-ai-capstone/) | 検証済みのJSONレポートと新しいセッションへの引き継ぎ · [初期データにない状態を試す](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

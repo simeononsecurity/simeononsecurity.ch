@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [连接并测试 MCP](/articles/effective-ai-mcp-server-setup/) | 工具读取与移除记录 |
 | **8** | [验证 AI 输出](/articles/effective-ai-output-verification/) | 来源、差异、测试、隐私与成本记录 |
 | **9** | [委派给智能体](/articles/effective-ai-agent-delegation/) | 一份独立工作者报告与一份整合说明 |
-| **10** | [运行有边界的目标循环](/articles/effective-ai-bounded-agent-loops/) | 重试约定与失败交接 |
+| **10** | [运行有边界的目标循环](/articles/effective-ai-bounded-agent-loops/) | 重试约定与失败交接 · [核对哪个命令成功退出](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [评估专用智能体](/articles/effective-ai-specialized-agent-evaluation/) | 可选的访问评估表与试点决定 |
 | **12** | [完成结业项目](/articles/effective-ai-capstone/) | 已验证的 JSON 报告与全新交接 · [测试初始数据中没有的状态](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

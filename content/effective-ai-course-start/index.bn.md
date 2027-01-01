@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [MCP সংযুক্ত করা ও পরীক্ষা করা](/articles/effective-ai-mcp-server-setup/) | টুল পাঠ ও অপসারণের রেকর্ড |
 | **8** | [AI আউটপুট যাচাই](/articles/effective-ai-output-verification/) | সূত্র, ডিফ, টেস্ট, গোপনীয়তা ও খরচের রেকর্ড |
 | **9** | [এজেন্টকে কাজ ভাগ করে দেওয়া](/articles/effective-ai-agent-delegation/) | একটি স্বাধীন ওয়ার্কার রিপোর্ট ও একটি একীকরণ নোট |
-| **10** | [সীমাবদ্ধ লক্ষ্য লুপ চালানো](/articles/effective-ai-bounded-agent-loops/) | পুনঃচেষ্টার চুক্তি ও ব্যর্থতার হ্যান্ডঅফ |
+| **10** | [সীমাবদ্ধ লক্ষ্য লুপ চালানো](/articles/effective-ai-bounded-agent-loops/) | পুনঃচেষ্টার চুক্তি ও ব্যর্থতার হ্যান্ডঅফ · [কোন কমান্ড সফল হয়েছে যাচাই করুন](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [বিশেষায়িত এজেন্ট মূল্যায়ন](/articles/effective-ai-specialized-agent-evaluation/) | ঐচ্ছিক অ্যাক্সেস ওয়ার্কশিট ও পাইলটের সিদ্ধান্ত |
 | **12** | [ক্যাপস্টোন সম্পূর্ণ করা](/articles/effective-ai-capstone/) | যাচাই করা JSON রিপোর্ট ও নতুন হ্যান্ডঅফ · [প্রারম্ভিক ডেটায় নেই এমন অবস্থা পরীক্ষা করুন](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

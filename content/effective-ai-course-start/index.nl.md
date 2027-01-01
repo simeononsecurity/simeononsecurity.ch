@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [MCP verbinden en testen](/articles/effective-ai-mcp-server-setup/) | Leesactie met een tool en verslag van het verwijderen |
 | **8** | [AI-uitvoer verifiëren](/articles/effective-ai-output-verification/) | Verslag van bron, diff, test, privacy en kosten |
 | **9** | [Taken delegeren aan agents](/articles/effective-ai-agent-delegation/) | Eén onafhankelijk workerrapport en één integratienotitie |
-| **10** | [Afgebakende doellussen uitvoeren](/articles/effective-ai-bounded-agent-loops/) | Contract voor opnieuw proberen en overdracht bij falen |
+| **10** | [Afgebakende doellussen uitvoeren](/articles/effective-ai-bounded-agent-loops/) | Contract voor opnieuw proberen en overdracht bij falen · [Controleer welke opdracht met succes eindigde](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Gespecialiseerde agents beoordelen](/articles/effective-ai-specialized-agent-evaluation/) | Optioneel toegangswerkblad en pilotbesluit |
 | **12** | [De eindopdracht afronden](/articles/effective-ai-capstone/) | Geverifieerd JSON-rapport en nieuwe overdracht · [Test een status die ontbreekt in de startgegevens](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

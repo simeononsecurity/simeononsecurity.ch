@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Conectează și testează MCP](/articles/effective-ai-mcp-server-setup/) | Înregistrare de citire și de eliminare a instrumentului |
 | **8** | [Verifică rezultatul AI](/articles/effective-ai-output-verification/) | Înregistrare de sursă, diff, test, confidențialitate și cost |
 | **9** | [Delegă către agenți](/articles/effective-ai-agent-delegation/) | Un raport independent de lucrător și o notă de integrare |
-| **10** | [Rulează bucle de obiective delimitate](/articles/effective-ai-bounded-agent-loops/) | Contract de reîncercare și predare la eșec |
+| **10** | [Rulează bucle de obiective delimitate](/articles/effective-ai-bounded-agent-loops/) | Contract de reîncercare și predare la eșec · [Verifică ce comandă s-a încheiat cu succes](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Evaluează agenți specializați](/articles/effective-ai-specialized-agent-evaluation/) | Fișă opțională de acces și decizie de pilot |
 | **12** | [Finalizează proiectul final](/articles/effective-ai-capstone/) | Raport JSON verificat și predare către o sesiune nouă · [Testează o stare absentă din datele inițiale](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

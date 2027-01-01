@@ -1,10 +1,10 @@
 ---
-title: "Bucles d'agents d'IA acotats: comprovacions, reintents i regles d'aturada"
+title: "Bucles acotats d’agents d’IA: comprovacions, estat de sortida i regles d’aturada"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Defineix un bucle d'objectiu d'IA amb estat observable, comprovacions, límits de reintents, condicions d'aturada i un traspàs clar a una persona."
+description: "Defineix els límits dels reintents i les regles d’aturada. Verifica l’estat de sortida del programa abans d’acceptar una prova d’entrada invàlida."
 genre: ["Intel·ligència artificial", "Enginyeria del programari", "Productivitat"]
 tags: ["bucles d'objectiu d'IA", "bucle de reintent d'agent", "regles d'aturada d'automatització d'IA", "monitoratge d'agents", "traspàs humà d'IA", "flux de treball d'IA acotat"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Examina la primera fallada abans de gastar un intent.** Un missatge d’ús del programa inicial concorda amb l’absència del filtre. Si falta un fitxer, la prova no ha arribat a avaluar el comportament demanat. Corregeix la ruta del laboratori i repeteix la prova inicial abans de començar a comptar els intents d’edició. Anota tots dos resultats.
 
+### Comprova l’estat de sortida del programa abans d’acceptar el resultat {#check-the-program-exit-status}
+
+Quan passin les proves d’open i done a la còpia de la lliçó 5, executa aquesta comprovació de Bash des de la carpeta del laboratori. Els tres valors indiquen l’estat de la canonada, de Python i de tee en aquest ordre. La subclosca limita els ajustos temporals a aquest exemple.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+La solució de referència mostra `0 | 2 0` després del diagnòstic. Amb pipefail desactivat, el zero global correspon a tee, l’última ordre. Python retorna 2 i la prova d’entrada invàlida passa. Si Python retorna zero, registra una prova fallida encara que el diagnòstic sembli correcte. Desa els tres estats al registre d’intents.
+
+[Estat de sortida de les canonades a GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Practica i comprova
 
 **El teu artefacte:** la prova controlada que falla, els resultats observats abans i després, un registre d'intents i una decisió final d'acceptació o aturada. Si la primera edició passa, registra un sol intent. No inventis una segona fallada per omplir el registre.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Passos següents
 
-Continua amb l'opcional [Avaluació d'agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/) o ves directament al [projecte final del curs de flux de treball amb IA](/articles/effective-ai-capstone/). Per explorar opcions d'entorn d'execució, llegeix la [guia d'entorns d'agents](/articles/best-ai-agent-harnesses/).
+Continua amb l'opcional **[Avaluació d'agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/)** o ves directament al [projecte final del curs de flux de treball amb IA](/articles/effective-ai-capstone/). Per explorar opcions d'entorn d'execució, llegeix la [guia d'entorns d'agents](/articles/best-ai-agent-harnesses/).
 
 **Navegació del curs:** [Anterior: delegació d'agents](/articles/effective-ai-agent-delegation/), [Esquema del curs](/effective-ai-course-start/).

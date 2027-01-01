@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Connect and Test MCP](/articles/effective-ai-mcp-server-setup/) | Tool read and removal record |
 | **8** | [Verify AI Output](/articles/effective-ai-output-verification/) | Source, diff, test, privacy, and cost record |
 | **9** | [Delegate to Agents](/articles/effective-ai-agent-delegation/) | One independent worker report and one integration note |
-| **10** | [Run Bounded Goal Loops](/articles/effective-ai-bounded-agent-loops/) | Retry contract and failure handoff |
+| **10** | [Run Bounded Goal Loops](/articles/effective-ai-bounded-agent-loops/) | Retry contract and failure handoff · [Check which command returned success](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Evaluate Specialized Agents](/articles/effective-ai-specialized-agent-evaluation/) | Optional access worksheet and pilot decision |
 | **12** | [Complete the Capstone](/articles/effective-ai-capstone/) | Verified JSON report and fresh handoff · [Test a status absent from the starter data](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

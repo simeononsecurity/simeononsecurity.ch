@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Connecta i prova MCP](/articles/effective-ai-mcp-server-setup/) | Registre de lectura i retirada d'eina |
 | **8** | [Verifica la sortida de la IA](/articles/effective-ai-output-verification/) | Registre de font, diff, proves, privacitat i cost |
 | **9** | [Delega en agents](/articles/effective-ai-agent-delegation/) | Un informe de treballador independent i una nota d'integració |
-| **10** | [Executa bucles d'objectiu acotats](/articles/effective-ai-bounded-agent-loops/) | Contracte de reintent i traspàs en cas de fallada |
+| **10** | [Executa bucles d'objectiu acotats](/articles/effective-ai-bounded-agent-loops/) | Contracte de reintent i traspàs en cas de fallada · [Comprova quina ordre ha acabat correctament](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Avalua agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/) | Full de treball d'accés opcional i decisió de pilot |
 | **12** | [Completa el projecte final](/articles/effective-ai-capstone/) | Informe JSON verificat i traspàs en sessió nova · [Prova un estat que no apareix a les dades inicials](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

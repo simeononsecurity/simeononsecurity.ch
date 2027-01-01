@@ -60,6 +60,10 @@ expected files or test counts.
 - Send the main session short worker reports with findings and evidence paths. Omit full transcripts.
 - Start the bounded loop with a fresh starter and learner-created failing contract test.
   Follow with observed checks under a fixed action budget.
+- For the bounded-loop pipeline example, use the completed lesson 5 files in a
+  separate lab copy. Record the pipeline, Python, and `tee` exit statuses
+  together. The reference result is `0 | 2 0` with `pipefail` off. Use the
+  Python status and the invalid-choice diagnostic to grade the check.
 
 ## Media and Render Checks
 

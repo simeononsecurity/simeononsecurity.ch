@@ -1,10 +1,10 @@
 ---
-title: "Ograniczone pętle agentów AI: kontrole, ponowienia i reguły zatrzymania"
+title: "Ograniczone pętle agentów AI: kontrole, kod wyjścia i reguły zatrzymania"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Zdefiniuj pętlę celu AI z obserwowalnym stanem, kontrolami, limitami ponowień, warunkami zatrzymania i jasnym przekazaniem zadania człowiekowi."
+description: "Ustal limity ponowień i reguły zatrzymania. Sprawdź kod wyjścia programu przed zaakceptowaniem testu nieprawidłowego wejścia."
 genre: ["Sztuczna inteligencja", "Inżynieria oprogramowania", "Produktywność"]
 tags: ["pętle celów AI", "pętla ponowień agenta", "reguły zatrzymania automatyzacji AI", "monitorowanie agentów", "przekazanie AI człowiekowi", "ograniczony przepływ pracy AI"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Przeanalizuj pierwszy błąd, zanim wykorzystasz próbę.** Komunikat o sposobie użycia programu początkowego pasuje do braku filtra. Błąd braku pliku oznacza, że test w ogóle nie dotarł do sprawdzanego zachowania. Popraw ścieżkę do laboratorium i powtórz test początkowy, zanim zaczniesz liczyć próby edycji. Zapisz oba wyniki.
 
+### Sprawdź kod wyjścia programu przed zaakceptowaniem wyniku {#check-the-program-exit-status}
+
+Po zaliczeniu zwykłych testów open i done w kopii z lekcji 5 uruchom tę kontrolę Bash w katalogu laboratorium. Trzy wartości to kolejno status potoku, Pythona i tee. Podpowłoka ogranicza tymczasowe ustawienia do tego przykładu.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+Rozwiązanie referencyjne wyświetla `0 | 2 0` po komunikacie diagnostycznym. Przy wyłączonym pipefail zero całego potoku pochodzi od ostatniego polecenia, tee. Python zwraca 2, więc test nieprawidłowego wejścia przechodzi. Jeśli Python zwróci zero, odnotuj niezaliczoną kontrolę mimo poprawnego komunikatu. Zapisz trzy kody w dzienniku prób.
+
+[Kody wyjścia potoków w GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Ćwicz i sprawdź
 
 **Twój artefakt:** kontrolowany test, który nie przechodzi, zaobserwowane wyniki przed i po, dziennik prób oraz końcowa decyzja o akceptacji lub zatrzymaniu. Jeśli pierwsza edycja przejdzie, zapisz jedną próbę. Nie wymyślaj drugiej awarii, aby wypełnić dziennik.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Następne kroki
 
-Przejdź do opcjonalnej lekcji [Ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/) albo od razu do [projektu końcowego kursu przepływów pracy AI](/articles/effective-ai-capstone/). Więcej informacji o środowiskach uruchomieniowych znajdziesz w [przewodniku po środowiskach agentów](/articles/best-ai-agent-harnesses/).
+Przejdź do opcjonalnej lekcji **[Ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/)** albo od razu do [projektu końcowego kursu przepływów pracy AI](/articles/effective-ai-capstone/). Więcej informacji o środowiskach uruchomieniowych znajdziesz w [przewodniku po środowiskach agentów](/articles/best-ai-agent-harnesses/).
 
 **Nawigacja kursu:** [Poprzednia: delegowanie agentów](/articles/effective-ai-agent-delegation/), [Plan kursu](/effective-ai-course-start/).

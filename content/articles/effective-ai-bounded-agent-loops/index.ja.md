@@ -1,10 +1,10 @@
 ---
-title: "AIエージェントの上限付きループ: チェック、再試行、停止ルール"
+title: "AI エージェントの上限付きループ：検証、終了ステータス、停止ルール"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "観察可能な状態、チェック、再試行の上限、停止条件、人への明確な引き継ぎを備えたAI目標ループを定義します。"
+description: "再試行の上限と停止ルールを決め、不正入力のテストではプログラムの終了ステータスを確認します。"
 genre: ["人工知能", "ソフトウェア工学", "生産性"]
 tags: ["AI目標ループ", "エージェント再試行ループ", "AI自動化の停止ルール", "エージェント監視", "AIから人への引き継ぎ", "上限付きAIワークフロー"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **試行回数を使う前に最初の失敗を調べます。** 初期プログラムが使い方を表示したなら、フィルターが未実装という説明と合います。ファイルが見つからないというエラーなら、目的の動作を確認する段階に達していません。実習場所の指定を直し、編集の試行回数を数え始める前に基準のテストを再実行します。両方の結果を記録します。
 
+### 結果を受け入れる前にプログラムの終了ステータスを確認する {#check-the-program-exit-status}
+
+レッスン 5 のコピーで open と done の通常の確認が通ったら、ラボのフォルダーから次の Bash コマンドを実行します。3 つの値は、パイプライン、Python、tee の終了ステータスを順に示します。一時的なシェル設定はこのサブシェル内に限られます。
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+参照解答では診断メッセージの後に `0 | 2 0` と表示されます。pipefail が無効なとき、全体の 0 は最後のコマンドである tee の結果です。Python は 2 を返しているため、不正入力のテストは合格です。Python が 0 を返した場合は、診断メッセージが正しそうでも不合格とし、試行ログに 3 つの値を記録します。
+
+[GNU Bash のパイプライン終了ステータス](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## 練習して確認する
 
 **成果物:** 制御された失敗テスト、前後で観察した出力、試行ログ、最終的な受け入れまたは停止の判断。最初の編集で合格した場合は、試行を1回だけ記録します。ログを埋めるために2回目の失敗を作らないでください。
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## 次のステップ
 
-任意の[専門エージェント評価](/articles/effective-ai-specialized-agent-evaluation/)に進むか、[AIワークフローコースの最終プロジェクト](/articles/effective-ai-capstone/)に進みます。実行環境については[エージェントハーネスガイド](/articles/best-ai-agent-harnesses/)を参照してください。
+任意の**[専門エージェント評価](/articles/effective-ai-specialized-agent-evaluation/)**に進むか、[AIワークフローコースの最終プロジェクト](/articles/effective-ai-capstone/)に進みます。実行環境については[エージェントハーネスガイド](/articles/best-ai-agent-harnesses/)を参照してください。
 
 **コースナビゲーション:** [前へ: エージェントへの委任](/articles/effective-ai-agent-delegation/)、[コース概要](/effective-ai-course-start/)。

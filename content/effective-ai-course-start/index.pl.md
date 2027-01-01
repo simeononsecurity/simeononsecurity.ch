@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [Podłączanie i testowanie MCP](/articles/effective-ai-mcp-server-setup/) | Zapis odczytu narzędzia i usunięcia |
 | **8** | [Weryfikacja wyników AI](/articles/effective-ai-output-verification/) | Zapis źródeł, diffu, testów, prywatności i kosztów |
 | **9** | [Delegowanie do agentów](/articles/effective-ai-agent-delegation/) | Jeden niezależny raport wykonawcy i jedna notatka o integracji |
-| **10** | [Ograniczone pętle celów](/articles/effective-ai-bounded-agent-loops/) | Kontrakt ponawiania i przekazanie przy niepowodzeniu |
+| **10** | [Ograniczone pętle celów](/articles/effective-ai-bounded-agent-loops/) | Kontrakt ponawiania i przekazanie przy niepowodzeniu · [Ustal, które polecenie zakończyło się sukcesem](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/) | Opcjonalny arkusz dostępu i decyzja o pilocie |
 | **12** | [Ukończenie zadania końcowego](/articles/effective-ai-capstone/) | Zweryfikowany raport JSON i świeże przekazanie · [Sprawdź status nieobecny w danych początkowych](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 

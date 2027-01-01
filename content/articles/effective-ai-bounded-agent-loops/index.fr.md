@@ -1,10 +1,10 @@
 ---
-title: "Boucles d’agents IA bornées : contrôles, nouvelles tentatives et règles d’arrêt"
+title: "Boucles bornées d’agents IA : contrôles, codes de sortie et règles d’arrêt"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Définissez une boucle d’objectif d’IA avec un état observable, des contrôles, des limites de nouvelles tentatives, des conditions d’arrêt et un transfert clair à une personne."
+description: "Fixez des limites de relance et des règles d’arrêt. Vérifiez le code de sortie du programme lors d’un test de saisie invalide."
 genre: ["Intelligence artificielle", "Ingénierie logicielle", "Productivité"]
 tags: ["boucles d’objectif d’IA", "boucle de nouvelle tentative d’agent", "règles d’arrêt de l’automatisation IA", "surveillance des agents", "transfert humain pour l’IA", "flux de travail IA borné"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Examinez le premier échec avant de dépenser un essai.** Un message d’aide du programme initial concorde avec l’absence du filtre. Une erreur de fichier introuvable indique que le test n’a jamais atteint le comportement demandé. Corrigez le chemin du laboratoire et répétez le test de référence avant de décompter les essais de modification. Notez les deux résultats.
 
+### Vérifier le code de sortie du programme avant d’accepter le résultat {#check-the-program-exit-status}
+
+Après la réussite des tests habituels open et done dans votre copie de la leçon 5, exécutez ce contrôle Bash dans le dossier du laboratoire. Les trois valeurs correspondent au pipeline, à Python et à tee, dans cet ordre. Le sous-shell limite les réglages temporaires à cet exemple.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+La solution de référence affiche `0 | 2 0` après le diagnostic. Lorsque pipefail est désactivé, le zéro global est le code de la dernière commande, tee. Python renvoie 2, donc le test de saisie invalide réussit. Si Python renvoie zéro, consignez un échec même si le diagnostic semble correct. Gardez les trois codes dans le journal des tentatives.
+
+[Codes de sortie des pipelines dans GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## S’entraîner et vérifier
 
 **Votre livrable :** le test contrôlé qui échoue, les résultats observés avant et après, un journal des tentatives et une décision finale d’acceptation ou d’arrêt. Si la première modification réussit, consignez une tentative. N’inventez pas un deuxième échec pour remplir le journal.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Étapes suivantes
 
-Poursuivez avec l’optionnelle [Évaluation des agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/) ou passez directement au [projet final du cours sur les flux de travail avec l’IA](/articles/effective-ai-capstone/). Pour comparer les environnements d’exécution, consultez le [guide des environnements d’agents](/articles/best-ai-agent-harnesses/).
+Poursuivez avec l’optionnelle **[Évaluation des agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/)** ou passez directement au [projet final du cours sur les flux de travail avec l’IA](/articles/effective-ai-capstone/). Pour comparer les environnements d’exécution, consultez le [guide des environnements d’agents](/articles/best-ai-agent-harnesses/).
 
 **Navigation du cours :** [Précédent : délégation d’agents](/articles/effective-ai-agent-delegation/), [Plan du cours](/effective-ai-course-start/).

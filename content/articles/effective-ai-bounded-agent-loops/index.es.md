@@ -1,10 +1,10 @@
 ---
-title: "Bucles acotados de agentes de IA: comprobaciones, reintentos y reglas de parada"
+title: "Bucles acotados de agentes de IA: comprobaciones, estado de salida y reglas de parada"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Define un bucle de objetivos de IA con estado observable, comprobaciones, límites de reintentos, condiciones de parada y una transferencia clara a una persona."
+description: "Fija límites de reintentos y reglas de parada. Verifica el estado de salida del programa en una prueba de entrada no válida."
 genre: ["Inteligencia artificial", "Ingeniería de software", "Productividad"]
 tags: ["bucles de objetivos de IA", "bucle de reintento de agente", "reglas de parada de automatización de IA", "monitorización de agentes", "transferencia humana de IA", "flujo de trabajo de IA acotado"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **Examina el primer fallo antes de gastar un intento.** Un mensaje de uso del programa inicial concuerda con la ausencia del filtro. Si falta un archivo, la prueba ni siquiera llegó a evaluar el comportamiento solicitado. Corrige la ruta del laboratorio y repite la prueba inicial antes de empezar a contar los intentos de edición. Anota ambos resultados.
 
+### Comprueba el estado de salida del programa antes de aceptar el resultado {#check-the-program-exit-status}
+
+Cuando las pruebas habituales de open y done pasen en la copia de la lección 5, ejecuta esta comprobación de Bash desde la carpeta del laboratorio. Los tres valores indican en orden el estado de la tubería, de Python y de tee. La subcapa de comandos mantiene los ajustes temporales dentro del ejemplo.
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+La solución de referencia imprime `0 | 2 0` después del diagnóstico. Con pipefail desactivado, el cero global corresponde al último comando, tee. Python devuelve 2, por lo que la prueba de entrada no válida pasa. Si Python devuelve cero, registra un fallo aunque el diagnóstico parezca correcto. Guarda los tres estados en el registro de intentos.
+
+[Estado de salida de tuberías en GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## Practica y comprueba
 
 **Tu artefacto:** la prueba controlada que falla, los resultados observados antes y después, un registro de intentos y una decisión final de aceptar o parar. Si la primera edición pasa, registra un intento. No inventes un segundo fallo para rellenar el registro.
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## Próximos pasos
 
-Continúa con la optativa [Evaluación de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/) o ve directamente al [proyecto final del curso de flujos de trabajo con IA](/articles/effective-ai-capstone/). Para conocer opciones de entornos de ejecución, consulta la [guía de entornos de agentes](/articles/best-ai-agent-harnesses/).
+Continúa con la optativa **[Evaluación de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/)** o ve directamente al [proyecto final del curso de flujos de trabajo con IA](/articles/effective-ai-capstone/). Para conocer opciones de entornos de ejecución, consulta la [guía de entornos de agentes](/articles/best-ai-agent-harnesses/).
 
 **Navegación del curso:** [Anterior: Delegación de agentes](/articles/effective-ai-agent-delegation/), [Índice del curso](/effective-ai-course-start/).

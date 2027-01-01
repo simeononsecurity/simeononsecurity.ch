@@ -1,10 +1,10 @@
 ---
-title: "有界 AI 代理循环：检查、重试与停止规则"
+title: "有界 AI 代理循环：检查、退出状态与停止规则"
 date: 2026-10-10
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "定义一个 AI 目标循环，包含可观察状态、检查、重试上限、停止条件，以及向人员清晰移交任务的方式。"
+description: "为 AI 代理循环设定重试上限和停止规则。判定无效输入检查通过前，核对程序的退出状态。"
 genre: ["人工智能", "软件工程", "生产力"]
 tags: ["AI 目标循环", "代理重试循环", "AI 自动化停止规则", "代理监控", "AI 向人员移交", "有界 AI 工作流"]
 cover: "/img/cover/effective-ai-bounded-agent-loops.webp"
@@ -128,6 +128,23 @@ if __name__ == "__main__":
 
 **先看清第一次失败的原因，再用掉一次尝试机会。** 初始程序显示用法提示，符合尚未实现筛选功能的情况。如果报错说找不到文件，说明检查根本没有进行到验证所需行为那一步。先纠正实验目录的路径，重新执行基准检查，再开始计算编辑尝试次数。把两次结果都记下来。
 
+### 接受结果前核对程序的退出状态 {#check-the-program-exit-status}
+
+课程 5 的副本通过 open 和 done 的常规检查后，在实验目录中运行以下 Bash 检查。三个值按顺序表示管道、Python 和 tee 的退出状态。子 Shell 将临时设置限制在本例内。
+
+```bash
+(
+  set +e
+  set +o pipefail
+  python3 task_report.py tasks.json --status invalid 2>&1 | tee
+  echo "$?" '|' "${PIPESTATUS[@]}"
+)
+```
+
+参考解答在诊断消息后显示 `0 | 2 0`。禁用 pipefail 时，总体的零来自最后一个命令 tee。Python 返回 2，因此无效输入检查通过。如果 Python 返回零，即使诊断消息看起来正确，也应记录检查失败。将三个退出状态都记入尝试日志。
+
+[GNU Bash 的管道退出状态](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)
+
 ## 练习并检查
 
 **你的成果：**受控失败测试、前后观察到的输出、尝试日志，以及最终接受或停止的决定。如果第一次编辑就通过，记录一次尝试即可。不要为了填满日志而编造第二次失败。
@@ -148,6 +165,6 @@ if __name__ == "__main__":
 
 ## 下一步
 
-继续学习可选的[专业代理评估](/articles/effective-ai-specialized-agent-evaluation/)，或直接进入[AI 工作流课程结业项目](/articles/effective-ai-capstone/)。如需了解运行时选项，请阅读[代理运行框架指南](/articles/best-ai-agent-harnesses/)。
+继续学习可选的**[专业代理评估](/articles/effective-ai-specialized-agent-evaluation/)**，或直接进入[AI 工作流课程结业项目](/articles/effective-ai-capstone/)。如需了解运行时选项，请阅读[代理运行框架指南](/articles/best-ai-agent-harnesses/)。
 
 **课程导航：**[上一课：代理委派](/articles/effective-ai-agent-delegation/)，[课程大纲](/effective-ai-course-start/)。

@@ -59,7 +59,7 @@ coverCaption: ""
 | **7** | [MCP कनेक्ट और टेस्ट करें](/articles/effective-ai-mcp-server-setup/) | टूल रीड और हटाने का रिकॉर्ड |
 | **8** | [AI आउटपुट सत्यापित करें](/articles/effective-ai-output-verification/) | स्रोत, diff, टेस्ट, गोपनीयता और लागत रिकॉर्ड |
 | **9** | [एजेंट को काम सौंपें](/articles/effective-ai-agent-delegation/) | एक स्वतंत्र वर्कर रिपोर्ट और एक इंटीग्रेशन नोट |
-| **10** | [सीमित लक्ष्य लूप चलाएं](/articles/effective-ai-bounded-agent-loops/) | पुनः प्रयास अनुबंध और विफलता हैंडऑफ़ |
+| **10** | [सीमित लक्ष्य लूप चलाएं](/articles/effective-ai-bounded-agent-loops/) | पुनः प्रयास अनुबंध और विफलता हैंडऑफ़ · [पता करें कि कौन-सी कमांड सफल हुई](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [विशेषज्ञ एजेंट का मूल्यांकन करें](/articles/effective-ai-specialized-agent-evaluation/) | वैकल्पिक एक्सेस वर्कशीट और पायलट निर्णय |
 | **12** | [कैपस्टोन पूरा करें](/articles/effective-ai-capstone/) | सत्यापित JSON रिपोर्ट और नया हैंडऑफ़ · [शुरुआती डेटा में न दी गई स्थिति का परीक्षण करें](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
 
