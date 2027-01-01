@@ -1,7 +1,7 @@
 ---
 title: "Kostenlose Microsoft-Zertifizierungen für Studierende und Absolventen"
 date: 2023-02-20
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Informiere dich über kostenlose Microsoft-Zertifizierungen für Studierende, Voraussetzungen, Prüfungen und Anmeldung."
@@ -41,17 +41,17 @@ Weitere Informationen findest du in der offiziellen Microsoft-Dokumentation: [Az
 
 ### AI Fundamentals (AI-900)
 
-Die Zertifizierung **AI Fundamentals (AI-900)** vermittelt einen Überblick über Konzepte und Technologien der künstlichen Intelligenz (KI). Die Prüfung behandelt verschiedene KI-Workloads und wichtige Überlegungen dazu.
+Microsoft hat [AI-900 eingestellt](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900), und zwar am 30. Juni 2026. Für **Azure AI Fundamentals** gilt jetzt die Prüfung AI-901. Prüfen Sie vor der Buchung die Prüfungsinhalte und die Voraussetzungen für einen Studierendengutschein.
 
 Du lernst die Grundlagen von KI, maschinelles Lernen in Azure, Computer-Vision-Workloads, Natural Language Processing (NLP) und konversationelle KI in Azure kennen.
 
-AI-900 eignet sich für Studierende, die sich für KI interessieren und ein solides Verständnis der Grundlagen und Anwendungen entwickeln möchten. Die Zertifizierung ist ein Einstieg in weiterführende KI-Zertifizierungen und berufliche Aufgaben mit KI-Bezug.
+AI-901 eignet sich für Studierende, die sich für KI interessieren und ein solides Verständnis der Grundlagen und Anwendungen entwickeln möchten. Die Zertifizierung ist ein Einstieg in weiterführende KI-Zertifizierungen und berufliche Aufgaben mit KI-Bezug.
 
 Mit AI Fundamentals kannst du Kenntnisse zu KI-Workloads und den dazugehörigen Überlegungen nachweisen. Dazu zählen Algorithmen für maschinelles Lernen, Computer-Vision-Techniken, NLP-Anwendungen und konversationelle KI.
 
 Microsoft Azure bietet eine Plattform für die Entwicklung und Bereitstellung von KI. AI Fundamentals behandelt KI-Konzepte im Azure-Kontext und die Funktionen für KI-Workloads.
 
-Weitere Informationen findest du in der offiziellen Microsoft-Dokumentation: [AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
+Weitere Informationen findest du in der offiziellen Microsoft-Dokumentation: [AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 ### Microsoft 365 Fundamentals (MS-900)
 
@@ -139,7 +139,7 @@ Die Zertifizierung **Microsoft Azure Fundamentals** vermittelt Grundlagen zu Azu
 
 Das Programm richtet sich an Anfänger und Studierende mit Vorkenntnissen in Cloud Computing und KI. Du kannst Zertifizierungen wählen, die zu deinem Wissen und deinen Zielen passen.
 
-Wer gerade mit KI beginnt, kann mit **Microsoft AI-900: Microsoft Azure AI Fundamentals** starten. Die Zertifizierung behandelt grundlegende KI-Konzepte und führt in Azure-AI-Dienste ein.
+Wer gerade mit KI beginnt, kann mit **Microsoft Certified: Azure AI Fundamentals** starten. Die Zertifizierung behandelt grundlegende KI-Konzepte und führt in Azure-AI-Dienste ein.
 
 ### **3. Praktische Erfahrung mit Microsoft-Technologien**
 

@@ -1,7 +1,7 @@
 ---
 title: "面向学生和毕业生的免费 Microsoft 认证"
 date: 2023-02-20
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "了解面向学生的免费 Microsoft 认证、资格要求、可选考试和报名步骤。"
@@ -41,17 +41,17 @@ AZ-900 证明你掌握 Azure 和云计算的基础知识。它有助于改善职
 
 ### AI Fundamentals (AI-900)
 
-**AI Fundamentals 认证 (AI-900)** 全面介绍人工智能 (AI) 的概念和技术。考试涉及多种 AI 工作负载及其相关注意事项。
+Microsoft 已于 2026 年 6 月 30 日[停用 AI-900 考试](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900)。**Azure AI Fundamentals** 认证现在要求参加 AI-901 考试。预约前请查看考试范围，并确认自己是否符合学生考试券的领取条件。
 
 你将学习 AI 原理、Azure 机器学习、计算机视觉工作负载、自然语言处理 (NLP) 工作负载，以及 Azure 上的对话式 AI 工作负载。
 
-AI-900 适合对 AI 感兴趣并希望理解其基本概念和应用的学生。它可以作为迈向高级 AI 认证或 AI 相关岗位的第一步。
+AI-901 适合对 AI 感兴趣并希望理解其基本概念和应用的学生。它可以作为迈向高级 AI 认证或 AI 相关岗位的第一步。
 
 该认证有助于证明你了解 AI 工作负载、机器学习算法、计算机视觉技术、NLP 应用和对话式 AI 技术。
 
 Microsoft Azure 提供开发和部署 AI 解决方案的平台。AI Fundamentals 结合 Azure 介绍 AI 概念以及平台对 AI 工作负载的支持能力。
 
-详情请参阅 Microsoft 官方文档：[AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
+详情请参阅 Microsoft 官方文档：[AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 ### Microsoft 365 Fundamentals (MS-900)
 
@@ -139,7 +139,7 @@ ______
 
 该计划面向初学者和已有云计算、AI 经验的学生。你可以根据自己的知识和目标选择认证。
 
-刚开始学习 AI 的学生可以从 **Microsoft AI-900: Microsoft Azure AI Fundamentals** 入手。该认证介绍 AI 基本概念和 Azure AI 服务。
+刚开始学习 AI 的学生可以从 **Microsoft Certified: Azure AI Fundamentals** 入手。该认证介绍 AI 基本概念和 Azure AI 服务。
 
 ### **3. 获得 Microsoft 技术的实践经验**
 

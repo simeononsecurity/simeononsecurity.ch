@@ -1,7 +1,7 @@
 ---
 title: "Certificazioni Microsoft gratuite per studenti e neolaureati"
 date: 2023-02-20
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scopri le certificazioni Microsoft gratuite per studenti, i requisiti, gli esami disponibili e come iscriversi."
@@ -41,17 +41,17 @@ Consulta la documentazione ufficiale Microsoft: [Azure Fundamentals (AZ-900)](ht
 
 ### AI Fundamentals (AI-900)
 
-La certificazione **AI Fundamentals (AI-900)** offre una panoramica dei concetti e delle tecnologie di intelligenza artificiale (AI). L'esame affronta diversi tipi di workload di AI e i relativi aspetti da considerare.
+Microsoft ha [ritirato l’esame AI-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900) il 30 giugno 2026. La certificazione **Azure AI Fundamentals** richiede ora l’esame AI-901. Prima di prenotare, consulta il programma e verifica i requisiti per un eventuale voucher per studenti.
 
 Imparerai i principi dell'AI, il machine learning su Azure, i workload di visione artificiale, di elaborazione del linguaggio naturale (NLP) e di AI conversazionale su Azure.
 
-AI-900 è indicata per gli studenti interessati all'AI che vogliono comprenderne i concetti e le applicazioni di base. È un punto di partenza per certificazioni AI più avanzate o ruoli professionali collegati all'intelligenza artificiale.
+AI-901 è indicata per gli studenti interessati all'AI che vogliono comprenderne i concetti e le applicazioni di base. È un punto di partenza per certificazioni AI più avanzate o ruoli professionali collegati all'intelligenza artificiale.
 
 La certificazione permette di dimostrare la conoscenza dei workload di AI, degli algoritmi di machine learning, delle tecniche di visione artificiale, delle applicazioni NLP e delle tecnologie di AI conversazionale.
 
 Microsoft Azure fornisce una piattaforma per sviluppare e distribuire soluzioni di AI. AI Fundamentals tratta i concetti di AI nel contesto di Azure e le funzionalità offerte per i workload.
 
-Consulta la documentazione ufficiale Microsoft: [AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
+Consulta la documentazione ufficiale Microsoft: [AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 ### Microsoft 365 Fundamentals (MS-900)
 
@@ -139,7 +139,7 @@ La certificazione **Microsoft Azure Fundamentals**, ad esempio, fornisce una bas
 
 Il programma si rivolge a principianti e studenti con esperienza nel cloud computing e nell'AI. Troverai certificazioni adatte alle tue conoscenze e ai tuoi obiettivi.
 
-Chi inizia a studiare AI può partire da **Microsoft AI-900: Microsoft Azure AI Fundamentals**. La certificazione tratta i concetti fondamentali di AI e introduce ai servizi Azure AI.
+Chi inizia a studiare AI può partire da **Microsoft Certified: Azure AI Fundamentals**. La certificazione tratta i concetti fondamentali di AI e introduce ai servizi Azure AI.
 
 ### **3. Esperienza pratica con le tecnologie Microsoft**
 

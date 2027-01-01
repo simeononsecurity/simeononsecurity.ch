@@ -1,7 +1,7 @@
 ---
 title: "Gratis Microsoft-certificeringen voor studenten en afgestudeerden"
 date: 2023-02-20
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Bekijk gratis Microsoft-certificeringen voor studenten, met informatie over toelating, beschikbare examens en inschrijving."
@@ -41,17 +41,17 @@ Meer informatie vind je in de officiële Microsoft-documentatie: [Azure Fundamen
 
 ### AI Fundamentals (AI-900)
 
-De certificering **AI Fundamentals (AI-900)** biedt een inleiding tot concepten en technologieën rond kunstmatige intelligentie (AI). Het examen behandelt verschillende soorten AI-workloads en aandachtspunten.
+Microsoft heeft [examen AI-900 ingetrokken](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900) op 30 juni 2026. Voor **Azure AI Fundamentals** geldt nu examen AI-901. Bekijk vóór het boeken de examenonderwerpen en controleer of je in aanmerking komt voor een studentenvoucher.
 
 Je leert over AI-principes, machine learning in Azure, workloads voor computervisie, natuurlijke taalverwerking (NLP) en conversationele AI in Azure.
 
-AI-900 past bij studenten die geïnteresseerd zijn in AI en de basisbegrippen en toepassingen willen begrijpen. Het vormt een opstap naar geavanceerdere AI-certificeringen of functies waarin AI wordt gebruikt.
+AI-901 past bij studenten die geïnteresseerd zijn in AI en de basisbegrippen en toepassingen willen begrijpen. Het vormt een opstap naar geavanceerdere AI-certificeringen of functies waarin AI wordt gebruikt.
 
 Met de certificering kun je kennis aantonen van AI-workloads en aandachtspunten, waaronder algoritmen voor machine learning, technieken voor computervisie, NLP-toepassingen en conversationele AI.
 
 Microsoft Azure biedt een platform voor de ontwikkeling en implementatie van AI. AI Fundamentals behandelt AI-concepten binnen Azure en laat zien welke functies het platform voor AI-workloads biedt.
 
-Meer informatie vind je in de officiële Microsoft-documentatie: [AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
+Meer informatie vind je in de officiële Microsoft-documentatie: [AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 ### Microsoft 365 Fundamentals (MS-900)
 
@@ -139,7 +139,7 @@ De certificering **Microsoft Azure Fundamentals** geeft bijvoorbeeld basiskennis
 
 Het programma richt zich op studenten van beginners tot mensen met ervaring in cloudcomputing en AI. Je vindt certificeringen die passen bij je huidige kennis en doelen.
 
-Wie met AI begint, kan starten met **Microsoft AI-900: Microsoft Azure AI Fundamentals**. Deze certificering behandelt basisconcepten van AI en introduceert Azure AI-services.
+Wie met AI begint, kan starten met **Microsoft Certified: Azure AI Fundamentals**. Deze certificering behandelt basisconcepten van AI en introduceert Azure AI-services.
 
 ### **3. Praktijkervaring met Microsoft-technologieën**
 

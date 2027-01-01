@@ -1,7 +1,7 @@
 ---
 title: "Certificări Microsoft gratuite pentru studenți și absolvenți"
 date: 2023-02-20
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Află despre certificările Microsoft gratuite pentru studenți, condițiile de eligibilitate, examenele disponibile și înscriere."
@@ -41,17 +41,17 @@ Consultă documentația oficială Microsoft: [Azure Fundamentals (AZ-900)](https
 
 ### AI Fundamentals (AI-900)
 
-Certificarea **AI Fundamentals (AI-900)** oferă o prezentare cuprinzătoare a conceptelor și tehnologiilor inteligenței artificiale (AI). Examenul tratează diferite tipuri de sarcini AI și aspectele de luat în considerare.
+Microsoft a [retras examenul AI-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900) pe 30 iunie 2026. Certificarea **Azure AI Fundamentals** folosește acum examenul AI-901. Înainte de programare, consultă programa examenului și verifică dacă te califici pentru un voucher pentru studenți.
 
 Vei învăța principiile AI, machine learning pe Azure, sarcini de computer vision, procesarea limbajului natural (NLP) și AI conversațional pe Azure.
 
-AI-900 este potrivită studenților interesați de AI care vor să-i înțeleagă conceptele și aplicațiile de bază. Este un prim pas către certificări mai avansate sau roluri profesionale legate de AI.
+AI-901 este potrivită studenților interesați de AI care vor să-i înțeleagă conceptele și aplicațiile de bază. Este un prim pas către certificări mai avansate sau roluri profesionale legate de AI.
 
 Certificarea te ajută să demonstrezi cunoștințe despre sarcini AI, algoritmi de machine learning, tehnici de computer vision, aplicații NLP și tehnologii AI conversaționale.
 
 Microsoft Azure oferă o platformă pentru dezvoltarea și implementarea soluțiilor AI. AI Fundamentals explică conceptele AI în contextul Azure și funcțiile platformei pentru aceste sarcini.
 
-Consultă documentația oficială Microsoft: [AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
+Consultă documentația oficială Microsoft: [AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 ### Microsoft 365 Fundamentals (MS-900)
 
@@ -139,7 +139,7 @@ Certificarea **Microsoft Azure Fundamentals**, de exemplu, prezintă serviciile 
 
 Programul se adresează începătorilor și studenților cu experiență în cloud computing și AI. Poți alege certificări potrivite cunoștințelor și obiectivelor tale.
 
-Cei care încep în AI pot alege **Microsoft AI-900: Microsoft Azure AI Fundamentals**. Certificarea tratează conceptele de bază ale AI și prezintă serviciile Azure AI.
+Cei care încep în AI pot alege **Microsoft Certified: Azure AI Fundamentals**. Certificarea tratează conceptele de bază ale AI și prezintă serviciile Azure AI.
 
 ### **3. Experiență practică cu tehnologii Microsoft**
 
