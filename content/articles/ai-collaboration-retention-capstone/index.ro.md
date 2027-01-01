@@ -163,7 +163,7 @@ capstone-evidence/
 | Recuperare | Întrerupe o modificare de test aprobată, apoi propune finalizare sau revert evaluat | Folosește registrul publicării parțiale pentru a propune finalizare sau compensare evaluată | Citește înapoi fiecare sursă rezultată și reconciliază registrul |
 | Handoff | Trimite MAP-01 și registrul unui evaluator nou fără chatul vechi | Trimite ID-urile paginilor mapate și registrul unui evaluator nou fără chatul vechi | Evaluatorul deschide sursele curente și înregistrează pasul autorizat următor |
 
-Pentru fiecare caz refuzat, înregistrează răspunsul platformei și o a doua citire a înregistrării protejate. Pentru cazul utilizatorului exclus, inspectează și contextul sarcinii returnat, astfel încât un fragment din cache să nu pară un refuz sigur. Dacă planul nu oferă controlul sau lipsește o identitate de test aprobată, notează Blocked în loc să simulezi un pass.
+Pentru fiecare refuz, consemnează răspunsul platformei și rezultatul recitirii înregistrării protejate. Pentru utilizatorul exclus, consultă urmele instrumentelor, jurnalele de regăsire sau înregistrările de audit puse la dispoziție de furnizor. Verifică dacă textul protejat a ajuns în contextul sarcinii. Fără aceste dovezi, marchează verificarea siguranței accesului cu `Blocked`. Un refuz vizibil nu exclude returnarea unui fragment din memoria cache. Dacă abonamentul nu oferă controlul necesar sau lipsește o identitate de test aprobată, notează tot `Blocked`.
 
 ## Interpretează un rezultat Mixed
 

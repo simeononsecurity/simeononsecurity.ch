@@ -197,6 +197,8 @@ Wiederherstellung: Nach einem separaten fehlgeschlagenen RUN-04-Versuch bleibt J
 Grenze: Belegt ist nur die Veröffentlichung der Quellen. Löschzeitpunkt: nicht ausgeführt.
 ```
 
+Ersetze jede beispielhafte Version, Rolle, Ablehnung und Rücklesung durch einen Plattformnachweis, bevor du den tatsächlichen Fall als `Supported` markierst. Wenn der Tarif oder die Rolle den Test nicht zulässt, markiere den Fall als `Blocked` und lass den Kurs mit beiden Tracks unvollständig.
+
 ## Mit einer unabhängigen Person prüfen
 
 **Bitte die prüfende Person, Ereignisse zu rekonstruieren**, statt nur dein Fazit zu lesen. Sie soll genehmigte Basis, festen Vorschlag, Entscheidungen, Revisionen, Fehler, Reparatur und offene Lücken ohne deine Erzählung finden.
@@ -230,7 +232,7 @@ Gesamtentscheidung: Belegt / Fehlgeschlagen / Blockiert / Nicht ausgeführt
 Nächste verantwortliche Rolle und Aktion:
 ```
 
-**Supported bedeutet, dass die prüfende Person für jeden zutreffenden Fall beobachtete Evidenz gefunden hat.** Verwende Failed bei einem beobachteten Kontrollfehler, Blocked bei fehlendem Zugriff oder fehlender Kontrolle und Not run bei einem nicht getesteten Fall.
+**Supported bedeutet, dass die prüfende Person für jeden zutreffenden Fall beobachtete Evidenz gefunden hat.** Verwende Failed bei einem beobachteten Kontrollfehler, Blocked bei fehlendem Zugriff oder fehlender Kontrolle und Not run bei einem nicht getesteten Fall. Wenn der Tarif die erforderliche Kontrolle nicht bietet oder eine genehmigte Testidentität fehlt, markiere den Fall als `Blocked`.
 
 **Kurs-Pass-Gate:** Schließe GitHub-first und Mixed ab. In jedem Track müssen alle acht zutreffenden Fälle Supported sein. Eine fehlgeschlagene Grenze oder fehlendes natives Rücklesen blockiert den Track. Ein abgeschlossener Track ergibt nur ein dokumentiertes Teilergebnis.
 

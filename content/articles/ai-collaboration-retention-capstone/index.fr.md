@@ -197,6 +197,8 @@ Relève : une nouvelle personne reçoit MAP-01 et le registre, relit les trois s
 Limite : seule la publication des sources est démontrée. Délai de suppression : non exécuté.
 ```
 
+Remplacez les versions, acteurs, refus et relectures de l’exemple par des traces de la plateforme avant de marquer un cas réel comme `Supported`. Si l’offre ou les droits du rôle empêchent le test, indiquez `Blocked` pour ce cas et considérez le cours à deux parcours comme incomplet.
+
 ## Revoir avec un lecteur indépendant
 
 **Demandez au réviseur de reconstruire les événements**, pas seulement de lire votre conclusion. Il doit trouver la référence approuvée, la proposition figée, les décisions des responsables, les révisions obtenues, les tentatives échouées, la réparation et les lacunes restantes sans votre narration.

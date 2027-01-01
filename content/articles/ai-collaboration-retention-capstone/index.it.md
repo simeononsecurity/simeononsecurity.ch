@@ -197,6 +197,8 @@ Passaggio: un nuovo revisore riceve MAP-01 e il registro, rilegge le tre fonti e
 Limite: è dimostrata solo la pubblicazione delle fonti. Tempo di eliminazione: non eseguito.
 ```
 
+Sostituisci versioni, ruoli, rifiuti e riletture dell’esempio con i registri della piattaforma prima di segnare un caso reale come `Supported`. Se il piano o i permessi del ruolo impediscono il test, segna il caso come `Blocked` e lascia incompleto il corso a due percorsi.
+
 ## Revisione con un lettore indipendente
 
 **Chiedi al revisore di ricostruire gli eventi**, non di leggere soltanto la conclusione. Deve trovare baseline approvata, proposta corretta, decisioni dei proprietari, revisioni risultanti, tentativi falliti, riparazione e lacune senza la tua narrazione.

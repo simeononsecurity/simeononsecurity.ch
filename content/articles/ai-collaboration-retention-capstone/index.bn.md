@@ -197,6 +197,8 @@ GitHub config.json-এ retention_days 7 থেকে 30। RUN-04 v3-এ 30 দ�
 সীমা: শুধু উৎস প্রকাশের প্রমাণ আছে। ডিলিশনের সময়: চালানো হয়নি।
 ```
 
+বাস্তব পরীক্ষার সারিতে `Supported` লেখার আগে উদাহরণের সংস্করণ, ভূমিকা, প্রত্যাখ্যান ও নতুন করে পড়ার ফলের জায়গায় প্ল্যাটফর্মের আসল রেকর্ড দিন। সাবস্ক্রিপশন বা ভূমিকার অনুমতিতে পরীক্ষা চালানো না গেলে সারিটি `Blocked` লিখুন এবং দুই পথের কোর্স অসম্পূর্ণ রাখুন।
+
 ## স্বতন্ত্র পাঠকের সঙ্গে পর্যালোচনা করুন
 
 **Reviewer-কে event reconstruct করতে বলুন**, আপনার conclusion পড়তে নয়। তিনি approved baseline, fixed proposal, owner decision, resulting revision, failed attempt, repair, এবং remaining gap আপনার narration ছাড়া খুঁজে পাবেন।
@@ -232,7 +234,7 @@ GitHub config.json-এ retention_days 7 থেকে 30। RUN-04 v3-এ 30 দ�
 
 **Supported মানে reviewer প্রতিটি প্রযোজ্য case-এর observed evidence পেয়েছেন।** Observed control failure হলে Failed, access বা control না থাকলে Blocked, এবং চেষ্টা না হলে Not run লিখুন। প্রতিটি case-এর native reference তার named evidence file-এ রাখুন।
 
-**Course pass gate:** GitHub-first এবং Mixed দুই track শেষ করুন। প্রতিটি track-এর আটটি প্রযোজ্য case Supported হতে হবে। Failed boundary অথবা missing native read-back track block করে। একটি track শেষ হলে documented partial result হবে, course completion নয়।
+**Course pass gate:** GitHub-first এবং Mixed দুই track শেষ করুন। প্রতিটি track-এর আটটি প্রযোজ্য case Supported হতে হবে। Failed boundary অথবা missing native read-back track block করে। একটি track শেষ হলে documented partial result হবে, course completion নয়। সাবস্ক্রিপশনে প্রয়োজনীয় নিয়ন্ত্রণ না থাকলে বা অনুমোদিত পরীক্ষার পরিচয় না পেলে সংশ্লিষ্ট পরীক্ষায় `Blocked` লিখুন।
 
 **Redacted model package, illustrative only:**
 

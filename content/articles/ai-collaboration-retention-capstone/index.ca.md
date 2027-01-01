@@ -197,6 +197,8 @@ Relleu: una persona revisora nova rep MAP-01 i el registre, llegeix les tres fon
 Límit: només es demostra la publicació de les fonts. Temps d’eliminació: no executat.
 ```
 
+Substitueix les versions, els actors, les denegacions i les relectures d’exemple per registres de la plataforma abans de marcar un cas real com a `Supported`. Si el pla o el rol impedeix fer la prova, marca el cas com a `Blocked` i deixa el curs de dues pistes incomplet.
+
 ## Revisa amb un lector independent
 
 **Demana al revisor que reconstrueixi els esdeveniments**, no que només llegeixi la conclusió. Ha de trobar la base aprovada, la proposta fixada, les decisions, les revisions resultants, les fallades, la reparació i les mancances sense la teva narració.
@@ -232,7 +234,7 @@ Rol responsable següent i acció:
 
 **Supported significa que el revisor ha trobat evidència observada per a cada cas aplicable.** Registra Failed davant una fallada observada, Blocked si falta accés o control i Not run si no s’ha intentat.
 
-**Porta de pas del curs:** completa les pistes GitHub-first i Mixed. En cada pista, els vuit casos aplicables han de ser Supported. Una frontera Failed o una lectura nativa absent bloqueja la pista. Una sola pista completa és un resultat parcial documentat.
+**Porta de pas del curs:** completa les pistes GitHub-first i Mixed. En cada pista, els vuit casos aplicables han de ser Supported. Una frontera Failed o una lectura nativa absent bloqueja la pista. Una sola pista completa és un resultat parcial documentat. Si el pla no inclou el control necessari o manca una identitat de prova autoritzada, registra el cas com a `Blocked`.
 
 **Paquet de model redactat, només il·lustratiu:**
 

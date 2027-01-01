@@ -197,6 +197,8 @@ Traspaso: una persona revisora nueva recibe MAP-01 y el registro, vuelve a leer 
 Límite: solo se demuestra la publicación de las fuentes. Tiempo de borrado: no ejecutado.
 ```
 
+Sustituye las versiones, los actores, los rechazos y las relecturas del ejemplo por registros de la plataforma antes de marcar un caso real como `Supported`. Si el plan o los permisos del rol impiden la prueba, marca el caso como `Blocked` y deja el curso de dos vías incompleto.
+
 ## Revisar con un lector independiente
 
 **Pide al revisor que reconstruya los acontecimientos**, no que lea solo tu conclusión. Debe encontrar la base aprobada, la propuesta fijada, las decisiones, las revisiones resultantes, los fallos, la reparación y las brechas restantes sin tu narración.
@@ -232,7 +234,7 @@ Siguiente rol responsable y acción:
 
 **Supported significa que el revisor encontró evidencia observada para cada caso aplicable.** Registra Failed ante un control fallido, Blocked si falta acceso o control y Not run si no se intentó el caso. Conserva la referencia nativa en su archivo de evidencia.
 
-**Puerta de aprobación del curso:** completa las pistas GitHub-first y Mixed. En cada pista, los ocho casos aplicables deben ser Supported. Un límite Failed o una lectura nativa ausente bloquea la pista. Una pista completa produce un resultado parcial documentado.
+**Puerta de aprobación del curso:** completa las pistas GitHub-first y Mixed. En cada pista, los ocho casos aplicables deben ser Supported. Un límite Failed o una lectura nativa ausente bloquea la pista. Una pista completa produce un resultado parcial documentado. Si el plan no ofrece el control necesario o falta una identidad de prueba autorizada, marca el caso como `Blocked`.
 
 **Paquete de modelo redactado, solo ilustrativo:**
 

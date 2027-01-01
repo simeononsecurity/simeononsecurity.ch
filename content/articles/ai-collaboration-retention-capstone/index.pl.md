@@ -163,7 +163,7 @@ capstone-evidence/
 | Odzyskanie | Przerwij zatwierdzoną zmianę testową, a następnie zaproponuj sprawdzone ukończenie lub revert | Użyj rejestru częściowej publikacji do zaproponowania sprawdzonego ukończenia lub kompensacji | Odczytaj każdą wynikową źródłową wartość i uzgodnij rejestr |
 | Przekazanie | Wyślij MAP-01 i rejestr świeżemu recenzentowi bez starego czatu | Wyślij mapowane identyfikatory stron i rejestr świeżemu recenzentowi bez starego czatu | Recenzent otwiera bieżące źródła i zapisuje następny uprawniony krok |
 
-Dla każdego przypadku odmowy zapisz odpowiedź platformy i drugi odczyt chronionego rekordu. Dla przypadku wykluczonego użytkownika sprawdź także zwrócony kontekst zadania, aby zapisany fragment nie udawał bezpiecznej odmowy. Jeśli plan nie udostępnia kontroli lub brakuje zatwierdzonej tożsamości testowej, zapisz Blocked zamiast symulować zaliczenie.
+Przy każdej odmowie zapisz odpowiedź platformy i wynik ponownego odczytu chronionego rekordu. W przypadku wykluczonego użytkownika sprawdź udostępniane przez dostawcę ślady narzędzi, logi pobierania danych lub zapisy audytu. Ustal, czy chroniony tekst dotarł do kontekstu zadania. Gdy nie ma takich dowodów, zapisz `Blocked` dla kontroli bezpieczeństwa dostępu. Sama widoczna odmowa nie wyklucza zwrócenia fragmentu z pamięci podręcznej. Brak wymaganego mechanizmu w planie lub zatwierdzonego konta testowego także oznacza `Blocked`.
 
 ## Zinterpretuj wynik Mixed
 

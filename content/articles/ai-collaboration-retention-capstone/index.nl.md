@@ -197,6 +197,8 @@ Overdracht: nieuwe reviewer krijgt MAP-01 en logboek, leest de drie bronnen en J
 Beperking: alleen bronpublicatie is aangetoond. Verwijdertijd: niet uitgevoerd.
 ```
 
+Vervang de voorbeeldversies, uitvoerders, weigeringen en herlezingen door gegevens uit het platform voordat je een werkelijk getest geval als `Supported` markeert. Als het abonnement of de rol de test niet toestaat, markeer je het geval als `Blocked` en houd je de cursus met beide sporen onvoltooid.
+
 ## Review met een onafhankelijke lezer
 
 **Vraag de beoordelaar gebeurtenissen te reconstrueren**, niet alleen je conclusie te lezen. Die moet goedgekeurde baseline, vastgezet voorstel, eigenaarsbesluiten, resulterende revisies, mislukte pogingen, herstel en resterende hiaten vinden zonder jouw vertelling.

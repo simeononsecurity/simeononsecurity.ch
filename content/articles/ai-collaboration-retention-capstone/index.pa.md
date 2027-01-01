@@ -163,7 +163,7 @@ capstone-evidence/
 | Recovery | approved test change interrupt ਕਰੋ, ਫਿਰ reviewed completion ਜਾਂ revert propose ਕਰੋ | partial-publication ledger ਵਰਤ ਕੇ reviewed completion ਜਾਂ compensation propose ਕਰੋ | ਹਰ resulting source read back ਕਰੋ ਅਤੇ ledger reconcile ਕਰੋ |
 | Handoff | ਪੁਰਾਣੀ chat ਤੋਂ ਬਿਨਾਂ MAP-01 ਅਤੇ ledger fresh reviewer ਨੂੰ ਭੇਜੋ | mapped page IDs ਅਤੇ ledger fresh reviewer ਨੂੰ ਪੁਰਾਣੀ chat ਤੋਂ ਬਿਨਾਂ ਭੇਜੋ | reviewer current sources ਖੋਲ੍ਹੇ ਅਤੇ ਅਗਲਾ authorized step ਦਰਜ ਕਰੇ |
 
-ਹਰ denied case ਲਈ platform response ਅਤੇ protected record ਦਾ ਦੂਜਾ read ਦਰਜ ਕਰੋ। excluded-user case ਲਈ returned task context ਵੀ inspect ਕਰੋ ਤਾਂ cached excerpt safe denial ਦਾ ਭਰਮ ਨਾ ਬਣੇ। ਜੇ plan ਵਿੱਚ control ਉਪਲਬਧ ਨਹੀਂ ਜਾਂ approved test identity missing ਹੈ, pass simulate ਕਰਨ ਦੀ ਥਾਂ Blocked ਦਰਜ ਕਰੋ।
+ਹਰ ਰੱਦ ਹੋਏ ਮਾਮਲੇ ਲਈ ਪਲੇਟਫਾਰਮ ਦਾ ਜਵਾਬ ਦਰਜ ਕਰੋ ਅਤੇ ਸੁਰੱਖਿਅਤ ਰਿਕਾਰਡ ਨੂੰ ਮੁੜ ਪੜ੍ਹੋ। ਬਾਹਰ ਰੱਖੇ ਵਰਤੋਂਕਾਰ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਪ੍ਰਦਾਤਾ ਵੱਲੋਂ ਉਪਲਬਧ ਟੂਲ ਦੀਆਂ ਕਾਰਵਾਈਆਂ ਦੇ ਰਿਕਾਰਡ, ਪ੍ਰਾਪਤੀ ਲਾਗ ਜਾਂ ਆਡਿਟ ਰਿਕਾਰਡ ਵੇਖੋ। ਜਾਂਚੋ ਕਿ ਸੁਰੱਖਿਅਤ ਲਿਖਤ ਕੰਮ ਦੇ ਸੰਦਰਭ ਤੱਕ ਪਹੁੰਚੀ ਸੀ ਜਾਂ ਨਹੀਂ। ਜੇ ਇਹ ਸਬੂਤ ਨਾ ਮਿਲਣ, ਤਾਂ ਪਹੁੰਚ ਦੀ ਸੁਰੱਖਿਆ ਜਾਂਚ ਨੂੰ `Blocked` ਦਰਜ ਕਰੋ। ਦਿਸਦੀ ਰੱਦਗੀ ਆਪਣੇ ਆਪ ਕੈਸ਼ ਕੀਤੇ ਅੰਸ਼ ਦੀ ਗੈਰਹਾਜ਼ਰੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। ਜੇ ਯੋਜਨਾ ਵਿੱਚ ਲੋੜੀਂਦਾ ਨਿਯੰਤਰਣ ਨਾ ਹੋਵੇ ਜਾਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਪਛਾਣ ਨਾ ਮਿਲੇ, ਤਾਂ ਵੀ `Blocked` ਦਰਜ ਕਰੋ।
 
 ## ਮਿਲੇ-ਜੁਲੇ ਨਤੀਜੇ ਦੀ ਵਿਆਖਿਆ ਕਰੋ
 
@@ -232,7 +232,7 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 
 **Supported ਦਾ ਅਰਥ ਹੈ ਕਿ reviewer ਨੇ ਹਰ ਲਾਗੂ case ਲਈ observed evidence ਲੱਭ ਲਿਆ।** observed control failure ਲਈ Failed, missing access ਜਾਂ missing control ਲਈ Blocked ਅਤੇ unattempted case ਲਈ Not run ਦਰਜ ਕਰੋ। ਹਰ case ਦਾ native reference ਉਸਦੀ named evidence file ਵਿੱਚ ਰੱਖੋ।
 
-**Course pass gate:** GitHub-first ਅਤੇ Mixed ਦੋਵੇਂ tracks ਪੂਰੇ ਕਰੋ। ਹਰ track ਵਿੱਚ ਉੱਪਰਲੇ ਸਾਰੇ ਅੱਠ ਲਾਗੂ cases ਨੂੰ Supported evidence ਚਾਹੀਦਾ ਹੈ। Failed boundary ਜਾਂ missing native read-back track ਨੂੰ block ਕਰਦਾ ਹੈ। missing paid plan ਜਾਂ test identity Blocked ਦਿੰਦੇ ਹਨ, guessed pass ਨਹੀਂ। ਇੱਕ ਪੂਰਾ track documented partial result ਦਿੰਦਾ ਹੈ, course completion ਨਹੀਂ।
+**ਕੋਰਸ ਪਾਸ ਕਰਨ ਦੀ ਸ਼ਰਤ।** GitHub ਪਹਿਲਾਂ ਵਾਲਾ ਅਤੇ ਮਿਲਿਆ-ਜੁਲਿਆ, ਦੋਵੇਂ ਰਾਹ ਪੂਰੇ ਕਰੋ। ਹਰ ਰਾਹ ਦੇ ਅੱਠ ਲਾਗੂ ਮਾਮਲਿਆਂ ਲਈ `Supported` ਦਰਜ ਕਰਨ ਯੋਗ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ। ਇਜਾਜ਼ਤ ਦੀ ਹੱਦ ਫੇਲ੍ਹ ਹੋਵੇ ਜਾਂ ਮੂਲ ਸਰੋਤ ਨੂੰ ਮੁੜ ਪੜ੍ਹਨ ਦਾ ਸਬੂਤ ਨਾ ਹੋਵੇ ਤਾਂ ਰਾਹ ਅਧੂਰਾ ਰਹੇਗਾ। ਯੋਜਨਾ ਵਿੱਚ ਲੋੜੀਂਦਾ ਨਿਯੰਤਰਣ ਜਾਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਪਛਾਣ ਨਾ ਮਿਲੇ ਤਾਂ `Blocked` ਲਿਖੋ। ਇੱਕ ਰਾਹ ਪੂਰਾ ਹੋਣ ਨੂੰ ਅੰਸ਼ਕ ਨਤੀਜੇ ਵਜੋਂ ਦਰਜ ਕਰੋ।
 
 **Redacted model package, ਕੇਵਲ ਉਦਾਹਰਨ ਲਈ:**
 

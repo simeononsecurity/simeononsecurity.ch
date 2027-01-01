@@ -163,7 +163,7 @@ capstone-evidence/
 | Recuperação | Interromper uma alteração de teste aprovada e propor conclusão ou revert revisado | Usar o ledger de publicação parcial para propor conclusão ou compensação revisada | Ler cada fonte resultante e reconciliar o ledger |
 | Handoff | Enviar MAP-01 e o ledger a um revisor novo sem o chat antigo | Enviar IDs de página mapeados e o ledger a um revisor novo sem o chat antigo | Revisor abre as fontes atuais e registra o próximo passo autorizado |
 
-Para cada caso negado, registre a resposta da plataforma e uma segunda leitura do registro protegido. Para o caso do usuário excluído, inspecione também o contexto da tarefa retornado, para que um trecho em cache não pareça uma negação segura. Se o plano não oferecer o controle ou faltar uma identidade de teste aprovada, registre Blocked em vez de simular aprovação.
+Em cada recusa, registre a resposta da plataforma e o resultado de uma nova leitura do registro protegido. Para o usuário excluído, examine rastros de ferramentas, logs de recuperação ou registros de auditoria disponibilizados pelo provedor. Verifique se o texto protegido chegou ao contexto da tarefa. Sem essa evidência, marque a verificação de segurança de acesso como `Blocked`. A recusa visível por si só não descarta o retorno de um trecho em cache. Se faltar o controle necessário no plano ou uma identidade de teste aprovada, registre `Blocked` também.
 
 ## Interprete um resultado Mixed
 
