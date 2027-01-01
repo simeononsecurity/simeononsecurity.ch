@@ -1,7 +1,7 @@
 ---
 title: "Beginner's Guide to Cybersecurity Incident Response"
 date: 2023-03-16
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn the basics of incident response and handling cybersecurity incidents with this beginner's guide."
@@ -22,7 +22,9 @@ ______
 
 ## The Incident Response Process
 
-The incident response process typically involves the following steps:
+The steps below are a **practical checklist**. [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), published in April 2025, integrates incident response into cybersecurity risk management. Its model uses Govern, Identify, and Protect to prepare, and Detect, Respond, and Recover to handle incidents.
+
+Run **containment and investigation** in parallel when needed. For example, if a workstation reports ransomware, have the authorized responder isolate the workstation from the network and have the analyst preserve relevant alerts and logs at the same time. Record who acted and when, then share lessons as soon as they emerge.
 
 ### Preparation
 
@@ -38,7 +40,7 @@ Once an incident has been identified, the next step is **containment**. The goal
 
 ### Investigation
 
-After the incident has been contained, the next step is **investigation**. The investigation involves gathering evidence to determine the cause and scope of the incident. This may involve reviewing system logs, interviewing employees, or working with external experts.
+Start the **investigation** as soon as evidence is available. Gather evidence to determine the cause and scope of the incident. Review system logs, interview employees, or work with external experts as needed.
 
 ### Remediation
 

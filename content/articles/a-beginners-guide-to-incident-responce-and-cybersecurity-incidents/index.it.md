@@ -1,7 +1,7 @@
 ---
 title: "Guida per principianti alla risposta agli incidenti di sicurezza informatica"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Imparate le basi della risposta e della gestione degli incidenti di sicurezza informatica con questa guida per principianti."
@@ -22,7 +22,9 @@ ______
 
 ## Il processo di risposta agli incidenti
 
-Il processo di risposta agli incidenti prevede in genere le seguenti fasi:
+I passaggi seguenti costituiscono una **lista di controllo pratica**. La [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), pubblicata ad aprile 2025, integra la risposta agli incidenti nella gestione del rischio informatico. Il modello usa governo, identificazione e protezione per prepararsi e rilevamento, risposta e ripristino per gestire gli incidenti.
+
+Svolgi **contenimento e indagine** in parallelo se necessario. Se una postazione segnala un ransomware, chi è autorizzato la isola dalla rete mentre l’analista conserva gli avvisi e i registri pertinenti. Annota chi è intervenuto e quando, quindi condividi le lezioni non appena emergono.
 
 ### Preparazione
 
@@ -38,7 +40,7 @@ Una volta identificato l'incidente, il passo successivo è il **contenimento**. 
 
 ### Indagine
 
-Dopo che l'incidente è stato contenuto, la fase successiva è l'**indagine**. L'indagine consiste nel raccogliere prove per determinare la causa e la portata dell'incidente. Ciò può comportare l'esame dei registri di sistema, il colloquio con i dipendenti o la collaborazione con esperti esterni.
+Avvia l’**indagine** appena sono disponibili elementi di prova. Raccoglili per stabilire la causa e l’estensione dell’incidente. Se necessario, esamina i registri di sistema, intervista il personale o coinvolgi esperti esterni.
 
 ### Rimedio
 

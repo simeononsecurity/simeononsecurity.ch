@@ -1,7 +1,7 @@
 ---
 title: "Beginnersgids voor incidentenbeheer op het gebied van cyberbeveiliging"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer de basisprincipes van het reageren op incidenten en het afhandelen van cyberbeveiligingsincidenten met deze beginnershandleiding."
@@ -22,7 +22,9 @@ ______
 
 ## Het incidentbestrijdingsproces
 
-Het incidentresponsproces omvat gewoonlijk de volgende stappen:
+De stappen hieronder vormen een **praktische controlelijst**. De in april 2025 verschenen [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) neemt incidentrespons op in het beheer van cyberrisico’s. Besturen, identificeren en beschermen ondersteunen de voorbereiding. Detecteren, reageren en herstellen dienen om incidenten af te handelen.
+
+Voer **indamming en onderzoek** zo nodig tegelijk uit. Meldt een werkstation ransomware, laat de bevoegde medewerker het dan van het netwerk isoleren terwijl de analist de relevante meldingen en logboeken bewaart. Leg vast wie wanneer handelde en deel nieuwe lessen zodra ze duidelijk zijn.
 
 ### Voorbereiding
 
@@ -38,7 +40,7 @@ Zodra een incident is geïdentificeerd, is de volgende stap **insluiting**. Het 
 
 ### Onderzoek
 
-Nadat het incident is ingeperkt, is de volgende stap **onderzoek**. Het onderzoek bestaat uit het verzamelen van bewijs om de oorzaak en de omvang van het incident vast te stellen. Dit kan inhouden dat systeemlogboeken worden bekeken, werknemers worden geïnterviewd of dat er wordt samengewerkt met externe deskundigen.
+Begin het **onderzoek** zodra bewijsmateriaal beschikbaar is. Verzamel bewijs om de oorzaak en reikwijdte van het incident te bepalen. Bekijk zo nodig systeemlogboeken, interview medewerkers of schakel externe deskundigen in.
 
 ### Herstel
 

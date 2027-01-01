@@ -1,7 +1,7 @@
 ---
 title: "Przewodnik dla początkujących po reagowaniu na incydenty cybernetyczne"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Poznaj podstawy reagowania na incydenty i obsługi incydentów cyberbezpieczeństwa dzięki temu przewodnikowi dla początkujących."
@@ -22,7 +22,9 @@ ______
 
 ## Proces reagowania na incydenty
 
-Proces reagowania na incydenty zazwyczaj obejmuje następujące kroki:
+Poniższe kroki tworzą **praktyczną listę kontrolną**. Opublikowana w kwietniu 2025 r. [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) włącza reagowanie na incydenty do zarządzania ryzykiem cyberbezpieczeństwa. Model wykorzystuje nadzór, identyfikację i ochronę do przygotowania, a wykrywanie, reagowanie i odtwarzanie do obsługi incydentów.
+
+W razie potrzeby prowadź **ograniczanie skutków i dochodzenie** równolegle. Jeśli stacja robocza zgłosi oprogramowanie wymuszające okup, uprawniona osoba odłącza ją od sieci, a analityk zabezpiecza odpowiednie alerty i dzienniki. Zapisz, kto i kiedy podjął działania, i przekazuj wnioski na bieżąco.
 
 ### Przygotowanie
 
@@ -38,7 +40,7 @@ Po zidentyfikowaniu incydentu kolejnym krokiem jest jego **ograniczenie**. Celem
 
 ### Dochodzenie
 
-Po opanowaniu incydentu, kolejnym krokiem jest **dochodzenie**. Dochodzenie obejmuje gromadzenie dowodów w celu ustalenia przyczyny i zakresu incydentu. Może to obejmować przegląd logów systemowych, rozmowy z pracownikami lub współpracę z zewnętrznymi ekspertami.
+Rozpocznij **dochodzenie**, gdy tylko pojawią się dowody. Zbierz je, aby ustalić przyczynę i zakres incydentu. W razie potrzeby przejrzyj dzienniki systemowe, porozmawiaj z pracownikami lub zaangażuj zewnętrznych specjalistów.
 
 ### Środki zaradcze
 

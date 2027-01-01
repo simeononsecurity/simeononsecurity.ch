@@ -1,7 +1,7 @@
 ---
 title: "Guía para principiantes sobre respuesta a incidentes de ciberseguridad"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprenda los conceptos básicos de la respuesta a incidentes y la gestión de incidentes de ciberseguridad con esta guía para principiantes."
@@ -22,7 +22,9 @@ ______
 
 ## El proceso de respuesta a incidentes
 
-El proceso de respuesta a incidentes suele incluir los siguientes pasos:
+Los pasos siguientes forman una **lista de comprobación práctica**. La publicación [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), de abril de 2025, integra la respuesta a incidentes en la gestión del riesgo de ciberseguridad. Su modelo aplica gobernanza, identificación y protección a la preparación, y detección, respuesta y recuperación a la gestión de incidentes.
+
+Realiza **la contención y la investigación** en paralelo cuando sea necesario. Si una estación de trabajo detecta ransomware, la persona autorizada la aísla de la red mientras el analista conserva las alertas y los registros pertinentes. Anota quién actuó y cuándo, y comparte lo aprendido en cuanto salga a la luz.
 
 ### Preparación
 
@@ -38,7 +40,7 @@ Una vez identificado el incidente, el siguiente paso es la **contención**. El o
 
 ### Investigación
 
-Una vez contenido el incidente, el siguiente paso es la **investigación**. La investigación consiste en reunir pruebas para determinar la causa y el alcance del incidente. Esto puede implicar revisar los registros del sistema, entrevistar a los empleados o trabajar con expertos externos.
+Inicia la **investigación** en cuanto haya indicios disponibles. Reúne pruebas para determinar la causa y el alcance del incidente. Revisa los registros del sistema, entrevista al personal o colabora con especialistas externos según sea necesario.
 
 ### Remediación
 

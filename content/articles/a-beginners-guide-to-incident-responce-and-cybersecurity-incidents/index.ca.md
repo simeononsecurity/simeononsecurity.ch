@@ -1,7 +1,7 @@
 ---
 title: "Guia per a principiants sobre la resposta a incidents de ciberseguretat"
 date: 2023-03-16
-lastmod: 2026-11-07
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprèn els fonaments de la resposta i la gestió d'incidents de ciberseguretat amb aquesta guia per a principiants."
@@ -23,7 +23,9 @@ _____
 
 ## El procés de resposta a incidents
 
-El procés de resposta a incidents acostuma a incloure els passos següents:
+Els passos següents són una **llista de comprovació pràctica**. La publicació [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), d’abril de 2025, integra la resposta a incidents en la gestió del risc de ciberseguretat. El seu model agrupa governança, identificació i protecció per preparar-se, i detecció, resposta i recuperació per gestionar els incidents.
+
+Feu el **contenció i la investigació** en paral·lel quan calgui. Si un ordinador de treball alerta de programari de segrest, la persona autoritzada l’aïlla de la xarxa mentre l’analista conserva les alertes i els registres pertinents. Anoteu qui ha actuat i quan, i compartiu les lliçons tan bon punt les identifiqueu.
 
 ### Preparació
 
@@ -39,7 +41,7 @@ Un cop identificat l'incident, el pas següent és la **contenció**. L'objectiu
 
 ### Investigació
 
-Després de contenir l'incident, comença la **investigació**. Consisteix a recopilar proves per determinar-ne la causa i l'abast. Pot incloure la revisió dels registres del sistema, entrevistes amb els empleats o la col·laboració amb especialistes externs.
+Comenceu la **investigació** tan aviat com tingueu proves. Recolliu-les per establir la causa i l’abast de l’incident. Reviseu registres dels sistemes, entrevisteu el personal o col·laboreu amb especialistes externs segons convingui.
 
 ### Correcció
 

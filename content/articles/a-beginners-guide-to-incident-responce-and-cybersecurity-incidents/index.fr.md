@@ -1,7 +1,7 @@
 ---
 title: "Guide du débutant en matière de réponse aux incidents de cybersécurité"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez les bases de la réponse aux incidents et de la gestion des incidents de cybersécurité grâce à ce guide destiné aux débutants."
@@ -22,7 +22,9 @@ ______
 
 ## Le processus de réponse aux incidents
 
-Le processus de réponse à un incident comprend généralement les étapes suivantes :
+Les étapes suivantes forment une **liste de contrôle pratique**. Publiée en avril 2025, la [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) intègre la réponse aux incidents à la gestion des risques de cybersécurité. Son modèle associe gouvernance, identification et protection à la préparation, puis détection, réponse et rétablissement au traitement des incidents.
+
+Menez **le confinement et l’enquête** en parallèle si nécessaire. Si un poste de travail signale un rançongiciel, la personne habilitée l’isole du réseau pendant que l’analyste conserve les alertes et journaux pertinents. Notez qui est intervenu et à quel moment, puis communiquez les enseignements dès qu’ils se dégagent.
 
 ### Préparation
 
@@ -38,7 +40,7 @@ Une fois l'incident identifié, l'étape suivante est le **confinement**. L'obje
 
 ### Enquête
 
-Une fois l'incident maîtrisé, l'étape suivante est l'**enquête**. L'enquête consiste à rassembler des preuves pour déterminer la cause et l'étendue de l'incident. Il peut s'agir d'examiner les journaux du système, d'interroger les employés ou de travailler avec des experts externes.
+Lancez l’**enquête** dès que des éléments de preuve sont disponibles. Rassemblez-les pour déterminer la cause et l’étendue de l’incident. Consultez les journaux système, interrogez le personnel ou faites appel à des spécialistes externes selon les besoins.
 
 ### Remédiation
 

@@ -1,7 +1,7 @@
 ---
 title: "Ghidul începătorului pentru răspunsul la incidentele de securitate cibernetică"
 date: 2023-03-16
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Învățați elementele de bază ale răspunsului la incidente și gestionarea incidentelor de securitate cibernetică cu acest ghid pentru începători."
@@ -22,7 +22,9 @@ ______
 
 ## Procesul de răspuns la incidente
 
-Procesul de răspuns la incidente implică, de obicei, următoarele etape:
+Pașii de mai jos formează o **listă practică de verificare**. Documentul [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), publicat în aprilie 2025, integrează răspunsul la incidente în gestionarea riscurilor de securitate cibernetică. Modelul folosește guvernanța, identificarea și protecția pentru pregătire, iar detectarea, răspunsul și recuperarea pentru gestionarea incidentelor.
+
+Desfășurați **limitarea incidentului și investigația** în paralel, dacă este necesar. Dacă o stație de lucru semnalează un program de șantaj, persoana autorizată o izolează de rețea în timp ce analistul păstrează alertele și jurnalele relevante. Notați cine a acționat și când, apoi comunicați lecțiile pe măsură ce le desprindeți.
 
 ### Pregătire
 
@@ -38,7 +40,7 @@ Odată ce un incident a fost identificat, următorul pas este **conținerea**. S
 
 ### Investigație
 
-După ce incidentul a fost izolat, următorul pas este **investigarea**. Ancheta implică colectarea de probe pentru a determina cauza și amploarea incidentului. Acest lucru poate implica revizuirea jurnalelor de sistem, intervievarea angajaților sau colaborarea cu experți externi.
+Începeți **investigația** de îndată ce aveți dovezi. Strângeți-le pentru a stabili cauza și amploarea incidentului. Consultați jurnalele de sistem, intervievați angajații sau apelați la specialiști externi, după caz.
 
 ### Remediere
 

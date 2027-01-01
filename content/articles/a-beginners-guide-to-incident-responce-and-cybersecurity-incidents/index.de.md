@@ -1,7 +1,7 @@
 ---
 title: "Leitfaden für Einsteiger in die Reaktion auf Cybersecurity-Vorfälle"
 date: 2023-03-16
-lastmod: 2026-11-20
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Lernen Sie die Grundlagen der Reaktion auf Vorfälle und den Umgang mit Cybersecurity-Vorfällen mit diesem Leitfaden für Einsteiger."
@@ -22,7 +22,9 @@ ______
 
 ## Der Prozess der Reaktion auf Vorfälle
 
-Der Prozess der Reaktion auf einen Vorfall umfasst in der Regel die folgenden Schritte:
+Die folgenden Schritte bilden eine **praktische Checkliste**. Die im April 2025 veröffentlichte [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) bindet die Reaktion auf Vorfälle in das Management von Cybersicherheitsrisiken ein. Steuerung, Identifikation und Schutz dienen der Vorbereitung. Erkennung, Reaktion und Wiederherstellung dienen der Bewältigung von Vorfällen.
+
+Führen Sie **Eindämmung und Untersuchung** bei Bedarf parallel durch. Meldet ein Arbeitsplatzrechner Erpressungssoftware, trennt ihn die zuständige Person vom Netz, während die Analyse die relevanten Warnmeldungen und Protokolle sichert. Halten Sie fest, wer wann gehandelt hat, und teilen Sie neue Erkenntnisse zeitnah.
 
 ### Vorbereitung
 
@@ -38,7 +40,7 @@ Sobald ein Vorfall identifiziert wurde, ist der nächste Schritt die **Eindämmu
 
 ### Untersuchung
 
-Nachdem der Vorfall eingedämmt wurde, ist der nächste Schritt die **Untersuchung**. Die Untersuchung umfasst das Sammeln von Beweisen, um die Ursache und den Umfang des Vorfalls zu ermitteln. Dies kann die Überprüfung von Systemprotokollen, die Befragung von Mitarbeitern oder die Zusammenarbeit mit externen Experten beinhalten.
+Beginnen Sie die **Untersuchung**, sobald Belege vorliegen. Sammeln Sie Belege für Ursache und Umfang des Vorfalls. Prüfen Sie bei Bedarf Systemprotokolle, befragen Sie Mitarbeitende oder ziehen Sie externe Fachleute hinzu.
 
 ### Abhilfemaßnahmen
 
