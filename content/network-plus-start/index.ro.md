@@ -153,7 +153,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Înțelegerea valorilor de performanță ale dispozitivului și ale șasiului
 - Monitorizarea temperaturii, a utilizării CPU și a memoriei
 - Valori de rețea: lățime de bandă, latență și jitter
-- Prezentare generală a SNMP (Simple Network Management Protocol)
+- Prezentare generală a SNMP (protocol simplu de administrare a rețelei)
 - Utilizarea trapurilor, a OID-urilor și a MIB-urilor pentru monitorizare
 
 ### [Jurnale de rețea și înregistrarea în jurnal (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#jurnale-de-rețea-și-înregistrarea-în-jurnal}
@@ -206,7 +206,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 ### [Tehnici de întărire a rețelei (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tehnici-de-întărire-a-rețelei}
 - Introducere în întărirea rețelei
 - Cele mai bune practici pentru întărirea rețelei
-- Securizarea SNMP (Simple Network Management Protocol)
+- Securizarea SNMP (protocol simplu de administrare a rețelei)
 - Implementarea Router Advertisement (RA) Guard
 - Configurarea securității porturilor și a inspecției dinamice ARP
 - Policing pe planul de control și VLAN-uri private
@@ -229,7 +229,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Implementarea filtrării MAC și a plasării corecte a antenelor
 - Setarea nivelurilor de putere potrivite pentru rețelele wireless
 - Configurarea izolării clienților wireless și a izolării rețelei pentru oaspeți
-- Înțelegerea cheilor prepartajate (PSK) și a EAP (Extensible Authentication Protocol)
+- Înțelegerea cheilor prepartajate (PSK) și a EAP (protocol extensibil de autentificare)
 - Explorarea geofencing-ului și a portalului captiv pentru o securitate wireless sporită
 - Considerații pentru accesul IoT și securizarea dispozitivelor IoT
 

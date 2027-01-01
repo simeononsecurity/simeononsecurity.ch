@@ -153,7 +153,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Leistungskennzahlen von Geräten und Gehäusen verstehen
 - Temperatur, CPU-Auslastung und Speicher überwachen
 - Netzwerkkennzahlen: Bandbreite, Latenz und Jitter
-- Überblick über SNMP (Simple Network Management Protocol)
+- Überblick über SNMP (einfaches Netzwerkverwaltungsprotokoll)
 - Traps, OIDs und MIBs zur Überwachung nutzen
 
 ### [Netzwerkprotokolle und Protokollierung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netzwerkprotokolle-und-protokollierung}
@@ -206,7 +206,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 ### [Härtungstechniken für Netzwerke (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#härtungstechniken-für-netzwerke}
 - Einführung in die Netzwerkhärtung
 - Bewährte Verfahren für die Netzwerkhärtung
-- SNMP (Simple Network Management Protocol) absichern
+- SNMP (einfaches Netzwerkverwaltungsprotokoll) absichern
 - Router Advertisement (RA) Guard umsetzen
 - Portsicherheit und dynamische ARP-Prüfung konfigurieren
 - Control-Plane-Policing und private VLANs
@@ -229,7 +229,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - MAC-Filterung und passende Antennenplatzierung umsetzen
 - Geeignete Sendeleistungen für Funknetze einstellen
 - Client-Isolierung im Funknetz und Gastnetz-Isolierung konfigurieren
-- Preshared Keys (PSKs) und EAP (Extensible Authentication Protocol) verstehen
+- Preshared Keys (PSKs) und EAP (erweiterbares Authentifizierungsprotokoll) verstehen
 - Geofencing und Anmeldeportal für mehr Funksicherheit erkunden
 - Aspekte für IoT-Zugriff und Absicherung von IoT-Geräten
 

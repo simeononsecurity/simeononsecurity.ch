@@ -153,7 +153,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Comprensione delle metriche di prestazione di dispositivo e chassis
 - Monitoraggio di temperatura, uso della CPU e memoria
 - Metriche di rete: larghezza di banda, latenza e jitter
-- Panoramica di SNMP (Simple Network Management Protocol)
+- Panoramica di SNMP (protocollo semplice di gestione della rete)
 - Uso di trap, OID e MIB per il monitoraggio
 
 ### [Log e registrazione di rete (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#log-e-registrazione-di-rete}
@@ -206,7 +206,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 ### [Tecniche di hardening della rete (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tecniche-di-hardening-della-rete}
 - Introduzione all'hardening della rete
 - Best practice per l'hardening della rete
-- Messa in sicurezza di SNMP (Simple Network Management Protocol)
+- Messa in sicurezza di SNMP (protocollo semplice di gestione della rete)
 - Implementazione di Router Advertisement (RA) Guard
 - Configurazione di port security e dynamic ARP inspection
 - Control plane policing e VLAN private
@@ -229,7 +229,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Implementazione del filtro MAC e del corretto posizionamento delle antenne
 - Impostazione di livelli di potenza adeguati per le reti wireless
 - Configurazione dell'isolamento dei client wireless e della rete guest
-- Comprensione delle preshared key (PSK) e di EAP (Extensible Authentication Protocol)
+- Comprensione delle preshared key (PSK) e di EAP (protocollo di autenticazione estensibile)
 - Limitazione dell’accesso per area geografica e uso di un portale web per l’accesso degli ospiti
 - Considerazioni per l'accesso IoT e la messa in sicurezza dei dispositivi IoT
 

@@ -153,7 +153,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Prestatiegegevens van apparaten en chassis
 - Temperatuur, CPU-gebruik en geheugen bewaken
 - Netwerkgegevens: bandbreedte, latentie en jitter
-- Overzicht van SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer
+- Overzicht van SNMP (eenvoudig protocol voor netwerkbeheer)
 - Traps, OID's en MIB's gebruiken voor monitoring
 
 ### [Netwerklogboeken en logging (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netwerklogboeken-en-logging}
@@ -206,7 +206,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 ### [Technieken voor netwerkhardening (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#technieken-voor-netwerkhardening}
 - Inleiding tot netwerkhardening
 - Aanbevolen werkwijzen voor netwerkhardening
-- SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer, beveiligen
+- SNMP (eenvoudig protocol voor netwerkbeheer), beveiligen
 - Router Advertisement (RA) Guard toepassen
 - Poortbeveiliging en dynamic ARP inspection configureren
 - Control plane policing en private VLAN's
@@ -229,7 +229,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - MAC-filtering en een juiste antenneplaatsing toepassen
 - Geschikte zendvermogens instellen voor draadloze netwerken
 - Cliëntisolatie en gastnetwerkscheiding configureren
-- Preshared keys (PSK's) en EAP (Extensible Authentication Protocol), het protocol voor uitbreidbare authenticatie, begrijpen
+- Preshared keys (PSK's) en EAP (uitbreidbaar authenticatieprotocol) begrijpen
 - Toegang beperken per geografisch gebied en gasten laten aanmelden via een webportaal
 - Aandachtspunten voor IoT-toegang en het beveiligen van IoT-apparaten
 
