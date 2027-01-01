@@ -127,6 +127,14 @@ A certificate inspection tool such as OpenSSL shows the subject identities, issu
 
 Cryptanalysis examines whether cryptographic protection holds under stated assumptions. As a defender, read the resulting advisory for the **affected use, configuration, and cutoff date**. Match those facts to your inventory. Record whether the advisory addresses an algorithm, an implementation, or a specific key. Each calls for different remediation. [NIST key management guidance](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) describes key inventories, compromise, and lifecycle responsibilities.
 
+### Reconcile a revised advisory with local policy {#reconcile-advisory-and-local-policy}
+
+A fictional advisory initially lists every `R7` verifier. Revision 2 restricts the affected builds to `R7.0` and `R7.1`. Your organization separately prohibits its legacy verification profile on every build. The primary service reports a running `R7.2` build from the approved vendor package and an effective policy with the legacy profile still enabled. The recovery image lists only `R7`, with no running build or policy record.
+
+**Write two decisions for each path.** For the primary, record the advisory as outside scope based on the verified build and revised affected range. Keep the local policy finding open. For recovery, record both decisions as unverified. The image label misses the minor version and the policy loaded at startup.
+
+**Evidence for closure.** Keep the advisory revision, running build, package origin, and effective policy with each decision. After the approved policy change, confirm normal verification succeeds and the disabled profile stays unavailable on both paths. Record the recovery results after a rehearsal. Update the advisory disposition separately if the rehearsal identifies an affected build.
+
 ### Worked case with supplied records
 
 A fictional issuer ends new signature generation under profile `SIGN-1` at 18:00 UTC. Your policy permits an archive to verify earlier signatures under a documented legacy exception. The issuer reports no affected private keys. The release manager approves profile `SIGN-2` for new signatures.
