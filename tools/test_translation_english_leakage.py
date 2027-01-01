@@ -5337,6 +5337,17 @@ print('She said "Continue before saving"')
 
         self.assertFalse(copied_english_prose_spans(source, target))
 
+    def test_scopes_copied_prose_spans_to_body_and_reader_examples(self):
+        source = "## What is Hermes Agent?\n\nThe project is stored in the repository."
+        localized = "Wat is Hermes Agent?\n-------------------\n\nControleer de bronregistratie vóór publicatie."
+        self.assertFalse(copied_english_prose_spans(source, localized))
+        self.assertEqual(copied_english_headings(source, source), ["what is hermes agent"])
+
+        example = localized + "\n\n```text\n## What is Hermes Agent?\n```\n"
+        self.assertIn("what is hermes agent", copied_english_prose_spans(source, example))
+        body = localized + "\n\nThe project is stored in the repository."
+        self.assertTrue(copied_english_prose_spans(source, body))
+
     def test_finds_source_matched_english_phrases_in_bengali_prose(self):
         source = (
             "Required memory = resident weights + context cache + runtime allowance\n"

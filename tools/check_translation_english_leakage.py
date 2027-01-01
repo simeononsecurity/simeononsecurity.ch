@@ -3020,7 +3020,18 @@ def copied_english_prose_spans(source: str, target: str) -> set[str]:
                         result.add(span)
         return result
 
-    matches = windows(source) & windows(target)
+    # Rendered target headings have a dedicated screen. Keep heading-shaped
+    # lines inside reader-facing fences, where they are example prose.
+    target = normalize_underlined_headings(target)
+    heading = re.compile(r"(?m)^ {0,3}#{1,6}(?:[ \t][^\n]*)?$")
+    parts = []
+    cursor = 0
+    for block in fenced_blocks(target):
+        parts.append(heading.sub("", target[cursor:block["start"]]))
+        parts.append(target[block["start"]:block["end"]])
+        cursor = block["end"]
+    parts.append(heading.sub("", target[cursor:]))
+    matches = windows(source) & windows("".join(parts))
     copied_connectors = {
         span[0] for span in matches if span[0] in {"and", "or", "but"}
     }

@@ -362,6 +362,9 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
   in localized headings. The checker excludes their exact, case-sensitive
   forms from partial-heading matches. Review unchanged full headings and
   copied wording next to those names and identifiers.
+- Review rendered headings through the heading screen. The copied prose span
+  check excludes target headings and still inspects reader-facing examples
+  inside fences.
 - Missing segments or untranslated reader-facing English block creation and
   approval. Report incomplete work. Keep locales with placeholders or
   untranslated sections marked missing until a complete candidate passes.
