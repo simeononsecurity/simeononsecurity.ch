@@ -3,7 +3,7 @@ title: "CEH v13: Cryptography, PKI, and Verification Evidence"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Compare message authentication and digital signatures. Verify CEH v13 signing policy, running patches, certificate revocation, and session containment."
+description: "Verify CEH v13 authenticated encryption, signing policy, certificate revocation, cryptographic patches, and session containment."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -28,6 +28,14 @@ You divide encryption by how keys are used.
 | **Public-key cryptography** | Public and private pair | RSA, elliptic-curve schemes | Key agreement or transport, signatures |
 
 Many protocols combine public-key operations with symmetric encryption. In modern TLS, ephemeral (EC)DHE key agreement commonly derives a shared secret, then symmetric keys protect application traffic. RSA key transport exists in older TLS designs, but it is not the general model for current sessions.
+
+### Check that failed authentication stops data processing {#verify-authenticated-decryption-failure}
+
+Authenticated encryption with associated data (AEAD) protects the confidentiality and integrity of encrypted data. It also authenticates associated data, such as a record version, while leaving those fields readable. The compliant decryption interface returns verified plaintext or a failure result.
+
+Two supplied test reports record authentication failure for a synthetic record. The first worker records a denial and neither returns data nor sends any record fields to processing. The second returns an error, but its audit record still contains the decrypted preview. Keep the second worker out of service until it discards unverified data. Retest both an approved record and a rejected record. Check the client response, logs, and downstream records for each decision.
+
+[Authenticated decryption requirements in RFC 5116](https://www.rfc-editor.org/rfc/rfc5116#section-2.2)
 
 ## Hashing and Digital Signatures
 

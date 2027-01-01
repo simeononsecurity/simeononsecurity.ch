@@ -271,6 +271,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify revocation and active sessions](/ceh/cryptography-and-pki/#verify-revocation-and-active-sessions) after a client key compromise
 - [Choose verification without sharing a signing secret](/ceh/cryptography-and-pki/#choose-verification-without-a-signing-secret) when an independent auditor must verify a release
+- [Check that failed authentication stops data processing](/ceh/cryptography-and-pki/#verify-authenticated-decryption-failure) by comparing the application response and downstream records
 
 -----
 
