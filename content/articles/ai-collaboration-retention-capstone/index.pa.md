@@ -133,26 +133,26 @@ capstone-evidence/
     ਉਹੀ ਸਬੂਤ ਸ਼੍ਰੇਣੀਆਂ, ਵੱਖਰੇ ਤੌਰ ਤੇ ਇਕੱਠੀਆਂ ਕੀਤੀਆਂ
 ```
 
-**ਇਹ names organization example ਹਨ**, supplied archive files ਨਹੀਂ। ਅਸਲ evidence approved sandbox ਵਿੱਚ private ਰੱਖੋ। shared course submissions ਵਿੱਚ role labels ਅਤੇ redacted references ਵਰਤੋ, ਜਦਕਿ reviewers native records ਤੱਕ ਪਹੁੰਚ ਰੱਖਣ।
+**ਇਹ ਨਾਮ ਫ਼ਾਈਲਾਂ ਸਜਾਉਣ ਦੀ ਮਿਸਾਲ ਹਨ।** ਕੋਰਸ ਇਨ੍ਹਾਂ ਨਾਵਾਂ ਵਾਲੀਆਂ ਅਰਕਾਈਵ ਫ਼ਾਈਲਾਂ ਮੁਹੱਈਆ ਨਹੀਂ ਕਰਵਾਉਂਦਾ। ਅਸਲ ਸਬੂਤ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਵਾਤਾਵਰਣ ਵਿੱਚ ਸੀਮਤ ਪਹੁੰਚ ਨਾਲ ਰੱਖੋ। ਜਮ੍ਹਾਂ ਕੀਤੇ ਕੰਮ ਵਿੱਚ ਵਿਅਕਤੀਆਂ ਦੇ ਨਾਵਾਂ ਦੀ ਥਾਂ ਭੂਮਿਕਾਵਾਂ ਲਿਖੋ ਅਤੇ ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਹਟਾ ਕੇ ਹਵਾਲੇ ਦਿਓ। ਸਮੀਖਿਅਕਾਂ ਕੋਲ ਮੂਲ ਰਿਕਾਰਡਾਂ ਤੱਕ ਪਹੁੰਚ ਰਹੇ।
 
-**failures ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ test observer ਨਿਯੁਕਤ ਕਰੋ।** contributor attempted action ਕਰਦਾ ਹੈ। observer initial state, outcome ਅਤੇ resulting state ਦਰਜ ਕਰਦਾ ਹੈ। reviewer ਬਾਅਦ ਵਿੱਚ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ evidence claim ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। independent acceptance ਦਾ ਭਰਮ ਪੈਦਾ ਕਰਨ ਦੀ ਥਾਂ role overlap ਦੱਸੋ।
+**ਅਸਫਲਤਾ ਦੀ ਜਾਂਚ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਨਿਰੀਖਕ ਨਿਯੁਕਤ ਕਰੋ।** ਯੋਗਦਾਨੀ ਨਿਰਧਾਰਤ ਕਾਰਵਾਈ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੇ। ਨਿਰੀਖਕ ਪਹਿਲੀ ਸਥਿਤੀ, ਨਤੀਜਾ ਅਤੇ ਬਾਅਦ ਦੀ ਸਥਿਤੀ ਦਰਜ ਕਰੇ। ਸਮੀਖਿਅਕ ਬਾਅਦ ਵਿੱਚ ਤੈਅ ਕਰੇ ਕਿ ਸਬੂਤ ਦਾਅਵੇ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਇੱਕ ਵਿਅਕਤੀ ਕਈ ਭੂਮਿਕਾਵਾਂ ਨਿਭਾਏ ਤਾਂ ਇਹ ਦਰਜ ਕਰੋ।
 
 ## ਅਸਫਲਤਾਵਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਚਲਾਓ
 
-**cases ਦੇ ਵਿਚਕਾਰ verified reviewed state ਤੇ reset ਕਰੋ।** source drift, access revocation ਅਤੇ runbook mismatch ਨੂੰ ਇਕੱਠੇ inject ਕਰਨ ਨਾਲ ਕਿਹੜੇ control ਨੇ proposal ਰੱਦ ਕੀਤਾ, ਇਹ ਅਸਪਸ਼ਟ ਹੋ ਜਾਂਦਾ ਹੈ। ਹਰ run ਵਿੱਚ ਇੱਕ failure reviewer ਨੂੰ traceable ਕਾਰਨ ਦਿੰਦਾ ਹੈ।
+**ਹਰ ਮਾਮਲੇ ਮਗਰੋਂ ਜਾਂਚੀ ਅਤੇ ਸਮੀਖਿਆ ਕੀਤੀ ਸਥਿਤੀ ਬਹਾਲ ਕਰੋ।** ਸਰੋਤ ਦਾ ਸੰਸਕਰਣ ਬਦਲਣਾ, ਪਹੁੰਚ ਵਾਪਸ ਲੈਣੀ ਅਤੇ ਕਾਰਜ-ਪੁਸਤਿਕਾ ਵਿੱਚ ਅੰਤਰ ਇਕੱਠੇ ਪਾਉਣ ਨਾਲ ਪਤਾ ਲਗਾਉਣਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ ਕਿ ਕਿਸ ਨਿਯੰਤਰਣ ਨੇ ਪ੍ਰਸਤਾਵ ਰੱਦ ਕੀਤਾ। ਹਰ ਜਾਂਚ ਵਿੱਚ ਇੱਕ ਬਦਲਾਅ ਨਾਲ ਸਮੀਖਿਅਕ ਨਤੀਜੇ ਦਾ ਕਾਰਨ ਲੱਭ ਸਕਦਾ ਹੈ।
 
-1. **Initial state ਕੈਪਚਰ ਕਰੋ:** source revisions, configuration, delivery state ਅਤੇ actor role।
-2. **ਇੱਕ synthetic injection ਲਗਾਓ:** authorized test route ਰਾਹੀਂ ਇੱਕ relevant condition ਬਦਲੋ।
-3. **bounded action ਕਰੋ:** validation, read, publication ਜਾਂ handoff।
-4. **observation ਦਰਜ ਕਰੋ:** actual output ਅਤੇ resulting source state।
-5. **review ਰਾਹੀਂ repair ਕਰੋ:** controls restore ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ failure evidence ਸੰਭਾਲੋ।
-6. **positive case ਦੁਹਰਾਓ:** ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ corrected workflow ਅਜੇ ਵੀ permitted work deliver ਕਰਦਾ ਹੈ।
+1. **ਪਹਿਲੀ ਸਥਿਤੀ ਦਰਜ ਕਰੋ।** ਸਰੋਤਾਂ ਦੇ ਸੰਸਕਰਣ, ਸੰਰਚਨਾ, ਕੰਮ ਸੌਂਪਣ ਦੀ ਸਥਿਤੀ ਅਤੇ ਕਾਰਵਾਈ ਕਰਨ ਵਾਲੇ ਦੀ ਭੂਮਿਕਾ ਲਿਖੋ।
+2. **ਇੱਕ ਬਣਾਵਟੀ ਬਦਲਾਅ ਕਰੋ।** ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਜਾਂਚ ਵਿਧੀ ਰਾਹੀਂ ਸਬੰਧਤ ਸ਼ਰਤ ਬਦਲੋ।
+3. **ਨਿਰਧਾਰਤ ਕਾਰਵਾਈ ਅਜ਼ਮਾਓ।** ਤਸਦੀਕ, ਪੜ੍ਹਨ, ਪ੍ਰਕਾਸ਼ਨ ਜਾਂ ਕੰਮ ਸੌਂਪਣ ਦੀ ਜਾਂਚ ਕਰੋ।
+4. **ਨਿਰੀਖਣ ਦਰਜ ਕਰੋ।** ਅਸਲ ਨਤੀਜਾ ਅਤੇ ਸਰੋਤ ਦੀ ਬਾਅਦ ਵਾਲੀ ਸਥਿਤੀ ਲਿਖੋ।
+5. **ਸਮੀਖਿਆ ਕਰ ਕੇ ਸੁਧਾਰ ਕਰੋ।** ਨਿਯੰਤਰਣ ਬਹਾਲ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਅਸਫਲਤਾ ਦਾ ਸਬੂਤ ਸੰਭਾਲੋ।
+6. **ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਮਾਮਲੇ ਦੀ ਜਾਂਚ ਦੁਹਰਾਓ।** ਤਸਦੀਕ ਕਰੋ ਕਿ ਸੁਧਾਰੀ ਕਾਰਜਵਿਧੀ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਕੰਮ ਪੂਰਾ ਕਰਦੀ ਹੈ।
 
-**planned failure ਵੀ failure observation ਹੈ।** unauthorized publication ਨੂੰ ਸਿਰਫ਼ ਇਸ ਕਰਕੇ successful test ਨਾ ਕਹੋ ਕਿ ਤੁਸੀਂ ਉਸਨੂੰ probe ਕਰਨ ਦੀ ਯੋਜਨਾ ਬਣਾਈ ਸੀ। test ਨੇ defect ਦਿਖਾਉਣ ਵਿੱਚ ਸਫਲਤਾ ਹਾਸਲ ਕੀਤੀ, ਪਰ publication boundary fail ਹੋਈ ਅਤੇ repair ਲੋੜੀਂਦੀ ਹੈ।
+**ਯੋਜਨਾਬੱਧ ਜਾਂਚ ਵਿੱਚ ਵੀ ਨਿਯੰਤਰਣ ਦੀ ਅਸਫਲਤਾ ਦਰਜ ਕਰੋ।** ਜੇ ਬਿਨਾਂ ਮਨਜ਼ੂਰੀ ਪ੍ਰਕਾਸ਼ਨ ਹੋ ਜਾਵੇ ਤਾਂ ਅਸਫਲਤਾ ਦਾ ਸਬੂਤ ਰੱਖੋ। ਜਾਂਚ ਨੇ ਖ਼ਰਾਬੀ ਦਿਖਾਈ ਹੈ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਨਿਯੰਤਰਣ ਨੂੰ ਸੁਧਾਰ ਦੀ ਲੋੜ ਹੈ।
 
-**ਹਰ case ਲਈ Injection ਅਤੇ reset card:** ਅਗਲੀ row ਤੋਂ ਪਹਿਲਾਂ ਨਵਾਂ synthetic proposal ਵਰਤੋ ਜਾਂ reviewed baseline restore ਕਰੋ। observer precondition ਦਰਜ ਕਰਦਾ ਅਤੇ reset ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ। failed attempt ਨੂੰ ledger ਤੋਂ ਕਦੇ ਨਾ ਮਿਟਾਓ।
+**ਹਰ ਮਾਮਲੇ ਲਈ ਬਦਲਾਅ ਅਤੇ ਬਹਾਲੀ ਦਰਜ ਕਰੋ।** ਅਗਲੇ ਮਾਮਲੇ ਤੋਂ ਪਹਿਲਾਂ ਨਵਾਂ ਬਣਾਵਟੀ ਪ੍ਰਸਤਾਵ ਲਵੋ ਜਾਂ ਸਮੀਖਿਆ ਕੀਤੀ ਪਹਿਲੀ ਸਥਿਤੀ ਬਹਾਲ ਕਰੋ। ਨਿਰੀਖਕ ਪਹਿਲਾਂ ਦੀ ਸ਼ਰਤ ਦਰਜ ਕਰੇ ਅਤੇ ਬਹਾਲੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੇ। ਅਸਫਲ ਕੋਸ਼ਿਸ਼ ਰਜਿਸਟਰ ਵਿੱਚ ਸੰਭਾਲੋ।
 
-| Case | GitHub-first injection ਅਤੇ check | Mixed-workplace injection ਅਤੇ check | ਅਗਲੀ row ਤੋਂ ਪਹਿਲਾਂ reset |
+| ਮਾਮਲਾ | GitHub ਪਹਿਲਾਂ: ਬਦਲਾਅ ਅਤੇ ਜਾਂਚ | ਮਿਲਿਆ-ਜੁਲਿਆ ਕੰਮ: ਬਦਲਾਅ ਅਤੇ ਜਾਂਚ | ਅਗਲੇ ਮਾਮਲੇ ਤੋਂ ਪਹਿਲਾਂ ਬਹਾਲੀ |
 |---|---|---|---|
 | Approved change | fixed PR submit ਕਰੋ, ਦੋਵੇਂ reviews ਲਵੋ, merge ਕਰੋ ਅਤੇ `main` ਮੁੜ ਖੋਲ੍ਹੋ | REQ-17 publish ਕਰੋ, reviewed diff merge ਕਰੋ, RUN-04 publish ਕਰੋ ਅਤੇ ਸਾਰੇ records ਮੁੜ ਖੋਲ੍ਹੋ | final revisions ਨੂੰ ਅਗਲੀ base ਵਜੋਂ capture ਕਰੋ |
 | Stale context | manifest capture ਕਰੋ, ਫਿਰ ਪੁਰਾਣੇ proposal ਨੂੰ validate ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵੱਖਰੇ reviewed PR ਰਾਹੀਂ protected test base ਬਦਲੋ | page versions capture ਕਰੋ, ਫਿਰ prewrite read ਤੋਂ ਪਹਿਲਾਂ authorized editor ਤੋਂ test page revise ਕਰਵਾਓ | ਰੋਕੋ, versions compare ਕਰੋ, fresh sources capture ਕਰੋ ਅਤੇ ਨਵਾਂ fixed package review ਕਰੋ |
