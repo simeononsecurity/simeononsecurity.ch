@@ -1,7 +1,7 @@
 ---
 title: "Optimitzar imatges amb Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimitza imatges amb Python canviant-ne la mida, comprimint-les i convertint-ne el format amb processos reproduïbles de Pillow."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Converteix la imatge al format WebP
 image.save("output_image.webp")
 ```
+
+#### Verifiqueu una exportació WebP sense pèrdua
+
+Una icona petita d’un lloc web ha de conservar **els mateixos píxels RGB** després de la conversió. Feu servir Python amb Pillow i suport de WebP. L’exercici crea una icona fictícia en memòria i no escriu fitxers. La [referència de WebP de Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) descriu l’opció sense pèrdua.
+
+1. **Exporteu i torneu a obrir.** Deseu una imatge RGB sintètica de 64 × 64 en un búfer de bytes com a WebP sense pèrdua. Reobriu el resultat i comproveu el format, el mode, les dimensions i els píxels.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Comproveu el resultat.** Espereu **`WEBP RGB (64, 64)`** i **`True`** en dues línies. `True` indica que no hi ha cap zona amb diferències de píxels. Poseu **`lossless=False`** i repetiu la prova per comprovar la fallada. Les dimensions es mantenen i la comprovació dels píxels retorna **`False`** amb aquesta mostra.
+3. **Investigueu els desajustos.** Restaureu **`lossless=True`** i comproveu primer el format i el mode de la imatge descodificada. Si falta suport de WebP, feu servir una compilació de Pillow que l’inclogui. En exportar una icona real, mesureu la mida en bytes per separat i conserveu l’original fins que el resultat compleixi tots dos requisits.
+
+L’exemple per carpetes de sota converteix les entrades a **RGB**, cosa que elimina la transparència. Per a una icona transparent, compareu el canal alfa per separat i comproveu les metadades necessàries abans de substituir l’original.
 
 ## Automatitzar l’optimització d’imatges amb Python
 

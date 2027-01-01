@@ -1,7 +1,7 @@
 ---
 title: "Optimizar imágenes con Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimiza imágenes con Python mediante redimensionamiento, compresión, conversión de formato y flujos de trabajo reproducibles con Pillow."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Convierte la imagen al formato WebP
 image.save("output_image.webp")
 ```
+
+#### Verifica una exportación WebP sin pérdida
+
+Un icono pequeño de un sitio web debe conservar **los mismos píxeles RGB** tras la conversión. Usa Python con Pillow y soporte para WebP. El ejercicio crea un icono ficticio en memoria y no escribe archivos. La [referencia de WebP de Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) describe el ajuste sin pérdida.
+
+1. **Exporta y vuelve a abrir.** Guarda una imagen RGB sintética de 64 × 64 como WebP sin pérdida en un búfer de bytes. Vuelve a abrir el resultado y comprueba su formato, modo, dimensiones y píxeles.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Verifica el resultado.** Se esperan **`WEBP RGB (64, 64)`** y **`True`** en líneas distintas. `True` indica que no hay ninguna zona con diferencias de píxeles. Para comprobar un fallo, cambia a **`lossless=False`** y vuelve a ejecutar el código. En esta muestra, las dimensiones se mantienen y la comprobación de píxeles devuelve **`False`**.
+3. **Investiga las diferencias.** Restablece **`lossless=True`** y revisa primero el formato y el modo de la imagen decodificada. Si falta soporte para WebP, usa una versión de Pillow que lo incluya. Al exportar un icono real, mide el tamaño en bytes por separado y conserva el original hasta cumplir ambos requisitos.
+
+El ejemplo de carpetas de abajo convierte las imágenes a **RGB**, lo que elimina la transparencia. En un icono transparente, compara aparte el canal alfa y comprueba los metadatos necesarios antes de sustituir el original.
 
 ## Automatizar la optimización de imágenes con Python
 

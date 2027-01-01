@@ -1,7 +1,7 @@
 ---
 title: "Optymalizacja obrazów za pomocą Pythona"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optymalizuj obrazy w Pythonie przez zmianę rozmiaru, kompresję i konwersję formatów w powtarzalnych procesach Pillow."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Konwertuj obraz do formatu WebP
 image.save("output_image.webp")
 ```
+
+#### Sprawdź bezstratny eksport WebP
+
+Mała ikona witryny po konwersji musi zachować **te same piksele RGB**. Użyj Pythona z biblioteką Pillow obsługującą WebP. Ćwiczenie tworzy fikcyjną ikonę w pamięci i nie zapisuje plików. [Dokumentacja formatu WebP w Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) opisuje ustawienie bezstratne.
+
+1. **Wyeksportuj i otwórz ponownie.** Zapisz sztuczny obraz RGB 64 × 64 do bufora bajtów w bezstratnym formacie WebP. Otwórz wynik ponownie i sprawdź format, tryb, wymiary i piksele.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Sprawdź wynik.** Oczekuj **`WEBP RGB (64, 64)`** i **`True`** w osobnych wierszach. `True` oznacza brak obszaru, w którym piksele się różnią. Ustaw **`lossless=False`** i uruchom kod ponownie, aby sprawdzić przypadek błędu. Wymiary tej próbki pozostają takie same, a porównanie pikseli zwraca **`False`**.
+3. **Zbadaj rozbieżności.** Przywróć **`lossless=True`** i najpierw sprawdź format oraz tryb zdekodowanego obrazu. Jeśli brakuje obsługi WebP, użyj wersji Pillow z włączoną obsługą. Przy eksporcie rzeczywistej ikony zmierz oddzielnie rozmiar w bajtach i zachowaj oryginał do spełnienia obu wymagań.
+
+Poniższy przykład konwersji zawartości folderu zamienia obrazy na **RGB**, przez co usuwa przezroczystość. Przy przezroczystej ikonie porównaj osobno kanał alfa i sprawdź wymagane metadane, zanim zastąpisz oryginał.
 
 ## Automatyzacja optymalizacji obrazów w Pythonie
 

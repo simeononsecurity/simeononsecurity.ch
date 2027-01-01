@@ -1,7 +1,7 @@
 ---
 title: "Otimizar imagens com Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Otimize imagens com Python por meio de redimensionamento, compressão, conversão de formato e fluxos de trabalho repetíveis com Pillow."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Converta a imagem para o formato WebP
 image.save("output_image.webp")
 ```
+
+#### Verifique uma exportação WebP sem perdas
+
+Um ícone pequeno de um site precisa manter **os mesmos pixels RGB** depois da conversão. Use Python com Pillow e suporte a WebP. O exercício produz um ícone fictício na memória e não grava arquivos. A [referência de WebP do Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) explica a configuração sem perdas.
+
+1. **Exporte e reabra.** Salve uma imagem RGB sintética de 64 × 64 em um buffer de bytes no formato WebP sem perdas. Reabra o resultado e confira o formato, o modo, as dimensões e os pixels.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Verifique o resultado.** Espere **`WEBP RGB (64, 64)`** e **`True`** em linhas separadas. `True` indica que não há área com diferença entre os pixels. Defina **`lossless=False`** e execute novamente para testar a falha. As dimensões desse exemplo não mudam, e a verificação de pixels retorna **`False`**.
+3. **Investigue as divergências.** Restaure **`lossless=True`** e confira primeiro o formato e o modo após decodificar. Se faltar suporte a WebP, use uma versão do Pillow com esse suporte. Ao exportar um ícone real, meça o tamanho em bytes separadamente e preserve o original até atender aos dois requisitos.
+
+O exemplo que processa uma pasta, abaixo, converte as imagens para **RGB** e remove a transparência. Em ícones transparentes, compare o canal alfa separadamente e confira os metadados necessários antes de substituir o original.
 
 ## Automatizar a otimização de imagens com Python
 

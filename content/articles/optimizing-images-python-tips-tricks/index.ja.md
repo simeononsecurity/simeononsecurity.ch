@@ -1,7 +1,7 @@
 ---
 title: "Pythonで画像を最適化する"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Pythonで画像をリサイズ、圧縮、形式変換し、Pillowを使った再現可能な処理手順を構築します。"
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # 画像を WebP 形式に変換
 image.save("output_image.webp")
 ```
+
+#### WebPの可逆書き出しを検証する
+
+小さなウェブアイコンを変換するときに **RGBの画素値** を維持します。WebPに対応するPillowをPythonで使用します。この練習では架空のアイコンをメモリ内に作り、ファイルには書き込みません。[PillowのWebPリファレンス](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp)に可逆圧縮の設定が説明されています。
+
+1. **書き出して開き直します。** 64 × 64の合成RGB画像を、可逆WebPとしてバイトバッファーに保存します。結果を開き直して形式、モード、寸法、画素を確認します。
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **出力を確認します。** **`WEBP RGB (64, 64)`** と **`True`** が一行ずつ出るはずです。 `True` は画素値が異なる領域がないことを示します。 **`lossless=False`** で再実行し、不合格になることを確認します。このサンプルは寸法が変わらず、画素の確認は **`False`** になります。
+3. **不一致を調べます。** **`lossless=True`** に戻し、デコード後の形式とモードを先に確認します。WebPが使えない場合はWebP対応のPillowを使用します。実際のアイコンではファイルサイズをバイト単位で別に測り、両方の要件を満たすまで元の画像を残します。
+
+下のフォルダー変換例は入力を **RGB** に変換するため、透過情報が失われます。透明部分を含むアイコンではアルファチャンネルを別に比較し、元の画像を置き換える前に必要なメタデータを確認します。
 
 ## Pythonで画像最適化を自動化する
 

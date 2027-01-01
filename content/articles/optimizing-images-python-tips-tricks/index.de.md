@@ -1,7 +1,7 @@
 ---
 title: "Bilder mit Python optimieren"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimieren Sie Bilder mit Python durch Größenänderung, Komprimierung, Formatkonvertierung und wiederholbare Pillow-Abläufe."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Bild ins WebP-Format umwandeln
 image.save("output_image.webp")
 ```
+
+#### Einen verlustfreien WebP-Export prüfen
+
+Ein kleines Symbol auf einer Website soll bei der Umwandlung **unveränderte RGB-Pixel** behalten. Verwenden Sie Python mit Pillow und WebP-Unterstützung. Die Übung erzeugt ein fiktives Symbol im Arbeitsspeicher und schreibt keine Dateien. Die [WebP-Referenz von Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) beschreibt den verlustfreien Modus.
+
+1. **Exportieren und erneut öffnen.** Speichern Sie ein künstliches RGB-Bild mit 64 × 64 Pixeln verlustfrei als WebP in einem Bytepuffer. Öffnen Sie das Ergebnis erneut und prüfen Sie Format, Farbmodus, Abmessungen und Pixel.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Ergebnis prüfen.** Erwartet werden **`WEBP RGB (64, 64)`** und **`True`** in zwei Zeilen. `True` bedeutet, dass es keinen Bereich mit abweichenden Pixelwerten gibt. Setzen Sie zur Gegenprobe **`lossless=False`** und führen Sie den Code erneut aus. Die Bildgröße bleibt bei dieser Vorlage gleich, der Pixelvergleich ergibt **`False`**.
+3. **Abweichungen untersuchen.** Stellen Sie **`lossless=True`** wieder her und prüfen Sie zuerst das Format und den Modus des dekodierten Bildes. Fehlt WebP-Unterstützung, verwenden Sie eine Pillow-Version mit aktiviertem WebP. Messen Sie für ein echtes Symbol die Dateigröße separat in Bytes und behalten Sie das Original, bis beide Anforderungen erfüllt sind.
+
+Das folgende Ordnerbeispiel wandelt Bilder in **RGB** um und entfernt dabei die Transparenz. Prüfen Sie bei transparenten Symbolen den Alphakanal separat und kontrollieren Sie nötige Metadaten, bevor Sie das Original ersetzen.
 
 ## Bildoptimierung mit Python automatisieren
 

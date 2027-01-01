@@ -1,7 +1,7 @@
 ---
 title: "Afbeeldingen optimaliseren met Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimaliseer afbeeldingen met Python door ze te verkleinen, te comprimeren en om te zetten met herhaalbare Pillow-workflows."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Converteer de afbeelding naar WebP-formaat
 image.save("output_image.webp")
 ```
+
+#### Controleer een verliesvrije WebP-export
+
+Bij een klein pictogram voor een website moeten de **RGB-pixels gelijk blijven** na omzetting. Gebruik Python met Pillow en WebP-ondersteuning. Deze oefening maakt een fictief pictogram in het geheugen en schrijft geen bestanden. De [WebP-referentie van Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) beschrijft de verliesvrije instelling.
+
+1. **Exporteer en open opnieuw.** Sla een synthetische RGB-afbeelding van 64 × 64 op in een bytebuffer als verliesvrije WebP. Open het resultaat opnieuw en controleer formaat, modus, afmetingen en pixels.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Controleer het resultaat.** Verwacht **`WEBP RGB (64, 64)`** en **`True`** op aparte regels. `True` betekent dat er nergens een pixel afwijkt. Stel **`lossless=False`** in en voer de code opnieuw uit om de foutcontrole te testen. Bij deze afbeelding blijven de afmetingen gelijk en geeft de pixelcontrole **`False`** terug.
+3. **Onderzoek verschillen.** Zet **`lossless=True`** terug en controleer eerst het gedecodeerde formaat en de modus. Gebruik een Pillow-versie met WebP-ondersteuning als deze ontbreekt. Meet voor een echt pictogram de bestandsgrootte apart in bytes en bewaar het origineel tot aan beide eisen is voldaan.
+
+Het mapvoorbeeld hieronder zet de invoer om naar **RGB** en verwijdert daarmee transparantie. Vergelijk bij een transparant pictogram het alfakanaal apart en controleer de vereiste metagegevens voordat je het origineel vervangt.
 
 ## Beeldoptimalisatie automatiseren met Python
 

@@ -1,7 +1,7 @@
 ---
 title: "使用 Python 优化图像"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "使用 Python 调整图像尺寸、压缩图像并转换格式，通过可重复的 Pillow 流程完成优化。"
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # 将图像转换为 WebP 格式
 image.save("output_image.webp")
 ```
+
+#### 验证无损 WebP 导出
+
+网站小图标转换后应 **保持 RGB 像素不变**。使用 Python 和支持 WebP 的 Pillow。本练习在内存中生成虚构图标，无需写入文件。[Pillow 的 WebP 参考资料](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp)介绍了无损设置。
+
+1. **导出并重新打开。** 将 64 × 64 的合成 RGB 图像以无损 WebP 格式保存到字节缓冲区。重新打开结果，检查格式、模式、尺寸及像素。
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **验证结果。** 预期在两行分别看到 **`WEBP RGB (64, 64)`** 和 **`True`**。 `True` 表示没有像素差异。设置 **`lossless=False`** 后重跑，验证失败情况。本例尺寸保持不变，但像素检查返回 **`False`**。
+3. **排查差异。** 恢复 **`lossless=True`**，先检查解码后的格式和模式。如果缺少 WebP 支持，换用支持 WebP 的 Pillow。为真实图标选择导出结果时，另行测量字节数，并保留原图，直至结果满足两项要求。
+
+下文的文件夹示例把输入转换为 **RGB**，会丢弃透明度。对于透明图标，在替换原图前单独比较 Alpha 通道并核对所需的元数据。
 
 ## 使用 Python 自动优化图像
 

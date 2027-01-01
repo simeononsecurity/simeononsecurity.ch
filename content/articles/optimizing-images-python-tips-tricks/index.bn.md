@@ -1,7 +1,7 @@
 ---
 title: "Python দিয়ে ছবি অপ্টিমাইজ করা"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Python দিয়ে ছবি রিসাইজ, কমপ্রেস, ফরম্যাট রূপান্তর এবং পুনরাবৃত্তিযোগ্য Pillow ওয়ার্কফ্লো ব্যবহার করে অপ্টিমাইজ করুন।"
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # ছবিটি WebP ফরম্যাটে রূপান্তর করুন
 image.save("output_image.webp")
 ```
+
+#### ক্ষয়হীন WebP রপ্তানি যাচাই করুন
+
+একটি ছোট ওয়েব আইকন রূপান্তরের পর **RGB পিক্সেল অপরিবর্তিত** রাখতে হবে। WebP সমর্থনসহ Python ও Pillow ব্যবহার করুন। অনুশীলনটি মেমরিতে কাল্পনিক আইকন বানায়, কোনো ফাইল লেখে না। [Pillow-এর WebP নির্দেশিকা](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) ক্ষয়হীন সংকোচনের সেটিং ব্যাখ্যা করে।
+
+1. **রপ্তানি করে আবার খুলুন।** 64 × 64 আকারের কৃত্রিম RGB ছবি ক্ষয়হীন WebP হিসেবে বাইট বাফারে রাখুন। ফল আবার খুলে বিন্যাস, মোড, মাত্রা ও পিক্সেল পরীক্ষা করুন।
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **ফল যাচাই করুন।** আলাদা দুই লাইনে **`WEBP RGB (64, 64)`** ও **`True`** আসবে। `True` মানে পিক্সেলের পার্থক্য ছবির কোথাও শূন্যের বেশি নয়। ব্যর্থতা যাচাইয়ের জন্য **`lossless=False`** দিয়ে আবার চালান। এই নমুনার মাত্রা একই থাকবে এবং পিক্সেল পরীক্ষায় **`False`** আসবে।
+3. **অমিল দেখুন।** **`lossless=True`** ফিরিয়ে প্রথমে খোলা ছবির বিন্যাস ও মোড পরীক্ষা করুন। WebP সমর্থন না থাকলে WebP-সমর্থিত Pillow ব্যবহার করুন। আসল আইকনের রপ্তানি বাছাইয়ের সময় বাইটের আকার আলাদাভাবে মাপুন। দুই শর্ত পূরণ না হওয়া পর্যন্ত আসলটি রাখুন।
+
+নিচের ফোল্ডার উদাহরণটি ইনপুটকে **RGB**-তে বদলে স্বচ্ছতা বাদ দেয়। স্বচ্ছ আইকনের ক্ষেত্রে আলফা চ্যানেল আলাদাভাবে তুলনা করুন এবং আসলটি বদলানোর আগে দরকারি মেটাডেটা পরীক্ষা করুন।
 
 ## Python দিয়ে ছবি অপ্টিমাইজেশন অটোমেট করা
 

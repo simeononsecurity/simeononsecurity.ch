@@ -1,7 +1,7 @@
 ---
 title: "Python ਨਾਲ ਚਿੱਤਰਾਂ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਉਣਾ"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Python ਨਾਲ ਚਿੱਤਰਾਂ ਦਾ ਆਕਾਰ ਬਦਲੋ, ਸੰਕੁਚਿਤ ਕਰੋ ਅਤੇ Pillow ਦੀ ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਪ੍ਰਕਿਰਿਆ ਰਾਹੀਂ ਫਾਰਮੈਟ ਬਦਲੋ।"
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # ਤਸਵੀਰ ਨੂੰ WebP ਫਾਰਮੈਟ ਵਿੱਚ ਬਦਲੋ
 image.save("output_image.webp")
 ```
+
+#### ਬਿਨਾਂ ਘਾਟੇ ਵਾਲੀ WebP ਤਬਦੀਲੀ ਜਾਂਚੋ
+
+ਵੈੱਬਸਾਈਟ ਦੇ ਛੋਟੇ ਨਿਸ਼ਾਨ ਦੀ ਤਬਦੀਲੀ ਤੋਂ ਬਾਅਦ **RGB ਪਿਕਸਲ ਇੱਕੋ ਜਿਹੇ** ਰਹਿਣੇ ਚਾਹੀਦੇ ਹਨ। WebP ਸਮਰਥਨ ਵਾਲੇ Pillow ਨਾਲ Python ਵਰਤੋ। ਇਸ ਅਭਿਆਸ ਵਿੱਚ ਕਾਲਪਨਿਕ ਨਿਸ਼ਾਨ ਮੈਮੋਰੀ ਵਿੱਚ ਬਣਦਾ ਹੈ ਅਤੇ ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਲਿਖੀ ਜਾਂਦੀ। [Pillow ਦਾ WebP ਹਵਾਲਾ](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) ਬਿਨਾਂ ਘਾਟੇ ਵਾਲੀ ਸੈਟਿੰਗ ਦੱਸਦਾ ਹੈ।
+
+1. **ਤਬਦੀਲ ਕਰੋ ਅਤੇ ਮੁੜ ਖੋਲ੍ਹੋ।** 64 × 64 ਦਾ ਬਣਾਵਟੀ RGB ਚਿੱਤਰ ਬਿਨਾਂ ਘਾਟੇ ਵਾਲੇ WebP ਦੇ ਰੂਪ ਵਿੱਚ ਬਾਈਟ ਬਫ਼ਰ ਵਿੱਚ ਸੰਭਾਲੋ। ਨਤੀਜਾ ਮੁੜ ਖੋਲ੍ਹੋ ਅਤੇ ਫਾਰਮੈਟ, ਮੋਡ, ਮਾਪ ਅਤੇ ਪਿਕਸਲ ਜਾਂਚੋ।
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **ਨਤੀਜੇ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।** ਵੱਖਰੀਆਂ ਲਾਈਨਾਂ ਉੱਤੇ **`WEBP RGB (64, 64)`** ਅਤੇ **`True`** ਆਉਣੇ ਚਾਹੀਦੇ ਹਨ। `True` ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਕਿਸੇ ਹਿੱਸੇ ਵਿੱਚ ਪਿਕਸਲਾਂ ਦਾ ਫ਼ਰਕ ਨਹੀਂ ਹੈ। ਅਸਫਲਤਾ ਦੀ ਜਾਂਚ ਲਈ **`lossless=False`** ਲਾ ਕੇ ਮੁੜ ਚਲਾਓ। ਇਸ ਨਮੂਨੇ ਦੇ ਮਾਪ ਇੱਕੋ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਪਿਕਸਲ ਦੀ ਜਾਂਚ **`False`** ਦਿੰਦੀ ਹੈ।
+3. **ਫ਼ਰਕ ਦੀ ਜਾਂਚ ਕਰੋ।** **`lossless=True`** ਵਾਪਸ ਲਾਓ ਅਤੇ ਪਹਿਲਾਂ ਖੋਲ੍ਹੇ ਚਿੱਤਰ ਦਾ ਫਾਰਮੈਟ ਅਤੇ ਮੋਡ ਜਾਂਚੋ। ਜੇ WebP ਸਮਰਥਨ ਨਾ ਹੋਵੇ ਤਾਂ WebP-ਸਮਰਥਿਤ Pillow ਵਰਤੋ। ਅਸਲ ਨਿਸ਼ਾਨ ਲਈ ਆਕਾਰ ਬਾਈਟਾਂ ਵਿੱਚ ਵੱਖਰਾ ਮਾਪੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜਾਂ ਪੂਰੀਆਂ ਹੋਣ ਤੱਕ ਅਸਲ ਚਿੱਤਰ ਸੰਭਾਲੋ।
+
+ਹੇਠਾਂ ਫੋਲਡਰ ਵਾਲੀ ਮਿਸਾਲ ਚਿੱਤਰਾਂ ਨੂੰ **RGB** ਵਿੱਚ ਬਦਲਦੀ ਹੈ ਅਤੇ ਪਾਰਦਰਸ਼ਤਾ ਹਟਾ ਦਿੰਦੀ ਹੈ। ਪਾਰਦਰਸ਼ੀ ਨਿਸ਼ਾਨ ਲਈ ਐਲਫ਼ਾ ਚੈਨਲ ਵੱਖਰਾ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਅਸਲ ਚਿੱਤਰ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਲੋੜੀਂਦਾ ਮੈਟਾਡਾਟਾ ਵੇਖੋ।
 
 ## Python ਨਾਲ ਚਿੱਤਰ ਅਨੁਕੂਲਤਾ ਆਟੋਮੇਟ ਕਰਨਾ
 

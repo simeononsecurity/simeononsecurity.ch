@@ -1,7 +1,7 @@
 ---
 title: "Optimiser des images avec Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimisez des images avec Python en les redimensionnant, en les compressant et en les convertissant avec des workflows Pillow reproductibles."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Convertir l'image au format WebP
 image.save("output_image.webp")
 ```
+
+#### Vérifier une exportation WebP sans perte
+
+Une petite icône de site doit conserver **les mêmes pixels RVB** après conversion. Utilisez Python avec Pillow et la prise en charge de WebP. L’exercice crée une icône fictive en mémoire, sans écrire de fichiers. La [référence WebP de Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) décrit le réglage sans perte.
+
+1. **Exportez puis rouvrez.** Enregistrez une image RVB synthétique de 64 × 64 dans un tampon d’octets, au format WebP sans perte. Rouvrez le résultat et vérifiez le format, le mode, les dimensions et les pixels.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Vérifiez le résultat.** Attendez **`WEBP RGB (64, 64)`** et **`True`** sur deux lignes. `True` indique qu’aucune zone ne présente de différence entre les pixels. Pour vérifier le cas d’échec, définissez **`lossless=False`** et relancez le code. Les dimensions de l’image de test restent identiques et la comparaison renvoie **`False`**.
+3. **Examinez les écarts.** Rétablissez **`lossless=True`** et vérifiez d’abord le format et le mode de l’image décodée. Si WebP n’est pas pris en charge, utilisez une version de Pillow qui le gère. Lors d’une exportation réelle, mesurez séparément le nombre d’octets et conservez l’original jusqu’à ce que les deux exigences soient remplies.
+
+L’exemple par dossier ci-dessous convertit les images en **RVB**, ce qui supprime la transparence. Pour une icône transparente, comparez le canal alpha séparément et vérifiez les métadonnées nécessaires avant de remplacer l’original.
 
 ## Automatiser l’optimisation des images avec Python
 

@@ -1,7 +1,7 @@
 ---
 title: "تحسين الصور باستخدام Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "حسّن الصور باستخدام Python عبر تغيير الحجم والضغط وتحويل التنسيقات وسير العمل المتكرر في Pillow."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # حوّل الصورة إلى تنسيق WebP
 image.save("output_image.webp")
 ```
+
+#### تحقق من تصدير WebP دون فقد
+
+تحتاج أيقونة صغيرة لموقع ويب إلى **بكسلات RGB مطابقة للأصل** بعد التحويل. استخدم Python مع Pillow ودعم WebP. ينشئ التمرين أيقونة افتراضية في الذاكرة دون كتابة ملفات. يشرح [مرجع WebP في Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) إعداد الضغط دون فقد.
+
+1. **صدّر الصورة وأعد فتحها.** احفظ صورة RGB اصطناعية بحجم 64 × 64 في مخزن بايتات مؤقت بصيغة WebP دون فقد. أعد فتح الناتج وتحقق من الصيغة والنمط والأبعاد والبكسلات.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **تحقق من النتيجة.** توقّع **`WEBP RGB (64, 64)`** و **`True`** في سطرين منفصلين. تعني `True` عدم وجود مساحة ذات فرق غير صفري في البكسلات. اضبط **`lossless=False`** وأعد التشغيل لاختبار حالة الإخفاق. تظل أبعاد صورة الاختبار ثابتة وتعيد مقارنة البكسلات **`False`**.
+3. **افحص الاختلافات.** أعد ضبط **`lossless=True`** وتحقق أولًا من الصيغة والنمط بعد فك الترميز. إذا لم يكن WebP مدعومًا، فاستخدم نسخة من Pillow تدعمه. عند تصدير أيقونة حقيقية، قِس حجم الملف بالبايت بصورة مستقلة واحتفظ بالأصل حتى يستوفي الناتج الشرطين.
+
+يحوّل مثال المجلد أدناه المدخلات إلى **RGB**، فيزيل الشفافية. للأيقونات الشفافة، افحص قناة الشفافية منفصلة وتحقق من البيانات الوصفية المطلوبة قبل استبدال الأصل.
 
 ## أتمتة تحسين الصور باستخدام Python
 

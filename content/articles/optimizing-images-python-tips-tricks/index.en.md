@@ -1,7 +1,7 @@
 ---
 title: "Optimizing Images with Python"
 date: 2023-07-04
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimize images with Python using resizing, compression, format conversion, and repeatable Pillow workflows."
@@ -81,6 +81,32 @@ image = Image.open("input_image.jpg")
 # Convert the image to WebP format
 image.save("output_image.webp")
 ```
+
+#### Verify a Lossless WebP Export
+
+A small website icon needs **unchanged RGB pixels** after conversion. Use Python with Pillow and WebP support. This exercise builds a fictional icon in memory and writes no files. The [Pillow WebP reference](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) documents the lossless setting.
+
+1. **Export and reopen.** Save a synthetic 64 × 64 RGB image to a byte buffer as lossless WebP. Reopen the result and check its format, mode, size and pixels.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Verify the result.** Expect **`WEBP RGB (64, 64)`** and **`True`** on separate lines. `True` means the pixel difference has no nonzero area. Set **`lossless=False`** and rerun as a failure check. For this fixture, the dimensions stay the same and the pixel check returns **`False`**.
+3. **Investigate mismatches.** Restore **`lossless=True`** and check the decoded format and mode first. If WebP support is missing, use a Pillow build with WebP enabled. When choosing an export for a real icon, measure its byte size separately and keep the original until the result meets both requirements.
+
+The folder example below converts inputs to **RGB**, which drops transparency. For an icon with transparency, compare the alpha channel separately and verify any required metadata before replacing the original.
 
 ## Automating Image Optimization with Python
 

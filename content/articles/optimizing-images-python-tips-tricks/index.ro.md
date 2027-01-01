@@ -1,7 +1,7 @@
 ---
 title: "Optimizarea imaginilor cu Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Optimizează imaginile cu Python prin redimensionare, comprimare și conversie de format, folosind fluxuri de lucru Pillow reproductibile."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Convertește imaginea în format WebP
 image.save("output_image.webp")
 ```
+
+#### Verificați un export WebP fără pierderi
+
+O pictogramă mică de site trebuie să păstreze **aceiași pixeli RGB** după conversie. Folosiți Python cu Pillow și suport pentru WebP. Exercițiul creează o pictogramă fictivă în memorie și nu scrie fișiere. [Referința Pillow pentru WebP](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) descrie setarea fără pierderi.
+
+1. **Exportați și redeschideți.** Salvați o imagine RGB sintetică de 64 × 64 într-un tampon de octeți ca WebP fără pierderi. Redeschideți rezultatul și verificați formatul, modul, dimensiunile și pixelii.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Verificați rezultatul.** Așteptați **`WEBP RGB (64, 64)`** și **`True`** pe linii separate. `True` arată că nu există zone cu diferențe între pixeli. Setați **`lossless=False`** și rulați din nou pentru a verifica eșecul. În acest exemplu, dimensiunile rămân identice și verificarea pixelilor întoarce **`False`**.
+3. **Investigați diferențele.** Restabiliți **`lossless=True`** și verificați mai întâi formatul și modul imaginii decodificate. Dacă lipsește suportul WebP, folosiți o versiune Pillow care îl include. Când exportați o pictogramă reală, măsurați separat mărimea în octeți și păstrați originalul până când sunt îndeplinite ambele cerințe.
+
+Exemplul cu dosare de mai jos convertește imaginile la **RGB**, eliminând transparența. La o pictogramă transparentă, comparați separat canalul alfa și verificați metadatele necesare înainte de a înlocui originalul.
 
 ## Automatizarea optimizării imaginilor cu Python
 

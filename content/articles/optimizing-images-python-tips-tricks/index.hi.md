@@ -1,7 +1,7 @@
 ---
 title: "Python से इमेज ऑप्टिमाइज़ करना"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Python से इमेज का आकार बदलें, उन्हें संपीड़ित करें और Pillow के दोहराए जा सकने वाले वर्कफ़्लो से फ़ॉर्मैट बदलें।"
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # छवि को WebP फ़ॉर्मेट में बदलें
 image.save("output_image.webp")
 ```
+
+#### दोषरहित WebP निर्यात सत्यापित करें
+
+वेबसाइट के छोटे आइकन में रूपांतरण के बाद **RGB पिक्सेल समान** रहने चाहिए। WebP समर्थन के साथ Python और Pillow का उपयोग करें। अभ्यास काल्पनिक आइकन मेमोरी में बनाता है और कोई फ़ाइल नहीं लिखता। [Pillow का WebP संदर्भ](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) दोषरहित संपीड़न की सेटिंग बताता है।
+
+1. **निर्यात करके दोबारा खोलें।** 64 × 64 की कृत्रिम RGB छवि को दोषरहित WebP के रूप में बाइट बफ़र में सहेजें। परिणाम को फिर खोलकर प्रारूप, मोड, आयाम और पिक्सेल जाँचें।
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **परिणाम जाँचें।** अलग-अलग पंक्तियों में **`WEBP RGB (64, 64)`** और **`True`** मिलने चाहिए। `True` बताता है कि कहीं भी पिक्सेल का अंतर शून्य से अधिक नहीं है। विफलता जाँचने के लिए **`lossless=False`** करके फिर चलाएँ। इस नमूने में आयाम वही रहते हैं और पिक्सेल जाँच **`False`** लौटाती है।
+3. **अंतर की वजह जाँचें।** **`lossless=True`** बहाल करें और पहले खोली गई छवि का प्रारूप और मोड देखें। WebP समर्थन न हो तो ऐसा Pillow संस्करण लें जिसमें WebP समर्थित हो। वास्तविक आइकन का निर्यात चुनते समय बाइट का आकार अलग से मापें और दोनों शर्तें पूरी होने तक मूल छवि रखें।
+
+नीचे का फ़ोल्डर उदाहरण छवियों को **RGB** में बदलकर पारदर्शिता हटा देता है। पारदर्शी आइकन में अल्फ़ा चैनल अलग से और ज़रूरी मेटाडेटा मूल छवि बदलने से पहले जाँचें।
 
 ## Python से इमेज ऑप्टिमाइज़ेशन स्वचालित करना
 

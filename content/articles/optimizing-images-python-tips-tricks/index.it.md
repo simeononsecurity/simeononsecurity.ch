@@ -1,7 +1,7 @@
 ---
 title: "Ottimizzare le immagini con Python"
 date: 2023-07-04
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ottimizza le immagini con Python ridimensionandole, comprimendole e convertendole con flussi di lavoro Pillow ripetibili."
@@ -84,6 +84,32 @@ image = Image.open("input_image.jpg")
 # Converti l'immagine nel formato WebP
 image.save("output_image.webp")
 ```
+
+#### Verifica un’esportazione WebP senza perdita
+
+Una piccola icona web deve mantenere **gli stessi pixel RGB** dopo la conversione. Usa Python con Pillow e il supporto per WebP. L’esercizio crea un’icona fittizia in memoria e non scrive file. Il [riferimento WebP di Pillow](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp) descrive l’opzione senza perdita.
+
+1. **Esporta e riapri.** Salva un’immagine RGB sintetica di 64 × 64 in un buffer di byte come WebP senza perdita. Riapri il risultato e verifica formato, modalità, dimensioni e pixel.
+
+```python
+from io import BytesIO
+from PIL import Image, ImageChops, ImageDraw
+
+source = Image.new("RGB", (64, 64), (242, 238, 231))
+ImageDraw.Draw(source).rectangle((9, 9, 54, 54), fill=(19, 71, 123))
+
+with BytesIO() as buffer:
+    source.save(buffer, format="WEBP", lossless=True)
+    buffer.seek(0)
+    with Image.open(buffer) as result:
+        print(result.format, result.mode, result.size)
+        print(ImageChops.difference(source, result).getbbox() is None)
+```
+
+2. **Verifica il risultato.** Aspettati **`WEBP RGB (64, 64)`** e **`True`** su due righe. `True` indica che nessuna area presenta valori dei pixel diversi. Imposta **`lossless=False`** ed esegui di nuovo il codice per verificare il caso di errore. Con questa immagine di prova le dimensioni restano uguali e il confronto restituisce **`False`**.
+3. **Esamina le differenze.** Ripristina **`lossless=True`** e controlla prima il formato e la modalità dopo la decodifica. Se manca il supporto per WebP, usa una versione di Pillow che lo includa. Per un’icona reale, misura a parte le dimensioni in byte e conserva l’originale finché entrambi i requisiti sono soddisfatti.
+
+L’esempio sulle cartelle qui sotto converte le immagini in **RGB** e rimuove quindi la trasparenza. Per un’icona trasparente, confronta separatamente il canale alfa e verifica i metadati necessari prima di sostituire l’originale.
 
 ## Automatizzare l’ottimizzazione delle immagini con Python
 
