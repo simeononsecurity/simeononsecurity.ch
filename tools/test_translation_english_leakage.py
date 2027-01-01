@@ -4377,6 +4377,36 @@ class FencedProseTests(unittest.TestCase):
             },
         )
 
+    def test_ignores_python_lint_directives_but_reads_attached_comment_prose(self):
+        sample = (
+            "```python\n"
+            "# noqa: E402\n"
+            "from example import main  # noqa: E402, F401\n"
+            "from example import run  # noqa: E402 Keep this explanation\n"
+            "```\n"
+        )
+        self.assertEqual(
+            reader_fenced_code_prose(sample),
+            {"noqa e402 keep this explanation"},
+        )
+
+    def test_preserves_an_exact_course_output_template_without_hiding_prose(self):
+        sample = (
+            "```python\n"
+            'print(f"Total tasks: {total}")\n'
+            'print("Total tasks: {total}")\n'
+            'print(f"Total tasks: {total}. Save this result.")\n'
+            "```\n"
+        )
+        approved = frozenset({"Total tasks: {total}"})
+        self.assertEqual(
+            reader_fenced_code_prose(sample, fixed_python_output=approved),
+            {"total tasks total", "total tasks total save this result"},
+        )
+        template = '```python\nprint(f"Total tasks: {total}")\n```\n'
+        self.assertEqual(reader_fenced_code_prose(template), {"total tasks total"})
+        self.assertEqual(reader_fenced_code_prose(template, fixed_python_output=approved), set())
+
     def test_ignores_structured_jsonc_fences(self):
         sample = '```jsonc\n{"print": "Reader-facing label"}\n```'
         self.assertEqual(reader_fenced_code_prose(sample), set())

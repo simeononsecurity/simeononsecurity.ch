@@ -267,6 +267,12 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
 
 #### Preserve syntax and behavior
 
+The code-prose checker skips complete Python lint directives such as
+`# noqa: E402`. Translate comments that accompany the directive. Preserve
+the exact `Total tasks:` output templates in the Practical AI Workflow
+fixtures. The lesson tests compare the emitted text exactly. Recheck published
+fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
+
 - Keep executable syntax, commands, identifiers and literal output. Preserve
   line count and command boundaries. Never join adjacent commands. Compare
   each translated executable block line by line with English before freezing.

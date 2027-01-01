@@ -911,7 +911,16 @@ def reader_fenced_prose(text: str) -> list[str]:
     ]
 
 
-def reader_fenced_code_prose(text: str) -> set[str]:
+PYTHON_LINT_DIRECTIVE = re.compile(r"noqa(?::\s*[A-Z]+\d+(?:\s*,\s*[A-Z]+\d+)*)?")
+FIXED_COURSE_PYTHON_OUTPUT = {
+    "effective-ai-coding-agent-first-task": frozenset({"Total tasks: {total}"}),
+    "effective-ai-capstone": frozenset({"Total tasks: {count_tasks(args.path)}"}),
+}
+
+
+def reader_fenced_code_prose(
+    text: str, *, fixed_python_output: frozenset[str] = frozenset()
+) -> set[str]:
     """Extract reader-facing comments and natural-language command strings from code fences."""
     non_code_languages = {"text", "plaintext", "markdown", "json", "csv", "diff", "console", "output"}
     hash_comment_languages = {
@@ -1070,6 +1079,11 @@ def reader_fenced_code_prose(text: str) -> set[str]:
         line_comment_marker = "|".join(line_comment_markers) or r"(?!)"
         for line in code.splitlines():
             comment = re.match(rf"^\s*(?:{line_comment_marker})\s*(.+?)\s*$", line)
+            if (
+                comment and language in {"python", "py"}
+                and PYTHON_LINT_DIRECTIVE.fullmatch(comment.group(1).strip())
+            ):
+                continue
             if comment:
                 normalized = normalize(comment.group(1))
                 if normalized:
@@ -1123,6 +1137,11 @@ def reader_fenced_code_prose(text: str) -> set[str]:
                     if quote:
                         continue
                     if (
+                        language in {"python", "py"} and marker == "#"
+                        and PYTHON_LINT_DIRECTIVE.fullmatch(inline_comment.group(1).strip())
+                    ):
+                        continue
+                    if (
                         language in {"yaml", "yml"}
                         and marker == "#"
                         and re.fullmatch(r"\s*-\s+uses:\s+[\w.-]+/[\w./-]+@[0-9a-f]{40}\s+", prefix)
@@ -1150,6 +1169,12 @@ def reader_fenced_code_prose(text: str) -> set[str]:
             ) if language in command_languages else []
             for message in user_output:
                 text_value = message.group(2).strip()
+                if (
+                    language in {"python", "py"}
+                    and message.group(2) in fixed_python_output
+                    and line[message.start(1) - 1:message.start(1)] == "f"
+                ):
+                    continue
                 identifier_only = (
                     re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]*", text_value)
                     and (
@@ -1309,12 +1334,19 @@ def copied_unlabeled_fence_lines(source: str, target: str) -> set[str]:
     return eligible_lines(source) & eligible_lines(target)
 
 
-def copied_reader_code_prose(source: str, target: str) -> set[str]:
+def copied_reader_code_prose(
+    source: str, target: str, *, fixed_python_output: frozenset[str] = frozenset()
+) -> set[str]:
     """Find unchanged natural-language comments or output strings in executable examples."""
-    return reader_fenced_code_prose(source) & reader_fenced_code_prose(target)
+    return (
+        reader_fenced_code_prose(source, fixed_python_output=fixed_python_output)
+        & reader_fenced_code_prose(target, fixed_python_output=fixed_python_output)
+    )
 
 
-def english_reader_code_prose_fallback(source: str, target: str) -> list[str]:
+def english_reader_code_prose_fallback(
+    source: str, target: str, *, fixed_python_output: frozenset[str] = frozenset()
+) -> list[str]:
     """Screen copied code prose for English stopword-dense sentences and comments."""
     short_reader_strings = {
         "hello",
@@ -1324,7 +1356,7 @@ def english_reader_code_prose_fallback(source: str, target: str) -> list[str]:
         "please",
     }
     findings = []
-    for phrase in copied_reader_code_prose(source, target):
+    for phrase in copied_reader_code_prose(source, target, fixed_python_output=fixed_python_output):
         if phrase in short_reader_strings:
             findings.append(phrase)
             continue
@@ -3307,6 +3339,7 @@ def audit_bundle(
         if len(normalize(part).split()) >= 12
     }
     source_sentences = prose_sentences(source_body)
+    fixed_python_output = FIXED_COURSE_PYTHON_OUTPUT.get(source.parent.name, frozenset())
     findings: list[dict[str, str]] = []
     for locale in locales:
         target = source.with_name(f"index.{locale}.md")
@@ -3477,7 +3510,9 @@ def audit_bundle(
         copied_unlabeled_fence = sorted(copied_unlabeled_fence_lines(source_body, body))
         if copied_unlabeled_fence:
             reasons.append("copied_unlabeled_fence_line")
-        copied_code_prose = sorted(copied_reader_code_prose(source_body, body))
+        copied_code_prose = sorted(
+            copied_reader_code_prose(source_body, body, fixed_python_output=fixed_python_output)
+        )
         if copied_code_prose:
             reasons.append("copied_reader_code_prose")
         copied_yaml_descriptions = copied_english_yaml_descriptions(source_body, body)
@@ -3488,7 +3523,9 @@ def audit_bundle(
         )
         if copied_yaml_evaluation_records:
             reasons.append("copied_english_yaml_evaluation_record")
-        english_code_fallback = english_reader_code_prose_fallback(source_body, body)
+        english_code_fallback = english_reader_code_prose_fallback(
+            source_body, body, fixed_python_output=fixed_python_output
+        )
         if english_code_fallback:
             reasons.append("English_reader_code_prose_fallback")
         split_emphasis = split_word_emphasis(body, locale)
