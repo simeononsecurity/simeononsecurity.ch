@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Cryptography, PKI, and Verification Evidence"
+title: "CEH v13: Cryptography, PKI, and Key Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 authenticated encryption, signing policy, certificate revocation, cryptographic patches, and session containment."
+description: "Verify CEH v13 authenticated encryption, signing policy, certificate revocation, cryptographic patches, and disk recovery after key rotation."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -149,6 +149,16 @@ A fictional incident confirms exposure of one client authentication private key.
 **Disposition.** Record the issuer, certificate serial, and gateway decision for the fresh connection. Leave containment open because the existing application session still authorizes requests. Ask the application owner to end sessions tied to the affected client identity. Repeat three checks before closing: deny a fresh connection with the revoked certificate, deny a request from the old session, and accept a new request from the approved client. Keep a timestamp and result for each check.
 
 [RFC 5280 certificate revocation list profile](https://www.rfc-editor.org/rfc/rfc5280.html#section-5)
+
+### Verify disk recovery after key rotation {#verify-disk-recovery-after-rotation}
+
+Disk encryption protects data on a powered-off device. An approved recovery process must also work if the normal unlock path fails. Keep a recovery credential in an approved store with restricted retrieval and audit logging.
+
+Two supplied records describe one managed laptop after recovery credential rotation. The endpoint reports encryption enabled and lists the active recovery credential identifier as `RK-18`. The recovery store shows only `RK-17` for the same device. A normal boot succeeds. An approved recovery rehearsal has yet to take place.
+
+**Release decision.** Keep recovery readiness open. Ask the device owner to reconcile the device and active credential identifiers with the recovery store. Retest on the approved rehearsal device. Confirm that the authorized custodian can retrieve the current credential and recover the protected volume, and that an account without the recovery role is denied retrieval.
+
+**Evidence to retain.** Record the device identifier, credential identifier, approval, test conditions, and both outcomes. Keep the recovery credential itself out of the ticket, terminal transcript, and screenshots.
 
 ## Next Steps
 

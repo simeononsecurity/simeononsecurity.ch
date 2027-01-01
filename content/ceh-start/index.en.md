@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course and Defensive Verification Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incident evidence, signing policy, cryptographic patches, and revocation."
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incident evidence, signing policy, revocation, and disk recovery after key rotation."
 lastmod: 2027-01-01
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -71,7 +71,7 @@ For each supplied record, name the affected asset or identity, the observation t
 | 6. Wireless Network Hacking | [Wireless incident observations](/ceh/hacking-wireless-networks/#reconcile-wireless-incident-with-policy) |
 | 7. Mobile Platform, IoT, and OT Hacking | [Mobile integrity](/ceh/hacking-mobile-platforms/#review-two-mobile-integrity-results), [device and process evidence](/ceh/iot-ot-hacking/#escalate-device-identity-and-process-visibility) |
 | 8. Cloud Computing | [Cloud access verification](/ceh/cloud-computing-threats/#verify-affected-cloud-access-decision) |
-| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verify the running library](/ceh/cryptography-and-pki/#verify-running-crypto-patch) |
+| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verify the running library](/ceh/cryptography-and-pki/#verify-running-crypto-patch), [Verify disk recovery after key rotation](/ceh/cryptography-and-pki/#verify-disk-recovery-after-rotation) |
 
 Record these results as defensive evidence practice. Use the official blueprint to track remaining exam topics and the kind of assessment each requires.
 
