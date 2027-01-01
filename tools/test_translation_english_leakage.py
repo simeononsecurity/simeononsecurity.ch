@@ -2205,6 +2205,44 @@ class FencedProseTests(unittest.TestCase):
             bundle.symlink_to(original_bundle, target_is_directory=True)
             self.assertIn("link_targets", differences())
 
+    def test_exact_english_fallback_fragment_requires_an_existing_heading(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            bundle = articles.parent / "course" / "storage"
+            bundle.mkdir(parents=True)
+            english = bundle / "index.en.md"
+            english.write_text(
+                "---\ntitle: Storage guide\ndate: 2020-01-01\ndraft: false\n---\n\n"
+                "## Storage basics {#retained-section}\n\n### Café setup\n\n"
+                "```markdown\n## In an example\n```\n",
+                encoding="utf-8",
+            )
+            path = "/course/storage/"
+            domain = "https://simeononsecurity.com"
+
+            def differences(source_suffix, target_suffix):
+                return markdown_structure_differences(
+                    f"[Storage]({path}{source_suffix})",
+                    f"[Almacenamiento (en inglés)]({domain}{path}{target_suffix})",
+                    destination_articles=articles, locale="es",
+                )
+
+            for fragment in ("#retained-section", "#caf%C3%A9-setup"):
+                with self.subTest(fragment=fragment):
+                    self.assertEqual(differences(fragment, fragment), {})
+            for fragment in ("#", "#missing", "#in-an-example", "#retained-section#extra",
+                             "?view=compact#retained-section"):
+                with self.subTest(fragment=fragment):
+                    self.assertIn("link_targets", differences(fragment, fragment))
+            self.assertIn("link_targets", differences("#retained-section", "#café-setup"))
+            self.assertIn("link_targets", differences("#retained-section", ""))
+            self.assertTrue(copied_english_link_labels(
+                f"[Storage basics]({path}#retained-section)",
+                f"[Storage basics (en inglés)]({domain}{path}#retained-section)",
+            ))
+            (bundle / "index.es.md").write_text(english.read_text(encoding="utf-8"), encoding="utf-8")
+            self.assertIn("link_targets", differences("#retained-section", "#retained-section"))
+
     def test_localized_fragment_match_accepts_published_canonical_article_target(self):
         with TemporaryDirectory() as temporary_directory:
             articles = Path(temporary_directory) / "content" / "articles"

@@ -1974,9 +1974,11 @@ def cross_article_fragment_targets_match(
 
 
 def same_path_english_url(source: str, target: str) -> bool:
+    path, separator, fragment = source.partition("#")
     return (
         target == f"https://simeononsecurity.com{source}"
-        and re.fullmatch(r"/(?:[a-z0-9][a-z0-9_-]*/)+", source) is not None
+        and re.fullmatch(r"/(?:[a-z0-9][a-z0-9_-]*/)+", path) is not None
+        and (not separator or (bool(fragment) and "#" not in fragment))
     )
 
 
@@ -1988,7 +1990,8 @@ def english_fallback_target_matches(source: str, target: str, locale: str, conte
         or not same_path_english_url(source, target)
     ):
         return False
-    route = source.strip("/")
+    path, _, fragment = source.partition("#")
+    route = path.strip("/")
     if route.split("/", 1)[0] == "authors":
         # Author permalinks use contentbasename instead of the bundle path.
         return False
@@ -2050,6 +2053,7 @@ def english_fallback_target_matches(source: str, target: str, locale: str, conte
     return bool(
         metadata.get("title") and body.strip()
         and ("draft" not in keys or metadata.get("draft") is False)
+        and (not fragment or unquote(fragment) in {anchor for anchor, _ in hugo_github_heading_ids(body)})
     )
 
 

@@ -1022,9 +1022,11 @@ test blocking identical English bodies despite localized filenames and front mat
   path on `https://simeononsecurity.com` and identify English in the
   localized link label. The strict structure checker accepts this change
   when the checkout has a published English leaf at the exact path and
-  lacks a leaf for the requested locale. The exception excludes queries,
-  fragments and custom routes. Copied labels still receive a prose check.
-  Confirm the rendered URL and language label before accepting the link.
+  lacks a leaf for the requested locale. Retain the exact source fragment
+  when it points to an existing English heading. Queries, changed or absent
+  destination fragments and custom routes stay in review. Copied labels
+  still receive a prose check. Confirm the rendered URL, heading ID and language
+  label before accepting the link.
 - Hugo `markup.goldmark.parser.autoHeadingIDType = 'github'` keeps non-ASCII
   letters, drops combining marks, hyphenates spaces and appends numeric
   suffixes to duplicate generated IDs. Verify anchors with repository Hugo.
