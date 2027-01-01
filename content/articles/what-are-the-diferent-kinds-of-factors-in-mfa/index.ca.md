@@ -8,7 +8,7 @@ tags: ["autenticació multifactor", "seguretat en línia", "seguretat de contras
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Una persona de dibuixos animats davant d'un ordinador, amb un símbol de pany a sobre del seu cap i diferents tipus de factors d'autenticació, com ara una clau, un telèfon, una empremta digital, etc., flotant al seu voltant"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Amb l'augment de les infraccions de seguretat en línia, s'ha fet necessari utilitzar més que una contrasenya per assegurar l'accés a la informació sensible. Aquí és on entra l'**autenticació multifactor**, que proporciona una capa addicional de seguretat en requerir als usuaris que proporcionin dos o més factors d'autenticació per accedir als seus comptes.
@@ -106,15 +106,13 @@ En comptes d’alta sensibilitat, es poden combinar diversos factors. [Authy](ht
 
 ## Problemes amb fitxes de maquinari
 
-Tot i que l'autenticació basada en maquinari es considera el mètode més segur d'autenticació multifactor, hi ha problemes amb l'ús de fitxes de maquinari. Per garantir la màxima seguretat, **només hauríeu d'utilitzar un testimoni de maquinari** per a tots els vostres comptes i mantenir-lo en una ubicació segura que només coneixen poques persones. A més, si alguna vegada et poses greument malalt o mors, és possible que els teus éssers estimats no puguin accedir als teus comptes si només tens un testimoni de maquinari.
-
-Com a còpia de seguretat, és recomanable utilitzar un mètode d'autenticació secundari, com ara **una aplicació d'autenticació basada en programari**, per poder accedir als comptes si perdeu o extravieu el testimoni de maquinari. Tot i això, no és recomanable en totes les situacions. La prioritat, seguretat o comoditat, la decidiu vosaltres.
+Registra **una clau de seguretat de reserva separada** als comptes que admetin diverses claus. Desa-la en un lloc protegit, lluny de la clau que portes a sobre. Prova un inici de sessió amb la clau de reserva abans que et faci falta. En cas de malaltia greu o defunció, preveu les opcions d’accés delegat que admeti el servei.
 
 Empreses com [Yubico](https://www.yubico.com/products/yubikey-hardware/) i [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) ofereixen tokens de maquinari per a l’autenticació segura.
 
-Com a còpia de seguretat, [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) ofereixen una altra manera d’accedir als comptes si es perd el token.
+Desa en un lloc protegit els codis de recuperació que ofereixi el servei. Si el compte admet codis d’aplicació, fes servir [Google Authenticator](https://support.google.com/accounts/answer/1066447) o [Authy](https://authy.com/). Un codi escrit en una pàgina d’inici de sessió no ofereix resistència a la pesca de credencials.
 
-Les aplicacions com [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) generen codis únics per a cada inici de sessió i faciliten les còpies de seguretat i el trasllat a un dispositiu nou.
+Per sincronitzar els codis de [Google Authenticator](https://support.google.com/accounts/answer/1066447) en un telèfon de substitució, entra amb el mateix compte de Google. Sense sincronització, transfereix els codis mentre tinguis accés al telèfon antic. Comprova l’accés al dispositiu nou abans d’esborrar l’antic. [Authy](https://authy.com/) té un procés de recuperació propi.
 
 ## Conclusió
 
@@ -128,7 +126,7 @@ En conclusió, la implementació de l'autenticació multifactorial és un pas im
 
 ## Referències
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

@@ -8,7 +8,7 @@ tags: ["Multi-Faktor-Authentifizierung", "Online-Sicherheit", "Passwortsicherhei
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Eine Zeichentrickfigur, die vor einem Computer steht, mit einem Schlosssymbol über dem Kopf und verschiedenen Authentifizierungsfaktoren, wie Schlüssel, Telefon, Fingerabdruck usw., die um sie herum schweben"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Mit der Zunahme von Online-Sicherheitsverletzungen ist es notwendig geworden, mehr als nur ein Passwort zu verwenden, um den Zugang zu sensiblen Informationen zu sichern. Hier kommt die **Multifaktor-Authentifizierung** ins Spiel, die eine zusätzliche Sicherheitsebene bietet, indem sie von den Benutzern zwei oder mehr Authentifizierungsfaktoren verlangt, um Zugang zu ihren Konten zu erhalten.
@@ -115,11 +115,11 @@ ______
 
 Hardware-Tokens werden oft als die sicherste Methode der Multi-Faktor-Authentifizierung (MFA) angesehen. Bei der Verwendung von Hardware-Tokens gibt es jedoch einige Herausforderungen, die beachtet werden müssen.
 
-Eines der Hauptprobleme ist die Verwaltung von Hardware-Tokens. Es wird empfohlen, **ein einziges Hardware-Token** für alle Ihre Konten zu verwenden, um Konsistenz und Einfachheit zu gewährleisten. Die Aufbewahrung des Tokens an einem sicheren Ort, der nur einigen wenigen vertrauenswürdigen Personen bekannt ist, bietet eine zusätzliche Sicherheitsebene. Unternehmen wie [Yubico](https://www.yubico.com/products/yubikey-hardware/) und [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) bieten Hardware-Tokens für die sichere Authentifizierung.
+Hinterlegen Sie **einen separaten Ersatz-Sicherheitsschlüssel** bei Konten, die mehrere Schlüssel zulassen. Bewahren Sie ihn an einem geschützten Ort getrennt vom mitgeführten Schlüssel auf. Testen Sie vorab eine neue Anmeldung mit dem Ersatzschlüssel. Unternehmen wie [Yubico](https://www.yubico.com/products/yubikey-hardware/) und [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) bieten Hardware-Tokens für die sichere Authentifizierung.
 
 Die ausschließliche Verwendung eines Hardware-Tokens kann jedoch in bestimmten Szenarien zu Schwierigkeiten führen. Im Falle einer schweren Krankheit oder eines Todesfalls kann es für Ihre Angehörigen schwierig werden, auf Ihre Konten zuzugreifen, wenn Sie nur einen Hardware-Token besitzen.
 
-Um diesem Problem zu begegnen, ist es ratsam, eine zweite Authentifizierungsmethode als Backup zu haben. **Softwarebasierte Authentifizierungsanwendungen**, wie z. B. [Google Authenticator](https://www.google.com/landing/2step/) oder [Authy](https://authy.com/) bieten eine alternative Möglichkeit für den Zugriff auf Ihre Konten, falls Sie Ihren Hardware-Token verlieren oder verlegen. Dieser Backup-Ansatz gewährleistet Komfort, ohne die Sicherheit zu beeinträchtigen.
+Bewahren Sie **Wiederherstellungscodes** des Anbieters geschützt auf, sofern er sie bereitstellt. Unterstützt das Konto App-Codes, kommen [Google Authenticator](https://support.google.com/accounts/answer/1066447) und [Authy](https://authy.com/) infrage. Ein auf einer Anmeldeseite eingegebener Code bietet keinen Schutz vor Phishing.
 
 Die Wahl zwischen Sicherheit und Komfort hängt letztlich von Ihren spezifischen Anforderungen und Ihrer Risikotoleranz ab. Schätzen Sie die Bedeutung der einzelnen Faktoren ab und treffen Sie eine fundierte Entscheidung, um das richtige Gleichgewicht zwischen den beiden Faktoren zu finden. Denken Sie daran, dass Unternehmen oft flexible Authentifizierungsmethoden anbieten, um auf individuelle Bedürfnisse einzugehen.
 ## Schlussfolgerung
@@ -128,7 +128,7 @@ In der heutigen, sich schnell entwickelnden digitalen Landschaft sind die Sicher
 
 MFA führt eine zusätzliche Schutzebene ein, indem Benutzer mehrere Authentifizierungsfaktoren angeben müssen. Diese Faktoren können **etwas sein, was sie wissen** (z. B. ein Passwort oder eine PIN), **etwas, was sie haben** (z. B. ein Hardware-Token oder ein Smartphone), oder **etwas, was sie sind** (z. B. biometrische Daten wie Fingerabdrücke oder Gesichtserkennung). Durch die Kombination dieser Faktoren entschärft die MFA gängige Angriffsmethoden wie Phishing, Brute-Force-Angriffe und das Erraten von Passwörtern.
 
-Während die hardwarebasierte Authentifizierung weithin als der sicherste Ansatz anerkannt ist, bieten softwarebasierte 2FA-Tokens einen überzeugenden Kompromiss zwischen **Sicherheit und Benutzerfreundlichkeit**. Anstatt sich auf physische Token zu verlassen, bieten softwarebasierte Authentifizierungsanwendungen wie [Google Authenticator](https://www.google.com/landing/2step/) oder [Authy](https://authy.com/) generieren für jeden Anmeldeversuch eindeutige Codes. Diese Codes bieten in Verbindung mit einem Passwort eine zusätzliche Sicherheitsebene. Darüber hinaus bieten softwarebasierte Token den Komfort einer einfachen Sicherung und Übertragung auf neue Geräte.
+Melden Sie sich für die Synchronisierung der Codes von [Google Authenticator](https://support.google.com/accounts/answer/1066447) auf dem Ersatztelefon mit demselben Google-Konto an. Ohne Synchronisierung übertragen Sie die Codes, solange Sie Zugriff auf das alte Telefon haben. Prüfen Sie die Anmeldung auf dem neuen Gerät vor dem Löschen des alten. [Authy](https://authy.com/) hat ein eigenes Wiederherstellungsverfahren.
 
 Die Entscheidung, mehr als zwei Faktoren in der MFA zu verwenden, hängt von der Sensibilität der betroffenen Konten ab. Für die meisten Konten ist die **Zwei-Faktor-Authentifizierung** in der Regel ausreichend. Bei **hochsensiblen Konten**, die finanzielle oder medizinische Informationen enthalten, kann jedoch die Verwendung mehrerer Faktoren gerechtfertigt sein, wodurch eine noch stärkere Verteidigung gegen potenzielle Bedrohungen geschaffen wird.
 
@@ -137,7 +137,7 @@ Zusammenfassend lässt sich sagen, dass die Multifaktor-Authentifizierung uns in
 *Gewährleisten Sie die Sicherheit Ihrer digitalen Welt mit Multi-Faktor-Authentifizierung.
 ## Referenzen
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

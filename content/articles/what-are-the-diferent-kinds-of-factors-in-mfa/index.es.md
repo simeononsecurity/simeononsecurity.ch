@@ -8,7 +8,7 @@ tags: ["autenticación multifactor", "seguridad en línea", "seguridad de contra
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Una persona de dibujos animados delante de un ordenador, con el símbolo de un candado sobre su cabeza y diferentes tipos de factores de autenticación, como una llave, un teléfono, una huella dactilar, etc., flotando a su alrededor"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Con el aumento de las brechas de seguridad en línea, se ha hecho necesario utilizar algo más que una contraseña para asegurar el acceso a información sensible. Ahí es donde entra en juego la **autenticación multifactor**, que proporciona una capa adicional de seguridad al exigir a los usuarios dos o más factores de autenticación para acceder a sus cuentas.
@@ -115,11 +115,11 @@ ______
 
 Los tokens hardware suelen considerarse el método más seguro de autenticación multifactor (MFA). Sin embargo, hay ciertos desafíos asociados con el uso de tokens de hardware que deben tenerse en cuenta.
 
-Una de las principales preocupaciones es la gestión de los tokens de hardware. Se recomienda utilizar **un único token de hardware** para todas sus cuentas para mantener la coherencia y la simplicidad. Almacenar el token en un lugar seguro que sólo conozcan unas pocas personas de confianza añade una capa adicional de seguridad. Empresas como [Yubico](https://www.yubico.com/products/yubikey-hardware/) y [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) ofrecen tokens de hardware para una autenticación segura.
+Registre **una llave de seguridad de repuesto independiente** en las cuentas que admitan varias llaves. Guarde la de repuesto en un lugar protegido, separado de su llave habitual. Pruebe un inicio de sesión con la llave de repuesto antes de necesitarla. Empresas como [Yubico](https://www.yubico.com/products/yubikey-hardware/) y [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) ofrecen tokens de hardware para una autenticación segura.
 
 Sin embargo, depender únicamente de un hardware puede plantear dificultades en determinadas situaciones. Por ejemplo, en caso de enfermedad grave o fallecimiento, tus seres queridos podrían tener dificultades para acceder a tus cuentas si solo posees un hardware.
 
-Para solucionar este problema, es aconsejable contar con un método de autenticación secundario como respaldo. **Aplicaciones de autenticación basadas en software**, como [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) proporcionan un medio alternativo de acceder a sus cuentas en caso de que pierda o extravíe su token de hardware. Este método de copia de seguridad garantiza la comodidad sin comprometer la seguridad.
+Guarde en un lugar protegido los **códigos de recuperación** que ofrezca el proveedor. Si la cuenta admite códigos de aplicación, use [Google Authenticator](https://support.google.com/accounts/answer/1066447) o [Authy](https://authy.com/). Introducir un código en una página de inicio de sesión no ofrece resistencia al phishing.
 
 La elección entre seguridad y comodidad depende en última instancia de sus necesidades específicas y de su tolerancia al riesgo. Evalúe la importancia de cada factor y tome una decisión informada para encontrar el equilibrio adecuado entre ambos. Recuerde que las empresas suelen ofrecer flexibilidad en los métodos de autenticación para adaptarse a las necesidades individuales.
 ## Conclusión
@@ -128,7 +128,7 @@ En el panorama digital actual, en rápida evolución, garantizar la seguridad de
 
 La AMF introduce una capa adicional de protección al exigir a los usuarios que proporcionen múltiples factores de autenticación. Estos factores pueden incluir **algo que saben** (por ejemplo, una contraseña o un PIN), **algo que tienen** (por ejemplo, un token de hardware o un smartphone) o **algo que son** (por ejemplo, datos biométricos como huellas dactilares o reconocimiento facial). Al combinar estos factores, la AMF mitiga métodos de ataque habituales como el phishing, los ataques de fuerza bruta y la adivinación de contraseñas.
 
-Aunque la autenticación basada en hardware está ampliamente reconocida como el método más seguro, los tokens 2FA basados en software ofrecen un compromiso convincente entre **seguridad y facilidad de uso**. En lugar de depender de tokens físicos, las aplicaciones de autenticación basadas en software como [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) generan códigos únicos para cada intento de inicio de sesión. Estos códigos, junto con una contraseña, proporcionan una capa adicional de seguridad. Además, los tokens basados en software ofrecen la comodidad de una fácil copia de seguridad y transferencia a nuevos dispositivos.
+Para sincronizar los códigos de [Google Authenticator](https://support.google.com/accounts/answer/1066447) en un teléfono de reemplazo, acceda con la misma cuenta de Google. Si no activó la sincronización, transfiera los códigos mientras tenga acceso al teléfono antiguo. Compruebe el acceso en el nuevo dispositivo antes de borrar el anterior. [Authy](https://authy.com/) tiene su propio proceso de recuperación.
 
 La decisión de utilizar más de dos factores en la AMF depende de la sensibilidad de las cuentas en cuestión. Para la mayoría de las cuentas, **la autenticación de dos factores** suele ser suficiente. Sin embargo, las **cuentas muy sensibles** que contienen información financiera o médica pueden justificar el uso de múltiples factores, creando una defensa aún más fuerte contra posibles amenazas.
 
@@ -137,7 +137,7 @@ En conclusión, adoptar la autenticación multifactor nos permite fortificar nue
 *_Garantiza la seguridad de tu mundo digital con la autenticación multifactor._*
 ## Referencias
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

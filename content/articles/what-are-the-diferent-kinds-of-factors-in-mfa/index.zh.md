@@ -8,7 +8,7 @@ tags: ["多因素认证", "在线安全", "密码安全", "认证因素", "双�
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "一个卡通人站在电脑前，头顶有一个锁符号，周围漂浮着不同类型的身份验证因素，如钥匙、手机、指纹等"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 随着在线安全漏洞的增加，保护敏感信息访问的安全不仅仅需要使用密码。这就是**多重身份验证**的用武之地，它通过要求用户提供两个或更多身份验证因素来获得对其帐户的访问权限，从而提供额外的安全层。
@@ -106,15 +106,13 @@ ______
 
 ## 硬件令牌问题
 
-虽然基于硬件的身份验证被认为是最安全的多因素身份验证方法，但使用硬件令牌存在一些问题。为确保最大程度的安全，您应该只为所有帐户使用**一个硬件令牌**，并将其保存在只有少数人知道的安全位置。此外，如果您病重或去世，如果您只有一个硬件令牌，您的亲人可能无法访问您的帐户。
-
-作为备用，建议您使用辅助身份验证方法，例如**基于软件的身份验证应用程序**，以确保您在丢失或错放硬件令牌时可以访问您的帐户。然而，这并非在所有情况下都是可取的。由您决定什么是优先事项。安全或便利。
+在支持多把密钥的账户上注册**另一把备用安全密钥**。将备用密钥存放在安全位置，与随身携带的密钥分开。在遇到紧急情况前，先用备用密钥测试一次新的登录。 如需应对重病或身故，请提前了解服务提供的代管或账户承继选项。
 
 [Yubico](https://www.yubico.com/products/yubikey-hardware/) 和 [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) 提供用于安全身份验证的硬件令牌。
 
-作为备用方式，[Google Authenticator](https://www.google.com/landing/2step/) 或 [Authy](https://authy.com/) 可在硬件令牌丢失时帮助恢复账户访问。
+如果服务提供恢复代码，请妥善保管。如果账户支持应用生成的验证码，可以使用 [Google Authenticator](https://support.google.com/accounts/answer/1066447) 或 [Authy](https://authy.com/)。在登录页面手动输入验证码无法抵御网络钓鱼。
 
-[Google Authenticator](https://www.google.com/landing/2step/) 或 [Authy](https://authy.com/) 等应用会为每次登录生成唯一代码。软件令牌也更容易备份并转移到新设备。
+要在更换的手机上同步 [Google Authenticator](https://support.google.com/accounts/answer/1066447) 验证码，请登录同一个 Google 账户。如果未启用同步，请趁还能使用旧手机时转移验证码。清除旧设备之前，先验证新设备能否登录。[Authy](https://authy.com/) 有自己的恢复流程。
 
 ## 结论
 
@@ -128,7 +126,7 @@ ______
 
 ## 参考
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

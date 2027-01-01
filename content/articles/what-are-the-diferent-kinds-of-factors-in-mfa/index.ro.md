@@ -8,7 +8,7 @@ tags: ["autentificare multifactor", "securitate online", "securitatea parolei", 
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "O persoană din desene animate care stă în fața unui computer, cu un simbol de lacăt deasupra capului și diferite tipuri de factori de autentificare, cum ar fi o cheie, un telefon, o amprentă etc., plutind în jurul lor"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Odată cu creșterea încălcărilor de securitate online, a devenit necesar să se utilizeze mai mult decât o parolă pentru a securiza accesul la informațiile sensibile. Aici intervine **autentificarea cu mai mulți factori**, care oferă un nivel suplimentar de securitate, solicitând utilizatorilor să furnizeze doi sau mai mulți factori de autentificare pentru a avea acces la conturile lor.
@@ -106,15 +106,13 @@ Pentru conturile foarte sensibile se pot combina mai mulți factori. Servicii pr
 
 ## Probleme cu jetoanele hardware
 
-În timp ce autentificarea bazată pe hardware este considerată cea mai sigură metodă de autentificare cu mai mulți factori, există probleme cu utilizarea token-urilor hardware. Pentru a asigura securitatea maximă, ar trebui să utilizați **un singur token hardware** pentru toate conturile dvs. și să îl păstrați într-o locație sigură despre care doar puțini oameni îl cunosc. În plus, dacă vă îmbolnăviți grav sau decedați, este posibil ca cei dragi să nu vă poată accesa conturile dacă aveți un singur token hardware.
-
-Ca metodă de rezervă, este recomandat să utilizați o metodă secundară de autentificare, cum ar fi **o aplicație de autentificare software**, pentru a vă putea accesa conturile dacă pierdeți sau rătăciți tokenul hardware. Totuși, aceasta nu este recomandată în toate situațiile. Dumneavoastră decideți ce are prioritate: securitatea sau comoditatea.
+Înregistrează **o cheie de securitate de rezervă separată** la conturile care acceptă mai multe chei. Păstreaz-o într-un loc protejat, separat de cheia pe care o porți. Testează o autentificare cu cheia de rezervă înainte să ai nevoie de ea. Pentru cazuri de boală gravă sau deces, verifică din timp opțiunile de acces delegat oferite de serviciu.
 
 Companii precum [Yubico](https://www.yubico.com/products/yubikey-hardware/) și [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) oferă tokenuri hardware pentru autentificare sigură.
 
-Ca metodă de rezervă, [Google Authenticator](https://www.google.com/landing/2step/) sau [Authy](https://authy.com/) oferă o altă cale de acces dacă pierdeți tokenul hardware.
+Păstrează într-un loc protejat codurile de recuperare oferite de furnizor. Dacă serviciul acceptă coduri generate de aplicații, poți folosi [Google Authenticator](https://support.google.com/accounts/answer/1066447) sau [Authy](https://authy.com/). Codurile tastate pe pagina de autentificare nu oferă protecție împotriva phishingului.
 
-Aplicații precum [Google Authenticator](https://www.google.com/landing/2step/) și [Authy](https://authy.com/) generează coduri unice la fiecare autentificare. Tokenurile software sunt mai ușor de salvat și transferat pe un dispozitiv nou.
+Pentru sincronizarea codurilor din [Google Authenticator](https://support.google.com/accounts/answer/1066447) pe noul telefon, autentifică-te cu același cont Google. Dacă nu ai folosit sincronizarea, transferă codurile cât timp mai ai acces la telefonul vechi. Verifică autentificarea pe dispozitivul nou înainte să-l ștergi pe cel vechi. [Authy](https://authy.com/) are o procedură de recuperare proprie.
 
 ## Concluzie
 
@@ -128,7 +126,7 @@ Cerând utilizatorilor să furnizeze mai mulți factori de autentificare, cum ar
 
 ## Referințe
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

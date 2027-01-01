@@ -8,7 +8,7 @@ tags: ["多要素認証", "オンラインセキュリティ", "パスワード�
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "コンピュータの前に立つ漫画の人物の頭上には錠前のマークがあり、周囲には鍵、電話、指紋などさまざまな種類の認証要素が浮かんでいます"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 オンライン上のセキュリティ侵害の増加に伴い、機密情報へのアクセスを保護するためにパスワード以上のものを使用することが必要になっています。**多要素認証**は、ユーザーがアカウントにアクセスするために2つ以上の認証要素を提供することを要求することによって、セキュリティの追加層を提供します。
@@ -106,15 +106,13 @@ ______
 
 ## ハードウェアトークンの問題点
 
-ハードウェアベースの認証は、多要素認証の中で最も安全な方法と考えられていますが、ハードウェアトークンの使用には問題があります。最大限のセキュリティを確保するためには、すべてのアカウントで**1つのハードウェアトークンのみ**を使用し、一部の人しか知らない安全な場所に保管する必要があります。また、あなたが重篤な病気にかかったり、亡くなった場合、あなたの大切な人があなたのアカウントにアクセスできなくなる可能性があります。
-
-バックアップとして、ハードウェアトークンを紛失したり置き忘れたりしてもアカウントにアクセスできるように、**ソフトウェアベースの認証アプリ**などの二次認証方法を使うことが推奨されます。ただし、これはすべての状況に適しているわけではありません。セキュリティと利便性のどちらを優先するかは、あなた次第です。
+複数のキーに対応するアカウントには、**予備のセキュリティ キーを別に登録**します。携帯するキーとは分けて、安全な場所に保管してください。予備キーが必要になる前に、そのキーで新しくログインできるか確認します。 重い病気や死亡に備えて、サービスが正式に認める代理アクセスやアカウント継承の手段を確認しておきます。
 
 [Yubico](https://www.yubico.com/products/yubikey-hardware/) と [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) は、安全な認証に使うハードウェアトークンを提供しています。
 
-バックアップには [Google Authenticator](https://www.google.com/landing/2step/) または [Authy](https://authy.com/) を使えます。ハードウェアトークンを紛失した場合の別のアクセス手段になります。
+サービスが復旧コードを発行する場合は、安全な場所に保管してください。アプリのコードに対応する場合は [Google Authenticator](https://support.google.com/accounts/answer/1066447) や [Authy](https://authy.com/) が選択肢です。ログイン画面に入力するコードにはフィッシング耐性がありません。
 
-[Google Authenticator](https://www.google.com/landing/2step/) や [Authy](https://authy.com/) のアプリはログインごとに固有のコードを生成します。ソフトウェアトークンはバックアップしやすく、新しい端末への移行も簡単です。
+交換先の電話で [Google Authenticator](https://support.google.com/accounts/answer/1066447) のコードを同期するには、同じ Google アカウントでログインします。同期を使っていない場合は、古い電話を操作できるうちにコードを移行してください。古い端末を消去する前に、新しい端末でログインを確認します。[Authy](https://authy.com/) には独自の復旧手順があります。
 
 ## 結論
 
@@ -130,7 +128,7 @@ MFAは、**ユーザーが知っているもの**、**持っているもの**、
 
 ## 参考文献
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

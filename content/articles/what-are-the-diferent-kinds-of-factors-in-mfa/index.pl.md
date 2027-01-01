@@ -8,7 +8,7 @@ tags: ["uwierzytelnianie wieloczynnikowe", "bezpieczeństwo w sieci", "hasło be
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Kreskówkowa postać stojąca przed komputerem, z symbolem kłódki nad głową i unoszącymi się wokół niej różnymi rodzajami czynników uwierzytelniających, takich jak klucz, telefon, odcisk palca itp."
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Wraz ze wzrostem liczby naruszeń bezpieczeństwa online, konieczne stało się użycie czegoś więcej niż tylko hasła do zabezpieczenia dostępu do wrażliwych informacji. W tym miejscu pojawia się **wieloczynnikowe uwierzytelnianie**, które zapewnia dodatkową warstwę bezpieczeństwa, wymagając od użytkowników podania dwóch lub więcej czynników uwierzytelniających w celu uzyskania dostępu do ich kont.
@@ -106,15 +106,13 @@ W przypadku kont o wysokiej wrażliwości można łączyć dodatkowe czynniki. U
 
 ## Problemy z tokenami sprzętowymi
 
-Chociaż uwierzytelnianie sprzętowe jest uważane za najbezpieczniejszą metodę uwierzytelniania wieloczynnikowego, istnieją problemy z używaniem tokenów sprzętowych. Aby zapewnić maksymalne bezpieczeństwo, powinieneś używać tylko **jednego tokena sprzętowego** dla wszystkich swoich kont i trzymać go w bezpiecznym miejscu, o którym wie tylko kilka osób. Dodatkowo, jeśli kiedykolwiek zachorujesz lub umrzesz, Twoi bliscy mogą nie mieć dostępu do Twoich kont, jeśli masz tylko jeden token sprzętowy.
-
-Zaleca się, abyś jako zabezpieczenie używał dodatkowej metody uwierzytelniania, takiej jak **programowa aplikacja uwierzytelniająca**, aby zapewnić sobie dostęp do kont w przypadku utraty lub zgubienia tokena sprzętowego. Nie jest to jednak wskazane w każdej sytuacji. Do Ciebie należy decyzja, co jest priorytetem. Bezpieczeństwo czy wygoda.
+Zarejestruj **osobny zapasowy klucz bezpieczeństwa** na kontach, które obsługują więcej niż jeden klucz. Przechowuj go w bezpiecznym miejscu, oddzielnie od klucza noszonego na co dzień. Przetestuj logowanie kluczem zapasowym, zanim będzie potrzebny. Na wypadek ciężkiej choroby lub śmierci sprawdź opcje delegowania dostępu przewidziane przez usługę.
 
 Firmy takie jak [Yubico](https://www.yubico.com/products/yubikey-hardware/) i [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) oferują tokeny sprzętowe do bezpiecznego uwierzytelniania.
 
-Jako kopii zapasowej można użyć [Google Authenticator](https://www.google.com/landing/2step/) lub [Authy](https://authy.com/), aby odzyskać dostęp po utracie tokena sprzętowego.
+Jeśli dostawca udostępnia kody odzyskiwania, przechowuj je w bezpiecznym miejscu. Gdy konto akceptuje kody z aplikacji, można użyć [Google Authenticator](https://support.google.com/accounts/answer/1066447) lub [Authy](https://authy.com/). Kod wpisywany na stronie logowania nie zapewnia odporności na phishing.
 
-Aplikacje takie jak [Google Authenticator](https://www.google.com/landing/2step/) i [Authy](https://authy.com/) generują unikatowy kod przy każdym logowaniu. Tokeny programowe łatwiej tworzyć w kopii zapasowej i przenosić na nowe urządzenie.
+Aby zsynchronizować kody [Google Authenticator](https://support.google.com/accounts/answer/1066447) na nowym telefonie, zaloguj się na to samo konto Google. Bez synchronizacji przenieś kody, zanim utracisz dostęp do starego telefonu. Sprawdź logowanie na nowym urządzeniu przed wyczyszczeniem starego. [Authy](https://authy.com/) ma własną procedurę odzyskiwania.
 
 ## Wnioski.
 
@@ -130,7 +128,7 @@ Podsumowując, wdrożenie uwierzytelniania wieloczynnikowego jest ważnym krokie
 
 ## Referencje
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

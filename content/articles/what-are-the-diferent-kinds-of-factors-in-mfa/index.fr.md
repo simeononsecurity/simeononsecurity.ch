@@ -8,7 +8,7 @@ tags: ["authentification multifactorielle", "sécurité en ligne", "sécurité d
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Une personne de bande dessinée se tenant devant un ordinateur, avec un symbole de cadenas au-dessus de sa tête et différents types de facteurs d'authentification, tels qu'une clé, un téléphone, une empreinte digitale, etc. flottant autour d'elle"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Avec l'augmentation des failles de sécurité en ligne, il est devenu nécessaire d'utiliser plus qu'un simple mot de passe pour sécuriser l'accès aux informations sensibles. C'est là qu'intervient l'**authentification multifactorielle**, qui fournit une couche de sécurité supplémentaire en demandant aux utilisateurs de fournir au moins deux facteurs d'authentification pour accéder à leurs comptes.
@@ -115,11 +115,11 @@ ______
 
 Les jetons matériels sont souvent considérés comme la méthode la plus sûre d'authentification multifactorielle (AMF). Cependant, certains défis liés à l'utilisation de jetons matériels doivent être pris en compte.
 
-L'une des principales préoccupations est la gestion des jetons matériels. Il est recommandé d'utiliser **un seul jeton matériel** pour tous vos comptes afin de maintenir la cohérence et la simplicité. Le stockage du jeton dans un endroit sûr, connu seulement de quelques personnes de confiance, ajoute une couche supplémentaire de sécurité. Des entreprises comme [Yubico](https://www.yubico.com/products/yubikey-hardware/) et [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) offrent des jetons matériels pour une authentification sécurisée.
+Enregistrez **une clé de sécurité de secours distincte** sur les comptes qui acceptent plusieurs clés. Rangez-la dans un endroit protégé, séparément de la clé que vous emportez. Testez une nouvelle connexion avec la clé de secours avant d’en avoir besoin. Des entreprises comme [Yubico](https://www.yubico.com/products/yubikey-hardware/) et [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) offrent des jetons matériels pour une authentification sécurisée.
 
 Toutefois, le fait de s'appuyer uniquement sur un jeton matériel peut présenter des difficultés dans certains scénarios. Par exemple, dans le cas malheureux d'une maladie grave ou d'un décès, vos proches pourraient avoir des difficultés à accéder à vos comptes si vous ne possédez qu'un seul jeton matériel.
 
-Pour remédier à ce problème, il est conseillé de disposer d'une méthode d'authentification secondaire. **Les applications d'authentification basées sur des logiciels**, telles que [Google Authenticator](https://www.google.com/landing/2step/) ou [Authy](https://authy.com/) offrent un autre moyen d'accéder à vos comptes en cas de perte ou d'égarement de votre jeton matériel. Cette approche de sauvegarde garantit la commodité sans compromettre la sécurité.
+Si le service fournit des **codes de récupération**, rangez-les dans un endroit protégé. Si le compte accepte les codes d’application, vous pouvez utiliser [Google Authenticator](https://support.google.com/accounts/answer/1066447) ou [Authy](https://authy.com/). Un code saisi sur une page de connexion ne protège pas contre l’hameçonnage.
 
 Le choix entre sécurité et commodité dépend en fin de compte de vos besoins spécifiques et de votre tolérance au risque. Évaluez l'importance de chaque facteur et prenez une décision éclairée pour trouver le bon équilibre entre les deux. N'oubliez pas que les entreprises offrent souvent une certaine souplesse dans les méthodes d'authentification afin de répondre aux besoins individuels.
 ## Conclusion
@@ -128,7 +128,7 @@ Dans le paysage numérique actuel, qui évolue rapidement, il est devenu primord
 
 L'AMF introduit une couche supplémentaire de protection en demandant aux utilisateurs de fournir plusieurs facteurs d'authentification. Ces facteurs peuvent inclure **quelque chose qu'ils connaissent** (par exemple, un mot de passe ou un code PIN), **quelque chose qu'ils ont** (par exemple, un jeton matériel ou un smartphone), ou **quelque chose qu'ils sont** (par exemple, des données biométriques telles que les empreintes digitales ou la reconnaissance faciale). En combinant ces facteurs, l'AMF atténue les méthodes d'attaque courantes telles que le phishing, les attaques par force brute et la devinette de mot de passe.
 
-Si l'authentification matérielle est largement reconnue comme l'approche la plus sûre, les jetons 2FA logiciels offrent un compromis convaincant entre **sécurité et facilité d'utilisation**. Plutôt que de s'appuyer sur des jetons physiques, les applications d'authentification logicielle telles que [Google Authenticator](https://www.google.com/landing/2step/) ou [Authy](https://authy.com/) génèrent des codes uniques pour chaque tentative de connexion. Ces codes, associés à un mot de passe, constituent un niveau de sécurité supplémentaire. En outre, les jetons logiciels offrent la possibilité de sauvegarder et de transférer facilement les données vers de nouveaux appareils.
+Pour synchroniser les codes [Google Authenticator](https://support.google.com/accounts/answer/1066447) sur un téléphone de remplacement, connectez-vous au même compte Google. Sans synchronisation, transférez les codes tant que vous avez accès à l’ancien téléphone. Testez la connexion sur le nouvel appareil avant d’effacer l’ancien. [Authy](https://authy.com/) dispose de sa propre procédure de récupération.
 
 La décision d'utiliser plus de deux facteurs dans l'AMF dépend de la sensibilité des comptes concernés. Pour la plupart des comptes, **l'authentification à deux facteurs** est généralement suffisante. Cependant, les **comptes très sensibles** contenant des informations financières ou médicales peuvent justifier l'utilisation de plusieurs facteurs, créant ainsi une défense encore plus forte contre les menaces potentielles.
 
@@ -137,7 +137,7 @@ En conclusion, l'adoption de l'authentification multifactorielle nous permet de 
 *_Assurez la sécurité de votre monde numérique avec l'authentification multifactorielle._*
 ## Références
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

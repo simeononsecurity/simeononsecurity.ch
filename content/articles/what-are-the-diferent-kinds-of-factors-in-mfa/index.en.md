@@ -1,7 +1,7 @@
 ---
 title: "A Guide to Multi-Factor Authentication"
 date: 2023-03-02
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn about the different types of multi-factor authentication and how to choose the best one for your security needs in our ultimate guide."
@@ -115,11 +115,11 @@ ______
 
 Hardware tokens are often considered the most secure method of multi-factor authentication (MFA). However, there are certain challenges associated with using hardware tokens that need to be taken into account.
 
-One of the primary concerns is the management of hardware tokens. It is recommended to use **a single hardware token** for all your accounts to maintain consistency and simplicity. Storing the token in a secure location known only to a few trusted individuals adds an extra layer of security. Companies like [Yubico](https://www.yubico.com/products/yubikey-hardware/) and [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) offer hardware tokens for secure authentication.
+Register **a separate spare security key** on accounts that support multiple keys. Keep the spare in a protected location away from the key you carry. Test a new sign-in with the spare before you need it. Companies like [Yubico](https://www.yubico.com/products/yubikey-hardware/) and [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) offer hardware tokens for secure authentication.
 
 However, relying solely on a hardware token can present difficulties in certain scenarios. For instance, in the unfortunate event of critical illness or death, your loved ones may encounter challenges accessing your accounts if you possess only one hardware token.
 
-To address this concern, it is advisable to have a secondary authentication method as a backup. **Software-based authentication apps**, such as [Google Authenticator](https://www.google.com/landing/2step/) or [Authy](https://authy.com/), provide an alternative means of accessing your accounts in case you lose or misplace your hardware token. This backup approach ensures convenience without compromising security.
+Keep the provider’s **recovery codes** in a protected location if available. If the account supports app codes, options include [Google Authenticator](https://support.google.com/accounts/answer/1066447) and [Authy](https://authy.com/). A code typed into a sign-in page does not offer phishing resistance.
 
 The choice between security and convenience ultimately depends on your specific requirements and risk tolerance. Assess the importance of each factor and make an informed decision to strike the right balance between the two. Remember, companies often provide flexibility in authentication methods to cater to individual needs.
 ## Conclusion
@@ -128,7 +128,7 @@ In today's rapidly evolving digital landscape, ensuring the security of our onli
 
 MFA introduces an additional layer of protection by requiring users to provide multiple authentication factors. These factors can include **something they know** (e.g., a password or PIN), **something they have** (e.g., a hardware token or smartphone), or **something they're** (e.g., biometric data like fingerprints or facial recognition). By combining these factors, MFA mitigates common attack methods like phishing, brute-force attacks, and password guessing.
 
-While hardware-based authentication is widely acknowledged as the most secure approach, software-based 2FA tokens offer a compelling compromise between **security and ease of use**. Rather than relying on physical tokens, software-based authentication apps like [Google Authenticator](https://www.google.com/landing/2step/) or [Authy](https://authy.com/) generate unique codes for each login attempt. These codes, coupled with a password, provide an extra layer of security. Also, software-based tokens offer the convenience of easy backup and transfer to new devices.
+For [Google Authenticator](https://support.google.com/accounts/answer/1066447), sign in with the same Google Account to sync codes to a replacement phone. If you did not use sync, transfer the codes from the old phone while you still have access to it. Verify sign-in on the new device before erasing the old one. [Authy](https://authy.com/) has its own recovery process.
 
 The decision to use more than two factors in MFA depends on the sensitivity of the accounts involved. For most accounts, **two-factor authentication** is typically sufficient. However, **highly sensitive accounts** containing financial or medical information may warrant the use of multiple factors, creating an even stronger defense against potential threats.
 
@@ -137,7 +137,7 @@ Wrapping up, embracing multi-factor authentication helps us to fortify our onlin
 *_Ensure the safety of your digital world with multi-factor authentication._*
 ## References
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

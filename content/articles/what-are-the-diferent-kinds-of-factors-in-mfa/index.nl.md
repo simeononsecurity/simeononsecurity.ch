@@ -8,7 +8,7 @@ tags: ["multi-factor authenticatie", "online beveiliging", "wachtwoordbeveiligin
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Een stripfiguur die voor een computer staat, met een slotsymbool boven zijn hoofd en verschillende soorten authenticatiefactoren, zoals een sleutel, een telefoon, een vingerafdruk, enz. die om hem heen zweven."
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Met de toename van online veiligheidsinbreuken is het noodzakelijk geworden om meer dan alleen een wachtwoord te gebruiken om de toegang tot gevoelige informatie te beveiligen. Dat is waar **multifactorauthenticatie** om de hoek komt kijken, die een extra beveiligingslaag biedt door gebruikers te vragen om twee of meer authenticatiefactoren om toegang te krijgen tot hun accounts.
@@ -106,15 +106,13 @@ Voor zeer gevoelige accounts kunnen extra factoren de beveiliging versterken. Di
 
 ## Problemen met hardwaretokens
 
-Hoewel hardwarematige authenticatie wordt beschouwd als de veiligste methode van multi-factor authenticatie, zijn er problemen met het gebruik van hardwaretokens. Om maximale veiligheid te garanderen, moet u **slechts één hardwaretoken** voor al uw accounts gebruiken en deze op een veilige plaats bewaren waar slechts een paar mensen van weten. Bovendien, als u ooit ernstig ziek wordt of overlijdt, kunnen uw dierbaren mogelijk geen toegang krijgen tot uw rekeningen als u slechts één hardwaretoken hebt.
-
-Als back-up wordt aanbevolen dat u een secundaire authenticatiemethode gebruikt, zoals een **softwarematige authenticatie-app**, om ervoor te zorgen dat u toegang heeft tot uw rekeningen als u uw hardwaretoken verliest of kwijt bent. Dit is echter niet in alle situaties aan te raden. En het is aan u om te bepalen wat prioriteit heeft. Veiligheid of gemak.
+Registreer **een aparte reservesleutel** bij accounts die meerdere beveiligingssleutels ondersteunen. Bewaar de reserve op een beschermde plek, los van de sleutel die je bij je draagt. Test een nieuwe aanmelding met de reservesleutel voordat je die nodig hebt. Ga voor ernstige ziekte of overlijden na welke mogelijkheden de dienst biedt om toegang te delegeren.
 
 Bedrijven zoals [Yubico](https://www.yubico.com/products/yubikey-hardware/) en [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) bieden hardwaretokens voor veilige authenticatie.
 
-Als back-up bieden [Google Authenticator](https://www.google.com/landing/2step/) en [Authy](https://authy.com/) een alternatieve manier om toegang te krijgen als u uw hardwaretoken verliest.
+Bewaar herstelcodes van de aanbieder, indien beschikbaar, op een beschermde plek. Ondersteunt het account appcodes, dan zijn [Google Authenticator](https://support.google.com/accounts/answer/1066447) en [Authy](https://authy.com/) opties. Een code die je op een aanmeldpagina intypt, biedt geen phishingbestendigheid.
 
-Apps zoals [Google Authenticator](https://www.google.com/landing/2step/) en [Authy](https://authy.com/) maken unieke codes voor elke aanmelding. Softwaretokens zijn ook eenvoudig te back-uppen en naar een nieuw apparaat over te zetten.
+Meld je op een vervangende telefoon aan bij [Google Authenticator](https://support.google.com/accounts/answer/1066447) met hetzelfde Google-account om codes te synchroniseren. Gebruik je geen synchronisatie, zet de codes dan over zolang je toegang hebt tot je oude telefoon. Test de aanmelding op het nieuwe apparaat voordat je het oude wist. [Authy](https://authy.com/) heeft een eigen herstelprocedure.
 
 ## Conclusie
 
@@ -130,7 +128,7 @@ Kortom, het implementeren van multi-factor authenticatie is een belangrijke stap
 
 ## Referenties
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)

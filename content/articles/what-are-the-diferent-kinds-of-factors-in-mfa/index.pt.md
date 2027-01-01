@@ -8,7 +8,7 @@ tags: ["autenticação multifator", "segurança online", "senha de segurança", 
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Uma pessoa de desenho animado em frente a um computador, com um símbolo de cadeado acima da cabeça e diferentes tipos de fatores de autenticação, como chave, telefone, impressão digital etc., flutuando ao seu redor"
 coverCaption: ""
-lastmod: 2026-12-03
+lastmod: 2027-01-01
 ---
 
 Com o aumento das violações de segurança online, tornou-se necessário usar mais do que apenas uma senha para proteger o acesso a informações confidenciais. É aí que entra a **autenticação multifator**, que fornece uma camada adicional de segurança ao exigir que os usuários forneçam dois ou mais fatores de autenticação para obter acesso às suas contas.
@@ -106,15 +106,13 @@ Para contas muito sensíveis, é possível combinar vários fatores. Serviços c
 
 ## Problemas com tokens de hardware
 
-Embora a autenticação baseada em hardware seja considerada o método mais seguro de autenticação multifator, há problemas com o uso de tokens de hardware. Para garantir a segurança máxima, você deve usar **apenas um token de hardware** para todas as suas contas e mantê-lo em um local seguro que apenas algumas pessoas conheçam. Além disso, se você ficar gravemente doente ou falecer, seus entes queridos podem não conseguir acessar suas contas se você tiver apenas um token de hardware.
-
-Como backup, é recomendável usar um método de autenticação secundário, como **um aplicativo de autenticação baseado em software**, para garantir que você possa acessar suas contas se perder ou extraviar seu token de hardware. No entanto, isso não é aconselhável em todas as situações. Cabe a você decidir o que é prioridade: segurança ou conveniência.
+Cadastre **uma chave de segurança reserva separada** nas contas que aceitam várias chaves. Guarde a reserva em um local protegido, longe da chave que você leva consigo. Teste um novo acesso com a chave reserva antes de precisar dela. Para casos de doença grave ou falecimento, verifique com antecedência as opções de acesso delegado oferecidas pelo serviço.
 
 Empresas como [Yubico](https://www.yubico.com/products/yubikey-hardware/) e [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) oferecem tokens de hardware para autenticação segura.
 
-Como backup, [Google Authenticator](https://www.google.com/landing/2step/) ou [Authy](https://authy.com/) oferecem outra forma de acessar as contas se você perder o token de hardware.
+Guarde em local protegido os códigos de recuperação fornecidos pelo serviço. Se a conta aceitar códigos de aplicativo, use [Google Authenticator](https://support.google.com/accounts/answer/1066447) ou [Authy](https://authy.com/). Digitar um código em uma página de login não oferece resistência a phishing.
 
-Aplicativos como [Google Authenticator](https://www.google.com/landing/2step/) e [Authy](https://authy.com/) geram códigos únicos a cada login. Os tokens de software também são fáceis de copiar e transferir para um novo dispositivo.
+Para sincronizar os códigos do [Google Authenticator](https://support.google.com/accounts/answer/1066447) no telefone substituto, entre com a mesma Conta do Google. Se não usou a sincronização, transfira os códigos enquanto ainda tem acesso ao aparelho antigo. Confirme o acesso no novo aparelho antes de apagar o antigo. O [Authy](https://authy.com/) tem um processo de recuperação próprio.
 
 ## Conclusão
 
@@ -128,7 +126,7 @@ Concluindo, a implementação da autenticação multifator é uma etapa importan
 
 ## Referências
 
-- [NIST Special Publication 800-63B: Digital Identity Guidelines](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf)
+- [NIST Special Publication 800-63B-4: Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 - [Yubico's - Authentication standards](https://www.yubico.com/authentication-standards/)
 - [Microsoft's - Multifactor authentication in Azure AD ](https://www.microsoft.com/en-us/security/business/identity-access/azure-active-directory-mfa-multi-factor-authentication)
 - [Google's Guide to Two-Factor Authentication](https://www.google.com/landing/2step/)
