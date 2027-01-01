@@ -68,9 +68,9 @@ Le topologie di rete definiscono la disposizione fisica o logica dei dispositivi
 
 ### Topologia a maglie
 
-In una topologia **mesh**, ogni dispositivo è collegato a ogni altro dispositivo, formando una rete completamente interconnessa. Questa ridondanza offre un'elevata tolleranza agli errori, ma può essere costosa e complessa da implementare. Le topologie mesh sono comunemente utilizzate nelle infrastrutture critiche e negli ambienti di calcolo ad alte prestazioni.
+In una **topologia a maglia completa**, ogni dispositivo è collegato a ogni altro dispositivo, formando una rete completamente interconnessa. Questa ridondanza offre un'elevata tolleranza agli errori, ma può essere costosa e complessa da implementare. Le topologie mesh sono comunemente utilizzate nelle infrastrutture critiche e negli ambienti di calcolo ad alte prestazioni.
 
-Una maglia completa collega ogni coppia di dispositivi. Una maglia parziale offre collegamenti diretti solo tra alcuni dispositivi. Prima di stimare la tolleranza ai guasti, disegna i collegamenti effettivi e verifica quali percorsi alternativi restano disponibili.
+Una maglia completa collega ogni coppia di dispositivi. Una **maglia parziale** offre collegamenti diretti solo tra alcuni dispositivi. Prima di stimare la tolleranza ai guasti, disegna i collegamenti effettivi e verifica quali percorsi alternativi restano disponibili.
 
 ### Topologia Star/Hub-and-Spoke
 

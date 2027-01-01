@@ -68,7 +68,9 @@ Les topologies de réseau définissent la disposition physique ou logique des di
 
 ### Topologie maillée
 
-Dans une **topologie maillée**, chaque appareil est connecté à tous les autres appareils, formant ainsi un réseau entièrement interconnecté. Cette redondance offre une grande tolérance aux pannes, mais peut être coûteuse et complexe à mettre en œuvre. Les topologies maillées sont couramment utilisées dans les infrastructures critiques et les environnements informatiques à haute performance.
+Dans une **topologie à maillage complet**, chaque appareil est connecté à tous les autres appareils, formant ainsi un réseau entièrement interconnecté. Cette redondance offre une grande tolérance aux pannes, mais peut être coûteuse et complexe à mettre en œuvre. Les topologies maillées sont couramment utilisées dans les infrastructures critiques et les environnements informatiques à haute performance.
+
+Dans un **maillage partiel**, seuls certains couples d’appareils sont reliés directement. Dessinez les liaisons en place pour déterminer quelles pannes le réseau supporte.
 
 ### Topologie en étoile/en étoile et en étoile
 

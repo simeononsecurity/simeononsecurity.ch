@@ -68,7 +68,9 @@ Topologie sieci definiują fizyczny lub logiczny układ urządzeń sieciowych i 
 
 ### Topologia siatki
 
-W ** topologii siatki** każde urządzenie jest połączone z każdym innym urządzeniem, tworząc w pełni połączoną sieć. Taka redundancja zapewnia wysoką odporność na awarie, ale może być kosztowna i skomplikowana w implementacji. Topologie siatkowe są powszechnie stosowane w infrastrukturze krytycznej i środowiskach obliczeniowych o wysokiej wydajności.
+W **pełnej topologii siatki** każde urządzenie jest połączone z każdym innym urządzeniem, tworząc w pełni połączoną sieć. Taka redundancja zapewnia wysoką odporność na awarie, ale może być kosztowna i skomplikowana w implementacji. Topologie siatkowe są powszechnie stosowane w infrastrukturze krytycznej i środowiskach obliczeniowych o wysokiej wydajności.
+
+W **częściowej topologii siatki** tylko wybrane pary urządzeń mają bezpośrednie łącza. Narysuj rzeczywiste połączenia, aby ustalić, które awarie zniesie sieć.
 
 ### Topologia gwiazdy/koncentratora i szprychy
 
@@ -126,7 +128,7 @@ Sieć **klient-serwer** obejmuje klientów, którzy żądają usług lub zasobó
 
 ### Sieć pamięci masowej (SAN)
 
-Sieć SAN (Storage Area Network) jest wyspecjalizowaną siecią przeznaczoną do przechowywania danych. Umożliwia ona wielu serwerom dostęp do współdzielonych zasobów pamięci masowej, takich jak macierze dyskowe lub biblioteki taśmowe, za pośrednictwem szybkiego połączenia.
+**Sieć SAN (Storage Area Network)** jest wyspecjalizowaną siecią przeznaczoną do przechowywania danych. Umożliwia ona wielu serwerom dostęp do współdzielonych zasobów pamięci masowej, takich jak macierze dyskowe lub biblioteki taśmowe, za pośrednictwem szybkiego połączenia.
 
 ### Sieć rozległa definiowana programowo (SDWAN)
 

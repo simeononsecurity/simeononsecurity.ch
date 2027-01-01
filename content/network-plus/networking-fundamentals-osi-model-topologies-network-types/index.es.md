@@ -50,7 +50,7 @@ En el contexto del modelo OSI, los siguientes elementos contribuyen a la encapsu
 
 - **Cabecera Ethernet**: La cabecera Ethernet contiene las direcciones MAC de origen y destino y un campo de tipo o longitud. La secuencia de verificación está en la cola de la trama.
 
-- Cabecera del Protocolo de Internet (IP): La cabecera IP incluye las direcciones IP de origen y destino, la identificación del paquete, el tiempo de vida y otros parámetros esenciales para la comunicación basada en IP.
+- **Cabecera del Protocolo de Internet (IP)**: La cabecera IP incluye las direcciones IP de origen y destino, la identificación del paquete, el tiempo de vida y otros parámetros esenciales para la comunicación basada en IP.
 
 - **Cabeceras del Protocolo de Control de Transmisión (TCP)/Protocolo de Datagramas de Usuario (UDP)**: Ambas cabeceras incluyen números de puerto y un campo de suma de comprobación. TCP incluye un número de secuencia. UDP incluye un campo de longitud.
 
@@ -68,11 +68,13 @@ Las topologías de red definen la disposición física o lógica de los disposit
 
 ### Topología de malla
 
-En una topología **mesh**, cada dispositivo está conectado a todos los demás, formando una red totalmente interconectada. Esta redundancia proporciona una alta tolerancia a fallos, pero puede ser costosa y compleja de implementar. Las topologías de malla se utilizan habitualmente en infraestructuras críticas y entornos informáticos de alto rendimiento.
+En una **malla completa**, cada dispositivo está conectado a todos los demás, formando una red totalmente interconectada. Esta redundancia proporciona una alta tolerancia a fallos, pero puede ser costosa y compleja de implementar. Las topologías de malla se utilizan habitualmente en infraestructuras críticas y entornos informáticos de alto rendimiento.
+
+En una **malla parcial**, solo algunos pares de dispositivos tienen un enlace directo. Dibuja los enlaces reales para determinar qué fallos tolera el diseño.
 
 ### Topología de estrella/cubo y radios
 
-En una topología en estrella, todos los dispositivos están conectados a un concentrador o conmutador central. El concentrador actúa como punto central de conexión, facilitando la comunicación entre dispositivos. Esta topología es fácil de gestionar y proporciona un control centralizado, pero puede crear un único punto de fallo si falla el concentrador.
+En una **topología en estrella**, todos los dispositivos están conectados a un concentrador o conmutador central. El concentrador actúa como punto central de conexión, facilitando la comunicación entre dispositivos. Esta topología es fácil de gestionar y proporciona un control centralizado, pero puede crear un único punto de fallo si falla el concentrador.
 
 ### Topología de bus
 

@@ -68,7 +68,9 @@ Netwerktopologieën definiëren de fysieke of logische rangschikking van netwerk
 
 ### Mesh-topologie
 
-In een **mesh topologie** is elk apparaat verbonden met elk ander apparaat en vormt zo een volledig onderling verbonden netwerk. Deze redundantie biedt een hoge fouttolerantie maar kan duur en complex zijn om te implementeren. Mesh-topologieën worden vaak gebruikt in kritieke infrastructuur en krachtige computeromgevingen.
+In een **volledig vermaasde topologie** is elk apparaat verbonden met elk ander apparaat en vormt zo een volledig onderling verbonden netwerk. Deze redundantie biedt een hoge fouttolerantie maar kan duur en complex zijn om te implementeren. Mesh-topologieën worden vaak gebruikt in kritieke infrastructuur en krachtige computeromgevingen.
+
+In een **gedeeltelijk vermaasd netwerk** hebben alleen bepaalde apparaatparen een directe verbinding. Teken de bestaande verbindingen om te bepalen welke storingen het ontwerp opvangt.
 
 ### Ster/Hub-en-Spaak Topologie
 

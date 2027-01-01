@@ -68,7 +68,9 @@ Topologiile de rețea definesc dispunerea fizică sau logică a dispozitivelor d
 
 ### Topologie de tip plasă
 
-Într-o **topologie de tip plasă**, fiecare dispozitiv este conectat la fiecare alt dispozitiv, formând o rețea complet interconectată. Această redundanță asigură o toleranță ridicată la erori, dar poate fi costisitoare și complexă de implementat. Topologiile de tip plasă sunt utilizate în mod obișnuit în infrastructurile critice și în mediile de calcul de înaltă performanță.
+Într-o **topologie de tip plasă completă**, fiecare dispozitiv este conectat la fiecare alt dispozitiv, formând o rețea complet interconectată. Această redundanță asigură o toleranță ridicată la erori, dar poate fi costisitoare și complexă de implementat. Topologiile de tip plasă sunt utilizate în mod obișnuit în infrastructurile critice și în mediile de calcul de înaltă performanță.
+
+Într-o **topologie de tip plasă parțială**, numai anumite perechi de dispozitive au legături directe. Desenează legăturile existente pentru a stabili ce defecțiuni suportă rețeaua.
 
 ### Topologia stea/module și rază
 

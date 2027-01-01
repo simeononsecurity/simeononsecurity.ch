@@ -68,7 +68,9 @@ Netzwerktopologien definieren die physische oder logische Anordnung von Netzger�
 
 ### Mesh-Topologie
 
-In einer **Mesh-Topologie** ist jedes Gerät mit jedem anderen Gerät verbunden und bildet ein vollständig zusammenhängendes Netz. Diese Redundanz bietet eine hohe Fehlertoleranz, kann aber kostspielig und komplex in der Implementierung sein. Mesh-Topologien werden häufig in kritischen Infrastrukturen und Hochleistungscomputerumgebungen eingesetzt.
+In einer **vollvermaschten Topologie** ist jedes Gerät mit jedem anderen Gerät verbunden und bildet ein vollständig zusammenhängendes Netz. Diese Redundanz bietet eine hohe Fehlertoleranz, kann aber kostspielig und komplex in der Implementierung sein. Mesh-Topologien werden häufig in kritischen Infrastrukturen und Hochleistungscomputerumgebungen eingesetzt.
+
+Bei einer **Teilvermaschung** haben nur ausgewählte Gerätepaare eine direkte Verbindung. Zeichne die vorhandenen Verbindungen ein und prüfe, welche Ausfälle das Netz verkraftet.
 
 ### Stern/Hub-und-Speichen-Topologie
 
