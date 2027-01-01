@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: selezione delle rotte e commutazione del gateway"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Confronta preferenza, prefisso più lungo e commutazione del gateway per N10-009. Verifica OSPF e l’inoltro in laboratorio."
@@ -173,3 +173,9 @@ Consegna `06-routing-technologies-concepts.md` con scopo, nodi interessati, risc
 ### Procedura ripetibile ed esempio compilato
 
 Usa le sottointerfacce e le rotte del corso. Su R1 imposta OSPF con `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` e `network 10.255.0.0 0.0.0.3 area 0`. Su R2 aggiungi `network 10.255.0.0 0.0.0.3 area 0` e `network 198.51.100.1 0.0.0.0 area 0`. Verifica con `show ip ospf neighbor` e `show ip route ospf`. Il vicino deve mostrare `FULL` e R1 deve apprendere `198.51.100.1/32`. Verifica il prefisso più lungo con `show ip route <destination>`. Configura NAT/PAT soltanto su R2 dopo aver definito le interfacce interna ed esterna. Usa il registro FHRP fornito, perché la topologia iniziale ha un solo gateway interno.
+
+### Riferimento per l’esame {#primary-reference}
+
+Confronta le evidenze con l’obiettivo 2.1. Distingui le osservazioni FHRP del registro fornito dalle misure eseguite nel simulatore.
+
+- [Obiettivi N10-009 in vigore, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

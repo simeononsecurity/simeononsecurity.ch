@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：路由选择与网关故障切换"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "比较 N10-009 的路由来源优先级、最长前缀匹配及网关故障切换，并在实验中验证 OSPF 和转发结果。"
@@ -173,3 +173,9 @@ AD 为 1 的静态默认路由也已安装。到 `192.0.2.40` 的流量走 /24�
 ### 可复现的操作与填写示例
 
 使用课程给出的子接口和路由。在 R1 上通过 `router ospf 1`、`network 10.10.0.0 0.0.255.255 area 0` 和 `network 10.255.0.0 0.0.0.3 area 0` 配置 OSPF。在 R2 上添加 `network 10.255.0.0 0.0.0.3 area 0` 和 `network 198.51.100.1 0.0.0.0 area 0`。用 `show ip ospf neighbor` 和 `show ip route ospf` 验证。预期邻居状态为 `FULL`，R1 学到 `198.51.100.1/32`。使用 `show ip route <destination>` 测试最长前缀匹配。定义内外接口后，仅在 R2 增加 NAT/PAT。初始拓扑只有一个园区网关，因此通过给定的 FHRP 记录分析切换。
+
+### 考试参考 {#primary-reference}
+
+按目标 2.1 核对证据。区分随附记录中的 FHRP 观测结果与自己在模拟器中取得的测量结果。
+
+- [现行 N10-009 考试目标，6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

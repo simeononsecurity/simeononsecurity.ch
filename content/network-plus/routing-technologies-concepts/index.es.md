@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: selección de rutas y conmutación de la puerta de enlace"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compara la preferencia de rutas, el prefijo más largo y la conmutación de la puerta de enlace. Verifica OSPF para N10-009."
@@ -173,3 +173,9 @@ Entrega `06-routing-technologies-concepts.md` con propósito, nodos afectados, r
 ### Recorrido reproducible y registro de ejemplo
 
 Usa las subinterfaces y rutas del curso. Configura OSPF en R1 con `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` y `network 10.255.0.0 0.0.0.3 area 0`. En R2, añade `network 10.255.0.0 0.0.0.3 area 0` y `network 198.51.100.1 0.0.0.0 area 0`. Verifica con `show ip ospf neighbor` y `show ip route ospf`. El vecino debe aparecer como `FULL` y R1 debe aprender `198.51.100.1/32`. Prueba el prefijo más largo con `show ip route <destination>`. Configura NAT/PAT solo en R2 después de identificar las interfaces interna y externa. Usa el registro FHRP suministrado, ya que el modelo tiene una sola puerta de enlace interna.
+
+### Referencia del examen {#primary-reference}
+
+Compara tu evidencia con el objetivo 2.1. Distingue las observaciones de FHRP del registro suministrado de las mediciones de tu simulador.
+
+- [Objetivos vigentes del N10-009, versión 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：経路選択とゲートウェイ切り替え"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009 に向けて経路の優先度、最長プレフィックス一致、ゲートウェイ切り替えを比較し、演習で OSPF と転送結果を確認します。"
@@ -173,3 +173,9 @@ AD 1 のスタティックデフォルト経路も登録されます。`192.0.2.
 ### 再現手順と記入例
 
 コースのサブインターフェースと経路を使います。R1 に `router ospf 1`、`network 10.10.0.0 0.0.255.255 area 0`、`network 10.255.0.0 0.0.0.3 area 0` を設定します。R2 に `network 10.255.0.0 0.0.0.3 area 0` と `network 198.51.100.1 0.0.0.0 area 0` を追加します。`show ip ospf neighbor` と `show ip route ospf` で確認します。隣接状態は `FULL`、R1 が学習する経路は `198.51.100.1/32` です。`show ip route <destination>` で最長一致を確認します。内部と外部のインターフェースを設定した後、NAT/PAT は R2 だけに追加します。初期構成の内部ゲートウェイは1台なので、FHRP は配布された記録で確認します。
+
+### 試験の参照資料 {#primary-reference}
+
+記録を目標 2.1 と照合します。配布された記録にある FHRP の観測と、シミュレーターで測定した結果を区別して記載します。
+
+- [N10-009 の現行試験範囲、バージョン 6.0（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：OSIパケット追跡とネットワーク設計"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "N10-009に向けて、ICMPとHTTPの追跡、リンク障害からの復旧確認、ネットワーク方式の比較を練習します。"
@@ -212,6 +212,10 @@ PC-A は R1 経由で SRV1 にページを要求します。各アクセスス�
 - [Cisco の OSI モデル資料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [インターネットの仕組み（スタンフォード大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 次に読む内容 {#next-steps}
+
+続いて「[ケーブル、コネクター、IP アドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)」を読み、[Network+ コース](/network-plus-start/)に戻ります。
 
 ## 段階別ラボ02：OSIと現代のネットワーク
 

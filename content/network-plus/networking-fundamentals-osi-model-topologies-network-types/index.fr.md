@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009 : Suivi des paquets OSI et conception réseau"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Suivez ICMP et HTTP sur un routeur, vérifiez le rétablissement d’une liaison et comparez les architectures pour le N10-009."
@@ -212,6 +212,10 @@ Références :
 - [Référence Cisco sur le modèle OSI](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Comment fonctionne Internet, Université Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Étapes suivantes {#next-steps}
+
+Poursuivez avec [Câbles, connecteurs et adressage IP (en anglais)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), puis revenez au [cours Network+](/network-plus-start/).
 
 ## Atelier progressif, étape 02 : OSI et réseaux modernes
 

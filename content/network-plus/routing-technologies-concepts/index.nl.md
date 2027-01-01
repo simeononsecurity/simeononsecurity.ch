@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab."
@@ -173,3 +173,9 @@ Lever `06-routing-technologies-concepts.md` in met doel, betrokken knooppunten, 
 ### Herhaalbare uitvoering en ingevuld voorbeeld
 
 Gebruik de subinterfaces en routes uit de cursus. Stel OSPF in op R1 met `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` en `network 10.255.0.0 0.0.0.3 area 0`. Voeg op R2 `network 10.255.0.0 0.0.0.3 area 0` en `network 198.51.100.1 0.0.0.0 area 0` toe. Controleer met `show ip ospf neighbor` en `show ip route ospf`. Verwacht buurstatus `FULL` en route `198.51.100.1/32` op R1. Test het langste prefix met `show ip route <destination>`. Configureer NAT/PAT alleen op R2 nadat de interne en externe interfaces zijn bepaald. Gebruik het meegeleverde FHRP-verslag, want de begintopologie heeft één interne gateway.
+
+### Examenreferentie {#primary-reference}
+
+Vergelijk je bewijs met examendoel 2.1. Maak onderscheid tussen FHRP-waarnemingen uit het verstrekte verslag en je eigen metingen in de simulator.
+
+- [Actuele N10-009-examendoelen, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

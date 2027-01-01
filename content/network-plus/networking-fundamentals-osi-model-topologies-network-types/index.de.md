@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: OSI-Paketanalyse und Netzwerkentwurf"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Verfolgen Sie ICMP und HTTP über einen Router, prüfen Sie die Wiederherstellung und wählen Sie Netzwerkentwürfe für N10-009."
@@ -212,6 +212,10 @@ Referenzen:
 - [Cisco-Referenz zum OSI-Modell](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Wie das Internet funktioniert, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Nächste Schritte {#next-steps}
+
+Lesen Sie als Nächstes [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) und kehren Sie zum [Network+-Kurs](/network-plus-start/) zurück.
 
 ## Aufbauendes Labor, Station 02: OSI und moderne Netze
 

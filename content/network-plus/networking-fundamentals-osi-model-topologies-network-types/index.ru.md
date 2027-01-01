@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Трассировка пакетов OSI и проектирование сетей"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Проследите ICMP и HTTP через маршрутизатор, проверьте восстановление линии и сравните сетевые решения для N10-009."
@@ -212,6 +212,10 @@ PC-A запрашивает страницу с SRV1 через R1. Кабели
 - [Справочник Cisco по модели OSI](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Как устроен интернет, Стэнфордский университет](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Действующие цели экзамена N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Следующие шаги {#next-steps}
+
+Изучите раздел «[Кабели, разъёмы и IP-адресация (на английском)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)», затем вернитесь к [курсу Network+](/network-plus-start/).
 
 ## Последовательная лаборатория, этап 02: OSI и современные сети
 

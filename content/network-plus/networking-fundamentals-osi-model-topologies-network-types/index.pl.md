@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Śledzenie pakietów OSI i projektowanie sieci"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Prześledź ICMP i HTTP przez router, sprawdź przywrócenie łącza i porównaj nowoczesne projekty sieci przed egzaminem N10-009."
@@ -212,6 +212,10 @@ Odniesienia:
 - [Model OSI według Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Jak działa Internet, Uniwersytet Stanforda](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Następne kroki {#next-steps}
+
+Przeczytaj [Kable, złącza i adresowanie IP (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), a następnie wróć do [kursu Network+](/network-plus-start/).
 
 ## Laboratorium etapowe, etap 02: OSI i nowoczesne sieci
 

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: wybór tras i przełączanie bramy"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009."
@@ -173,3 +173,9 @@ Oddaj `06-routing-technologies-concepts.md` z celem, objętymi zmianą węzłami
 ### Powtarzalna procedura i wypełniony przykład
 
 Skorzystaj z podinterfejsów i tras z kursu. Na R1 skonfiguruj OSPF poleceniami `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` i `network 10.255.0.0 0.0.0.3 area 0`. Na R2 dodaj `network 10.255.0.0 0.0.0.3 area 0` i `network 198.51.100.1 0.0.0.0 area 0`. Sprawdź za pomocą `show ip ospf neighbor` i `show ip route ospf`. Oczekuj stanu sąsiada `FULL` oraz trasy `198.51.100.1/32` na R1. Użyj `show ip route <destination>`, by sprawdzić najdłuższy pasujący prefiks. NAT/PAT dodaj tylko na R2, po określeniu interfejsów wewnętrznego i zewnętrznego. Przeanalizuj dostarczony wynik FHRP. Początkowa topologia ma jedną bramę wewnętrzną.
+
+### Materiały egzaminacyjne {#primary-reference}
+
+Porównaj dowody z celem egzaminacyjnym 2.1. Oddziel obserwacje FHRP z dostarczonego zapisu od własnych pomiarów w symulatorze.
+
+- [Aktualne cele N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: alegerea rutelor și trecerea la poarta de acces de rezervă"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009."
@@ -173,3 +173,9 @@ Predă `06-routing-technologies-concepts.md` cu scopul, nodurile afectate, riscu
 ### Procedură repetabilă și exemplu completat
 
 Folosește subinterfețele și rutele din curs. Pe R1 configurează OSPF cu `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` și `network 10.255.0.0 0.0.0.3 area 0`. Pe R2 adaugă `network 10.255.0.0 0.0.0.3 area 0` și `network 198.51.100.1 0.0.0.0 area 0`. Verifică prin `show ip ospf neighbor` și `show ip route ospf`. Starea vecinului trebuie să fie `FULL`, iar R1 trebuie să învețe `198.51.100.1/32`. Testează cel mai lung prefix cu `show ip route <destination>`. Adaugă NAT/PAT numai pe R2 după ce ai definit interfețele internă și externă. Folosește înregistrarea FHRP furnizată, deoarece topologia de bază are o singură poartă de acces internă.
+
+### Referință pentru examen {#primary-reference}
+
+Compară dovezile cu obiectivul 2.1. Separă observațiile FHRP din fișa furnizată de măsurătorile făcute în simulator.
+
+- [Obiectivele N10-009 în vigoare, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

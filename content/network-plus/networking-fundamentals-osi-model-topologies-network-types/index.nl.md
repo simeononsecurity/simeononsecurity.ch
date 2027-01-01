@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: OSI-pakketanalyse en netwerkontwerp"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Volg ICMP en HTTP via een router, controleer herstel van een uplink en vergelijk moderne netwerkontwerpen voor N10-009."
@@ -212,6 +212,10 @@ Referenties:
 - [Cisco-overzicht van het OSI-model](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Hoe internet werkt, Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Volgende stappen {#next-steps}
+
+Lees vervolgens [Kabels, connectoren en IP-adressering (in het Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) en keer terug naar de [Network+-cursus](/network-plus-start/).
 
 ## Doorlopend practicum, stap 02: OSI en moderne netwerken
 

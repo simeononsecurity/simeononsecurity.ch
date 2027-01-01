@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Routenwahl und Gateway-Umschaltung"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009."
@@ -173,3 +173,9 @@ Reiche `06-routing-technologies-concepts.md` ein. Nenne Zweck, betroffene Knoten
 ### Nachvollziehbarer Ablauf mit Beispiel
 
 Verwende die Unterinterfaces und Routen aus dem Kurs. Konfiguriere OSPF auf R1 mit `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` und `network 10.255.0.0 0.0.0.3 area 0`. Auf R2 kommen `network 10.255.0.0 0.0.0.3 area 0` und `network 198.51.100.1 0.0.0.0 area 0` hinzu. Prüfe mit `show ip ospf neighbor` und `show ip route ospf`. Erwartet werden Nachbarstatus `FULL` und die Route `198.51.100.1/32` auf R1. Teste den längsten Treffer mit `show ip route <destination>`. Konfiguriere NAT/PAT nur auf R2, nachdem du Innen- und Außenschnittstelle festgelegt hast. Nutze das FHRP-Protokoll des Beispiels, weil die Ausgangstopologie nur ein internes Gateway hat.
+
+### Prüfungsreferenz {#primary-reference}
+
+Gleichen Sie Ihren Nachweis mit Prüfungsziel 2.1 ab. Kennzeichnen Sie FHRP-Beobachtungen aus dem bereitgestellten Protokoll und Messwerte aus Ihrem Simulator getrennt.
+
+- [Aktuelle N10-009-Prüfungsziele, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

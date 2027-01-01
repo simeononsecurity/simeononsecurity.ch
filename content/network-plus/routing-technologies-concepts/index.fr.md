@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009 : choix des routes et basculement de passerelle"
 date: 2023-07-07
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Comparez la préférence des routes, le préfixe le plus long et le basculement de passerelle. Vérifiez OSPF pour N10-009."
@@ -173,3 +173,9 @@ Remettez `06-routing-technologies-concepts.md` avec l’objectif, les nœuds tou
 ### Procédure reproductible et exemple rempli
 
 Utilisez les sous-interfaces et les routes du cours. Configurez OSPF sur R1 avec `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` et `network 10.255.0.0 0.0.0.3 area 0`. Sur R2, ajoutez `network 10.255.0.0 0.0.0.3 area 0` et `network 198.51.100.1 0.0.0.0 area 0`. Vérifiez avec `show ip ospf neighbor` et `show ip route ospf`. Le voisin doit afficher `FULL` et R1 doit apprendre `198.51.100.1/32`. Testez le plus long préfixe avec `show ip route <destination>`. Configurez NAT/PAT uniquement sur R2, après avoir défini les interfaces interne et externe. Utilisez le relevé FHRP fourni, car cette topologie n’a qu’une seule passerelle interne.
+
+### Référence de l’examen {#primary-reference}
+
+Comparez vos preuves à l’objectif 2.1. Distinguez les observations FHRP du relevé fourni des mesures de votre simulateur.
+
+- [Objectifs en vigueur du N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

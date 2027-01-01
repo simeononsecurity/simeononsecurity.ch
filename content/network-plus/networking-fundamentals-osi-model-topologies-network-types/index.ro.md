@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Urmărirea pachetelor OSI și proiectarea rețelelor"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Urmărește ICMP și HTTP printr-un router, verifică restabilirea unei legături și compară proiecte de rețea pentru N10-009."
@@ -212,6 +212,10 @@ Referințe:
 - [Modelul OSI prezentat de Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [Cum funcționează internetul, Universitatea Stanford](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pașii următori {#next-steps}
+
+Continuă cu [Cabluri, conectori și adresare IP (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/), apoi revino la [cursul Network+](/network-plus-start/).
 
 ## Laborator progresiv, etapa 02: OSI și rețele moderne
 

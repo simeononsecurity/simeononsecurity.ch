@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009：OSI 数据包追踪与网络设计"
 date: 2023-07-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "为 N10-009 备考，练习跨路由器追踪 ICMP 和 HTTP、验证链路恢复并比较现代网络设计。"
@@ -212,6 +212,10 @@ PC-A 经 R1 向 SRV1 请求网页。布线以每台接入交换机为中心形�
 - [Cisco 的 OSI 模型参考资料](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [互联网如何运行（斯坦福大学）](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 - [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 后续学习 {#next-steps}
+
+接着阅读《[线缆、连接器和 IP 寻址 (英文)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)》，然后返回[Network+ 课程](/network-plus-start/)。
 
 ## 递进实验第 02 站：OSI 与现代网络
 
