@@ -153,7 +153,7 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's hebben vaak uitgebreide 
 
 De derde hop antwoordt niet. De vierde hop en de bestemming wel. In dit voorbeeld werden pakketten verder doorgestuurd. Routers beperken soms ICMP-antwoorden. Controleer de dienst zelf vóór je een storing meldt. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Officiële Nmap-handleiding](https://nmap.org/book/man.html). Leg het tijdstip, de interface, het bronadres, het doel, de opdracht en het resultaat van de waarneming vast.
 
 ______
 
@@ -175,7 +175,10 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's spelen een essentiële r
 - [Angry IP Scanner](https://angryip.org/)
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
-- [CompTIA Network+ Exam Objectives](https://www.comptia.org/certifications/network)
+- [Examendoelen voor CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Naslag voor Windows-opdrachten: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Naslag voor Windows-opdrachten: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Officiële Nmap-handleiding](https://nmap.org/book/man.html)
 - [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Protocollen voor het herkennen van buren vergelijken (examendoel 5.5)

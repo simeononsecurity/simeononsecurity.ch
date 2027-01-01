@@ -153,7 +153,7 @@ ______
 
 तीसरा हॉप जवाब नहीं देता, लेकिन चौथा हॉप और गंतव्य जवाब देते हैं। इस रिकॉर्ड का ट्रैफ़िक आगे गया। कुछ राउटर ICMP जवाब सीमित करते हैं। आउटेज बताने से पहले सेवा जाँचें। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap की आधिकारिक मार्गदर्शिका](https://nmap.org/book/man.html). जाँच का समय, इंटरफ़ेस, स्रोत पता, गंतव्य, कमांड और उसका परिणाम दर्ज करें।
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP सर्वर](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA नेटवर्क+ परीक्षा उद्देश्य](https://www.comptia.org/certifications/network)
+- [Windows कमांड संदर्भ: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows कमांड संदर्भ: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Nmap की आधिकारिक मार्गदर्शिका](https://nmap.org/book/man.html)
 - [CompTIA Network+ N10-009 परीक्षा के वर्तमान उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## पड़ोसी उपकरणों की खोज के प्रोटोकॉल की तुलना (उद्देश्य 5.5)

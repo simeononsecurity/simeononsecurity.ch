@@ -153,7 +153,7 @@ ______
 
 ਤੀਜਾ ਹੌਪ ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ। ਚੌਥਾ ਹੌਪ ਤੇ ਮੰਜ਼ਿਲ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਇਸ ਰਿਕਾਰਡ ਵਿੱਚ ਪੈਕੇਟ ਅੱਗੇ ਗਏ। ਕੁਝ ਰਾਊਟਰ ICMP ਜਵਾਬ ਸੀਮਤ ਕਰਦੇ ਹਨ। ਖ਼ਰਾਬੀ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਸੇਵਾ ਪਰਖੋ। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap ਦੀ ਅਧਿਕਾਰਤ ਗਾਈਡ](https://nmap.org/book/man.html). ਨਿਰੀਖਣ ਦਾ ਸਮਾਂ, ਇੰਟਰਫੇਸ, ਸਰੋਤ ਪਤਾ, ਮੰਜ਼ਿਲ, ਕਮਾਂਡ ਅਤੇ ਨਤੀਜਾ ਦਰਜ ਕਰੋ।
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [ਟੀਐਫਟਪੀਡੀ32](https://tftpd32.jounin.net/)
 - [ਸੋਲਰਵਿੰਡਜ਼ ਟੀਐਫਟੀਪੀ ਸਰਵਰ](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [ਕੰਪਟੀਆ ਨੈੱਟਵਰਕ+ ਇਮਤਿਹਾਨ ਦੇ ਉਦੇਸ਼](https://www.comptia.org/certifications/network)
+- [Windows ਕਮਾਂਡਾਂ ਦਾ ਹਵਾਲਾ: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows ਕਮਾਂਡਾਂ ਦਾ ਹਵਾਲਾ: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Nmap ਦੀ ਅਧਿਕਾਰਤ ਗਾਈਡ](https://nmap.org/book/man.html)
 - [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## ਗੁਆਂਢੀ ਯੰਤਰ ਲੱਭਣ ਦੇ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੀ ਤੁਲਨਾ (ਉਦੇਸ਼ 5.5)

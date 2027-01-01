@@ -153,7 +153,7 @@ ______
 
 তৃতীয় হপ উত্তর দেয় না, কিন্তু চতুর্থ হপ ও গন্তব্য উত্তর দেয়। এই রেকর্ডে প্যাকেট সামনে গেছে। কিছু রাউটার ICMP উত্তর সীমিত করে। বিভ্রাট বলার আগে সেবাটি পরীক্ষা করুন। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap-এর সরকারি নির্দেশিকা](https://nmap.org/book/man.html). পর্যবেক্ষণের সময়, ইন্টারফেস, উৎস ঠিকানা, গন্তব্য, কমান্ড ও ফল লিখে রাখুন।
 
 ______
 
@@ -175,7 +175,10 @@ ______
 - [Angry IP Scanner](https://angryip.org/)
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
-- [CompTIA Network+ Exam Objectives](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ পরীক্ষার লক্ষ্য](https://www.comptia.org/certifications/network)
+- [Windows কমান্ডের নির্দেশিকা: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows কমান্ডের নির্দেশিকা: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Nmap-এর সরকারি নির্দেশিকা](https://nmap.org/book/man.html)
 - [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## প্রতিবেশী ডিভাইস শনাক্তকরণ প্রোটোকলের তুলনা (উদ্দেশ্য 5.5)

@@ -153,7 +153,7 @@ Las herramientas de software de red y las utilidades de línea de comandos suele
 
 El salto tres no responde. El cuatro y el destino sí lo hacen. Los paquetes del registro avanzaron. Algunos routers limitan respuestas ICMP. Prueba el servicio antes de declarar un fallo. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manual oficial de Nmap](https://nmap.org/book/man.html). Registra la hora de la observación, la interfaz, la dirección de origen, el destino, el comando y el resultado.
 
 ______
 
@@ -176,6 +176,9 @@ Las herramientas de software de red y las utilidades de línea de comandos juega
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Servidor TFTP de SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objetivos del examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Referencia de comandos de Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Referencia de comandos de Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manual oficial de Nmap](https://nmap.org/book/man.html)
 - [Objetivos vigentes de CompTIA Network+ N10-009, versión 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Comparar protocolos de descubrimiento de vecinos (objetivo 5.5)

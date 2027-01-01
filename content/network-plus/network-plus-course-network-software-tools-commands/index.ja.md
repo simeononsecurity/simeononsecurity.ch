@@ -153,7 +153,7 @@ ______
 
 第3ホップは応答せず、第4ホップと宛先には応答があります。この記録では転送が続きました。一部のルーターはICMP応答を制限します。障害と判断する前にサービスを試験します。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap の公式マニュアル](https://nmap.org/book/man.html). 観測時刻、インターフェース、送信元アドレス、宛先、コマンド、結果を記録します。
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA Network+ 試験目標](https://www.comptia.org/certifications/network)
+- [Windows コマンドの参照資料: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows コマンドの参照資料: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Nmap の公式マニュアル](https://nmap.org/book/man.html)
 - [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 隣接機器の検出プロトコルを比較する（目標 5.5）

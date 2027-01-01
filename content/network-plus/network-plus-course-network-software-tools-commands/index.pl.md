@@ -153,7 +153,7 @@ Narzędzia programowe i polecenia wiersza poleceń często mają obszerną dokum
 
 Trzeci skok nie odpowiada, lecz czwarty i cel odpowiadają. Ruch z tego śladu był przekazywany dalej. Routery czasem ograniczają odpowiedzi ICMP. Przetestuj usługę przed zgłoszeniem awarii. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Oficjalny podręcznik Nmap](https://nmap.org/book/man.html). Zapisz czas obserwacji, interfejs, adres źródłowy, cel, polecenie i wynik.
 
 ______
 
@@ -176,6 +176,9 @@ Narzędzia programowe i polecenia wiersza poleceń odgrywają kluczową rolę w 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Cele Network+ CompTIA](https://www.comptia.org/certifications/network)
+- [Dokumentacja poleceń systemu Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Dokumentacja poleceń systemu Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Oficjalny podręcznik Nmap](https://nmap.org/book/man.html)
 - [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Porównanie protokołów wykrywania sąsiadów (cel 5.5)

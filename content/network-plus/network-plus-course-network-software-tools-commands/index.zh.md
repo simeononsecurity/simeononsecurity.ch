@@ -153,7 +153,7 @@ ______
 
 第三跳没有响应，第四跳和目的端却有响应。本记录中的转发继续进行。部分路由器会限制 ICMP 响应。报告故障前先验证服务本身。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap 官方手册](https://nmap.org/book/man.html). 记录观察时间、接口、源地址、目标、命令及结果。
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP 服务器](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA Network+ 考试目标](https://www.comptia.org/certifications/network)
+- [Windows 命令参考: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows 命令参考: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Nmap 官方手册](https://nmap.org/book/man.html)
 - [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 比较邻居发现协议（目标 5.5）

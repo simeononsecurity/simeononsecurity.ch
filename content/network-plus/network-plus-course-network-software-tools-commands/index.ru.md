@@ -153,7 +153,7 @@ ______
 
 Третий узел не отвечает. Четвёртый и конечный узлы отвечают. Трафик этой трассировки был переслан дальше. Маршрутизаторы иногда ограничивают ответы ICMP. Проверьте работу службы, прежде чем сообщать об отказе. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Официальное руководство Nmap](https://nmap.org/book/man.html). Запишите время наблюдения, интерфейс, адрес источника, назначение, команду и результат.
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Цели экзамена CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Справочник команд Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Справочник команд Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Официальное руководство Nmap](https://nmap.org/book/man.html)
 - [Действующие цели экзамена CompTIA Network+ N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Сравнение протоколов обнаружения соседей (цель 5.5)

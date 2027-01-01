@@ -153,7 +153,7 @@ ______
 
 لا ترد القفزة الثالثة، بينما ترد الرابعة والوجهة. استمر تمرير الحركة في هذا السجل. تحد بعض الموجّهات من إجابات ICMP. اختبر الخدمة نفسها قبل إعلان انقطاع. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [مرجع Nmap الرسمي](https://nmap.org/book/man.html). سجّل وقت الرصد والواجهة وعنوان المصدر والوجهة والأمر ونتيجته.
 
 ______
 
@@ -176,6 +176,9 @@ ______
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [خادم TFTP من سولارويندز](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [أهداف امتحان CompTIA Network+](https://www.comptia.org/certifications/network)
+- [مرجع أوامر Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [مرجع أوامر Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [مرجع Nmap الرسمي](https://nmap.org/book/man.html)
 - [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## مقارنة بروتوكولات اكتشاف الجيران (الهدف 5.5)

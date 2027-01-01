@@ -153,7 +153,7 @@ Les eines de programari de xarxa i les utilitats de línia de comandes sovint di
 
 El salt tres no respon, però el quatre i la destinació sí. El trànsit d’aquest registre va continuar. Alguns encaminadors limiten respostes ICMP. Verifica el servei amb una petició pròpia abans d’informar d’una avaria. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manual oficial de Nmap](https://nmap.org/book/man.html). Anota l’hora de l’observació, la interfície, l’adreça d’origen, la destinació, l’ordre i el resultat.
 
 ______
 
@@ -176,6 +176,9 @@ Les eines de programari de xarxa i les utilitats de línia de comandes tenen un 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objectius de l'examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Referència d’ordres de Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Referència d’ordres de Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manual oficial de Nmap](https://nmap.org/book/man.html)
 - [Objectius vigents de CompTIA Network+ N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Comparar protocols de descobriment de veïns (objectiu 5.5)

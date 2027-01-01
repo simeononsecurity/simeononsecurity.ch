@@ -153,7 +153,7 @@ Uneltele software de rețea și utilitarele din linia de comandă dispun adesea 
 
 Al treilea salt tace. Al patrulea și destinația răspund. Traficul din acest exemplu a mers mai departe. Routerele limitează uneori răspunsurile ICMP. Testează serviciul înainte să declari o întrerupere. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manualul oficial Nmap](https://nmap.org/book/man.html). Notează ora observației, interfața, adresa sursă, destinația, comanda și rezultatul.
 
 ______
 
@@ -176,6 +176,9 @@ Uneltele software de rețea și utilitarele din linia de comandă joacă un rol 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Obiectivele examenului CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Referință pentru comenzile Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Referință pentru comenzile Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manualul oficial Nmap](https://nmap.org/book/man.html)
 - [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Compararea protocoalelor de descoperire a vecinilor (obiectivul 5.5)

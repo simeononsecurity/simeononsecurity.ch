@@ -153,7 +153,7 @@ Ferramentas de software de rede e utilitários de linha de comando frequentement
 
 O terceiro salto não responde. O quarto e o destino respondem. O tráfego desse registro continuou. Roteadores às vezes limitam respostas ICMP. Teste o serviço antes de declarar uma falha. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manual oficial do Nmap](https://nmap.org/book/man.html). Registre o horário da observação, a interface, o endereço de origem, o destino, o comando e o resultado.
 
 ______
 
@@ -176,6 +176,9 @@ Ferramentas de software de rede e utilitários de linha de comando desempenham u
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Servidor TFTP SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objetivos do Exame CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Referência dos comandos do Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Referência dos comandos do Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manual oficial do Nmap](https://nmap.org/book/man.html)
 - [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Comparar protocolos de descoberta de vizinhos (objetivo 5.5)

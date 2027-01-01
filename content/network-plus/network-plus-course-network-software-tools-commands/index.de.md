@@ -153,7 +153,7 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme verfügen oft über um
 
 Hop drei antwortet nicht, Hop vier und das Ziel antworten. Im Beispiel wurden Pakete weitergeleitet. Router können ICMP-Antworten begrenzen. Prüfen Sie den Dienst selbst, bevor Sie einen Ausfall melden. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Offizielles Nmap-Handbuch](https://nmap.org/book/man.html). Dokumentieren Sie Beobachtungszeit, Schnittstelle, Quelladresse, Ziel, Befehl und Ergebnis.
 
 ______
 
@@ -176,6 +176,9 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme spielen eine entscheid
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA Network+ Prüfungsziele](https://www.comptia.org/certifications/network)
+- [Windows-Befehlsreferenz: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Windows-Befehlsreferenz: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Offizielles Nmap-Handbuch](https://nmap.org/book/man.html)
 - [Aktuelle Prüfungsziele für CompTIA Network+ N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Protokolle zur Nachbarerkennung vergleichen (Prüfungsziel 5.5)

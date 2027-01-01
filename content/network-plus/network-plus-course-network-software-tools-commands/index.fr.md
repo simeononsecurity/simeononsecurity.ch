@@ -153,7 +153,7 @@ Les outils logiciels réseau et les utilitaires en ligne de commande disposent s
 
 Le troisième saut reste silencieux. Le quatrième et la destination répondent. Le trafic de cette trace a continué. Certains routeurs limitent les réponses ICMP. Testez le service demandé avant de signaler une panne. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manuel officiel de Nmap](https://nmap.org/book/man.html). Consignez l’heure de l’observation, l’interface, l’adresse source, la destination, la commande et le résultat.
 
 ______
 
@@ -176,6 +176,9 @@ Les outils logiciels réseau et les utilitaires en ligne de commande jouent un r
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Serveur TFTP SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objectifs de l’examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Référence des commandes Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Référence des commandes Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manuel officiel de Nmap](https://nmap.org/book/man.html)
 - [Objectifs actuels de CompTIA Network+ N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Comparer les protocoles de découverte des voisins (objectif 5.5)

@@ -153,7 +153,7 @@ Gli strumenti software di rete e le utility da riga di comando spesso dispongono
 
 Il terzo salto tace. Il quarto e la destinazione rispondono. I pacchetti della traccia sono proseguiti. Alcuni router limitano le risposte ICMP. Verifica il servizio prima di dichiarare un guasto. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Manuale ufficiale di Nmap](https://nmap.org/book/man.html). Registra l’ora del rilevamento, l’interfaccia, l’indirizzo sorgente, la destinazione, il comando e il risultato.
 
 ______
 
@@ -176,6 +176,9 @@ Gli strumenti software di rete e le utility da riga di comando svolgono un ruolo
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Obiettivi dell'esame CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Riferimento dei comandi di Windows: nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+- [Riferimento dei comandi di Windows: netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+- [Manuale ufficiale di Nmap](https://nmap.org/book/man.html)
 - [Obiettivi attuali di CompTIA Network+ N10-009, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Confrontare i protocolli di rilevamento dei vicini (obiettivo 5.5)
