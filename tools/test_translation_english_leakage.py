@@ -1507,6 +1507,22 @@ class FencedProseTests(unittest.TestCase):
         self.assertLess(len(english.split()), 30)
         self.assertEqual(english_dominant_paragraphs(english, "fr"), [normalize(english)])
 
+    def test_table_project_ids_do_not_count_as_english_words(self):
+        localized = (
+            "| 项目 | 测试结果 |\n"
+            "|---|---|\n"
+            "| 项目 A | 房间 A、标记 A、口令 A |\n"
+            "| 项目 B | 房间 B、标记 B、口令 B |"
+        )
+        self.assertEqual(english_dominant_paragraphs(localized, "zh"), [])
+
+        english_cell = "The team checks a new request before it sends the result to the owner."
+        untranslated = localized.replace("房间 B、标记 B、口令 B", english_cell)
+        self.assertEqual(
+            english_dominant_paragraphs(untranslated, "zh"),
+            [normalize(untranslated)],
+        )
+
     def test_flags_several_short_english_paragraphs(self):
         text = (
             "The tool is in the box for users.\n\n"

@@ -393,6 +393,10 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
   20 or more distinct source-matched phrases to catch heavily mixed prose
   missed by paragraph language detection. Translate reader-facing phrases,
   rerun strict checks and inspect remaining phrases manually.
+- Preserve uppercase single-letter project and test identifiers in tables.
+  The paragraph screen omits those identifiers from its language score in
+  standard pipe tables. Compare the descriptive cells and surrounding prose
+  against the source before clearing a table finding.
 
 #### Titles and acronym expansions
 

@@ -3175,7 +3175,17 @@ def english_dominant_paragraphs(text: str, locale: str) -> list[str]:
     findings = []
     for part in re.split(r"\n\s*\n", visible_text(text, include_link_labels=False)):
         paragraph = normalize(part)
-        tokens = re.findall(r"[a-z]+(?:'[a-z]+)?", paragraph.lower())
+        token_text = paragraph
+        lines = part.strip().splitlines()
+        if (
+            len(lines) >= 3
+            and all(line.lstrip().startswith("|") for line in lines)
+            and re.fullmatch(r"\s*\|(?:\s*:?-{3,}:?\s*\|)+\s*", lines[1])
+        ):
+            # Keep English text in cells visible to the screen. A standalone
+            # uppercase A in a table often identifies a project or a test arm.
+            token_text = normalize(re.sub(r"(?<![A-Za-z0-9_])[A-Z](?![A-Za-z0-9_])", " ", part))
+        tokens = re.findall(r"[a-z]+(?:'[a-z]+)?", token_text.lower())
         if len(tokens) < 5:
             continue
         english_ratio = sum(word in ENGLISH_STOPWORDS for word in tokens) / len(tokens)
