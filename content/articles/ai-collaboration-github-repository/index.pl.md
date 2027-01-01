@@ -1,10 +1,10 @@
 ---
-title: "Współpraca AI w GitHubie: granice repozytorium i przeglądu"
+title: "Współpraca AI w GitHubie: Właściciele repozytorium i dowody przeglądu"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Zbuduj mapę źródeł, własność plików i chronioną granicę publikacji dla sprawdzanych zmian wnoszonych przez AI."
+description: "Ustal właściciela kodu w GitHubie i sprawdź akceptację ostatecznych zmian. Zbuduj mapę źródeł, własność plików i chronioną granicę publikacji dla sprawdzanych zmian wnoszonych przez AI."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "repozytorium GitHub", "ochrona gałęzi", "CODEOWNERS", "mapa źródeł", "przegląd pull requestów", "kontrola publikacji"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -103,11 +103,17 @@ PY
 
 **Wpisanie kilku nazw w jednym wierszu nie wymaga akceptacji wszystkich właścicieli.** GitHub przyjmuje jedną zgodę uprawnionego właściciela dla pasującej ścieżki. Przypisz różnych właścicieli do ścieżek wymagania i runbooka. Pilotaż wymaga też poświadczeń właściciela produktu i operacji powiązanych z końcową propozycją.
 
+### Ustal właściciela na podstawie gałęzi bazowej {#find-code-owner-from-base-branch}
+
+W podanym przypadku pull request modyfikuje `docs/policy.md` i proponuje nowego właściciela pliku. W pliku `.github/CODEOWNERS` na chronionej gałęzi `main` nadal figuruje obecny właściciel zasad. GitHub prosi właściciela kodu o przegląd na podstawie pliku z gałęzi bazowej.
+
+Przekaż zmianę właściciela do przeglądu w osobnym pull requeście. Dla zmiany zasad zapisz bazowy commit, pasującą regułę, rolę recenzenta i ostateczny commit propozycji. Poproś obecnego właściciela zasad o przegląd ostatecznych zmian. [Dokumentacja GitHuba o właścicielach kodu](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Chroń publikację
 
 1. **Otwórz Ustawienia, Gałęzie** i dodaj regułę ochrony gałęzi dla **`main`**. W tym ćwiczeniu konsekwentnie używaj ochrony gałęzi, nie mieszaj jej z rulesetami.
 2. **Wymagaj pull requesta,** dwóch zatwierdzających recenzji i przeglądu właścicieli kodu.
-3. **Odrzucaj nieaktualne zatwierdzenia** po nowych commitach i wymagaj rozwiązania wątków rozmowy.
+3. **Unieważniaj wcześniejsze akceptacje**, gdy zmienia się różnica w propozycji, oraz wymagaj zamknięcia dyskusji.
 4. **Włącz opcję „Nie zezwalaj na omijanie powyższych ustawień”.** Wyłącz wymuszony push i usuwanie gałęzi.
 5. **Dodaj kontrolę spójności** po jej pierwszym uruchomieniu w następnym module. Wymagaj aktualności gałęzi przed scaleniem.
 

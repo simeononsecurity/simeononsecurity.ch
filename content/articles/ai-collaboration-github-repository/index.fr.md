@@ -1,10 +1,10 @@
 ---
-title: "Collaboration IA avec GitHub : limites du dépôt et des revues"
+title: "Collaboration IA avec GitHub : Responsables du dépôt et preuves de revue"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Construisez une carte des sources centrée sur GitHub, attribuez la responsabilité des fichiers et définissez une limite de publication protégée pour les contributions IA révisées."
+description: "Identifiez le propriétaire du code sur GitHub et vérifiez l’approbation des changements finaux. Construisez une carte des sources centrée sur GitHub, attribuez la responsabilité des fichiers et définissez une limite de publication protégée pour les contributions IA révisées."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration IA", "dépôt GitHub", "protection de branche", "CODEOWNERS", "carte des sources", "revue de pull request", "contrôles de publication"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ Les propriétaires ont besoin d'un accès en écriture pour que GitHub les recon
 
 **Plusieurs noms sur une ligne n'exigent pas l'approbation de tous les propriétaires listés.** GitHub accepte l'approbation d'un seul propriétaire admissible pour le chemin correspondant. Utilisez des propriétaires désignés distincts pour les chemins des exigences et du runbook. Le pilote exige aussi des attestations du propriétaire produit et du propriétaire opérations liées à la proposition finale.
 
+### Identifier le propriétaire depuis la branche de base {#find-code-owner-from-base-branch}
+
+Dans le cas fourni, une demande de fusion modifie `docs/policy.md` et propose un nouveau propriétaire pour ce fichier. La branche protégée `main` désigne toujours le responsable actuel de la politique dans `.github/CODEOWNERS`. GitHub utilise le fichier de la branche de base pour demander la revue du propriétaire du code.
+
+Examinez le changement de responsable dans une demande de fusion distincte. Pour la modification de la politique, consignez le commit de base, la règle applicable, le rôle du réviseur et le commit final de la proposition. Demandez au responsable actuel de la politique de revoir les changements finaux. [Documentation GitHub sur les propriétaires du code](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Sécuriser la mise en ligne
 
 1. **Ouvrez Settings, Branches** et ajoutez une règle de protection de branche pour **`main`**. Utilisez toujours le parcours de protection de branche au lieu de le mélanger avec les rulesets dans cet exercice.
 2. **Exigez une pull request**, deux approbations et une revue des code owners.
-3. **Rejetez les approbations obsolètes** après de nouveaux commits et exigez la résolution des conversations.
+3. **Révoquez les approbations obsolètes** quand les différences de la proposition changent et exigez la résolution des conversations.
 4. **Activez l'option d'interdiction de contournement des réglages ci-dessus.** Désactivez les push forcés et la suppression.
 5. **Ajoutez le contrôle de cohérence** après son premier passage dans le module suivant. Exigez que les branches soient à jour avant la fusion.
 

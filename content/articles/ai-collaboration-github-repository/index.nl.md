@@ -1,10 +1,10 @@
 ---
-title: "AI-samenwerking met GitHub: grenzen voor repository en review"
+title: "AI-samenwerking met GitHub: Repository-eigenaren en bewijs van review"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Bouw een GitHub-gerichte bronnenkaart, wijs bestandseigenaars toe en stel een beschermde publicatiegrens in voor gereviewde AI-bijdragen."
+description: "Bepaal de code-eigenaar in GitHub en controleer wie de uiteindelijke wijzigingen heeft goedgekeurd. Bouw een GitHub-gerichte bronnenkaart, wijs bestandseigenaars toe en stel een beschermde publicatiegrens in voor gereviewde AI-bijdragen."
 genre: ["Kunstmatige intelligentie", "Teamsamenwerking", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "GitHub-opslagplaats", "branchbescherming", "CODEOWNERS", "bronnenkaart", "pull-requestreview", "publicatiecontroles"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ Eigenaren hebben schrijftoegang nodig zodat GitHub hen herkent. Controleer het C
 
 **Meerdere namen op één regel vereisen niet de goedkeuring van alle vermelde eigenaren.** GitHub accepteert één goedkeuring van een bevoegde eigenaar voor het overeenkomende pad. Gebruik afzonderlijke aangewezen eigenaren voor vereiste- en runbookpaden. De pilot vereist ook attestaties van de producteigenaar en operationele eigenaar die aan het uiteindelijke voorstel zijn gekoppeld.
 
+### Bepaal de eigenaar vanuit de doelbranch {#find-code-owner-from-base-branch}
+
+In het aangeleverde voorbeeld wijzigt een pull request `docs/policy.md` en stelt het een nieuwe eigenaar voor. In `.github/CODEOWNERS` op de beschermde branch `main` staat nog de huidige beleidseigenaar. GitHub vraagt een code-eigenaar om beoordeling op basis van het bestand in de doelbranch.
+
+Laat de eigenaarswijziging in een afzonderlijk pull request beoordelen. Leg voor de beleidswijziging de basiscommit, de bijbehorende regel, de rol van de beoordelaar en de laatste commit van het voorstel vast. Vraag de huidige beleidseigenaar de uiteindelijke wijzigingen te beoordelen. [GitHub-uitleg over code-eigenaren](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Publicatie beschermen
 
 1. **Open Settings, Branches** en voeg een branch protection rule toe voor **`main`**. Gebruik in deze oefening consequent de branch-protectionroute in plaats van die met rulesets te mengen.
 2. **Vereis een pull request**, twee goedkeurende reviews en review door code owners.
-3. **Wijs verouderde goedkeuringen af** na nieuwe commits en vereis het oplossen van gesprekken.
+3. **Trek verouderde goedkeuringen in** als de voorgestelde diff wijzigt en stel het oplossen van gesprekken verplicht.
 4. **Schakel de optie ‘Het omzeilen van bovenstaande instellingen niet toestaan’ in.** Houd force pushes en verwijdering uitgeschakeld.
 5. **Voeg de consistentiecheck toe** na de eerste uitvoering ervan in de volgende module. Vereis dat branches bijgewerkt zijn voordat ze worden gemerged.
 

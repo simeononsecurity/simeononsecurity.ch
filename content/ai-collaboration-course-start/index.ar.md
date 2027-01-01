@@ -79,7 +79,7 @@ coverCaption: ""
 | # | الدرس | مخرج القارئ |
 |---|---|---|
 | **1** | [أساس التجربة](/articles/ai-collaboration-pilot-foundation/) | ميثاق، وسجل سلطة، وسياسة، ومصفوفة اختبار |
-| **2** | [إعداد مستودع GitHub](/articles/ai-collaboration-github-repository/) | خريطة مصادر، وملّاك، وحدود محمية |
+| **2** | [إعداد مستودع GitHub](/articles/ai-collaboration-github-repository/) | خريطة مصادر، وملّاك، وحدود محمية · [تحديد المالك من الفرع الأساسي](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [محولات الوكيل وActions](/articles/ai-collaboration-github-agents-actions/) | محولات، وبيان، وفحص قاعدة موثوقة |
 | **4** | [المساهمات من المتصفح](/articles/ai-collaboration-github-browser-workflow/) | مشكلة، وطلب سحب مراجَع، وتسليم لغير المبرمجين |
 | **5** | [إعداد Confluence وJira](/articles/ai-collaboration-confluence-jira-setup/) | صفحات سلطة وأدلة أذونات |

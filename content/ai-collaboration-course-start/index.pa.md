@@ -79,7 +79,7 @@ coverCaption: ""
 | # | ਪਾਠ | ਪਾਠਕ ਦਾ ਆਰਟੀਫੈਕਟ |
 |---|---|---|
 | **1** | [ਪਾਇਲਟ ਬੁਨਿਆਦ](/articles/ai-collaboration-pilot-foundation/) | ਚਾਰਟਰ, ਅਧਿਕਾਰ ਰਜਿਸਟਰ, ਨੀਤੀ, ਟੈਸਟ ਮੈਟ੍ਰਿਕਸ |
-| **2** | [GitHub ਰਿਪੋਜ਼ਟਰੀ ਸੈੱਟਅੱਪ](/articles/ai-collaboration-github-repository/) | ਸਰੋਤ ਨਕਸ਼ਾ, ਮਾਲਕ, ਸੁਰੱਖਿਅਤ ਸੀਮਾ |
+| **2** | [GitHub ਰਿਪੋਜ਼ਟਰੀ ਸੈੱਟਅੱਪ](/articles/ai-collaboration-github-repository/) | ਸਰੋਤ ਨਕਸ਼ਾ, ਮਾਲਕ, ਸੁਰੱਖਿਅਤ ਸੀਮਾ · [ਆਧਾਰ ਸ਼ਾਖਾ ਤੋਂ ਕੋਡ ਮਾਲਕ ਪਛਾਣੋ](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [ਏਜੰਟ ਅਡਾਪਟਰ ਅਤੇ Actions](/articles/ai-collaboration-github-agents-actions/) | ਅਡਾਪਟਰ, ਮੈਨੀਫੈਸਟ, ਭਰੋਸੇਯੋਗ-ਬੇਸ ਜਾਂਚ |
 | **4** | [ਬ੍ਰਾਊਜ਼ਰ ਯੋਗਦਾਨ](/articles/ai-collaboration-github-browser-workflow/) | Issue, ਸਮੀਖਿਆਸ਼ੁਦਾ PR, ਗੈਰ-ਕੋਡਰ ਹੈਂਡਆਫ |
 | **5** | [Confluence ਅਤੇ Jira ਸੈੱਟਅੱਪ](/articles/ai-collaboration-confluence-jira-setup/) | ਅਧਿਕਾਰ ਪੰਨੇ ਅਤੇ ਇਜਾਜ਼ਤ ਸਬੂਤ |

@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Lecție | Artefact pentru cititor |
 |---|---|---|
 | **1** | [Fundamentul pilotului](/articles/ai-collaboration-pilot-foundation/) | Cartă, registru de autoritate, politică, matrice de teste |
-| **2** | [Configurarea depozitului GitHub](/articles/ai-collaboration-github-repository/) | Harta surselor, proprietari, graniță protejată |
+| **2** | [Configurarea depozitului GitHub](/articles/ai-collaboration-github-repository/) | Harta surselor, proprietari, graniță protejată · [Identifică proprietarul din ramura de bază](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Adaptoare de agent și Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptoare, manifest, verificare a bazei de încredere |
 | **4** | [Contribuții din browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revizuit, predare pentru neprogramatori |
 | **5** | [Configurarea Confluence și Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagini de autoritate și dovezi de permisiuni |

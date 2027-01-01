@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Lição | Artefato do leitor |
 |---|---|---|
 | **1** | [Fundamentos do Piloto](/articles/ai-collaboration-pilot-foundation/) | Carta, registro de autoridade, política, matriz de testes |
-| **2** | [Configuração do Repositório GitHub](/articles/ai-collaboration-github-repository/) | Mapa de fontes, donos, limite protegido |
+| **2** | [Configuração do Repositório GitHub](/articles/ai-collaboration-github-repository/) | Mapa de fontes, donos, limite protegido · [Identifique o responsável pela ramificação base](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Adaptadores de Agente e Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptadores, manifesto, verificação de base confiável |
 | **4** | [Contribuições pelo Navegador](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revisado, transferência para não programador |
 | **5** | [Configuração de Confluence e Jira](/articles/ai-collaboration-confluence-jira-setup/) | Páginas de autoridade e evidências de permissão |

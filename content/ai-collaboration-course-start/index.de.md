@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Lektion | Artefakt für Lernende |
 |---|---|---|
 | **1** | [Pilotgrundlage](/articles/ai-collaboration-pilot-foundation/) | Charta, Zuständigkeitsregister, Richtlinie, Testmatrix |
-| **2** | [GitHub-Repository einrichten](/articles/ai-collaboration-github-repository/) | Quellenübersicht, Eigentümer, geschützte Grenze |
+| **2** | [GitHub-Repository einrichten](/articles/ai-collaboration-github-repository/) | Quellenübersicht, Eigentümer, geschützte Grenze · [Code-Owner im Zielbranch ermitteln](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Agent-Adapter und Actions](/articles/ai-collaboration-github-agents-actions/) | Adapter, Manifest, Prüfung der vertrauenswürdigen Basis |
 | **4** | [Beiträge im Browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, geprüfter PR, Übergabe an Nicht-Programmierer |
 | **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise |

@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI 协作：代码库与审查边界"
+title: "GitHub AI 协作：代码库所有者与审查证据"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "为经过审查的 AI 贡献建立来源地图、文件所有权和受保护的发布边界。"
+description: "确定 GitHub 中适用的代码所有者，并核对最终差异的批准记录。为经过审查的 AI 贡献建立来源地图、文件所有权和受保护的发布边界。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "GitHub 代码库", "分支保护", "CODEOWNERS", "来源地图", "拉取请求审查", "发布控制"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -103,11 +103,17 @@ PY
 
 **同一行列出多个姓名，并不要求所有负责人都批准。**对于匹配的路径，GitHub 接受一位符合条件的负责人批准。需求路径和运行手册路径应指定不同负责人。试点还要求产品负责人和运维负责人的确认与最终提案关联。
 
+### 从目标分支确定代码所有者 {#find-code-owner-from-base-branch}
+
+在给出的案例中，一个拉取请求修改 `docs/policy.md`，并为该文件提议新的所有者。受保护的 `main` 分支中的 `.github/CODEOWNERS` 仍列出当前的策略负责人。GitHub 使用目标分支中的文件向代码所有者请求审查。
+
+将所有权变更放到单独的拉取请求中审查。对于策略修改，请记录基准提交、匹配的规则、审查者的角色和提案的最终提交，并请当前策略负责人审查最终差异。 [GitHub 代码所有者指南](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## 保护发布流程
 
 1. **打开 Settings、Branches**，为 **`main`** 添加分支保护规则。本练习中始终使用分支保护，不要与 rulesets 混用。
 2. **要求拉取请求、**两项批准审查，以及代码负责人审查。
-3. 新提交后**撤销过期批准**，并要求解决评论讨论。
+3. 提案差异变化时**撤销过期的批准**，并要求解决所有讨论。
 4. **启用禁止绕过上述设置。**禁用强制推送和删除。
 5. 在下个模块首次运行后，**添加一致性检查。**合并前要求分支保持最新。
 

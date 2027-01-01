@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI Collaboration: Repository and Review Boundaries"
+title: "GitHub AI Collaboration: Repository Owners and Review Evidence"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Build a GitHub-first source map, file ownership, and protected publication boundary for reviewed AI contributions."
+description: "Identify the applicable GitHub code owner and verify approval against the final diff. Build a GitHub-first source map, file ownership, and protected publication boundary for reviewed AI contributions."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "GitHub repository", "branch protection", "CODEOWNERS", "source map", "pull request review", "publication controls"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ PY
 
 **Multiple names on one line do not require all listed owners.** GitHub accepts one eligible owner approval for the matching path. Use distinct designated owners for requirement and runbook paths. The pilot also requires product-owner and operations-owner attestations tied to the final proposal.
 
+### Find the owner from the base branch {#find-code-owner-from-base-branch}
+
+In this supplied case, a pull request changes `docs/policy.md` and proposes a new owner for the file. The protected `main` branch still names the current policy owner in `.github/CODEOWNERS`. GitHub uses the base branch file to request code-owner review.
+
+Review the ownership change in a separate pull request. For the policy edit, record the base commit, matching rule, reviewer role, and final proposal commit. Obtain the current policy owner’s review of the final diff. [GitHub guidance on code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Protect Publication
 
 1. **Open Settings, Branches** and add a branch protection rule for **`main`**. Use the branch-protection route consistently rather than mixing it with rulesets during this exercise.
 2. **Require a pull request**, two approving reviews, and review from code owners.
-3. **Dismiss stale approvals** after new commits and require conversation resolution.
+3. **Dismiss stale approvals** when the proposed diff changes, and require conversation resolution.
 4. **Enable Do not allow bypassing the above settings.** Keep force pushes and deletion disabled.
 5. **Add the consistency check** after its first run in the next module. Require branches to be up to date before merging.
 

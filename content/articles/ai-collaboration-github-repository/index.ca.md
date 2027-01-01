@@ -1,10 +1,10 @@
 ---
-title: "Col·laboració d'IA a GitHub: límits del repositori i de la revisió"
+title: "Col·laboració d'IA a GitHub: Propietaris del repositori i evidència de revisió"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea un mapa de fonts basat en GitHub, assigna propietaris de fitxers i estableix un límit de publicació protegit per a contribucions d'IA revisades."
+description: "Identifica el propietari del codi a GitHub i verifica l’aprovació sobre els canvis finals. Crea un mapa de fonts basat en GitHub, assigna propietaris de fitxers i estableix un límit de publicació protegit per a contribucions d'IA revisades."
 genre: ["Intel·ligència artificial", "Col·laboració d'equips", "Enginyeria de programari"]
 tags: ["curs de col·laboració d'IA", "repositori de GitHub", "protecció de branques", "CODEOWNERS", "mapa de fonts", "revisió de pull requests", "controls de publicació"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ PY
 
 **Diversos noms en una línia no requereixen l'aprovació de tothom.** GitHub accepta l'aprovació d'un propietari elegible per a la ruta corresponent. Usa propietaris designats diferents per a les rutes de requisits i procediments. El pilot també requereix declaracions de producte i operacions vinculades a la proposta final.
 
+### Identifica el propietari a partir de la branca base {#find-code-owner-from-base-branch}
+
+En el cas proporcionat, una sol·licitud de canvis modifica `docs/policy.md` i proposa un propietari nou per al fitxer. La branca protegida `main` encara indica el propietari actual de la política a `.github/CODEOWNERS`. GitHub utilitza el fitxer de la branca base per demanar la revisió del propietari del codi.
+
+Revisa el canvi de propietat en una sol·licitud separada. Per a l’edició de la política, registra la confirmació base, la regla aplicable, el rol del revisor i la confirmació de la proposta final. Demana al propietari actual de la política que revisi els canvis finals. [Guia de GitHub sobre els propietaris del codi](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Protegir la publicació
 
 1. **Obre Settings, Branches** i afegeix una regla de protecció de branques per a **`main`**. Usa la ruta de protecció de branques de manera coherent en lloc de barrejar-la amb rulesets durant aquest exercici.
 2. **Exigeix una pull request**, dues revisions aprovadores i la revisió dels propietaris del codi.
-3. **Descarta les aprovacions obsoletes** després de nous commits i exigeix resoldre les converses.
+3. **Descarta les aprovacions obsoletes** quan canviïn les diferències de la proposta i exigeix resoldre les converses.
 4. **Activa No permetre ometre les configuracions anteriors.** Mantén desactivades les pujades forçades i l'eliminació.
 5. **Afegeix la comprovació de consistència** després de la seva primera execució al mòdul següent. Exigeix que les branques estiguin actualitzades abans de fusionar-les.
 

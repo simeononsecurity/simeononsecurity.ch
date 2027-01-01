@@ -1,10 +1,10 @@
 ---
-title: "Collaborazione IA con GitHub: confini del repository e delle revisioni"
+title: "Collaborazione IA con GitHub: Responsabili del repository e prove di revisione"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea una mappa delle fonti centrata su GitHub, assegna la proprietà dei file e definisci un confine di pubblicazione protetto per i contributi IA revisionati."
+description: "Individua il responsabile del codice su GitHub e verifica chi ha approvato le modifiche finali. Crea una mappa delle fonti centrata su GitHub, assegna la proprietà dei file e definisci un confine di pubblicazione protetto per i contributi IA revisionati."
 genre: ["Intelligenza artificiale", "Collaborazione di squadra", "Ingegneria del software"]
 tags: ["corso di collaborazione IA", "repository GitHub", "protezione del branch", "CODEOWNERS", "mappa delle fonti", "revisione pull request", "controlli di pubblicazione"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ I proprietari devono avere accesso in scrittura perché GitHub li riconosca. Con
 
 **Più nomi sulla stessa riga non richiedono l'approvazione di tutti i proprietari elencati.** GitHub accetta l'approvazione di un proprietario idoneo per il percorso corrispondente. Usa proprietari designati distinti per i percorsi dei requisiti e del runbook. Il pilota richiede anche attestazioni del proprietario prodotto e del proprietario operazioni legate alla proposta finale.
 
+### Individua il proprietario dal ramo di base {#find-code-owner-from-base-branch}
+
+Nel caso fornito, una pull request modifica `docs/policy.md` e propone un nuovo responsabile per il file. Il ramo protetto `main` indica ancora il responsabile attuale della policy in `.github/CODEOWNERS`. GitHub usa il file del ramo di base per chiedere la revisione del responsabile del codice.
+
+Esamina il cambio di responsabile in una pull request separata. Per la modifica della policy, registra il commit di base, la regola applicabile, il ruolo del revisore e il commit finale della proposta. Chiedi al responsabile attuale di verificare le modifiche finali. [Guida GitHub sui responsabili del codice](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Proteggi la pubblicazione
 
 1. **Apri Settings, Branches** e aggiungi una regola di protezione del branch per **`main`**. Usa sempre il percorso di protezione dei branch invece di mescolarlo con i ruleset in questo esercizio.
 2. **Richiedi una pull request**, due revisioni approvate e la revisione dei code owner.
-3. **Rimuovi le approvazioni obsolete** dopo i nuovi commit e richiedi la risoluzione delle conversazioni.
+3. **Annulla le approvazioni superate** quando cambia il diff della proposta e richiedi la risoluzione delle conversazioni.
 4. **Abilita l’opzione «Non consentire di eludere le impostazioni indicate sopra».** Mantieni disabilitati force push e cancellazione.
 5. **Aggiungi il controllo di coerenza** dopo la sua prima esecuzione nel modulo successivo. Richiedi branch aggiornati prima del merge.
 

@@ -1,10 +1,10 @@
 ---
-title: "KI-Zusammenarbeit mit GitHub: Grenzen für Repository und Review"
+title: "KI-Zusammenarbeit mit GitHub: Repository-Verantwortliche und Prüfnachweise"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Erstelle eine GitHub-zentrierte Quellenkarte, weise Dateieigentümer zu und richte eine geschützte Veröffentlichungsgrenze für geprüfte KI-Beiträge ein."
+description: "Ermittle die zuständige Person in GitHub und prüfe die Freigabe für den endgültigen Diff. Erstelle eine GitHub-zentrierte Quellenkarte, weise Dateieigentümer zu und richte eine geschützte Veröffentlichungsgrenze für geprüfte KI-Beiträge ein."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "GitHub-Repository", "Branch-Schutz", "CODEOWNERS", "Quellenkarte", "Pull-Request-Prüfung", "Veröffentlichungskontrollen"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ PY
 
 **Mehrere Namen in einer Zeile erfordern nicht die Zustimmung aller.** GitHub akzeptiert die Zustimmung eines geeigneten Eigentümers für den passenden Pfad. Verwende unterschiedliche benannte Eigentümer für Anforderungs- und Runbook-Pfade. Das Pilotprojekt verlangt außerdem Produkt- und Betriebsbestätigungen für den endgültigen Vorschlag.
 
+### Code-Owner im Zielbranch ermitteln {#find-code-owner-from-base-branch}
+
+Im vorgegebenen Fall ändert ein Pull Request `docs/policy.md` und schlägt eine neue zuständige Person für die Datei vor. Im geschützten Branch `main` nennt `.github/CODEOWNERS` weiterhin die derzeitige für die Richtlinie zuständige Person. GitHub fordert das Code-Owner-Review anhand der Datei im Zielbranch an.
+
+Prüfe den Wechsel der Zuständigkeit in einem separaten Pull Request. Erfasse für die Richtlinienänderung den Basis-Commit, die passende Regel, die Prüfrolle und den endgültigen Commit des Vorschlags. Lass die derzeit zuständige Person den endgültigen Diff prüfen. [GitHub-Dokumentation zu Code-Ownern](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Veröffentlichung schützen
 
 1. **Öffne Settings, Branches** und füge eine Branch-Schutzregel für **`main`** hinzu. Verwende in dieser Übung konsequent den Branch-Schutzweg, statt ihn mit Rulesets zu mischen.
 2. **Verlange einen Pull Request**, zwei zustimmende Reviews und ein Review durch Code-Eigentümer.
-3. **Verwirf veraltete Zustimmungen** nach neuen Commits und verlange die Auflösung von Unterhaltungen.
+3. **Verwirf veraltete Freigaben**, wenn sich der vorgeschlagene Diff ändert, und verlange, dass Diskussionen abgeschlossen sind.
 4. **Aktiviere die Einstellung „Umgehungen der oben genannten Einstellungen verhindern“.** Deaktiviere Force-Pushes und Löschung.
 5. **Füge die Konsistenzprüfung** nach ihrem ersten Lauf im nächsten Modul hinzu. Verlange vor dem Mergen aktuelle Branches.
 

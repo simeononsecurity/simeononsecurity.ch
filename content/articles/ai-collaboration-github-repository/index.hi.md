@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI सहयोग: रिपॉजिटरी और समीक्षा की सीमाएँ"
+title: "GitHub AI सहयोग: रिपॉजिटरी के स्वामी और समीक्षा के साक्ष्य"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "GitHub-केंद्रित स्रोत मानचित्र बनाएँ, फ़ाइल स्वामित्व तय करें और समीक्षित AI योगदान के लिए सुरक्षित प्रकाशन सीमा स्थापित करें।"
+description: "GitHub में लागू कोड स्वामी पहचानें और अंतिम बदलावों की मंज़ूरी जाँचें। GitHub-केंद्रित स्रोत मानचित्र बनाएँ, फ़ाइल स्वामित्व तय करें और समीक्षित AI योगदान के लिए सुरक्षित प्रकाशन सीमा स्थापित करें।"
 genre: ["कृत्रिम बुद्धिमत्ता", "टीम सहयोग", "सॉफ्टवेयर इंजीनियरिंग"]
 tags: ["AI सहयोग पाठ्यक्रम", "GitHub रिपॉजिटरी", "ब्रांच सुरक्षा", "CODEOWNERS", "स्रोत मानचित्र", "पुल रिक्वेस्ट समीक्षा", "प्रकाशन नियंत्रण"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ GitHub द्वारा पहचान के लिए स्वामिय
 
 **एक पंक्ति में कई नामों के लिए सभी सूचीबद्ध स्वामियों की स्वीकृति आवश्यक नहीं है।** GitHub संबंधित path के लिए एक योग्य स्वामी की स्वीकृति स्वीकार करता है। requirement और runbook paths के लिए अलग designated owners रखें। पायलट में अंतिम proposal से जुड़े product-owner और operations-owner attestations भी आवश्यक हैं।
 
+### आधार शाखा से कोड स्वामी पहचानें {#find-code-owner-from-base-branch}
+
+दिए गए उदाहरण में एक पुल रिक्वेस्ट `docs/policy.md` को बदलती है और इस फ़ाइल के लिए नया स्वामी प्रस्तावित करती है। सुरक्षित `main` शाखा की `.github/CODEOWNERS` फ़ाइल में अभी भी मौजूदा नीति स्वामी दर्ज है। GitHub कोड स्वामी की समीक्षा माँगने के लिए आधार शाखा की फ़ाइल का उपयोग करता है।
+
+स्वामित्व बदलने की समीक्षा अलग पुल रिक्वेस्ट में करें। नीति संपादन के लिए आधार कमिट, मेल खाने वाला नियम, समीक्षक की भूमिका और प्रस्ताव का अंतिम कमिट दर्ज करें। अंतिम बदलावों की समीक्षा मौजूदा नीति स्वामी से कराएँ। [GitHub में कोड स्वामियों के लिए मार्गदर्शन](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## प्रकाशन सुरक्षित करें
 
 1. **Settings, Branches खोलें** और **`main`** के लिए branch protection rule जोड़ें। इस exercise में rulesets के साथ मिलाने के बजाय branch-protection मार्ग लगातार इस्तेमाल करें।
 2. **Pull request**, दो approving reviews और code-owner review आवश्यक करें।
-3. नए commits के बाद **stale approvals हटाएँ** और conversation resolution आवश्यक करें।
+3. प्रस्तावित बदलावों का अंतर बदलने पर **पुरानी मंज़ूरियाँ रद्द करें** और चर्चाओं का समाधान अनिवार्य करें।
 4. **“ऊपर दी गई सेटिंग्स को बायपास करने की अनुमति न दें” विकल्प सक्षम करें।** force pushes और deletion बंद रखें।
 5. अगले module में पहले run के बाद **consistency check जोड़ें**। merge से पहले branches को up to date आवश्यक करें।
 

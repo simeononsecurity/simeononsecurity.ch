@@ -79,7 +79,7 @@ coverCaption: ""
 | # | পাঠ | পাঠকের আর্টিফ্যাক্ট |
 |---|---|---|
 | **1** | [পাইলটের ভিত্তি](/articles/ai-collaboration-pilot-foundation/) | সনদ, কর্তৃত্বের নিবন্ধ, নীতি, পরীক্ষার ম্যাট্রিক্স |
-| **2** | [GitHub রিপোজিটরি সেটআপ](/articles/ai-collaboration-github-repository/) | সূত্রের মানচিত্র, মালিক, সুরক্ষিত সীমানা |
+| **2** | [GitHub রিপোজিটরি সেটআপ](/articles/ai-collaboration-github-repository/) | সূত্রের মানচিত্র, মালিক, সুরক্ষিত সীমানা · [ভিত্তি শাখা থেকে মালিক শনাক্ত করুন](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [এজেন্ট অ্যাডাপ্টার ও Actions](/articles/ai-collaboration-github-agents-actions/) | অ্যাডাপ্টার, ম্যানিফেস্ট, বিশ্বস্ত-ভিত্তি যাচাই |
 | **4** | [ব্রাউজার থেকে অবদান](/articles/ai-collaboration-github-browser-workflow/) | Issue, পর্যালোচিত PR, কোড না জানা অবদানকারীর হ্যান্ডঅফ |
 | **5** | [Confluence ও Jira সেটআপ](/articles/ai-collaboration-confluence-jira-setup/) | কর্তৃত্বের পাতা ও অনুমতির সাক্ষ্য |

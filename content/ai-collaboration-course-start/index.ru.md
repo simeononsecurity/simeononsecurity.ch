@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Урок | Артефакт читателя |
 |---|---|---|
 | **1** | [Основа пилота](/articles/ai-collaboration-pilot-foundation/) | Устав, реестр полномочий, политика, матрица тестов |
-| **2** | [Настройка репозитория GitHub](/articles/ai-collaboration-github-repository/) | Карта источников, владельцы, защищённая граница |
+| **2** | [Настройка репозитория GitHub](/articles/ai-collaboration-github-repository/) | Карта источников, владельцы, защищённая граница · [Определите владельца по базовой ветке](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Адаптеры агентов и Actions](/articles/ai-collaboration-github-agents-actions/) | Адаптеры, манифест, проверка доверенной базы |
 | **4** | [Вклад через браузер](/articles/ai-collaboration-github-browser-workflow/) | Issue, проверенный PR, передача без программирования |
 | **5** | [Настройка Confluence и Jira](/articles/ai-collaboration-confluence-jira-setup/) | Страницы полномочий и доказательства разрешений |

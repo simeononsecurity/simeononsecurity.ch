@@ -1,10 +1,10 @@
 ---
-title: "GitHub AI সহযোগিতা: রিপোজিটরি ও রিভিউ সীমা"
+title: "GitHub AI সহযোগিতা: রিপোজিটরির মালিক ও পর্যালোচনার প্রমাণ"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "GitHub-ভিত্তিক সোর্স ম্যাপ তৈরি করুন, ফাইলের মালিক নির্ধারণ করুন এবং পর্যালোচিত AI অবদানের জন্য সুরক্ষিত প্রকাশনা সীমা তৈরি করুন।"
+description: "GitHub-এ প্রযোজ্য কোডের মালিক চিহ্নিত করুন এবং চূড়ান্ত পরিবর্তনের অনুমোদন যাচাই করুন। GitHub-ভিত্তিক সোর্স ম্যাপ তৈরি করুন, ফাইলের মালিক নির্ধারণ করুন এবং পর্যালোচিত AI অবদানের জন্য সুরক্ষিত প্রকাশনা সীমা তৈরি করুন।"
 genre: ["কৃত্রিম বুদ্ধিমত্তা", "দলগত সহযোগিতা", "সফটওয়্যার প্রকৌশল"]
 tags: ["AI সহযোগিতা কোর্স", "GitHub রিপোজিটরি", "ব্রাঞ্চ সুরক্ষা", "CODEOWNERS", "সোর্স ম্যাপ", "pull request রিভিউ", "প্রকাশনা নিয়ন্ত্রণ"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ PY
 
 **এক লাইনে একাধিক নাম থাকলেও সবার approval দরকার হয় না।** GitHub matching path-এর একজন eligible owner-এর approval গ্রহণ করে। requirement এবং runbook path-এর জন্য আলাদা designated owner ব্যবহার করুন। pilot-এর final proposal-এ product-owner এবং operations-owner attestation-ও দরকার।
 
+### ভিত্তি শাখা থেকে মালিক শনাক্ত করুন {#find-code-owner-from-base-branch}
+
+প্রদত্ত উদাহরণে একটি পুল রিকোয়েস্ট `docs/policy.md` বদলায় এবং ওই ফাইলের জন্য নতুন মালিক প্রস্তাব করে। সুরক্ষিত `main` শাখার `.github/CODEOWNERS`-এ এখনও বর্তমান নীতির মালিকের নাম আছে। GitHub কোডের মালিকের পর্যালোচনা চাওয়ার জন্য ভিত্তি শাখার ফাইলটি ব্যবহার করে।
+
+মালিকানা বদলের পর্যালোচনা আলাদা পুল রিকোয়েস্টে করুন। নীতির সম্পাদনার জন্য ভিত্তির কমিট, মিলে যাওয়া নিয়ম, পর্যালোচকের ভূমিকা ও চূড়ান্ত প্রস্তাবের কমিট লিখুন। বর্তমান নীতির মালিককে চূড়ান্ত পরিবর্তন পর্যালোচনা করতে বলুন। [GitHub-এ কোডের মালিক সংক্রান্ত নির্দেশনা](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## প্রকাশনা সুরক্ষিত করুন
 
 1. **Settings, Branches** খুলে **`main`**-এর জন্য branch protection rule যোগ করুন। এই exercise-এ ruleset-এর সঙ্গে না মিশিয়ে branch-protection route ব্যবহার করুন।
 2. **pull request**, দুইটি approving review এবং code owner review বাধ্যতামূলক করুন।
-3. নতুন commit-এর পরে **পুরোনো approval বাতিল** করুন এবং conversation resolution বাধ্যতামূলক করুন।
+3. প্রস্তাবিত পরিবর্তনের পার্থক্য বদলালে **পুরোনো অনুমোদন বাতিল** করুন এবং আলোচনার নিষ্পত্তি বাধ্যতামূলক করুন।
 4. **“উপরের সেটিংস এড়িয়ে যাওয়ার অনুমতি দেবেন না” বিকল্পটি চালু করুন।** force push এবং deletion বন্ধ রাখুন।
 5. পরের module-এ প্রথম run-এর পরে **consistency check** যোগ করুন। merge-এর আগে branch up to date থাকা বাধ্যতামূলক করুন।
 

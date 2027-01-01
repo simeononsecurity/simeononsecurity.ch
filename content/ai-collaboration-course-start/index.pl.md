@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Lekcja | Artefakt czytelnika |
 |---|---|---|
 | **1** | [Podstawa pilota](/articles/ai-collaboration-pilot-foundation/) | Karta projektu, rejestr własności, polityka, macierz testów |
-| **2** | [Konfiguracja repozytorium GitHub](/articles/ai-collaboration-github-repository/) | Mapa źródeł, właściciele, chroniona granica |
+| **2** | [Konfiguracja repozytorium GitHub](/articles/ai-collaboration-github-repository/) | Mapa źródeł, właściciele, chroniona granica · [Ustal właściciela na podstawie gałęzi bazowej](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Adaptery agenta i Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptery, manifest, kontrola zaufanej podstawy |
 | **4** | [Wkład przez przeglądarkę](/articles/ai-collaboration-github-browser-workflow/) | Zgłoszenie, sprawdzony PR, przekazanie dla osoby bez kodu |
 | **5** | [Konfiguracja Confluence i Jira](/articles/ai-collaboration-confluence-jira-setup/) | Strony własności i dowody uprawnień |

@@ -1,10 +1,10 @@
 ---
-title: "Colaborare AI în GitHub: limitele depozitului și ale revizuirii"
+title: "Colaborare AI în GitHub: Responsabilii depozitului și dovezile de revizuire"
 date: 2026-10-01
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Construiește o hartă a surselor, stabilește proprietarii fișierelor și protejează limita de publicare pentru contribuțiile AI revizuite."
+description: "Identifică responsabilul codului în GitHub și verifică aprobarea modificărilor finale. Construiește o hartă a surselor, stabilește proprietarii fișierelor și protejează limita de publicare pentru contribuțiile AI revizuite."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "depozit GitHub", "protecția ramurilor", "CODEOWNERS", "hartă a surselor", "revizuire pull request", "controale de publicare"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -103,11 +103,17 @@ PY
 
 **Mai multe nume pe aceeași linie nu cer aprobarea tuturor proprietarilor enumerați.** GitHub acceptă aprobarea unui singur proprietar eligibil pentru calea respectivă. Folosește proprietari diferiți pentru căile cerințelor și runbookului. Pilotul cere și atestări de la proprietarii produsului și operațiunilor, asociate propunerii finale.
 
+### Identifică proprietarul din ramura de bază {#find-code-owner-from-base-branch}
+
+În cazul dat, o cerere de integrare modifică `docs/policy.md` și propune un nou responsabil pentru fișier. În ramura protejată `main`, fișierul `.github/CODEOWNERS` îl indică încă pe responsabilul curent al politicii. GitHub folosește fișierul din ramura de bază pentru a solicita revizuirea de către responsabilul codului.
+
+Revizuiește schimbarea responsabilului într-o cerere separată. Pentru editarea politicii, consemnează commitul de bază, regula aplicabilă, rolul evaluatorului și commitul final al propunerii. Cere responsabilului curent al politicii să revizuiască modificările finale. [Ghidul GitHub despre responsabilii codului](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Protejează publicarea
 
 1. **Deschide Settings, Branches** și adaugă o regulă de protecție pentru **`main`**. Folosește consecvent această protecție a ramurii în exercițiu, fără să o combini cu rulesets.
 2. **Cere un pull request,** două aprobări și revizuirea code owners.
-3. **Respinge aprobările învechite** după commituri noi și cere rezolvarea conversațiilor.
+3. **Anulează aprobările devenite vechi** când se schimbă diferențele din propunere și impune rezolvarea discuțiilor.
 4. **Activează opțiunea de interzicere a ocolirii setărilor de mai sus.** Păstrează dezactivate force push și ștergerea.
 5. **Adaugă verificarea de consistență** după prima rulare în modulul următor. Cere ca ramurile să fie actualizate înainte de merge.
 

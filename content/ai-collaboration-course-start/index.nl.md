@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Les | Artefact voor de deelnemer |
 |---|---|---|
 | **1** | [Stichting van de pilot](/articles/ai-collaboration-pilot-foundation/) | Handvest, bevoegdheidsregister, beleid, testmatrix |
-| **2** | [GitHub-repository inrichten](/articles/ai-collaboration-github-repository/) | Bronkaart, eigenaren, beschermde grens |
+| **2** | [GitHub-repository inrichten](/articles/ai-collaboration-github-repository/) | Bronkaart, eigenaren, beschermde grens · [Bepaal de eigenaar vanuit de doelbranch](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Agentadapters en Actions](/articles/ai-collaboration-github-agents-actions/) | Adapters, manifest, controle op vertrouwde basis |
 | **4** | [Bijdragen in de browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, beoordeelde PR, overdracht voor niet-programmeurs |
 | **5** | [Confluence en Jira inrichten](/articles/ai-collaboration-confluence-jira-setup/) | Bevoegdheidspagina's en bewijs van machtigingen |

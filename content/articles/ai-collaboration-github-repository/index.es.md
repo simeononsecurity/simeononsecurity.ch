@@ -1,10 +1,10 @@
 ---
-title: "Colaboración de IA en GitHub: límites del repositorio y de la revisión"
+title: "Colaboración de IA en GitHub: Propietarios del repositorio y evidencia de revisión"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Crea un mapa de fuentes basado en GitHub, asigna propietarios de archivos y establece un límite de publicación protegido para contribuciones de IA revisadas."
+description: "Identifica al propietario del código en GitHub y comprueba la aprobación de los cambios finales. Crea un mapa de fuentes basado en GitHub, asigna propietarios de archivos y establece un límite de publicación protegido para contribuciones de IA revisadas."
 genre: ["Inteligencia artificial", "Colaboración de equipos", "Ingeniería de software"]
 tags: ["curso de colaboración de IA", "repositorio de GitHub", "protección de ramas", "CODEOWNERS", "mapa de fuentes", "revisión de pull requests", "controles de publicación"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -104,11 +104,17 @@ PY
 
 **Varios nombres en una línea no requieren la aprobación de todos.** GitHub acepta la aprobación de un propietario elegible para la ruta correspondiente. Usa propietarios designados distintos para las rutas de requisitos y procedimientos. El piloto también requiere declaraciones de producto y operaciones vinculadas a la propuesta final.
 
+### Identificar al propietario en la rama base {#find-code-owner-from-base-branch}
+
+En el caso proporcionado, una solicitud de cambios modifica `docs/policy.md` y propone un nuevo propietario para el archivo. La rama protegida `main` sigue identificando al responsable actual de la política en `.github/CODEOWNERS`. GitHub usa el archivo de la rama base para solicitar la revisión del propietario del código.
+
+Revisa el cambio de propietario en otra solicitud. Para el cambio de política, registra el commit base, la regla aplicable, el rol del revisor y el commit final de la propuesta. Pide al responsable actual de la política que revise los cambios finales. [Guía de GitHub sobre propietarios del código](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-and-forks)
+
 ## Proteger la publicación
 
 1. **Abre Settings, Branches** y añade una regla de protección de ramas para **`main`**. Usa la ruta de protección de ramas de forma coherente en lugar de mezclarla con rulesets durante este ejercicio.
 2. **Exige una pull request**, dos revisiones aprobatorias y una revisión de los propietarios del código.
-3. **Descarta las aprobaciones obsoletas** después de nuevos commits y exige resolver las conversaciones.
+3. **Descarta las aprobaciones obsoletas** cuando cambien las diferencias de la propuesta y exige resolver las conversaciones.
 4. **Activa No permitir omitir las configuraciones anteriores.** Mantén desactivadas las subidas forzadas y la eliminación.
 5. **Añade la comprobación de consistencia** después de su primera ejecución en el módulo siguiente. Exige que las ramas estén actualizadas antes de fusionarlas.
 

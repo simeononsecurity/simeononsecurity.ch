@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Lesson | Reader artifact |
 |---|---|---|
 | **1** | [Pilot Foundation](/articles/ai-collaboration-pilot-foundation/) | Charter, authority register, policy, test matrix |
-| **2** | [GitHub Repository Setup](/articles/ai-collaboration-github-repository/) | Source map, owners, protected boundary |
+| **2** | [GitHub Repository Setup](/articles/ai-collaboration-github-repository/) | Source map, owners, protected boundary · [Find the owner from the base branch](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Agent Adapters and Actions](/articles/ai-collaboration-github-agents-actions/) | Adapters, manifest, trusted-base check |
 | **4** | [Browser Contributions](/articles/ai-collaboration-github-browser-workflow/) | Issue, reviewed PR, non-coder handoff |
 | **5** | [Confluence and Jira Setup](/articles/ai-collaboration-confluence-jira-setup/) | Authority pages and permission evidence |

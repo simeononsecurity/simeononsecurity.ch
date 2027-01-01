@@ -79,7 +79,7 @@ coverCaption: ""
 | # | Leçon | Artefact du lecteur |
 |---|---|---|
 | **1** | [Fondation du pilote](/articles/ai-collaboration-pilot-foundation/) | Charte, registre d'autorité, politique, matrice de tests |
-| **2** | [Configuration du dépôt GitHub](/articles/ai-collaboration-github-repository/) | Carte des sources, propriétaires, périmètre protégé |
+| **2** | [Configuration du dépôt GitHub](/articles/ai-collaboration-github-repository/) | Carte des sources, propriétaires, périmètre protégé · [Identifier le propriétaire depuis la branche de base](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Adaptateurs d'agent et Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptateurs, manifeste, contrôle de base de confiance |
 | **4** | [Contributions dans le navigateur](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revue, passation pour non-codeur |
 | **5** | [Installation de Confluence et Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pages d'autorité et preuves de permissions |
