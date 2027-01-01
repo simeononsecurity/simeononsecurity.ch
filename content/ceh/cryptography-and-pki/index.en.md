@@ -3,7 +3,7 @@ title: "CEH v13: Encryption, PKI, and Cryptographic Recovery Checks"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Practice CEH v13 encryption and PKI. Verify advisory fixes, signing key recovery, and encrypted archive restoration."
+description: "Practice CEH v13 encryption and PKI. Verify advisory mitigations, failover, key recovery, and archive restoration."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -138,6 +138,14 @@ A remediation ticket says **updated**. Ask which protection changed and which ev
 | A specific signing key is confirmed compromised | The affected key identifier, removal of its authorization for new releases, and a passing release under the replacement key. Use separate evidence to assess historical releases. |
 
 **Practice.** An advisory names a fixed library build. The ticket shows a new signing certificate, and the service inventory lists the fixed package. The running process version is unknown. Keep the finding open and ask for the running build and the approved verification result. A certificate renewal establishes a different change.
+
+### Track a temporary mitigation through failover {#track-temporary-cryptographic-mitigation}
+
+A fictional **vendor advisory** lists verifier build `V7.1` as affected and `V7.2` as fixed. While the standby awaits an update, the change owner approves keeping its affected verifier out of service until 20:00 UTC. At 19:50 UTC, the primary reports a running `V7.2` build and passes the vendor’s verification check. The standby reports `V7.1`. Its isolation is verified, but a recovery runbook still lists the standby as an approved failover target.
+
+**Record both decisions.** The primary meets the closure requirements. The standby has a verified temporary mitigation and an open remediation record. Ask the recovery owner to correct the runbook before relying on it. If the approval expires while remediation is pending, keep the standby out of service and escalate to the change owner for a new decision.
+
+**Retest before restoring failover.** Require the running fixed build, a passing vendor verification result, and a passing rehearsal on the approved failover path. Retain the advisory revision, mitigation owner, expiry and rehearsal result. [NIST guidance on enterprise patch management](https://csrc.nist.gov/pubs/sp/800/40/r4/final)
 
 ### Reconcile a revised advisory with local policy {#reconcile-advisory-and-local-policy}
 
