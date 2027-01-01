@@ -46,7 +46,7 @@ De woorden rond profielen hebben precieze betekenissen. Gebruik de onderstaande 
 | Term | Betekenis |
 |---|---|
 | **profiel** | Een persistente Hermes-thuisbasis met eigen configuratie, sleutels, geheugen, sessies, skills, cron en status |
-| **agent** | De live assistent die een profiel gebruikt. De productnaam is Hermes Agent |
+| **agent** | De actieve assistent die een profiel gebruikt. Hermes Agent is de naam van het product |
 | **Bot** | Een profiel dat in de Bot Mode-rooster verschijnt met een avatar en een vastgezette chat |
 | **messaging-bot** | Een Telegram-, Discord- of Slack-account dat via zijn bottoken aan de gateway is gekoppeld |
 | **subagent** | Een `delegate_task`-kind met een verse conversatie, gestart voor een redeneersubtaak |

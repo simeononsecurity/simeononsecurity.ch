@@ -26,7 +26,7 @@ Le modèle **OSI (interconnexion de systèmes ouverts)** est un cadre conceptuel
 
 {{< youtube id="G7aVKgGUe9c" >}}
 
-1. **Couche 1 - Physique** : La couche physique traite de la transmission et de la réception de flux de bits bruts sur des supports physiques tels que des fils de cuivre, des câbles à fibres optiques ou des connexions sans fil.
+1. **Couche 1 - Physique** : La couche physique transmet et reçoit les signaux qui représentent les bits. Selon le milieu, ces signaux sont électriques sur le cuivre, lumineux dans la fibre optique ou radio sur une liaison sans fil.
 
 2. **Couche 2 - Liaison de données** : La couche liaison de données transporte les trames entre des interfaces réseau directement reliées. Les récepteurs Ethernet utilisent la séquence de contrôle de trame pour détecter les altérations et rejettent les trames qui échouent au contrôle.
 
