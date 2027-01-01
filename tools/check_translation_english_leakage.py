@@ -2323,11 +2323,13 @@ def markdown_structure_differences(
 
 
 TABLE_SHARED_TERMS = {
-    "ca": {"component", "cost", "model"},
-    "fr": {"action", "description", "performance", "test"},
+    "ca": {"component", "control", "cost", "model"},
+    "de": {"situation"},
+    "es": {"control"},
+    "fr": {"action", "description", "performance", "question", "situation", "test"},
     "nl": {"model"},
     "pl": {"model", "test"},
-    "ro": {"cost", "model", "test"},
+    "ro": {"control", "cost", "model", "test"},
 }
 TABLE_FIXED_NAMES = {
     "amp for networks",

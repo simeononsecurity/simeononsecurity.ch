@@ -1294,6 +1294,24 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 1: responsive assistant"],
         )
 
+    def test_accepts_reviewed_course_table_cognates_only_as_complete_labels(self):
+        examples = (
+            ("ca", "Control"), ("de", "Situation"), ("es", "Control"),
+            ("fr", "Question"), ("fr", "Situation"), ("ro", "Control"),
+        )
+        for locale, label in examples:
+            with self.subTest(locale=locale, label=label):
+                table = f"| {label} | {label} to review |\n| --- | --- |\n"
+                self.assertEqual(
+                    copied_english_table_cells(table, table, locale),
+                    [f"table 1, row 1, cell 2: {label.lower()} to review"],
+                )
+                self.assertEqual(
+                    copied_english_table_cells(table, table, "ja"),
+                    [f"table 1, row 1, cell 1: {label.lower()}",
+                     f"table 1, row 1, cell 2: {label.lower()} to review"],
+                )
+
     def test_accepts_cost_as_a_shared_catalan_and_romanian_table_word(self):
         table = "| Cost |\n| --- |\n"
         self.assertEqual(copied_english_table_cells(table, table, "ca"), [])

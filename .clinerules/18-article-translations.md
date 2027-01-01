@@ -928,9 +928,11 @@ systems” and “context window” while preserving ATS.
 - Keep `GitHub Enterprise Server` and `Plex Media Server` in comparisons.
   Translate `GitHub Enterprise Server Settings`, `Plex Media Server Settings`
   and generic headings such as `Total certifications`.
-- Exempt only exact standalone Catalan `Component`, Catalan and Romanian
-  `Cost`, and French `Performance`. Translate longer English labels such as
-  `Component description` and `Cost per user`.
+- Use `TABLE_SHARED_TERMS` only for complete labels shared by the target
+  language. Preserve `Control` in Catalan, Spanish and Romanian,
+  `Situation` in German and French, and `Question` in French.
+  Translate longer English cells such as `Control requirements` and
+  `Question to review`.
 
 ### CI scope and blocking criteria
 
