@@ -1,7 +1,7 @@
 ---
 title: "Podstawowe zasady i zalecenia dotyczące wzmacniania systemu Linux"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Zapoznaj się z podstawowymi zaleceniami i zaleceniami dotyczącymi zabezpieczania systemu Linux, w tym aktualizacji, korzystania z zapór ogniowych, włączania SELinux lub AppArmor, konfigurowania zasad haseł i monitorowania dzienników systemowych."
@@ -170,17 +170,7 @@ Jeśli SELinux nie jest zainstalowany, można go zainstalować za pomocą nastę
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Aby włączyć SELinux, należy edytować plik **/etc/selinux/config** i ustawić zmienną **SELINUX** na **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Zmień SELINUX=wymuszanie**
-```
-SELINUX=enforcing
-```
-
-Zapisz i zamknij plik, używając kombinacji klawiszy CTRL+X i Y, a następnie Enter, po czym uruchom ponownie system.
+Sprawdź bieżący tryb poleceniem `sestatus`, zanim zmienisz `/etc/selinux/config`. Jeśli SELinux był wyłączony, skorzystaj z [instrukcji Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) dla swojej wersji. Uruchom system w trybie zezwalającym i ponownie oznacz pliki etykietami. Zaplanuj ponowne uruchomienie i etykietowanie w oknie serwisowym. Potem przejrzyj odmowy dostępu SELinux i sprawdź usługi w trybie zezwalającym. Usuń problemy przed ustawieniem `SELINUX=enforcing` dla kolejnych uruchomień. Ponownie wykonaj `sestatus` i sprawdź działanie usług.
 
 #### Włączanie AppArmor dla systemów opartych na Ubuntu
 
@@ -284,7 +274,7 @@ W przypadku większych lub bardziej złożonych systemów przydatne może być u
 Przykłady narzędzi do zarządzania logami dla systemu Linux obejmują:
 
 - **Logwatch**: proste narzędzie do analizy logów, które zapewnia codzienne e-mailowe podsumowania logów systemowych
-- Logrotate**: narzędzie, które automatycznie rotuje i kompresuje pliki logów w celu zaoszczędzenia miejsca na dysku.
+- **Logrotate**: narzędzie, które automatycznie rotuje i kompresuje pliki logów w celu zaoszczędzenia miejsca na dysku.
 - **ELK stack**: popularne narzędzie do zarządzania logami o otwartym kodzie źródłowym, które łączy Elasticsearch, Logstash i Kibana w celu zapewnienia możliwości monitorowania i analizy logów w czasie rzeczywistym.
 
 Pamiętaj, aby regularnie przeglądać i analizować dzienniki systemowe, aby wykrywać i reagować na potencjalne zagrożenia bezpieczeństwa w odpowiednim czasie.

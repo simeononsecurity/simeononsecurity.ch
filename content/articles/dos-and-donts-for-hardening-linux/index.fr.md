@@ -1,7 +1,7 @@
 ---
 title: "Ce qu'il faut faire et ne pas faire pour durcir votre système Linux"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez les choses essentielles à faire et à ne pas faire pour renforcer votre système Linux, y compris la mise à jour, l'utilisation de pare-feu, l'activation de SELinux ou AppArmor, la configuration de politiques de mot de passe et la surveillance des journaux du système."
@@ -170,17 +170,7 @@ Si SELinux n'est pas installé, vous pouvez l'installer à l'aide de la commande
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Pour activer SELinux, vous devez éditer le fichier **/etc/selinux/config** et définir la variable **SELINUX** sur **enforcing** :
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Changez SELINUX=renforçant**
-```
-SELINUX=enforcing
-```
-
-Enregistrez et quittez le fichier en utilisant les touches CTRL+X et Y, puis entrez, et redémarrez votre système.
+Vérifiez le mode actuel avec `sestatus` avant de modifier `/etc/selinux/config`. Si SELinux était désactivé, suivez [les instructions de Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) pour votre version afin de démarrer en mode permissif et de réétiqueter le système de fichiers. Planifiez le redémarrage et le réétiquetage pendant une fenêtre de maintenance. Après le réétiquetage, examinez les refus SELinux et testez vos services en mode permissif. Corrigez les problèmes avant de définir `SELINUX=enforcing` pour les prochains démarrages. Relancez ensuite `sestatus` et vérifiez le fonctionnement des services.
 
 #### Activation d'AppArmor pour les systèmes basés sur Ubuntu
 
@@ -284,8 +274,8 @@ Pour les systèmes plus importants ou plus complexes, il peut être utile d'util
 Voici quelques exemples d'outils de gestion de journaux pour Linux :
 
 - **Logwatch** : un outil simple d'analyse des journaux qui fournit des résumés quotidiens par courrier électronique des journaux du système.
-- Logrotate** : un outil qui effectue automatiquement la rotation et la compression des fichiers journaux pour économiser de l'espace disque.
-- ELK stack** : un outil de gestion de journaux open-source populaire qui combine Elasticsearch, Logstash et Kibana pour fournir des capacités de surveillance et d'analyse des journaux en temps réel.
+- **Logrotate** : un outil qui effectue automatiquement la rotation et la compression des fichiers journaux pour économiser de l'espace disque.
+- **ELK stack** : un outil de gestion de journaux open-source populaire qui combine Elasticsearch, Logstash et Kibana pour fournir des capacités de surveillance et d'analyse des journaux en temps réel.
 
 N'oubliez pas d'examiner et d'analyser régulièrement les journaux de votre système afin de détecter les menaces de sécurité potentielles et d'y répondre à temps.
 

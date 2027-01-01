@@ -1,7 +1,7 @@
 ---
 title: "Què cal fer i què evitar per reforçar el vostre sistema Linux"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Guia per reforçar Linux amb actualitzacions, tallafocs, SELinux o AppArmor, polítiques de contrasenyes i supervisió dels registres."
@@ -170,17 +170,7 @@ Si SELinux no està instal·lat, podeu instal·lar-lo amb aquesta ordre:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Per activar SELinux, editeu el fitxer **/etc/selinux/config** i establiu el valor **enforcing** a la variable **SELINUX**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Canvieu SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-Deseu el fitxer i sortiu-ne amb CTRL+X, després Y i Enter; a continuació, reinicieu el sistema.
+Comprova el mode actual amb `sestatus` abans d’editar `/etc/selinux/config`. Si SELinux estava desactivat, segueix [les instruccions de Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) per a la teva versió. Arrenca en mode permissiu i torna a etiquetar el sistema de fitxers. Programa el reinici i el reetiquetatge dins una finestra de manteniment. Després, revisa les denegacions de SELinux i prova els serveis en mode permissiu. Resol els problemes abans de configurar `SELINUX=enforcing` per als arrencaments posteriors. Torna a executar `sestatus` i comprova els serveis.
 
 #### Activar AppArmor en sistemes basats en Ubuntu
 

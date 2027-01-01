@@ -1,7 +1,7 @@
 ---
 title: "أهم ما ينبغي فعله وما يجب تجنبه لتقوية نظام Linux"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "إرشادات لتقوية Linux تشمل التحديثات وجدران الحماية وSELinux أو AppArmor وسياسات كلمات المرور ومراقبة السجلات."
@@ -170,17 +170,7 @@ sestatus
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-لتفعيل SELinux، عدّل ملف **/etc/selinux/config** واضبط المتغير **SELINUX** على **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**غيّر SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-احفظ الملف واخرج منه باستخدام CTRL+X ثم Y ثم Enter، وبعد ذلك أعد تشغيل النظام.
+تحقق من الوضع الحالي باستخدام `sestatus` قبل تعديل `/etc/selinux/config`. إذا كان SELinux معطلًا، فاتبع [تعليمات Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) لإصدارك. أقلِع في الوضع المتساهل وأعد وسم نظام الملفات. حدّد نافذة صيانة لإعادة التشغيل وإعادة الوسم. بعد ذلك، راجع حالات رفض الوصول في SELinux واختبر الخدمات في الوضع المتساهل. أصلح المشكلات قبل ضبط `SELINUX=enforcing` لمرات الإقلاع التالية. شغّل `sestatus` مرة أخرى وتحقق من عمل الخدمات.
 
 #### تفعيل AppArmor في الأنظمة المبنية على Ubuntu
 

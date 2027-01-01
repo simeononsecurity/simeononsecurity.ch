@@ -1,7 +1,7 @@
 ---
 title: "Linux ਸਿਸਟਮ ਦੀ ਸੁਰੱਖਿਆ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਕੀ ਕਰਨਾ ਹੈ ਅਤੇ ਕੀ ਨਹੀਂ"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Linux ਸੁਰੱਖਿਆ ਲਈ ਅੱਪਡੇਟ, ਫਾਇਰਵਾਲ, SELinux ਜਾਂ AppArmor, ਪਾਸਵਰਡ ਨੀਤੀ ਅਤੇ ਲੌਗ ਨਿਗਰਾਨੀ ਬਾਰੇ ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼।"
@@ -170,17 +170,7 @@ sestatus
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-SELinux ਚਾਲੂ ਕਰਨ ਲਈ **/etc/selinux/config** ਫਾਈਲ ਸੋਧੋ ਅਤੇ **SELINUX** ਵੇਰੀਏਬਲ ਨੂੰ **enforcing** ਤੇ ਸੈੱਟ ਕਰੋ:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**SELINUX=enforcing ਬਦਲੋ**
-```
-SELINUX=enforcing
-```
-
-ਫਾਈਲ ਸੰਭਾਲ ਕੇ ਬਾਹਰ ਨਿਕਲਣ ਲਈ CTRL+X, ਫਿਰ Y ਅਤੇ Enter ਦਬਾਓ, ਫਿਰ ਸਿਸਟਮ ਰੀਬੂਟ ਕਰੋ।
+`/etc/selinux/config` ਸੋਧਣ ਤੋਂ ਪਹਿਲਾਂ `sestatus` ਨਾਲ ਮੌਜੂਦਾ ਮੋਡ ਵੇਖੋ। ਜੇ SELinux ਬੰਦ ਸੀ ਤਾਂ ਆਪਣੇ ਵਰਜਨ ਲਈ [Red Hat ਦੀਆਂ ਹਦਾਇਤਾਂ](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) ਵੇਖੋ। ਆਗਿਆਕਾਰੀ ਮੋਡ ਵਿੱਚ ਬੂਟ ਕਰੋ ਅਤੇ ਫ਼ਾਈਲ ਸਿਸਟਮ ਨੂੰ ਮੁੜ ਲੇਬਲ ਕਰੋ। ਮੁੜ ਚਾਲੂ ਕਰਨ ਅਤੇ ਲੇਬਲ ਲਗਾਉਣ ਲਈ ਰੱਖ-ਰਖਾਅ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰੋ। ਫਿਰ ਆਗਿਆਕਾਰੀ ਮੋਡ ਵਿੱਚ ਹੀ SELinux ਵੱਲੋਂ ਪਹੁੰਚ ਰੱਦ ਹੋਣ ਦੇ ਰਿਕਾਰਡ ਵੇਖੋ ਅਤੇ ਸੇਵਾਵਾਂ ਪਰਖੋ। ਅਗਲੇ ਬੂਟਾਂ ਲਈ `SELINUX=enforcing` ਲਗਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਮੱਸਿਆਵਾਂ ਹੱਲ ਕਰੋ। `sestatus` ਦੁਬਾਰਾ ਚਲਾਓ ਅਤੇ ਸੇਵਾਵਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।
 
 #### Ubuntu-ਆਧਾਰਿਤ ਸਿਸਟਮਾਂ ਉੱਤੇ AppArmor ਚਾਲੂ ਕਰਨਾ
 

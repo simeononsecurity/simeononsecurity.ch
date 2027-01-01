@@ -1,7 +1,7 @@
 ---
 title: "Linuxシステムのハードニングに欠かせない「やるべきこと」と「やってはいけないこと」。"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "アップデート、ファイアウォールの使用、SELinuxやAppArmorの有効化、パスワードポリシーの設定、システムログの監視など、Linuxシステムの堅牢化に不可欠な「やるべきこと」と「避けるべきこと」を学ぶことができます。"
@@ -22,7 +22,7 @@ Linuxは、個人でも企業でもよく使われるオペレーティングシ
 
 #### apt-get を使用した Ubuntu のアップデート
 
-apt-get**を使用してUbuntuシステムを更新するには、ターミナルウィンドウを開き、次のように入力します：
+**apt-get**を使用してUbuntuシステムを更新するには、ターミナルウィンドウを開き、次のように入力します：
 ```bash
 sudo apt-get update
 ```
@@ -38,7 +38,7 @@ sudo apt-get upgrade
 
 ### yumを使ったCentOSのアップデート
 
-yum**を使用してCentOSシステムをアップデートするには、ターミナルウィンドウを開き、次のように入力します：
+**yum**を使用してCentOSシステムをアップデートするには、ターミナルウィンドウを開き、次のように入力します：
 
 ```bash
 sudo yum update
@@ -61,7 +61,7 @@ Linuxシステムのセキュリティと安定性を確保するために、定
 
 #### Ubuntu ベースのシステムにおける ufw のインストールと有効化
 
-ufw**をインストールし、有効にするには、ターミナルウィンドウを開き、次のように入力します：
+**ufw**をインストールし、有効にするには、ターミナルウィンドウを開き、次のように入力します：
 
 ```bash
 sudo apt install ufw -y
@@ -112,7 +112,7 @@ sudo systemctl start firewalld
 
 #### CentOSベースのシステムでfirewalldルールを設定する
 
-firewalld**を有効にしたら、そのルールを設定して、受信および送信トラフィックを許可またはブロックすることができます。以下はその例です：
+**firewalld**を有効にしたら、そのルールを設定して、受信および送信トラフィックを許可またはブロックすることができます。以下はその例です：
 
 SSH トラフィック（ポート 22）の着信を許可する場合：
 
@@ -170,17 +170,7 @@ SELinuxがインストールされていない場合は、以下のコマンド�
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-SELinuxを有効にするには、**/etc/selinux/config**ファイルを編集して、**SELINUX**変数を**enforcing**に設定する必要があります：
-
-```bash
-sudo nano /etc/selinux/config
-```
-**SELINUX=enforcingに変更する**。
-```
-SELINUX=enforcing
-```
-
-CTRL+XとY、そしてEnterでファイルを保存して終了し、システムを再起動します。
+`/etc/selinux/config` を編集する前に、`sestatus` で現在のモードを確認します。SELinux が無効だった場合は、対象バージョンの [Red Hat の手順](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) に従い、許容モードで起動してファイルシステムのラベルを付け直します。再起動とラベルの付け直しはメンテナンス時間内に行ってください。作業後も許容モードのまま SELinux のアクセス拒否を確認し、サービスをテストします。問題を解消してから、次回以降の起動用に `SELINUX=enforcing` を設定します。設定後は `sestatus` を再実行し、サービスが動作することを確認します。
 
 #### UbuntuベースのシステムでAppArmorを有効にする
 
@@ -222,7 +212,7 @@ SELinuxまたはAppArmorを有効にすると、それらのポリシーを設�
 
 #### Ubuntu でのパスワードポリシーの設定
 
-Ubuntu でパスワードポリシーを構成するには、**pam_pwquality** モジュールを使用できます。このモジュールは、パスワードポリシーの実施に使用できるパスワード強度チェックのセットを提供します。pam_pwquality**モジュールをインストールするには、ターミナルウィンドウを開き、次のように入力します：
+Ubuntu でパスワードポリシーを構成するには、**pam_pwquality** モジュールを使用できます。このモジュールは、パスワードポリシーの実施に使用できるパスワード強度チェックのセットを提供します。**pam_pwquality**モジュールをインストールするには、ターミナルウィンドウを開き、次のように入力します：
 
 ```bash
 sudo apt-get install libpam-pwquality
@@ -283,9 +273,9 @@ sudo journalctl --since "1 hour ago"
 
 Linux用のログ管理ツールの例としては、以下のものがあります：
 
-- Logwatch**：システムログのサマリーを毎日電子メールで提供するシンプルなログ分析ツールです。
-- Logrotate**：ログファイルを自動的に回転させ、圧縮してディスクスペースを節約するツール
-- ELKスタック**：Elasticsearch、Logstash、Kibanaを組み合わせたオープンソースのログ管理ツールで、リアルタイムのログ監視と分析機能を提供する。
+- **Logwatch**：システムログのサマリーを毎日電子メールで提供するシンプルなログ分析ツールです。
+- **Logrotate**：ログファイルを自動的に回転させ、圧縮してディスクスペースを節約するツール
+- **ELKスタック**：Elasticsearch、Logstash、Kibanaを組み合わせたオープンソースのログ管理ツールで、リアルタイムのログ監視と分析機能を提供する。
 
 潜在的なセキュリティ脅威をタイムリーに検知し対応するために、システムログを定期的に確認・分析することを忘れないようにしましょう。
 

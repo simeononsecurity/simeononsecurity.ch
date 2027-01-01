@@ -1,7 +1,7 @@
 ---
 title: "Linux सिस्टम को मजबूत बनाने के लिए क्या करें और क्या न करें"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Linux सुरक्षा मार्गदर्शिका: अपडेट, फ़ायरवॉल, SELinux या AppArmor, पासवर्ड नीति और लॉग निगरानी।"
@@ -170,17 +170,7 @@ sestatus
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-SELinux सक्षम करने के लिए **/etc/selinux/config** फ़ाइल संपादित करें और **SELINUX** वेरिएबल का मान **enforcing** रखें:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**SELINUX=enforcing बदलें**
-```
-SELINUX=enforcing
-```
-
-फ़ाइल सहेजें और CTRL+X, फिर Y और Enter दबाकर बाहर निकलें। इसके बाद सिस्टम रीबूट करें।
+`/etc/selinux/config` बदलने से पहले `sestatus` से मौजूदा मोड जाँचें। SELinux बंद था, तो अपने संस्करण के लिए [Red Hat के निर्देश](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) देखें। सिस्टम को अनुमति मोड में शुरू करें और फ़ाइल सिस्टम को फिर से लेबल करें। रीबूट और लेबलिंग के लिए रखरखाव का समय तय करें। बाद में अनुमति मोड में ही SELinux के पहुँच अस्वीकार होने के रिकॉर्ड देखें और सेवाएँ परखें। अगली बार बूट होने के लिए `SELINUX=enforcing` सेट करने से पहले समस्याएँ दूर करें। फिर `sestatus` चलाएँ और सेवाएँ जाँचें।
 
 #### Ubuntu आधारित सिस्टम पर AppArmor सक्षम करना
 

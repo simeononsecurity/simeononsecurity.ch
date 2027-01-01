@@ -1,7 +1,7 @@
 ---
 title: "Essentiële do's en don'ts voor het hardenen van je Linux-systeem"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer de essentiële do's en donts voor het harden van je Linux systeem, inclusief updaten, firewalls gebruiken, SELinux of AppArmor inschakelen, wachtwoordbeleid configureren en systeemlogs controleren."
@@ -170,17 +170,7 @@ Als SELinux niet is geïnstalleerd, kun je het installeren met het volgende comm
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Om SELinux in te schakelen, moet je het bestand **/etc/selinux/config** bewerken en de variabele **SELINUX** instellen op **versterken**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Wijzig SELINUX=dwingend**
-```
-SELINUX=enforcing
-```
-
-Sla het bestand op en sluit het af met CTRL+X en Y en enter.
+Controleer met `sestatus` de huidige modus voordat je `/etc/selinux/config` wijzigt. Was SELinux uitgeschakeld, volg dan [de instructies van Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) voor jouw versie. Start in de permissieve modus en voorzie het bestandssysteem opnieuw van labels. Plan de herstart en het opnieuw labelen in een onderhoudsvenster. Controleer daarna in de permissieve modus welke toegangen SELinux zou weigeren en test de diensten. Los problemen op voordat je `SELINUX=enforcing` instelt voor volgende starts. Voer `sestatus` opnieuw uit en controleer de diensten.
 
 #### AppArmor inschakelen voor op Ubuntu gebaseerde systemen
 
@@ -315,7 +305,7 @@ ______
 
 ## Conclusie
 
-Samenvattend is het harden van je Linux systeem cruciaal om de veiligheid ervan te garanderen en de gegevens die erop staan te beschermen. Door de do's en don'ts in dit artikel te volgen, kun je belangrijke stappen nemen om je systeem te beveiligen en het risico op cyberbedreigingen te verkleinen. Vergeet niet om je systeem altijd up-to-date te houden, een firewall te gebruiken, wachtwoordbeleid in te stellen en systeemlogboeken te controleren. Vermijd het gebruik van zwakke wachtwoorden, het uitschakelen van automatische updates, root SSH-toegang toestaan, onnodige software installeren en verouderde software gebruiken. Met deze best practices in gedachten kun je ervoor zorgen dat je Linux systeem veilig en beschermd blijft.
+Samenvattend is het harden van je Linux systeem cruciaal om de veiligheid ervan te garanderen en de gegevens die erop staan te beschermen. Door de do's en don'ts in dit artikel te volgen, kun je belangrijke stappen nemen om je systeem te beveiligen en het risico op cyberbedreigingen te verkleinen. Vergeet niet om je systeem altijd up-to-date te houden, een firewall te gebruiken, wachtwoordbeleid in te stellen en systeemlogboeken te controleren. Vermijd het gebruik van zwakke wachtwoorden, het uitschakelen van automatische updates, root SSH-toegang toestaan, onnodige software installeren en verouderde software gebruiken. Met deze aanbevelingen in gedachten kun je ervoor zorgen dat je Linux systeem veilig en beschermd blijft.
 
 ## Referenties:
 

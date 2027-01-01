@@ -1,7 +1,7 @@
 ---
 title: "Essential Do's and Don'ts for Hardening Your Linux System"
 date: 2023-02-28
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Linux hardening guidance covering updates, firewalls, SELinux or AppArmor, password policy, and log monitoring."
@@ -18,7 +18,7 @@ Linux is a popular operating system used by individuals and businesses alike. Wh
 
 ### Keep your system updated
 
-Keeping your [Linux](https://simeononsecurity.com/articles/how-do-i-learn-linux/) system up-to-date is crucial for maintaining its security. Regular updates help fix security vulnerabilities and bugs, ensuring that your system remains secure against potential attacks. Here are some examples of how to update your Linux system using the **apt-get** or **yum** package manager:
+Keeping your [Linux system](https://simeononsecurity.com/articles/how-do-i-learn-linux/) up-to-date is crucial for maintaining its security. Regular updates help fix security vulnerabilities and bugs, ensuring that your system remains secure against potential attacks. Here are some examples of how to update your Linux system using the **apt-get** or **yum** package manager:
 
 #### Updating Ubuntu using apt-get
 
@@ -170,17 +170,7 @@ If SELinux isn't installed, you can install it using the following command:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-To enable SELinux, you need to edit the **/etc/selinux/config** file and set the **SELINUX** variable to **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Change SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-Save and exit the file, using CTRL+X and Y then enter, then reboot your system.
+Check the current mode with `sestatus` before editing `/etc/selinux/config`. If SELinux was disabled, follow [Red Hat’s instructions](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) for your version to start in permissive mode and relabel the file system. Schedule the reboot and relabeling in a maintenance window. Once relabeling finishes, review SELinux denials and test your services while still in permissive mode. Correct any problems before setting `SELINUX=enforcing` for subsequent boots. After the change, run `sestatus` again and check that services still work.
 
 #### Enabling AppArmor for Ubuntu Based Systems
 

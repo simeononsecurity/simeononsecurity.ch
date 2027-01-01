@@ -1,7 +1,7 @@
 ---
 title: "আপনার Linux সিস্টেম সুরক্ষিত করার করণীয় ও বর্জনীয়"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Linux সিস্টেম সুরক্ষার নির্দেশিকা: আপডেট, ফায়ারওয়াল, SELinux বা AppArmor, পাসওয়ার্ড নীতি এবং লগ পর্যবেক্ষণ।"
@@ -170,17 +170,7 @@ SELinux ইনস্টল না থাকলে নিচের কমান�
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-SELinux চালু করতে **/etc/selinux/config** ফাইল সম্পাদনা করে **SELINUX** ভেরিয়েবলের মান **enforcing** করুন:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**SELINUX=enforcing সেট করুন**
-```
-SELINUX=enforcing
-```
-
-CTRL+X, তারপর Y ও Enter চেপে ফাইল সংরক্ষণ করে বেরিয়ে আসুন, এরপর সিস্টেম রিবুট করুন।
+`/etc/selinux/config` সম্পাদনার আগে `sestatus` দিয়ে বর্তমান মোড দেখুন। SELinux নিষ্ক্রিয় থাকলে আপনার সংস্করণের জন্য [Red Hat-এর নির্দেশনা](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) অনুসরণ করুন। অনুমতিমূলক মোডে চালু করে ফাইল সিস্টেমে নতুন করে লেবেল দিন। রক্ষণাবেক্ষণের সময়ে পুনরায় চালু ও লেবেল দেওয়ার কাজ রাখুন। পরে অনুমতিমূলক মোডেই SELinux-এর প্রবেশ প্রত্যাখ্যান পর্যালোচনা এবং পরিষেবাগুলো পরীক্ষা করুন। পরবর্তী বুটের জন্য `SELINUX=enforcing` সেট করার আগে সমস্যাগুলো ঠিক করুন। আবার `sestatus` চালিয়ে পরিষেবাগুলো চলছে কি না দেখুন।
 
 #### Ubuntu-ভিত্তিক সিস্টেমে AppArmor চালু করা
 

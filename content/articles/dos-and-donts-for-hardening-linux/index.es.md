@@ -1,7 +1,7 @@
 ---
 title: "Qué hacer y qué no hacer para reforzar su sistema Linux"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprenda lo que debe y no debe hacer para reforzar su sistema Linux, incluidas las actualizaciones, el uso de cortafuegos, la activación de SELinux o AppArmor, la configuración de políticas de contraseñas y la supervisión de los registros del sistema."
@@ -170,17 +170,7 @@ Si SELinux no está instalado, puede instalarlo utilizando el siguiente comando:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Para activar SELinux, necesitas editar el archivo **/etc/selinux/config** y establecer la variable **SELINUX** a **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Cambiar SELINUX=obligatorio**
-```
-SELINUX=enforcing
-```
-
-Guarde y salga del archivo, usando CTRL+X e Y luego enter, luego reinicie su sistema.
+Compruebe el modo actual con `sestatus` antes de editar `/etc/selinux/config`. Si SELinux estaba deshabilitado, siga [las instrucciones de Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) para su versión. Arranque en modo permisivo y vuelva a etiquetar el sistema de archivos. Programe el reinicio y el reetiquetado en una ventana de mantenimiento. Después, revise las denegaciones de SELinux y pruebe los servicios en modo permisivo. Corrija los problemas antes de configurar `SELINUX=enforcing` para los arranques posteriores. Ejecute `sestatus` de nuevo y compruebe los servicios.
 
 #### Activación de AppArmor para sistemas basados en Ubuntu
 
@@ -284,8 +274,8 @@ Para sistemas más grandes o complejos, puede ser útil utilizar una herramienta
 Algunos ejemplos de herramientas de gestión de registros para Linux son:
 
 - **Logwatch**: una sencilla herramienta de análisis de registros que proporciona resúmenes diarios por correo electrónico de los registros del sistema.
-- Logrotate**: una herramienta que rota y comprime automáticamente los archivos de registro para conservar espacio en disco.
-- ELK stack**: una popular herramienta de gestión de registros de código abierto que combina Elasticsearch, Logstash y Kibana para proporcionar capacidades de monitorización y análisis de registros en tiempo real.
+- **Logrotate**: una herramienta que rota y comprime automáticamente los archivos de registro para conservar espacio en disco.
+- **ELK stack**: una popular herramienta de gestión de registros de código abierto que combina Elasticsearch, Logstash y Kibana para proporcionar capacidades de monitorización y análisis de registros en tiempo real.
 
 Recuerde revisar y analizar regularmente los registros de su sistema para detectar y responder a las posibles amenazas de seguridad de manera oportuna.
 

@@ -1,7 +1,7 @@
 ---
 title: "Что следует и чего не следует делать для защиты системы Linux"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Рекомендации по защите Linux: обновления, брандмауэр, SELinux или AppArmor, политика паролей и мониторинг журналов."
@@ -170,17 +170,7 @@ sestatus
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Чтобы включить SELinux, измените файл **/etc/selinux/config** и задайте для переменной **SELINUX** значение **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Измените значение на SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-Сохраните файл и выйдите, нажав CTRL+X, затем Y и Enter. После этого перезагрузите систему.
+Перед изменением `/etc/selinux/config` проверьте текущий режим командой `sestatus`. Если SELinux был отключен, следуйте [инструкции Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) для вашей версии. Загрузитесь в разрешительном режиме и обновите метки файловой системы. Запланируйте перезагрузку и обновление меток в окно обслуживания. После этого проверьте отказы SELinux и работу служб в разрешительном режиме. Устраните проблемы перед установкой `SELINUX=enforcing` для последующих загрузок. Снова выполните `sestatus` и проверьте службы.
 
 #### Включение AppArmor в системах на базе Ubuntu
 

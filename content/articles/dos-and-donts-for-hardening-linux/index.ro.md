@@ -1,7 +1,7 @@
 ---
 title: "Ce să faci și ce să nu faci pentru securizarea sistemului Linux"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Recomandări de securizare Linux despre actualizări, firewall, SELinux sau AppArmor, politica parolelor și monitorizarea jurnalelor."
@@ -170,17 +170,7 @@ Dacă SELinux nu este instalat, instalați-l cu:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Pentru a activa SELinux, editați fișierul **/etc/selinux/config** și setați variabila **SELINUX** la **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Schimbați SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-Salvați fișierul și ieșiți cu CTRL+X, apoi Y și Enter. Reporniți sistemul.
+Verifică modul curent cu `sestatus` înainte să editezi `/etc/selinux/config`. Dacă SELinux era dezactivat, urmează [instrucțiunile Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) pentru versiunea ta. Pornește în modul permisiv și reetichetează sistemul de fișiere. Programează repornirea și reetichetarea într-o fereastră de mentenanță. Apoi analizează refuzurile SELinux și testează serviciile în modul permisiv. Remediază problemele înainte de a seta `SELINUX=enforcing` pentru pornirile următoare. Rulează din nou `sestatus` și verifică serviciile.
 
 #### Activarea AppArmor pe sistemele bazate pe Ubuntu
 

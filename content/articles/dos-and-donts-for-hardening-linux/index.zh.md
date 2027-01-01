@@ -1,7 +1,7 @@
 ---
 title: "Linux 系统加固的应做与不应做事项"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Linux 加固指南，涵盖更新、防火墙、SELinux 或 AppArmor、密码策略和日志监控。"
@@ -170,17 +170,7 @@ sestatus
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-要启用 SELinux，请编辑 **/etc/selinux/config** 文件，并将 **SELINUX** 变量设为 **enforcing**：
-
-```bash
-sudo nano /etc/selinux/config
-```
-**将 SELINUX 变量设为 enforcing**
-```
-SELINUX=enforcing
-```
-
-保存并退出文件，按 CTRL+X、Y 和 Enter，然后重启系统。
+编辑 `/etc/selinux/config` 前，先运行 `sestatus` 查看当前模式。如果此前禁用了 SELinux，请按照适用于当前版本的 [Red Hat 说明](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled)，以宽容模式启动并重新标记文件系统。请在维护窗口内安排重启和重新标记。完成后保持宽容模式，查看 SELinux 拒绝记录并测试服务。解决问题后，再为后续启动设置 `SELINUX=enforcing`。更改后重新运行 `sestatus`，确认服务仍能正常运行。
 
 #### 在基于 Ubuntu 的系统上启用 AppArmor
 

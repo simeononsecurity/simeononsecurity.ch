@@ -1,7 +1,7 @@
 ---
 title: "I comportamenti essenziali da tenere per l'hardening del sistema Linux"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Imparate a conoscere i comportamenti essenziali per rendere più sicuro il vostro sistema Linux, tra cui l'aggiornamento, l'uso dei firewall, l'abilitazione di SELinux o AppArmor, la configurazione dei criteri per le password e il monitoraggio dei registri di sistema."
@@ -170,17 +170,7 @@ Se SELinux non è installato, è possibile installarlo con il seguente comando:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Per abilitare SELinux, è necessario modificare il file **/etc/selinux/config** e impostare la variabile **SELINUX** su **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Modifica SELINUX=forzante**
-```
-SELINUX=enforcing
-```
-
-Salvare e uscire dal file, usando CTRL+X e Y e poi invio, quindi riavviare il sistema.
+Controlla la modalità corrente con `sestatus` prima di modificare `/etc/selinux/config`. Se SELinux era disattivato, segui [le istruzioni di Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) per la tua versione. Avvia il sistema in modalità permissiva e riassegna le etichette al file system. Pianifica riavvio e rietichettatura in una finestra di manutenzione. Dopo la rietichettatura, esamina gli accessi negati da SELinux e verifica i servizi in modalità permissiva. Risolvi i problemi prima di impostare `SELINUX=enforcing` per gli avvii successivi. Esegui di nuovo `sestatus` e verifica i servizi.
 
 #### Abilitazione di AppArmor per i sistemi basati su Ubuntu
 

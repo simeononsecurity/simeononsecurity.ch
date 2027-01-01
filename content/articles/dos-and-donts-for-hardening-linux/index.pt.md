@@ -1,7 +1,7 @@
 ---
 title: "O que fazer e o que evitar para reforçar seu sistema Linux"
 date: 2023-02-28
-lastmod: 2026-11-25
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Orientações para reforçar a segurança do Linux com atualizações, firewalls, SELinux ou AppArmor, políticas de senha e monitoramento de logs."
@@ -170,17 +170,7 @@ Se o SELinux não estiver instalado, você poderá instalá-lo com este comando:
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Para habilitar o SELinux, edite o arquivo **/etc/selinux/config** e defina a variável **SELINUX** como **enforcing**:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**Altere SELINUX=enforcing**
-```
-SELINUX=enforcing
-```
-
-Salve o arquivo e saia pressionando CTRL+X, depois Y e Enter. Em seguida, reinicie o sistema.
+Verifique o modo atual com `sestatus` antes de editar `/etc/selinux/config`. Se o SELinux estava desativado, siga [as instruções da Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) para sua versão. Inicie no modo permissivo e reetiquete o sistema de arquivos. Agende a reinicialização e a reetiquetagem em uma janela de manutenção. Depois, revise as negações do SELinux e teste os serviços no modo permissivo. Corrija os problemas antes de definir `SELINUX=enforcing` para as próximas inicializações. Execute `sestatus` novamente e confirme que os serviços funcionam.
 
 #### Habilitando o AppArmor em sistemas baseados no Ubuntu
 

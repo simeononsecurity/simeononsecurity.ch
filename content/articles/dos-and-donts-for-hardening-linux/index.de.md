@@ -1,7 +1,7 @@
 ---
 title: "Wichtige Empfehlungen und Fehler, die Sie bei der Absicherung Ihres Linux-Systems vermeiden sollten"
 date: 2023-02-28
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Lernen Sie die wichtigsten Maßnahmen zur Absicherung Ihres Linux-Systems kennen, einschließlich Updates, Verwendung von Firewalls, Aktivierung von SELinux oder AppArmor, Konfiguration von Passwortrichtlinien und Überwachung von Systemprotokollen."
@@ -170,17 +170,7 @@ Wenn SELinux nicht installiert ist, können Sie es mit dem folgenden Befehl inst
 sudo yum install selinux-policy selinux-policy-targeted
 ```
 
-Um SELinux zu aktivieren, müssen Sie die Datei **/etc/selinux/config** bearbeiten und die Variable **SELINUX** auf **enforcing** setzen:
-
-```bash
-sudo nano /etc/selinux/config
-```
-**SELINUX=erzwingen** ändern
-```
-SELINUX=enforcing
-```
-
-Speichern und beenden Sie die Datei mit STRG+X und Y, dann Enter, und starten Sie Ihr System neu.
+Prüfen Sie den aktuellen Modus mit `sestatus`, bevor Sie `/etc/selinux/config` bearbeiten. War SELinux deaktiviert, folgen Sie [der Anleitung von Red Hat](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/secure-enabling_selinux_on_systems_that_previously_had_it_disabled) für Ihre Version. Starten Sie im permissiven Modus und kennzeichnen Sie das Dateisystem neu. Planen Sie Neustart und Neukennzeichnung für ein Wartungsfenster. Prüfen Sie danach im permissiven Modus die SELinux-Zugriffsverweigerungen und testen Sie die Dienste. Beheben Sie Probleme, bevor Sie `SELINUX=enforcing` für künftige Starts festlegen. Führen Sie danach `sestatus` erneut aus und prüfen Sie die Dienste.
 
 #### Aktivieren von AppArmor für Ubuntu-basierte Systeme
 
@@ -285,7 +275,7 @@ Beispiele für Protokollverwaltungstools für Linux sind:
 
 - **Logwatch**: ein einfaches Tool zur Protokollanalyse, das täglich per E-Mail Zusammenfassungen der Systemprotokolle liefert
 - **Logrotate**: ein Tool, das Protokolldateien automatisch rotiert und komprimiert, um Speicherplatz zu sparen
-- ELK-Stack**: ein beliebtes Open-Source-Tool für die Protokollverwaltung, das Elasticsearch, Logstash und Kibana kombiniert, um Protokollüberwachungs- und -analysefunktionen in Echtzeit bereitzustellen
+- **ELK-Stack**: ein beliebtes Open-Source-Tool für die Protokollverwaltung, das Elasticsearch, Logstash und Kibana kombiniert, um Protokollüberwachungs- und -analysefunktionen in Echtzeit bereitzustellen
 
 Denken Sie daran, Ihre Systemprotokolle regelmäßig zu überprüfen und zu analysieren, um potenzielle Sicherheitsbedrohungen rechtzeitig zu erkennen und darauf zu reagieren.
 
