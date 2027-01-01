@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Przed opróżnieniem pamięci podręcznej sprawdź kolejno:
+
+1. Potwierdź interfejs, VLAN, adres IP, prefiks i bramę domyślną.
+2. Sprawdź stan wpisu w pamięci podręcznej. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` oznaczają różne etapy ustalania adresu sąsiada.
+3. Przechwyć ruch na łączu objętym problemem. Poszukaj żądania ARP bez odpowiedzi, nieoczekiwanej odpowiedzi lub rozgłoszeń IPv6 z niezatwierdzonego routera.
+4. Porównaj zaobserwowany adres MAC z tablicą przekazywania przełącznika i oczekiwaną ewidencją urządzeń.
+5. Zapisz nieaktualny wpis przed usunięciem, a potem powtórz test. Wcześniejsze opróżnienie pamięci usuwa materiał dowodowy.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Porównaj MAC z ewidencją i tablicą przełącznika. Przy problemach z rozwiązywaniem adresów szukaj na łączu zapytania bez odpowiedzi.

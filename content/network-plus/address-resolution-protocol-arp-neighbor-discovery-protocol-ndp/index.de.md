@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Prüfen Sie die folgenden Punkte in dieser Reihenfolge, bevor Sie den Cache leeren:
+
+1. Bestätigen Sie Schnittstelle, VLAN, IP-Adresse, Präfix und Standardgateway.
+2. Prüfen Sie den Zustand des Cache-Eintrags. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` bezeichnen unterschiedliche Phasen der Nachbarauflösung.
+3. Zeichnen Sie den Verkehr auf der betroffenen Verbindung auf. Suchen Sie nach einer unbeantworteten ARP-Anfrage, einer unerwarteten Antwort oder IPv6-Routerankündigungen eines nicht freigegebenen Routers.
+4. Vergleichen Sie die beobachtete MAC-Adresse mit der Weiterleitungstabelle des Switches und dem erwarteten Gerätebestand.
+5. Dokumentieren Sie den veralteten Eintrag vor dem Löschen und wiederholen Sie danach den Test. Vorzeitiges Leeren beseitigt die Nachweise.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Vergleichen Sie die MAC-Adresse mit Inventar und Weiterleitungstabelle. Suchen Sie bei fehlender Auflösung auf dem betroffenen Link nach Anfragen ohne Antwort.

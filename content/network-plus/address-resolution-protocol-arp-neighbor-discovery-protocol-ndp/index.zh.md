@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+清空缓存之前，请按以下顺序排查：
+
+1. 确认接口、VLAN、IP 地址、前缀和默认网关。
+2. 检查缓存条目的状态。`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` 表示邻居地址解析的不同阶段。
+3. 在受影响的链路上抓包。查找没有响应的 ARP 请求、异常响应或未经批准的路由器发出的 IPv6 路由器通告。
+4. 将观察到的 MAC 地址与交换机的转发表和预期设备清单比对。
+5. 清除过期条目之前先记录，再重新测试。先清空缓存会丢失证据。
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 将 MAC 地址与设备清单和交换机转发表比对。解析不成功时，在受影响链路上寻找未获回复的请求。

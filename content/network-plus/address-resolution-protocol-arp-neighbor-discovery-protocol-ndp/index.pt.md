@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Siga esta ordem de diagnóstico antes de limpar a cache:
+
+1. Confirme a interface, a VLAN, o endereço IP, o prefixo e o gateway predefinido.
+2. Verifique o estado da entrada na cache. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` representam fases diferentes da resolução de vizinhos.
+3. Capture o tráfego na ligação afetada. Procure um pedido ARP sem resposta, uma resposta inesperada ou anúncios IPv6 de um router não autorizado.
+4. Compare o endereço MAC observado com a tabela de encaminhamento do switch e com o inventário de dispositivos esperado.
+5. Registe a entrada desatualizada antes de a apagar e repita o teste. Limpar a cache primeiro elimina a prova.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Compare o MAC com o inventário e a tabela do switch. Se a resolução falhar, procure uma solicitação sem resposta no enlace afetado.

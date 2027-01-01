@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Urmează această ordine de diagnosticare înainte să golești memoria cache:
+
+1. Confirmă interfața, VLAN-ul, adresa IP, prefixul și gateway-ul implicit.
+2. Verifică starea intrării din cache. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` descriu etape diferite ale rezolvării adreselor vecinilor.
+3. Capturează traficul pe legătura afectată. Caută o cerere ARP fără răspuns, un răspuns neașteptat sau anunțuri IPv6 de la un router neautorizat.
+4. Compară adresa MAC observată cu tabela de redirecționare a switch-ului și cu inventarul echipamentelor așteptate.
+5. Consemnează intrarea învechită înainte de ștergere, apoi repetă testul. Dacă golești cache-ul mai întâi, pierzi proba.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Compară MAC-ul cu inventarul și tabela comutatorului. Dacă rezoluția eșuează, caută pe legătura afectată o solicitare fără răspuns.

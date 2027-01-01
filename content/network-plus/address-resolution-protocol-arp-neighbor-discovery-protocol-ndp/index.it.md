@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Segui questo ordine di verifica prima di svuotare la cache:
+
+1. Controlla l’interfaccia, la VLAN, l’indirizzo IP, il prefisso e il gateway predefinito.
+2. Controlla lo stato della voce in cache. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` indicano fasi diverse della risoluzione dei vicini.
+3. Acquisisci il traffico sul collegamento interessato. Cerca richieste ARP senza risposta, risposte inattese o annunci IPv6 provenienti da un router non autorizzato.
+4. Confronta l’indirizzo MAC osservato con la tabella di inoltro dello switch e con l’inventario dei dispositivi previsti.
+5. Registra la voce obsoleta prima di cancellarla e ripeti il test. Svuotare prima la cache elimina le tracce.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Confronta il MAC con l’inventario e la tabella dello switch. Se la risoluzione fallisce, cerca sul collegamento una richiesta senza risposta.

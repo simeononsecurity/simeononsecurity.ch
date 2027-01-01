@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Sigue este orden de diagnóstico antes de vaciar la caché:
+
+1. Confirma la interfaz, la VLAN, la dirección IP, el prefijo y la puerta de enlace predeterminada.
+2. Comprueba el estado de la caché. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` representan distintas etapas de la resolución de vecinos.
+3. Captura tráfico en el enlace afectado. Busca una solicitud ARP sin respuesta, una respuesta inesperada o anuncios IPv6 de un router sin autorización.
+4. Compara la dirección MAC observada con la tabla de reenvío del conmutador y con el inventario previsto de dispositivos.
+5. Registra la entrada obsoleta antes de borrarla y repite la prueba. Si vacías la caché primero, pierdes las pruebas.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Compara la MAC con el inventario y la tabla del conmutador. Si falla la resolución, busca una petición sin respuesta en el enlace afectado.

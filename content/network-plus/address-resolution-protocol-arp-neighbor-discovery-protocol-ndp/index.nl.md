@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Volg deze diagnosevolgorde voordat je de cache wist:
+
+1. Controleer de interface, VLAN, het IP-adres, de prefix en de standaardgateway.
+2. Controleer de status van de cachevermelding. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` duiden verschillende fasen van buurresolutie aan.
+3. Leg verkeer vast op de getroffen verbinding. Zoek naar een onbeantwoord ARP-verzoek, een onverwacht antwoord of IPv6-routeraankondigingen van een onbevoegde router.
+4. Vergelijk het waargenomen MAC-adres met de doorstuurtabel van de switch en de verwachte apparaatinventaris.
+5. Leg de verouderde vermelding vast voordat je die wist en herhaal daarna de test. Als je de cache eerst wist, verdwijnt het bewijs.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Vergelijk het MAC-adres met de inventaris en de tabel van de switch. Zoek bij mislukte resolutie op de verbinding naar een verzoek zonder antwoord.

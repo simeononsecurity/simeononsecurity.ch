@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Seguiu aquest ordre abans de buidar la memòria cau:
+
+1. Confirmeu la interfície, la VLAN, l’adreça IP, el prefix i la passarel·la predeterminada.
+2. Comproveu l’estat de la memòria cau. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` indiquen fases diferents de la resolució de veïns.
+3. Captureu trànsit a l’enllaç afectat. Busqueu una sol·licitud ARP sense resposta, una resposta imprevista o anuncis IPv6 d’un encaminador sense autorització.
+4. Compareu l’adreça MAC observada amb la taula de reenviament del commutador i amb l’inventari previst de dispositius.
+5. Anoteu l’entrada obsoleta abans de suprimir-la i repetiu la prova. Si buideu la memòria cau primer, perdreu la prova.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Compara cada MAC amb l’inventari i la taula del commutador. Si la resolució falla, cerca una petició sense resposta a l’enllaç afectat.

@@ -190,6 +190,14 @@ ip -6 neigh show
 ip -s neigh show
 ```
 
+Suivez cet ordre de dépannage avant de vider le cache :
+
+1. Vérifiez l’interface, le VLAN, l’adresse IP, le préfixe et la passerelle par défaut.
+2. Vérifiez l’état de l’entrée du cache. `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE` correspondent à différentes étapes de la résolution de voisins.
+3. Capturez le trafic sur la liaison concernée. Recherchez une requête ARP sans réponse, une réponse inattendue ou des annonces IPv6 émises par un routeur non autorisé.
+4. Comparez l’adresse MAC observée avec la table de transfert du commutateur et l’inventaire des appareils attendus.
+5. Consignez l’entrée périmée avant de la supprimer, puis répétez le test. Vider le cache en premier efface les indices.
+
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
 Comparez la MAC avec l’inventaire et la table du commutateur. En cas d’échec de résolution, cherchez une requête sans réponse sur la liaison concernée.
