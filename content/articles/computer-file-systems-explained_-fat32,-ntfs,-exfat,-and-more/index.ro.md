@@ -1,7 +1,7 @@
 ---
 title: "Sisteme de fișiere: de la FAT32 la NTFS și altele"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Află despre sistemele de fișiere prin această prezentare a FAT32, NTFS, exFAT și altor formate. Compară funcțiile, limitele și compatibilitatea pentru a gestiona mai bine datele."
@@ -160,7 +160,7 @@ Utilizatorii trebuie să cunoască câteva limite ale NTFS:
 
 NTFS este sistemul de fișiere implicit pentru sistemele Windows, inclusiv Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 și Windows 10. Alte sisteme de operare îl acceptă prin drivere terțe.
 
-macOS nu acceptă NTFS în mod nativ, dar programe terțe precum Paragon NTFS for Mac oferă acces doar pentru citire. Distribuțiile Linux oferă și ele suport limitat pentru NTFS.
+Suportul integrat în macOS pentru volumele NTFS compatibile permite doar citirea. Un driver compatibil, precum [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/), adaugă scrierea. Pe Linux, suportul depinde de driverul NTFS disponibil în distribuție.
 
 Pentru compatibilitate între sisteme de operare, se recomandă FAT32 sau exFAT pentru dispozitive externe care trebuie accesate de pe mai multe platforme.
 
@@ -193,10 +193,20 @@ exFAT oferă mai multe avantaje față de alte sisteme de fișiere:
 * **Compatibilitate**: exFAT este compatibil cu Windows și macOS și este potrivit pentru dispozitive externe folosite cu sisteme de operare diferite.
 * **Acceptarea fișierelor mari**: exFAT acceptă fișiere de până la 16 exabytes și poate stoca fișiere mari, precum videoclipuri de înaltă definiție și imagini de disc.
 * **Acces mai rapid la fișiere**: Față de FAT32, exFAT oferă acces mai rapid și performanță mai bună, mai ales pentru fișiere mari.
-* **Fără limită de dimensiune a fișierului**: FAT32 limitează fișierele la 4 gigabytes. exFAT nu are limită de dimensiune și poate stoca fișiere de orice dimensiune.
-* **Fiabilitate**: exFAT include actualizări tranzacționale și o gestionare mai bună a erorilor, ceea ce îi crește fiabilitatea.
+* **Limită de dimensiune a fișierului**: exFAT acceptă fișiere mai mari decât FAT32. Fiecare fișier trebuie totuși să se încadreze în limita formatului și în spațiul liber pe unitate.
+* **Recuperarea metadatelor**: exFAT păstrează sumele de control ale zonei de pornire și o copie de rezervă a acestei zone. Ele ajută la detectarea erorilor din metadate și la recuperarea informațiilor de pornire.
 
 exFAT oferă compatibilitate, acceptarea fișierelor mari, acces rapid și fiabilitate.
+
+### Verifică dimensiunea unui fișier mare înainte de a alege o unitate USB
+
+Să presupunem că transferi un videoclip de probă între două dispozitive. Prima unitate folosește deja FAT32, a doua exFAT și ambele au 8 GiB liberi. Folosește dimensiunile de mai jos pentru a verifica un fișier odată. Fă calculul înainte de a conecta unitățile.
+
+1. Verifică numărul de octeți al fișierului, sistemul de fișiere al unității și spațiul liber. Un fișier de 3 GiB are 3.221.225.472 de octeți. Unul de 5 GiB are 5.368.709.120 de octeți.
+2. Compară fiecare fișier cu limita FAT32 de aproximativ 4 GiB per fișier. Cel de 3 GiB se încadrează. Cel de 5 GiB depășește limita chiar și cu 8 GiB liberi. Ambele dimensiuni se încadrează în limita exFAT per fișier. Consultă [comparația Microsoft între sistemele de fișiere](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Înainte de a alege exFAT, verifică dacă ambele dispozitive îl acceptă. Dacă ai o unitate exFAT de rezervă și un fișier de test fără date sensibile, compară numărul de octeți cu cel al originalului și deschide copia pe dispozitivul destinatar. Păstrează originalul până când verificarea reușește.
+
+Dacă nu reușești să copiezi fișierul, verifică din nou sistemul de fișiere și numărul real de octeți liberi. Dacă dispozitivul destinatar nu citește exFAT, folosește o altă metodă de transfer acceptată de ambele dispozitive. Aceste dimensiuni ilustrează alegerea. Verifică separat compatibilitatea și redarea.
 
 ### Limitele exFAT
 

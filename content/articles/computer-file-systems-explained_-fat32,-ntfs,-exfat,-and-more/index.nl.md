@@ -1,7 +1,7 @@
 ---
 title: "Navigeren door bestandssystemen: van FAT32 tot NTFS en verder"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer meer over bestandssystemen met dit overzicht van FAT32, NTFS, exFAT en meer. Ontdek functies, beperkingen en compatibiliteit voor effectief gegevensbeheer."
@@ -160,7 +160,7 @@ Houd rekening met deze beperkingen wanneer je NTFS voor opslagapparaten kiest.
 
 NTFS is het standaardbestandssysteem voor Windows, waaronder Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 en Windows 10. Andere besturingssystemen ondersteunen NTFS met stuurprogramma's van derden.
 
-macOS ondersteunt NTFS niet standaard, maar software van derden, zoals Paragon NTFS for Mac, biedt alleen-lezen toegang. Linux-distributies bieden ook beperkte NTFS-ondersteuning.
+De ingebouwde ondersteuning van macOS voor compatibele NTFS-volumes is alleen-lezen. Een compatibel stuurprogramma zoals [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/) voegt schrijftoegang toe. Onder Linux hangt de ondersteuning af van het NTFS-stuurprogramma dat beschikbaar is in de distributie.
 
 Voor compatibiliteit tussen besturingssystemen wordt FAT32 of exFAT aanbevolen voor externe opslagapparaten die op meerdere platforms moeten werken.
 
@@ -193,10 +193,20 @@ exFAT biedt verschillende voordelen ten opzichte van andere bestandssystemen:
 * **Compatibiliteit**: exFAT werkt met Windows en macOS. Het is daardoor geschikt voor externe opslagapparaten die je met verschillende besturingssystemen gebruikt.
 * **Ondersteuning voor grote bestanden**: exFAT ondersteunt bestanden tot 16 exabyte. Daardoor kun je grote bestanden zoals HD-video's en schijfkopieën opslaan.
 * **Snellere bestandstoegang**: exFAT biedt snellere toegang dan FAT32 en betere prestaties, vooral bij grote bestanden.
-* **Geen limiet voor bestandsgrootte**: FAT32 beperkt bestanden tot 4 gigabyte. exFAT kent geen limiet voor de bestandsgrootte en kan bestanden van elke grootte opslaan.
-* **Betrouwbaarheid**: exFAT biedt transactionele updates en betere foutafhandeling, wat de betrouwbaarheid van het bestandssysteem verbetert.
+* **Limiet voor bestandsgrootte**: exFAT ondersteunt grotere bestanden dan FAT32. Elk bestand moet nog binnen de limiet van het formaat en de vrije ruimte op de schijf passen.
+* **Herstel van metadata**: exFAT bewaart controlesommen voor het opstartgebied en een reservekopie van dat gebied. Daarmee kun je fouten in metadata opsporen en opstartinformatie herstellen.
 
 exFAT biedt compatibiliteit, ondersteuning voor grote bestanden, snellere toegang en betrouwbaarheid.
+
+### Controleer een groot bestand voordat je een USB-schijf kiest
+
+Stel dat je een voorbeeldvideo tussen twee apparaten wilt overzetten. De eerste schijf gebruikt al FAT32 en de tweede exFAT. Beide hebben 8 GiB vrij. Gebruik de voorbeeldgroottes om één bestand tegelijk te controleren. Reken uit of het past voordat je een schijf aansluit.
+
+1. Controleer het aantal bytes van het bestand, het bestandssysteem en de vrije ruimte. Een bestand van 3 GiB is 3.221.225.472 bytes groot. Een bestand van 5 GiB is 5.368.709.120 bytes groot.
+2. Vergelijk elk bestand met de FAT32-limiet van ongeveer 4 GiB per bestand. Het bestand van 3 GiB past. Het bestand van 5 GiB overschrijdt de limiet ondanks 8 GiB vrije ruimte. Beide maten vallen binnen de exFAT-limiet per bestand. Bekijk de [vergelijking van bestandssystemen van Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Controleer vóór je exFAT kiest of beide apparaten het ondersteunen. Heb je een reserveschijf met exFAT en een testbestand zonder gevoelige gegevens, vergelijk dan het aantal bytes van de kopie met het origineel en open de kopie op het ontvangende apparaat. Bewaar het origineel tot de controle slaagt.
+
+Mislukt de kopie, controleer dan opnieuw het bestandssysteem en het werkelijke aantal vrije bytes. Kan het ontvangende apparaat exFAT niet lezen, kies dan een overdrachtsmethode die beide apparaten ondersteunen. De voorbeeldgroottes laten zien hoe je de keuze maakt. Controleer ondersteuning en afspelen apart.
 
 ### Beperkingen van exFAT
 

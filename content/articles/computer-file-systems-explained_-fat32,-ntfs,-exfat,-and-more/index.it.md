@@ -1,7 +1,7 @@
 ---
 title: "Sistemi di file: da FAT32 a NTFS e oltre"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scopri i sistemi di file con una panoramica di FAT32, NTFS, exFAT e altri formati. Confronta funzioni, limiti e compatibilità per gestire meglio i dati."
@@ -160,7 +160,7 @@ Considera questi limiti quando scegli NTFS per i tuoi dispositivi di archiviazio
 
 NTFS è il file system predefinito dei sistemi operativi Windows, tra cui Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 e Windows 10. Altri sistemi operativi lo supportano tramite driver di terze parti.
 
-macOS non supporta NTFS in modo nativo, ma software di terze parti come Paragon NTFS for Mac offre accesso in sola lettura. Anche le distribuzioni Linux forniscono un supporto limitato per NTFS.
+Il supporto integrato in macOS per i volumi NTFS compatibili è in sola lettura. Un driver compatibile come [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/) aggiunge la scrittura. In Linux, il supporto dipende dal driver NTFS disponibile nella distribuzione.
 
 Per garantire la compatibilità tra sistemi operativi diversi, si consiglia di usare FAT32 o exFAT per i dispositivi di archiviazione esterni che devono funzionare su più piattaforme.
 
@@ -193,10 +193,20 @@ exFAT offre vari vantaggi rispetto ad altri file system:
 * **Compatibilità**: exFAT è compatibile con Windows e macOS, quindi è adatto ai dispositivi di archiviazione esterni che devono funzionare con sistemi operativi diversi.
 * **Supporto per file di grandi dimensioni**: exFAT supporta file fino a 16 exabyte e permette di archiviare file grandi, come video ad alta definizione e immagini disco.
 * **Accesso ai file più rapido**: Rispetto a FAT32, exFAT offre un accesso più rapido ai file e prestazioni migliori, soprattutto con file di grandi dimensioni.
-* **Nessun limite di dimensione dei file**: FAT32 limita i file a 4 gigabyte. exFAT non ha limiti di dimensione dei file e può archiviare file di qualsiasi dimensione.
-* **Affidabilità**: exFAT include aggiornamenti transazionali e una migliore gestione degli errori, che aumentano l'affidabilità del file system.
+* **Limite di dimensione dei file**: exFAT ammette file più grandi di quelli consentiti da FAT32. Ogni file deve rispettare il limite del formato e rientrare nello spazio disponibile sull'unità.
+* **Recupero dei metadati**: exFAT conserva i checksum della regione di avvio e una copia di riserva della regione per aiutare a rilevare errori nei metadati e recuperare le informazioni di avvio.
 
 exFAT offre compatibilità, supporto per file di grandi dimensioni, accesso rapido e affidabilità.
+
+### Controlla la dimensione di un file prima di scegliere un'unità USB
+
+Supponi di dover trasferire un video di esempio fra due dispositivi. La prima unità usa già FAT32, la seconda exFAT, e ognuna ha 8 GiB liberi. Usa le dimensioni di esempio per controllare un file alla volta. Fai il calcolo prima di collegare le unità.
+
+1. Controlla il numero di byte del file, il file system dell'unità e lo spazio libero. Un file da 3 GiB occupa 3.221.225.472 byte. Uno da 5 GiB occupa 5.368.709.120 byte.
+2. Confronta ciascun file con il limite FAT32 di circa 4 GiB per file. Quello da 3 GiB rientra nel limite. Quello da 5 GiB lo supera anche con 8 GiB liberi. Entrambe le dimensioni rientrano nel limite per file di exFAT. Consulta il [confronto dei file system di Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Prima di scegliere exFAT, accertati che entrambi i dispositivi lo supportino. Se hai un'unità exFAT di riserva e un file di prova senza dati sensibili, confronta il numero di byte della copia con l'originale e apri la copia sul dispositivo destinatario. Conserva l'originale fino al buon esito della verifica.
+
+Se la copia non riesce, controlla di nuovo il file system e i byte effettivamente liberi. Se il dispositivo destinatario non legge exFAT, usa un altro metodo di trasferimento supportato da entrambi. Queste dimensioni illustrano la decisione. Verifica a parte la compatibilità e la riproduzione.
 
 ### Limiti di exFAT
 

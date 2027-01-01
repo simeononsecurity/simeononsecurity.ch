@@ -1,7 +1,7 @@
 ---
 title: "Systemy plików: od FAT32 przez NTFS po inne rozwiązania"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Poznaj systemy plików dzięki przeglądowi FAT32, NTFS, exFAT i innych rozwiązań. Sprawdź ich funkcje, ograniczenia i zgodność, aby lepiej zarządzać danymi."
@@ -160,7 +160,7 @@ Wybierając NTFS dla urządzeń pamięci masowej, uwzględnij te ograniczenia.
 
 NTFS jest domyślnym systemem plików systemów Windows, w tym Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 i Windows 10. Inne systemy operacyjne obsługują NTFS za pomocą sterowników firm trzecich.
 
-macOS nie obsługuje NTFS natywnie, ale oprogramowanie firm trzecich, takie jak Paragon NTFS for Mac, zapewnia dostęp tylko do odczytu. Dystrybucje Linuxa również oferują ograniczoną obsługę NTFS.
+Wbudowana obsługa zgodnych woluminów NTFS w macOS umożliwia tylko odczyt. Zgodny sterownik, taki jak [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/), dodaje możliwość zapisu. Obsługa w Linuksie zależy od sterownika NTFS dostępnego w danej dystrybucji.
 
 Aby zapewnić zgodność między różnymi systemami operacyjnymi, w przypadku zewnętrznych urządzeń pamięci masowej używanych na kilku platformach zaleca się FAT32 lub exFAT.
 
@@ -193,10 +193,20 @@ exFAT oferuje kilka zalet w porównaniu z innymi systemami plików:
 * **Zgodność**: exFAT działa w Windows i macOS, dlatego nadaje się do zewnętrznych urządzeń pamięci masowej używanych z różnymi systemami operacyjnymi.
 * **Obsługa dużych plików**: exFAT obsługuje pliki do 16 eksabajtów, co pozwala przechowywać duże pliki, takie jak filmy HD i obrazy dysków.
 * **Szybszy dostęp do plików**: W porównaniu z FAT32 exFAT zapewnia szybszy dostęp do plików i lepszą wydajność, szczególnie przy dużych plikach.
-* **Brak limitu rozmiaru pliku**: FAT32 ogranicza rozmiar pliku do 4 gigabajtów. exFAT nie ma limitu rozmiaru pliku, więc obsługuje pliki dowolnej wielkości.
-* **Niezawodność**: exFAT oferuje aktualizacje transakcyjne i lepszą obsługę błędów, co zwiększa niezawodność systemu plików.
+* **Limit rozmiaru pliku**: exFAT obsługuje większe pliki niż FAT32. Rozmiar pliku nadal musi mieścić się w limicie formatu i w wolnym miejscu na nośniku.
+* **Odzyskiwanie metadanych**: exFAT przechowuje sumy kontrolne obszaru rozruchowego i kopię zapasową tego obszaru. Pomagają one wykrywać błędy metadanych i odtwarzać informacje rozruchowe.
 
 exFAT zapewnia zgodność, obsługę dużych plików, szybszy dostęp i niezawodność.
+
+### Sprawdź rozmiar dużego pliku przed wyborem nośnika USB
+
+Załóżmy, że chcesz przenieść przykładowy film między dwoma urządzeniami. Pierwszy nośnik korzysta już z FAT32, drugi z exFAT, a na każdym jest 8 GiB wolnego miejsca. Użyj poniższych rozmiarów i sprawdzaj po jednym pliku. Zrób obliczenie przed podłączeniem któregokolwiek nośnika.
+
+1. Sprawdź liczbę bajtów pliku, system plików i wolne miejsce. Plik o rozmiarze 3 GiB ma 3 221 225 472 bajty. Plik o rozmiarze 5 GiB ma 5 368 709 120 bajtów.
+2. Porównaj każdy plik z limitem FAT32 wynoszącym około 4 GiB na plik. Plik o rozmiarze 3 GiB mieści się w limicie. Plik o rozmiarze 5 GiB przekracza go mimo 8 GiB wolnego miejsca. Oba rozmiary mieszczą się w limicie exFAT dla pojedynczego pliku. Zobacz [porównanie systemów plików firmy Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Przed wyborem exFAT sprawdź, czy oba urządzenia go obsługują. Jeśli masz zapasowy nośnik exFAT i plik testowy bez danych wrażliwych, porównaj liczbę bajtów kopii z oryginałem i otwórz kopię na urządzeniu docelowym. Zachowaj oryginał do pomyślnego zakończenia kontroli.
+
+Jeśli kopiowanie się nie powiedzie, ponownie sprawdź system plików i rzeczywistą liczbę wolnych bajtów. Jeśli urządzenie docelowe nie odczytuje exFAT, użyj innej metody przesyłania obsługiwanej przez oba urządzenia. Te rozmiary służą do objaśnienia wyboru. Zgodność urządzeń i odtwarzanie sprawdź osobno.
 
 ### Ograniczenia exFAT
 

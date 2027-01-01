@@ -1,7 +1,7 @@
 ---
 title: "Sistemes de fitxers: de FAT32 a NTFS i més"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Coneix els sistemes de fitxers amb aquesta visió general de FAT32, NTFS, exFAT i altres formats. Compara'n les funcions, els límits i la compatibilitat per gestionar millor les dades."
@@ -160,7 +160,7 @@ Tingues en compte aquestes limitacions quan triïs NTFS per als teus dispositius
 
 NTFS és el sistema de fitxers predeterminat dels sistemes Windows, inclosos Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 i Windows 10. Altres sistemes operatius l'admeten mitjançant controladors de tercers.
 
-macOS no admet NTFS de manera nativa, però programes de tercers com Paragon NTFS for Mac permeten accedir-hi només en mode de lectura. Les distribucions Linux també ofereixen suport limitat per a NTFS.
+Les eines integrades de macOS permeten llegir els volums NTFS compatibles, però no hi escriuen. Un controlador compatible com [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/) hi afegeix l'escriptura. En Linux, el suport depèn del controlador NTFS disponible a la distribució.
 
 Per garantir la compatibilitat entre sistemes operatius, es recomana FAT32 o exFAT per als dispositius externs que s'hagin d'utilitzar en diverses plataformes.
 
@@ -193,10 +193,20 @@ exFAT ofereix diversos avantatges respecte d'altres sistemes de fitxers:
 * **Compatibilitat**: exFAT és compatible amb Windows i macOS, per això és adequat per als dispositius externs que s'utilitzen amb sistemes operatius diferents.
 * **Suport per a fitxers grans**: exFAT admet fitxers de fins a 16 exabytes i permet desar fitxers grans, com ara vídeos d'alta definició i imatges de disc.
 * **Accés més ràpid als fitxers**: En comparació amb FAT32, exFAT ofereix accés més ràpid i millor rendiment, sobretot amb fitxers grans.
-* **Sense límit de mida dels fitxers**: FAT32 limita els fitxers a 4 gigabytes. exFAT no té límit de mida i pot desar fitxers de qualsevol mida.
-* **Fiabilitat**: exFAT inclou actualitzacions transaccionals i una gestió d'errors millorada, cosa que augmenta la fiabilitat del sistema de fitxers.
+* **Límit de mida dels fitxers**: exFAT admet fitxers més grans que FAT32. Cada fitxer ha de respectar el límit del format i cabre a l'espai disponible del dispositiu.
+* **Recuperació de metadades**: exFAT desa sumes de verificació de la regió d'arrencada i una còpia d'aquesta regió per ajudar a detectar errors de metadades i recuperar informació d'arrencada.
 
 exFAT ofereix compatibilitat, suport per a fitxers grans, accés ràpid i fiabilitat.
+
+### Comprova la mida d'un fitxer abans de triar una unitat USB
+
+Suposa que vols transferir un vídeo de mostra entre dos dispositius. La primera unitat ja usa FAT32, la segona usa exFAT i cadascuna té 8 GiB lliures. Fes servir les mides següents per comprovar un fitxer cada vegada. Fes el càlcul abans de connectar cap unitat.
+
+1. Comprova els bytes del fitxer, el sistema de fitxers i l'espai lliure. Un fitxer de 3 GiB té 3.221.225.472 bytes. Un de 5 GiB té 5.368.709.120 bytes.
+2. Compara cada fitxer amb el límit per fitxer de FAT32, d'uns 4 GiB. El de 3 GiB hi cap. El de 5 GiB supera el límit tot i tenir 8 GiB lliures. Tots dos respecten el límit per fitxer d'exFAT. Consulta la [comparació de sistemes de fitxers de Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Abans de triar exFAT, comprova que tots dos dispositius l'admeten. Si tens una unitat exFAT de recanvi i un fitxer de prova sense dades sensibles, compara els bytes de la còpia amb els de l'original i obre-la al dispositiu receptor. Conserva l'original fins que la comprovació sigui correcta.
+
+Si la còpia falla, torna a comprovar el sistema de fitxers i els bytes lliures reals. Si el dispositiu receptor no llegeix exFAT, usa un mètode de transferència compatible amb tots dos dispositius. Aquestes mides il·lustren la decisió. Comprova per separat la compatibilitat i la reproducció.
 
 ### Limitacions de exFAT
 

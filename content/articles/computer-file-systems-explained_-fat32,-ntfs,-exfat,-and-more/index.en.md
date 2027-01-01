@@ -1,7 +1,7 @@
 ---
 title: "Navigating File Systems: From FAT32 to NTFS & Beyond"
 date: 2024-02-04
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Decipher the World of File Systems with Our Insightful Overview! Unpack FAT32, NTFS, exFAT & More for Optimal Data Management - Are You Ready?"
@@ -160,7 +160,7 @@ It's important to consider these limitations when choosing NTFS as the file syst
 
 NTFS is the default file system for Windows operating systems, including Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8, and Windows 10. It is also supported by other operating systems through third-party drivers.
 
-NTFS isn't natively supported by macOS, but read-only support is available through third-party software such as Paragon NTFS for Mac. Linux distributions also provide limited support for NTFS.
+Built-in macOS support for compatible NTFS volumes is read-only. A compatible driver such as [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/) adds write support. Linux support depends on the distribution's available NTFS driver.
 
 To ensure compatibility between different operating systems, it is recommended to use the FAT32 or exFAT file systems for external storage devices that need to be accessed by multiple platforms.
 
@@ -193,10 +193,20 @@ exFAT offers several advantages over other file systems:
 * **Compatibility**: exFAT is compatible with both Windows and macOS, making it an ideal choice for external storage devices that need to be accessed by different operating systems.
 * **Large File Support**: exFAT supports file sizes up to 16 exabytes, allowing for the storage of large files such as high-definition videos and disk images.
 * **Faster File Access**: Compared to FAT32, exFAT provides faster file access and improved performance, especially when dealing with large files.
-* **No File Size Limit**: Unlike FAT32, which has a maximum file size limit of 4 gigabytes, exFAT has no file size limit, allowing for the storage of files of any size.
-* **Reliability**: exFAT includes features such as transactional updates and improved error handling, which enhance the reliability of the file system.
+* **File Size Limit**: exFAT supports files larger than FAT32 allows. File size still has a format limit and must fit the drive's available space.
+* **Metadata Recovery**: exFAT stores boot-region checksums and a backup boot region to help identify metadata errors and recover boot information.
 
 Overall, exFAT is a versatile file system that offers compatibility, large file support, faster file access, and reliability.
+
+### Check a large file before choosing a USB drive
+
+Suppose you need to move a sample video between two devices. The first drive is already FAT32, the second is already exFAT, and each has 8 GiB free. Use the sample sizes below to check one file at a time. Calculate the fit before attaching either drive.
+
+1. Check the file's byte count and the drive's file system and free space. A 3 GiB file is 3,221,225,472 bytes. A 5 GiB file is 5,368,709,120 bytes.
+2. Compare each file with the FAT32 per-file ceiling of about 4 GiB. The 3 GiB file fits this limit. The 5 GiB file exceeds it even with 8 GiB free. Both sizes fit exFAT's per-file limit. See [Microsoft's file system comparison](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Before choosing exFAT, confirm support on both devices. If you have a spare exFAT drive and a non-sensitive test file, compare the copied file's byte count with the original and open the copy on the receiving device. Keep the original until the check passes.
+
+If the copy fails, check the file system and actual free bytes again. If the receiving device cannot read exFAT, use another transfer method supported by both devices. These sample sizes illustrate the decision. Verify device support and playback separately.
 
 ### Limitations of exFAT
 

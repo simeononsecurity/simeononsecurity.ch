@@ -1,7 +1,7 @@
 ---
 title: "Comprendre les systèmes de fichiers: FAT32, NTFS, exFAT et plus"
 date: 2024-02-04
-lastmod: 2026-11-09
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Découvrez les systèmes de fichiers avec cet aperçu de FAT32, NTFS, exFAT et d'autres formats. Comparez leurs fonctions, leurs limites et leur compatibilité pour mieux gérer vos données."
@@ -160,7 +160,7 @@ Prends ces limites en compte lorsque tu choisis NTFS pour tes périphériques de
 
 NTFS est le système de fichiers par défaut des systèmes Windows, notamment Windows NT, Windows 2000, Windows XP, Windows Vista, Windows 7, Windows 8 et Windows 10. D'autres systèmes d'exploitation le prennent en charge grâce à des pilotes tiers.
 
-macOS ne prend pas en charge NTFS nativement, mais des logiciels tiers comme Paragon NTFS for Mac permettent un accès en lecture seule. Les distributions Linux offrent également une prise en charge limitée de NTFS.
+Les outils intégrés de macOS donnent accès en lecture seule aux volumes NTFS compatibles. Un pilote compatible, tel que [Paragon NTFS for Mac](https://www.paragon-software.com/home/ntfs-mac/), ajoute l'écriture. Sous Linux, la prise en charge dépend du pilote NTFS disponible dans la distribution.
 
 Pour assurer la compatibilité entre les systèmes d'exploitation, il est recommandé d'utiliser FAT32 ou exFAT sur les périphériques externes accessibles depuis plusieurs plateformes.
 
@@ -193,10 +193,20 @@ exFAT offre plusieurs avantages par rapport aux autres systèmes de fichiers:
 * **Compatibilité**: exFAT est compatible avec Windows et macOS. Il convient donc aux périphériques externes qui doivent être utilisés avec différents systèmes d'exploitation.
 * **Prise en charge des gros fichiers**: exFAT prend en charge les fichiers jusqu'à 16 exaoctets et permet de stocker de gros fichiers, comme des vidéos haute définition et des images disque.
 * **Accès aux fichiers plus rapide**: Par rapport à FAT32, exFAT permet un accès plus rapide et de meilleures performances, surtout avec les gros fichiers.
-* **Aucune limite de taille des fichiers**: FAT32 limite les fichiers à 4 gigaoctets. exFAT n'impose aucune limite de taille et peut stocker des fichiers de toute taille.
-* **Fiabilité**: exFAT inclut des mises à jour transactionnelles et une meilleure gestion des erreurs, ce qui améliore la fiabilité du système de fichiers.
+* **Limite de taille des fichiers** : exFAT accepte des fichiers plus volumineux que FAT32. Chaque fichier doit respecter la limite du format et tenir dans l'espace disponible.
+* **Récupération des métadonnées** : exFAT conserve des sommes de contrôle de la zone d'amorçage et une copie de secours de cette zone pour aider à détecter les erreurs de métadonnées et à récupérer les informations d'amorçage.
 
 exFAT offre compatibilité, prise en charge des gros fichiers, accès rapide et fiabilité.
+
+### Vérifier la taille d'un fichier avant de choisir un support USB
+
+Suppose que tu dois transférer une vidéo de test entre deux appareils. Le premier support est déjà en FAT32, le second en exFAT, et chacun dispose de 8 Gio. Utilise ces tailles d'exemple pour vérifier un fichier à la fois. Fais le calcul avant de brancher l'un ou l'autre support.
+
+1. Vérifie le nombre d'octets du fichier, le système de fichiers et l'espace libre. Un fichier de 3 Gio fait 3 221 225 472 octets. Un fichier de 5 Gio fait 5 368 709 120 octets.
+2. Compare chaque fichier à la limite FAT32 d'environ 4 Gio par fichier. Le fichier de 3 Gio tient. Celui de 5 Gio dépasse la limite, même avec 8 Gio libres. Les deux tailles respectent la limite par fichier d'exFAT. Consulte le [comparatif des systèmes de fichiers de Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
+3. Avant de choisir exFAT, vérifie que les deux appareils le prennent en charge. Si tu disposes d'un support exFAT de secours et d'un fichier de test sans données sensibles, compare le nombre d'octets de la copie à celui de l'original, puis ouvre la copie sur l'appareil destinataire. Conserve l'original jusqu'à la réussite de la vérification.
+
+Si la copie échoue, vérifie à nouveau le système de fichiers et le nombre d'octets réellement libres. Si l'appareil destinataire ne lit pas exFAT, utilise une autre méthode de transfert prise en charge par les deux appareils. Ces tailles illustrent la décision. Vérifie séparément la compatibilité des appareils et la lecture de la vidéo.
 
 ### Limites de exFAT
 
