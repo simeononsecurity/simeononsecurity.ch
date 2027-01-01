@@ -27,7 +27,7 @@
   {{ partialCached "displayads-responsive-horizontal.html" . }}
 
   {{ if $review.defensive_scope }}
-  <p>Use supplied records to work through one defensive scenario for each of the {{ $review.objective_count }} {{ $review.coverage_unit }} in the
+  <p>Use supplied records to work through {{ len $bank }} defensive scenarios covering all {{ $review.objective_count }} {{ $review.coverage_unit }} in the
     <a href="{{ $review.outline_url }}">{{ $review.outline_label }}</a>.
     Each answer includes an explanation and its outline reference. Use the
     <a href="{{ $review.course_route | relURL }}#{{ $review.course_anchor }}">course crosswalk</a> to review the related lessons.</p>

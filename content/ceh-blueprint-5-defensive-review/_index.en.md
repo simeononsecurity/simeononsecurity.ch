@@ -1,6 +1,7 @@
 ---
 title: "EC-Council CEH Blueprint 5.0 Defensive Review"
-description: "One defensive judgment scenario for each of the nine CEH Blueprint 5.0 domains. Review the answer explanation and course crosswalk."
+description: "Practice 10 defensive scenarios across nine CEH Blueprint 5.0 domains, including cryptographic advisory response."
+lastmod: 2027-01-01
 genre: ["Certification study", "CEH", "practice test"]
 tags: ["CEH", "CEH Blueprint 5.0", "practice questions"]
 sitemap:

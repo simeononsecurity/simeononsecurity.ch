@@ -36,7 +36,7 @@ The CEH learning path has twenty curriculum modules. The current CEH exam bluepr
 
 Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
 
-The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) adds one scenario for each of the 9 blueprint domains. Use supplied records to check authorization, evidence and control decisions. Each domain links to a related lesson.
+The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) provides 10 scenarios across all nine blueprint domains. Use supplied records to check authorization, evidence and control decisions. The cryptography questions cover attachment protection and cryptographic advisory response. Each domain links to a related lesson.
 
 The module lists summarize **vendor curriculum topics**. For worked practice in this guide, use the linked lesson decisions and the defensive review. In Domain 5, [compare origin and cache records](/ceh/hacking-web-applications/#check-whether-a-shared-cache-preserves-account-boundaries) before closing a report about exposure across accounts.
 

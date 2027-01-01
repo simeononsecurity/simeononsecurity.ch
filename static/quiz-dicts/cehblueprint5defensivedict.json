@@ -97,5 +97,16 @@
     },
     "correctanswer": "A",
     "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). Recipient-based message encryption protects the attachment through intermediate systems. Signing provides integrity and origin evidence. Transport protection covers individual connections."
+  },
+  {
+    "question": "A fictional cryptographic advisory applies to V4 verifiers using the legacy import profile. The production record shows this profile disabled. The standby image lists V4, but its effective policy is unknown. Which disposition fits the evidence?",
+    "answers": {
+      "A": "Close the advisory for both paths because production disabled the profile",
+      "B": "Clear the observed production policy and verify standby policy",
+      "C": "Treat both paths as affected until their software release changes",
+      "D": "Clear the standby if its image lists the same release as production"
+    },
+    "correctanswer": "B",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography), defensive response to a cryptanalytic finding. The advisory requires both V4 and the legacy import profile, so the verified production configuration falls outside scope. The standby needs an effective policy record before its disposition."
   }
 ]
