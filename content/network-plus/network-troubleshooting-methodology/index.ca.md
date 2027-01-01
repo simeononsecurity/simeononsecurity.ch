@@ -126,7 +126,7 @@ Utilitza una fallada triada per un company. Prova primer una hipòtesi incorrect
 
 ### Lliurament i criteri de superació
 
-Lliura **`27-network-troubleshooting-methodology.md`** amb la finalitat, els nodes afectats, el risc, la reversió, l’evidència abans de la fallada i després de recuperar el servei, i la confirmació de neteja.
+Lliura **`27-network-troubleshooting-methodology.md`** amb la finalitat, els nodes afectats, el risc, la reversió, l’evidència abans de la fallada, durant la fallada i després de recuperar el servei, i la confirmació de neteja.
 
 **Superat:** El registre cobreix els temes, aporta proves del diagnòstic, confirma que el servei torna a funcionar i demostra la neteja.
 

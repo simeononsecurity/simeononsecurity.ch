@@ -128,9 +128,9 @@ Nutze einen Fehler, den jemand anderes auswählt. Prüfe zuerst eine falsche Hyp
 
 ### Abgabe und Bestehensbedingung
 
-Reiche `27-network-troubleshooting-methodology.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Entfernung der Teständerungen.
+Reiche **`27-network-troubleshooting-methodology.md`** ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Entfernung der Teständerungen.
 
-Bestanden. Alle Themen sind abgedeckt, Nachweise stützen die Diagnose und belegen den wiederhergestellten Dienst und die Bereinigung.
+**Bestanden:** Alle Themen sind abgedeckt, Nachweise stützen die Diagnose und belegen den wiederhergestellten Dienst und die Bereinigung.
 
 [Vorherige Aufgabe](/network-plus/network-plus-course-network-software-tools-commands/) | [Nächste Aufgabe (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

@@ -128,9 +128,9 @@ Utilisez une panne choisie par un camarade. Testez d’abord une hypothèse erro
 
 ### Document à remettre et critère de réussite
 
-Remettez `27-network-troubleshooting-methodology.md` avec l’objectif, les nœuds touchés, le risque, le retour arrière et les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
+Remettez **`27-network-troubleshooting-methodology.md`** avec l’objectif, les nœuds touchés, le risque, le retour arrière et les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
 
-Réussite. Le compte rendu couvre chaque thème, étaye le diagnostic et apporte la preuve de la remise en service et du nettoyage.
+**Réussite :** Le compte rendu couvre chaque thème, étaye le diagnostic et apporte la preuve de la remise en service et du nettoyage.
 
 [Étape précédente](/network-plus/network-plus-course-network-software-tools-commands/) | [Étape suivante (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

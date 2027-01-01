@@ -128,9 +128,9 @@ Usa un guasto scelto da un compagno. Verifica prima un’ipotesi errata, corregg
 
 ### Consegna e criterio di superamento
 
-Consegna `27-network-troubleshooting-methodology.md` con scopo, nodi interessati, rischio, procedura per annullare la modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova.
+Consegna **`27-network-troubleshooting-methodology.md`** con scopo, nodi interessati, rischio, procedura per annullare la modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova.
 
-Superato. Il rapporto tratta ogni argomento, dimostra la diagnosi e conferma che il servizio è tornato disponibile e le modifiche di prova sono state rimosse.
+**Superato:** Il rapporto tratta ogni argomento, dimostra la diagnosi e conferma che il servizio è tornato disponibile e le modifiche di prova sono state rimosse.
 
 [Tappa precedente](/network-plus/network-plus-course-network-software-tools-commands/) | [Tappa successiva (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

@@ -128,9 +128,9 @@ Usa un fallo que elija un compañero. Prueba primero una hipótesis equivocada, 
 
 ### Entrega y criterio de aprobación
 
-Entrega `27-network-troubleshooting-methodology.md` con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, el fallo, la recuperación y la limpieza.
+Entrega **`27-network-troubleshooting-methodology.md`** con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, el fallo, la recuperación y la limpieza.
 
-Aprobado. El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
+**Aprobado:** El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
 
 [Punto de control anterior](/network-plus/network-plus-course-network-software-tools-commands/) | [Punto de control siguiente (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

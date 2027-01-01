@@ -129,9 +129,9 @@ ping の失敗には複数の原因があります。無応答から経路障害
 
 ### 提出物と合格条件
 
-`27-network-troubleshooting-methodology.md` に目的、影響を受けたノード、リスク、切り戻し手順、変更前・障害時・復旧後の証拠、検証用の変更を片付けた記録をまとめます。
+**`27-network-troubleshooting-methodology.md`** に目的、影響を受けたノード、リスク、切り戻し手順、変更前・障害時・復旧後の証拠、検証用の変更を片付けた記録をまとめます。
 
-合格。全項目を扱い、証拠で診断を裏付け、必要なサービスが復旧し、検証用の変更が片付いたことを示してください。
+**合格：** 全項目を扱い、証拠で診断を裏付け、必要なサービスが復旧し、検証用の変更が片付いたことを示してください。
 
 [前の演習](/network-plus/network-plus-course-network-software-tools-commands/) | [次の演習（英語）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

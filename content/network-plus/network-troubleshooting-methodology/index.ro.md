@@ -128,9 +128,9 @@ Folosește o defecțiune aleasă de un coleg. Testează mai întâi o ipoteză g
 
 ### Documentul de predat și criteriul de promovare
 
-Predă `27-network-troubleshooting-methodology.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+Predă **`27-network-troubleshooting-methodology.md`** cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
 
-Promovat. Raportul acoperă toate temele, susține diagnosticul prin dovezi, arată restabilirea serviciului și confirmă eliminarea modificărilor de test.
+**Promovat:** Raportul acoperă toate temele, susține diagnosticul prin dovezi, arată restabilirea serviciului și confirmă eliminarea modificărilor de test.
 
 [Etapa anterioară](/network-plus/network-plus-course-network-software-tools-commands/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

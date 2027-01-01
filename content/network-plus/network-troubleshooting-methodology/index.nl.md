@@ -128,9 +128,9 @@ Gebruik een storing die iemand anders heeft gekozen. Test eerst een onjuiste hyp
 
 ### Inleveren en beoordelingscriterium
 
-Lever `27-network-troubleshooting-methodology.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+Lever **`27-network-troubleshooting-methodology.md`** in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
 
-Geslaagd. Je verslag behandelt alle onderwerpen, onderbouwt de diagnose en toont aan dat de dienst is hersteld en de testwijzigingen zijn verwijderd.
+**Geslaagd:** Je verslag behandelt alle onderwerpen, onderbouwt de diagnose en toont aan dat de dienst is hersteld en de testwijzigingen zijn verwijderd.
 
 [Vorige stap](/network-plus/network-plus-course-network-software-tools-commands/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

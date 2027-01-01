@@ -128,9 +128,9 @@ Wykorzystaj usterkę wskazaną przez drugą osobę. Najpierw sprawdź błędną 
 
 ### Dokument do oddania i warunek zaliczenia
 
-Oddaj `27-network-troubleshooting-methodology.md` z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+Oddaj **`27-network-troubleshooting-methodology.md`** z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
 
-Zaliczenie. Dokument obejmuje wszystkie tematy, uzasadnia diagnozę i pokazuje przywrócenie usługi oraz usunięcie zmian testowych.
+**Zaliczenie:** Dokument obejmuje wszystkie tematy, uzasadnia diagnozę i pokazuje przywrócenie usługi oraz usunięcie zmian testowych.
 
 [Poprzedni etap](/network-plus/network-plus-course-network-software-tools-commands/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 

@@ -128,9 +128,9 @@ ping 失败有多种解释。将无应答视为路径中断的证据之前，先
 
 ### 提交内容与通过条件
 
-提交 `27-network-troubleshooting-methodology.md`，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
+提交 **`27-network-troubleshooting-methodology.md`**，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
 
-通过。记录涵盖各项主题，有证据支持诊断，并证明所需服务已恢复、测试改动已清理。
+**通过：** 记录涵盖各项主题，有证据支持诊断，并证明所需服务已恢复、测试改动已清理。
 
 [上一关](/network-plus/network-plus-course-network-software-tools-commands/) | [下一关（英语）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 
