@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "ধাপে ধাপে ল্যাব, তিনটি ত্রুটির চূড়ান্ত অনুশীলন, দেওয়া কমান্ড রেকর্ড ও IPv6 ফেরার পথের অনুশীলনে N10-009 সমস্যা সমাধানের চর্চা করুন।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "নেটওয়ার্কিং", "সার্টিফিকেশন কোর্স"]
 tags: ["CompTIA Network+", "N10-009", "নেটওয়ার্ক ল্যাব", "নেটওয়ার্কিং ধারণা", "নেটওয়ার্ক বাস্তবায়ন", "নেটওয়ার্ক অপারেশন", "নেটওয়ার্ক নিরাপত্তা", "নেটওয়ার্ক সমস্যা সমাধান", "পরীক্ষার প্রস্তুতি"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - পোর্ট কনফিগারেশন, ট্যাগিং ও অ্যাগ্রিগেশন ব্যাখ্যা
 - পোর্ট সিকিউরিটি, মিররিং ও জাম্বো ফ্রেম বাস্তবায়ন
 
-### [ARP ও NDP দিয়ে ঠিকানা সমাধান ও প্রতিবেশী যাচাই](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#অযডরস-রজলউশন-পরটকল-arp-ও-নবর-ডসকভর-পরটকল}
+### [ARP জোড়া ও IPv6 ঠিকানার দ্বন্দ্ব যাচাই](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#অযডরস-রজলউশন-পরটকল-arp-ও-নবর-ডসকভর-পরটকল}
 
 - ARP বোঝা এবং IP ঠিকানাকে MAC ঠিকানায় রূপান্তরে তার ভূমিকা
 - IPv6 নেটওয়ার্কে নেবার ডিসকভারি প্রোটোকল (NDP/) ব্যাখ্যা
 - ARP ও NDP সংশ্লিষ্ট সাধারণ সমস্যার সমাধান
 
 [DHCP ও স্থির ঠিকানার ARP প্রমাণ তুলনা করুন](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[IPv6 ঠিকানার দ্বন্দ্ব কাটিয়ে সংযোগ ফেরা যাচাই করুন](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/) {#ওযযরলস-সটযনডরড-ও-পরযকত}
 

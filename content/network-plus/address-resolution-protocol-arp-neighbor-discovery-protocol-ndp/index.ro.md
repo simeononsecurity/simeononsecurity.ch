@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP și verificarea asocierii adreselor"
+title: "CompTIA Network+ N10-009: ARP, NDP și conflicte de adrese IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Compară dovezile IPv4 pentru DHCP și adrese statice în inspecția ARP. Capturează ARP și ICMPv6, verifică starea vecinilor și demonstrează remedierea după un duplicat IPv6."
+description: "Compară asocierile ARP statice și din DHCP. Verifică revenirea IPv6 cu captura de pachete și starea interfeței."
 genre:
 - Tehnologie
 - Rețelistică
@@ -92,7 +92,7 @@ Redirecționând traficul de rețea către propriile dispozitive, atacatorii pot
 
 Folosește **inspecția dinamică ARP (DAI)** pentru a verifica asocierile IPv4–MAC pe porturile inspectate. O **listă de adrese MAC permise** admite anumite adrese. Verificarea asocierii verifică și adresa IPv4 declarată.
 
-Pentru informații și exemple detaliate, poți consulta [documentația Protocolului de Rezolvare a Adreselor (ARP)](https://tools.ietf.org/html/rfc826) furnizată de Internet Engineering Task Force (IETF).
+Pentru informații și exemple detaliate, poți consulta [documentația Protocolului de Rezolvare a Adreselor (ARP)](https://www.rfc-editor.org/rfc/rfc826) furnizată de Internet Engineering Task Force (IETF).
 
 Înțelegerea modului în care funcționează ARP este esențială pentru administratorii și inginerii de rețea, permițându-le să depaneze problemele de conectivitate și să implementeze măsuri adecvate de securitate.
 
@@ -124,7 +124,7 @@ Pentru a preveni conflictele de adrese, NDP utilizează Detectarea Adreselor Dup
 
 Aceste funcții contribuie împreună la buna funcționare a rețelelor IPv6, asigurând o comunicare eficientă și rutare corectă. Înțelegerea modului în care funcționează NDP și semnificația sa în protocoalele de rețea este esențială pentru administratorii și inginerii de rețea.
 
-Pentru informații și exemple mai detaliate, puteți consulta [Specificația Protocolului de Descoperire a Vecinilor IPv6](https://tools.ietf.org/html/rfc4861) furnizată de Internet Engineering Task Force (IETF).
+Pentru informații și exemple mai detaliate, puteți consulta [Specificația Protocolului de Descoperire a Vecinilor IPv6](https://www.rfc-editor.org/rfc/rfc4861) furnizată de Internet Engineering Task Force (IETF).
 
 ### Mesajele NDP și SLAAC {#cum-funcționează-arp-înțelegerea-mesajelor-ndp-și-slaac}
 
@@ -146,7 +146,7 @@ NDP utilizează diverse tipuri de mesaje pentru a-și îndeplini funcțiile:
 
 NDP joacă un rol vital în procesul de Autoconfigurare Stateless a Adreselor (SLAAC) în rețelele IPv6. SLAAC permite dispozitivelor să genereze propriile adrese IPv6 bazate pe informațiile despre prefixul de rețea obținute din mesajele Router Advertisement. Prin utilizarea mesajelor Router Advertisement ale NDP, dispozitivele își pot configura automat interfețele de rețea cu adrese IPv6 adecvate.
 
-Pentru informații mai detaliate despre Protocolul de Descoperire a Vecinilor și rolul său în rețelele IPv6, puteți consulta [Specificația Protocolului de Descoperire a Vecinilor IPv6](https://tools.ietf.org/html/rfc4861) furnizată de Internet Engineering Task Force (IETF).
+Pentru informații mai detaliate despre Protocolul de Descoperire a Vecinilor și rolul său în rețelele IPv6, puteți consulta [Specificația Protocolului de Descoperire a Vecinilor IPv6](https://www.rfc-editor.org/rfc/rfc4861) furnizată de Internet Engineering Task Force (IETF).
 
 Înțelegerea mecanismelor NDP și relația sa cu ARP în rețelele IPv4 este esențială pentru administratorii și inginerii de rețea, permițându-le să asigure o comunicare eficientă și sigură în rețea.
 
@@ -208,13 +208,13 @@ Prin implementarea măsurilor de securitate precum inspectarea ARP și filtrarea
 
 Înțelegerea acestor protocoale este esențială pentru administratorii de rețea și pentru persoanele care se pregătesc pentru examenele de certificare în rețelistică. Aplicând cunoștințele dobândite din acest articol, puteți depana eficient problemele comune de rețea și asigura performanță și securitate optime.
 
-Pentru informații și exemple mai detaliate, puteți consulta [documentația Protocolului de Rezolvare a Adreselor (ARP)](https://tools.ietf.org/html/rfc826) furnizată de Internet Engineering Task Force (IETF) și specificația [Protocolului de Descoperire a Vecinilor IPv6](https://tools.ietf.org/html/rfc4861).
+Pentru informații și exemple mai detaliate, puteți consulta [documentația Protocolului de Rezolvare a Adreselor (ARP)](https://www.rfc-editor.org/rfc/rfc826) furnizată de Internet Engineering Task Force (IETF) și specificația [Protocolului de Descoperire a Vecinilor IPv6](https://www.rfc-editor.org/rfc/rfc4861).
 
 ## Referințe
 
-- [Protocolul de Rezolvare a Adreselor (ARP)](https://tools.ietf.org/html/rfc826)
-- [Descoperirea Vecinilor pentru IP versiunea 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [Autoconfigurarea Stateless a Adresei IPv6](https://tools.ietf.org/html/rfc4862)
+- [Protocolul de Rezolvare a Adreselor (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Descoperirea Vecinilor pentru IP versiunea 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Autoconfigurarea Stateless a Adresei IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examenul de Certificare CompTIA Network+](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Compară imprimanta cu inventarul aprobat și cu asocierea statică din `ACL` AR
 ### Defecțiune și remediere
 
 Atribuie o adresă IPv6 duplicată. Păstrează dovada DAD, elimină duplicatul, șterge intrările vechi și confirmă restabilirea comunicației.
+
+### Verifică un conflict de adrese IPv6 din două înregistrări {#verify-ipv6-address-conflict}
+
+Folosește înregistrările furnizate. La început, adresa gazdei este provizorie. Apoi, captura arată un anunț de vecin de la o a doua gazdă pentru aceeași adresă țintă. Prima gazdă raportează o adresă duplicată și nu o folosește.
+
+Înregistrarea remedierii arată că gazda folosește adresa aprobată după finalizarea detectării adreselor duplicate (DAD). Un ping de la adresa aprobată către alt echipament din același VLAN reușește. O captură fără răspuns nu este suficientă pentru a demonstra revenirea. Notează adresa țintă comună, rezultatul verificării adresei locale și rezultatul retestării în același VLAN. [Procedura DAD din secțiunea 5.4 a RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Livrabil și criteriu de promovare
 

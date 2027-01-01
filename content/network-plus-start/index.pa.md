@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "ਕ੍ਰਮਵਾਰ ਲੈਬਾਂ, ਤਿੰਨ ਖ਼ਰਾਬੀਆਂ ਵਾਲੀ ਆਖ਼ਰੀ ਪਰਖ, ਦਿੱਤੇ ਕਮਾਂਡ ਰਿਕਾਰਡਾਂ ਅਤੇ IPv6 ਵਾਪਸੀ ਰਾਹ ਦੀ ਕਸਰਤ ਨਾਲ N10-009 ਸਮੱਸਿਆਵਾਂ ਹੱਲ ਕਰਨ ਦਾ ਅਭਿਆਸ ਕਰੋ।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕਿੰਗ", "ਸਰਟੀਫਿਕੇਸ਼ਨ ਕੋਰਸ"]
 tags: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕ ਲੈਬ", "ਨੈੱਟਵਰਕਿੰਗ ਸੰਕਲਪ", "ਨੈੱਟਵਰਕ ਲਾਗੂਕਰਨ", "ਨੈੱਟਵਰਕ ਕਾਰਜ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ", "ਪਰੀਖਿਆ ਤਿਆਰੀ"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਪੋਰਟ ਕਨਫਿਗਰੇਸ਼ਨ, ਟੈਗਿੰਗ ਅਤੇ ਐਗਰੀਗੇਸ਼ਨ ਦੀ ਵਿਆਖਿਆ
 - ਪੋਰਟ ਸੁਰੱਖਿਆ, ਮਿਰਰਿੰਗ ਅਤੇ ਜੰਬੋ ਫ੍ਰੇਮਾਂ ਦਾ ਲਾਗੂਕਰਨ
 
-### [ARP ਅਤੇ NDP ਨਾਲ ਪਤੇ ਅਤੇ ਗੁਆਂਢੀ ਜਾਂਚੋ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#ਐਡਰਸ-ਰਜਲਊਸਨ-ਪਰਟਕਲ-arp-ਅਤ-ਨਬਰ-ਡਸਕਵਰ-ਪਰਟਕਲ}
+### [ARP ਜੋੜਾਂ ਅਤੇ IPv6 ਪਤਿਆਂ ਦੇ ਟਕਰਾਅ ਦੀ ਜਾਂਚ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#ਐਡਰਸ-ਰਜਲਊਸਨ-ਪਰਟਕਲ-arp-ਅਤ-ਨਬਰ-ਡਸਕਵਰ-ਪਰਟਕਲ}
 
 - ARP ਅਤੇ IP ਐਡਰੈਸਾਂ ਨੂੰ MAC ਐਡਰੈਸਾਂ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਇਸ ਦੀ ਭੂਮਿਕਾ ਨੂੰ ਸਮਝਣਾ
 - IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਦੀ ਵਿਆਖਿਆ
 - ARP ਅਤੇ NDP ਨਾਲ ਜੁੜੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ
 
 [DHCP ਅਤੇ ਸਥਿਰ ਪਤਿਆਂ ਦੇ ARP ਸਬੂਤ ਮਿਲਾਓ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[IPv6 ਪਤੇ ਦੇ ਟਕਰਾਅ ਤੋਂ ਬਾਅਦ ਬਹਾਲੀ ਜਾਂਚੋ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/) {#ਵਇਰਲਸ-ਮਪਦਡ-ਅਤ-ਤਕਨਕ}
 

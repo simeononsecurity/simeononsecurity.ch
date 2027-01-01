@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009：ARP、NDP、アドレスの対応確認"
+title: "CompTIA Network+ N10-009：ARP、NDP、IPv6 アドレスの競合"
 date: 2023-07-10
 toc: true
 draft: false
-description: "ARP 検査で DHCP と固定 IPv4 の証跡を比較します。ARPとICMPv6をキャプチャし、近隣状態を確認して、IPv6アドレスの重複からの復旧を記録します。"
+description: "DHCP と固定の ARP バインディングを比較し、パケットキャプチャとインターフェースの状態から IPv6 の復旧を確認します。"
 genre:
 - テクノロジー
 - ネットワーキング
@@ -92,7 +92,7 @@ ARPキャッシュ（ARPテーブルとも呼ばれる）は、デバイスに�
 
 検査対象のスイッチポートで IPv4 と MAC の対応を検証するには、 **動的 ARP 検査（DAI）** を使います。 **MAC 許可リスト** で許可するアドレスを指定できます。対応関係の検査では、通知された IPv4 アドレスも検証します。
 
-詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[アドレス解決プロトコル（ARP）ドキュメント](https://tools.ietf.org/html/rfc826)をご参照ください。
+詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[アドレス解決プロトコル（ARP）ドキュメント](https://www.rfc-editor.org/rfc/rfc826)をご参照ください。
 
 ARPの仕組みを理解することは、ネットワーク管理者やエンジニアがネットワーク接続の問題をトラブルシューティングし、適切なセキュリティ対策を実施する上で不可欠です。
 
@@ -124,7 +124,7 @@ NDPはネットワーク上のルーターを探索する機能を提供し、�
 
 これらの機能は総じてIPv6ネットワークの円滑な運用に寄与し、効率的な通信と適切なルーティングを保証します。NDPの動作とネットワークプロトコルにおける重要性を理解することは、ネットワーク管理者やエンジニアにとって不可欠です。
 
-詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861)を参照してください。
+詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
 
 ### NDP メッセージと SLAAC {#arpの仕組みndpメッセージとslaacの理解}
 
@@ -146,7 +146,7 @@ NDPはその機能を達成するために様々なメッセージタイプを�
 
 NDPはIPv6ネットワークにおけるステートレスアドレス自動設定（SLAAC）プロセスで重要な役割を果たします。SLAACはデバイスがRouter Advertisementメッセージから得たネットワークプレフィックス情報に基づいて自身のIPv6アドレスを生成することを可能にします。NDPのRouter Advertisementメッセージを活用することで、デバイスは適切なIPv6アドレスでネットワークインターフェースを自動的に設定できます。
 
-Neighbor Discovery ProtocolとIPv6ネットワークにおけるその役割についてより詳しく知りたい場合は、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861)を参照してください。
+Neighbor Discovery ProtocolとIPv6ネットワークにおけるその役割についてより詳しく知りたい場合は、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
 
 NDPの仕組みとIPv4ネットワークにおけるARPとの関係を理解することは、ネットワーク管理者やエンジニアにとって効率的かつ安全なネットワーク通信を確保するために不可欠です。
 
@@ -208,13 +208,13 @@ ARPインスペクションやMACアドレスフィルタリングなどのセ�
 
 これらのプロトコルを理解することは、ネットワーク管理者やネットワーク認定試験の準備をしている個人にとって不可欠です。本記事で得た知識を活用することで、一般的なネットワークの問題を効果的にトラブルシューティングし、最適なパフォーマンスとセキュリティを確保できます。
 
-より詳細な情報や例については、インターネット技術タスクフォース（IETF）が提供する[アドレス解決プロトコル（ARP）ドキュメント](https://tools.ietf.org/html/rfc826)および[IPv6近隣探索プロトコル](https://tools.ietf.org/html/rfc4861)仕様を参照してください。
+より詳細な情報や例については、インターネット技術タスクフォース（IETF）が提供する[アドレス解決プロトコル（ARP）ドキュメント](https://www.rfc-editor.org/rfc/rfc826)および[IPv6近隣探索プロトコル](https://www.rfc-editor.org/rfc/rfc4861)仕様を参照してください。
 
 ## 参考文献
 
-- [アドレス解決プロトコル（ARP）](https://tools.ietf.org/html/rfc826)
-- [IPバージョン6（IPv6）の近隣探索](https://tools.ietf.org/html/rfc4861)
-- [IPv6ステートレスアドレス自動構成](https://tools.ietf.org/html/rfc4862)
+- [アドレス解決プロトコル（ARP）](https://www.rfc-editor.org/rfc/rfc826)
+- [IPバージョン6（IPv6）の近隣探索](https://www.rfc-editor.org/rfc/rfc4861)
+- [IPv6ステートレスアドレス自動構成](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+認定試験](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Catalyst の `DAI` が有効な VLAN で、2台の機器が検査対象のアク
 ### 障害の再現と復旧
 
 重複するIPv6アドレスを割り当てます。DADの証拠を保存し、重複アドレスと古い項目を削除します。通信の復旧を確認します。
+
+### 二つの記録で IPv6 アドレスの競合を確認する {#verify-ipv6-address-conflict}
+
+用意された記録を確認します。最初の時点では、ホストのアドレスは暫定状態です。その後、同じターゲットアドレスに対する別のホストからの近隣広告がキャプチャに記録されます。最初のホストは重複を記録し、そのアドレスを使用しません。
+
+復旧記録では、重複アドレス検出（DAD）が完了し、ホストが承認済みのアドレスを使用しています。そのアドレスを送信元にした同じ VLAN 内の別端末への ping は成功します。キャプチャに応答がないという事実だけでは、復旧を確認できません。報告書には一致するターゲットアドレス、ローカルアドレスの状態、同じ VLAN 内での再試験結果を記録します。[RFC 4862 の 5.4 節にある DAD の手順](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### 提出物と合格基準
 

@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Practica la resolució d’avaries de l’N10-009 amb laboratoris progressius, una prova final amb tres avaries, transcripcions i un exercici de retorn IPv6."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Xarxes", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "laboratori de xarxa", "conceptes de xarxa", "implementació de xarxa", "operacions de xarxa", "seguretat de xarxa", "resolució de problemes de xarxa", "preparació de l'examen"]
 course_landing: true
@@ -117,13 +117,15 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació de les configuracions de port, de l'etiquetatge i de l'agregació
 - Implementació de la seguretat de port, del mirall de ports i de les trames jumbo
 
-### [ARP i NDP, resolució d’adreces i verificació dels veïns](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocol-de-resolució-d}
+### [Associacions ARP i detecció de conflictes IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocol-de-resolució-d}
 
 - Comprensió d'ARP i del seu paper en la resolució d'adreces IP a adreces MAC
 - Explicació del Protocol de descobriment de veïns (NDP) en xarxes IPv6
 - Resolució de problemes habituals relacionats amb ARP i NDP
 
 [Compara proves ARP de DHCP i d’adreces estàtiques](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[Verifica la recuperació després d’un conflicte d’adreces IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/) {#estàndards-i-tecnologies-sense-fils}
 

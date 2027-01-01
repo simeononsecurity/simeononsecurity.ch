@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "تدرّب على استكشاف أعطال N10-009 بمختبرات متدرجة واختبار عملي بثلاثة أعطال وسجلات جاهزة وتمرين على مسار عودة IPv6."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "الشبكات", "دورة شهادة"]
 tags: ["CompTIA Network+", "N10-009", "مختبر الشبكات", "مفاهيم الشبكات", "تنفيذ الشبكات", "عمليات الشبكات", "أمن الشبكات", "استكشاف أعطال الشبكات وإصلاحها", "التحضير للاختبار"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح تهيئات المنافذ والوسم والتجميع
 - تطبيق أمن المنافذ والنسخ المتطابق وإطارات jumbo
 
-### [ARP وNDP لحل العناوين والتحقق من الجيران](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#بروتوكول-تحليل-العناوين-arp-وبروتوكول-اكتشاف-الجيران}
+### [ارتباطات ARP وفحص تعارض عناوين IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#بروتوكول-تحليل-العناوين-arp-وبروتوكول-اكتشاف-الجيران}
 
 - فهم ARP ودوره في تحويل عناوين IP إلى عناوين MAC
 - شرح بروتوكول اكتشاف الجيران (NDP) في شبكات IPv6
 - استكشاف المشكلات الشائعة المتعلقة بـ ARP وNDP وإصلاحها
 
 [قارن أدلة ARP للعناوين الثابتة وعناوين DHCP](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[تحقّق من التعافي بعد تعارض عنوان IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/) {#معايير-الشبكات-اللاسلكية-وتقنياتها}
 

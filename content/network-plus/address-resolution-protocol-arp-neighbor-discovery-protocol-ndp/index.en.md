@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP, and Binding Checks"
+title: "CompTIA Network+ N10-009: ARP, NDP and IPv6 Address Conflicts"
 date: 2023-07-10
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compare DHCP and static IPv4 evidence for ARP inspection. Capture ARP and ICMPv6, check IPv6 neighbor states and prove recovery from a duplicate address in the N10-009 simulator lab."
+description: "Compare DHCP and static ARP bindings. Use a packet capture and interface state to verify IPv6 duplicate-address recovery."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "ARP and NDP", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_depicting_the_seamless.webp"
@@ -150,7 +150,7 @@ Use this troubleshooting order:
 4. Compare the observed MAC address with the switch's forwarding table and the expected device inventory.
 5. Record the stale entry before clearing it, then repeat the test. A cache flush hides evidence when performed first.
 
-ARP inspection and port-security features on managed switches help limit forged IPv4 replies. Cisco's [Dynamic ARP Inspection guidance](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf) describes one vendor implementation. IPv6 needs separate controls, such as [RA Guard](https://www.rfc-editor.org/rfc/rfc6105.html) where supported, because NDP uses ICMPv6 messages. These controls reduce risk but do not prove a device is trusted. The [ARP specification, RFC 826](https://www.rfc-editor.org/rfc/rfc826.html) defines IPv4 address resolution. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) defines IPv6 Neighbor Discovery and its security considerations.
+ARP inspection and port-security features on managed switches help limit forged IPv4 replies. Cisco's [Dynamic ARP Inspection guidance](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf) describes one vendor implementation. IPv6 needs separate controls, such as [RA Guard](https://www.rfc-editor.org/rfc/rfc6105.html) where supported, because NDP uses ICMPv6 messages. These controls reduce risk but do not prove a device is trusted. The [ARP specification, RFC 826](https://www.rfc-editor.org/rfc/rfc826) defines IPv4 address resolution. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861) defines IPv6 Neighbor Discovery and its security considerations.
 
 ## Conclusion: Understanding ARP and NDP in Network Communication
 
@@ -201,6 +201,12 @@ Match the printer to its approved inventory record and the static mapping in the
 ### Fault injection and recovery
 
 Assign a duplicate IPv6 address. Save DAD evidence, remove the duplicate, and clear stale entries.
+
+### Verify an IPv6 address conflict from two records {#verify-ipv6-address-conflict}
+
+Use these supplied records. At first, the host’s address is tentative. The capture then shows a Neighbor Advertisement from a second host for the same target address. The first host records a duplicate and leaves the address unusable.
+
+The recovery record shows the host using its approved address after Duplicate Address Detection (DAD) completes and a ping from that address to a peer on the same VLAN succeeds. A capture without a reply, on its own, leaves the recovery unverified. In your checkpoint report, cite the matching target, the local address result and the same-VLAN retest. [DAD procedure in RFC 4862, section 5.4](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Deliverable and pass gate
 

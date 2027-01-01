@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Exersează depanarea N10-009 cu laboratoare progresive, o probă finală cu trei defecțiuni, transcrieri și un exercițiu de rutare de întoarcere IPv6."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Rețelistică", "Curs de certificare"]
 tags: ["CompTIA Network+", "N10-009", "laborator de rețea", "concepte de rețea", "implementare de rețea", "operațiuni de rețea", "securitate de rețea", "depanare rețea", "pregătire examen"]
 course_landing: true
@@ -117,13 +117,15 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Explicarea configurațiilor de port, a etichetării și a agregării
 - Implementarea securității porturilor, a mirroring-ului și a cadrelor jumbo
 
-### [ARP și NDP, rezoluția adreselor și verificarea vecinilor](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-și-neighbor-discovery-protocol}
+### [Asocieri ARP și verificarea conflictelor IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-și-neighbor-discovery-protocol}
 
 - Înțelegerea ARP și a rolului său în rezolvarea adreselor IP către adrese MAC
 - Explicarea Neighbor Discovery Protocol (NDP) în rețelele IPv6
 - Depanarea problemelor frecvente legate de ARP și NDP
 
 [Compară dovezile ARP pentru DHCP și adrese statice](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[Verifică revenirea după un conflict de adrese IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [Standarde și tehnologii wireless](/network-plus/network-plus-course-wireless-standards-technologies/)
 

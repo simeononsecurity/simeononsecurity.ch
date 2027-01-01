@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "段階的な実習、3件の障害を扱う最終課題、配布ログ、IPv6の戻り経路演習でN10-009のトラブルシューティングを練習します。"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "ネットワーキング", "認定コース"]
 tags: ["CompTIA Network+", "N10-009", "ネットワークラボ", "ネットワークの概念", "ネットワーク実装", "ネットワーク運用", "ネットワークセキュリティ", "ネットワークのトラブルシューティング", "試験対策"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - ポート設定、タグ付け、アグリゲーションの説明
 - ポートセキュリティ、ミラーリング、ジャンボフレームの実装
 
-### [ARPとNDPによるアドレス解決と近隣確認](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#アドレス解決プロトコルarpと近隣探索プロトコル}
+### [ARP バインディングと IPv6 アドレス競合の確認](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#アドレス解決プロトコルarpと近隣探索プロトコル}
 
 - ARPの理解と、IPアドレスをMACアドレスに解決する役割
 - IPv6ネットワークにおける近隣探索プロトコル（NDP）の説明
 - ARPとNDPに関連する一般的な問題のトラブルシューティング
 
 [DHCP と固定アドレスの ARP 検査記録を比較する](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[IPv6 アドレスの競合からの復旧を確認する](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [ワイヤレスの標準と技術](/network-plus/network-plus-course-wireless-standards-technologies/)
 

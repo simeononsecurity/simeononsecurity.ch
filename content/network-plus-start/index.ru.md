@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Практикуйте диагностику N10-009 в поэтапных лабораториях, итоговом задании с тремя сбоями, по готовым журналам и в упражнении по обратному маршруту IPv6."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Сети", "Сертификационный курс"]
 tags: ["CompTIA Network+", "N10-009", "сетевая лаборатория", "сетевые концепции", "сетевая реализация", "сетевые операции", "сетевая безопасность", "устранение сетевых неполадок", "подготовка к экзамену"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "Укрепите свою карьеру в сетях"
 - Объяснение конфигураций портов, тегирования и агрегации
 - Реализация защиты портов, зеркалирования и кадров jumbo
 
-### [ARP и NDP, разрешение адресов и проверка соседей](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#протокол-разрешения-адресов-arp-и-протокол-обнаружения-соседей}
+### [Привязки ARP и проверка конфликтов IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#протокол-разрешения-адресов-arp-и-протокол-обнаружения-соседей}
 
 - Понимание ARP и его роли в преобразовании IP-адресов в MAC-адреса
 - Объяснение протокола обнаружения соседей (NDP/) в сетях IPv6
 - Устранение типичных проблем, связанных с ARP и NDP
 
 [Сравните данные ARP для DHCP и статических адресов](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[Проверьте восстановление после конфликта адресов IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [Стандарты и технологии беспроводной связи](/network-plus/network-plus-course-wireless-standards-technologies/)
 

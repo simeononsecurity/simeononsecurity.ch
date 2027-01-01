@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP y verificación de asociaciones"
+title: "CompTIA Network+ N10-009: ARP, NDP y conflictos de direcciones IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Compara la evidencia de IPv4 con DHCP y con asignación estática. Captura ARP e ICMPv6, comprueba los estados de vecinos y demuestra la recuperación tras detectar una dirección IPv6 duplicada."
+description: "Compara asociaciones ARP de DHCP y estáticas. Verifica la recuperación de IPv6 con una captura y el estado de la interfaz."
 genre:
 - Tecnología
 - Redes
@@ -92,7 +92,7 @@ Al redirigir el tráfico de red a sus propios dispositivos, los atacantes pueden
 
 Usa la **inspección dinámica de ARP (DAI)** para comprobar las asociaciones IPv4-MAC en los puertos inspeccionados. Una **lista de direcciones MAC permitidas** admite determinadas direcciones. La comprobación de la asociación verifica también la dirección IPv4 declarada.
 
-Para información más detallada y ejemplos, puede consultar la [documentación del Protocolo de Resolución de Direcciones (ARP)](https://tools.ietf.org/html/rfc826) proporcionada por el Internet Engineering Task Force (IETF).
+Para información más detallada y ejemplos, puede consultar la [documentación del Protocolo de Resolución de Direcciones (ARP)](https://www.rfc-editor.org/rfc/rfc826) proporcionada por el Internet Engineering Task Force (IETF).
 
 Entender cómo funciona ARP es esencial para administradores e ingenieros de red, permitiéndoles solucionar problemas de conectividad y aplicar medidas de seguridad adecuadas.
 
@@ -124,7 +124,7 @@ Para evitar conflictos de direcciones, NDP emplea la Detección de Direcciones D
 
 Estas funciones contribuyen colectivamente al buen funcionamiento de las redes IPv6, asegurando una comunicación eficiente y un enrutamiento adecuado. Comprender cómo funciona NDP y su importancia en los protocolos de red es crucial para administradores e ingenieros de redes.
 
-Para información más detallada y ejemplos, puede consultar la [Especificación del Protocolo de Descubrimiento de Vecinos IPv6](https://tools.ietf.org/html/rfc4861) proporcionada por el Grupo de Trabajo de Ingeniería de Internet (IETF).
+Para información más detallada y ejemplos, puede consultar la [Especificación del Protocolo de Descubrimiento de Vecinos IPv6](https://www.rfc-editor.org/rfc/rfc4861) proporcionada por el Grupo de Trabajo de Ingeniería de Internet (IETF).
 
 ### Mensajes NDP y SLAAC {#cómo-funciona-arp-entendiendo-los-mensajes-ndp-y-slaac}
 
@@ -146,7 +146,7 @@ NDP utiliza varios tipos de mensajes para cumplir sus funciones:
 
 NDP juega un papel vital en el proceso de Autoconfiguración Sin Estado (SLAAC) en redes IPv6. SLAAC permite que los dispositivos generen sus propias direcciones IPv6 basándose en la información del prefijo de red obtenida de los mensajes de Anuncio de Enrutador. Aprovechando los mensajes RA de NDP, los dispositivos pueden configurar automáticamente sus interfaces de red con direcciones IPv6 apropiadas.
 
-Para información más profunda sobre el Protocolo de Descubrimiento de Vecinos y su papel en redes IPv6, puede consultar la [Especificación del Protocolo de Descubrimiento de Vecinos IPv6](https://tools.ietf.org/html/rfc4861) proporcionada por el Grupo de Trabajo de Ingeniería de Internet (IETF).
+Para información más profunda sobre el Protocolo de Descubrimiento de Vecinos y su papel en redes IPv6, puede consultar la [Especificación del Protocolo de Descubrimiento de Vecinos IPv6](https://www.rfc-editor.org/rfc/rfc4861) proporcionada por el Grupo de Trabajo de Ingeniería de Internet (IETF).
 
 Comprender los mecanismos de NDP y su relación con ARP en redes IPv4 es esencial para administradores e ingenieros de redes, permitiéndoles asegurar una comunicación eficiente y segura en la red.
 
@@ -208,13 +208,13 @@ Al implementar medidas de seguridad como la inspección ARP y el filtrado de dir
 
 Comprender estos protocolos es esencial para los administradores de red y las personas que se preparan para exámenes de certificación en redes. Al aplicar el conocimiento adquirido en este artículo, puedes solucionar eficazmente problemas comunes de red y garantizar un rendimiento y seguridad óptimos.
 
-Para obtener información más detallada y ejemplos, puedes consultar la [documentación del Protocolo de Resolución de Direcciones (ARP)](https://tools.ietf.org/html/rfc826) proporcionada por el Internet Engineering Task Force (IETF) y la especificación del [Protocolo de Descubrimiento de Vecinos IPv6](https://tools.ietf.org/html/rfc4861).
+Para obtener información más detallada y ejemplos, puedes consultar la [documentación del Protocolo de Resolución de Direcciones (ARP)](https://www.rfc-editor.org/rfc/rfc826) proporcionada por el Internet Engineering Task Force (IETF) y la especificación del [Protocolo de Descubrimiento de Vecinos IPv6](https://www.rfc-editor.org/rfc/rfc4861).
 
 ## Referencias
 
-- [Protocolo de Resolución de Direcciones (ARP)](https://tools.ietf.org/html/rfc826)
-- [Descubrimiento de Vecinos para IP Versión 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [Autoconfiguración sin Estado de Direcciones IPv6](https://tools.ietf.org/html/rfc4862)
+- [Protocolo de Resolución de Direcciones (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Descubrimiento de Vecinos para IP Versión 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Autoconfiguración sin Estado de Direcciones IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examen de Certificación CompTIA Network+](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Compara la impresora con su registro de inventario aprobado y con la asociación
 ### Fallo y recuperación
 
 Asigna una dirección IPv6 duplicada. Guarda la evidencia de DAD, retira la dirección duplicada y borra entradas obsoletas. Verifica la recuperación de la comunicación.
+
+### Comprueba un conflicto de direcciones IPv6 con dos registros {#verify-ipv6-address-conflict}
+
+Usa los registros proporcionados. Al principio, la dirección del equipo es provisional. Luego la captura muestra un anuncio de vecino de un segundo equipo para la misma dirección objetivo. El primer equipo registra el duplicado y deja la dirección inutilizable.
+
+El registro de recuperación muestra que el equipo usa su dirección autorizada una vez completada la detección de direcciones duplicadas (DAD). Un ping desde esa dirección a otro equipo de la misma VLAN tiene éxito. Una captura sin respuesta, por sí sola, no demuestra la recuperación. En el informe, indica la coincidencia de la dirección objetivo, el resultado de la comprobación de la dirección local y la nueva prueba en la misma VLAN. [Procedimiento DAD en la sección 5.4 del RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Entrega y criterio de aprobación
 

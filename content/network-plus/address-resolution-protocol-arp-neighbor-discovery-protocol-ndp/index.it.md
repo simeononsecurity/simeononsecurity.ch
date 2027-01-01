@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP e verifica delle associazioni"
+title: "CompTIA Network+ N10-009: ARP, NDP e conflitti di indirizzi IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Confronta le evidenze IPv4 DHCP e statiche per l’ispezione ARP. Cattura ARP e ICMPv6, verifica gli stati dei vicini e dimostra il ripristino dopo un indirizzo IPv6 duplicato."
+description: "Confronta associazioni ARP statiche e da DHCP. Verifica il ripristino IPv6 con la cattura e lo stato dell’interfaccia."
 genre:
 - Tecnologia
 - Reti
@@ -92,7 +92,7 @@ Reindirizzando il traffico di rete verso i propri dispositivi, gli attaccanti po
 
 Usa l’**ispezione dinamica ARP (DAI)** per verificare le associazioni IPv4-MAC sulle porte soggette al controllo. Una **lista di indirizzi MAC consentiti** ammette indirizzi specifici. La verifica dell’associazione controlla anche l’IPv4 dichiarato.
 
-Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione dell'Address Resolution Protocol (ARP)](https://tools.ietf.org/html/rfc826) fornita dall'Internet Engineering Task Force (IETF).
+Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione dell'Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826) fornita dall'Internet Engineering Task Force (IETF).
 
 Comprendere come funziona ARP è essenziale per amministratori di rete e ingegneri, permettendo loro di risolvere problemi di connettività di rete e implementare adeguate misure di sicurezza.
 
@@ -124,7 +124,7 @@ Per prevenire conflitti di indirizzi, NDP utilizza il Rilevamento di Indirizzi D
 
 Queste funzioni contribuiscono collettivamente al corretto funzionamento delle reti IPv6, assicurando una comunicazione efficiente e un instradamento appropriato. Comprendere come funziona NDP e la sua importanza nei protocolli di rete è fondamentale per amministratori e ingegneri di rete.
 
-Per informazioni più dettagliate ed esempi, puoi consultare la [Specificazione del Protocollo di Scoperta dei Vicini IPv6](https://tools.ietf.org/html/rfc4861) fornita dall'Internet Engineering Task Force (IETF).
+Per informazioni più dettagliate ed esempi, puoi consultare la [Specificazione del Protocollo di Scoperta dei Vicini IPv6](https://www.rfc-editor.org/rfc/rfc4861) fornita dall'Internet Engineering Task Force (IETF).
 
 ### Messaggi NDP e SLAAC {#come-funziona-arp-comprendere-i-messaggi-ndp-e-slaac}
 
@@ -146,7 +146,7 @@ NDP utilizza vari tipi di messaggi per svolgere le sue funzioni:
 
 NDP svolge un ruolo vitale nel processo di Autoconfigurazione Senza Stato (SLAAC) nelle reti IPv6. SLAAC permette ai dispositivi di generare i propri indirizzi IPv6 basandosi sulle informazioni del prefisso di rete ottenute dai messaggi di Router Advertisement. Sfruttando i messaggi di Router Advertisement di NDP, i dispositivi possono configurare automaticamente le loro interfacce di rete con indirizzi IPv6 appropriati.
 
-Per informazioni più approfondite sul Protocollo di Scoperta dei Vicini e il suo ruolo nelle reti IPv6, puoi consultare la [Specificazione del Protocollo di Scoperta dei Vicini IPv6](https://tools.ietf.org/html/rfc4861) fornita dall'Internet Engineering Task Force (IETF).
+Per informazioni più approfondite sul Protocollo di Scoperta dei Vicini e il suo ruolo nelle reti IPv6, puoi consultare la [Specificazione del Protocollo di Scoperta dei Vicini IPv6](https://www.rfc-editor.org/rfc/rfc4861) fornita dall'Internet Engineering Task Force (IETF).
 
 Comprendere i meccanismi di NDP e la sua relazione con ARP nelle reti IPv4 è essenziale per amministratori e ingegneri di rete, permettendo loro di garantire una comunicazione di rete efficiente e sicura.
 
@@ -208,13 +208,13 @@ Implementando misure di sicurezza come l'ispezione ARP e il filtraggio degli ind
 
 Comprendere questi protocolli è essenziale per gli amministratori di rete e per chi si prepara agli esami di certificazione di rete. Applicando le conoscenze acquisite da questo articolo, puoi risolvere efficacemente i problemi comuni di rete e garantire prestazioni e sicurezza ottimali.
 
-Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione del Protocollo di Risoluzione Indirizzi (ARP)](https://tools.ietf.org/html/rfc826) fornita dall'Internet Engineering Task Force (IETF) e la specifica del [Protocollo di Scoperta del Vicino IPv6](https://tools.ietf.org/html/rfc4861).
+Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione del Protocollo di Risoluzione Indirizzi (ARP)](https://www.rfc-editor.org/rfc/rfc826) fornita dall'Internet Engineering Task Force (IETF) e la specifica del [Protocollo di Scoperta del Vicino IPv6](https://www.rfc-editor.org/rfc/rfc4861).
 
 ## Riferimenti
 
-- [Protocollo di Risoluzione Indirizzi (ARP)](https://tools.ietf.org/html/rfc826)
-- [Scoperta del Vicino per IP Versione 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [Autoconfigurazione Stateless degli Indirizzi IPv6](https://tools.ietf.org/html/rfc4862)
+- [Protocollo di Risoluzione Indirizzi (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Scoperta del Vicino per IP Versione 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Autoconfigurazione Stateless degli Indirizzi IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Esame di Certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Confronta la stampante con l’inventario approvato e con l’associazione stati
 ### Guasto e ripristino
 
 Assegna un indirizzo IPv6 duplicato. Conserva la prova DAD, rimuovi il duplicato, svuota le voci obsolete e verifica il ripristino.
+
+### Verifica un conflitto di indirizzi IPv6 con due registrazioni {#verify-ipv6-address-conflict}
+
+Usa le registrazioni fornite. Inizialmente l’indirizzo dell’host è provvisorio. La cattura mostra poi un annuncio di vicino da un secondo host per lo stesso indirizzo di destinazione. Il primo host segnala un duplicato e lascia l’indirizzo inutilizzabile.
+
+Il registro del ripristino mostra che l’host usa l’indirizzo autorizzato al termine del rilevamento degli indirizzi duplicati (DAD). Un ping da quell’indirizzo a un altro dispositivo nella stessa VLAN riesce. La sola assenza di una risposta nella cattura non conferma il ripristino. Nel resoconto indica l’indirizzo di destinazione coincidente, lo stato dell’indirizzo locale e il risultato della nuova prova nella stessa VLAN. [Procedura DAD nella sezione 5.4 della RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Consegna e criterio di superamento
 

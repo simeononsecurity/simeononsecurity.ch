@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Préparez le dépannage N10-009 avec des ateliers progressifs, un examen final à trois pannes, des traces fournies et un exercice sur le trajet retour IPv6."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Réseaux", "Cours de certification"]
 tags: ["CompTIA Network+", "N10-009", "laboratoire réseau", "concepts réseau", "mise en œuvre réseau", "exploitation réseau", "sécurité réseau", "dépannage réseau", "préparation à l'examen"]
 course_landing: true
@@ -117,13 +117,15 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Explication des configurations de port, de l'étiquetage et de l'agrégation de liens
 - Mise en œuvre de la sécurité des ports, de la mise en miroir et des trames jumbo
 
-### [ARP et NDP, résolution d’adresses et vérification des voisins](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocole-de-résolution-d}
+### [Associations ARP et vérification des conflits IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#protocole-de-résolution-d}
 
 - Compréhension d'ARP et de son rôle dans la résolution des adresses IP en adresses MAC
 - Explication du protocole de découverte de voisins (NDP) dans les réseaux IPv6
 - Dépannage des problèmes courants liés à ARP et à NDP
 
 [Comparer les associations ARP en DHCP et en adressage statique](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[Vérifier le rétablissement après un conflit d’adresses IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [Normes et technologies sans fil](/network-plus/network-plus-course-wireless-standards-technologies/)
 

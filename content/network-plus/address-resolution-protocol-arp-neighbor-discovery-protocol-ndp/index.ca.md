@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP i verificació d’associacions"
+title: "CompTIA Network+ N10-009: ARP, NDP i conflictes d’adreces IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Compara proves d’adreces IPv4 estàtiques i DHCP per a la inspecció ARP. Captura ARP i ICMPv6, comprova els estats dels veïns i demostra la recuperació després d’una adreça IPv6 duplicada."
+description: "Compara les associacions ARP de DHCP i estàtiques. Comprova la recuperació IPv6 amb la captura i l’estat de la interfície."
 genre:
 - Tecnologia
 - Xarxes
@@ -92,7 +92,7 @@ Redirigint el trànsit de xarxa als seus propis dispositius, els atacants poden 
 
 Fes servir la **inspecció dinàmica d’ARP (DAI)** per verificar les associacions IPv4–MAC als ports inspeccionats. Una **llista d’adreces MAC permeses** admet adreces concretes. La comprovació de l’associació també verifica l’adreça IPv4 declarada.
 
-Per a informació més detallada i exemples, podeu consultar la [documentació del Protocol de Resolució d'Adreces (ARP)](https://tools.ietf.org/html/rfc826) proporcionada per l'Internet Engineering Task Force (IETF).
+Per a informació més detallada i exemples, podeu consultar la [documentació del Protocol de Resolució d'Adreces (ARP)](https://www.rfc-editor.org/rfc/rfc826) proporcionada per l'Internet Engineering Task Force (IETF).
 
 Entendre com funciona ARP és essencial per als administradors i enginyers de xarxa, permetent-los resoldre problemes de connectivitat i implementar mesures de seguretat adequades.
 
@@ -124,7 +124,7 @@ Per evitar conflictes d'adreces, NDP utilitza la Detecció d'Adreces Duplicades 
 
 Aquestes funcions contribueixen conjuntament al funcionament fluid de les xarxes IPv6, assegurant una comunicació eficient i un encaminament correcte. Entendre com funciona NDP i la seva importància en els protocols de xarxa és fonamental per als administradors i enginyers de xarxa.
 
-Per a informació més detallada i exemples, podeu consultar la [Especificació del Protocol de Descobriment de Veïns IPv6](https://tools.ietf.org/html/rfc4861) proporcionada per l'Internet Engineering Task Force (IETF).
+Per a informació més detallada i exemples, podeu consultar la [Especificació del Protocol de Descobriment de Veïns IPv6](https://www.rfc-editor.org/rfc/rfc4861) proporcionada per l'Internet Engineering Task Force (IETF).
 
 ### Missatges NDP i SLAAC {#com-funciona-arp-entenent-els-missatges-ndp-i-slaac}
 
@@ -146,7 +146,7 @@ NDP utilitza diversos tipus de missatges per aconseguir les seves funcions:
 
 NDP juga un paper vital en el procés d'Autoconfiguració d'Adreces Sense Estat (SLAAC) en xarxes IPv6. SLAAC permet als dispositius generar les seves pròpies adreces IPv6 basant-se en la informació del prefix de xarxa obtinguda dels missatges d'Anunci de Router. Mitjançant els missatges d'Anunci de Router de NDP, els dispositius poden configurar automàticament les seves interfícies de xarxa amb adreces IPv6 adequades.
 
-Per a informació més detallada sobre el Protocol de Descobriment de Veïns i el seu paper en les xarxes IPv6, podeu consultar la [Especificació del Protocol de Descobriment de Veïns IPv6](https://tools.ietf.org/html/rfc4861) proporcionada per l'Internet Engineering Task Force (IETF).
+Per a informació més detallada sobre el Protocol de Descobriment de Veïns i el seu paper en les xarxes IPv6, podeu consultar la [Especificació del Protocol de Descobriment de Veïns IPv6](https://www.rfc-editor.org/rfc/rfc4861) proporcionada per l'Internet Engineering Task Force (IETF).
 
 Entendre els mecanismes de NDP i la seva relació amb ARP en xarxes IPv4 és essencial per als administradors i enginyers de xarxa, permetent-los assegurar una comunicació de xarxa eficient i segura.
 
@@ -208,13 +208,13 @@ Implementant mesures de seguretat com la inspecció ARP i el filtratge d'adreces
 
 Entendre aquests protocols és essencial per als administradors de xarxa i les persones que es preparen per a exàmens de certificació de xarxa. Aplicant els coneixements adquirits en aquest article, pots resoldre de manera efectiva problemes comuns de xarxa i assegurar un rendiment i seguretat òptims.
 
-Per a informació més detallada i exemples, pots consultar la [documentació del Protocol de Resolució d’Adreces (ARP)](https://tools.ietf.org/html/rfc826) proporcionada per l’Internet Engineering Task Force (IETF) i l’especificació del [Protocol de Descobriment de Veïns IPv6](https://tools.ietf.org/html/rfc4861).
+Per a informació més detallada i exemples, pots consultar la [documentació del Protocol de Resolució d’Adreces (ARP)](https://www.rfc-editor.org/rfc/rfc826) proporcionada per l’Internet Engineering Task Force (IETF) i l’especificació del [Protocol de Descobriment de Veïns IPv6](https://www.rfc-editor.org/rfc/rfc4861).
 
 ## Referències
 
-- [Protocol de Resolució d’Adreces (ARP)](https://tools.ietf.org/html/rfc826)
-- [Descobriment de Veïns per a IP Versió 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [Autoconfiguració d’Adreça Sense Estat IPv6](https://tools.ietf.org/html/rfc4862)
+- [Protocol de Resolució d’Adreces (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Descobriment de Veïns per a IP Versió 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Autoconfiguració d’Adreça Sense Estat IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examen de Certificació CompTIA Network+](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Compara la impressora amb el registre d’inventari aprovat i amb l’associaci�
 ### Avaria i recuperació
 
 Assigna una adreça IPv6 duplicada. Desa la prova DAD, retira el duplicat i buida les entrades obsoletes. Comprova que la comunicació s’ha restablert.
+
+### Verifica un conflicte d’adreces IPv6 amb dos registres {#verify-ipv6-address-conflict}
+
+Fes servir els registres facilitats. Al principi, l’adreça de l’equip és provisional. Després, la captura mostra un anunci de veí d’un segon equip per a la mateixa adreça de destinació. El primer equip registra un duplicat i deixa l’adreça inutilitzable.
+
+El registre de recuperació mostra que l’equip usa l’adreça autoritzada un cop completada la detecció d’adreces duplicades (DAD). Un ping des d’aquesta adreça fins a un altre equip de la mateixa VLAN té èxit. L’absència d’una resposta a la captura, per si sola, deixa la recuperació sense verificar. Indica a l’informe l’adreça de destinació coincident, el resultat per a l’adreça local i la nova prova dins de la mateixa VLAN. [Procediment DAD a la secció 5.4 de l’RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Lliurament i criteri de superació
 

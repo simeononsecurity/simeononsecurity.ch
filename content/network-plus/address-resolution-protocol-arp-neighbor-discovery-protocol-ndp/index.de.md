@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP und Adresszuordnungen"
+title: "CompTIA Network+ N10-009: ARP, NDP und IPv6-Adresskonflikte"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Vergleiche DHCP- und statische IPv4-Nachweise für die ARP-Prüfung. Zeichnen Sie ARP und ICMPv6 auf, prüfen Sie Nachbarstatus und belegen Sie die Wiederherstellung nach einer doppelten IPv6-Adresse."
+description: "Vergleiche ARP-Zuordnungen aus DHCP und manueller Vergabe. Prüfe die IPv6-Wiederherstellung mit Mitschnitt und Schnittstellenstatus."
 genre:
 - Technologie
 - Netzwerke
@@ -92,7 +92,7 @@ Durch die Umleitung des Netzwerkverkehrs auf ihre eigenen Geräte können Angrei
 
 Nutze **Dynamic ARP Inspection (DAI)** zur Prüfung von IPv4-MAC-Zuordnungen an überwachten Switchports. Eine **MAC-Zulassungsliste** lässt bestimmte Adressen zu. Die Zuordnungsprüfung berücksichtigt zusätzlich die angegebene IPv4-Adresse.
 
-Für detailliertere Informationen und Beispiele können Sie die [Address Resolution Protocol (ARP) Dokumentation](https://tools.ietf.org/html/rfc826) der Internet Engineering Task Force (IETF) konsultieren.
+Für detailliertere Informationen und Beispiele können Sie die [Address Resolution Protocol (ARP) Dokumentation](https://www.rfc-editor.org/rfc/rfc826) der Internet Engineering Task Force (IETF) konsultieren.
 
 Das Verständnis der Funktionsweise von ARP ist für Netzwerkadministratoren und Ingenieure unerlässlich, um Netzwerkverbindungsprobleme zu beheben und geeignete Sicherheitsmaßnahmen umzusetzen.
 
@@ -124,7 +124,7 @@ Um Adresskonflikte zu vermeiden, verwendet NDP die Duplikaterkennung von Adresse
 
 Diese Funktionen tragen gemeinsam zum reibungslosen Betrieb von IPv6-Netzwerken bei, indem sie eine effiziente Kommunikation und ordnungsgemäße Weiterleitung sicherstellen. Das Verständnis der Funktionsweise von NDP und seiner Bedeutung in Netzwerkprotokollen ist für Netzwerkadministratoren und Ingenieure entscheidend.
 
-Für detailliertere Informationen und Beispiele können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861) der Internet Engineering Task Force (IETF) konsultieren.
+Für detailliertere Informationen und Beispiele können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) konsultieren.
 
 ### NDP-Nachrichten und SLAAC {#wie-arp-funktioniert-verständnis-von-ndp-nachrichten-und-slaac}
 
@@ -146,7 +146,7 @@ NDP nutzt verschiedene Nachrichtentypen, um seine Funktionen zu erfüllen:
 
 NDP spielt eine wichtige Rolle im Stateless Address Autoconfiguration (SLAAC)-Prozess in IPv6-Netzwerken. SLAAC ermöglicht es Geräten, ihre eigenen IPv6-Adressen basierend auf Netzwerkpräfixinformationen zu generieren, die aus Router Advertisement-Nachrichten erhalten werden. Durch die Nutzung der Router Advertisement-Nachrichten von NDP können Geräte ihre Netzwerkschnittstellen automatisch mit passenden IPv6-Adressen konfigurieren.
 
-Für ausführlichere Informationen zum Neighbor Discovery Protocol und seiner Rolle in IPv6-Netzwerken können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861) der Internet Engineering Task Force (IETF) einsehen.
+Für ausführlichere Informationen zum Neighbor Discovery Protocol und seiner Rolle in IPv6-Netzwerken können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) einsehen.
 
 Das Verständnis der Mechanismen von NDP und seiner Beziehung zu ARP in IPv4-Netzwerken ist für Netzwerkadministratoren und Ingenieure unerlässlich, um eine effiziente und sichere Netzwerkkommunikation zu gewährleisten.
 
@@ -208,13 +208,13 @@ Durch die Implementierung von Sicherheitsmaßnahmen wie ARP-Inspektion und MAC-A
 
 Das Verständnis dieser Protokolle ist für Netzwerkadministratoren und Personen, die sich auf Netzwerkzertifizierungsprüfungen vorbereiten, unerlässlich. Durch die Anwendung des in diesem Artikel erworbenen Wissens können Sie häufige Netzwerkprobleme effektiv beheben und optimale Leistung sowie Sicherheit gewährleisten.
 
-Für detailliertere Informationen und Beispiele können Sie die vom Internet Engineering Task Force (IETF) bereitgestellte [Address Resolution Protocol (ARP) Dokumentation](https://tools.ietf.org/html/rfc826) und die Spezifikation des [IPv6 Neighbor Discovery Protocol](https://tools.ietf.org/html/rfc4861) einsehen.
+Für detailliertere Informationen und Beispiele können Sie die vom Internet Engineering Task Force (IETF) bereitgestellte [Address Resolution Protocol (ARP) Dokumentation](https://www.rfc-editor.org/rfc/rfc826) und die Spezifikation des [IPv6 Neighbor Discovery Protocol](https://www.rfc-editor.org/rfc/rfc4861) einsehen.
 
 ## Quellen
 
-- [Address Resolution Protocol (ARP)](https://tools.ietf.org/html/rfc826)
-- [Neighbor Discovery für IP Version 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [IPv6 Stateless Address Autoconfiguration](https://tools.ietf.org/html/rfc4862)
+- [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Neighbor Discovery für IP Version 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Zertifizierungsprüfung](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Vergleiche den Drucker mit dem freigegebenen Inventareintrag und der statischen 
 ### Fehler und Wiederherstellung
 
 Vergeben Sie eine doppelte IPv6-Adresse. Sichern Sie den DAD-Nachweis. Entfernen Sie das Duplikat, löschen Sie veraltete Cacheeinträge und prüfen Sie die wiederhergestellte Kommunikation.
+
+### IPv6-Adresskonflikt anhand zweier Protokolle prüfen {#verify-ipv6-address-conflict}
+
+Nutze die bereitgestellten Aufzeichnungen. Zunächst ist die Adresse des Hosts vorläufig. Der Mitschnitt zeigt dann eine Neighbor Advertisement von einem zweiten Host für dieselbe Zieladresse. Der erste Host meldet ein Duplikat und verwendet die Adresse nicht.
+
+Das Wiederherstellungsprotokoll zeigt, dass der Host seine freigegebene Adresse nach Abschluss der Erkennung doppelter Adressen (DAD) verwendet. Ein Ping von dieser Adresse zu einem anderen Gerät im selben VLAN ist erfolgreich. Ein Mitschnitt ohne Antwort reicht allein als Nachweis der Wiederherstellung nicht aus. Halte die übereinstimmende Zieladresse, den Status der lokalen Adresse und den erneuten Test im selben VLAN fest. [DAD-Verfahren in RFC 4862, Abschnitt 5.4](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Abgabe und Bestehensgrenze
 

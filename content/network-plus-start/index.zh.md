@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "通过分阶段实验、三故障实操考核、给定的命令记录和 IPv6 返回路径练习，掌握 N10-009 故障排查。"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "网络", "认证课程"]
 tags: ["CompTIA Network+", "N10-009", "网络实验", "网络概念", "网络实施", "网络运维", "网络安全", "网络故障排除", "备考"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解端口配置、标记与链路聚合
 - 实施端口安全、端口镜像与巨型帧
 
-### [使用 ARP 与 NDP 解析地址及验证邻居](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#地址解析协议arp与邻居发现协议}
+### [ARP 绑定和 IPv6 地址冲突检查](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#地址解析协议arp与邻居发现协议}
 
 - 理解 ARP 及其把 IP 地址解析为 MAC 地址的作用
 - 讲解 IPv6 网络中的邻居发现协议（NDP）
 - 排查与 ARP 和 NDP 相关的常见问题
 
 [对照 DHCP 与静态地址的 ARP 证据](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[核实 IPv6 地址冲突后的恢复](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [无线标准与技术](/network-plus/network-plus-course-wireless-standards-technologies/)
 

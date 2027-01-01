@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP, NDP en controle van adreskoppelingen"
+title: "CompTIA Network+ N10-009: ARP, NDP en IPv6-adresconflicten"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Vergelijk DHCP- en statische IPv4-gegevens voor ARP-inspectie. Leg ARP en ICMPv6 vast, controleer buurstatussen en bewijs herstel na een dubbel IPv6-adres."
+description: "Vergelijk DHCP- en statische ARP-koppelingen. Controleer IPv6-herstel via de pakketopname en interfacestatus."
 genre:
 - Technologie
 - Netwerken
@@ -92,7 +92,7 @@ Door netwerkverkeer om te leiden naar hun eigen apparaten, kunnen aanvallers mee
 
 Gebruik **Dynamic ARP Inspection (DAI)** om IPv4-MAC-koppelingen op gecontroleerde switchpoorten te verifiëren. Een **lijst met toegestane MAC-adressen** bepaalt welke adressen zijn toegestaan. De koppelingscontrole toetst ook het opgegeven IPv4-adres.
 
-Voor meer gedetailleerde informatie en voorbeelden kunt u de [Address Resolution Protocol (ARP) documentatie](https://tools.ietf.org/html/rfc826) raadplegen die wordt aangeboden door de Internet Engineering Task Force (IETF).
+Voor meer gedetailleerde informatie en voorbeelden kunt u de [Address Resolution Protocol (ARP) documentatie](https://www.rfc-editor.org/rfc/rfc826) raadplegen die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
 Het begrijpen van hoe ARP werkt is essentieel voor netwerkbeheerders en engineers, zodat zij netwerkconnectiviteitsproblemen kunnen oplossen en passende beveiligingsmaatregelen kunnen implementeren.
 
@@ -124,7 +124,7 @@ Om adresconflicten te voorkomen, gebruikt NDP Detectie van Dubbele Adressen (DAD
 
 Deze functies dragen gezamenlijk bij aan de soepele werking van IPv6-netwerken, waarbij efficiënte communicatie en correcte routering worden gegarandeerd. Het begrijpen van hoe NDP werkt en het belang ervan in netwerkprotocollen is cruciaal voor netwerkbeheerders en -ingenieurs.
 
-Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
+Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
 ### NDP-berichten en SLAAC {#hoe-arp-werkt-begrip-van-ndp-berichten-en-slaac}
 
@@ -146,7 +146,7 @@ NDP maakt gebruik van verschillende berichttypen om zijn functies te vervullen:
 
 NDP speelt een essentiële rol in het Stateless Address Autoconfiguration (SLAAC)-proces in IPv6-netwerken. SLAAC stelt apparaten in staat om hun eigen IPv6-adressen te genereren op basis van netwerkprefixinformatie die wordt verkregen uit Router Advertisement-berichten. Door gebruik te maken van NDP's Router Advertisement-berichten kunnen apparaten hun netwerkinterfaces automatisch configureren met geschikte IPv6-adressen.
 
-Voor diepgaandere informatie over het Neighbor Discovery Protocol en de rol ervan in IPv6-netwerken kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
+Voor diepgaandere informatie over het Neighbor Discovery Protocol en de rol ervan in IPv6-netwerken kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
 Het begrijpen van de mechanismen van NDP en de relatie ervan met ARP in IPv4-netwerken is essentieel voor netwerkbeheerders en -ingenieurs, zodat zij efficiënte en veilige netwerkcommunicatie kunnen waarborgen.
 
@@ -208,13 +208,13 @@ Door beveiligingsmaatregelen te implementeren zoals ARP-inspectie en MAC-adresfi
 
 Het begrijpen van deze protocollen is essentieel voor netwerkbeheerders en personen die zich voorbereiden op netwerkcertificeringsexamens. Door de kennis uit dit artikel toe te passen, kunt u effectief veelvoorkomende netwerkproblemen oplossen en zorgen voor optimale prestaties en beveiliging.
 
-Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Address Resolution Protocol (ARP) documentatie](https://tools.ietf.org/html/rfc826) die wordt aangeboden door de Internet Engineering Task Force (IETF) en de [IPv6 Neighbor Discovery Protocol](https://tools.ietf.org/html/rfc4861) specificatie.
+Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Address Resolution Protocol (ARP) documentatie](https://www.rfc-editor.org/rfc/rfc826) die wordt aangeboden door de Internet Engineering Task Force (IETF) en de [IPv6 Neighbor Discovery Protocol](https://www.rfc-editor.org/rfc/rfc4861) specificatie.
 
 ## Referenties
 
-- [Address Resolution Protocol (ARP)](https://tools.ietf.org/html/rfc826)
-- [Neighbor Discovery voor IP Versie 6 (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [IPv6 Stateless Address Autoconfiguration](https://tools.ietf.org/html/rfc4862)
+- [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Neighbor Discovery voor IP Versie 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certificeringsexamen](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Vergelijk de printer met de goedgekeurde inventaris en de statische koppeling in
 ### Storing en herstel
 
 Ken een dubbel IPv6-adres toe. Bewaar DAD-bewijs, verwijder het dubbele adres en ruim verouderde cachevermeldingen op. Controleer het herstel.
+
+### Controleer een IPv6-adresconflict met twee registraties {#verify-ipv6-address-conflict}
+
+Gebruik de meegeleverde registraties. Het adres van de host is aanvankelijk voorlopig. In de pakketopname staat vervolgens een Neighbor Advertisement van een tweede host voor hetzelfde doeladres. De eerste host meldt een dubbel adres en gebruikt het adres niet.
+
+De herstelregistratie laat zien dat de host zijn goedgekeurde adres gebruikt nadat de detectie van dubbele adressen (DAD) is voltooid. Een ping vanaf dat adres naar een ander apparaat in hetzelfde VLAN slaagt. Een pakketopname zonder antwoord bewijst op zichzelf geen herstel. Noteer het overeenkomende doeladres, de uitkomst voor het lokale adres en de hertest in hetzelfde VLAN. [DAD-procedure in sectie 5.4 van RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Inleveren en slaagcriterium
 

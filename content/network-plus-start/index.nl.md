@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Oefen N10-009-probleemoplossing met opeenvolgende labs, een eindopdracht met drie storingen, aangeleverde logboeken en een IPv6-retourrouteoefening."
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "Netwerken", "Certificeringscursus"]
 tags: ["CompTIA Network+", "N10-009", "netwerklab", "netwerkconcepten", "netwerkimplementatie", "netwerkoperaties", "netwerkbeveiliging", "netwerkprobleemoplossing", "examentraining"]
 course_landing: true
@@ -117,13 +117,15 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Poortconfiguraties, tagging en aggregatie
 - Poortbeveiliging, mirroring en jumbo frames toepassen
 
-### [ARP en NDP, adresresolutie en bereikbaarheid van buren](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-en-neighbor-discovery-protocol}
+### [ARP-koppelingen en controle van IPv6-adresconflicten](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#address-resolution-protocol-arp-en-neighbor-discovery-protocol}
 
 - ARP en de rol ervan bij het omzetten van IP-adressen naar MAC-adressen
 - Neighbor Discovery Protocol (NDP) in IPv6-netwerken
 - Veelvoorkomende problemen met ARP en NDP oplossen
 
 [Vergelijk ARP-bewijs voor DHCP en vaste adressen](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[Controleer het herstel na een IPv6-adresconflict](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [Draadloze standaarden en technologieën](/network-plus/network-plus-course-wireless-standards-technologies/)
 

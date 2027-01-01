@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009：ARP、NDP 与地址绑定校验"
+title: "CompTIA Network+ N10-009：ARP、NDP 与 IPv6 地址冲突"
 date: 2023-07-10
 toc: true
 draft: false
-description: "对照 DHCP 和静态 IPv4 证据，判断 ARP 检查结果。捕获 ARP 和 ICMPv6，检查邻居状态，并记录处理 IPv6 地址冲突后的恢复证据。"
+description: "比较 DHCP 与静态 ARP 绑定，再用抓包记录和接口状态核实 IPv6 地址冲突后的恢复。"
 genre:
 - 技术
 - 网络
@@ -92,7 +92,7 @@ ARP 缓存，也称为 ARP 表，是设备本地存储的数据库。它记录�
 
 用 **动态 ARP 检测（DAI）** 在受检交换机端口上核对 IPv4 与 MAC 的绑定。 **MAC 地址允许列表** 只允许指定的 MAC 地址通过。绑定校验还会检查报文宣告的 IPv4 地址。
 
-有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的 [地址解析协议（ARP）文档](https://tools.ietf.org/html/rfc826)。
+有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的 [地址解析协议（ARP）文档](https://www.rfc-editor.org/rfc/rfc826)。
 
 理解 ARP 的工作原理对于网络管理员和工程师至关重要，使他们能够排查网络连接问题并实施适当的安全措施。
 
@@ -124,7 +124,7 @@ NDP 促进网络中路由器的发现，使设备能够获取路由器的 IPv6 �
 
 这些功能共同促进了IPv6网络的顺利运行，确保高效通信和正确路由。理解NDP的工作原理及其在网络协议中的重要性对网络管理员和工程师至关重要。
 
-有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的[IPv6邻居发现协议规范](https://tools.ietf.org/html/rfc4861)。
+有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的[IPv6邻居发现协议规范](https://www.rfc-editor.org/rfc/rfc4861)。
 
 ### NDP 消息与 SLAAC {#arp工作原理理解ndp消息和slaac}
 
@@ -146,7 +146,7 @@ NDP利用多种消息类型来完成其功能：
 
 NDP在IPv6网络的无状态地址自动配置（SLAAC）过程中起着关键作用。SLAAC允许设备基于从路由器通告消息中获得的网络前缀信息生成自己的IPv6地址。通过利用NDP的路由器通告消息，设备可以自动配置其网络接口的适当IPv6地址。
 
-有关邻居发现协议及其在IPv6网络中作用的更深入信息，您可以参考互联网工程任务组（IETF）提供的[IPv6邻居发现协议规范](https://tools.ietf.org/html/rfc4861)。
+有关邻居发现协议及其在IPv6网络中作用的更深入信息，您可以参考互联网工程任务组（IETF）提供的[IPv6邻居发现协议规范](https://www.rfc-editor.org/rfc/rfc4861)。
 
 理解NDP的机制及其与IPv4网络中ARP的关系对网络管理员和工程师至关重要，使他们能够确保高效且安全的网络通信。
 
@@ -208,13 +208,13 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 
 理解这些协议对于网络管理员和准备网络认证考试的个人来说至关重要。通过应用本文所获得的知识，您可以有效地排查常见的网络问题，确保最佳的性能和安全性。
 
-有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的[地址解析协议（ARP）文档](https://tools.ietf.org/html/rfc826)和[IPv6邻居发现协议](https://tools.ietf.org/html/rfc4861)规范。
+有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的[地址解析协议（ARP）文档](https://www.rfc-editor.org/rfc/rfc826)和[IPv6邻居发现协议](https://www.rfc-editor.org/rfc/rfc4861)规范。
 
 ## 参考文献
 
-- [地址解析协议（ARP）](https://tools.ietf.org/html/rfc826)
-- [IP版本6（IPv6）邻居发现](https://tools.ietf.org/html/rfc4861)
-- [IPv6无状态地址自动配置](https://tools.ietf.org/html/rfc4862)
+- [地址解析协议（ARP）](https://www.rfc-editor.org/rfc/rfc826)
+- [IP版本6（IPv6）邻居发现](https://www.rfc-editor.org/rfc/rfc4861)
+- [IPv6无状态地址自动配置](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 ### 故障与恢复
 
 分配一个重复的 IPv6 地址。保存 DAD 证据，删除重复地址并清理过期条目。验证通信恢复。
+
+### 结合两份记录核实 IPv6 地址冲突 {#verify-ipv6-address-conflict}
+
+查看给定的记录。主机地址最初处于待定状态。抓包随后显示另一台主机对同一目标地址发出了邻居通告。第一台主机报告地址重复，并且不使用该地址。
+
+恢复记录显示，重复地址检测（DAD）完成后，主机使用已获批准的地址，并从该地址成功 ping 通同一 VLAN 中的另一台设备。抓包中没有应答这一现象本身不足以证实恢复。请在报告中写明匹配的目标地址、本地地址的状态，以及同一 VLAN 内复测的结果。[RFC 4862 第 5.4 节的 DAD 流程](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### 交付要求与通过标准
 

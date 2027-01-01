@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009 : ARP, NDP et vérification des associations"
+title: "CompTIA Network+ N10-009 : ARP, NDP et conflits d’adresses IPv6"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Comparez les preuves IPv4 en DHCP et en adressage statique pour l’inspection ARP. Capturez ARP et ICMPv6, vérifiez l’état des voisins et démontrez le rétablissement après une adresse IPv6 en double."
+description: "Comparez les associations ARP statiques et issues de DHCP. Vérifiez le rétablissement IPv6 par capture et état d’interface."
 genre:
 - Technologie
 - Réseautage
@@ -92,7 +92,7 @@ En redirigeant le trafic réseau vers leurs propres appareils, les attaquants pe
 
 Utilisez **l’inspection dynamique d’ARP (DAI)** pour vérifier les associations IPv4-MAC sur les ports inspectés. Une **liste d’adresses MAC autorisées** admet certaines adresses. Le contrôle de l’association vérifie aussi l’adresse IPv4 déclarée.
 
-Pour des informations plus détaillées et des exemples, vous pouvez consulter la [documentation du protocole de résolution d'adresses (ARP)](https://tools.ietf.org/html/rfc826) fournie par l'Internet Engineering Task Force (IETF).
+Pour des informations plus détaillées et des exemples, vous pouvez consulter la [documentation du protocole de résolution d'adresses (ARP)](https://www.rfc-editor.org/rfc/rfc826) fournie par l'Internet Engineering Task Force (IETF).
 
 Comprendre le fonctionnement d'ARP est essentiel pour les administrateurs et ingénieurs réseau, leur permettant de dépanner les problèmes de connectivité réseau et de mettre en œuvre des mesures de sécurité appropriées.
 
@@ -124,7 +124,7 @@ Pour éviter les conflits d'adresses, NDP utilise la Détection d'Adresse Dupliq
 
 Ces fonctions contribuent collectivement au bon fonctionnement des réseaux IPv6, assurant une communication efficace et un routage approprié. Comprendre le fonctionnement de NDP et son importance dans les protocoles réseau est crucial pour les administrateurs et ingénieurs réseau.
 
-Pour des informations plus détaillées et des exemples, vous pouvez consulter la [Spécification du Protocole de Découverte de Voisin IPv6](https://tools.ietf.org/html/rfc4861) fournie par l'Internet Engineering Task Force (IETF).
+Pour des informations plus détaillées et des exemples, vous pouvez consulter la [Spécification du Protocole de Découverte de Voisin IPv6](https://www.rfc-editor.org/rfc/rfc4861) fournie par l'Internet Engineering Task Force (IETF).
 
 ### Messages NDP et SLAAC {#comment-fonctionne-arp--comprendre-les-messages-ndp-et-slaac}
 
@@ -146,7 +146,7 @@ NDP utilise plusieurs types de messages pour réaliser ses fonctions :
 
 NDP joue un rôle vital dans le processus d'Autoconfiguration d'Adresse Sans État (SLAAC) dans les réseaux IPv6. SLAAC permet aux appareils de générer leurs propres adresses IPv6 basées sur les informations de préfixe réseau obtenues à partir des messages d'Annonce de Routeur. En tirant parti des messages d'Annonce de Routeur de NDP, les appareils peuvent configurer automatiquement leurs interfaces réseau avec des adresses IPv6 appropriées.
 
-Pour des informations plus approfondies sur le protocole de découverte de voisinage et son rôle dans les réseaux IPv6, vous pouvez consulter la [Spécification du Protocole de Découverte de Voisin IPv6](https://tools.ietf.org/html/rfc4861) fournie par l'Internet Engineering Task Force (IETF).
+Pour des informations plus approfondies sur le protocole de découverte de voisinage et son rôle dans les réseaux IPv6, vous pouvez consulter la [Spécification du Protocole de Découverte de Voisin IPv6](https://www.rfc-editor.org/rfc/rfc4861) fournie par l'Internet Engineering Task Force (IETF).
 
 Comprendre les mécanismes de NDP et sa relation avec ARP dans les réseaux IPv4 est essentiel pour les administrateurs et ingénieurs réseau, leur permettant d'assurer une communication réseau efficace et sécurisée.
 
@@ -208,13 +208,13 @@ En mettant en œuvre des mesures de sécurité telles que l'inspection ARP et le
 
 Comprendre ces protocoles est essentiel pour les administrateurs réseau et les personnes préparant des examens de certification réseau. En appliquant les connaissances acquises dans cet article, vous pouvez résoudre efficacement les problèmes réseau courants et garantir des performances et une sécurité optimales.
 
-Pour des informations plus détaillées et des exemples, vous pouvez consulter la [documentation du protocole de résolution d'adresses (ARP)](https://tools.ietf.org/html/rfc826) fournie par l'Internet Engineering Task Force (IETF) et la spécification du [protocole de découverte des voisins IPv6](https://tools.ietf.org/html/rfc4861).
+Pour des informations plus détaillées et des exemples, vous pouvez consulter la [documentation du protocole de résolution d'adresses (ARP)](https://www.rfc-editor.org/rfc/rfc826) fournie par l'Internet Engineering Task Force (IETF) et la spécification du [protocole de découverte des voisins IPv6](https://www.rfc-editor.org/rfc/rfc4861).
 
 ## Références
 
-- [Protocole de résolution d'adresses (ARP)](https://tools.ietf.org/html/rfc826)
-- [Découverte des voisins pour la version 6 du protocole IP (IPv6)](https://tools.ietf.org/html/rfc4861)
-- [Autoconfiguration d'adresse sans état IPv6](https://tools.ietf.org/html/rfc4862)
+- [Protocole de résolution d'adresses (ARP)](https://www.rfc-editor.org/rfc/rfc826)
+- [Découverte des voisins pour la version 6 du protocole IP (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Autoconfiguration d'adresse sans état IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examen de certification CompTIA Network+](https://www.comptia.org/certifications/network)
@@ -243,6 +243,12 @@ Rapprochez l’imprimante de l’inventaire approuvé et de l’association stat
 ### Panne et rétablissement
 
 Attribuez une adresse IPv6 en double. Conservez les preuves DAD, retirez le doublon et effacez les entrées périmées. Vérifiez le rétablissement de la communication.
+
+### Vérifier un conflit d’adresses IPv6 à partir de deux relevés {#verify-ipv6-address-conflict}
+
+Utilisez les relevés fournis. Au départ, l’adresse de l’hôte est provisoire. La capture montre ensuite une annonce de voisin émise par un deuxième hôte pour la même adresse cible. Le premier hôte signale un doublon et laisse l’adresse inutilisable.
+
+Le relevé de rétablissement montre que l’hôte utilise son adresse autorisée après la détection d’adresses en double (DAD). Le ping depuis cette adresse vers un autre hôte du même VLAN réussit. Une capture sans réponse ne suffit pas à vérifier le rétablissement. Consignez l’adresse cible commune, l’état de l’adresse locale et le résultat du nouvel essai dans le même VLAN. [Procédure DAD dans la section 5.4 du RFC 4862](https://www.rfc-editor.org/rfc/rfc4862#section-5.4)
 
 ### Travail à remettre et critère de réussite
 

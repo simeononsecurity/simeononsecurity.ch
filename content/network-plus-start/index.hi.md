@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "क्रमिक लैब, तीन दोषों की अंतिम परीक्षा, दिए गए कमांड रिकॉर्ड और IPv6 वापसी मार्ग के अभ्यास से N10-009 समस्या निवारण सीखें।"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 genre: ["CompTIA Network+", "N10-009", "नेटवर्किंग", "प्रमाणन कोर्स"]
 tags: ["CompTIA Network+", "N10-009", "नेटवर्क लैब", "नेटवर्किंग अवधारणाएँ", "नेटवर्क कार्यान्वयन", "नेटवर्क संचालन", "नेटवर्क सुरक्षा", "नेटवर्क समस्या निवारण", "परीक्षा की तैयारी"]
 course_landing: true
@@ -117,13 +117,15 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - पोर्ट कॉन्फ़िगरेशन, टैगिंग और एग्रीगेशन की व्याख्या
 - पोर्ट सुरक्षा, मिररिंग और जंबो फ़्रेम का कार्यान्वयन
 
-### [ARP और NDP से पता समाधान और पड़ोसी की जाँच](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#एडरस-रजलयशन-परटकल-arp-और-नबर-डसकवर-परटकल}
+### [ARP जोड़ और IPv6 पता टकराव की जाँच](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) {#एडरस-रजलयशन-परटकल-arp-और-नबर-डसकवर-परटकल}
 
 - ARP और IP एड्रेस को MAC एड्रेस में बदलने में उसकी भूमिका की समझ
 - IPv6 नेटवर्क में नेबर डिस्कवरी प्रोटोकॉल (NDP) की व्याख्या
 - ARP और NDP से जुड़ी सामान्य समस्याओं का निवारण
 
 [DHCP और स्थिर पतों के ARP प्रमाण की तुलना करें](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
+[IPv6 पता टकराव के बाद बहाली की पुष्टि करें](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
 ### [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/) {#वयरलस-मनक-और-तकनक}
 
