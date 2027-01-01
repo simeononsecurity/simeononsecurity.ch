@@ -1,7 +1,7 @@
 ---
 title: "Einrichtung des KI-Workflow-Kurses: Terminal, Git und Übungslabor"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Richte einen sicheren Übungsbereich für KI ein, lerne die im Kurs verwendeten Terminal- und Git-Begriffe und starte das Einstiegslabor."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Praktisches Arbeiten lokal** | Git, Python 3.10 oder neuer, Terminal und ein Coding-Agent | Dateien, Diffs, Tests und Änderungen des Agenten |
 | **Studienkurs** | Browser, lokales Python 3.10 oder neuer und Git | Vollständige Laborprüfungen; nicht verfügbare Agenten- und MCP-Schritte sind als nicht ausgeführt markiert |
 
-**Angebote und Limits legt jedes Produkt selbst fest.** Prüfe [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) und [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), bevor du dich auf eine Funktion verlässt. Der Studienpfad belegt keine praktische Fähigkeit mit einem nicht verfügbaren Coding-Agenten. Halte diesen Unterschied in deinen Abschlussnotizen fest.
+**Angebote und Limits legt jedes Produkt selbst fest.** Prüfe [Projekte in ChatGPT einrichten](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) und [Klassische Projekte in Claude verwalten](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), bevor du dich auf eine Funktion verlässt. Der Studienpfad belegt keine praktische Fähigkeit mit einem nicht verfügbaren Coding-Agenten. Halte diesen Unterschied in deinen Abschlussnotizen fest.
 
 **Nutze einen Standardpfad:** ChatGPT im Browser für Chatübungen, danach einen verfügbaren Coding-Agenten mit dem lokalen Labor. Claude ist eine gleichwertige Chat-Option. Für die Programmierphase stehen Codex CLI, Claude Code CLI und OpenCode zur Wahl. Du brauchst keine Konten bei allen Anbietern.
 

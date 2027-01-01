@@ -1,7 +1,7 @@
 ---
 title: "Configuration du cours de flux de travail IA : terminal, Git et laboratoire pratique"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Préparez un espace sûr pour pratiquer avec l’IA, apprenez les termes du terminal et de Git utilisés dans le cours, puis lancez le laboratoire de démarrage."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Pratique locale** | Git, Python 3.10 ou version ultérieure, terminal, un agent de programmation | Fichiers, différences, tests et modifications par l’agent |
 | **Cours d’étude** | Navigateur, Python 3.10 ou version ultérieure en local et Git | Vérifications complètes du laboratoire; les étapes d’agent et MCP indisponibles sont marquées comme non exécutées |
 
-**Chaque produit définit ses propres offres et limites.** Consultez [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) et [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) avant de compter sur une fonctionnalité. Le parcours d’étude ne prouve pas votre maîtrise pratique d’un agent de programmation indisponible. Notez cette distinction dans votre bilan de cours.
+**Chaque produit définit ses propres offres et limites.** Consultez [Configurer des projets dans ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) et [Gérer les projets classiques dans Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) avant de compter sur une fonctionnalité. Le parcours d’étude ne prouve pas votre maîtrise pratique d’un agent de programmation indisponible. Notez cette distinction dans votre bilan de cours.
 
 **Suivez un parcours par défaut :** utilisez ChatGPT dans un navigateur pour les exercices de discussion, puis un agent de programmation disponible avec le laboratoire local. Claude offre un parcours équivalent pour la discussion. Codex CLI, Claude Code CLI et OpenCode restent des choix pour l’étape de programmation. Vous n’avez pas besoin de créer des comptes chez tous les fournisseurs.
 

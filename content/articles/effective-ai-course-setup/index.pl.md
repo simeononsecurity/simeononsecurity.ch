@@ -1,7 +1,7 @@
 ---
 title: "Konfiguracja kursu o przepływie pracy z AI: terminal, Git i laboratorium ćwiczeniowe"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Przygotuj bezpieczne miejsce do ćwiczeń z AI, poznaj używane w kursie pojęcia dotyczące terminala i Git oraz uruchom laboratorium startowe."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Ćwiczenia lokalne** | Git, Python 3.10 lub nowszy, terminal i jeden agent programistyczny | Pliki, różnice, testy i zmiany agenta |
 | **Kurs do samodzielnej nauki** | Przeglądarka, lokalny Python 3.10 lub nowszy i Git | Pełne kontrole laboratorium; niedostępne kroki agenta i MCP oznacz jako niewykonane |
 
-**Każdy produkt sam określa plany i ograniczenia.** Przed poleganiem na funkcji sprawdź [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) i [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects). Ścieżka do samodzielnej nauki nie potwierdza praktycznej umiejętności obsługi niedostępnego agenta programistycznego. Zapisz tę różnicę w notatkach końcowych.
+**Każdy produkt sam określa plany i ograniczenia.** Przed poleganiem na funkcji sprawdź [Konfiguracja projektów w ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) i [Zarządzanie klasycznymi projektami w Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects). Ścieżka do samodzielnej nauki nie potwierdza praktycznej umiejętności obsługi niedostępnego agenta programistycznego. Zapisz tę różnicę w notatkach końcowych.
 
 **Korzystaj z jednej podstawowej ścieżki:** ChatGPT w przeglądarce do ćwiczeń czatu, a potem dostępny agent programistyczny z lokalnym laboratorium. Claude to równoważna opcja do czatu. Do programowania możesz wybrać Codex CLI, Claude Code CLI lub OpenCode. Nie potrzebujesz kont u wszystkich dostawców.
 

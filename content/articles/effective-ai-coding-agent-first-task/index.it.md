@@ -1,7 +1,7 @@
 ---
 title: "Esegui la tua prima attività di repository con un agente di programmazione"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scegli un'interfaccia per agenti di programmazione, apri un repository di esempio, controlla una modifica proposta ed esegui le verifiche prima di conservarla."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Conferma l'accesso a Claude Code e le autorizzazioni locali | `claude` |
 | **OpenCode TUI** | Configura un provider di modelli supportato e le autorizzazioni | `opencode` |
 
-**Installa e accedi seguendo la guida ufficiale aggiornata** dello strumento scelto. Leggi [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [app desktop ChatGPT](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) oppure [OpenCode](https://opencode.ai/docs/). Comandi, piattaforme supportate e requisiti degli account cambiano. Questa lezione usa solo i nomi di avvio stabili e una procedura comune di revisione.
+**Installa e accedi seguendo la guida ufficiale aggiornata** dello strumento scelto. Leggi [Primi passi con Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Primi passi con l’app ChatGPT per desktop](https://learn.chatgpt.com/docs/app), [Panoramica di Claude Code](https://code.claude.com/docs/en/overview) oppure [OpenCode](https://opencode.ai/docs/). Comandi, piattaforme supportate e requisiti degli account cambiano. Questa lezione usa solo i nomi di avvio stabili e una procedura comune di revisione.
 
 **Per scegliere meglio il prodotto,** leggi il confronto del sito tra [agenti di programmazione CLI](/articles/cli-coding-agents-comparison/) o tra [agenti di programmazione con interfaccia grafica](/articles/gui-coding-agents-comparison/). Le guide di [Codex CLI e desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI e desktop](/articles/claude-code-cli-vs-desktop/) e [OpenCode CLI e desktop](/articles/opencode-cli-vs-desktop/) confrontano le interfacce di ciascun prodotto.
 

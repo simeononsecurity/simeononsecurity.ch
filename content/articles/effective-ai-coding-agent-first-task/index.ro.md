@@ -1,7 +1,7 @@
 ---
 title: "Execută prima ta sarcină de repository cu un agent de programare"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Alege o interfață pentru agentul de programare, deschide un repository demonstrativ, examinează o modificare propusă și rulează verificările înainte de a o păstra."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirmă accesul la Claude Code și permisiunile locale | `claude` |
 | **OpenCode TUI** | Configurează un furnizor de modele acceptat și permisiunile | `opencode` |
 
-**Instalează și autentifică-te folosind ghidul oficial actual** al instrumentului ales. Citește [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [aplicația desktop ChatGPT](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) sau [OpenCode](https://opencode.ai/docs/). Comenzile, platformele acceptate și condițiile conturilor se schimbă. Lecția folosește doar numele stabile de lansare și o procedură comună de revizuire.
+**Instalează și autentifică-te folosind ghidul oficial actual** al instrumentului ales. Citește [Primii pași cu Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Primii pași cu aplicația ChatGPT pentru desktop](https://learn.chatgpt.com/docs/app), [Prezentarea Claude Code](https://code.claude.com/docs/en/overview) sau [OpenCode](https://opencode.ai/docs/). Comenzile, platformele acceptate și condițiile conturilor se schimbă. Lecția folosește doar numele stabile de lansare și o procedură comună de revizuire.
 
 **Pentru o alegere mai detaliată a produsului,** citește comparația site-ului pentru [agenții de programare CLI](/articles/cli-coding-agents-comparison/) sau [agenții cu interfață grafică](/articles/gui-coding-agents-comparison/). Ghidurile pentru [Codex CLI și desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI și desktop](/articles/claude-code-cli-vs-desktop/) și [OpenCode CLI și desktop](/articles/opencode-cli-vs-desktop/) compară interfețele fiecărui produs.
 

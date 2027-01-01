@@ -1,7 +1,7 @@
 ---
 title: "Ejecuta tu primera tarea de repositorio con un agente de programación"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Elige una interfaz de agente de programación, abre un repositorio de ejemplo, revisa un cambio propuesto y ejecuta comprobaciones antes de conservar la edición."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirma el acceso a Claude Code y los permisos locales | `claude` |
 | **OpenCode TUI** | Configura un proveedor de modelos compatible y los permisos | `opencode` |
 
-**Instala e inicia sesión con la guía oficial actual** de la herramienta elegida. Lee [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [aplicación ChatGPT para escritorio](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) u [OpenCode](https://opencode.ai/docs/). Los comandos, las plataformas compatibles y los requisitos de cuenta cambian. Esta lección usa los nombres de inicio estables y un procedimiento de revisión común.
+**Instala e inicia sesión con la guía oficial actual** de la herramienta elegida. Lee [Primeros pasos con Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Primeros pasos con la aplicación de escritorio de ChatGPT](https://learn.chatgpt.com/docs/app), [Guía general de Claude Code](https://code.claude.com/docs/en/overview) u [OpenCode](https://opencode.ai/docs/). Los comandos, las plataformas compatibles y los requisitos de cuenta cambian. Esta lección usa los nombres de inicio estables y un procedimiento de revisión común.
 
 **Para una elección más detallada,** lee la [comparación de agentes de programación CLI](/articles/cli-coding-agents-comparison/) o la [comparación de agentes de programación con interfaz gráfica](/articles/gui-coding-agents-comparison/) del sitio. Las guías de [Codex CLI y escritorio](/articles/codex-cli-vs-desktop/), [Claude Code CLI y escritorio](/articles/claude-code-cli-vs-desktop/) y [OpenCode CLI y escritorio](/articles/opencode-cli-vs-desktop/) comparan las interfaces de cada producto.
 

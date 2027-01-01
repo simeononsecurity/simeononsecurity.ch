@@ -1,7 +1,7 @@
 ---
 title: "AI Workflow Course Setup: Terminal, Git, and Practice Lab"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Prepare a safe AI practice workspace, learn the terminal and Git terms used in the course, and run the starter lab."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Local hands-on** | Git, Python 3.10 or later, terminal, one coding agent | Files, diffs, tests, agent edits |
 | **Study course** | Browser, local Python 3.10 or later and Git | Full lab checks, with unavailable agent and MCP steps marked not run |
 
-**Products set their own plans and limits.** Check [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) before relying on a feature. The study route does not prove hands-on skill with an unavailable coding agent. Record the distinction in your completion notes.
+**Products set their own plans and limits.** Check [Setting up projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Managing classic projects in Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) before relying on a feature. The study route does not prove hands-on skill with an unavailable coding agent. Record the distinction in your completion notes.
 
 **Use one default path:** ChatGPT in a browser for chat exercises, then one available coding agent with the local lab. Claude is an equivalent chat path. Codex CLI, Claude Code CLI, and OpenCode remain choices for the coding stage. You do not need accounts with every vendor.
 

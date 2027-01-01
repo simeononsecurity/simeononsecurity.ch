@@ -1,7 +1,7 @@
 ---
 title: "De AI-workflowcursus instellen: terminal, Git en oefenlab"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Maak een veilige oefenplek voor AI, leer de terminal- en Git-termen uit de cursus en voer het startlab uit."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Lokaal oefenen** | Git, Python 3.10 of hoger, terminal en één codeeragent | Bestanden, verschillen, tests en agentwijzigingen |
 | **Studiecursus** | Browser, lokale Python 3.10 of hoger en Git | Alle labcontroles; niet-beschikbare agent- en MCP-stappen zijn gemarkeerd als niet uitgevoerd |
 
-**Elk product bepaalt zijn eigen abonnementen en limieten.** Bekijk [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) en [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) voordat je op een functie vertrouwt. De studieroute bewijst geen praktische vaardigheid met een niet-beschikbare codeeragent. Noteer dit verschil in je afrondingsnotities.
+**Elk product bepaalt zijn eigen abonnementen en limieten.** Bekijk [Projecten instellen in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) en [Klassieke projecten beheren in Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) voordat je op een functie vertrouwt. De studieroute bewijst geen praktische vaardigheid met een niet-beschikbare codeeragent. Noteer dit verschil in je afrondingsnotities.
 
 **Volg één standaardroute:** gebruik ChatGPT in een browser voor chatopdrachten en daarna één beschikbare codeeragent met het lokale lab. Claude is een gelijkwaardige chatoptie. Voor het programmeerdeel kun je Codex CLI, Claude Code CLI of OpenCode gebruiken. Accounts bij alle aanbieders zijn niet nodig.
 

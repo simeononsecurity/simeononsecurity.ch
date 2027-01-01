@@ -1,7 +1,7 @@
 ---
 title: "Führe deine erste Repository-Aufgabe mit einem Programmieragent aus"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Wähle eine Programmieragent-Oberfläche, öffne ein Beispiel-Repository, prüfe einen Änderungsvorschlag und führe Prüfungen aus, bevor du die Bearbeitung übernimmst."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Bestätige den Claude-Code-Zugriff und lokale Berechtigungen | `claude` |
 | **OpenCode TUI** | Richte einen unterstützten Modellanbieter und Berechtigungen ein | `opencode` |
 
-**Installiere und melde dich mit der aktuellen offiziellen Anleitung** für dein Werkzeug an. Lies [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT-Desktop-App](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) oder [OpenCode](https://opencode.ai/docs/). Befehle, unterstützte Plattformen und Kontoanforderungen ändern sich. Diese Lektion verwendet nur die stabilen Startnamen und ein gemeinsames Prüfverfahren.
+**Installiere und melde dich mit der aktuellen offiziellen Anleitung** für dein Werkzeug an. Lies [Erste Schritte mit Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Erste Schritte mit der ChatGPT-Desktop-App](https://learn.chatgpt.com/docs/app), [Übersicht zu Claude Code](https://code.claude.com/docs/en/overview) oder [OpenCode](https://opencode.ai/docs/). Befehle, unterstützte Plattformen und Kontoanforderungen ändern sich. Diese Lektion verwendet nur die stabilen Startnamen und ein gemeinsames Prüfverfahren.
 
 **Für eine ausführlichere Produktauswahl** lies den Vergleich der [Programmieragenten für die CLI](/articles/cli-coding-agents-comparison/) oder der [Programmieragenten mit grafischer Oberfläche](/articles/gui-coding-agents-comparison/) auf der Website. Die Anleitungen zu [Codex CLI und Desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI und Desktop](/articles/claude-code-cli-vs-desktop/) sowie [OpenCode CLI und Desktop](/articles/opencode-cli-vs-desktop/) vergleichen die Oberflächen der jeweiligen Produkte.
 

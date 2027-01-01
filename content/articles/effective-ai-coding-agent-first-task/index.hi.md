@@ -1,7 +1,7 @@
 ---
 title: "कोडिंग एजेंट से अपना पहला रिपॉज़िटरी कार्य करें"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "कोडिंग एजेंट का इंटरफ़ेस चुनें, नमूना रिपॉज़िटरी खोलें, सुझाए गए बदलाव की समीक्षा करें और उसे रखने से पहले जाँच चलाएँ।"
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Claude Code पहुँच और स्थानीय अनुमतियाँ जाँचें | `claude` |
 | **OpenCode TUI** | समर्थित मॉडल प्रदाता और अनुमतियाँ सेट करें | `opencode` |
 
-**चुने हुए उपकरण की मौजूदा आधिकारिक गाइड से इंस्टॉल और साइन इन करें।** [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT डेस्कटॉप ऐप](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) या [OpenCode](https://opencode.ai/docs/) पढ़ें। कमांड, समर्थित प्लेटफ़ॉर्म और खाते की शर्तें बदलती रहती हैं। इस पाठ में स्थिर लॉन्च नाम और साझा समीक्षा प्रक्रिया उपयोग होती है।
+**चुने हुए उपकरण की मौजूदा आधिकारिक गाइड से इंस्टॉल और साइन इन करें।** [Codex CLI शुरू करने की मार्गदर्शिका](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT डेस्कटॉप ऐप शुरू करने की मार्गदर्शिका](https://learn.chatgpt.com/docs/app), [Claude Code का परिचय](https://code.claude.com/docs/en/overview) या [OpenCode](https://opencode.ai/docs/) पढ़ें। कमांड, समर्थित प्लेटफ़ॉर्म और खाते की शर्तें बदलती रहती हैं। इस पाठ में स्थिर लॉन्च नाम और साझा समीक्षा प्रक्रिया उपयोग होती है।
 
 **उत्पाद को विस्तार से चुनने के लिए,** साइट की [CLI कोडिंग एजेंट तुलना](/articles/cli-coding-agents-comparison/) या [ग्राफ़िकल इंटरफ़ेस कोडिंग एजेंट तुलना](/articles/gui-coding-agents-comparison/) पढ़ें। [Codex CLI और डेस्कटॉप](/articles/codex-cli-vs-desktop/), [Claude Code CLI और डेस्कटॉप](/articles/claude-code-cli-vs-desktop/) और [OpenCode CLI और डेस्कटॉप](/articles/opencode-cli-vs-desktop/) की मार्गदर्शिकाएँ हर उत्पाद के इंटरफ़ेस की तुलना करती हैं।
 

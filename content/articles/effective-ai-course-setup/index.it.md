@@ -1,7 +1,7 @@
 ---
 title: "Configurazione del corso sui flussi di lavoro con IA: terminale, Git e laboratorio pratico"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Prepara uno spazio sicuro per esercitarti con l’IA, impara i termini di terminale e Git del corso e avvia il laboratorio iniziale."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Pratica locale** | Git, Python 3.10 o successivo, terminale e un agente di programmazione | File, differenze, test e modifiche dell’agente |
 | **Corso di studio** | Browser, Python 3.10 o successivo locale e Git | Tutti i controlli del laboratorio; passaggi agente e MCP non disponibili sono contrassegnati come non eseguiti |
 
-**Ogni prodotto definisce i propri piani e limiti.** Prima di affidarti a una funzione, controlla [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) e [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects). Il percorso di studio non dimostra esperienza pratica con un agente di programmazione non disponibile. Annota questa distinzione nelle note finali.
+**Ogni prodotto definisce i propri piani e limiti.** Prima di affidarti a una funzione, controlla [Configurazione dei progetti in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) e [Gestione dei progetti classici in Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects). Il percorso di studio non dimostra esperienza pratica con un agente di programmazione non disponibile. Annota questa distinzione nelle note finali.
 
 **Segui un percorso predefinito:** usa ChatGPT nel browser per gli esercizi di chat, poi un agente di programmazione disponibile con il laboratorio locale. Claude è un’alternativa equivalente per la chat. Per la programmazione puoi scegliere Codex CLI, Claude Code CLI o OpenCode. Non servono account con tutti i fornitori.
 

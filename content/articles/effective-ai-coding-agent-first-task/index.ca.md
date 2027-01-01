@@ -1,7 +1,7 @@
 ---
 title: "Executa la teva primera tasca de repositori amb un agent de programació"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Tria una interfície d’agent de programació, obre un repositori de mostra, revisa un canvi proposat i executa comprovacions abans de conservar-lo."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirma l’accés a Claude Code i els permisos locals | `claude` |
 | **OpenCode TUI** | Configura un proveïdor de models compatible i els permisos | `opencode` |
 
-**Instal·la l’eina i inicia sessió amb la guia oficial actualitzada.** Llegeix [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [l’aplicació d’escriptori de ChatGPT](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) o [OpenCode](https://opencode.ai/docs/). Les ordres, plataformes compatibles i requisits del compte canvien. Aquesta lliçó fa servir només els noms d’inici estables i un procediment de revisió comú.
+**Instal·la l’eina i inicia sessió amb la guia oficial actualitzada.** Llegeix [Primers passos amb Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Primers passos amb l’aplicació ChatGPT per a escriptori](https://learn.chatgpt.com/docs/app), [Visió general de Claude Code](https://code.claude.com/docs/en/overview) o [OpenCode](https://opencode.ai/docs/). Les ordres, plataformes compatibles i requisits del compte canvien. Aquesta lliçó fa servir només els noms d’inici estables i un procediment de revisió comú.
 
 **Per triar millor el producte,** llegeix la comparació d’[agents de programació CLI](/articles/cli-coding-agents-comparison/) o d’[agents amb interfície gràfica](/articles/gui-coding-agents-comparison/). Les guies de [Codex CLI i escriptori](/articles/codex-cli-vs-desktop/), [Claude Code CLI i escriptori](/articles/claude-code-cli-vs-desktop/) i [OpenCode CLI i escriptori](/articles/opencode-cli-vs-desktop/) comparen les interfícies de cada producte.
 

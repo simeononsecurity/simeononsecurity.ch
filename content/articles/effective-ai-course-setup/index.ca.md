@@ -1,7 +1,7 @@
 ---
 title: "Configuració del curs de fluxos de treball amb IA: terminal, Git i laboratori pràctic"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Prepara un espai segur per practicar amb IA, aprèn els termes de terminal i Git del curs i executa el laboratori inicial."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Pràctica local** | Git, Python 3.10 o posterior, terminal i un agent de programació | Fitxers, diferències, proves i canvis de l’agent |
 | **Curs d’estudi** | Navegador, Python 3.10 o posterior local i Git | Totes les comprovacions del laboratori; els passos no disponibles d’agent i MCP s’indiquen com a no executats |
 
-**Cada producte defineix els seus plans i límits.** Consulta [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) i [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) abans de dependre d’una funció. El recorregut d’estudi no demostra habilitat pràctica amb un agent de programació no disponible. Anota aquesta diferència a les notes de finalització.
+**Cada producte defineix els seus plans i límits.** Consulta [Configuració de projectes a ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) i [Gestió de projectes clàssics a Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) abans de dependre d’una funció. El recorregut d’estudi no demostra habilitat pràctica amb un agent de programació no disponible. Anota aquesta diferència a les notes de finalització.
 
 **Segueix una ruta predeterminada:** fes servir ChatGPT en un navegador per als exercicis de xat i, després, un agent de programació disponible amb el laboratori local. Claude és una opció equivalent per al xat. Codex CLI, Claude Code CLI i OpenCode són opcions per a l’etapa de programació. No necessites comptes de tots els proveïdors.
 

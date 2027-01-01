@@ -1,7 +1,7 @@
 ---
 title: "কোডিং এজেন্ট দিয়ে আপনার প্রথম রিপোজিটরি কাজ করুন"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "কোডিং এজেন্টের ইন্টারফেস বেছে নিন, একটি নমুনা রিপোজিটরি খুলুন, প্রস্তাবিত পরিবর্তন পর্যালোচনা করুন এবং সেটি রাখার আগে যাচাই চালান।"
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Claude Code অ্যাক্সেস এবং স্থানীয় অনুমতি নিশ্চিত করুন | `claude` |
 | **OpenCode TUI** | সমর্থিত মডেল প্রদানকারী ও অনুমতি কনফিগার করুন | `opencode` |
 
-**নির্বাচিত টুলের বর্তমান সরকারি নির্দেশিকা দেখে ইনস্টল ও সাইন-ইন করুন।** [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT ডেস্কটপ অ্যাপ](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview), অথবা [OpenCode](https://opencode.ai/docs/) পড়ুন। কমান্ড, সমর্থিত প্ল্যাটফর্ম ও অ্যাকাউন্টের শর্ত বদলায়। এই পাঠে স্থিতিশীল চালু করার নাম এবং সাধারণ পর্যালোচনা পদ্ধতি ব্যবহার করা হয়েছে।
+**নির্বাচিত টুলের বর্তমান সরকারি নির্দেশিকা দেখে ইনস্টল ও সাইন-ইন করুন।** [Codex CLI দিয়ে শুরু করার নির্দেশিকা](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT ডেস্কটপ অ্যাপ দিয়ে শুরু করার নির্দেশিকা](https://learn.chatgpt.com/docs/app), [Claude Code-এর পরিচিতি](https://code.claude.com/docs/en/overview), অথবা [OpenCode](https://opencode.ai/docs/) পড়ুন। কমান্ড, সমর্থিত প্ল্যাটফর্ম ও অ্যাকাউন্টের শর্ত বদলায়। এই পাঠে স্থিতিশীল চালু করার নাম এবং সাধারণ পর্যালোচনা পদ্ধতি ব্যবহার করা হয়েছে।
 
 **পণ্য সম্পর্কে আরও জানতে,** সাইটের [CLI কোডিং এজেন্ট তুলনা](/articles/cli-coding-agents-comparison/) বা [গ্রাফিক্যাল ইন্টারফেস কোডিং এজেন্ট তুলনা](/articles/gui-coding-agents-comparison/) পড়ুন। [Codex CLI ও ডেস্কটপ](/articles/codex-cli-vs-desktop/), [Claude Code CLI ও ডেস্কটপ](/articles/claude-code-cli-vs-desktop/) এবং [OpenCode CLI ও ডেস্কটপ](/articles/opencode-cli-vs-desktop/) নির্দেশিকায় প্রতিটি পণ্যের ইন্টারফেস তুলনা করা হয়েছে।
 

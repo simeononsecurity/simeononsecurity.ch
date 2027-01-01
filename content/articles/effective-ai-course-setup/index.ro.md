@@ -1,7 +1,7 @@
 ---
 title: "Configurarea cursului despre fluxuri de lucru AI: terminal, Git și laborator practic"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Pregătiți un spațiu sigur de practică AI, învățați termenii de terminal și Git folosiți în curs și rulați laboratorul introductiv."
@@ -33,7 +33,7 @@ coverCaption: ""
 | **Practică locală** | Git, Python 3.10 sau mai nou, terminal și un agent de programare | Fișiere, diferențe, teste și modificări făcute de agent |
 | **Curs de studiu** | Browser, Python 3.10 sau mai nou instalat local și Git | Toate verificările laboratorului; pașii indisponibili cu agent și MCP sunt marcați neexecutați |
 
-**Fiecare produs își stabilește propriile planuri și limite.** Verificați [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) și [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) înainte să vă bazați pe o funcție. Traseul de studiu nu dovedește experiență practică cu un agent de programare indisponibil. Notați diferența în observațiile de finalizare.
+**Fiecare produs își stabilește propriile planuri și limite.** Verificați [Configurarea proiectelor în ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) și [Gestionarea proiectelor clasice în Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) înainte să vă bazați pe o funcție. Traseul de studiu nu dovedește experiență practică cu un agent de programare indisponibil. Notați diferența în observațiile de finalizare.
 
 **Folosiți un traseu implicit:** ChatGPT în browser pentru exercițiile de chat, apoi un agent de programare disponibil cu laboratorul local. Claude este o opțiune echivalentă pentru chat. Codex CLI, Claude Code CLI și OpenCode sunt opțiuni pentru partea de programare. Nu aveți nevoie de conturi la toți furnizorii.
 

@@ -1,7 +1,7 @@
 ---
 title: "Execute sua primeira tarefa de repositório com um agente de programação"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Escolha uma interface de agente de programação, abra um repositório de exemplo, revise uma alteração proposta e execute verificações antes de mantê-la."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirme o acesso ao Claude Code e as permissões locais | `claude` |
 | **OpenCode TUI** | Configure um provedor de modelos compatível e as permissões | `opencode` |
 
-**Instale e entre na conta pelo guia oficial atualizado** da ferramenta. Leia [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [aplicativo ChatGPT para desktop](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) ou [OpenCode](https://opencode.ai/docs/). Comandos, plataformas e requisitos de conta mudam. Esta lição usa nomes de inicialização estáveis e um procedimento comum de revisão.
+**Instale e entre na conta pelo guia oficial atualizado** da ferramenta. Leia [Primeiros passos com o Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Primeiros passos com o aplicativo do ChatGPT para computador](https://learn.chatgpt.com/docs/app), [Visão geral do Claude Code](https://code.claude.com/docs/en/overview) ou [OpenCode](https://opencode.ai/docs/). Comandos, plataformas e requisitos de conta mudam. Esta lição usa nomes de inicialização estáveis e um procedimento comum de revisão.
 
 **Para escolher o produto,** leia a comparação de [agentes de programação CLI](/articles/cli-coding-agents-comparison/) ou de [agentes com interface gráfica](/articles/gui-coding-agents-comparison/). Os guias de [Codex CLI e desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI e desktop](/articles/claude-code-cli-vs-desktop/) e [OpenCode CLI e desktop](/articles/opencode-cli-vs-desktop/) comparam as interfaces de cada produto.
 

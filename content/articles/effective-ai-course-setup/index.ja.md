@@ -1,7 +1,7 @@
 ---
 title: "AIワークフローコースの準備：ターミナル、Git、練習用ラボ"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "安全なAI練習環境を用意し、コースで使うターミナルとGitの用語を学び、スターターラボを実行します。"
@@ -33,7 +33,7 @@ coverCaption: ""
 | **ローカル実習** | Git、Python 3.10以降、ターミナル、コーディングエージェント1つ | ファイル、差分、テスト、エージェントによる編集 |
 | **自習コース** | ブラウザー、ローカルのPython 3.10以降、Git | ラボの全チェック。利用できないエージェントとMCPの手順は未実行と記録 |
 
-**製品ごとにプランと制限が異なります。**機能を前提にする前に、[ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)と[Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)を確認してください。自習ルートを完了しても、利用できないコーディングエージェントの実践スキルを証明したことにはなりません。この違いを修了メモに記録してください。
+**製品ごとにプランと制限が異なります。**機能を前提にする前に、[ChatGPT でのプロジェクト設定](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)と[Claude での従来型プロジェクトの管理](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)を確認してください。自習ルートを完了しても、利用できないコーディングエージェントの実践スキルを証明したことにはなりません。この違いを修了メモに記録してください。
 
 **基本の道筋を1つ選びます。**チャット演習にはブラウザーのChatGPTを使い、その後ローカルラボと利用可能なコーディングエージェントを使います。チャットではClaudeも同等の選択肢です。コーディング段階ではCodex CLI、Claude Code CLI、OpenCodeを選べます。すべてのベンダーのアカウントを作る必要はありません。
 

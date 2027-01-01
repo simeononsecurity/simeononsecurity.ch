@@ -1,7 +1,7 @@
 ---
 title: "コーディングエージェントで最初のリポジトリ作業を実行する"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "コーディングエージェントの操作画面を選び、サンプルリポジトリを開き、提案された変更を確認してからチェックを実行し、変更を残します。"
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Claude Code を利用でき、ローカル権限があることを確認 | `claude` |
 | **OpenCode TUI** | 対応するモデルプロバイダーと権限を設定 | `opencode` |
 
-**選んだツールの最新の公式ガイドに従ってインストールし、サインインします。** [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)、[ChatGPT デスクトップアプリ](https://learn.chatgpt.com/docs/app)、[Claude Code](https://code.claude.com/docs/en/overview)、[OpenCode](https://opencode.ai/docs/)を読みます。コマンド、対応プラットフォーム、アカウント要件は変わります。このレッスンでは、安定した起動名と共通のレビュー手順を使います。
+**選んだツールの最新の公式ガイドに従ってインストールし、サインインします。** [Codex CLI の入門ガイド](https://learn.chatgpt.com/docs/codex/cli)、[ChatGPT デスクトップアプリの入門ガイド](https://learn.chatgpt.com/docs/app)、[Claude Code の概要](https://code.claude.com/docs/en/overview)、[OpenCode](https://opencode.ai/docs/)を読みます。コマンド、対応プラットフォーム、アカウント要件は変わります。このレッスンでは、安定した起動名と共通のレビュー手順を使います。
 
 **製品を詳しく選ぶには、**サイトの[CLI コーディングエージェント比較](/articles/cli-coding-agents-comparison/)または[GUI コーディングエージェント比較](/articles/gui-coding-agents-comparison/)を読みます。[Codex CLI とデスクトップ](/articles/codex-cli-vs-desktop/)、[Claude Code CLI とデスクトップ](/articles/claude-code-cli-vs-desktop/)、[OpenCode CLI とデスクトップ](/articles/opencode-cli-vs-desktop/)のガイドでは、各製品のインターフェイスを比較しています。
 

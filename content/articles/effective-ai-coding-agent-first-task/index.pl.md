@@ -1,7 +1,7 @@
 ---
 title: "Wykonaj pierwsze zadanie w repozytorium z agentem programistycznym"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Wybierz interfejs agenta programistycznego, otwórz przykładowe repozytorium, sprawdź proponowaną zmianę i uruchom testy przed jej zachowaniem."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Potwierdź dostęp do Claude Code i uprawnienia lokalne | `claude` |
 | **OpenCode TUI** | Skonfiguruj obsługiwanego dostawcę modelu i uprawnienia | `opencode` |
 
-**Zainstaluj i zaloguj się zgodnie z aktualnym oficjalnym przewodnikiem** wybranego narzędzia. Przeczytaj [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [aplikację ChatGPT na komputerze](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) lub [OpenCode](https://opencode.ai/docs/). Polecenia, obsługiwane platformy i wymagania konta zmieniają się. Ta lekcja używa stabilnych nazw uruchomieniowych i wspólnej procedury przeglądu.
+**Zainstaluj i zaloguj się zgodnie z aktualnym oficjalnym przewodnikiem** wybranego narzędzia. Przeczytaj [Pierwsze kroki z Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Pierwsze kroki z aplikacją ChatGPT na komputer](https://learn.chatgpt.com/docs/app), [Omówienie Claude Code](https://code.claude.com/docs/en/overview) lub [OpenCode](https://opencode.ai/docs/). Polecenia, obsługiwane platformy i wymagania konta zmieniają się. Ta lekcja używa stabilnych nazw uruchomieniowych i wspólnej procedury przeglądu.
 
 **Aby dokładniej wybrać produkt,** przeczytaj porównanie [agentów programistycznych CLI](/articles/cli-coding-agents-comparison/) lub [agentów programistycznych z interfejsem graficznym](/articles/gui-coding-agents-comparison/). Przewodniki [Codex CLI i komputer](/articles/codex-cli-vs-desktop/), [Claude Code CLI i komputer](/articles/claude-code-cli-vs-desktop/) oraz [OpenCode CLI i komputer](/articles/opencode-cli-vs-desktop/) porównują interfejsy poszczególnych produktów.
 

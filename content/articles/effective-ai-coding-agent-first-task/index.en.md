@@ -1,7 +1,7 @@
 ---
 title: "Run Your First Coding Agent Repository Task"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Choose a coding agent interface, open a sample repository, inspect a proposed change, and run checks before keeping the edit."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirm Claude Code access and local permissions | `claude` |
 | **OpenCode TUI** | Configure a supported model provider and permissions | `opencode` |
 
-**Install and sign in through the current official guide** for your chosen tool. Read [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT desktop app](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview), or [OpenCode](https://opencode.ai/docs/). Commands, supported platforms, and account requirements change. This lesson uses only the stable launch names and a common review procedure.
+**Install and sign in through the current official guide** for your chosen tool. Read [Start using the Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Get started with the ChatGPT desktop app](https://learn.chatgpt.com/docs/app), [Read the Claude Code overview](https://code.claude.com/docs/en/overview), or [OpenCode](https://opencode.ai/docs/). Commands, supported platforms, and account requirements change. This lesson uses only the stable launch names and a common review procedure.
 
 **For a deeper product choice,** read the site's [CLI coding agent comparison](/articles/cli-coding-agents-comparison/) or [GUI coding agent comparison](/articles/gui-coding-agents-comparison/). The [Codex CLI and desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI and desktop](/articles/claude-code-cli-vs-desktop/), and [OpenCode CLI and desktop](/articles/opencode-cli-vs-desktop/) guides compare each product's interfaces.
 

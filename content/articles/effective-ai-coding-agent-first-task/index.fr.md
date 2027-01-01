@@ -1,7 +1,7 @@
 ---
 title: "Réalisez votre première tâche de dépôt avec un agent de programmation"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Choisissez une interface d’agent de programmation, ouvrez un dépôt d’exemple, examinez une modification proposée et lancez les vérifications avant de la conserver."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Confirmez votre accès à Claude Code et les permissions locales | `claude` |
 | **OpenCode TUI** | Configurez un fournisseur de modèles pris en charge et ses permissions | `opencode` |
 
-**Installez l’outil et connectez-vous à l’aide de son guide officiel actuel.** Consultez [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [l’application de bureau ChatGPT](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) ou [OpenCode](https://opencode.ai/docs/). Les commandes, les plateformes prises en charge et les conditions de compte changent. Cette leçon utilise uniquement les noms de lancement stables et une méthode de révision commune.
+**Installez l’outil et connectez-vous à l’aide de son guide officiel actuel.** Consultez [Premiers pas avec Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Premiers pas avec l’application de bureau ChatGPT](https://learn.chatgpt.com/docs/app), [Présentation de Claude Code](https://code.claude.com/docs/en/overview) ou [OpenCode](https://opencode.ai/docs/). Les commandes, les plateformes prises en charge et les conditions de compte changent. Cette leçon utilise uniquement les noms de lancement stables et une méthode de révision commune.
 
 **Pour choisir plus précisément un produit,** consultez la [comparaison des agents de programmation en CLI](/articles/cli-coding-agents-comparison/) ou la [comparaison des agents de programmation avec interface graphique](/articles/gui-coding-agents-comparison/) du site. Les guides [Codex CLI et bureau](/articles/codex-cli-vs-desktop/), [Claude Code CLI et bureau](/articles/claude-code-cli-vs-desktop/) et [OpenCode CLI et bureau](/articles/opencode-cli-vs-desktop/) comparent les interfaces de chaque produit.
 

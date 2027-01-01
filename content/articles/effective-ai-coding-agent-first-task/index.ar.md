@@ -1,7 +1,7 @@
 ---
 title: "نفّذ أول مهمة لك في مستودع باستخدام وكيل برمجة"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "اختر واجهة لوكيل برمجة، وافتح مستودعًا تجريبيًا، وراجع التغيير المقترح، ثم شغّل الفحوص قبل الاحتفاظ به."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | تأكد من إمكانية الوصول إلى Claude Code ومن الأذونات المحلية | `claude` |
 | **OpenCode TUI** | اضبط مزوّد نماذج مدعومًا والأذونات | `opencode` |
 
-**ثبّت الأداة وسجّل الدخول وفق الدليل الرسمي الحالي.** اقرأ [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)، أو [تطبيق ChatGPT لسطح المكتب](https://learn.chatgpt.com/docs/app)، أو [Claude Code](https://code.claude.com/docs/en/overview)، أو [OpenCode](https://opencode.ai/docs/). تتغير الأوامر والمنصات المدعومة ومتطلبات الحساب. يستخدم هذا الدرس أسماء تشغيل مستقرة وإجراء مراجعة مشتركًا.
+**ثبّت الأداة وسجّل الدخول وفق الدليل الرسمي الحالي.** اقرأ [دليل البدء مع Codex CLI](https://learn.chatgpt.com/docs/codex/cli)، أو [دليل بدء استخدام تطبيق ChatGPT لسطح المكتب](https://learn.chatgpt.com/docs/app)، أو [نظرة عامة على Claude Code](https://code.claude.com/docs/en/overview)، أو [OpenCode](https://opencode.ai/docs/). تتغير الأوامر والمنصات المدعومة ومتطلبات الحساب. يستخدم هذا الدرس أسماء تشغيل مستقرة وإجراء مراجعة مشتركًا.
 
 **لاختيار المنتج بمزيد من التفصيل،** اقرأ مقارنة [وكلاء البرمجة عبر CLI](/articles/cli-coding-agents-comparison/) أو [وكلاء البرمجة بواجهة رسومية](/articles/gui-coding-agents-comparison/). تقارن أدلة [Codex CLI وسطح المكتب](/articles/codex-cli-vs-desktop/)، و[Claude Code CLI وسطح المكتب](/articles/claude-code-cli-vs-desktop/)، و[OpenCode CLI وسطح المكتب](/articles/opencode-cli-vs-desktop/) واجهات كل منتج.
 

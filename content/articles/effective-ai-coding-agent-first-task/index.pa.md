@@ -1,7 +1,7 @@
 ---
 title: "ਕੋਡਿੰਗ ਏਜੰਟ ਨਾਲ ਆਪਣਾ ਪਹਿਲਾ ਰਿਪੋਜ਼ਟਰੀ ਕੰਮ ਕਰੋ"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "ਕੋਡਿੰਗ ਏਜੰਟ ਦਾ ਇੰਟਰਫੇਸ ਚੁਣੋ, ਨਮੂਨਾ ਰਿਪੋਜ਼ਟਰੀ ਖੋਲ੍ਹੋ, ਸੁਝਾਈ ਤਬਦੀਲੀ ਦੀ ਸਮੀਖਿਆ ਕਰੋ ਅਤੇ ਉਸਨੂੰ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚਾਂ ਚਲਾਓ।"
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Claude Code ਪਹੁੰਚ ਅਤੇ ਸਥਾਨਕ ਇਜਾਜ਼ਤਾਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ | `claude` |
 | **OpenCode TUI** | ਸਮਰਥਿਤ ਮਾਡਲ ਪ੍ਰਦਾਤਾ ਅਤੇ ਇਜਾਜ਼ਤਾਂ ਸੰਰਚਿਤ ਕਰੋ | `opencode` |
 
-**ਚੁਣੇ ਟੂਲ ਦੀ ਮੌਜੂਦਾ ਸਰਕਾਰੀ ਗਾਈਡ ਨਾਲ ਇੰਸਟਾਲ ਅਤੇ ਸਾਈਨ ਇਨ ਕਰੋ।** [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT ਡੈਸਕਟਾਪ ਐਪ](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) ਜਾਂ [OpenCode](https://opencode.ai/docs/) ਪੜ੍ਹੋ। ਕਮਾਂਡ, ਸਮਰਥਿਤ ਪਲੇਟਫ਼ਾਰਮ ਅਤੇ ਖਾਤਾ ਲੋੜਾਂ ਬਦਲਦੀਆਂ ਹਨ। ਇਹ ਪਾਠ ਸਿਰਫ਼ ਸਥਿਰ ਸ਼ੁਰੂਆਤੀ ਨਾਂ ਅਤੇ ਸਾਂਝੀ ਸਮੀਖਿਆ ਪ੍ਰਕਿਰਿਆ ਵਰਤਦਾ ਹੈ।
+**ਚੁਣੇ ਟੂਲ ਦੀ ਮੌਜੂਦਾ ਸਰਕਾਰੀ ਗਾਈਡ ਨਾਲ ਇੰਸਟਾਲ ਅਤੇ ਸਾਈਨ ਇਨ ਕਰੋ।** [Codex CLI ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਗਾਈਡ](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT ਡੈਸਕਟਾਪ ਐਪ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਗਾਈਡ](https://learn.chatgpt.com/docs/app), [Claude Code ਦੀ ਜਾਣ-ਪਛਾਣ](https://code.claude.com/docs/en/overview) ਜਾਂ [OpenCode](https://opencode.ai/docs/) ਪੜ੍ਹੋ। ਕਮਾਂਡ, ਸਮਰਥਿਤ ਪਲੇਟਫ਼ਾਰਮ ਅਤੇ ਖਾਤਾ ਲੋੜਾਂ ਬਦਲਦੀਆਂ ਹਨ। ਇਹ ਪਾਠ ਸਿਰਫ਼ ਸਥਿਰ ਸ਼ੁਰੂਆਤੀ ਨਾਂ ਅਤੇ ਸਾਂਝੀ ਸਮੀਖਿਆ ਪ੍ਰਕਿਰਿਆ ਵਰਤਦਾ ਹੈ।
 
 **ਉਤਪਾਦ ਦੀ ਹੋਰ ਡੂੰਘੀ ਚੋਣ ਲਈ,** ਸਾਈਟ ਦੀ [CLI ਕੋਡਿੰਗ ਏਜੰਟ ਤੁਲਨਾ](/articles/cli-coding-agents-comparison/) ਜਾਂ [ਗ੍ਰਾਫ਼ਿਕਲ ਇੰਟਰਫੇਸ ਏਜੰਟ ਤੁਲਨਾ](/articles/gui-coding-agents-comparison/) ਪੜ੍ਹੋ। [Codex CLI ਅਤੇ ਡੈਸਕਟਾਪ](/articles/codex-cli-vs-desktop/), [Claude Code CLI ਅਤੇ ਡੈਸਕਟਾਪ](/articles/claude-code-cli-vs-desktop/) ਅਤੇ [OpenCode CLI ਅਤੇ ਡੈਸਕਟਾਪ](/articles/opencode-cli-vs-desktop/) ਦੀਆਂ ਗਾਈਡਾਂ ਹਰ ਉਤਪਾਦ ਦੇ ਇੰਟਰਫੇਸ ਦੀ ਤੁਲਨਾ ਕਰਦੀਆਂ ਹਨ।
 

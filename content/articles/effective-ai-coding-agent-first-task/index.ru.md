@@ -1,7 +1,7 @@
 ---
 title: "Выполните первую задачу в репозитории с помощью агента для программирования"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Выберите интерфейс агента для программирования, откройте пример репозитория, проверьте предложенное изменение и выполните проверки, прежде чем сохранять его."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Проверьте доступ к Claude Code и локальные разрешения | `claude` |
 | **OpenCode TUI** | Настройте поддерживаемого поставщика моделей и разрешения | `opencode` |
 
-**Установите выбранный инструмент и войдите в него по актуальному официальному руководству.** Прочитайте документацию [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [настольного приложения ChatGPT](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) или [OpenCode](https://opencode.ai/docs/). Команды, поддерживаемые платформы и требования к учетной записи меняются. В уроке используются только стабильные имена команд запуска и общий порядок проверки.
+**Установите выбранный инструмент и войдите в него по актуальному официальному руководству.** Прочитайте документацию [Начало работы с Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Начало работы с настольным приложением ChatGPT](https://learn.chatgpt.com/docs/app), [Обзор Claude Code](https://code.claude.com/docs/en/overview) или [OpenCode](https://opencode.ai/docs/). Команды, поддерживаемые платформы и требования к учетной записи меняются. В уроке используются только стабильные имена команд запуска и общий порядок проверки.
 
 **Чтобы подробнее выбрать продукт,** прочитайте сравнение [агентов для CLI](/articles/cli-coding-agents-comparison/) или [агентов с графическим интерфейсом](/articles/gui-coding-agents-comparison/). Руководства по [Codex CLI и настольной версии](/articles/codex-cli-vs-desktop/), [Claude Code CLI и настольной версии](/articles/claude-code-cli-vs-desktop/) и [OpenCode CLI и настольной версии](/articles/opencode-cli-vs-desktop/) сравнивают интерфейсы каждого продукта.
 

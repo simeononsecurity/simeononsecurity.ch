@@ -1,7 +1,7 @@
 ---
 title: "Voer je eerste repositorytaak uit met een codeeragent"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Kies een interface voor een codeeragent, open een voorbeeldrepository, beoordeel een voorgestelde wijziging en voer controles uit voordat je de wijziging behoudt."
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | Bevestig je Claude Code-toegang en lokale machtigingen | `claude` |
 | **OpenCode TUI** | Stel een ondersteunde modelprovider en machtigingen in | `opencode` |
 
-**Installeer de tool en meld je aan met de actuele officiële handleiding.** Lees [Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [ChatGPT-desktopapp](https://learn.chatgpt.com/docs/app), [Claude Code](https://code.claude.com/docs/en/overview) of [OpenCode](https://opencode.ai/docs/). Opdrachten, ondersteunde platforms en accountvereisten veranderen. Deze les gebruikt stabiele startnamen en één gedeelde beoordelingsprocedure.
+**Installeer de tool en meld je aan met de actuele officiële handleiding.** Lees [Aan de slag met Codex CLI](https://learn.chatgpt.com/docs/codex/cli), [Aan de slag met de ChatGPT-desktopapp](https://learn.chatgpt.com/docs/app), [Overzicht van Claude Code](https://code.claude.com/docs/en/overview) of [OpenCode](https://opencode.ai/docs/). Opdrachten, ondersteunde platforms en accountvereisten veranderen. Deze les gebruikt stabiele startnamen en één gedeelde beoordelingsprocedure.
 
 **Lees voor een uitgebreidere productkeuze** de vergelijking van [CLI-codeeragenten](/articles/cli-coding-agents-comparison/) of [codeeragenten met grafische interface](/articles/gui-coding-agents-comparison/) op de site. De handleidingen voor [Codex CLI en desktop](/articles/codex-cli-vs-desktop/), [Claude Code CLI en desktop](/articles/claude-code-cli-vs-desktop/) en [OpenCode CLI en desktop](/articles/opencode-cli-vs-desktop/) vergelijken de interfaces van elk product.
 

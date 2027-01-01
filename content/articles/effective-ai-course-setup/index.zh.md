@@ -1,7 +1,7 @@
 ---
 title: "AI 工作流课程设置：终端、Git 与练习实验室"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "准备安全的 AI 练习环境，学习课程中的终端和 Git 术语，并运行入门实验室。"
@@ -33,7 +33,7 @@ coverCaption: ""
 | **本地实践** | Git、Python 3.10 或更新版本、终端和一个编程代理 | 文件、差异、测试和代理修改 |
 | **自学课程** | 浏览器、本地 Python 3.10 或更新版本以及 Git | 完整实验室检查；不可用的代理和 MCP 步骤标记为未运行 |
 
-**各产品自行设定套餐和限制。**依赖某项功能前，请查看 [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) 和 [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)。自学路线无法证明你已掌握不可用编程代理的实操技能。请在完成记录中注明此区别。
+**各产品自行设定套餐和限制。**依赖某项功能前，请查看 [在 ChatGPT 中设置项目](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) 和 [在 Claude 中管理经典项目](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)。自学路线无法证明你已掌握不可用编程代理的实操技能。请在完成记录中注明此区别。
 
 **采用一条默认路径：**用浏览器中的 ChatGPT 完成聊天练习，再用本地实验室配合一个可用的编程代理。Claude 可作为同等的聊天选择。编程阶段可选 Codex CLI、Claude Code CLI 或 OpenCode。你不必注册所有供应商的账号。
 

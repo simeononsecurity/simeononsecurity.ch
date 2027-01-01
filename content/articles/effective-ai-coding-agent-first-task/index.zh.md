@@ -1,7 +1,7 @@
 ---
 title: "使用编程代理完成你的第一个代码仓库任务"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "选择编程代理界面，打开示例代码仓库，检查建议的更改，并在保留更改前运行检查。"
@@ -46,7 +46,7 @@ coverCaption: ""
 | **Claude Code CLI** | 确认可以访问 Claude Code，并检查本地权限 | `claude` |
 | **OpenCode TUI** | 配置受支持的模型提供商和权限 | `opencode` |
 
-**根据所选工具的最新官方指南完成安装和登录。**阅读 [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)、[ChatGPT 桌面应用](https://learn.chatgpt.com/docs/app)、[Claude Code](https://code.claude.com/docs/en/overview) 或 [OpenCode](https://opencode.ai/docs/)。命令、受支持的平台和账户要求会变化。本课只使用稳定的启动名称和通用审查流程。
+**根据所选工具的最新官方指南完成安装和登录。**阅读 [Codex CLI 入门指南](https://learn.chatgpt.com/docs/codex/cli)、[ChatGPT 桌面应用入门指南](https://learn.chatgpt.com/docs/app)、[Claude Code 概览](https://code.claude.com/docs/en/overview) 或 [OpenCode](https://opencode.ai/docs/)。命令、受支持的平台和账户要求会变化。本课只使用稳定的启动名称和通用审查流程。
 
 **若要深入选择产品，**请阅读网站上的 [CLI 编程代理对比](/articles/cli-coding-agents-comparison/)或[图形界面编程代理对比](/articles/gui-coding-agents-comparison/)。[Codex CLI 与桌面版](/articles/codex-cli-vs-desktop/)、[Claude Code CLI 与桌面版](/articles/claude-code-cli-vs-desktop/)和 [OpenCode CLI 与桌面版](/articles/opencode-cli-vs-desktop/)指南介绍各产品的界面差异。
 
