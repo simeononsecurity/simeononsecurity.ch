@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: controlli di accesso per l’IA e test di rilascio"
+title: "CompTIA SecAI+ CY0-001: Sicurezza dei sistemi IA: verifica accessi e dati"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Controlla il contesto del modello per le richieste autorizzate e limitate. Studia la sicurezza dei sistemi di IA per SecAI+ CY0-001. Esamina il contesto del modello e verifica le richieste autorizzate e soggette a restrizioni."
+description: "Verifica il recupero autorizzato e confronta l’anteprima mascherata con i dati inviati al modello."
 genre: ["Corso CompTIA SecAI+", "Protezione dei sistemi di IA", "Machine learning avversariale", "Sicurezza degli LLM", "Minacce all'IA", "MITRE ATLAS", "OWASP", "Sicurezza dell'IA", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "iniezione di prompt", "jailbreaking", "avvelenamento del modello", "avvelenamento dei dati", "attacco backdoor", "attacco trojan", "inversione del modello", "furto del modello", "inferenza di appartenenza", "distorsione del modello", "attacco con transfer learning", "attacco all'integrità dell'output", "gestione non sicura dell'output", "agenzia eccessiva", "affidamento eccessivo", "guardrail del modello", "firewall per prompt", "catena di fornitura dell'IA", "privilegio minimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ Non inventi il rischio dell'IA da zero. Mappa le tue difese su framework e repos
 
 Quando modelli le minacce di un sistema di IA, mappa i flussi di dati come faresti per qualsiasi applicazione. Identifica i confini di fiducia attorno al modello, ai dati di addestramento, all'interfaccia dei prompt, ai consumatori degli output e alle azioni degli agenti, poi chiediti cosa potrebbe fare un attaccante a ciascun confine.
 
-**Scegli una risorsa (2.1).** Un assistente di supporto cita un estratto delle buste paga. Parti dalla divulgazione di informazioni sensibili in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Individua chi ha autorizzato il recupero. Per valutare il processo di addestramento consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Annota la versione perché OWASP considera questo progetto di apprendimento automatico una bozza.
+**Scegli una risorsa (2.1).** Un assistente di supporto cita un estratto delle buste paga. Parti dalla divulgazione di informazioni sensibili in [Rischi delle applicazioni con modelli linguistici secondo OWASP](https://genai.owasp.org/llm-top-10/). Individua chi ha autorizzato il recupero. Per valutare il processo di addestramento consulta [Rischi dei sistemi di apprendimento automatico secondo OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Annota la versione perché OWASP considera questo progetto di apprendimento automatico una bozza.
 
 ## Controlli del modello e del gateway
 
@@ -99,17 +99,23 @@ Proteggi i dati in tutti e tre gli stati e riduci quanti dati sensibili il model
 
 Riduci anche il rischio dei dati stessi prima che raggiungano il modello:
 
-- **L'anonimizzazione dei dati** cerca di ridurre i collegamenti a una persona. Rimuovere solo gli identificatori diretti non elimina il rischio di reidentificazione. Valuta gli identificatori indiretti e il contesto di rilascio previsto. Vedi [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **L'anonimizzazione dei dati** cerca di ridurre i collegamenti a una persona. Rimuovere solo gli identificatori diretti non elimina il rischio di reidentificazione. Valuta gli identificatori indiretti e il contesto di rilascio previsto. Vedi [Guida NIST alla rimozione degli identificativi](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Le etichette di classificazione dei dati** indicano il livello di sensibilità. La politica e il meccanismo che la applica determinano la destinazione dei dati.
 - **La redazione dei dati** rimuove in modo permanente i contenuti sensibili da un record.
 - **La mascheratura dei dati** nasconde i valori sensibili con caratteri sostitutivi preservando il formato.
 - **La minimizzazione dei dati** raccoglie e conserva solo i dati strettamente necessari.
 
-*La minimizzazione è il controllo più economico. I dati sensibili che non hai mai raccolto non possono trapelare, non possono essere dedotti e non possono essere rubati.*
+*La minimizzazione riduce i dati raccolti, conservati e inviati. Esamina insieme i campi rimanenti per valutare i rischi per la privacy.*
 
 **Verifica gli identificatori indiretti (2.4).** Una segnalazione omette il nome del dipendente ma cita l'unico supervisore notturno di una piccola filiale. Un collega riconosce l'autore. Elimina turno e filiale se serve solo la categoria dell'errore. Valuta insieme i campi rimasti prima di considerare anonimo il campione.
 
 **Verifica l’instradamento in base alla classificazione (2.4).** Due file con dati sintetici hanno etichette valide, uno pubblico (Public) e uno riservato (Restricted). La politica consente di inviare al modello esterno solo i file pubblici, ma il registro di controllo mostra che entrambi hanno raggiunto il modello. Sospendi questo percorso e verifica che la politica venga applicata prima dell’inferenza. Quando ripeti la prova, aspettati una chiamata al modello per il file pubblico, nessuna per quello riservato e un rifiuto registrato in base alla politica.
+
+### Verifica cosa invia al modello un’anteprima mascherata {#verify-masked-preview-payload}
+
+A un classificatore di richieste di assistenza serve solo la categoria dell’errore. La schermata di revisione maschera l’indirizzo email, ma il registro della richiesta indica che l’indirizzo sintetico originale arriva al modello. Il controllo della visualizzazione funziona, mentre la minimizzazione dei dati in uscita fallisce.
+
+Sospendi il rilascio finché la richiesta in uscita contiene solo la categoria approvata. Con un nuovo ticket sintetico, ispeziona la richiesta serializzata e l’evento archiviato. Verifica che la categoria raggiunga il classificatore e che l’email sia assente da entrambi i registri. [Guida NIST su mascheramento e de-identificazione](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoraggio e verifica
 

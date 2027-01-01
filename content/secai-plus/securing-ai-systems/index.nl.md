@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI-toegangscontrole en releasetests"
+title: "CompTIA SecAI+ CY0-001: AI-systemen beveiligen: toegang en gegevens controleren"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Controleer de modelcontext voor toegestane en beperkte verzoeken. Bestudeer de beveiliging van AI-systemen voor SecAI+ CY0-001. Inspecteer de modelcontext en controleer toegestane en beperkte verzoeken."
+description: "Controleer toegestane gegevensophaling en vergelijk gemaskeerde weergave met wat naar het model gaat."
 genre: ["CompTIA SecAI+ cursus", "AI-systemen beveiligen", "Adversariële machine learning", "LLM-beveiliging", "AI-dreigingen", "MITRE ATLAS", "OWASP", "AI-beveiliging", "CY0-001", "Cyberbeveiliging"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "promptinjectie", "jailbreaking", "modelvergiftiging", "datavergiftiging", "backdoor-aanval", "trojaanse aanval", "modelinversie", "modeldiefstal", "membership inference", "model-skewing", "transfer-learning-aanval", "aanval op uitvoerintegriteit", "onveilige uitvoerverwerking", "overmatige agency", "overreliance", "model-guardrails", "promptfirewall", "AI-toeleveringsketen", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ U bedenkt AI-risico niet vanaf nul. U koppelt uw verdediging aan gepubliceerde k
 
 Wanneer u een AI-systeem modelleert op dreigingen, brengt u de datastromen in kaart zoals u bij elke applicatie zou doen. Identificeer de vertrouwensgrenzen rond het model, de trainingsdata, de promptinterface, de afnemers van uitvoer en de acties van agents, en vraag dan wat een aanvaller bij elke grens kan doen.
 
-**Kies een bron (2.1).** Een digitale helpdeskassistent citeert salarisgegevens. Begin bij openbaarmaking van gevoelige informatie in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ga na wie toestemming voor het ophalen gaf. Raadpleeg [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/) voor beoordeling van het trainingsproces. Noteer de gebruikte versie omdat OWASP dit project voor machinaal leren als concept aanduidt.
+**Kies een bron (2.1).** Een digitale helpdeskassistent citeert salarisgegevens. Begin bij openbaarmaking van gevoelige informatie in [OWASP-risico’s voor toepassingen met taalmodellen](https://genai.owasp.org/llm-top-10/). Ga na wie toestemming voor het ophalen gaf. Raadpleeg [OWASP-risico’s voor machineleersystemen](https://owasp.org/www-project-machine-learning-security-top-10/) voor beoordeling van het trainingsproces. Noteer de gebruikte versie omdat OWASP dit project voor machinaal leren als concept aanduidt.
 
 ## Model- en gatewaycontroles
 
@@ -99,17 +99,23 @@ U beschermt data in alle drie de toestanden en vermindert hoeveel gevoelige data
 
 U verlaagt ook het risico van de data zelf voordat die het model ooit bereikt:
 
-- **Gegevensanonimisering** probeert verbanden met een persoon te verminderen. Alleen directe identificatoren verwijderen elimineert het risico op heridentificatie niet. Beoordeel indirecte identificatoren en de bedoelde publicatiecontext. Zie [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Gegevensanonimisering** probeert verbanden met een persoon te verminderen. Alleen directe identificatoren verwijderen elimineert het risico op heridentificatie niet. Beoordeel indirecte identificatoren en de bedoelde publicatiecontext. Zie [NIST-richtlijn voor het verwijderen van identificatoren](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Labels voor gegevensclassificatie** geven de gevoeligheid aan. Het beleid en de controle op het punt waar dit beleid wordt afgedwongen, bepalen waar de gegevens naartoe gaan.
 - **Gegevensredactie** verwijdert gevoelige inhoud permanent uit een record.
 - **Gegevensmaskering** verbergt gevoelige waarden met vervangende tekens terwijl het formaat behouden blijft.
 - **Gegevensminimalisering** verzamelt en bewaart alleen de data die strikt nodig is.
 
-*Minimalisering is de goedkoopste controle. Gevoelige data die u nooit hebt verzameld, kan niet lekken, niet worden afgeleid en niet worden gestolen.*
+*Minimalisering beperkt welke gegevens je verzamelt, bewaart en verstuurt. Beoordeel de resterende velden samen op privacyrisico’s.*
 
 **Controleer indirecte identificatie (2.4).** Een ticket vermeldt geen naam, maar wel de enige nachtdienstleider van een klein filiaal. Een collega herkent de melder. Verwijder dienst en filiaal als alleen de foutcategorie nodig is. Test de resterende velden samen voordat je de steekproef anoniem noemt.
 
 **Controleer de routering per klasse (2.4).** Twee synthetische testbestanden hebben elk een geldig label, Public (openbaar) en Restricted (beperkte toegang). Het beleid staat alleen Public toe op de route naar een extern model. Volgens het auditlog bereikten beide bestanden het model. Schort de route op en controleer of het systeem het beleid vóór de inferentie afdwingt. Verwacht bij de hertest één modelaanroep voor Public, nul voor Restricted en een geregistreerde weigering op grond van het beleid.
+
+### Controleer wat een gemaskeerd voorbeeld naar het model stuurt {#verify-masked-preview-payload}
+
+Een classificatiemodel voor supportvragen heeft alleen de foutcategorie nodig. Het beoordelingsscherm maskeert het e-mailadres, maar het meegeleverde aanvraagrecord toont dat het oorspronkelijke synthetische adres het model bereikt. De schermcontrole werkt en de controle op minimale uitgaande gegevens faalt.
+
+Houd de vrijgave tegen tot de uitgaande aanvraag alleen de goedgekeurde categorie bevat. Inspecteer met een nieuw synthetisch ticket de geserialiseerde aanvraag en de opgeslagen gebeurtenis. Controleer of de categorie de classifier bereikt en het e-mailadres in geen van beide records staat. [NIST-richtlijn voor maskering en de-identificatie](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoring en auditing
 

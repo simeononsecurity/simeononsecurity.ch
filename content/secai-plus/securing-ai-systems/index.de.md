@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: KI-Zugriffskontrollen und Freigabetests"
+title: "CompTIA SecAI+ CY0-001: KI-Systeme absichern: Zugriff und Datenkontrollen prüfen"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Prüfe den Modellkontext für erlaubte und eingeschränkte Anfragen. Lerne, KI-Systeme für SecAI+ CY0-001 abzusichern. Prüfe im Freigabelabor den Modellkontext für erlaubte und eingeschränkte Anfragen."
+description: "Prüfe autorisierten Abruf und vergleiche maskierte Anzeigen mit den Daten, die das Modell erhält."
 genre: ["CompTIA SecAI+ Kurs", "KI-Systeme absichern", "Gegnerisches maschinelles Lernen", "LLM-Sicherheit", "KI-Bedrohungen", "MITRE ATLAS", "OWASP", "KI-Sicherheit", "CY0-001", "Cybersicherheit"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modelldiebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ KI-Risiken erfindest du nicht neu. Du ordnest deine Abwehr veröffentlichten Rah
 
 Wenn du ein KI-System mit einem Bedrohungsmodell analysierst, ordnest du die Datenflüsse genauso zu wie bei jeder Anwendung. Identifiziere die Vertrauensgrenzen um das Modell, die Trainingsdaten, die Prompt-Schnittstelle, die Ausgabekonsumenten und die Agentenaktionen. Frage dann, was ein Angreifer an jeder Grenze tun könnte.
 
-**Eine Quelle auswählen (2.1).** Ein Supportassistent zitiert Gehaltsdaten. Beginne mit der Offenlegung sensibler Informationen in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ermittle, wer den Abruf genehmigt hat. Zur Bewertung der Trainingsabläufe nutze [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Halte die verwendete Fassung fest, da OWASP dieses Projekt zum maschinellen Lernen als Entwurf kennzeichnet.
+**Eine Quelle auswählen (2.1).** Ein Supportassistent zitiert Gehaltsdaten. Beginne mit der Offenlegung sensibler Informationen in [OWASP-Risiken für Anwendungen mit Sprachmodellen](https://genai.owasp.org/llm-top-10/). Ermittle, wer den Abruf genehmigt hat. Zur Bewertung der Trainingsabläufe nutze [OWASP-Risiken für Systeme des maschinellen Lernens](https://owasp.org/www-project-machine-learning-security-top-10/). Halte die verwendete Fassung fest, da OWASP dieses Projekt zum maschinellen Lernen als Entwurf kennzeichnet.
 
 ## Modell- und Gateway-Kontrollen
 
@@ -99,17 +99,23 @@ Du schützt Daten in allen drei Zuständen und verringerst, wie viele sensible D
 
 Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
 
-- **Datenanonymisierung** soll Bezüge zu einer Person verringern. Das Entfernen direkter Identifikatoren allein beseitigt das Risiko der Re-Identifikation nicht. Bewerte indirekte Identifikatoren und den geplanten Veröffentlichungskontext. Siehe [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Datenanonymisierung** soll Bezüge zu einer Person verringern. Das Entfernen direkter Identifikatoren allein beseitigt das Risiko der Re-Identifikation nicht. Bewerte indirekte Identifikatoren und den geplanten Veröffentlichungskontext. Siehe [NIST-Leitfaden zum Entfernen von Identifikatoren](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Klassifizierungskennzeichnungen** geben an, wie sensibel die Daten sind. Eine Richtlinie und die Stelle, die sie durchsetzt, bestimmen, wohin die Daten gelangen.
 - **Datenredaktion** entfernt sensible Inhalte dauerhaft aus einem Datensatz.
 - **Datenmaskierung** verbirgt sensible Werte mit Ersatzzeichen und behält das Format bei.
 - **Datenminimierung** erfasst und behält nur die Daten, die unbedingt nötig sind.
 
-*Minimierung ist die günstigste Kontrolle. Sensible Daten, die du nie erfasst hast, können nicht abfließen, nicht abgeleitet und nicht gestohlen werden.*
+*Datenminimierung verringert, was du erhebst, speicherst und sendest. Prüfe die verbleibenden Felder gemeinsam auf Datenschutzrisiken.*
 
 **Indirekte Kennzeichen prüfen (2.4).** Ein Ticket nennt keinen Namen, aber die einzige Nachtschichtleitung einer kleinen Filiale. Ein Kollege erkennt die meldende Person. Entferne Schicht und Filiale, falls nur die Fehlerkategorie zählt. Prüfe alle übrigen Felder zusammen, bevor du die Stichprobe als anonym einstufst.
 
 **Weiterleitung nach Datenklasse prüfen (2.4).** Zwei synthetische Testdateien sind korrekt als öffentlich (Public) und eingeschränkt (Restricted) gekennzeichnet. Die Richtlinie erlaubt nur öffentliche Dateien auf dem Weg zum externen Modell. Laut Prüfprotokoll haben beide Dateien das Modell erreicht. Sperre diesen Übertragungsweg und prüfe, ob die Richtlinie vor der Inferenz greift. Beim erneuten Test erwartest du einen Modellaufruf für die öffentliche Datei, keinen für die eingeschränkte Datei und eine protokollierte Ablehnung aufgrund der Richtlinie.
+
+### Prüfe, welche Daten eine maskierte Vorschau ans Modell sendet {#verify-masked-preview-payload}
+
+Ein Klassifikator für Supportanfragen braucht nur die Fehlerkategorie. Die Vorschau maskiert die E-Mail-Adresse, aber der bereitgestellte Anfragedatensatz zeigt, dass die ursprüngliche synthetische Adresse das Modell erreicht. Die Anzeigekontrolle funktioniert. Die Prüfung zur Minimierung ausgehender Daten scheitert.
+
+Halte die Freigabe zurück, bis die ausgehende Anfrage nur die zulässige Kategorie enthält. Prüfe mit einem neuen synthetischen Ticket die serialisierte Anfrage und den gespeicherten Ereigniseintrag. Bestätige, dass der Klassifikator die Kategorie erhält und die E-Mail-Adresse in keinem der beiden Datensätze steht. [NIST-Leitfaden zu Maskierung und De-Identifizierung](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Überwachung und Auditierung
 

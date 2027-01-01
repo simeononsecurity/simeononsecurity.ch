@@ -73,6 +73,7 @@ Use the [current SecAI+ certification page](https://www.comptia.org/en-us/certif
 - Monitor AI systems with **prompt monitoring, log sanitization and protection, confidence scoring, rate monitoring, cost monitoring, and quality auditing**
 - Defend against **adversarial attacks**, including prompt injection, jailbreaking, data and model poisoning, backdoor, trojan, transfer learning, and skewing attacks, model inversion, theft, and membership inference
 - Mitigate **application-layer risks**, including insecure output handling, insecure plug-in design, excessive agency, overreliance, and model denial of service, then map compensating controls to each attack
+- [Verify the request behind a masked preview](/secai-plus/securing-ai-systems/#verify-masked-preview-payload) to test masking and minimization at the model boundary
 
 *At 40% this is the heaviest-weighted domain, so build deep hands-on familiarity with adversarial threats and AI-specific controls.*
 

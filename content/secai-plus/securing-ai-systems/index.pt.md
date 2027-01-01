@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: controle de acesso à IA e testes de lançamento"
+title: "CompTIA SecAI+ CY0-001: Segurança de sistemas de IA: verifique acesso e dados"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifique o contexto do modelo em solicitações autorizadas e restritas. Estude a segurança de sistemas de IA para SecAI+ CY0-001. Verifique o contexto do modelo e teste solicitações autorizadas e restritas."
+description: "Verifique a recuperação autorizada e compare a interface mascarada com os dados enviados ao modelo."
 genre: ["Curso CompTIA SecAI+", "Proteção de Sistemas de IA", "Aprendizado de Máquina Adversarial", "Segurança de LLM", "Ameaças de IA", "MITRE ATLAS", "OWASP", "Segurança de IA", "CY0-001", "Segurança Cibernética"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injeção de prompt", "jailbreaking", "envenenamento de modelo", "envenenamento de dados", "ataque de backdoor", "ataque de trojan", "inversão de modelo", "roubo de modelo", "inferência de associação", "distorção de modelo", "ataque de aprendizado por transferência", "ataque à integridade da saída", "tratamento inseguro de saída", "agência excessiva", "dependência excessiva", "guardrails de modelo", "firewall de prompt", "cadeia de suprimentos de IA", "privilégio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ Você não inventa risco de IA do zero. Você mapeia suas defesas para framework
 
 Quando você faz modelagem de ameaças de um sistema de IA, mapeie os fluxos de dados da mesma forma que faria para qualquer aplicação. Identifique as fronteiras de confiança em torno do modelo, dos dados de treinamento, da interface de prompt, dos consumidores de saída e das ações dos agentes, depois pergunte o que um atacante faria em cada fronteira.
 
-**Escolha um recurso (2.1).** Um assistente de suporte cita um trecho da folha de pagamento. Comece pela divulgação de informações sensíveis em [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Descubra quem autorizou a recuperação. Para avaliar o processo de treinamento, consulte [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anote a versão consultada porque a OWASP classifica esse projeto de aprendizado de máquina como rascunho.
+**Escolha um recurso (2.1).** Um assistente de suporte cita um trecho da folha de pagamento. Comece pela divulgação de informações sensíveis em [Riscos em aplicações de modelos de linguagem segundo a OWASP](https://genai.owasp.org/llm-top-10/). Descubra quem autorizou a recuperação. Para avaliar o processo de treinamento, consulte [Riscos em sistemas de aprendizado de máquina segundo a OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Anote a versão consultada porque a OWASP classifica esse projeto de aprendizado de máquina como rascunho.
 
 ## Controles de modelo e de gateway
 
@@ -99,17 +99,23 @@ Você protege os dados nos três estados e reduz quanto dado sensível o modelo 
 
 Você também reduz o risco dos dados antes que eles cheguem ao modelo:
 
-- **Anonimização de dados** busca reduzir vínculos com uma pessoa. Remover apenas identificadores diretos não elimina o risco de reidentificação. Avalie identificadores indiretos e o contexto de divulgação pretendido. Veja o [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Anonimização de dados** busca reduzir vínculos com uma pessoa. Remover apenas identificadores diretos não elimina o risco de reidentificação. Avalie identificadores indiretos e o contexto de divulgação pretendido. Veja o [Orientação do NIST sobre remoção de identificadores](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Rótulos de classificação de dados** registram o nível de sensibilidade. A política e o mecanismo que a aplica no ponto de controle determinam o destino dos dados.
 - **Redação de dados** remove permanentemente conteúdo sensível de um registro.
 - **Mascaramento de dados** oculta valores sensíveis com caracteres substitutos e preserva o formato.
 - **Minimização de dados** coleta e retém apenas os dados estritamente necessários.
 
-*A minimização é o controle mais barato. Dados sensíveis que você nunca coletou não podem vazar, não podem ser inferidos e não podem ser roubados.*
+*A minimização reduz os dados coletados, armazenados e enviados. Avalie em conjunto os campos restantes para identificar riscos à privacidade.*
 
 **Confira identificadores indiretos (2.4).** Um chamado omite o nome do funcionário, mas menciona o único supervisor noturno de uma pequena filial. Um colega reconhece o autor. Remova turno e filial se precisar apenas da categoria do erro. Avalie os campos restantes em conjunto antes de considerar a amostra anônima.
 
 **Confira o roteamento por classificação (2.4).** Dois arquivos sintéticos têm rótulos válidos, um Public (público) e outro Restricted (restrito). A política permite apenas arquivos Public na rota para um modelo externo, mas o registro de auditoria mostra que ambos chegaram ao modelo. Suspenda a rota e verifique a aplicação da política antes da inferência. Ao repetir o teste, espere uma chamada ao modelo para Public, nenhuma para Restricted e um registro de bloqueio pela política.
+
+### Confira o que uma visualização mascarada envia ao modelo {#verify-masked-preview-payload}
+
+Um classificador de chamados só precisa da categoria do erro. A tela de revisão mascara o endereço de e-mail, mas o registro fornecido mostra que o e-mail sintético original chega ao modelo. O controle de exibição funciona, enquanto a minimização dos dados enviados falha.
+
+Suspenda a liberação até que a solicitação de saída contenha apenas a categoria aprovada. Com um chamado sintético novo, inspecione a solicitação serializada e o evento armazenado. Confira se a categoria chega ao classificador e se nenhum dos registros contém o endereço de e-mail. [Orientação do NIST sobre mascaramento e desidentificação](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoramento e auditoria
 

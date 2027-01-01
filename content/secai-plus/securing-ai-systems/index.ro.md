@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: controlul accesului la IA și testele de lansare"
+title: "CompTIA SecAI+ CY0-001: Securizarea sistemelor IA: verifică accesul și datele"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifică ce context ajunge la model pentru cererile autorizate și restricționate. Studiază securizarea sistemelor IA pentru SecAI+ CY0-001. Verifică ce context ajunge la model pentru cereri autorizate și pentru cele restricționate."
+description: "Testează accesul autorizat la surse și compară afișarea mascată cu datele trimise modelului."
 genre: ["Curs CompTIA SecAI+", "Securizarea sistemelor de IA", "Învățare automată adversarială", "Securitatea LLM", "Amenințări IA", "MITRE ATLAS", "OWASP", "Securitatea IA", "CY0-001", "Securitate cibernetică"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecție de prompt", "jailbreaking", "otrăvirea modelului", "otrăvirea datelor", "atac cu backdoor", "atac troian", "inversarea modelului", "furtul modelului", "inferența de apartenență", "denaturarea modelului", "atac prin învățare prin transfer", "atac asupra integrității rezultatelor", "gestionarea nesigură a rezultatelor", "agenție excesivă", "supraîncredere", "garduri de protecție ale modelului", "firewall de prompturi", "lanțul de aprovizionare al IA", "privilegiu minim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ Nu inventați riscul de IA de la zero. Mapati apărarea pe cadre și depozite pu
 
 Când modelați amenințările unui sistem de IA, mapați fluxurile de date la fel cum ați face pentru orice aplicație. Identificați granițele de încredere din jurul modelului, datelor de antrenament, interfeței de prompt, consumatorilor de rezultate și acțiunilor agenților, apoi întrebați ce ar putea face un atacator la fiecare graniță.
 
-**Alege o resursă (2.1).** Un asistent de suport citează un fragment din statul de plată. Începe cu divulgarea informațiilor sensibile din [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Află cine a autorizat recuperarea. Pentru a evalua fluxul de antrenare consultă [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Notează versiunea deoarece OWASP marchează acest proiect de învățare automată drept ciornă.
+**Alege o resursă (2.1).** Un asistent de suport citează un fragment din statul de plată. Începe cu divulgarea informațiilor sensibile din [Riscuri pentru aplicațiile cu modele lingvistice descrise de OWASP](https://genai.owasp.org/llm-top-10/). Află cine a autorizat recuperarea. Pentru a evalua fluxul de antrenare consultă [Riscuri pentru sistemele de învățare automată descrise de OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Notează versiunea deoarece OWASP marchează acest proiect de învățare automată drept ciornă.
 
 ## Controale pentru model și gateway
 
@@ -99,17 +99,23 @@ Protejați datele în toate cele trei stări și reduceți cât de multe date se
 
 Reduceți și riscul datelor în sine înainte ca acestea să ajungă la model:
 
-- **Anonimizarea datelor** urmărește să reducă legăturile cu o persoană. Eliminarea doar a identificatorilor direcți nu înlătură riscul de reidentificare. Evaluați identificatorii indirecți și contextul de publicare prevăzut. Consultați [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Anonimizarea datelor** urmărește să reducă legăturile cu o persoană. Eliminarea doar a identificatorilor direcți nu înlătură riscul de reidentificare. Evaluați identificatorii indirecți și contextul de publicare prevăzut. Consultați [Ghidul NIST pentru eliminarea identificatorilor](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Etichetele de clasificare a datelor** indică nivelul de sensibilitate. Politica și mecanismul de aplicare a acesteia la punctul de control determină destinația datelor.
 - **Redactarea datelor** elimină definitiv conținutul sensibil dintr-o înregistrare.
 - **Mascarea datelor** ascunde valorile sensibile cu caractere substitutive, păstrând formatul.
 - **Minimizarea datelor** colectează și păstrează doar datele strict necesare.
 
-*Minimizarea este cel mai ieftin control. Datele sensibile pe care nu le-ați colectat niciodată nu pot scăpa, nu pot fi deduse și nu pot fi furate.*
+*Minimizarea reduce datele colectate, păstrate și transmise. Evaluează împreună câmpurile rămase pentru a identifica riscurile pentru confidențialitate.*
 
 **Verifică identificatorii indirecți (2.4).** Un tichet omite numele angajatului dar menționează unicul șef de tură de noapte al unei filiale mici. Un coleg recunoaște autorul. Elimină tura și filiala dacă ai nevoie doar de categoria erorii. Evaluează câmpurile rămase împreună înainte să consideri eșantionul anonim.
 
 **Verifică rutarea în funcție de clasificare (2.4).** Două fișiere sintetice au etichete valide, unul Public (public), celălalt Restricted (acces restricționat). Politica permite doar fișiere Public pe ruta către un model extern, dar jurnalul de audit arată că ambele au ajuns la model. Suspendă ruta și verifică aplicarea politicii înainte de inferență. La repetarea testului, așteaptă-te la un apel al modelului pentru Public, zero apeluri pentru Restricted și o înregistrare a refuzului impus de politică.
+
+### Verifică ce trimite către model o previzualizare mascată {#verify-masked-preview-payload}
+
+Un clasificator de tichete are nevoie doar de categoria erorii. Ecranul de verificare maschează adresa de e-mail, dar înregistrarea cererii arată că adresa sintetică originală ajunge la model. Controlul de afișare funcționează, însă verificarea minimizării datelor trimise eșuează.
+
+Amână lansarea până când cererea de ieșire conține doar categoria aprobată. Cu un tichet sintetic nou, inspectează cererea serializată și evenimentul păstrat. Confirmă că clasificatorul primește categoria și că adresa nu apare în niciuna dintre înregistrări. [Ghidul NIST privind mascarea și de-identificarea](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitorizare și audit
 

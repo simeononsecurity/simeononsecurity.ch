@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001 : contrôle des accès et essais de mise en service de l’IA"
+title: "CompTIA SecAI+ CY0-001 : Sécuriser les systèmes IA : vérifier les accès et les données"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vérifiez le contexte du modèle pour les requêtes autorisées et restreintes. Étudiez la sécurité des systèmes d’IA pour SecAI+ CY0-001. Examinez le contexte du modèle et testez les requêtes autorisées et restreintes."
+description: "Vérifiez les recherches autorisées et comparez la vue masquée avec les données envoyées au modèle."
 genre: ["Cours CompTIA SecAI+", "Sécurisation des systèmes d'IA", "Apprentissage automatique adverse", "Sécurité des LLM", "Menaces liées à l'IA", "MITRE ATLAS", "OWASP", "Sécurité de l'IA", "CY0-001", "Cybersécurité"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injection d'invites", "évasion des protections", "empoisonnement de modèle", "empoisonnement des données", "attaque par porte dérobée", "attaque par cheval de Troie", "inversion de modèle", "vol de modèle", "inférence d'appartenance", "déformation du modèle", "attaque par apprentissage par transfert", "attaque sur l'intégrité des sorties", "gestion non sécurisée des sorties", "agence excessive", "dépendance excessive", "garde-fous du modèle", "pare-feu d'invites", "chaîne d'approvisionnement de l'IA", "moindre privilège"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ Vous n'inventez pas le risque lié à l'IA à partir de zéro. Vous alignez vos 
 
 Quand vous modélisez les menaces d'un système d'IA, cartographiez les flux de données comme vous le feriez pour n'importe quelle application. Identifiez les frontières de confiance autour du modèle, des données d'entraînement, de l'interface d'invites, des consommateurs de sorties et des actions des agents, puis demandez ce qu'un attaquant pourrait faire à chaque frontière.
 
-**Choisir une ressource (2.1).** Un assistant technique cite un extrait de paie. Commencez par la divulgation d’informations sensibles dans [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Déterminez qui a autorisé la récupération. Pour évaluer la chaîne d’entraînement, consultez [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Notez la version consultée car OWASP classe ce projet d’apprentissage automatique comme ébauche.
+**Choisir une ressource (2.1).** Un assistant technique cite un extrait de paie. Commencez par la divulgation d’informations sensibles dans [Risques des applications de modèles de langage selon OWASP](https://genai.owasp.org/llm-top-10/). Déterminez qui a autorisé la récupération. Pour évaluer la chaîne d’entraînement, consultez [Risques des systèmes d’apprentissage automatique selon OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Notez la version consultée car OWASP classe ce projet d’apprentissage automatique comme ébauche.
 
 ## Contrôles des modèles et des passerelles
 
@@ -99,17 +99,23 @@ Vous protégez les données dans les trois états et vous réduisez la quantité
 
 Vous réduisez aussi le risque des données elles-mêmes avant qu'elles atteignent le modèle :
 
-- **L'anonymisation des données** vise à réduire les liens avec une personne. Supprimer les identifiants directs ne suffit pas à éliminer le risque de réidentification. Évaluez les identifiants indirects et le contexte de diffusion prévu. Voir [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **L'anonymisation des données** vise à réduire les liens avec une personne. Supprimer les identifiants directs ne suffit pas à éliminer le risque de réidentification. Évaluez les identifiants indirects et le contexte de diffusion prévu. Voir [Guide du NIST sur la suppression des identifiants](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Les étiquettes de classification des données** indiquent le degré de sensibilité. La politique et le dispositif qui l’applique déterminent la destination des données.
 - **La rédaction des données** supprime définitivement le contenu sensible d'un enregistrement.
 - **Le masquage des données** cache les valeurs sensibles par des caractères de remplacement tout en conservant le format.
 - **La minimisation des données** collecte et conserve uniquement les données strictement nécessaires.
 
-*La minimisation est le contrôle le moins coûteux. Les données sensibles que vous n'avez jamais collectées ne peuvent pas fuir, ne peuvent pas être déduites et ne peuvent pas être volées.*
+*La minimisation réduit les données collectées, conservées et envoyées. Examinez ensemble les champs restants pour évaluer les risques pour la vie privée.*
 
 **Vérifier les identifiants indirects (2.4).** Un ticket omet le nom du salarié mais mentionne le seul responsable de nuit d’une petite agence. Un collègue reconnaît l’auteur. Retirez le créneau et l’agence si seule la catégorie d’erreur importe. Testez ensemble les champs restants avant de considérer l’échantillon comme anonyme.
 
 **Vérifier le routage selon la classification (2.4).** Deux fichiers de données synthétiques portent des étiquettes valides, l’un public (Public) et l’autre à diffusion restreinte (Restricted). La politique réserve la voie d’accès au modèle externe aux fichiers publics. Le journal d’audit indique pourtant que les deux fichiers ont atteint le modèle. Suspendez cette voie d’accès et vérifiez que la politique s’applique avant l’inférence. Lors du nouvel essai, attendez-vous à un appel au modèle pour le fichier public, aucun pour le fichier à diffusion restreinte et un refus consigné au titre de la politique.
+
+### Vérifier les données qu’un aperçu masqué envoie au modèle {#verify-masked-preview-payload}
+
+Un outil de classement des demandes d’assistance a seulement besoin de la catégorie d’erreur. L’écran de revue masque l’adresse électronique, mais le relevé fourni montre que l’adresse synthétique d’origine parvient au modèle. Le masquage de l’affichage fonctionne et la minimisation des données sortantes échoue.
+
+Suspendez la mise en service jusqu’à ce que la requête sortante contienne uniquement la catégorie approuvée. Avec une nouvelle demande d’assistance synthétique, inspectez la requête sérialisée et l’événement conservé. Vérifiez que le modèle de classement reçoit la catégorie et que l’adresse ne figure dans aucun des deux relevés. [Guide du NIST sur le masquage et la désidentification](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Surveillance et audit
 

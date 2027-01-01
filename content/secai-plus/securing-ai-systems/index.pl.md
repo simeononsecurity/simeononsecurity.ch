@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: kontrola dostępu do SI i testy wydania"
+title: "CompTIA SecAI+ CY0-001: Zabezpieczanie systemów AI: weryfikacja dostępu i danych"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Sprawdź kontekst modelu dla żądań dozwolonych i ograniczonych. Poznaj zabezpieczenia systemów AI do egzaminu SecAI+ CY0-001. Sprawdź kontekst modelu oraz żądania z uprawnieniami i ograniczeniami."
+description: "Sprawdź dozwolone pobieranie i porównaj zamaskowany widok z danymi wysyłanymi do modelu."
 genre: ["Kurs CompTIA SecAI+", "Zabezpieczanie systemów AI", "Przeciwstawne uczenie maszynowe", "Bezpieczeństwo LLM", "Zagrożenia AI", "MITRE ATLAS", "OWASP", "Bezpieczeństwo AI", "CY0-001", "Cyberbezpieczeństwo"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "wstrzykiwanie promptów", "jailbreak", "zatruwanie modelu", "zatruwanie danych", "atak backdoor", "atak trojański", "inwersja modelu", "kradzież modelu", "wnioskowanie o członkostwie", "przekrzywianie modelu", "atak przez uczenie transferowe", "atak na integralność wyników", "niebezpieczna obsługa wyników", "nadmierna autonomia", "nadmierne zaufanie", "zabezpieczenia modelu", "firewall promptów", "łańcuch dostaw AI", "zasada najmniejszych uprawnień"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ Nie wymyślasz ryzyka AI od zera. Mapujesz swoje zabezpieczenia na publikowane f
 
 Gdy modelujesz zagrożenia systemu AI, mapuj przepływy danych tak samo jak w przypadku każdej aplikacji. Zidentyfikuj granice zaufania wokół modelu, danych treningowych, interfejsu promptów, odbiorców wyników i działań agentów, a następnie zapytaj, co atakujący mógłby zrobić na każdej granicy.
 
-**Wybierz źródło (2.1).** Asystent wsparcia cytuje fragment listy płac. Zacznij od ujawnienia poufnych informacji w [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ustal, kto zezwolił na pobranie danych. Przy ocenie procesu treningowego skorzystaj z [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Zanotuj wersję, ponieważ OWASP oznacza ten projekt uczenia maszynowego jako roboczy.
+**Wybierz źródło (2.1).** Asystent wsparcia cytuje fragment listy płac. Zacznij od ujawnienia poufnych informacji w [Zagrożenia w aplikacjach z modelami językowymi według OWASP](https://genai.owasp.org/llm-top-10/). Ustal, kto zezwolił na pobranie danych. Przy ocenie procesu treningowego skorzystaj z [Zagrożenia w systemach uczenia maszynowego według OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Zanotuj wersję, ponieważ OWASP oznacza ten projekt uczenia maszynowego jako roboczy.
 
 ## Kontrole modelu i bramy
 
@@ -99,17 +99,23 @@ Chronisz dane w trzech stanach i ograniczasz ilość wrażliwych danych, które 
 
 Zmniejszasz też ryzyko związane z samymi danymi, zanim dotrą do modelu:
 
-- **Anonimizacja danych** ma na celu ograniczenie powiązań z osobą. Usunięcie samych bezpośrednich identyfikatorów nie eliminuje ryzyka ponownej identyfikacji. Oceń identyfikatory pośrednie i zamierzony kontekst udostępnienia. Zobacz [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Anonimizacja danych** ma na celu ograniczenie powiązań z osobą. Usunięcie samych bezpośrednich identyfikatorów nie eliminuje ryzyka ponownej identyfikacji. Oceń identyfikatory pośrednie i zamierzony kontekst udostępnienia. Zobacz [Wskazówki NIST dotyczące usuwania identyfikatorów](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Etykiety klasyfikacji danych** wskazują poziom wrażliwości. O tym, dokąd trafiają dane, decydują zasady i mechanizm ich egzekwowania w punkcie kontroli.
 - **Redakcja danych** trwale usuwa wrażliwe treści z rekordu.
 - **Maskowanie danych** ukrywa wrażliwe wartości znakami zastępczymi, zachowując format.
 - **Minimalizacja danych** polega na zbieraniu i przechowywaniu tylko danych ściśle niezbędnych.
 
-*Minimalizacja to najtańsza kontrola. Wrażliwe dane, których nigdy nie zebrałeś, nie mogą wyciec, nie można ich wywnioskować ani ukraść.*
+*Minimalizacja ogranicza ilość zbieranych, przechowywanych i przesyłanych danych. Oceń pozostałe pola łącznie pod kątem ryzyka dla prywatności.*
 
 **Sprawdź identyfikatory pośrednie (2.4).** Zgłoszenie pomija nazwisko pracownika, lecz wymienia jedynego kierownika nocnej zmiany w małym oddziale. Współpracownik rozpoznaje autora. Usuń zmianę i oddział, jeśli potrzebujesz tylko kategorii błędu. Oceń pozostałe pola łącznie, zanim uznasz próbkę za anonimową.
 
 **Sprawdź kierowanie danych według klasyfikacji (2.4).** Dwa syntetyczne pliki testowe mają poprawne etykiety, odpowiednio Public (publiczny) i Restricted (ograniczony dostęp). Zasady zezwalają na przesyłanie do zewnętrznego modelu wyłącznie plików Public, lecz dziennik audytu pokazuje, że oba pliki dotarły do modelu. Wstrzymaj przesyłanie tą trasą i sprawdź egzekwowanie zasad przed wnioskowaniem. Po ponownym teście oczekuj jednego wywołania modelu dla Public, zera dla Restricted i wpisu o odmowie na podstawie zasad.
+
+### Sprawdź, co zamaskowany podgląd wysyła do modelu {#verify-masked-preview-payload}
+
+Klasyfikator zgłoszeń potrzebuje tylko kategorii błędu. Ekran przeglądu maskuje adres e-mail, ale zapis żądania pokazuje, że do modelu trafia pierwotny adres syntetyczny. Kontrola widoku działa, lecz kontrola minimalizacji danych wychodzących zawodzi.
+
+Wstrzymaj wydanie, aż wysyłane żądanie będzie zawierało wyłącznie zatwierdzoną kategorię. Użyj nowego syntetycznego zgłoszenia i sprawdź zserializowane żądanie oraz zapisane zdarzenie. Potwierdź, że klasyfikator otrzymuje kategorię i że adresu nie ma w żadnym z tych zapisów. [Wskazówki NIST dotyczące maskowania i usuwania powiązań z tożsamością](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitorowanie i audyt
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: controls d’accés a la IA i proves de llançament"
+title: "CompTIA SecAI+ CY0-001: Sistemes d’IA segurs: verifica l’accés i els controls de dades"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifica el context del model per a les sol·licituds autoritzades i restringides. Repassa la seguretat dels sistemes d’IA per a SecAI+ CY0-001. Examina el context del model i comprova les sol·licituds autoritzades i restringides."
+description: "Comprova la recuperació autoritzada i compara una previsualització emmascarada amb les dades enviades al model."
 genre: ["Curs CompTIA SecAI+", "Protegir els sistemes d'IA", "Aprenentatge automàtic adversarial", "Seguretat d'LLM", "Amenaces d'IA", "MITRE ATLAS", "OWASP", "Seguretat de la IA", "CY0-001", "Ciberseguretat"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecció de prompts", "jailbreaking", "enverinament de models", "enverinament de dades", "atac de porta del darrere", "atac troià", "inversió de model", "robatori de model", "inferència de pertinença", "esbiaixament de model", "atac d'aprenentatge per transferència", "atac a la integritat de la sortida", "tractament insegur de sortides", "agència excessiva", "dependència excessiva", "barreres de seguretat del model", "tallafocs de prompts", "cadena de subministrament d'IA", "privilegi mínim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ No inventeu el risc d'IA des de zero. Mapegeu les vostres defenses amb marcs i r
 
 Quan modelitzau les amenaces d'un sistema d'IA, mapegeu els fluxos de dades igual que faríeu per a qualsevol aplicació. Identifiqueu les fronteres de confiança al voltant del model, les dades d'entrenament, la interfície de prompts, els consumidors de sortides i les accions dels agents, i pregunteu què podria fer un atacant a cada frontera.
 
-**Tria un recurs (2.1).** Un assistent de suport cita dades de nòmina. Comença per la divulgació d'informació sensible a [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Esbrina qui ha autoritzat la recuperació. Per avaluar el procés d'entrenament, consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versió consultada perquè OWASP considera aquest projecte d'aprenentatge automàtic un esborrany.
+**Tria un recurs (2.1).** Un assistent de suport cita dades de nòmina. Comença per la divulgació d'informació sensible a [Riscos per a les aplicacions amb models de llenguatge segons OWASP](https://genai.owasp.org/llm-top-10/). Esbrina qui ha autoritzat la recuperació. Per avaluar el procés d'entrenament, consulta [Riscos per als sistemes d’aprenentatge automàtic segons OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versió consultada perquè OWASP considera aquest projecte d'aprenentatge automàtic un esborrany.
 
 ## Controls de model i de passarel·la
 
@@ -99,17 +99,23 @@ Protegiu les dades en els tres estats i reduïu quantes dades sensibles veu el m
 
 També reduïu el risc de les dades mateixes abans que arribin al model:
 
-- **L'anonimització de dades** busca reduir els vincles amb una persona. Eliminar només els identificadors directes no elimina el risc de reidentificació. Avalueu els identificadors indirectes i el context de publicació previst. Vegeu [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **L'anonimització de dades** busca reduir els vincles amb una persona. Eliminar només els identificadors directes no elimina el risc de reidentificació. Avalueu els identificadors indirectes i el context de publicació previst. Vegeu [Guia del NIST sobre l’eliminació d’identificadors](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - **Les etiquetes de classificació de dades** indiquen el grau de sensibilitat. La política i el mecanisme que l’aplica determinen on s’envien les dades.
 - **La redacció de dades** elimina permanentment el contingut sensible d'un registre.
 - **L'emmascarament de dades** amaga els valors sensibles amb caràcters substituts mentre conserva el format.
 - **La minimització de dades** recull i reté només les dades estrictament necessàries.
 
-*La minimització és el control més barat. Les dades sensibles que mai no heu recollit no es poden filtrar, no es poden inferir i no es poden robar.*
+*La minimització redueix les dades que reculls, conserves i envies. Revisa conjuntament els camps restants per valorar el risc de privadesa.*
 
 **Revisa els identificadors indirectes (2.4).** Una incidència omet el nom de l'empleat, però esmenta l'únic supervisor de nit d'una sucursal petita. Un company reconeix l'autor. Elimina torn i sucursal si només necessites la categoria de l'error. Avalua conjuntament els camps restants abans de considerar anònima la mostra.
 
 **Comprova l’encaminament segons la classificació (2.4).** Dos fitxers amb dades sintètiques tenen etiquetes vàlides, un de públic (Public) i un de restringit (Restricted). La política només permet enviar fitxers públics a un model extern, però el registre d’auditoria indica que tots dos hi han arribat. Suspèn aquesta via i comprova si s’aplica la política abans de la inferència. En repetir la prova, espera una crida al model per al fitxer públic, cap per al restringit i una denegació registrada per aplicació de la política.
+
+### Comprova què envia al model una previsualització emmascarada {#verify-masked-preview-payload}
+
+Un classificador de sol·licituds de suport només necessita la categoria de l’error. La pantalla de revisió emmascara l’adreça de correu, però el registre de la petició mostra que el correu sintètic original arriba al model. El control de visualització funciona i la minimització de dades de sortida falla.
+
+Retén el desplegament fins que la petició de sortida només inclogui la categoria aprovada. Amb un tiquet sintètic nou, inspecciona la petició serialitzada i l’esdeveniment desat. Comprova que la categoria arriba al classificador i que el correu no apareix en cap dels dos registres. [Guia del NIST sobre emmascarament i desidentificació](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoratge i auditoria
 

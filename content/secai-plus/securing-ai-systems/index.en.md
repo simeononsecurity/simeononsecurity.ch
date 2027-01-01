@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI Access Controls and Release Testing"
+title: "CompTIA SecAI+ CY0-001: Securing AI Systems: Verify Access and Data Controls"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Test whether authorized and restricted requests receive the right model context. Study AI system security for CompTIA SecAI+ CY0-001. Inspect model context and test authorized and restricted requests in an offline release lab."
+description: "Test authorized retrieval, compare masking with outbound data, and verify controls before an AI release."
 genre: ["CompTIA SecAI+ Course", "Securing AI Systems", "Adversarial Machine Learning", "LLM Security", "AI Threats", "MITRE ATLAS", "OWASP", "AI Security", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "prompt injection", "jailbreaking", "model poisoning", "data poisoning", "backdoor attack", "trojan attack", "model inversion", "model theft", "membership inference", "model skewing", "transfer learning attack", "output integrity attack", "insecure output handling", "excessive agency", "overreliance", "model guardrails", "prompt firewall", "AI supply chain", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -105,11 +105,17 @@ You also de-risk the data itself before it ever reaches the model:
 - **Data masking** hides sensitive values with substitute characters while preserving format.
 - **Data minimization** collects and retains only the data that is strictly needed.
 
-*Minimization is the cheapest control. Sensitive data you never collected cannot leak, cannot be inferred, and cannot be stolen.*
+*Minimization reduces what you collect, retain, and send. Review the remaining fields together for privacy risk.*
 
 **Check indirect identifiers (2.4).** A ticket omits the employee's name but lists the only night supervisor at a small branch. A colleague still knows who filed the report. Remove the shift and branch if the task only needs the error category. Test the remaining fields together before treating the sample as anonymous.
 
 **Check routing by classification (2.4).** A synthetic Public file and a synthetic Restricted file both have valid labels. Policy permits only Public files on an external model route, but the audit record shows both reached the model. Suspend the route and check enforcement before inference. In the retest, expect one Public invocation, zero Restricted invocations and a recorded policy denial.
+
+### Check what a masked preview sends to the model {#verify-masked-preview-payload}
+
+A support classifier only needs the error category. The review screen masks the email address, yet the supplied request record shows the original synthetic email still reaches the model. The display control works and the outbound minimization check fails.
+
+Hold release until the outbound request carries only the approved category. With a fresh synthetic ticket, inspect the serialized request and the retained event. Verify the category reaches the classifier and the email appears in neither record. [NIST guidance on masking and de-identification](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoring and Auditing
 

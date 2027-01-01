@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: controles de acceso a la IA y pruebas de publicación"
+title: "CompTIA SecAI+ CY0-001: Seguridad de sistemas de IA: verifica el acceso y los datos"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Comprueba el contexto del modelo para solicitudes autorizadas y restringidas. Estudia la seguridad de sistemas de IA para SecAI+ CY0-001. Examina el contexto del modelo y verifica las solicitudes autorizadas y restringidas."
+description: "Comprueba la recuperación autorizada y compara la vista enmascarada con los datos que recibe el modelo."
 genre: ["Curso CompTIA SecAI+", "Protección de sistemas de IA", "Aprendizaje automático adversario", "Seguridad de LLM", "Amenazas de IA", "MITRE ATLAS", "OWASP", "Seguridad de IA", "CY0-001", "Ciberseguridad"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "inyección de prompts", "jailbreaking", "envenenamiento de modelos", "envenenamiento de datos", "ataque de puerta trasera", "ataque troyano", "inversión de modelos", "robo de modelos", "inferencia de pertenencia", "desviación de modelos", "ataque por aprendizaje por transferencia", "ataque a la integridad de la salida", "manejo inseguro de salidas", "agencia excesiva", "dependencia excesiva", "barreras de protección de modelos", "firewall de prompts", "cadena de suministro de IA", "privilegio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -35,7 +35,7 @@ No inventas el riesgo de IA desde cero. Asignas tus defensas a marcos y reposito
 
 Cuando modelas las amenazas de un sistema de IA, trazas los flujos de datos igual que harías con cualquier aplicación. Identifica las fronteras de confianza alrededor del modelo, los datos de entrenamiento, la interfaz de prompts, los consumidores de salidas y las acciones de los agentes, y luego pregúntate qué podría hacer un atacante en cada frontera.
 
-**Elige un recurso (2.1).** Un asistente de soporte cita datos de nómina. Empieza por la divulgación de información sensible en [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Averigua quién autorizó la recuperación. Para evaluar el proceso de entrenamiento, consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versión consultada porque OWASP clasifica este proyecto de aprendizaje automático como borrador.
+**Elige un recurso (2.1).** Un asistente de soporte cita datos de nómina. Empieza por la divulgación de información sensible en [Riesgos de las aplicaciones con modelos de lenguaje según OWASP](https://genai.owasp.org/llm-top-10/). Averigua quién autorizó la recuperación. Para evaluar el proceso de entrenamiento, consulta [Riesgos de los sistemas de aprendizaje automático según OWASP](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versión consultada porque OWASP clasifica este proyecto de aprendizaje automático como borrador.
 
 ## Controles de modelos y pasarelas
 
@@ -99,17 +99,23 @@ Proteges los datos en sus tres estados y reduces la cantidad de datos sensibles 
 
 También reduces el riesgo de los datos en sí antes de que lleguen al modelo:
 
-- La **anonimización de datos** busca reducir los vínculos con una persona. Eliminar solo los identificadores directos no elimina el riesgo de reidentificación. Evalúa los identificadores indirectos y el contexto de publicación previsto. Consulta [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- La **anonimización de datos** busca reducir los vínculos con una persona. Eliminar solo los identificadores directos no elimina el riesgo de reidentificación. Evalúa los identificadores indirectos y el contexto de publicación previsto. Consulta [Guía del NIST sobre eliminación de identificadores](https://csrc.nist.gov/Pubs/ir/8053/Final).
 - Las **etiquetas de clasificación de datos** indican el nivel de sensibilidad. La política y el mecanismo que la aplica determinan adónde se envían los datos.
 - La **redacción de datos** elimina de forma permanente el contenido sensible de un registro.
 - El **enmascaramiento de datos** oculta los valores sensibles con caracteres sustitutos y conserva el formato.
 - La **minimización de datos** recopila y conserva solo los datos estrictamente necesarios.
 
-*La minimización es el control más barato. Los datos sensibles que nunca recopilaste no pueden filtrarse, no pueden inferirse y no pueden robarse.*
+*La minimización reduce los datos que recopilas, conservas y envías. Revisa juntos los campos restantes para evaluar el riesgo de privacidad.*
 
 **Revisa los identificadores indirectos (2.4).** Una incidencia omite el nombre del empleado, pero menciona al único supervisor nocturno de una sucursal pequeña. Un colega reconoce al autor. Elimina turno y sucursal si solo necesitas la categoría del error. Evalúa juntos los campos restantes antes de considerar anónima la muestra.
 
 **Comprueba el enrutamiento según la clasificación (2.4).** Dos archivos con datos sintéticos tienen etiquetas válidas, uno público (Public) y otro restringido (Restricted). La política solo permite enviar archivos públicos a un modelo externo, pero el registro de auditoría muestra que ambos llegaron al modelo. Suspende esa ruta y comprueba si la política se aplica antes de la inferencia. Al repetir la prueba, espera una llamada al modelo para el archivo público, ninguna para el restringido y un rechazo registrado por aplicación de la política.
+
+### Comprueba qué envía al modelo una vista enmascarada {#verify-masked-preview-payload}
+
+Un clasificador de solicitudes de soporte solo necesita la categoría del error. La pantalla de revisión enmascara la dirección de correo, pero el registro de la solicitud muestra que el correo sintético original llega al modelo. El control de visualización funciona y falla la comprobación de minimización en la salida.
+
+Retén la publicación hasta que la solicitud saliente solo incluya la categoría aprobada. Con una solicitud de soporte sintética nueva, inspecciona la solicitud serializada y el evento guardado. Comprueba que la categoría llega al clasificador y que el correo no aparece en ninguno de los dos registros. [Guía del NIST sobre enmascaramiento y desidentificación](https://csrc.nist.gov/pubs/sp/800/188/final)
 
 ## Monitoreo y auditoría
 
