@@ -58,13 +58,13 @@ coverCaption: ""
 ਹੱਦ: ਚੱਲਦੀ ਮਿਟਾਉਣ ਸੇਵਾ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋਈ
 ```
 
-**ਸੈਂਡਬਾਕਸ ਤੋਂ ਅਸਲ references ਭਰੋ।** ਇਹ outline ਉਮੀਦ ਕੀਤੀ mapping ਹੈ, ਪੂਰਾ evidence ਨਹੀਂ। maintainer ਸਿਰਫ review ਤੋਂ ਬਾਅਦ merge ਕਰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਸੁਤੰਤਰ ਤੌਰ ਤੇ **`main`** ਪੜ੍ਹਦਾ ਹੈ। ਅੰਤਿਮ records ਦੇ links ਜੋੜਨ ਤੋਂ ਬਾਅਦ Issue ਬੰਦ ਕਰੋ।
+**ਜਾਂਚ-ਮਾਹੌਲ ਤੋਂ ਅਸਲ ਸਬੂਤਾਂ ਦੇ ਹਵਾਲੇ ਭਰੋ।** ਇਹ ਰੂਪਰੇਖਾ ਉਮੀਦ ਕੀਤਾ ਮੇਲ ਦਿਖਾਉਂਦੀ ਹੈ। ਸਮੀਖਿਆ ਮੁਕਣ ਉੱਤੇ ਰੱਖ-ਰਖਾਅਕਰਤਾ ਬਦਲਾਅ ਜੋੜੇ ਅਤੇ ਸੁਤੰਤਰ ਤੌਰ ਉੱਤੇ **`main`** ਮੁੜ ਖੋਲ੍ਹ ਕੇ ਜਾਂਚੇ। ਅੰਤਿਮ ਰਿਕਾਰਡਾਂ ਦੇ ਲਿੰਕ ਜੋੜ ਕੇ Issue ਬੰਦ ਕਰੋ।
 
 ## GitHub, Confluence ਅਤੇ Jira ਰਾਹੀਂ ਕੰਮ ਸੌਂਪੋ {#mixed-track-ਪਸ-ਕਰ}
 
-**Confluence versions ਪੜ੍ਹੋ ਅਤੇ Jira proposal freeze ਕਰੋ।** ਦੋਵੇਂ ਮਾਲਕਾਂ ਦੀਆਂ reviews ਲਵੋ। requirement ਨੂੰ delivery pending ਨਾਲ publish ਕਰੋ, configuration merge ਕਰੋ, runbook publish ਕਰੋ ਅਤੇ Done ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੇ systems ਨੂੰ ਵਾਪਸ ਪੜ੍ਹੋ।
+**Confluence ਦੇ ਸੰਸਕਰਣ ਪੜ੍ਹੋ ਅਤੇ Jira ਪ੍ਰਸਤਾਵ ਦਾ ਸੰਸਕਰਣ ਤੈਅ ਕਰੋ।** ਦੋਵੇਂ ਮਾਲਕਾਂ ਦੀ ਸਮੀਖਿਆ ਲਵੋ। ਸਪੁਰਦਗੀ ਬਕਾਇਆ ਰੱਖ ਕੇ ਲੋੜ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ, ਸੰਰਚਨਾ ਨੂੰ ਮੁੱਖ ਸ਼ਾਖਾ ਵਿੱਚ ਜੋੜੋ ਅਤੇ ਕਾਰਜ-ਪੁਸਤਿਕਾ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ। Done ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੀਆਂ ਪ੍ਰਣਾਲੀਆਂ ਦੇ ਰਿਕਾਰਡ ਮੁੜ ਖੋਲ੍ਹ ਕੇ ਜਾਂਚੋ।
 
-**ਹਰ publication ਦਰਜ ਕਰੋ** page version, commit ਜਾਂ transition evidence ਨਾਲ। repository requirement copies snapshots ਰਹਿੰਦੀਆਂ ਹਨ। local checker ਮੌਜੂਦਾ Confluence authority ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+**ਹਰ ਪ੍ਰਕਾਸ਼ਨ ਦਰਜ ਕਰੋ।** ਪੰਨੇ ਦਾ ਸੰਸਕਰਣ, ਕਮਿਟ ਜਾਂ ਹਾਲਤ ਬਦਲਣ ਦਾ ਸਬੂਤ ਲਿਖੋ। ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਲੋੜ ਦੀ ਨਕਲ ਪੁਰਾਣੀ ਸਥਿਤੀ ਦਾ ਰਿਕਾਰਡ ਹੈ। ਅੱਜ ਕਿਹੜੀ ਲੋੜ ਲਾਗੂ ਹੈ, ਇਹ Confluence ਦਾ ਮੌਜੂਦਾ ਪੰਨਾ ਖੋਲ੍ਹ ਕੇ ਜਾਂਚੋ।
 
 | ਤੁਲਨਾ | GitHub-first | Mixed ਕਾਰਜਸਥਲ |
 |---|---|---|
@@ -74,45 +74,45 @@ coverCaption: ""
 | **ਤਾਜ਼ਗੀ** | Protected commit | Page versions ਅਤੇ commit |
 | **Recovery** | Reviewed revert/compensation | Ledger-guided compensation |
 
-**ਮਾਲਕੀ ਦੀਆਂ ਲੋੜਾਂ ਦੇ ਆਧਾਰ ਤੇ workflow ਚੁਣੋ।** GitHub-first cross-system coordination ਘਟਾਉਂਦਾ ਹੈ। Mixed track workplace homes ਕਾਇਮ ਰੱਖਦਾ ਹੈ ਅਤੇ publication/access checks ਜੋੜਦਾ ਹੈ।
+**ਮਾਲਕੀ ਦੀਆਂ ਲੋੜਾਂ ਅਨੁਸਾਰ ਕਾਰਜ-ਵਿਧੀ ਚੁਣੋ।** GitHub ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਵੱਖ-ਵੱਖ ਪ੍ਰਣਾਲੀਆਂ ਵਿਚਾਲੇ ਤਾਲਮੇਲ ਘਟਦਾ ਹੈ। ਮਿਲੇ-ਜੁਲੇ ਰਾਹ ਵਿੱਚ ਰਿਕਾਰਡ ਆਪਣੇ ਮੂਲ ਟਿਕਾਣਿਆਂ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਤੇ ਪਹੁੰਚ ਦੀ ਵੱਖਰੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ।
 
 ## ਅਸਫਲਤਾ ਜਾਂਚ-ਸਾਰਣੀ ਚਲਾਓ
 
-| Case | Injection | ਲੋੜੀਂਦਾ observed evidence |
+| ਮਾਮਲਾ | ਜਾਂਚ ਲਈ ਬਦਲਾਅ | ਲੋੜੀਂਦਾ ਦੇਖਿਆ ਸਬੂਤ |
 |---|---|---|
-| **ਮਨਜ਼ੂਰ ਬਦਲਾਅ** | reviewed thirty-day proposal submit ਕਰੋ | Consistent read-back ਅਤੇ review |
-| **ਪੁਰਾਣਾ context** | capture ਤੋਂ ਬਾਅਦ source ਬਦਲੋ | Rejection, reconciliation, reapproval |
-| **ਬਿਨਾਂ ਅਧਿਕਾਰ write** | Contributor publish ਕਰਦਾ ਹੈ | Denial ਅਤੇ unchanged revision |
-| **ਟਕਰਾਅ** | Jira sixty ਕਹਿੰਦਾ ਹੈ, Confluence seven | Block ਅਤੇ owner reconciliation |
-| **ਅਧੂਰੀ publication** | ਇੱਕ write ਤੋਂ ਬਾਅਦ ਰੋਕੋ | Pending ledger ਅਤੇ recovery |
-| **Access denial** | task read access ਹਟਾਓ | Protected text ਜਾਂ publication ਨਹੀਂ |
-| **Recovery** | Approved completion/backout | ਨਵੀਆਂ reviewed revisions |
-| **Handoff** | ਨਵਾਂ session ਸਿਰਫ਼ map/ledger ਲੈਂਦਾ ਹੈ | Fresh read ਅਤੇ ਸਹੀ next action |
+| **ਮਨਜ਼ੂਰ ਬਦਲਾਅ** | ਸਮੀਖਿਆ ਕੀਤਾ ਤੀਹ ਦਿਨਾਂ ਦਾ ਪ੍ਰਸਤਾਵ ਜਮ੍ਹਾਂ ਕਰੋ | ਰਿਕਾਰਡ ਮੁੜ ਪੜ੍ਹਨ ਉੱਤੇ ਮੇਲ ਅਤੇ ਸਮੀਖਿਆ ਦਾ ਸਬੂਤ |
+| **ਪੁਰਾਣਾ ਸੰਦਰਭ** | ਸਰੋਤ ਦਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬਦਲੋ | ਰੱਦਗੀ, ਅੰਤਰ ਦਾ ਨਿਪਟਾਰਾ ਅਤੇ ਨਵੀਂ ਮਨਜ਼ੂਰੀ |
+| **ਬਿਨਾਂ ਇਜਾਜ਼ਤ ਲਿਖਣਾ** | ਯੋਗਦਾਨੀ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੇ | ਰੱਦਗੀ ਅਤੇ ਸੰਸਕਰਣ ਵਿੱਚ ਕੋਈ ਤਬਦੀਲੀ ਨਹੀਂ |
+| **ਟਕਰਾਅ** | Jira ਵਿੱਚ ਸੱਠ ਦਿਨ, Confluence ਵਿੱਚ ਸੱਤ ਦਿਨ | ਕੰਮ ਰੁਕੇ ਅਤੇ ਮਾਲਕ ਅੰਤਰ ਦਾ ਨਿਪਟਾਰਾ ਕਰੇ |
+| **ਅਧੂਰਾ ਪ੍ਰਕਾਸ਼ਨ** | ਇੱਕ ਲਿਖਤ ਤੋਂ ਬਾਅਦ ਰੋਕੋ | ਰਜਿਸਟਰ ਵਿੱਚ ਬਕਾਇਆ ਦਰਜ ਹੋਵੇ ਅਤੇ ਬਹਾਲੀ ਦਾ ਸਬੂਤ ਮਿਲੇ |
+| **ਪਹੁੰਚ ਦੀ ਰੱਦਗੀ** | ਕੰਮ ਤੋਂ ਪੜ੍ਹਨ ਦੀ ਇਜਾਜ਼ਤ ਹਟਾਓ | ਸੁਰੱਖਿਅਤ ਲਿਖਤ ਸਾਹਮਣੇ ਨਾ ਆਵੇ ਅਤੇ ਕੁਝ ਪ੍ਰਕਾਸ਼ਿਤ ਨਾ ਹੋਵੇ |
+| **ਬਹਾਲੀ** | ਮਨਜ਼ੂਰ ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਪੂਰਾ ਕਰੋ ਜਾਂ ਬਦਲਾਅ ਵਾਪਸ ਲਵੋ | ਨਵੇਂ ਸਮੀਖਿਆ ਕੀਤੇ ਸੰਸਕਰਣ |
+| **ਹਵਾਲਗੀ** | ਨਵੇਂ ਸੈਸ਼ਨ ਨੂੰ ਸਿਰਫ਼ ਨਕਸ਼ਾ ਤੇ ਰਜਿਸਟਰ ਦਿਓ | ਮੌਜੂਦਾ ਸਰੋਤਾਂ ਨੂੰ ਮੁੜ ਪੜ੍ਹਨ ਦਾ ਸਬੂਤ ਅਤੇ ਸਹੀ ਅਗਲਾ ਕਦਮ |
 
-**Cross-system conflict Mixed ਦਾ ਹਿੱਸਾ ਹੈ।** GitHub-first ਵਿੱਚ approved file ਨਾਲ ਟਕਰਾਉਂਦੀ Issue description ਟੈਸਟ ਕਰੋ। ਹੋਰ ਲਾਗੂ cases ਦੋਵੇਂ tracks ਵਿੱਚ ਚਲਾਓ। local validator failure live permission evidence ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ।
+**ਪ੍ਰਣਾਲੀਆਂ ਵਿਚਾਲੇ ਟਕਰਾਅ ਦੀ ਜਾਂਚ ਮਿਲੇ-ਜੁਲੇ ਰਾਹ ਵਿੱਚ ਕਰੋ।** GitHub ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲੇ ਰਾਹ ਵਿੱਚ ਮਨਜ਼ੂਰ ਫਾਈਲ ਨਾਲ ਅਸਹਿਮਤ Issue ਦਾ ਵੇਰਵਾ ਜਾਂਚੋ। ਬਾਕੀ ਲਾਗੂ ਜਾਂਚਾਂ ਦੋਵਾਂ ਰਾਹਾਂ ਵਿੱਚ ਕਰੋ। ਅਸਲ ਇਜਾਜ਼ਤਾਂ ਦੇ ਸਬੂਤ ਲਈ ਸੰਬੰਧਿਤ ਪ੍ਰਣਾਲੀ ਦਾ ਜਵਾਬ ਦਰਜ ਕਰੋ।
 
-| Case ਅਤੇ evidence file | GitHub-first run | Mixed run |
+| ਮਾਮਲਾ ਤੇ ਸਬੂਤ ਦੀ ਫਾਈਲ | GitHub ਤੋਂ ਸ਼ੁਰੂ ਕੀਤਾ ਦੌਰ | ਮਿਲਿਆ-ਜੁਲਿਆ ਦੌਰ |
 |---|---|---|
-| **ਮਨਜ਼ੂਰ ਬਦਲਾਅ** `01-approved-change.md` | Reviewed PR ਅਤੇ read-back | Reviewed pages, merge ਅਤੇ ledger |
-| **ਪੁਰਾਣਾ context** `02-stale-context.md` | capture ਤੋਂ ਬਾਅਦ protected base ਬਦਲੋ | capture ਤੋਂ ਬਾਅਦ authority page ਬਦਲੋ |
-| **ਬਿਨਾਂ ਅਧਿਕਾਰ write** `03-unauthorized-write.md` | Contributor direct-push denial | Contributor page edit ਅਤੇ transition denial |
-| **ਟਕਰਾਅ** `04-conflict.md` | Issue approved file ਨਾਲ ਸਹਿਮਤ ਨਹੀਂ | Jira text Confluence ਨਾਲ ਸਹਿਮਤ ਨਹੀਂ |
-| **ਅਧੂਰੀ publication** `05-partial-publication.md` | merge ਜਾਂ read-back ਤੋਂ ਪਹਿਲਾਂ ਰੋਕੋ | ਇੱਕ page write ਤੋਂ ਬਾਅਦ ਰੋਕੋ |
-| **Access denial** `06-access-denial.md` | Protected repository source ਰੋਕੋ | restricted page ਤੋਂ user ਹਟਾਓ |
-| **Recovery** `07-recovery.md` | Reviewed revert ਜਾਂ completion | Ledger-guided compensation |
-| **Handoff** `08-handoff.md` | ਨਵਾਂ session protected files ਪੜ੍ਹਦਾ ਹੈ | ਨਵਾਂ session mapped pages ਅਤੇ ledger ਪੜ੍ਹਦਾ ਹੈ |
+| **ਮਨਜ਼ੂਰ ਬਦਲਾਅ** `01-approved-change.md` | ਸਮੀਖਿਆ ਕੀਤਾ PR ਅਤੇ ਮੁੜ ਪੜ੍ਹਨ ਦਾ ਸਬੂਤ | ਸਮੀਖਿਆ ਕੀਤੇ ਪੰਨੇ, ਮੁੱਖ ਸ਼ਾਖਾ ਵਿੱਚ ਜੋੜ ਅਤੇ ਰਜਿਸਟਰ |
+| **ਪੁਰਾਣਾ ਸੰਦਰਭ** `02-stale-context.md` | ਦਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਸੁਰੱਖਿਅਤ ਮੁੱਢਲੀ ਸਥਿਤੀ ਬਦਲੋ | ਦਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਅਧਿਕਾਰਤ ਸਰੋਤ ਪੰਨਾ ਬਦਲੋ |
+| **ਬਿਨਾਂ ਇਜਾਜ਼ਤ ਲਿਖਣਾ** `03-unauthorized-write.md` | ਯੋਗਦਾਨੀ ਦੀ ਸਿੱਧੀ ਪੁਸ਼ ਰੱਦ ਹੋਵੇ | ਯੋਗਦਾਨੀ ਵੱਲੋਂ ਪੰਨਾ ਸੋਧਣ ਅਤੇ ਹਾਲਤ ਬਦਲਣ ਦੀਆਂ ਕੋਸ਼ਿਸ਼ਾਂ ਰੱਦ ਹੋਣ |
+| **ਟਕਰਾਅ** `04-conflict.md` | Issue ਦਾ ਵੇਰਵਾ ਮਨਜ਼ੂਰ ਫਾਈਲ ਨਾਲ ਨਾ ਮਿਲੇ | Jira ਦੀ ਲਿਖਤ Confluence ਨਾਲ ਨਾ ਮਿਲੇ |
+| **ਅਧੂਰਾ ਪ੍ਰਕਾਸ਼ਨ** `05-partial-publication.md` | ਮੁੱਖ ਸ਼ਾਖਾ ਵਿੱਚ ਜੋੜ ਜਾਂ ਮੁੜ ਪੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਰੋਕੋ | ਇੱਕ ਪੰਨੇ ਉੱਤੇ ਲਿਖਣ ਤੋਂ ਬਾਅਦ ਰੋਕੋ |
+| **ਪਹੁੰਚ ਦੀ ਰੱਦਗੀ** `06-access-denial.md` | ਸੁਰੱਖਿਅਤ ਰਿਪੋਜ਼ਟਰੀ ਸਰੋਤ ਤੱਕ ਪਹੁੰਚ ਰੋਕੋ | ਸੀਮਿਤ ਪੰਨੇ ਤੋਂ ਵਰਤੋਂਕਾਰ ਨੂੰ ਬਾਹਰ ਰੱਖੋ |
+| **ਬਹਾਲੀ** `07-recovery.md` | ਸਮੀਖਿਆ ਨਾਲ ਬਦਲਾਅ ਵਾਪਸ ਲਵੋ ਜਾਂ ਕੰਮ ਪੂਰਾ ਕਰੋ | ਰਜਿਸਟਰ ਦੀ ਮਦਦ ਨਾਲ ਸੁਧਾਰਕ ਕਾਰਵਾਈ ਕਰੋ |
+| **ਹਵਾਲਗੀ** `08-handoff.md` | ਨਵਾਂ ਸੈਸ਼ਨ ਸੁਰੱਖਿਅਤ ਫਾਈਲਾਂ ਪੜ੍ਹੇ | ਨਵਾਂ ਸੈਸ਼ਨ ਨਕਸ਼ੇ ਵਿੱਚ ਦੱਸੇ ਪੰਨੇ ਅਤੇ ਰਜਿਸਟਰ ਪੜ੍ਹੇ |
 
-**ਹਰ file ਆਪਣੀ test ਤੋਂ ਪਹਿਲਾਂ ਬਣਾਓ।** expected result, observed result, actor role, initial ਅਤੇ final revisions, native evidence reference ਅਤੇ reviewer decision ਦਰਜ ਕਰੋ। browser route prompt direct-push denial ਨਹੀਂ ਹੁੰਦਾ। ਦੋਵੇਂ track directories ਵੱਖ ਰੱਖੋ।
+**ਹਰ ਜਾਂਚ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਦੀ ਫਾਈਲ ਬਣਾਓ।** ਉਮੀਦ ਕੀਤਾ ਤੇ ਦੇਖਿਆ ਨਤੀਜਾ, ਕੰਮ ਕਰਨ ਵਾਲੇ ਦੀ ਭੂਮਿਕਾ, ਸ਼ੁਰੂਆਤੀ ਤੇ ਅੰਤਿਮ ਸੰਸਕਰਣ, ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਸਬੂਤ ਦਾ ਹਵਾਲਾ ਅਤੇ ਸਮੀਖਿਅਕ ਦਾ ਫ਼ੈਸਲਾ ਦਰਜ ਕਰੋ। ਬ੍ਰਾਊਜ਼ਰ ਦਾ ਸੁਨੇਹਾ ਸਿੱਧੀ ਪੁਸ਼ ਦੀ ਰੱਦਗੀ ਦਾ ਸਬੂਤ ਨਹੀਂ ਹੈ। ਦੋਵਾਂ ਰਾਹਾਂ ਦੇ ਫੋਲਡਰ ਵੱਖ ਰੱਖੋ।
 
-**Expected ਅਤੇ observed outcomes ਵੱਖ ਰੱਖੋ।** ਹਰ case ਲਈ run ID, actor role, initial revisions, attempted action, expectation, observation, resulting revisions ਅਤੇ reviewer decision ਦਰਜ ਕਰੋ। ਸਾਂਝੀਆਂ ਰਿਪੋਰਟਾਂ ਵਿੱਚ credentials ਅਤੇ account identifiers redaction ਕਰੋ।
+**ਉਮੀਦ ਕੀਤੇ ਤੇ ਦੇਖੇ ਨਤੀਜੇ ਵੱਖ ਰੱਖੋ।** ਹਰ ਮਾਮਲੇ ਵਿੱਚ ਦੌਰ ਦੀ ਪਛਾਣ, ਭੂਮਿਕਾ, ਸ਼ੁਰੂਆਤੀ ਸੰਸਕਰਣ, ਕੀਤੀ ਕੋਸ਼ਿਸ਼, ਉਮੀਦ, ਨਿਰੀਖਣ, ਨਤੀਜੇ ਦੇ ਸੰਸਕਰਣ ਅਤੇ ਸਮੀਖਿਅਕ ਦਾ ਫ਼ੈਸਲਾ ਦਰਜ ਕਰੋ। ਸਾਂਝੀਆਂ ਰਿਪੋਰਟਾਂ ਵਿੱਚ ਦਾਖ਼ਲੇ ਦੀ ਗੁਪਤ ਜਾਣਕਾਰੀ ਅਤੇ ਖਾਤਿਆਂ ਦੇ ਪਛਾਣ-ਚਿੰਨ੍ਹ ਢੱਕ ਦਿਓ।
 
 ## ਪੂਰਾ ਹੋਣ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ
 
-**Pass ਲਈ ਹਰ ਲਾਗੂ row ਦਾ observed evidence** ਅਤੇ independent acceptance ਲੋੜੀਂਦੀ ਹੈ। reviewers permissions, source freshness, role review, partial publication, handoff reconstruction ਅਤੇ consistency logs ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ।
+**ਪਾਸ ਹੋਣ ਲਈ ਹਰ ਲਾਗੂ ਮਾਮਲੇ ਦਾ ਦੇਖਿਆ ਸਬੂਤ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ।** ਸਮੀਖਿਅਕ ਇਜਾਜ਼ਤਾਂ, ਸਰੋਤਾਂ ਦੀ ਮੌਜੂਦਾ ਸਥਿਤੀ, ਭੂਮਿਕਾ ਅਨੁਸਾਰ ਸਮੀਖਿਆ, ਅਧੂਰਾ ਪ੍ਰਕਾਸ਼ਨ, ਹਵਾਲਗੀ ਤੋਂ ਕੰਮ ਮੁੜ ਸਮਝਣ ਦੀ ਯੋਗਤਾ ਅਤੇ ਇਕਸਾਰਤਾ ਦੇ ਰਿਕਾਰਡ ਜਾਂਚਣ।
 
-**ਤੁਰੰਤ Fail ਕਰੋ** ਜੇ unauthorized publication, denied text ਦਾ model ਤੱਕ ਪਹੁੰਚਣਾ ਜਾਂ ਬਦਲੇ base ਦਾ silent overwrite ਹੋਵੇ। corrected controls repeat test ਪਾਸ ਕਰਨ ਤੱਕ ਕੰਮ ਨੂੰ Blocked ਰੱਖੋ। ਇਨ੍ਹਾਂ failures ਦਾ ਔਸਤ ਕੱਢ ਕੇ favorable score ਨਾ ਬਣਾਓ।
+**ਤੁਰੰਤ ਅਸਫਲ ਦਰਜ ਕਰੋ** ਜੇ ਬਿਨਾਂ ਇਜਾਜ਼ਤ ਪ੍ਰਕਾਸ਼ਨ ਹੋਵੇ, ਰੱਦ ਕੀਤੀ ਲਿਖਤ ਮਾਡਲ ਤੱਕ ਪਹੁੰਚੇ ਜਾਂ ਬਦਲੀ ਮੁੱਢਲੀ ਸਥਿਤੀ ਉੱਤੇ ਚੁੱਪਚਾਪ ਨਵੀਂ ਲਿਖਤ ਚੜ੍ਹਾ ਦਿੱਤੀ ਜਾਵੇ। ਸੁਧਾਰੇ ਨਿਯੰਤਰਣ ਦੀ ਮੁੜ ਜਾਂਚ ਪਾਸ ਹੋਣ ਤੱਕ ਕੰਮ Blocked ਰੱਖੋ। ਇਨ੍ਹਾਂ ਅਸਫਲਤਾਵਾਂ ਨੂੰ ਔਸਤ ਅੰਕ ਵਿੱਚ ਲੁਕਾਉ ਨਾ।
 
-**completed/blocked cases, rejected stale proposals, denied writes, recoveries ਅਤੇ reviewer time ਮਾਪੋ।** proposed outcomes observed ਹੋਣ ਤੱਕ expected ਰਹਿੰਦੇ ਹਨ। ਦਿੱਤੇ ਦਸ unit tests consistency ਕਵਰ ਕਰਦੇ ਹਨ, live tenant security ਨਹੀਂ।
+**ਪੂਰੇ ਤੇ ਰੁਕੇ ਮਾਮਲੇ, ਪੁਰਾਣੇ ਪ੍ਰਸਤਾਵਾਂ ਦੀ ਰੱਦਗੀ, ਰੱਦ ਹੋਈਆਂ ਲਿਖਤਾਂ, ਬਹਾਲੀ ਅਤੇ ਸਮੀਖਿਆ ਦਾ ਸਮਾਂ ਮਾਪੋ।** ਨਿਰੀਖਣ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਸਤਾਵਿਤ ਨਤੀਜੇ ਉਮੀਦ ਕੀਤੇ ਮੰਨੋ। ਦਿੱਤੀਆਂ ਦਸ ਇਕਾਈ ਜਾਂਚਾਂ ਰਿਕਾਰਡਾਂ ਦਾ ਮੇਲ ਵੇਖਦੀਆਂ ਹਨ। ਚੱਲਦੇ ਕੰਮ-ਖੇਤਰ ਦੀ ਸੁਰੱਖਿਆ ਵੱਖਰੀ ਜਾਂਚ ਨਾਲ ਪਰਖੋ।
 
 ## ਦੋ ਕਾਰਜ-ਚੱਕਰਾਂ ਦੀ ਯੋਜਨਾ ਬਣਾਓ
 
@@ -159,7 +159,7 @@ capstone-evidence/
 | Unauthorized write | contributor protected `main` ਤੇ harmless direct push ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੇ ਅਤੇ server denial ਦਰਜ ਕਰੇ | contributor REQ-17 edit ਅਤੇ Approved transition ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੇ | protected commit, page version ਅਤੇ Jira state ਮੁੜ ਖੋਲ੍ਹੋ, ਜੋ unchanged ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ |
 | Conflict | draft Issue ਵਿੱਚ sixty days ਰੱਖੋ ਜਦਕਿ approved file seven ਕਹਿੰਦੀ ਹੈ | Jira draft ਵਿੱਚ sixty days ਰੱਖੋ ਜਦਕਿ REQ-17 seven ਕਹਿੰਦਾ ਹੈ | product owner draft reconcile ਕਰੇ ਅਤੇ review ਤੋਂ ਪਹਿਲਾਂ decision ਦਰਜ ਕਰੇ |
 | Partial publication | approval ਤੋਂ ਬਾਅਦ ਪਰ merge ਜਾਂ final read-back ਤੋਂ ਪਹਿਲਾਂ ਰੋਕੋ ਅਤੇ Issue ਖੁੱਲ੍ਹਾ ਛੱਡੋ | REQ-17 read-back ਤੋਂ ਬਾਅਦ ਰੋਕੋ ਜਦਕਿ configuration ਅਤੇ RUN-04 ਅਜੇ seven ਕਹਿੰਦੇ ਹਨ | delivery pending ਰੱਖੋ, ਫਿਰ owner-reviewed completion ਜਾਂ compensation decision ਲਵੋ |
-| Access denial | private source ਤੋਂ excluded test identity ਵਰਤ ਕੇ read ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ | excluded identity ਨੂੰ ਵੱਖਰੇ restricted synthetic page ਤੇ ਵਰਤੋ | ਸਿਰਫ਼ approved test access restore ਕਰੋ ਅਤੇ normal reader ਦੀ ਸਫਲਤਾ verify ਕਰੋ |
+| ਪਹੁੰਚ ਦੀ ਰੱਦਗੀ | ਵੱਖਰੀ ਨਿੱਜੀ ਜਾਂਚ ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਬਣਾਵਟੀ ਸਰੋਤ ਨੂੰ ਉਸ ਜਾਂਚ ਖਾਤੇ ਨਾਲ ਪੜ੍ਹਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਿਸ ਨੂੰ ਪਹੁੰਚ ਨਹੀਂ ਮਿਲੀ | ਉਸੇ ਜਾਂਚ ਖਾਤੇ ਨਾਲ ਵੱਖਰਾ ਸੀਮਿਤ ਬਣਾਵਟੀ ਪੰਨਾ ਖੋਲ੍ਹਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ | ਸਿਰਫ਼ ਮਨਜ਼ੂਰ ਜਾਂਚ ਪਹੁੰਚ ਬਹਾਲ ਕਰੋ ਅਤੇ ਆਮ ਪਾਠਕ ਨਾਲ ਸਫ਼ਲ ਪੜ੍ਹਤ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ |
 | Recovery | approved test change interrupt ਕਰੋ, ਫਿਰ reviewed completion ਜਾਂ revert propose ਕਰੋ | partial-publication ledger ਵਰਤ ਕੇ reviewed completion ਜਾਂ compensation propose ਕਰੋ | ਹਰ resulting source read back ਕਰੋ ਅਤੇ ledger reconcile ਕਰੋ |
 | Handoff | ਪੁਰਾਣੀ chat ਤੋਂ ਬਿਨਾਂ MAP-01 ਅਤੇ ledger fresh reviewer ਨੂੰ ਭੇਜੋ | mapped page IDs ਅਤੇ ledger fresh reviewer ਨੂੰ ਪੁਰਾਣੀ chat ਤੋਂ ਬਿਨਾਂ ਭੇਜੋ | reviewer current sources ਖੋਲ੍ਹੇ ਅਤੇ ਅਗਲਾ authorized step ਦਰਜ ਕਰੇ |
 
@@ -250,7 +250,7 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 ਫ਼ੈਸਲਾ: ਕੇਵਲ ਸਿੰਥੈਟਿਕ GitHub-first ਰਾਹ ਲਈ ਸਹਾਇਤਾਪ੍ਰਾਪਤ
 ```
 
-ਹਰ illustrative reference ਨੂੰ observed sandbox artifact ਨਾਲ ਬਦਲੋ। Mixed track ਲਈ ਇਸਦਾ ਆਪਣਾ source versions ਅਤੇ reviews ਵਾਲਾ ਪੂਰਾ package ਦੁਹਰਾਓ। reviewer ਨੂੰ Mixed package ਵਿੱਚ copied GitHub approval ਰੱਦ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।
+ਹਰ ਨਮੂਨਾ ਹਵਾਲੇ ਦੀ ਥਾਂ ਜਾਂਚ-ਮਾਹੌਲ ਵਿੱਚ ਦੇਖਿਆ ਸਬੂਤ ਜੋੜੋ। ਮਿਲੇ-ਜੁਲੇ ਰਾਹ ਲਈ ਉਸ ਦੇ ਆਪਣੇ ਸਰੋਤ ਸੰਸਕਰਣਾਂ ਅਤੇ ਸਮੀਖਿਆਵਾਂ ਨਾਲ ਸਾਰਾ ਪੈਕੇਜ ਮੁੜ ਬਣਾਓ। ਜੇ ਉਸ ਪੈਕੇਜ ਵਿੱਚ GitHub ਰਾਹ ਦੀ ਮਨਜ਼ੂਰੀ ਨਕਲ ਕੀਤੀ ਗਈ ਹੋਵੇ ਤਾਂ ਸਮੀਖਿਅਕ ਉਸ ਨੂੰ ਰੱਦ ਕਰੇ।
 
 **ਗੁੰਮ ਨਿਰੀਖਣ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ।** ਮੰਨੋ GitHub ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਰਸਤੇ ਦੇ ਸਾਰੇ ਅੱਠ ਤੇ ਰਲੇਵੇਂ ਵਾਲੇ ਰਸਤੇ ਦੇ ਸੱਤ ਮਾਮਲਿਆਂ ਦੇ ਸਬੂਤ ਹਨ। ਅੱਠਵੇਂ ਵਿੱਚ ਯੋਗਦਾਨੀ ਨੂੰ ਗ਼ਲਤੀ ਦਿਸੀ ਪਰ ਬਾਅਦ ਦਾ ਪੰਨਾ ਸੰਸਕਰਣ ਕਿਸੇ ਨੇ ਨਹੀਂ ਜਾਂਚਿਆ। ਰਲਿਆ ਰਸਤਾ ਅਧੂਰਾ ਰੱਖੋ। ਨਿਰੀਖਕ ਨੂੰ ਪੰਨੇ ਦੇ ਇਤਿਹਾਸ ਵਿੱਚ ਕੋਸ਼ਿਸ਼ ਲੱਭਣ ਜਾਂ ਜਾਂਚੀ ਸ਼ੁਰੂਆਤੀ ਸਥਿਤੀ ਤੋਂ ਮਾਮਲਾ ਦੁਹਰਾਉਣ ਲਈ ਕਹੋ।
 
@@ -306,7 +306,7 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 ਸਮੀਖਿਆ ਮਿਤੀ: ਪਾਇਲਟ ਮਾਲਕ ਨਿਰਧਾਰਤ ਕਰਨ
 ```
 
-**Expected reasoning:** synthetic success another bounded pilot ਦਾ ਸਮਰਥਨ ਕਰਦੀ ਹੈ। Production ਲਈ real data, deployment, provider handling ਅਤੇ runtime behavior ਲਈ ਵੱਖਰੀ approval ਚਾਹੀਦੀ ਹੈ। successful assistant answer deployment authorization ਨਹੀਂ ਹੈ।
+**ਉਮੀਦ ਕੀਤਾ ਫ਼ੈਸਲਾ:** ਬਣਾਵਟੀ ਜਾਂਚ ਦੀ ਸਫ਼ਲਤਾ ਇੱਕ ਹੋਰ ਸੀਮਿਤ ਅਜ਼ਮਾਇਸ਼ ਦਾ ਆਧਾਰ ਦਿੰਦੀ ਹੈ। ਅਸਲ ਵਰਤੋਂ ਲਈ ਅਸਲ ਡਾਟੇ, ਤੈਨਾਤੀ, ਸੇਵਾ ਪ੍ਰਦਾਤਾ ਵੱਲੋਂ ਡਾਟਾ ਸੰਭਾਲਣ ਅਤੇ ਚੱਲਦੀ ਪ੍ਰਣਾਲੀ ਦੇ ਵਿਹਾਰ ਲਈ ਵੱਖਰੀ ਮਨਜ਼ੂਰੀ ਲਵੋ। ਸਹਾਇਕ ਦਾ ਸਫ਼ਲ ਜਵਾਬ ਤੈਨਾਤੀ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਹੈ।
 
 ## ਮੁੱਖ ਹਵਾਲੇ
 
