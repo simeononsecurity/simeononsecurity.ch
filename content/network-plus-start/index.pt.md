@@ -101,6 +101,8 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 ### [Tecnologias e conceitos de roteamento](/network-plus/routing-technologies-concepts/) {#tecnologias-e-conceitos-de-roteamento}
 
+- [Verifique o atraso na fila de saída](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Entendimento dos protocolos de roteamento dinâmico: RIP, OSPF, EIGRP, BGP
 - Explicação dos protocolos de roteamento de estado de enlace, vetor de distância e híbridos
 - Configuração e uso de roteamento estático e rotas padrão

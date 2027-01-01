@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: selezione delle rotte e commutazione del gateway"
+title: "CompTIA Network+ N10-009: selezione delle rotte e commutazione del gateway · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Confronta preferenza, prefisso più lungo e commutazione del gateway per N10-009. Verifica OSPF e l’inoltro in laboratorio."
+description: "Confronta preferenza, prefisso più lungo e commutazione del gateway per N10-009. Verifica OSPF e l’inoltro in laboratorio. Verifica le code QoS."
 genre: ["Tecnologia", "Collegamento in rete", "Instradamento", "Protocolli di rete", "Gestione della rete", "Instradamento dinamico", "Instradamento statico", "Gestione della larghezza di banda", "Qualità del servizio", "Dispositivi di rete"]
 tags: ["tecnologie di routing", "protocolli di routing dinamico", "RIP", "OSPF", "EIGRP", "BGP", "stato del collegamento", "vettore distanza", "protocolli di routing ibridi", "instradamento statico", "percorsi predefiniti", "distanza amministrativa", "percorso esterno", "instradamento interno", "tempo di vivere", "Gestione della larghezza di banda", "Modellamento del traffico", "qualità del servizio", "dispositivi di rete", "router", "interruttori", "firewall", "bilanciatori di carico", "punti di accesso", "ottimizzazione della rete", "prestazioni della rete", "sicurezza della rete", "architettura di rete", "traffico di rete"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ Il traffic shaping è una tecnica utilizzata per controllare la velocità di tra
 ### Qualità del servizio (QoS)
 
 La qualità del servizio (QoS) si riferisce alla capacità di una rete di assegnare priorità e risorse a diversi tipi di traffico in base alla loro importanza e ai loro requisiti. I meccanismi QoS, come la prioritizzazione del traffico, l'allocazione della larghezza di banda e la gestione della congestione, contribuiscono a garantire prestazioni ottimali per le applicazioni in tempo reale come voce e video.
+
+### Verifica il ritardo nella coda in uscita {#verify-egress-queue-delay}
+
+Durante un backup, aumenta il ritardo delle chiamate e si riempie la coda in uscita del collegamento di filiale. I registri di instradamento indicano lo stesso hop successivo prima e durante il backup.
+
+Confronta ritardo e perdita di pacchetti per classe nei due intervalli. Prova in laboratorio la priorità per il traffico vocale autorizzato mentre il backup rimane attivo. Registra il ritardo delle chiamate, il flusso del backup, i pacchetti scartati in coda e l’hop successivo.
 
 ## Confronto e posizionamento dei dispositivi
 

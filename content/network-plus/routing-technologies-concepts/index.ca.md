@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: selecció de rutes i redundància de passarel·les"
+title: "CompTIA Network+ N10-009: selecció de rutes i redundància de passarel·les · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compara la preferència de rutes, el prefix més llarg i la commutació de passarel·la. Verifica OSPF al laboratori de N10-009."
+description: "Compara la preferència de rutes, el prefix més llarg i la commutació de passarel·la. Verifica OSPF al laboratori de N10-009. Comprova les cues de QoS."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Encaminament", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -79,6 +79,22 @@ BGP intercanvia rutes entre sistemes autònoms, com ara xarxes de proveïdors i 
 El camp TTL d’IPv4 limita el temps d’un paquet en trànsit. Cada encaminador que el reenvia redueix el TTL almenys una unitat. IPv6 utilitza el límit de salts (Hop Limit), que minva una unitat per node de reenviament. Els paquets amb el valor a zero es descarten per limitar els efectes d’un bucle. [Requisits de reenviament IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Especificació de la capçalera IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 L’encaminament tria el camí. Les polítiques de qualitat de servei (QoS) classifiquen, marquen, regulen o programen el trànsit. L’ordre depèn del dispositiu i la política. Consulta [Gestió de l’amplada de banda i QoS (en anglès)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) per estudiar la regulació i el condicionament del trànsit, el marcatge i les cues.
+
+## Gestió de l’amplada de banda
+
+### Conformació del trànsit
+
+La conformació retarda els paquets que superen la taxa configurada en una cua finita. Quan la cua s’omple, es descarten els paquets nous. Abans d’avaluar la configuració, anota el sentit del trànsit i la taxa admesa a l’enllaç.
+
+### Qualitat de servei (QoS)
+
+La política classifica el trànsit i decideix com s’atenen les cues quan competeixen per la capacitat. Defineix límits per mantenir el progrés de les altres classes.
+
+### Comprova el retard de la cua de sortida {#verify-egress-queue-delay}
+
+Durant la còpia de seguretat, augmenta el retard de les trucades i s’omple la cua de sortida de l’enllaç de la sucursal. Els registres previs i simultanis mostren el mateix salt següent.
+
+Compara el retard i les pèrdues de cada classe entre els dos intervals. Prova al laboratori la política que prioritza les trucades aprovades amb la còpia activa. Anota el retard de trucada, el cabal de la còpia, els descartaments de la cua i el salt següent.
 
 ## Comparació i ubicació d’equips
 

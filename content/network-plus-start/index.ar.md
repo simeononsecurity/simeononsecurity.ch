@@ -101,6 +101,8 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 ### [تقنيات التوجيه ومفاهيمه](/network-plus/routing-technologies-concepts/) {#تقنيات-التوجيه-ومفاهيمه}
 
+- [تحقّق من تأخير طابور الإرسال](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - فهم بروتوكولات التوجيه الديناميكي: RIP وOSPF وEIGRP وBGP
 - شرح بروتوكولات التوجيه بحالة الوصلة ومتجه المسافة والهجينة
 - تهيئة التوجيه الثابت والمسارات الافتراضية واستخدامها

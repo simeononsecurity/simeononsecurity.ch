@@ -101,6 +101,8 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 ### [Tecnologies i conceptes d'encaminament](/network-plus/routing-technologies-concepts/) {#tecnologies-i-conceptes-d}
 
+- [Comprova el retard de la cua de sortida](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Comprensió dels protocols d'encaminament dinàmic: RIP, OSPF, EIGRP, BGP
 - Explicació dels protocols d'encaminament d'estat d'enllaç, de vector de distància i híbrids
 - Configuració i ús de l'encaminament estàtic i de les rutes per defecte

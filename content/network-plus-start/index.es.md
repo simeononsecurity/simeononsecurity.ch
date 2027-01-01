@@ -101,6 +101,8 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 
 ### [Tecnologías y conceptos de enrutamiento](/network-plus/routing-technologies-concepts/)
 
+- [Verifica el retraso de la cola de salida](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Comprensión de los protocolos de enrutamiento dinámico: RIP, OSPF, EIGRP, BGP
 - Explicación de los protocolos de enrutamiento de estado de enlace, vector de distancia e híbridos
 - Configuración y uso del enrutamiento estático y las rutas predeterminadas

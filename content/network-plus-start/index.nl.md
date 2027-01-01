@@ -101,6 +101,8 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 
 ### [Routeringstechnologieën en -concepten](/network-plus/routing-technologies-concepts/)
 
+- [Controleer de vertraging in de uitgaande wachtrij](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Dynamische routeringsprotocollen: RIP, OSPF, EIGRP, BGP
 - Link-state-, distance-vector- en hybride routeringsprotocollen
 - Configuratie en gebruik van statische routering en standaardroutes

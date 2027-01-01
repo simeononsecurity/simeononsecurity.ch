@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Routing Decisions and Gateway Failover"
+title: "CompTIA Network+ N10-009: Routing Decisions, Failover, and QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compare route preference, longest-prefix forwarding and gateway failover for N10-009. Verify OSPF and forwarding in a lab."
+description: "Compare route preference, longest-prefix forwarding and gateway failover for N10-009. Verify OSPF and forwarding in a lab. Inspect QoS queues."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Routing", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -79,6 +79,22 @@ Exterior routing protocols, like BGP, are used to exchange routing information b
 IPv4 Time to Live (TTL) bounds how long a packet can remain in transit. Each IPv4 router that forwards a packet decrements TTL by at least one. IPv6 uses the Hop Limit field, decremented by one per forwarding node. Packets that reach zero are discarded, which limits the effect of routing loops. [IPv4 forwarding requirements](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 header specification](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 Routing selects the path. QoS policies classify, mark, police, shape or schedule traffic. Processing order depends on the device and policy. Study shaping, policing, marking, and queues in [QoS and Bandwidth](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst).
+
+## Bandwidth Management
+
+### Traffic Shaping
+
+Shaping delays packets above a configured rate in a finite queue. A full queue drops new packets. Record the traffic direction and approved link rate before evaluating the setting.
+
+### Quality of Service (QoS)
+
+A QoS policy classifies traffic and schedules its queues when they compete for capacity. Set bounds so other traffic classes still make progress.
+
+### Verify delay in the outbound queue {#verify-egress-queue-delay}
+
+During a branch backup, call delay rises and the outbound queue fills. The routing records show the same next hop before and during the backup.
+
+Compare delay and packet loss by traffic class across both intervals. Test the policy for prioritizing approved voice traffic in the lab while the backup is still running. Record call delay, backup throughput, queue drops, and the next hop.
 
 ## Device Comparison and Placement
 

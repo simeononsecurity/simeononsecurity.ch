@@ -101,6 +101,8 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 ### [রাউটিং প্রযুক্তি ও ধারণা](/network-plus/routing-technologies-concepts/) {#রউট-পরযকত-ও-ধরণ}
 
+- [প্রেরণ সারির বিলম্ব যাচাই করুন](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - ডাইনামিক রাউটিং প্রোটোকল বোঝা: RIP, OSPF, EIGRP, BGP
 - লিংক স্টেট, ডিসট্যান্স ভেক্টর ও হাইব্রিড রাউটিং প্রোটোকল ব্যাখ্যা
 - স্ট্যাটিক রাউটিং ও ডিফল্ট রুটের কনফিগারেশন ও ব্যবহার

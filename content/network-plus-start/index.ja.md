@@ -101,6 +101,8 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 ### [ルーティング技術と概念](/network-plus/routing-technologies-concepts/)
 
+- [送信キューの遅延を確認する](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - 動的ルーティングプロトコルの理解: RIP、OSPF、EIGRP、BGP
 - リンクステート、ディスタンスベクター、ハイブリッドのルーティングプロトコルの説明
 - スタティックルーティングとデフォルトルートの設定と使用

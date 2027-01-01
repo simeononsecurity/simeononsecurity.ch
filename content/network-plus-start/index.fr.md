@@ -101,6 +101,8 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 
 ### [Technologies et concepts de routage](/network-plus/routing-technologies-concepts/)
 
+- [Vérifier le délai de la file de sortie](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Compréhension des protocoles de routage dynamique : RIP, OSPF, EIGRP, BGP
 - Explication des protocoles de routage à état de liens, à vecteur de distance et hybrides
 - Configuration et usage du routage statique et des routes par défaut

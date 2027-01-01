@@ -101,6 +101,8 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 
 ### [Routing Technologies and Concepts](/network-plus/routing-technologies-concepts/)
 
+- [Verify delay in the outbound queue](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Understanding dynamic routing protocols: RIP, OSPF, EIGRP, BGP
 - Explaining link state, distance vector, and hybrid routing protocols
 - Configuration and usage of static routing and default routes

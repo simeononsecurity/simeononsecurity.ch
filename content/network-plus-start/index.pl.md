@@ -101,6 +101,8 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 ### [Technologie i koncepcje routingu](/network-plus/routing-technologies-concepts/)
 
+- [Sprawdź opóźnienie w kolejce wyjściowej](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Zrozumienie dynamicznych protokołów routingu: RIP, OSPF, EIGRP, BGP
 - Wyjaśnienie protokołów stanu łącza, wektora odległości i hybrydowych
 - Konfiguracja i stosowanie routingu statycznego oraz tras domyślnych

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: alegerea rutelor și trecerea la poarta de acces de rezervă"
+title: "CompTIA Network+ N10-009: alegerea rutelor și trecerea la poarta de acces de rezervă · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009."
+description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009. Verifică cozile QoS."
 genre: ["Tehnologie", "Rețea", "Rutarea", "Protocoale de rețea", "Managementul rețelei", "Rutarea dinamică", "Rutarea statică", "Managementul lățimii de bandă", "Calitatea serviciilor", "Dispozitive de rețea"]
 tags: ["tehnologii de rutare", "protocoale de rutare dinamice", "RIP", "OSPF", "EIGRP", "BGP", "starea legăturii", "vector de distanță", "protocoale de rutare hibride", "rutare statică", "rute implicite", "distanța administrativă", "rutare exterioară", "rutare interioară", "timp pentru a trăi", "gestionarea lățimii de bandă", "modelarea traficului", "calitatea serviciului", "dispozitive de rețea", "routere", "comutatoare", "firewall-uri", "echilibratoare de sarcină", "puncte de acces", "optimizarea rețelei", "performanța rețelei", "securitatea rețelei", "arhitectura rețelei", "traficul de rețea"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ Traffic shaping este o tehnică utilizată pentru a controla rata de transmisie 
 ### Calitatea serviciului (QoS)
 
 Calitatea serviciului (QoS) se referă la capacitatea unei rețele de a prioritiza și de a aloca resurse pentru diferite tipuri de trafic în funcție de importanța și cerințele acestora. Mecanismele QoS, cum ar fi prioritizarea traficului, alocarea lățimii de bandă și gestionarea congestiei, ajută la asigurarea unei performanțe optime pentru aplicații în timp real, cum ar fi cele de voce și video.
+
+### Verifică întârzierea în coada de ieșire {#verify-egress-queue-delay}
+
+În timpul unei copii de rezervă crește întârzierea apelurilor, iar coada de ieșire a legăturii sucursalei se umple. Înregistrările de rutare indică același salt următor înainte și în timpul copierii.
+
+Compară întârzierea și pierderile de pachete pe clase în cele două intervale. Testează în laborator politica de prioritizare a apelurilor autorizate cu copierea activă. Notează întârzierea apelurilor, debitul copierii, pachetele abandonate în coadă și saltul următor.
 
 ## Compararea și plasarea dispozitivelor
 

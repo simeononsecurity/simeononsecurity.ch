@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval"
+title: "CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab."
+description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab. Controleer de QoS-wachtrijen."
 genre: ["Technologie", "Netwerken", "Routing", "Netwerkprotocollen", "Netwerkbeheer", "Dynamisch routeren", "Statisch routeren", "Beheer bandbreedte", "Kwaliteit van service", "Netwerkapparaten"]
 tags: ["routeringstechnologieën", "dynamische routeringsprotocollen", "RIP", "OSPF", "EIGRP", "BGP", "verbindingsstatus", "afstandsvector", "hybride routeringsprotocollen", "statische routing", "standaard routes", "administratieve afstand", "buitenrouting", "interne routering", "tijd om te leven", "bandbreedtebeheer", "vormgeving van verkeer", "kwaliteit van dienstverlening", "netwerkapparaten", "routers", "schakelaars", "firewalls", "loadbalancers", "toegangspunten", "netwerkoptimalisatie", "netwerkprestaties", "netwerkbeveiliging", "netwerkarchitectuur", "netwerkverkeer"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ Traffic shaping is een techniek die gebruikt wordt om de snelheid van gegevensov
 ### Quality of Service (QoS)
 
 Quality of Service (QoS) verwijst naar de mogelijkheid van een netwerk om voorrang te geven en middelen toe te wijzen aan verschillende soorten verkeer op basis van hun belang en vereisten. QoS-mechanismen, zoals verkeersprioritering, bandbreedtetoewijzing en congestiebeheer, helpen optimale prestaties te garanderen voor realtime toepassingen zoals spraak en video.
+
+### Controleer de vertraging in de uitgaande wachtrij {#verify-egress-queue-delay}
+
+Tijdens een back-up neemt de vertraging van gesprekken toe en loopt de uitgaande wachtrij van de vestigingsverbinding vol. De routeringsgegevens tonen voor en tijdens de back-up dezelfde volgende hop.
+
+Vergelijk vertraging en pakketverlies per klasse over beide perioden. Test in het lab voorrang voor toegestaan spraakverkeer terwijl de back-up loopt. Leg de gespreksvertraging, back-upsnelheid, pakketuitval in de wachtrij en de volgende hop vast.
 
 ## Vergelijking en plaatsing van apparaten
 

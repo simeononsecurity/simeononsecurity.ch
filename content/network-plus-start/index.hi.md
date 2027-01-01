@@ -101,6 +101,8 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 ### [रूटिंग तकनीक और अवधारणाएँ](/network-plus/routing-technologies-concepts/) {#रटग-तकनक-और-अवधरणए}
 
+- [प्रेषण कतार में विलंब की जाँच करें](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - गतिशील रूटिंग प्रोटोकॉल की समझ: RIP, OSPF, EIGRP, BGP
 - लिंक स्टेट, डिस्टेंस वेक्टर और हाइब्रिड रूटिंग प्रोटोकॉल की व्याख्या
 - स्टैटिक रूटिंग और डिफ़ॉल्ट रूट का कॉन्फ़िगरेशन तथा उपयोग

@@ -101,6 +101,8 @@ coverCaption: "助力你的网络职业生涯"
 
 ### [路由技术与概念](/network-plus/routing-technologies-concepts/)
 
+- [核实出站队列的时延](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - 理解动态路由协议：RIP、OSPF、EIGRP、BGP
 - 讲解链路状态、距离矢量与混合路由协议
 - 静态路由与默认路由的配置与使用

@@ -101,6 +101,8 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 ### [Tecnologie e concetti di routing](/network-plus/routing-technologies-concepts/)
 
+- [Verifica il ritardo nella coda in uscita](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Comprensione dei protocolli di routing dinamico: RIP, OSPF, EIGRP, BGP
 - Spiegazione dei protocolli link state, distance vector e ibridi
 - Configurazione e uso del routing statico e delle route predefinite

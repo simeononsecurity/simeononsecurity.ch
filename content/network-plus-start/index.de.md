@@ -101,6 +101,8 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 
 ### [Routing-Technologien und Konzepte](/network-plus/routing-technologies-concepts/)
 
+- [Verzögerung in der Ausgangswarteschlange prüfen](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Dynamische Routingprotokolle verstehen: RIP, OSPF, EIGRP, BGP
 - Link-State-, Distance-Vector- und hybride Routingprotokolle erklären
 - Konfiguration und Nutzung von statischem Routing und Standardrouten

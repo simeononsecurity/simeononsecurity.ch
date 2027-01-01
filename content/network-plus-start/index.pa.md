@@ -101,6 +101,8 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 ### [ਰੂਟਿੰਗ ਤਕਨੀਕਾਂ ਅਤੇ ਸੰਕਲਪ](/network-plus/routing-technologies-concepts/) {#ਰਟਗ-ਤਕਨਕ-ਅਤ-ਸਕਲਪ}
 
+- [ਬਾਹਰ ਜਾਣ ਵਾਲੀ ਕਤਾਰ ਦੀ ਦੇਰੀ ਜਾਂਚੋ](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - ਗਤੀਸ਼ੀਲ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲ ਸਮਝਣਾ: RIP, OSPF, EIGRP, BGP
 - ਲਿੰਕ ਸਟੇਟ, ਡਿਸਟੈਂਸ ਵੈਕਟਰ ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਰੂਟਿੰਗ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੀ ਵਿਆਖਿਆ
 - ਸਥਿਰ ਰੂਟਿੰਗ ਅਤੇ ਡਿਫ਼ਾਲਟ ਰੂਟਾਂ ਦਾ ਕਨਫਿਗਰੇਸ਼ਨ ਅਤੇ ਵਰਤੋਂ

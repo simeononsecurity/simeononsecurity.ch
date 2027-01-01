@@ -101,6 +101,8 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 ### [Tehnologii și concepte de rutare](/network-plus/routing-technologies-concepts/)
 
+- [Verifică întârzierea în coada de ieșire](/network-plus/routing-technologies-concepts/#verify-egress-queue-delay)
+
 - Înțelegerea protocoalelor de rutare dinamică: RIP, OSPF, EIGRP, BGP
 - Explicarea protocoalelor de rutare link-state, distance-vector și hibride
 - Configurarea și utilizarea rutării statice și a rutelor implicite

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Routenwahl und Gateway-Umschaltung"
+title: "CompTIA Network+ N10-009: Routenwahl und Gateway-Umschaltung · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009."
+description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009. Prüfen Sie QoS-Warteschlangen."
 genre: ["Technologie", "Vernetzung", "Weiterleitung", "Netzwerk-Protokolle", "Netzwerk-Management", "Dynamisches Routing", "Statisches Routing", "Bandbreitenmanagement", "Qualität der Dienstleistung", "Netzwerkgeräte"]
 tags: ["Routing-Technologien", "dynamische Routing-Protokolle", "RIP", "OSPF", "EIGRP", "BGP", "Linkstatus", "Abstandsvektor", "hybride Routing-Protokolle", "statisches Routing", "Standard-Routen", "administrative Entfernung", "Außenverlegung", "inneres Routing", "Zeit zu leben", "Bandbreitenmanagement", "Verkehrsgestaltung", "Qualität der Dienstleistung", "Netzwerkgeräte", "Router", "schaltet", "Firewalls", "Lastverteiler", "Zugangspunkte", "Netzoptimierung", "Netzleistung", "Netzwerksicherheit", "Netzarchitektur", "Netzverkehr"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ Traffic Shaping ist eine Technik zur Steuerung der Datenübertragungsrate in ein
 ### Quality of Service (QoS)
 
 Quality of Service (QoS) bezieht sich auf die Fähigkeit eines Netzwerks, Prioritäten zu setzen und Ressourcen für verschiedene Arten von Datenverkehr auf der Grundlage ihrer Bedeutung und Anforderungen zuzuweisen. QoS-Mechanismen wie Verkehrspriorisierung, Bandbreitenzuweisung und Staumanagement tragen dazu bei, eine optimale Leistung für Echtzeitanwendungen wie Sprache und Video zu gewährleisten.
+
+### Verzögerung in der Ausgangswarteschlange prüfen {#verify-egress-queue-delay}
+
+Während einer Sicherung steigen die Verzögerung von Sprachanrufen und der Füllstand der Ausgangswarteschlange am Standortanschluss. Die Routingaufzeichnungen vor und während der Sicherung zeigen denselben nächsten Hop.
+
+Vergleichen Sie Verzögerung und Paketverluste pro Klasse zwischen beiden Intervallen. Prüfen Sie im Labor die Priorisierung zugelassener Sprachanrufe bei weiterhin laufender Sicherung. Protokollieren Sie Sprachverzögerung, Sicherungsdurchsatz, verworfene Pakete in der Warteschlange und den nächsten Hop.
 
 ## Gerätevergleich und Platzierung
 

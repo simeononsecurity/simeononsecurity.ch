@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: selección de rutas y conmutación de la puerta de enlace"
+title: "CompTIA Network+ N10-009: selección de rutas y conmutación de la puerta de enlace · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compara la preferencia de rutas, el prefijo más largo y la conmutación de la puerta de enlace. Verifica OSPF para N10-009."
+description: "Compara la preferencia de rutas, el prefijo más largo y la conmutación de la puerta de enlace. Verifica OSPF para N10-009. Verifica las colas de QoS."
 genre: ["Tecnología", "Red", "Enrutamiento", "Protocolos de red", "Gestión de redes", "Enrutamiento dinámico", "Enrutamiento estático", "Gestión del ancho de banda", "Calidad del servicio", "Dispositivos de red"]
 tags: ["tecnologías de enrutamiento", "protocolos de enrutamiento dinámico", "RIP", "OSPF", "EIGRP", "BGP", "estado del enlace", "vector distancia", "protocolos de encaminamiento híbridos", "enrutamiento estático", "rutas por defecto", "distancia administrativa", "ruta exterior", "enrutamiento interior", "tiempo de vivir", "gestión del ancho de banda", "moldeado del tráfico", "calidad del servicio", "dispositivos de red", "routers", "interruptores", "cortafuegos", "balanceadores de carga", "puntos de acceso", "optimización de la red", "rendimiento de la red", "seguridad de la red", "arquitectura de red", "tráfico de red"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ La conformación del tráfico es una técnica utilizada para controlar la veloci
 ### Calidad de servicio (QoS)
 
 La calidad de servicio (QoS) se refiere a la capacidad de una red para priorizar y asignar recursos a diferentes tipos de tráfico en función de su importancia y requisitos. Los mecanismos de QoS, como la priorización del tráfico, la asignación de ancho de banda y la gestión de la congestión, ayudan a garantizar un rendimiento óptimo para aplicaciones en tiempo real como voz y vídeo.
+
+### Verifica el retraso de la cola de salida {#verify-egress-queue-delay}
+
+Durante una copia de seguridad, aumenta el retraso de las llamadas y se llena la cola de salida del enlace de la sucursal. Los registros de enrutamiento muestran el mismo salto siguiente antes y durante la copia.
+
+Compara el retraso y la pérdida de paquetes por clase en ambos intervalos. Prueba en el laboratorio la política que prioriza las llamadas autorizadas con la copia en curso. Registra el retraso de las llamadas, la velocidad de la copia, los descartes de la cola y el salto siguiente.
 
 ## Comparación y colocación de dispositivos
 

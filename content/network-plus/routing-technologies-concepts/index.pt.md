@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: seleção de rotas e redundância de gateways"
+title: "CompTIA Network+ N10-009: seleção de rotas e redundância de gateways · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compare a preferência de rotas, o prefixo mais longo e a comutação de gateway. Verifique OSPF no laboratório N10-009."
+description: "Compare a preferência de rotas, o prefixo mais longo e a comutação de gateway. Verifique OSPF no laboratório N10-009. Examine as filas de QoS."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Roteamento", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -79,6 +79,22 @@ O BGP troca rotas entre sistemas autônomos, como redes de provedores e organiza
 O TTL do IPv4 limita a permanência do pacote em trânsito. Cada roteador que encaminha um pacote IPv4 decrementa o campo em pelo menos uma unidade. O IPv6 usa o limite de saltos (Hop Limit), decrementado em uma unidade por nó de encaminhamento. Descartar pacotes quando o valor chega a zero limita o impacto dos loops. [Requisitos de encaminhamento IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Especificação do cabeçalho IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 O roteamento escolhe o caminho. As políticas de qualidade de serviço classificam, marcam, limitam ou programam o tráfego. A ordem depende do dispositivo e da política. Veja [Gerenciamento de largura de banda e QoS (em inglês)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst) para estudar condicionamento, policiamento, marcação e filas.
+
+## Gerenciamento de largura de banda
+
+### Modelagem de tráfego
+
+A modelagem atrasa pacotes acima da taxa configurada em uma fila finita. Uma fila cheia descarta novos pacotes. Registre a direção do tráfego e a taxa aprovada para o enlace antes de avaliar o ajuste.
+
+### Qualidade de serviço (QoS)
+
+A política de QoS classifica o tráfego e define como as filas serão atendidas quando disputarem capacidade. Estabeleça limites para as outras classes continuarem avançando.
+
+### Verifique o atraso na fila de saída {#verify-egress-queue-delay}
+
+Durante um backup, aumenta o atraso das chamadas e enche a fila de saída do enlace da filial. Os registros de roteamento indicam o mesmo próximo salto antes e durante a cópia.
+
+Compare o atraso e a perda de pacotes por classe nos dois períodos. Teste no laboratório a política de prioridade do tráfego de voz aprovado com o backup em andamento. Registre o atraso das chamadas, a taxa de transferência do backup, os descartes na fila e o próximo salto.
 
 ## Comparação e posicionamento dos equipamentos
 

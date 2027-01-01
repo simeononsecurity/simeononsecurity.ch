@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: wybór tras i przełączanie bramy"
+title: "CompTIA Network+ N10-009: wybór tras i przełączanie bramy · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009."
+description: "Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009. Sprawdź kolejki QoS."
 genre: ["Technologia", "Tworzenie sieci", "Routing", "Protokoły sieciowe", "Zarządzanie siecią", "Routing dynamiczny", "Routing statyczny", "Zarządzanie przepustowością", "Jakość usług", "Urządzenia sieciowe"]
 tags: ["technologie routingu", "protokoły routingu dynamicznego", "RIP", "OSPF", "EIGRP", "BGP", "stan łącza", "wektor odległości", "hybrydowe protokoły routingu", "routing statyczny", "trasy domyślne", "odległość administracyjna", "Routing zewnętrzny", "routing wewnętrzny", "czas na życie", "Zarządzanie przepustowością", "kształtowanie ruchu", "jakość usług", "urządzenia sieciowe", "routery", "przełączniki", "firewalle", "load balancery", "punkty dostępu", "optymalizacja sieci", "wydajność sieci", "bezpieczeństwo sieci", "architektura sieci", "ruch sieciowy"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ Kształtowanie ruchu to technika wykorzystywana do kontrolowania szybkości tran
 ### Jakość usług (QoS)
 
 Quality of Service (QoS) odnosi się do zdolności sieci do nadawania priorytetów i przydzielania zasobów różnym typom ruchu w oparciu o ich znaczenie i wymagania. Mechanizmy QoS, takie jak priorytetyzacja ruchu, alokacja przepustowości i zarządzanie przeciążeniami, pomagają zapewnić optymalną wydajność dla aplikacji działających w czasie rzeczywistym, takich jak głos i wideo.
+
+### Sprawdź opóźnienie w kolejce wyjściowej {#verify-egress-queue-delay}
+
+Podczas tworzenia kopii zapasowej rośnie opóźnienie połączeń głosowych i zapełnia się kolejka wyjściowa łącza oddziału. Zapisy routingu przed kopiowaniem i w jego trakcie wskazują ten sam następny węzeł.
+
+Porównaj opóźnienie i utratę pakietów według klas w obu okresach. Przy działającej kopii sprawdź w laboratorium priorytet dla dozwolonego ruchu głosowego. Zapisz opóźnienie rozmów, szybkość kopiowania, odrzucenia w kolejce i następny węzeł.
 
 ## Porównanie i rozmieszczenie urządzeń
 

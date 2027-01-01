@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : choix des routes et basculement de passerelle"
+title: "CompTIA Network+ N10-009 : choix des routes et basculement de passerelle · QoS"
 date: 2023-07-07
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Comparez la préférence des routes, le préfixe le plus long et le basculement de passerelle. Vérifiez OSPF pour N10-009."
+description: "Comparez la préférence des routes, le préfixe le plus long et le basculement de passerelle. Vérifiez OSPF pour N10-009. Vérifiez les files QoS."
 genre: ["Technologie", "Mise en réseau", "Routage", "Protocoles de réseau", "Gestion du réseau", "Routage dynamique", "Routage statique", "Gestion de la bande passante", "Qualité du service", "Dispositifs de réseau"]
 tags: ["technologies de routage", "les protocoles de routage dynamique", "RIP", "OSPF", "EIGRP", "BGP", "état du lien", "vecteur de distance", "protocoles de routage hybrides", "routage statique", "routes par défaut", "distance administrative", "routage extérieur", "routage intérieur", "le temps de vivre", "gestion de la bande passante", "mise en forme du trafic", "la qualité du service", "dispositifs de réseau", "routeurs", "interrupteurs", "pare-feu", "équilibreurs de charge", "points d'accès", "optimisation du réseau", "performance du réseau", "sécurité des réseaux", "architecture du réseau", "le trafic sur le réseau"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -91,6 +91,12 @@ La mise en forme du trafic est une technique utilisée pour contrôler le taux d
 ### Qualité de service (QoS)
 
 La qualité de service (QoS) désigne la capacité d'un réseau à hiérarchiser et à allouer des ressources à différents types de trafic en fonction de leur importance et de leurs besoins. Les mécanismes de QoS, tels que la priorisation du trafic, l'allocation de la bande passante et la gestion de la congestion, contribuent à garantir des performances optimales pour les applications en temps réel telles que la voix et la vidéo.
+
+### Vérifier le délai de la file de sortie {#verify-egress-queue-delay}
+
+Pendant une sauvegarde, le délai des appels augmente et la file de sortie de la liaison de l’agence se remplit. Les relevés de routage indiquent le même prochain saut avant et pendant la sauvegarde.
+
+Comparez le délai et la perte de paquets par classe sur les deux périodes. Testez en laboratoire la priorité du trafic vocal autorisé pendant la sauvegarde. Notez le délai des appels, le débit de sauvegarde, les rejets dans la file et le prochain saut.
 
 ## Comparaison et placement des dispositifs
 
