@@ -69,6 +69,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 ### [serviços de rede, retransmissão DHCP e recuperação do DNS](/network-plus/network-services-connectivity-options-architecture/) {#serviços-de-rede-opções-de-conectividade-e-arquitetura}
 
 - Exploração dos serviços DHCP, DNS e NTP e de suas funcionalidades
+- [Comparar os registros do cliente, do retransmissor e do servidor após uma falha de concessão DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Entendimento da arquitetura básica de redes corporativas e de datacenter
 - Resumo dos conceitos de nuvem e das opções de conectividade
 - Explicação dos diferentes tipos de conexão em redes de armazenamento

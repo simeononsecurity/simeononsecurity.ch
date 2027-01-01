@@ -69,6 +69,7 @@ coverCaption: "助力你的网络职业生涯"
 ### [网络服务、DHCP 中继与 DNS 恢复](/network-plus/network-services-connectivity-options-architecture/) {#网络服务连接选项与架构}
 
 - 探讨 DHCP、DNS 与 NTP 服务及其功能
+- [对照客户端、中继和服务器的记录，定位 DHCP 租约获取失败的位置](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - 理解基本的企业与数据中心网络架构
 - 概述云概念与连接选项
 - 讲解存储区域网络中的不同连接类型

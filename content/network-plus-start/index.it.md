@@ -69,6 +69,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 ### [Servizi di rete, relay DHCP e ripristino DNS](/network-plus/network-services-connectivity-options-architecture/) {#servizi-di-rete-opzioni-di-connettività-e-architettura}
 
 - Esplorazione dei servizi DHCP, DNS e NTP e delle loro funzionalità
+- [Confrontare le evidenze di client, relay e server quando il lease DHCP non arriva](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Comprensione dell'architettura di rete aziendale e dei datacenter di base
 - Sintesi dei concetti cloud e delle opzioni di connettività
 - Spiegazione dei diversi tipi di connessione nelle storage area network

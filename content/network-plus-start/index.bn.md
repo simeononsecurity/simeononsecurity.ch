@@ -69,6 +69,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 ### [নেটওয়ার্ক সেবা, DHCP রিলে ও DNS পুনরুদ্ধার](/network-plus/network-services-connectivity-options-architecture/) {#নটওযরক-সব-সযগর-বকলপ-ও-আরকটকচর}
 
 - DHCP, DNS ও NTP সেবা এবং তাদের কাজ পর্যালোচনা
+- [DHCP লিজের ত্রুটি খুঁজতে ক্লায়েন্ট, রিলে ও সার্ভারের প্রমাণ তুলনা](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - মৌলিক কর্পোরেট ও ডেটাসেন্টার নেটওয়ার্ক আর্কিটেকচার বোঝা
 - ক্লাউড ধারণা ও সংযোগের বিকল্প সারসংক্ষেপ
 - স্টোরেজ এরিয়া নেটওয়ার্কে বিভিন্ন সংযোগ ধরন ব্যাখ্যা

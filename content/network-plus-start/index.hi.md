@@ -69,6 +69,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 ### [नेटवर्क सेवाएँ, DHCP रिले और DNS बहाली](/network-plus/network-services-connectivity-options-architecture/) {#नटवरक-सवए-कनकटवट-वकलप-और-आरकटकचर}
 
 - DHCP, DNS और NTP सेवाओं तथा उनके कार्यों की जाँच
+- [DHCP लीज़ विफल होने पर क्लाइंट, रिले और सर्वर के प्रमाणों की तुलना](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - बुनियादी कॉर्पोरेट और डेटासेंटर नेटवर्क आर्किटेक्चर की समझ
 - क्लाउड अवधारणाओं और कनेक्टिविटी विकल्पों का सार
 - स्टोरेज एरिया नेटवर्क में विभिन्न कनेक्शन प्रकारों की व्याख्या

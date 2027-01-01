@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Przećwicz na potrzeby N10-009 działanie przekaźnika DHCP, widoki DNS, ochronę transferu stref i odzyskiwanie dostępu administracyjnego."
+description: "Ustal przyczynę na podstawie zapisów klienta, przekaźnika i serwera. Przećwicz na potrzeby N10-009 działanie przekaźnika DHCP, widoki DNS, ochronę transferu stref i odzyskiwanie dostępu administracyjnego."
 genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
 tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Rozbuduj [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-
 ### Awaria i przywrócenie działania
 
 Wpisz błędny adres docelowy przekaźnika DHCP. Wykaż brak oferty, popraw adres i odnów dzierżawę klienta.
+
+### Ustal miejsce awarii przydzielania adresu DHCP (cele 3.4 i 5.3) {#locate-failed-dhcp-lease}
+
+PC-A nadal dociera do SRV1 dzięki ważnej dzierżawie DHCP. PC-B uruchamia się bez dzierżawy. Oba porty należą do VLAN 10. W dostarczonych zapisach wskaż pierwszy punkt awarii.
+
+| Obserwacja | Interpretacja |
+|---|---|
+| Komunikat `DHCPDISCOVER` z PC-B dociera do R1 w VLAN 10. | Rozgłoszenie klienta dociera do przekaźnika. |
+| R1 przekazuje żądanie pod błędny adres serwera. | Cel przekaźnika różni się od adresu SRV1 w konfiguracji bazowej. |
+| SRV1 nie rejestruje żądania z PC-B. Pula `USERS` ma siedem wolnych adresów. | Awaria występuje przed przydzieleniem adresu przez SRV1. |
+
+Przywróć SRV1 jako cel przekaźnika w laboratorium. Rozpocznij nową wymianę DHCP na PC-B. Zapisz cztery komunikaty (DORA). Porównaj przydzielony adres, prefiks, bramę i serwer DNS z planem sieci. Działające połączenie PC-A potwierdza usługę wyłącznie dla tego klienta.
+
+[Przydzielanie adresów przez DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Wynik do oddania i warunek zaliczenia
 

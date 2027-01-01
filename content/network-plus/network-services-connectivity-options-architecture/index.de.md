@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Üben Sie für N10-009 DHCP-Relay, getrennte DNS-Sichten, geschützte Zonentransfers und die Wiederherstellung des Verwaltungszugangs."
+description: "Grenzen Sie den Fehler anhand der Daten von Client, Relay und Server ein. Üben Sie für N10-009 DHCP-Relay, getrennte DNS-Sichten, geschützte Zonentransfers und die Wiederherstellung des Verwaltungszugangs."
 genre: ["Technologie", "Vernetzung", "Konnektivität", "Datenaustausch", "Netzarchitektur", "Cloud Computing", "Netzdienste", "DNS", "DHCP", "NTP"]
 tags: ["Netzdienste", "Konnektivitätsoptionen", "Architektur", "DHCP", "DNS", "NTP", "Unternehmensnetzwerk", "Netzwerk des Rechenzentrums", "Cloud-Konzepte", "Konnektivität", "dreistufige Architektur", "Software-definiertes Netzwerk", "Wirbelsäule und Blattarchitektur", "Verkehrsströme", "Zweigstelle", "On-Premises Datacenter", "Kolokation", "Storage Area Networks", "Fibre Channel über Ethernet", "iSCSI", "DHCP erforschen", "DNS verstehen", "Netzwerk-Zeitsynchronisation", "Unternehmensnetzarchitektur", "Cloud-Konnektivitätsoptionen", "dreistufige Netzarchitektur", "Vorteile von Software-definierten Netzwerken", "Architektur des Wirbelsäulen- und Blattnetzes", "Cloud-Konnektivität für Zweigstellen", "Arten von Speichernetzwerken"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Ergänzen Sie die [gemeinsame Topologie](/network-plus-start/#aufbauendes-n10-00
 ### Fehler und Wiederherstellung
 
 Tragen Sie ein falsches Ziel im DHCP-Relay ein. Belegen Sie das fehlende Angebot, korrigieren Sie das Ziel und erneuern Sie die Client-Lease.
+
+### Fehler bei der DHCP-Adressvergabe eingrenzen (Ziele 3.4 und 5.3) {#locate-failed-dhcp-lease}
+
+PC-A erreicht SRV1 noch mit einer gültigen DHCP-Lease. PC-B startet ohne Lease. Beide Ports gehören zu VLAN 10. Bestimmen Sie anhand der vorgegebenen Aufzeichnungen, an welcher Stelle die Adressvergabe zuerst scheitert.
+
+| Beobachtung | Auswertung |
+|---|---|
+| Der `DHCPDISCOVER` von PC-B erreicht R1 über VLAN 10. | Der Broadcast des Clients erreicht das Relay. |
+| R1 leitet die Anfrage an eine falsche Serveradresse weiter. | Das Relay-Ziel weicht von der vorgesehenen Adresse von SRV1 ab. |
+| SRV1 erfasst keine Anfrage von PC-B. Im Pool `USERS` sind sieben Adressen frei. | Der Fehler tritt vor der Adressvergabe durch SRV1 auf. |
+
+Stellen Sie im Labor SRV1 als Relay-Ziel wieder her. Starten Sie auf PC-B einen neuen DHCP-Austausch. Protokollieren Sie die vier Nachrichten (DORA) und vergleichen Sie Adresse, Präfix, Gateway und DNS-Server mit dem Netzplan. Die funktionierende Verbindung von PC-A bestätigt nur den Dienst für diesen Client.
+
+[DHCP-Adressvergabe, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Abgabe und Bestehensgrenze
 

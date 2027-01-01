@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practica la retransmisión DHCP, las vistas DNS, la protección de transferencias de zona y la recuperación de acceso para N10-009."
+description: "Diagnostica fallos de concesión con pruebas del cliente, el agente y el servidor. Practica la retransmisión DHCP, las vistas DNS, la protección de transferencias de zona y la recuperación de acceso para N10-009."
 genre: ["Tecnología", "Red", "Conectividad", "Intercambio de datos", "Arquitectura de red", "Computación en nube", "Servicios de red", "DNS", "DHCP", "NTP"]
 tags: ["servicios de red", "opciones de conectividad", "arquitectura", "DHCP", "DNS", "NTP", "red corporativa", "red de centros de datos", "conceptos de nube", "conectividad", "arquitectura de tres niveles", "redes definidas por software", "arquitectura de la columna vertebral y de las hojas", "flujos de tráfico", "sucursal", "centro de datos local", "colocación", "redes de área de almacenamiento", "Canal de fibra sobre Ethernet", "iSCSI", "explorando DHCP", "Comprender el DNS", "sincronización horaria en red", "arquitectura de redes corporativas", "opciones de conectividad en la nube", "arquitectura de red de tres niveles", "ventajas de las redes definidas por software", "arquitectura de la red troncal y de la red de hojas", "conectividad en la nube para sucursales", "tipos de redes de área de almacenamiento"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Amplía la [topología compartida](/network-plus-start/#laboratorio-progresivo-n
 ### Fallo y recuperación
 
 Configura una dirección de destino incorrecta en el agente DHCP. Demuestra que no llega la oferta, corrige el destino y renueva la concesión del cliente.
+
+### Localizar el fallo de una concesión DHCP (objetivos 3.4 y 5.3) {#locate-failed-dhcp-lease}
+
+PC-A aún llega a SRV1 con una concesión DHCP vigente. PC-B empieza sin concesión. Ambos puertos pertenecen a la VLAN 10. Usa estos registros para localizar el primer punto de fallo.
+
+| Observación | Interpretación |
+|---|---|
+| El mensaje `DHCPDISCOVER` de PC-B llega a R1 por la VLAN 10. | La difusión del cliente llega al agente de retransmisión. |
+| R1 reenvía la solicitud a una dirección de servidor incorrecta. | El destino del agente difiere de la dirección de SRV1 en la configuración de referencia. |
+| SRV1 no registra solicitudes de PC-B. El grupo `USERS` tiene siete direcciones libres. | El fallo ocurre antes de que SRV1 asigne una dirección. |
+
+Restablece SRV1 como destino del agente en el laboratorio. Inicia un intercambio nuevo en PC-B. Registra el descubrimiento, la oferta, la solicitud y la confirmación (DORA). Compara la dirección, el prefijo, la puerta de enlace y el servidor DNS con el plan del laboratorio. La conexión de PC-A solo confirma que ese equipo sigue teniendo servicio.
+
+[Asignación de direcciones por DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Entrega y criterio de aprobación
 

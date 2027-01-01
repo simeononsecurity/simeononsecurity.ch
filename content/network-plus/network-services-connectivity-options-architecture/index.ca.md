@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practica el relé DHCP, el DNS amb vistes i transferències protegides, els serveis de temps i la recuperació de l’accés per a N10-009."
+description: "Diagnostica l’error amb evidències del client, el relé i el servidor. Practica el relé DHCP, el DNS amb vistes i transferències protegides, els serveis de temps i la recuperació de l’accés per a N10-009."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Serveis de xarxa", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Amplia la [topologia compartida del curs](/network-plus-start/#laboratori-progre
 ### Introducció de la fallada i recuperació
 
 Apunta el relé DHCP a una adreça incorrecta. Demostra que no hi ha oferta, corregeix l’adreça i renova la concessió del client.
+
+### Localitza on falla una concessió DHCP (objectius 3.4 i 5.3) {#locate-failed-dhcp-lease}
+
+PC-A encara arriba a SRV1 amb una concessió DHCP vigent. PC-B comença sense concessió. Tots dos ports són a la VLAN 10. Fes servir aquests registres per localitzar el primer punt de fallada.
+
+| Observació | Interpretació |
+|---|---|
+| El `DHCPDISCOVER` de PC-B arriba a R1 per la VLAN 10. | La difusió del client arriba al relé. |
+| R1 reenvia la petició a una adreça de servidor incorrecta. | La destinació del relé difereix de l’adreça de SRV1 a la configuració de referència. |
+| SRV1 no registra cap petició de PC-B. El grup `USERS` té set adreces lliures. | La fallada es produeix abans que SRV1 assigni una adreça. |
+
+Torna a configurar SRV1 com a destinació del relé al laboratori. Inicia un intercanvi nou a PC-B. Registra la descoberta, l’oferta, la petició i la confirmació (DORA). Compara l’adreça, el prefix, la passarel·la i el servidor DNS amb el pla de xarxa. La connexió de PC-A només acredita el servei d’aquest equip.
+
+[Assignació d’adreces amb DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Lliurament i criteri de superació
 

@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Oefen voor N10-009 met DHCP-relay, verschillende DNS-weergaven, beveiligde zoneoverdrachten en herstel van beheerstoegang."
+description: "Bepaal de oorzaak aan de hand van gegevens van client, relay en server. Oefen voor N10-009 met DHCP-relay, verschillende DNS-weergaven, beveiligde zoneoverdrachten en herstel van beheerstoegang."
 genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
 tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Breid de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) uit in
 ### Storing en herstel
 
 Stel een fout doeladres in op de DHCP-relay. Toon aan dat er geen aanbod binnenkomt, herstel het adres en vernieuw de lease van de client.
+
+### Bepaal waar de DHCP-toewijzing faalt (doelen 3.4 en 5.3) {#locate-failed-dhcp-lease}
+
+PC-A bereikt SRV1 nog met een geldige DHCP-lease. PC-B start zonder lease. Beide poorten horen bij VLAN 10. Gebruik de gegeven registraties om de eerste fout in het proces te vinden.
+
+| Waarneming | Interpretatie |
+|---|---|
+| Het bericht `DHCPDISCOVER` van PC-B bereikt R1 op VLAN 10. | De broadcast van de client bereikt de relay. |
+| R1 stuurt het verzoek door naar een onjuist serveradres. | De bestemming van de relay wijkt af van het adres van SRV1 in de basisconfiguratie. |
+| SRV1 registreert geen verzoek van PC-B. In de pool `USERS` zijn zeven adressen vrij. | De toewijzing faalt voordat SRV1 een adres uitdeelt. |
+
+Herstel SRV1 als bestemming van de relay in het lab. Start een nieuwe DHCP-uitwisseling op PC-B. Leg de vier berichten (DORA) vast. Vergelijk het adres, de prefix, de gateway en de DNS-server met het netwerkplan. De werkende verbinding van PC-A toont alleen aan dat die client nog toegang heeft.
+
+[Adrestoewijzing met DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Inleveren en slaagcriterium
 

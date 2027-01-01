@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Pratique a retransmissão DHCP, DNS com visões distintas, transferência protegida de zonas e recuperação de acesso para N10-009."
+description: "Diagnostique a falha com registros do cliente, do retransmissor e do servidor. Pratique a retransmissão DHCP, DNS com visões distintas, transferência protegida de zonas e recuperação de acesso para N10-009."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Serviços de rede", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Amplie a [topologia compartilhada do curso](/network-plus-start/#laboratório-pr
 ### Introdução da falha e recuperação
 
 Aponte o retransmissor DHCP para um endereço errado. Demonstre a ausência da oferta, corrija o endereço e renove a concessão do cliente.
+
+### Localizar a falha na concessão DHCP (objetivos 3.4 e 5.3) {#locate-failed-dhcp-lease}
+
+PC-A ainda acessa SRV1 com uma concessão DHCP válida. PC-B começa sem concessão. As duas portas pertencem à VLAN 10. Use os registros fornecidos para localizar o primeiro ponto de falha.
+
+| Observação | Interpretação |
+|---|---|
+| O `DHCPDISCOVER` de PC-B chega a R1 na VLAN 10. | A difusão do cliente chega ao retransmissor. |
+| R1 encaminha a solicitação para um endereço de servidor incorreto. | O destino do retransmissor difere do endereço de SRV1 na configuração de referência. |
+| SRV1 não registra uma solicitação de PC-B. O conjunto `USERS` tem sete endereços livres. | A falha ocorre antes de SRV1 alocar um endereço. |
+
+Restaure SRV1 como destino do retransmissor no laboratório. Inicie uma nova troca em PC-B. Registre a descoberta, a oferta, a solicitação e a confirmação (DORA). Compare endereço, prefixo, gateway e servidor DNS com o plano do laboratório. A conexão de PC-A confirma o serviço apenas para esse cliente.
+
+[Atribuição de endereços por DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Entrega e critério de aprovação
 

@@ -69,6 +69,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 ### [Netzwerkdienste, DHCP-Relay und DNS-Wiederherstellung](/network-plus/network-services-connectivity-options-architecture/) {#netzwerkdienste-konnektivitätsoptionen-und-architektur}
 
 - DHCP-, DNS- und NTP-Dienste und ihre Funktionen erkunden
+- [Bei einem DHCP-Fehler die Daten von Client, Relay und Server vergleichen](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Grundlegende Unternehmens- und Rechenzentrumsarchitektur verstehen
 - Cloud-Konzepte und Konnektivitätsoptionen zusammenfassen
 - Verschiedene Verbindungstypen in Storage Area Networks erklären

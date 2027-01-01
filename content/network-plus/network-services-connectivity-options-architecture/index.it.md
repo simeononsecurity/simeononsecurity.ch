@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Per N10-009, esercitati con il relay DHCP, le viste DNS, i trasferimenti di zona protetti e il ripristino dell’accesso di gestione."
+description: "Individua il guasto usando le evidenze del client, del relay e del server. Per N10-009, esercitati con il relay DHCP, le viste DNS, i trasferimenti di zona protetti e il ripristino dell’accesso di gestione."
 genre: ["Tecnologia", "Collegamento in rete", "Connettività", "Scambio di dati", "Architettura di rete", "Cloud Computing", "Servizi di rete", "DNS", "DHCP", "NTP"]
 tags: ["servizi di rete", "Opzioni di connettività", "architettura", "DHCP", "DNS", "NTP", "rete aziendale", "rete di data center", "concetti di cloud", "connettività", "architettura a tre livelli", "rete definita dal software", "architettura della colonna vertebrale e delle foglie", "flussi di traffico", "filiale", "centro dati on-premises", "colocazione", "reti di archiviazione", "Fibre Channel su Ethernet", "iSCSI", "esplorare il DHCP", "capire il DNS", "sincronizzazione dell'ora di rete", "architettura di rete aziendale", "opzioni di connettività cloud", "architettura di rete a tre livelli", "vantaggi della rete definita dal software", "architettura di rete spine e foglie", "connettività cloud per le filiali", "tipi di reti di storage area"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Estendi la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n1
 ### Guasto e ripristino
 
 Imposta nel relay DHCP un indirizzo errato. Mostra l’assenza dell’offerta, correggi l’indirizzo e rinnova il lease del client.
+
+### Individuare il guasto nell’assegnazione DHCP (obiettivi 3.4 e 5.3) {#locate-failed-dhcp-lease}
+
+PC-A raggiunge ancora SRV1 con un lease DHCP valido. PC-B parte senza lease. Entrambe le porte appartengono alla VLAN 10. Individua il primo punto di guasto con i registri forniti.
+
+| Osservazione | Interpretazione |
+|---|---|
+| Il messaggio `DHCPDISCOVER` di PC-B raggiunge R1 sulla VLAN 10. | Il broadcast del client arriva al relay. |
+| R1 inoltra la richiesta a un indirizzo di server errato. | La destinazione del relay differisce dall’indirizzo di SRV1 nella configurazione di riferimento. |
+| SRV1 non registra richieste da PC-B. Nel gruppo `USERS` ci sono sette indirizzi liberi. | Il guasto si verifica prima che SRV1 assegni un indirizzo. |
+
+Ripristina SRV1 come destinazione del relay nel laboratorio. Avvia un nuovo scambio su PC-B. Registra scoperta, offerta, richiesta e conferma (DORA). Confronta indirizzo, prefisso, gateway e server DNS con il piano di rete. La connessione di PC-A conferma il servizio solo per quel client.
+
+[Assegnazione degli indirizzi tramite DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Consegna e criterio di superamento
 

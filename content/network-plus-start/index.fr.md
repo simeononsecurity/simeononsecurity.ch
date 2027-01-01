@@ -69,6 +69,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 ### [Services réseau, relais DHCP et rétablissement du DNS](/network-plus/network-services-connectivity-options-architecture/) {#services-réseau-options-de-connectivité-et-architecture}
 
 - Exploration des services DHCP, DNS et NTP et de leurs fonctionnalités
+- [Comparer les traces du client, du relais et du serveur lors d’un échec d’attribution DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Compréhension de l'architecture réseau de base en entreprise et en centre de données
 - Synthèse des concepts cloud et des options de connectivité
 - Explication des différents types de connexion dans les réseaux de stockage

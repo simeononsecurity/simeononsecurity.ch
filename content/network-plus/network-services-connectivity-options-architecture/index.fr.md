@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Préparez le N10-009 avec le relais DHCP, les vues DNS, les transferts de zone protégés et le rétablissement de l’accès d’administration."
+description: "Localisez la panne à partir des traces du client, du relais et du serveur. Préparez le N10-009 avec le relais DHCP, les vues DNS, les transferts de zone protégés et le rétablissement de l’accès d’administration."
 genre: ["Technologie", "Mise en réseau", "Connectivité", "Échange de données", "Architecture du réseau", "Informatique en nuage", "Services de réseau", "DNS", "DHCP", "NTP"]
 tags: ["services de réseau", "options de connectivité", "l'architecture", "DHCP", "DNS", "NTP", "réseau d'entreprise", "réseau de centres de données", "concepts de nuages", "connectivité", "architecture à trois niveaux", "réseau défini par logiciel", "architecture de la colonne vertébrale et des feuilles", "les flux de trafic", "succursale", "on-premises datacenter", "colocation", "réseaux de stockage", "Fibre Channel sur Ethernet", "iSCSI", "explorer le DHCP", "comprendre les DNS", "synchronisation de l'heure du réseau", "architecture des réseaux d'entreprise", "options de connectivité au nuage", "architecture de réseau à trois niveaux", "avantages des réseaux définis par logiciel", "l'architecture des réseaux de type spine et leaf (épine dorsale et feuille)", "connectivité en nuage pour les succursales", "les types de réseaux de stockage"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Prolongez la [topologie commune](/network-plus-start/#laboratoire-progressif-n10
 ### Panne et rétablissement
 
 Indiquez une mauvaise adresse au relais DHCP. Montrez l’absence d’offre, corrigez l’adresse et renouvelez le bail du client.
+
+### Localiser un échec d’attribution DHCP (objectifs 3.4 et 5.3) {#locate-failed-dhcp-lease}
+
+PC-A atteint encore SRV1 avec un bail DHCP valide. PC-B démarre sans bail. Les deux ports appartiennent au VLAN 10. À l’aide de ces relevés, repérez le premier point de défaillance.
+
+| Observation | Interprétation |
+|---|---|
+| Le message `DHCPDISCOVER` de PC-B parvient à R1 sur le VLAN 10. | Le relais reçoit la diffusion du client. |
+| R1 transmet la demande à une mauvaise adresse de serveur. | La destination du relais diffère de l’adresse de SRV1 dans la configuration de référence. |
+| SRV1 ne consigne aucune demande de PC-B. La plage `USERS` compte sept adresses libres. | L’échec précède l’attribution d’une adresse par SRV1. |
+
+Rétablissez SRV1 comme destination du relais dans le laboratoire. Lancez un nouvel échange sur PC-B. Consignez la découverte, l’offre, la demande et l’accusé de réception (DORA). Comparez l’adresse, le préfixe, la passerelle et le serveur DNS au plan réseau. La connexion de PC-A confirme seulement que ce poste bénéficie encore du service.
+
+[Attribution d’adresses par DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Travail à remettre et critère de réussite
 

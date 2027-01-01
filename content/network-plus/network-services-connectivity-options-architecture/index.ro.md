@@ -4,7 +4,7 @@ date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Exersează pentru N10-009 releul DHCP, vederile DNS, transferurile de zonă protejate și restabilirea accesului de administrare."
+description: "Localizează eroarea pe baza înregistrărilor clientului, releului și serverului. Exersează pentru N10-009 releul DHCP, vederile DNS, transferurile de zonă protejate și restabilirea accesului de administrare."
 genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
 tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -231,6 +231,20 @@ Extinde [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) î
 ### Defecțiune și remediere
 
 Configurează o adresă greșită la releul DHCP. Arată că oferta lipsește, corectează adresa și reînnoiește concesiunea clientului.
+
+### Localizează cauza unei atribuiri DHCP eșuate (obiectivele 3.4 și 5.3) {#locate-failed-dhcp-lease}
+
+PC-A ajunge încă la SRV1 cu o adresă DHCP a cărei perioadă de închiriere este activă. PC-B pornește fără adresă atribuită. Ambele porturi fac parte din VLAN 10. Localizează primul punct de întrerupere din înregistrările oferite.
+
+| Observație | Interpretare |
+|---|---|
+| Mesajul `DHCPDISCOVER` de la PC-B ajunge la R1 pe VLAN 10. | Mesajul de difuzare al clientului ajunge la releu. |
+| R1 trimite solicitarea la o adresă greșită de server. | Destinația releului diferă de adresa SRV1 din configurația de referință. |
+| SRV1 nu înregistrează nicio solicitare de la PC-B. Grupul `USERS` are șapte adrese libere. | Eroarea apare înainte ca SRV1 să atribuie o adresă. |
+
+Restabilește SRV1 ca destinație a releului din laborator. Pornește un schimb nou pe PC-B. Înregistrează descoperirea, oferta, cererea și confirmarea (DORA). Compară adresa, prefixul, gateway-ul și serverul DNS cu planul de rețea. Conexiunea funcțională a lui PC-A confirmă serviciul doar pentru acel client.
+
+[Atribuirea adreselor prin DHCP, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Livrabil și criteriu de promovare
 

@@ -69,6 +69,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 ### [Netwerkdiensten, DHCP-relay en DNS-herstel](/network-plus/network-services-connectivity-options-architecture/) {#netwerkdiensten-connectiviteitsopties-en-architectuur}
 
 - Verkenning van DHCP-, DNS- en NTP-diensten en hun werking
+- [Vergelijk bij een mislukte DHCP-toewijzing de gegevens van client, relay en server](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Basisarchitectuur van bedrijfs- en datacenternetwerken
 - Samenvatting van cloudconcepten en connectiviteitsopties
 - Verschillende verbindingstypen in storage area networks

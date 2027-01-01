@@ -69,6 +69,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 ### [Servicii de rețea, releu DHCP și restabilirea DNS](/network-plus/network-services-connectivity-options-architecture/) {#servicii-de-rețea-opțiuni-de-conectivitate-și-arhitectură}
 
 - Explorarea serviciilor DHCP, DNS și NTP și a funcționalității lor
+- [Compararea înregistrărilor clientului, releului și serverului la o atribuire DHCP eșuată](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Înțelegerea arhitecturii de rețea de bază pentru companii și centre de date
 - Rezumatul conceptelor de cloud și al opțiunilor de conectivitate
 - Explicarea diferitelor tipuri de conexiuni în rețelele de stocare

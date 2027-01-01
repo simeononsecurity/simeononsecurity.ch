@@ -69,6 +69,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 ### [Usługi sieciowe, przekaźnik DHCP i przywracanie DNS](/network-plus/network-services-connectivity-options-architecture/) {#usługi-sieciowe-opcje-łączności-i-architektura}
 
 - Poznanie usług DHCP, DNS i NTP oraz ich działania
+- [Porównanie zapisów klienta, przekaźnika i serwera przy nieudanej dzierżawie DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - Zrozumienie podstawowej architektury sieci korporacyjnej i centrów danych
 - Podsumowanie koncepcji chmury i opcji łączności
 - Wyjaśnienie typów połączeń w sieciach pamięci masowej

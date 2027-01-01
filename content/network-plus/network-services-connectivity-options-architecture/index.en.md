@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Services, Relay and DNS Recovery"
+title: "CompTIA Network+ N10-009: Network Services, DHCP Relay and DNS Recovery"
 date: 2023-07-04
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practice N10-009 DHCP relay and leases, DNS views and protected transfers, time services, and management recovery."
+description: "Diagnose failed DHCP leases using client, relay, and server evidence. Practice DNS views, protected transfers, time services, and management recovery for N10-009."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Services", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -232,6 +232,20 @@ This checkpoint extends the [shared course topology](/network-plus-start/#progre
 ### Fault injection and recovery
 
 Point DHCP relay to a wrong address. Prove the missing offer, repair it, and renew the client lease.
+
+### Locate a failed DHCP lease (objectives 3.4 and 5.3) {#locate-failed-dhcp-lease}
+
+PC-A still reaches SRV1 on an unexpired DHCP lease. PC-B starts without a lease. Both ports belong to VLAN 10. Use these supplied records to locate the first failure.
+
+| Observation | Interpretation |
+|---|---|
+| PC-B’s `DHCPDISCOVER` reaches R1 on VLAN 10. | The client broadcast reaches the relay. |
+| R1 forwards the request to the wrong server address. | The relay’s destination differs from SRV1 in the baseline. |
+| SRV1 records no request from PC-B. The `USERS` pool has seven free addresses. | The failure occurs before SRV1 allocates an address. |
+
+Restore the helper destination to SRV1 in the lab. Start a fresh exchange on PC-B. Record Discover, Offer, Request, and Acknowledgment (DORA), then compare the assigned address, prefix, gateway, and DNS server with the lab plan. PC-A’s working connection shows only that PC-A still has service.
+
+[DHCP address allocation, RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1)
 
 ### Deliverable and pass gate
 
