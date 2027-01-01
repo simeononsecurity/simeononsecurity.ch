@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Fundamentos de IA e verificação de fontes"
+title: "CompTIA SecAI+ CY0-001: Fundamentos de IA e verificação de procedência"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Revise os fundamentos de IA para SecAI+ CY0-001. Compare a versão do documento recuperado com a versão aprovada no laboratório de liberação."
+description: "Verifique as revisões das fontes recuperadas e avalie o que um registro assinado demonstra sobre a procedência da mídia."
 genre: ["Curso CompTIA SecAI+", "Conceitos de IA", "Aprendizado de Máquina", "Aprendizado Profundo", "Grandes Modelos de Linguagem", "IA Generativa", "Gestão de Dados", "Segurança de IA", "CY0-001", "Inteligência Artificial"]
 tags: ["CompTIA SecAI+", "CY0-001", "aprendizado de máquina", "aprendizado profundo", "transformers", "IA generativa", "grandes modelos de linguagem", "pequenos modelos de linguagem", "engenharia de prompt", "prompts de sistema", "ajuste fino", "quantização", "poda", "geração aumentada por recuperação", "embeddings", "armazenamento vetorial", "linhagem de dados", "procedência de dados", "integridade de dados", "ciclo de vida de IA", "humano no circuito", "fundamentos de IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Para manter as saídas precisas e atuais, você fundamenta um modelo em conhecim
 - **Armazenamento vetorial** é um banco de dados de embeddings que permite busca rápida por similaridade para encontrar o conteúdo mais relevante para uma consulta.
 - **Marca d'água** insere um marcador oculto e detectável para identificar conteúdo gerado por IA ou criar uma impressão digital de um modelo.
 
-**O que indica a ausência de marca d'água (1.2)?** Um detector não encontra a marca em uma cópia compactada de um vídeo de treinamento. Registre “marca não detectada” e solicite o original e o registro de procedência. Um gerador fora do esquema de marcação ou uma falha de detecção daria o mesmo resultado. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica como a edição afeta a detecção.
+**O que indica a ausência de marca d'água (1.2)?** Um detector não encontra a marca em uma cópia compactada de um vídeo de treinamento. Registre “marca não detectada” e solicite o original e o registro de procedência. Um gerador fora do esquema de marcação ou uma falha de detecção daria o mesmo resultado. [Orientação do NIST sobre procedência assinada](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica como a edição afeta a detecção.
 
 *O RAG reduz alucinações ao dar fatos ao modelo para citar, mas os documentos recuperados viram uma nova superfície de ataque. Documentos de origem envenenados entram direto na resposta.*
+
+### Confira o que um registro de procedência assinado demonstra {#verify-signed-media-provenance}
+
+Uma pessoa revisora recebe duas cópias de um vídeo de treinamento sintético. Na cópia A, o validador confirma que o registro de procedência assinado pertence ao arquivo e que o signatário consta na lista de publicadores aprovados. O registro descreve uma cena encenada. A cópia B foi compactada e enviada separadamente. Seu registro de procedência não está disponível.
+
+Para A, documente o vínculo verificado, o signatário aprovado e a descrição da encenação no registro. Para B, deixe a origem sem verificação e solicite o original ou um vínculo documentado com a versão aprovada. Exija evidência independente antes de tratar qualquer cópia como prova de um evento real. [Orientação do NIST sobre procedência assinada](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## O ciclo de vida seguro da IA
 

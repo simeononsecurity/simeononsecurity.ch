@@ -57,6 +57,7 @@ Use the [current SecAI+ certification page](https://www.comptia.org/en-us/certif
 - Apply **prompt engineering**, including system and user prompts, system roles, templates, and zero, one, and multi-shot prompting
 - Manage **data processing for AI**, including cleansing, verification, lineage, provenance, integrity, augmentation, and balancing across structured, semi-structured, and unstructured data
 - Describe **grounding techniques**, including retrieval-augmented generation, embeddings, vector storage, and watermarking
+- [Verify what signed media provenance supports](/secai-plus/basic-ai-concepts/#verify-signed-media-provenance) and identify what evidence the case still needs
 - Secure the **AI life cycle** from business use case through data preparation, deployment, monitoring, and feedback, with human-in-the-loop, oversight, and validation
 
 -----

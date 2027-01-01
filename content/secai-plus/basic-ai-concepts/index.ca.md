@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Fonaments de la IA i verificació de fonts"
+title: "CompTIA SecAI+ CY0-001: Fonaments d’IA i verificació de procedència"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Repassa els fonaments de la IA per a SecAI+ CY0-001. Compara la revisió del document recuperat amb la revisió autoritzada en un exercici de publicació."
+description: "Verifica les revisions recuperades i determina què acredita la procedència signada d’un vídeo."
 genre: ["Curs CompTIA SecAI+", "Conceptes d'IA", "Aprenentatge automàtic", "Aprenentatge profund", "Models de llenguatge grans", "IA generativa", "Gestió de dades", "Seguretat de la IA", "CY0-001", "Intel·ligència artificial"]
 tags: ["CompTIA SecAI+", "CY0-001", "aprenentatge automàtic", "aprenentatge profund", "transformadors", "IA generativa", "models de llenguatge grans", "models de llenguatge petits", "enginyeria de prompts", "prompts de sistema", "ajust fi", "quantització", "poda", "generació augmentada per recuperació", "incrustacions vectorials", "emmagatzematge vectorial", "llinatge de dades", "procedència de dades", "integritat de dades", "cicle de vida de la IA", "humà en el bucle", "fonaments de la IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Per mantenir les sortides exactes i actualitzades, fonamenteu un model en coneix
 - **L'emmagatzematge vectorial** és una base de dades d'incrustacions que permet cerques ràpides per similitud per trobar el contingut més rellevant per a una consulta.
 - **La marca d'aigua** incrusta un senyal oculta i detectable per identificar contingut generat per IA o per fer una empremta d'un model.
 
-**Què indica l'absència d'una marca d'aigua (1.2)?** Un detector no troba la marca en una còpia comprimida d'un vídeo de formació. Anota «marca no detectada» i demana l'original i el registre de procedència. Un generador aliè al sistema de marcatge o una errada de detecció donarien el mateix resultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica l'efecte de l'edició sobre la detecció.
+**Què indica l'absència d'una marca d'aigua (1.2)?** Un detector no troba la marca en una còpia comprimida d'un vídeo de formació. Anota «marca no detectada» i demana l'original i el registre de procedència. Un generador aliè al sistema de marcatge o una errada de detecció donarien el mateix resultat. [Guia del NIST sobre procedència signada](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica l'efecte de l'edició sobre la detecció.
 
 *La RAG redueix les al·lucinacions donant al model fets que pot citar, però els documents recuperats esdevenen una nova superfície d'atac. Els documents d'origen enverinats arriben directament a la resposta.*
+
+### Comprova què acredita una procedència signada {#verify-signed-media-provenance}
+
+Una persona revisora rep dues còpies d’un vídeo d’entrenament sintètic. Per a la còpia A, l’eina de verificació confirma que el registre de procedència signat correspon al fitxer i que el signant consta a la llista d’editors aprovats. El registre descriu una escena preparada. La còpia B és una pujada comprimida per separat i no té cap registre de procedència disponible.
+
+Per a A, registra el vincle verificat, el signant aprovat i el caràcter preparat que declara el registre. Per a B, deixa l’origen sense verificar i demana l’original o una relació documentada amb la versió aprovada. Demana proves independents abans de considerar qualsevol dels dos vídeos una prova d’un fet real. [Guia del NIST sobre procedència signada](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## El cicle de vida segur de la IA
 

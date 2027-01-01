@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Fondamentaux de l’IA et vérification des sources"
+title: "CompTIA SecAI+ CY0-001 : Fondamentaux de l’IA et vérification de la provenance"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Révisez les fondamentaux de l’IA pour SecAI+ CY0-001. Vérifiez la version du document récupéré dans un exercice de mise en service."
+description: "Vérifiez les révisions des sources récupérées et les éléments qu’atteste la provenance signée d’un contenu multimédia."
 genre: ["Cours CompTIA SecAI+", "Concepts de l'IA", "Apprentissage automatique", "Apprentissage profond", "Grands modèles de langage", "IA générative", "Gestion des données", "Sécurité de l'IA", "CY0-001", "Intelligence artificielle"]
 tags: ["CompTIA SecAI+", "CY0-001", "apprentissage automatique", "apprentissage profond", "transformeurs", "IA générative", "grands modèles de langage", "petits modèles de langage", "ingénierie des invites", "invites système", "ajustement fin", "quantification", "élagage", "génération augmentée par récupération", "plongements", "stockage vectoriel", "traçabilité des données", "provenance des données", "intégrité des données", "cycle de vie de l'IA", "humain dans la boucle", "fondamentaux de l'IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Pour garder des sorties exactes et à jour, vous ancrez un modèle dans des conn
 - Le **stockage vectoriel** est une base de données de plongements qui permet une recherche de similarité rapide pour trouver le contenu le plus pertinent pour une requête.
 - Le **filigrane** intègre un marqueur caché et détectable pour identifier un contenu généré par IA ou pour marquer un modèle.
 
-**Que signifie l’absence de filigrane (1.2) ?** Un détecteur ne trouve aucune marque dans une copie compressée d’une vidéo de formation. Notez « aucune marque détectée » et demandez l’original et le relevé de provenance. Un générateur hors du dispositif de marquage ou une erreur de détection donnerait le même résultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explique comment les modifications influencent la détection.
+**Que signifie l’absence de filigrane (1.2) ?** Un détecteur ne trouve aucune marque dans une copie compressée d’une vidéo de formation. Notez « aucune marque détectée » et demandez l’original et le relevé de provenance. Un générateur hors du dispositif de marquage ou une erreur de détection donnerait le même résultat. [Guide du NIST sur la provenance signée](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explique comment les modifications influencent la détection.
 
 *Le RAG réduit les hallucinations en donnant au modèle des faits à citer, mais les documents récupérés deviennent une nouvelle surface d'attaque. Des documents sources empoisonnés se retrouvent directement dans la réponse.*
+
+### Vérifier ce qu’atteste une provenance signée {#verify-signed-media-provenance}
+
+Une personne chargée de la revue reçoit deux copies d’une vidéo de formation synthétique. Pour la copie A, l’outil de vérification confirme que le relevé de provenance signé correspond au fichier et que le signataire figure sur la liste des éditeurs autorisés. Le relevé décrit une scène mise en scène. La copie B a été compressée et chargée séparément. Aucun relevé de provenance n’est disponible pour cette copie.
+
+Pour A, consignez le lien vérifié, le signataire autorisé et la mise en scène indiquée dans le relevé. Pour B, laissez la provenance à vérifier et demandez l’original ou un lien documenté avec la version approuvée. Exigez des éléments indépendants avant de considérer l’une des vidéos comme une preuve d’un événement réel. [Guide du NIST sur la provenance signée](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## Le cycle de vie sécurisé de l'IA
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: KI-Grundlagen und Quellenprüfung"
+title: "CompTIA SecAI+ CY0-001: KI-Grundlagen und Herkunftsnachweise"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Lerne die KI-Grundlagen für SecAI+ CY0-001. Vergleiche im Freigabelabor den abgerufenen Stand eines Dokuments mit der freigegebenen Version."
+description: "Prüfe abgerufene Quellrevisionen und bewerte, welche Aussagen ein signierter Herkunftsnachweis für Medien stützt."
 genre: ["CompTIA SecAI+ Kurs", "KI-Konzepte", "Maschinelles Lernen", "Deep Learning", "Große Sprachmodelle", "Generative KI", "Datenverwaltung", "KI-Sicherheit", "CY0-001", "Künstliche Intelligenz"]
 tags: ["CompTIA SecAI+", "CY0-001", "maschinelles Lernen", "Deep Learning", "Transformer", "generative KI", "große Sprachmodelle", "kleine Sprachmodelle", "Prompt-Engineering", "System-Prompts", "Fine-Tuning", "Quantisierung", "Pruning", "retrieval-augmentierte Generierung", "Embeddings", "Vektorspeicher", "Daten-Lineage", "Daten-Provenienz", "Datenintegrität", "KI-Lebenszyklus", "Human-in-the-Loop", "KI-Grundlagen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Damit Ausgaben korrekt und aktuell bleiben, fundierst du ein Modell in vertrauen
 - Ein **Vektorspeicher** ist eine Datenbank aus Embeddings, die schnelle Ähnlichkeitssuche unterstützt, um den relevantesten Inhalt für eine Abfrage zu finden.
 - **Wasserzeichnung** bettet eine verborgene, erkennbare Markierung ein, um KI-generierte Inhalte zu kennzeichnen oder ein Modell zu kennzeichnen.
 
-**Was sagt ein fehlendes Wasserzeichen aus (1.2)?** Ein Detektor findet in der komprimierten Kopie eines Schulungsvideos keine Markierung. Vermerke „keine Markierung erkannt“ und fordere Originaldatei und Herkunftsnachweis an. Ein Generator außerhalb des Markierungssystems oder ein übersehenes Zeichen ergäben denselben Befund. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) erläutert den Einfluss von Bearbeitungen auf die Erkennung.
+**Was sagt ein fehlendes Wasserzeichen aus (1.2)?** Ein Detektor findet in der komprimierten Kopie eines Schulungsvideos keine Markierung. Vermerke „keine Markierung erkannt“ und fordere Originaldatei und Herkunftsnachweis an. Ein Generator außerhalb des Markierungssystems oder ein übersehenes Zeichen ergäben denselben Befund. [NIST-Leitfaden zu signierten Herkunftsnachweisen](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) erläutert den Einfluss von Bearbeitungen auf die Erkennung.
 
 *RAG verringert Halluzinationen, weil das Modell Fakten zum Zitieren erhält. Die abgerufenen Dokumente werden aber zu einer neuen Angriffsfläche. Vergiftete Quelldokumente fließen direkt in die Antwort.*
+
+### Prüfe die Aussage eines signierten Herkunftsnachweises {#verify-signed-media-provenance}
+
+Eine Prüferin erhält zwei Kopien eines synthetischen Schulungsvideos. Bei Kopie A bestätigt das Prüfwerkzeug, dass der signierte Herkunftsnachweis zur Datei gehört. Der Unterzeichner steht auf der Liste freigegebener Herausgeber. Der Nachweis beschreibt eine gestellte Szene. Kopie B wurde separat komprimiert und hochgeladen. Ihr Herkunftsnachweis fehlt.
+
+Dokumentiere für A die bestätigte Bindung, den freigegebenen Unterzeichner und die Angabe zur gestellten Szene. Lasse die Herkunft von B unverifiziert und fordere das Original oder einen dokumentierten Bezug zur freigegebenen Version an. Verlange unabhängige Belege, bevor du eines der Videos als Nachweis eines realen Ereignisses wertest. [NIST-Leitfaden zu signierten Herkunftsnachweisen](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## Der sichere KI-Lebenszyklus
 

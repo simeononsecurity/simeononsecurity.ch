@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Fondamenti di IA e verifica delle fonti"
+title: "CompTIA SecAI+ CY0-001: Fondamenti di IA e verifica della provenienza"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Studia i fondamenti di IA per SecAI+ CY0-001. Confronta la revisione del documento recuperato con quella approvata nell’esercizio di rilascio."
+description: "Verifica le revisioni delle fonti recuperate e valuta quali informazioni sono sostenute da una provenienza firmata."
 genre: ["Corso CompTIA SecAI+", "Concetti di IA", "Machine learning", "Deep learning", "Modelli linguistici di grandi dimensioni", "IA generativa", "Gestione dei dati", "Sicurezza dell'IA", "CY0-001", "Intelligenza artificiale"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformer", "IA generativa", "modelli linguistici di grandi dimensioni", "modelli linguistici di piccole dimensioni", "prompt engineering", "prompt di sistema", "fine-tuning", "quantizzazione", "potatura dei pesi", "generazione aumentata dal recupero", "embedding", "archiviazione vettoriale", "tracciabilità dei dati", "provenienza dei dati", "integrità dei dati", "ciclo di vita dell'IA", "human-in-the-loop", "fondamenti dell'IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Per mantenere gli output accurati e aggiornati, ancori un modello a conoscenze e
 - **L'archiviazione vettoriale** è un database di embedding che supporta una ricerca rapida per similarità per trovare il contenuto più pertinente a una query.
 - **La filigrana digitale (watermarking)** incorpora un marcatore nascosto e rilevabile per identificare contenuti generati dall'IA o per impronta digitale di un modello.
 
-**Cosa indica l'assenza di una filigrana (1.2)?** Un rilevatore non trova la filigrana nella copia compressa di un video di formazione. Annota «filigrana non rilevata» e richiedi l'originale e la documentazione della provenienza. Un generatore estraneo al sistema di marcatura o una mancata rilevazione darebbero lo stesso risultato. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) spiega come le modifiche influiscono sul rilevamento.
+**Cosa indica l'assenza di una filigrana (1.2)?** Un rilevatore non trova la filigrana nella copia compressa di un video di formazione. Annota «filigrana non rilevata» e richiedi l'originale e la documentazione della provenienza. Un generatore estraneo al sistema di marcatura o una mancata rilevazione darebbero lo stesso risultato. [Guida NIST alla provenienza firmata](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) spiega come le modifiche influiscono sul rilevamento.
 
 *Il RAG riduce le allucinazioni dando al modello fatti da citare, ma i documenti recuperati diventano una nuova superficie di attacco. I documenti sorgente avvelenati finiscono dritti nella risposta.*
+
+### Verifica cosa attesta una provenienza firmata {#verify-signed-media-provenance}
+
+Un revisore riceve due copie di un video di addestramento sintetico. Per la copia A, il controllo conferma che il registro di provenienza firmato corrisponde al file e che il firmatario è nell’elenco degli editori autorizzati. Il registro descrive una scena inscenata. La copia B è stata compressa e caricata separatamente e non ha un registro di provenienza disponibile.
+
+Per A, annota il collegamento verificato, il firmatario autorizzato e la scena inscenata dichiarata nel registro. Per B, lascia la provenienza da verificare e richiedi l’originale o un riferimento documentato alla versione approvata. Richiedi prove indipendenti prima di usare uno dei due video come prova di un evento reale. [Guida NIST alla provenienza firmata](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## Il ciclo di vita sicuro dell'IA
 

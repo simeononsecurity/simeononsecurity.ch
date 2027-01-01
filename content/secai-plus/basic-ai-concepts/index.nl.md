@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI-basisbegrippen en broncontrole"
+title: "CompTIA SecAI+ CY0-001: AI-basisbegrippen en herkomstcontrole"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Herhaal de AI-basisbegrippen voor SecAI+ CY0-001. Vergelijk in het vrijgavelab de opgehaalde documentversie met de goedgekeurde versie."
+description: "Controleer opgehaalde bronrevisies en beoordeel welke beweringen door ondertekende herkomstgegevens worden ondersteund."
 genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machine learning", "Deep learning", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "embeddings", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Om uitvoer nauwkeurig en actueel te houden, grondt u een model in betrouwbare ex
 - **Vectoropslag** is een database van embeddings die snel gelijkeniszoeken ondersteunt om de meest relevante inhoud voor een query te vinden.
 - **Watermerken** voegen een verborgen, detecteerbare markering toe om AI-gegenereerde inhoud te identificeren of een model te vingerafdrukken.
 
-**Wat zegt een ontbrekend watermerk (1.2)?** Een detector vindt geen merk in een gecomprimeerde kopie van een trainingsvideo. Noteer ‘geen merk gedetecteerd’ en vraag het origineel en het herkomstbewijs op. Een generator buiten het markeringssysteem of een gemiste detectie levert hetzelfde resultaat op. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) bespreekt de invloed van bewerkingen op de detectie.
+**Wat zegt een ontbrekend watermerk (1.2)?** Een detector vindt geen merk in een gecomprimeerde kopie van een trainingsvideo. Noteer ‘geen merk gedetecteerd’ en vraag het origineel en het herkomstbewijs op. Een generator buiten het markeringssysteem of een gemiste detectie levert hetzelfde resultaat op. [NIST-richtlijn voor ondertekende herkomstgegevens](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) bespreekt de invloed van bewerkingen op de detectie.
 
 *RAG vermindert hallucinaties door het model feiten te geven om te citeren, maar de opgehaalde documenten worden een nieuw aanvalsoppervlak. Vergiftigde brondocumenten stromen rechtstreeks het antwoord in.*
+
+### Controleer wat ondertekende herkomstgegevens aantonen {#verify-signed-media-provenance}
+
+Een beoordelaar ontvangt twee kopieën van een synthetische trainingsvideo. Bij kopie A bevestigt de validator dat het ondertekende herkomstrecord bij het bestand hoort en dat de ondertekenaar op de lijst met goedgekeurde uitgevers staat. Het record beschrijft een in scène gezette situatie. Kopie B is afzonderlijk gecomprimeerd en geüpload. Er is geen herkomstrecord beschikbaar.
+
+Leg bij A de gecontroleerde koppeling, de goedgekeurde ondertekenaar en de beschrijving van de scène vast. Laat de herkomst van B ongeverifieerd en vraag om het origineel of een gedocumenteerde koppeling met de goedgekeurde versie. Vereis onafhankelijk bewijs voordat je een van beide video’s als bewijs van een echte gebeurtenis behandelt. [NIST-richtlijn voor ondertekende herkomstgegevens](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## De veilige AI-levenscyclus
 

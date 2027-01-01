@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Podstawy AI i weryfikacja źródeł"
+title: "CompTIA SecAI+ CY0-001: Podstawy AI i weryfikacja pochodzenia"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Powtórz podstawy AI przed egzaminem SecAI+ CY0-001. Porównaj wersję pobranego dokumentu z zatwierdzoną wersją podczas ćwiczenia wdrożeniowego."
+description: "Sprawdź wersje pobranych źródeł i ustal, jakie informacje potwierdza podpisany zapis pochodzenia materiału."
 genre: ["Kurs CompTIA SecAI+", "Pojęcia AI", "Uczenie maszynowe", "Głębokie uczenie", "Duże modele językowe", "Generatywna AI", "Zarządzanie danymi", "Bezpieczeństwo AI", "CY0-001", "Sztuczna inteligencja"]
 tags: ["CompTIA SecAI+", "CY0-001", "uczenie maszynowe", "głębokie uczenie", "transformery", "generatywna AI", "duże modele językowe", "małe modele językowe", "inżynieria promptów", "prompty systemowe", "dostrajanie", "kwantyzacja", "przycinanie", "generowanie wspomagane wyszukiwaniem", "osadzenia", "przechowywanie wektorów", "rodowód danych", "proweniencja danych", "integralność danych", "cykl życia AI", "człowiek w pętli", "podstawy AI"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Aby wyniki były dokładne i aktualne, ugruntowujesz model w zaufanej wiedzy zew
 - **Przechowywanie wektorów** to baza danych osadzeń, która obsługuje szybkie wyszukiwanie podobieństwa, aby znaleźć najbardziej odpowiednie treści dla zapytania.
 - **Znakowanie wodne (watermarking)** osadza ukryty, wykrywalny znacznik, aby zidentyfikować treści generowane przez AI lub oznaczyć model.
 
-**O czym świadczy brak znaku wodnego (1.2)?** Detektor nie znajduje znaku w skompresowanej kopii filmu szkoleniowego. Zapisz „nie wykryto znaku” i poproś o oryginał oraz zapis pochodzenia. Generator spoza systemu znakowania lub przeoczenie znaku dałyby taki sam wynik. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) opisuje wpływ edycji na wykrywanie.
+**O czym świadczy brak znaku wodnego (1.2)?** Detektor nie znajduje znaku w skompresowanej kopii filmu szkoleniowego. Zapisz „nie wykryto znaku” i poproś o oryginał oraz zapis pochodzenia. Generator spoza systemu znakowania lub przeoczenie znaku dałyby taki sam wynik. [Wytyczne NIST dotyczące podpisanych zapisów pochodzenia](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) opisuje wpływ edycji na wykrywanie.
 
 *RAG ogranicza halucynacje, dając modelowi fakty do cytowania, ale pobrane dokumenty stają się nową powierzchnią ataku. Zatrute dokumenty źródłowe trafiają prosto do odpowiedzi.*
+
+### Sprawdź, co potwierdza podpisany zapis pochodzenia {#verify-signed-media-provenance}
+
+Osoba sprawdzająca otrzymuje dwie kopie syntetycznego filmu szkoleniowego. Dla kopii A walidator potwierdza, że podpisany zapis pochodzenia dotyczy pliku, a podpisujący jest na liście zatwierdzonych wydawców. Zapis opisuje zainscenizowaną scenę. Kopię B skompresowano i przesłano osobno. Zapis jej pochodzenia jest niedostępny.
+
+Dla A zapisz zweryfikowane powiązanie, zatwierdzonego podpisującego i opis inscenizacji z rejestru. Pochodzenie B pozostaw niezweryfikowane i poproś o oryginał lub udokumentowane powiązanie z zatwierdzoną wersją. Wymagaj niezależnych dowodów, zanim uznasz którykolwiek film za dowód rzeczywistego zdarzenia. [Wytyczne NIST dotyczące podpisanych zapisów pochodzenia](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## Bezpieczny cykl życia AI
 

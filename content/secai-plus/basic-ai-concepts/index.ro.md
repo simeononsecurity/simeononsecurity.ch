@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: Bazele IA și verificarea surselor"
+title: "CompTIA SecAI+ CY0-001: Fundamente IA și verificarea provenienței"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Recapitulează bazele IA pentru SecAI+ CY0-001. Compară în exercițiul de lansare versiunea documentului preluat cu versiunea aprobată."
+description: "Verifică reviziile surselor recuperate și stabilește ce susține un registru semnat despre proveniența conținutului."
 genre: ["Curs CompTIA SecAI+", "Concepte de IA", "Învățare automată", "Învățare profundă", "Modele de limbaj mari", "IA generativă", "Gestionarea datelor", "Securitatea IA", "CY0-001", "Inteligență artificială"]
 tags: ["CompTIA SecAI+", "CY0-001", "învățare automată", "învățare profundă", "transformere", "IA generativă", "modele de limbaj mari", "modele de limbaj mici", "ingineria prompturilor", "prompturi de sistem", "ajustare fină", "cuantizare", "tăiere", "generare augmentată prin recuperare", "embeddinguri", "stocare vectorială", "proveniența datelor", "originea datelor", "integritatea datelor", "ciclul de viață al IA", "om în buclă", "fundamentele IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -129,9 +129,15 @@ Pentru a menține rezultatele exacte și actuale, fundamentați un model pe cuno
 - **Stocarea vectorială** este o bază de date de embeddinguri care permite căutarea rapidă a similarității pentru a găsi conținutul cel mai relevant pentru o interogare.
 - **Marcarea cu watermark** încorporează un marcaj ascuns și detectabil pentru a identifica conținutul generat de IA sau pentru a lua amprenta unui model.
 
-**Ce indică lipsa filigranului (1.2)?** Un detector nu găsește marca în copia comprimată a unui videoclip de instruire. Notează „marcă nedetectată” și solicită originalul și dovada provenienței. Un generator din afara schemei de marcare sau o eroare de detecție ar da același rezultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explică efectele editării asupra detecției.
+**Ce indică lipsa filigranului (1.2)?** Un detector nu găsește marca în copia comprimată a unui videoclip de instruire. Notează „marcă nedetectată” și solicită originalul și dovada provenienței. Un generator din afara schemei de marcare sau o eroare de detecție ar da același rezultat. [Ghidul NIST privind proveniența semnată](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explică efectele editării asupra detecției.
 
 *RAG reduce halucinațiile oferind modelului fapte pe care să le citeze, dar documentele recuperate devin o nouă suprafață de atac. Documentele sursă otrăvite ajung direct în răspuns.*
+
+### Verifică ce susține un registru de proveniență semnat {#verify-signed-media-provenance}
+
+Un evaluator primește două copii ale unui videoclip de instruire sintetic. Pentru copia A, instrumentul de verificare confirmă că registrul semnat de proveniență aparține fișierului și că semnatarul figurează pe lista editorilor aprobați. Registrul descrie o scenă regizată. Copia B a fost comprimată și încărcată separat. Nu are un registru de proveniență disponibil.
+
+Pentru A, consemnează legătura verificată, semnatarul aprobat și descrierea scenei regizate din registru. Pentru B, lasă proveniența neverificată și cere fișierul original sau o legătură documentată cu versiunea aprobată. Cere dovezi independente înainte de a trata oricare dintre videoclipuri drept dovadă a unui eveniment real. [Ghidul NIST privind proveniența semnată](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## Ciclul de viață securizat al IA
 

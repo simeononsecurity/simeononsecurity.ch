@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001: AI Fundamentals and Source Verification"
+title: "CompTIA SecAI+ CY0-001: AI Fundamentals and Provenance Checks"
 date: 2025-01-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Study AI fundamentals for CompTIA SecAI+ CY0-001. Verify the retrieved document revision against the approved source in an offline release lab."
+description: "Verify retrieved source revisions and decide what signed media provenance supports in a SecAI+ CY0-001 exercise."
 genre: ["CompTIA SecAI+ Course", "AI Concepts", "Machine Learning", "Deep Learning", "Large Language Models", "Generative AI", "Data Management", "AI Security", "CY0-001", "Artificial Intelligence"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generative AI", "large language models", "small language models", "prompt engineering", "system prompts", "fine-tuning", "quantization", "pruning", "retrieval-augmented generation", "embeddings", "vector storage", "data lineage", "data provenance", "data integrity", "AI lifecycle", "human-in-the-loop", "AI fundamentals"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -132,6 +132,12 @@ To keep outputs accurate and current, you ground a model in trusted external kno
 **What does a missing watermark tell you (1.2)?** A detector finds no mark in a compressed copy of a training video. Record “no mark detected” and request the original file and source record. A generator outside the marking scheme or a missed detection would produce the same result. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explains how edits affect detection.
 
 *RAG reduces hallucinations by giving the model facts to cite, but the retrieved documents become a new attack surface. Poisoned source documents flow straight into the answer.*
+
+### Check what signed provenance supports {#verify-signed-media-provenance}
+
+A reviewer receives two copies of a synthetic training video. For copy A, the validator confirms the signed provenance record belongs to the file, and the signer appears on the approved publisher list. The record describes a staged scene. Copy B is a separately compressed upload with no provenance record available.
+
+For A, document the verified binding, approved signer, and staged origin claimed in the record. For B, leave the origin unverified and request the original or a documented link to the approved version. Require independent evidence before treating either video as proof of a real event. [NIST guidance on signed provenance](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf)
 
 ## The Secure AI Life Cycle
 
