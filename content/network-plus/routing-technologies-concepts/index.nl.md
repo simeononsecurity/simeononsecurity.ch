@@ -84,7 +84,7 @@ Efficiënt bandbreedtebeheer is cruciaal voor het optimaliseren van netwerkprest
 
 ### Vormgeven van verkeer
 
-Traffic shaping is een techniek die gebruikt wordt om de snelheid van gegevensoverdracht op een netwerk te regelen. Het laat netwerkbeheerders toe om de verkeersstroom vorm te geven door bandbreedtelimieten te definiëren en voorrang te geven aan bepaalde types verkeer. Dit helpt netwerkcongestie voorkomen en zorgt ervoor dat kritieke toepassingen voldoende bandbreedte krijgen.
+Traffic shaping is een techniek die gebruikt wordt om de snelheid van gegevensoverdracht op een netwerk te regelen. Als verkeer de ingestelde verzendsnelheid overschrijdt, zet de shaper pakketten in een wachtrij en stuurt ze wanneer er capaciteit beschikbaar is. Het planningsbeleid bepaalt welke verkeersklasse eerst aan de beurt is. De wachtrij voegt vertraging toe en verwerpt pakketten als de rij vol raakt. [Rekenvoorbeeld voor een wachtrij (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Quality of Service (QoS)
 

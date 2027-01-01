@@ -84,7 +84,7 @@ Una gestión eficiente del ancho de banda es crucial para optimizar el rendimien
 
 ### Conformación del tráfico
 
-La conformación del tráfico es una técnica utilizada para controlar la velocidad de transmisión de datos en una red. Permite a los administradores de red dar forma al flujo de tráfico definiendo límites de ancho de banda y priorizando ciertos tipos de tráfico. Esto ayuda a evitar la congestión de la red y garantiza que las aplicaciones críticas reciban suficiente ancho de banda.
+La conformación del tráfico es una técnica utilizada para controlar la velocidad de transmisión de datos en una red. Si el tráfico supera la tasa de transmisión configurada, el conformador encola paquetes y los envía cuando vuelve a haber capacidad. La política de planificación decide qué clase se atiende primero. La cola añade retardo y descarta paquetes si se llena. [Ejemplo de cálculo de una cola (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Calidad de servicio (QoS)
 

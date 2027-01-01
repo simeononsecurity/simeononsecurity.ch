@@ -84,7 +84,7 @@ Ein effizientes Bandbreitenmanagement ist entscheidend für die Optimierung der 
 
 ### Traffic Shaping
 
-Traffic Shaping ist eine Technik zur Steuerung der Datenübertragungsrate in einem Netzwerk. Sie ermöglicht es Netzwerkadministratoren, den Datenverkehr zu steuern, indem sie Bandbreitenbeschränkungen festlegen und bestimmten Arten von Datenverkehr Vorrang einräumen. Auf diese Weise wird eine Überlastung des Netzes verhindert und sichergestellt, dass kritische Anwendungen ausreichend Bandbreite erhalten.
+Traffic Shaping ist eine Technik zur Steuerung der Datenübertragungsrate in einem Netzwerk. Bei Überschreitung der eingestellten Senderate hält der Shaper Pakete in einer Warteschlange zurück und sendet sie bei freier Kapazität. Die Scheduling-Regel legt die Bedienreihenfolge der Verkehrsklassen fest. Eine Warteschlange erhöht die Verzögerung und verwirft Pakete, wenn sie voll ist. [Rechenbeispiel zur Warteschlange (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Quality of Service (QoS)
 

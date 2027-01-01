@@ -84,7 +84,7 @@ IPv4 的生存时间（TTL）限制数据包的传输时长。每台执行转发
 
 ### 流量整形
 
-流量整形是一种用于控制网络数据传输速率的技术。它允许网络管理员通过定义带宽限制和确定某些类型流量的优先级来塑造流量流。这有助于防止网络拥塞，并确保关键应用程序获得足够的带宽。
+流量整形是一种用于控制网络数据传输速率的技术。流量超过配置的发送速率时，整形器会先将数据包排入队列，再在有可用发送容量时发出。调度策略决定先服务哪个流量类别。排队会增加延迟，队列满时还会丢包。 [队列计算示例（英文）](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 #### 服务质量（QoS）
 

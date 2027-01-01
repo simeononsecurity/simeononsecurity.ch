@@ -84,7 +84,7 @@ Efektywne zarządzanie przepustowością ma kluczowe znaczenie dla optymalizacji
 
 ### Kształtowanie ruchu
 
-Kształtowanie ruchu to technika wykorzystywana do kontrolowania szybkości transmisji danych w sieci. Umożliwia administratorom sieci kształtowanie przepływu ruchu poprzez definiowanie limitów przepustowości i nadawanie priorytetów określonym typom ruchu. Pomaga to zapobiegać przeciążeniom sieci i zapewnia, że krytyczne aplikacje otrzymują wystarczającą przepustowość.
+Kształtowanie ruchu to technika wykorzystywana do kontrolowania szybkości transmisji danych w sieci. Gdy ruch przekracza ustawioną szybkość wysyłania, mechanizm kształtowania umieszcza pakiety w kolejce i wysyła je, gdy zwalnia się przepustowość. Polityka szeregowania ustala, które klasy ruchu są obsługiwane najpierw. Kolejka zwiększa opóźnienie i odrzuca pakiety po zapełnieniu. [Przykład obliczeń dla kolejki (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Jakość usług (QoS)
 

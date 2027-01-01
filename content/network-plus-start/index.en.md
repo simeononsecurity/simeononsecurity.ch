@@ -101,10 +101,12 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Explaining link state, distance vector, and hybrid routing protocols
 - Configuration and usage of static routing and default routes
 
-### [Bandwidth Management and QoS](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/)
+### [QoS Queues, Shaping, and Policing](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandwidth-management-and-qos}
+
+- [Calculate a burst backlog and choose shaping or policing](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 - Introduction to bandwidth management and traffic shaping
-- Explaining quality of service (QoS/) principles and techniques
+- Explaining quality of service (QoS) principles and techniques
 - Implementation of QoS for prioritizing network traffic
 
 ### [Ethernet Switching Features and Configurations](/network-plus/ethernet-switching-vlans-port-configurations-security/)

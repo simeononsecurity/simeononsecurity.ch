@@ -84,7 +84,7 @@ Une gestion efficace de la bande passante est essentielle pour optimiser les per
 
 ### Mise en forme du trafic
 
-La mise en forme du trafic est une technique utilisée pour contrôler le taux de transmission des données sur un réseau. Elle permet aux administrateurs de réseau de modeler le flux de trafic en définissant des limites de bande passante et en donnant la priorité à certains types de trafic. Cela permet d'éviter la congestion du réseau et de s'assurer que les applications critiques bénéficient d'une bande passante suffisante.
+La mise en forme du trafic est une technique utilisée pour contrôler le taux de transmission des données sur un réseau. Lorsque le trafic dépasse le débit configuré, le mécanisme de mise en forme place les paquets en file et les transmet dès que la capacité le permet. La politique d’ordonnancement détermine quelles classes sont servies en premier. La file ajoute du délai et rejette des paquets lorsqu’elle est pleine. [Exemple de calcul pour une file d’attente (en anglais)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Qualité de service (QoS)
 

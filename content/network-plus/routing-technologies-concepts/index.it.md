@@ -84,7 +84,7 @@ Una gestione efficiente della larghezza di banda è fondamentale per ottimizzare
 
 ### Modellamento del traffico
 
-Il traffic shaping è una tecnica utilizzata per controllare la velocità di trasmissione dei dati su una rete. Consente agli amministratori di rete di modellare il flusso di traffico definendo limiti di larghezza di banda e dando priorità a determinati tipi di traffico. In questo modo si previene la congestione della rete e si garantisce che le applicazioni critiche ricevano una larghezza di banda sufficiente.
+Il traffic shaping è una tecnica utilizzata per controllare la velocità di trasmissione dei dati su una rete. Quando il traffico supera il ritmo di trasmissione configurato, il meccanismo di shaping accoda i pacchetti e li invia quando c’è capacità. La politica di scheduling stabilisce quali classi servire per prime. La coda aggiunge ritardo e scarta pacchetti se si riempie. [Esempio di calcolo di una coda (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Qualità del servizio (QoS)
 

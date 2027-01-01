@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: QoS and Bandwidth"
+title: "CompTIA Network+ N10-009: QoS Queues, Shaping, and Policing"
 date: 2023-07-08
-lastmod: 2026-10-21
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through DSCP, CoS, trust boundaries, queues, a controlled fault, saved evidence, and recovery proof."
+description: "Compare QoS queues, shaping, and policing for N10-009. Calculate a burst backlog, check drop counters, and verify recovery in the lab."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "QoS and Bandwidth", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_illustration_showing_a_network_with_differe.webp"
@@ -22,13 +22,13 @@ In today's interconnected world, efficient bandwidth management and Quality of S
 
 Bandwidth management plays a crucial role in ensuring fair distribution of network resources, preventing congestion, and optimizing network performance. One of the key techniques used in bandwidth management is **traffic shaping**. 
 
-**Traffic shaping** is the process of controlling the flow of network traffic by regulating its rate. It allows network administrators to prioritize specific types of traffic, limit bandwidth usage for certain applications or users, and enforce policies to ensure optimal network performance. By shaping traffic, organizations can achieve a more efficient utilization of available bandwidth, preventing bottlenecks and congestion.
+**Traffic shaping** is the process of controlling the flow of network traffic by regulating its rate. A shaper queues packets that exceed its configured rate and releases them as capacity becomes available. A policy may apply a shaper to a selected class, application, or user group. The scheduler determines which eligible queue sends next. Shaping smooths bursts for downstream links and adds queueing delay.
 
 ## Explaining Quality of Service (QoS) Principles and Techniques
 
 {{< youtube id="PdTy85gkC7M" >}}
 
-Quality of Service (QoS) refers to the ability of a network to provide different levels of service to different types of network traffic. It ensures that critical applications, such as voice or video conferencing, receive the necessary resources and perform reliably, even in the presence of competing traffic. Let's explore some key principles and techniques of QoS.
+Quality of Service (QoS) refers to the ability of a network to provide different levels of service to different types of network traffic. With enough capacity and a suitable policy, applications such as voice and video conferencing receive preferential service when traffic competes for bandwidth. Let's explore some key principles and techniques of QoS.
 
 ### Traffic Classification
 
@@ -40,11 +40,22 @@ Once traffic is classified, QoS mechanisms prioritize traffic based on its impor
 
 ### Traffic Queuing and Scheduling
 
-**Traffic queuing** is a technique employed by QoS mechanisms to manage network congestion. Different traffic classes are assigned to separate queues, enabling the network to handle bursts of traffic while maintaining fairness and avoiding packet loss. Within each queue, **traffic scheduling** determines the order in which packets are transmitted, further optimizing the network's handling of different traffic types.
+**Traffic queuing** is a technique employed by QoS mechanisms to manage network congestion. Different traffic classes are assigned to separate queues, enabling the network to handle bursts of traffic while maintaining fairness and avoiding packet loss. **Traffic scheduling** chooses which eligible queue sends next. The scheduler’s policy determines the service each class receives when flows compete.
 
 ### Congestion Avoidance and Policing
 
-QoS techniques also incorporate **congestion avoidance** mechanisms to prevent network congestion from occurring in the first place. These mechanisms proactively monitor network conditions and adjust the flow of traffic to prevent bottlenecks. In addition, **traffic policing** is used to enforce bandwidth limits on specific traffic flows, ensuring that they adhere to predefined policies.
+QoS techniques also incorporate **congestion avoidance** mechanisms to limit persistent queue growth during congestion. In addition, **traffic policing** is used to enforce bandwidth limits on specific traffic flows, ensuring that they adhere to predefined policies.
+
+### Shape or police a traffic burst (objective 1.2) {#shape-or-police-a-traffic-burst}
+
+A branch uses a **100 Mbps Ethernet port** with a **10 Mbps provider profile**. During a test, one backup flow offers **12 Mbps for two seconds**, then falls to **8 Mbps**. Compare two policies configured for 10 Mbps. For the calculation, assume steady rates, an empty shaping queue, and no available burst allowance. Ignore link overhead.
+
+| Policy | First two seconds at 12 Mbps | After the flow returns to 8 Mbps |
+|---|---|---|
+| **Shape with room in the queue** | The queue gains 2 Mb per second, or **4 Mb (500 kB)** total. | The shaper sends new arrivals and drains the backlog at 2 Mb per second. The queue empties in **two seconds**. |
+| **Police with a drop action** | The policer drops **4 Mb** of excess traffic over the interval. | The flow is within profile. The policer has no delayed packets to send. |
+
+**Check the choice.** Shape at the branch when the application tolerates short delays and the goal is to stay within the provider profile. Use policing when the policy calls for immediate treatment of excess traffic, such as a drop or a different marking. If sustained input fills a finite shaping queue, excess packets are dropped there too. To check a real policy, record the offered rate, transmit rate, queue depth, and drop or remark counter over the same interval. [Cisco comparison of policing and shaping](https://www.cisco.com/c/en/us/support/docs/quality-of-service-qos/qos-policing/19645-policevsshape.html)
 
 ## Implementation of QoS for Prioritizing Network Traffic
 

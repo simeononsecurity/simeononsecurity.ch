@@ -84,7 +84,7 @@ Gestionarea eficientă a lățimii de bandă este crucială pentru optimizarea p
 
 ### Traffic Shaping
 
-Traffic shaping este o tehnică utilizată pentru a controla rata de transmisie a datelor într-o rețea. Ea permite administratorilor de rețea să modeleze fluxul de trafic prin definirea unor limite de lățime de bandă și prioritizarea anumitor tipuri de trafic. Acest lucru ajută la prevenirea congestionării rețelei și asigură că aplicațiile critice primesc o lățime de bandă suficientă.
+Traffic shaping este o tehnică utilizată pentru a controla rata de transmisie a datelor într-o rețea. Când traficul depășește rata de trimitere configurată, mecanismul de modelare pune pachetele în coadă și le trimite când există capacitate. Politica de planificare stabilește ordinea de servire a claselor de trafic. Coada adaugă întârziere și abandonează pachetele când se umple. [Exemplu de calcul pentru o coadă (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
 ### Calitatea serviciului (QoS)
 
