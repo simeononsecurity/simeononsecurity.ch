@@ -1137,7 +1137,8 @@ test blocking identical English bodies despite localized filenames and front mat
 
 - To help readers locate browser or application controls, pair necessary
   English labels with concise local glosses in every instruction. Translate
-  surrounding sentences. Record the label and gloss as justification.
+  surrounding sentences. Put exact interface text in inline code and keep
+  the local gloss outside it. Record the label and gloss as justification.
 - Compare whole instructions with English after glosses. Preserve action verb,
   context and matching punctuation. Reject duplicated opening quotes and
   unclosed parentheses after clipped replacements even on strict passes.

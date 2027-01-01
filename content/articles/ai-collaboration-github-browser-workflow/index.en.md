@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI Workflow for Non-Coders: Issues and Pull Requests"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Use browser edits, Issues, chat context packets, and reviewed pull requests without a local development environment."
@@ -72,7 +72,7 @@ Next role: maintainer supplies verified main commit and runs checks
 
 ## Open an Issue
 
-**Select Issues, New issue** and use the title **`PROP-042: propose thirty-day synthetic retention`**. Paste this description and attach the source packet.
+**Select Issues, `New issue`** and use the title **`PROP-042: propose thirty-day synthetic retention`**. Paste this description and attach the source packet.
 
 ```text
 Proposal: PROP-042
@@ -93,15 +93,15 @@ Rollback: reviewed restoration of the approved baseline
 
 ## Submit Browser Edits
 
-1. **Open the repository's Code tab.** Select the branch menu above the file list, confirm **`main`**, type **`proposal-042`**, and choose **Create branch: proposal-042 from main**. If branch creation is unavailable, use an approved fork or the Issue route below.
+1. **Open the repository's Code tab.** Select the branch menu above the file list, confirm **`main`**, type **`proposal-042`**, and choose **`Create branch: proposal-042 from main`**. If branch creation is unavailable, use an approved fork or the Issue route below.
 2. **Confirm `proposal-042` in the branch menu** before opening a file. Select the file and its pencil icon to edit. GitHub's web editor does not edit a protected branch.
 3. **Edit the requirement** to thirty days and revision 2. Reopen the branch menu before each remaining edit. Edit configuration and runbook on the same branch.
 4. **Edit `proposal.json`** with to_days 30, from_days 7, and base_revision 1.
 5. **Preview Markdown** and inspect JSON punctuation. Commit each browser edit to **`proposal-042`**.
-6. **Open Pull requests, then New pull request.** Compare **`proposal-042`** with **`main`**, inspect all four file changes, and create a PR referencing the Issue. Ask the maintainer to attach a fresh manifest from the protected base and run the consistency check.
+6. **Open `Pull requests`, then `New pull request`.** Compare **`proposal-042`** with **`main`**, inspect all four file changes, and create a PR referencing the Issue. Ask the maintainer to attach a fresh manifest from the protected base and run the consistency check. Select `main` as the `base` branch and `proposal-042` as the `compare` branch.
 7. **Request owner reviews** at the final proposal revision. Keep delivery open until review and read-back succeed.
 
-**Navigation record:** Write down the repository name, Issue number, proposal branch, changed-file paths, PR number, check-run name, review revision, and final `main` commit. Use the repository's Issues, Code, Pull requests, Actions, and PR Checks/Reviews views to find them again. If GitHub moves a control, locate the same record by its number or commit ID rather than guessing from a screenshot. Export a private evidence note with record URLs and observed status. Before sharing the note outside the authorized team, remove account names, email addresses, tokens, tenant identifiers, and unrelated repository data. Keep the unredacted evidence only in the approved private location.
+**Navigation record:** Write down the repository name, Issue number, proposal branch, changed-file paths, PR number, check-run name, review revision, and final `main` commit. Use the repository's Issues, Code, `Pull requests`, Actions, and PR Checks/Reviews views to find them again. If GitHub moves a control, locate the same record by its number or commit ID rather than guessing from a screenshot. Export a private evidence note with record URLs and observed status. Before sharing the note outside the authorized team, remove account names, email addresses, tokens, tenant identifiers, and unrelated repository data. Keep the unredacted evidence only in the approved private location.
 
 **GitHub documents branch and fork contribution routes.** A contributor without repository write access uses an approved fork or Issue route. A fork does not grant publication access to the original repository.
 
