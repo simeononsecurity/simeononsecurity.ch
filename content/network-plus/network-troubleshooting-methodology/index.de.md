@@ -120,7 +120,7 @@ Lies [Kabelverbindungen prüfen (auf Englisch)](https://simeononsecurity.com/net
 
 Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Kopie des Simulators. Speichere den Ausgangszustand als `27-before`.
 
-Erstelle ein Diagramm, eine Konfiguration, eine Aufzeichnung, ein Protokoll, ein Ticket oder einen Testbericht. Decke Umfang, Sicherheit, Ausgangszustand, Hypothesen, Tests, Freigabe, Rücknahme, Verifikation, Nutzerbestätigung, Eskalation und Dokumentation ab. Beziehe jede Entscheidung auf R1, R2, SW1, SW2, AP1, SRV1 oder ein Endgerät. Notiere Erwartung und Beobachtung.
+**Aufbauen und prüfen:** Erstelle ein Diagramm, eine Konfiguration, eine Aufzeichnung, ein Protokoll, ein Ticket oder einen Testbericht. Decke Umfang, Sicherheit, Ausgangszustand, Hypothesen, Tests, Freigabe, Rücknahme, Verifikation, Nutzerbestätigung, Eskalation und Dokumentation ab. Beziehe jede Entscheidung auf R1, R2, SW1, SW2, AP1, SRV1 oder ein Endgerät. Notiere Erwartung und Beobachtung.
 
 ### Störung einführen und beheben
 

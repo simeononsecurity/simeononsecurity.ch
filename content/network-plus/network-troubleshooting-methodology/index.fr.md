@@ -120,7 +120,7 @@ Poursuivez avec [Diagnostic des problèmes de connexion par câble (en anglais)]
 
 Étendez la [topologie commune du cours](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez l’état initial sous le nom `27-before`.
 
-Produisez un schéma, une configuration, une capture, un journal, un ticket ou un compte rendu de test. Couvrez le périmètre, la sécurité, l’état initial, les hypothèses, les tests, l’approbation, le retour arrière, la vérification, la confirmation de l’utilisateur, l’escalade et la documentation. Associez chaque choix à R1, R2, SW1, SW2, AP1, SRV1 ou à un terminal. Notez le résultat attendu et le résultat observé.
+**Configurez et vérifiez :** Produisez un schéma, une configuration, une capture, un journal, un ticket ou un compte rendu de test. Couvrez le périmètre, la sécurité, l’état initial, les hypothèses, les tests, l’approbation, le retour arrière, la vérification, la confirmation de l’utilisateur, l’escalade et la documentation. Associez chaque choix à R1, R2, SW1, SW2, AP1, SRV1 ou à un terminal. Notez le résultat attendu et le résultat observé.
 
 ### Introduire une panne et rétablir le service
 

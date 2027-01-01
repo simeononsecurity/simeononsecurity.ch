@@ -120,7 +120,7 @@ Continúa con [Diagnóstico de problemas de conectividad por cable (en inglés)]
 
 Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial con el nombre `27-before`.
 
-Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye alcance, seguridad, estado inicial, hipótesis, pruebas, aprobación, reversión, verificación, confirmación del usuario, escalado y documentación. Vincula cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra el resultado esperado y el observado.
+**Configura y verifica:** Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye alcance, seguridad, estado inicial, hipótesis, pruebas, aprobación, reversión, verificación, confirmación del usuario, escalado y documentación. Vincula cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra el resultado esperado y el observado.
 
 ### Introducir un fallo y recuperarse
 

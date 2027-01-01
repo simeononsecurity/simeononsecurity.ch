@@ -84,7 +84,7 @@ ______
 
 Tot slot is het belangrijk om alle bevindingen, ondernomen acties, uitkomsten en geleerde lessen tijdens het troubleshootingproces te **documenteren**. Deze documentatie dient als **referentie** voor toekomstige troubleshootingscenario's en helpt bij **continue verbetering** van netwerkoperaties.
 
-Door een kennisbank** bij te houden van problemen uit het verleden en hun oplossingen, kunt u het probleemoplossingsproces stroomlijnen en voorkomen dat u dezelfde stappen herhaalt. Documentatie maakt ook effectieve kennisdeling** binnen het team mogelijk en zorgt ervoor dat de collectieve expertise behouden blijft.
+Door een **kennisbank** bij te houden van problemen uit het verleden en hun oplossingen, kunt u het probleemoplossingsproces stroomlijnen en voorkomen dat u dezelfde stappen herhaalt. Documentatie maakt ook effectieve **kennisdeling** binnen het team mogelijk en zorgt ervoor dat de collectieve expertise behouden blijft.
 
 ______
 
@@ -120,7 +120,7 @@ Ga verder met [Problemen met kabelverbindingen opsporen (Engels)](https://simeon
 
 Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `27-before`.
 
-Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel reikwijdte, veiligheid, beginsituatie, hypotheses, tests, goedkeuring, terugdraaien, verificatie, gebruikersbevestiging, escalatie en documentatie. Koppel elke keuze aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
+**Bouw en controleer:** Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel reikwijdte, veiligheid, beginsituatie, hypotheses, tests, goedkeuring, terugdraaien, verificatie, gebruikersbevestiging, escalatie en documentatie. Koppel elke keuze aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
 
 ### Storing invoeren en herstellen
 

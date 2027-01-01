@@ -120,7 +120,7 @@ Continuă cu [Depanarea conexiunilor prin cablu (în engleză)](https://simeonon
 
 Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `27-before`.
 
-Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include domeniul de lucru, siguranța, starea inițială, ipotezele, testele, aprobarea, revenirea, verificarea, confirmarea utilizatorului, escaladarea și documentarea. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
+**Configurează și verifică:** Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include domeniul de lucru, siguranța, starea inițială, ipotezele, testele, aprobarea, revenirea, verificarea, confirmarea utilizatorului, escaladarea și documentarea. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
 
 ### Introdu o defecțiune și restabilește serviciul
 

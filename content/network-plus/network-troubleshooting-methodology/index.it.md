@@ -120,7 +120,7 @@ Prosegui con [Risoluzione dei problemi di collegamento via cavo (in inglese)](ht
 
 Estendi la [topologia condivisa del corso](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `27-before`.
 
-Crea uno schema, una configurazione, una cattura, un log, un ticket o un rapporto di test. Includi ambito, sicurezza, stato iniziale, ipotesi, test, approvazione, annullamento della modifica, verifica, conferma dell’utente, passaggio al supporto e documentazione. Collega ogni scelta a R1, R2, SW1, SW2, AP1, SRV1 o un dispositivo finale. Annota il risultato atteso e quello osservato.
+**Configura e verifica:** Crea uno schema, una configurazione, una cattura, un log, un ticket o un rapporto di test. Includi ambito, sicurezza, stato iniziale, ipotesi, test, approvazione, annullamento della modifica, verifica, conferma dell’utente, passaggio al supporto e documentazione. Collega ogni scelta a R1, R2, SW1, SW2, AP1, SRV1 o un dispositivo finale. Annota il risultato atteso e quello osservato.
 
 ### Introdurre un guasto e ripristinare il servizio
 

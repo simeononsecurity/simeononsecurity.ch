@@ -120,7 +120,7 @@ Przejdź do [diagnozowania problemów z połączeniami kablowymi (po angielsku)]
 
 Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `27-before`.
 
-Przygotuj schemat, konfigurację, zapis przechwyconego ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij zakres, bezpieczeństwo, stan początkowy, hipotezy, próby, zgodę na zmianę, wycofanie zmiany, weryfikację, potwierdzenie użytkownika, przekazanie sprawy i dokumentację. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
+**Zbuduj i zweryfikuj:** Przygotuj schemat, konfigurację, zapis przechwyconego ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij zakres, bezpieczeństwo, stan początkowy, hipotezy, próby, zgodę na zmianę, wycofanie zmiany, weryfikację, potwierdzenie użytkownika, przekazanie sprawy i dokumentację. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
 
 ### Wprowadź usterkę i przywróć usługę
 
