@@ -1,7 +1,7 @@
 ---
 title: "Ansible, Docker e Kubernetes per la sicurezza informatica"
 date: 2023-02-02
-lastmod: 2026-11-08
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scoprite la potenza di Ansible, Docker e Kubernetes per automatizzare i processi di cybersecurity e ridurre il rischio di violazione dei dati."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Una panoramica di Ansible, Docker e Kubernetes per l'automazione della sicurezza informatica**
 
-La sicurezza informatica è un aspetto critico dell'infrastruttura di qualsiasi organizzazione e l'automazione può svolgere un ruolo significativo nel ridurre il rischio di violazione dei dati. In questo articolo analizzeremo da vicino tre strumenti popolari per l'automazione della cybersecurity: **Ansible**, **Docker** e **Kubernetes**.
+La sicurezza informatica è un aspetto critico dell'infrastruttura di qualsiasi organizzazione e l'**automazione** può svolgere un ruolo significativo nel ridurre il rischio di violazione dei dati. In questo articolo analizzeremo da vicino tre strumenti popolari per l'automazione della cybersecurity: **Ansible**, **Docker** e **Kubernetes**.
 
 ## Ansible
 

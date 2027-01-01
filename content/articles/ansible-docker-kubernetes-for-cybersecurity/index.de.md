@@ -1,11 +1,11 @@
 ---
 title: "Ansible, Docker und Kubernetes für Cybersicherheit"
 date: 2023-02-02
-lastmod: 2026-11-08
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Entdecken Sie die Leistungsfähigkeit von Ansible, Docker und Kubernetes für die Automatisierung von Cybersicherheitsprozessen und die Reduzierung des Risikos von Datenschutzverletzungen."
-tags: ["Ansible", "Docker", "Kubernetes", "Automatisierung der Cybersicherheit", "Bewertungen der Anfälligkeit", "Patch-Verwaltung", "Container-Orchestrierung", "Segmentierung des Netzes", "Rollenbasierte Zugangskontrolle", "Secret Management", "Sicherheitsscans", "Bild signieren", "Automatisierungstools", "IT-Infrastruktur", "Prävention von Datenschutzverletzungen", "Steigerung der Effizienz", "Sicherheitsautomatisierung", "Konfigurationsmanagement", "Bereitstellung von Anwendungen", "Containerisierung", "Container-Sicherheit", "Skalierbare Systeme", "Sichere Umgebungen", "Netzwerksicherheit", "Bewährte Praktiken der Cybersicherheit", "Risikominderung", "Sicherheitsmanagement", "IT-Betrieb", "Effiziente Arbeitsabläufe", "Automatisierung von Sicherheitssystemen", "IT-Effizienz"]
+tags: ["Ansible", "Docker", "Kubernetes", "Automatisierung der Cybersicherheit", "Bewertungen der Anfälligkeit", "Patch-Verwaltung", "Container-Orchestrierung", "Segmentierung des Netzes", "Rollenbasierte Zugangskontrolle", "Verwaltung von Geheimnissen", "Sicherheitsscans", "Bild signieren", "Automatisierungstools", "IT-Infrastruktur", "Prävention von Datenschutzverletzungen", "Steigerung der Effizienz", "Sicherheitsautomatisierung", "Konfigurationsmanagement", "Bereitstellung von Anwendungen", "Containerisierung", "Container-Sicherheit", "Skalierbare Systeme", "Sichere Umgebungen", "Netzwerksicherheit", "Bewährte Praktiken der Cybersicherheit", "Risikominderung", "Sicherheitsmanagement", "IT-Betrieb", "Effiziente Arbeitsabläufe", "Automatisierung von Sicherheitssystemen", "IT-Effizienz"]
 cover: "/img/cover/ansible-docker-kubernetes-for-cybersecurity.webp"
 coverAlt: "Illustration eines Netzwerks aus miteinander verbundenen Containern und Automatisierungsskripten, die in eine sichere Serverumgebung fließen, mit leuchtenden Farben auf dunklem Hintergrund."
 coverCaption: ""
