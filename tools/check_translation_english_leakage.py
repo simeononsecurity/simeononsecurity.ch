@@ -539,8 +539,20 @@ def parse_page(text: str) -> tuple[dict, str]:
     return metadata, match.group(2)
 
 
+FIXED_COURSE_TAXONOMY_LABELS = {
+    "agentskills.io", "agents.md", "ats resume improver", "awq gptq fp8",
+    "claude code", "claude code cli", "codeowners", "codex cli", "comptia network+",
+    "comptia secai+", "confluence cloud", "cy0-001", "github", "github actions",
+    "github issues", "hermes agent", "jira cloud", "keep_alive ollama",
+    "llama.cpp", "mit ai risk repository", "mitre atlas", "model context protocol",
+    "n-gpu-layers", "n10-009", "ollama", "openclaw", "opencode", "owasp",
+    "owasp llm top 10", "owasp ml security top 10", "qwen3.8", "rag", "tailscale",
+    "vllm",
+}
+
+
 def copied_english_taxonomy(source: dict, target: dict) -> dict[str, list[str]]:
-    """Find unchanged genre or tag values for manual review."""
+    """Find unchanged genre or tag values other than approved fixed labels."""
     copied: dict[str, list[str]] = {}
     for key in ("genre", "tags"):
         source_values = source.get(key, [])
@@ -548,11 +560,16 @@ def copied_english_taxonomy(source: dict, target: dict) -> dict[str, list[str]]:
         if not isinstance(source_values, list) or not isinstance(target_values, list):
             continue
         target_normalized = {normalize(value) for value in target_values if isinstance(value, str)}
+        retained_fixed_labels = {
+            value.casefold() for value in target_values
+            if isinstance(value, str) and value.casefold() in FIXED_COURSE_TAXONOMY_LABELS
+        }
         values = [
             value for value in source_values
             if isinstance(value, str)
             and normalize(value)
             and normalize(value) in target_normalized
+            and value.casefold() not in retained_fixed_labels
         ]
         if values:
             copied[key] = sorted(set(values))

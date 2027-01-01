@@ -2509,6 +2509,25 @@ class FencedProseTests(unittest.TestCase):
             {"tags": ["FISMA", "cybersecurity"]},
         )
 
+    def test_ignores_fixed_course_taxonomy_without_ignoring_descriptive_suffixes(self):
+        source = {
+            "genre": ["CompTIA Network+", "N10-009", "Networking"],
+            "tags": ["GitHub Actions", "GitHub Actions tutorial", "agent instructions"],
+        }
+        target = {
+            "genre": ["CompTIA Network+", "N10-009", "Netzwerke"],
+            "tags": ["GitHub Actions", "GitHub Actions tutorial", "Agentenanweisungen"],
+        }
+        self.assertEqual(
+            copied_english_taxonomy(source, target),
+            {"tags": ["GitHub Actions tutorial"]},
+        )
+        target["genre"][1] = "N10 009"
+        self.assertEqual(
+            copied_english_taxonomy(source, target),
+            {"genre": ["N10-009"], "tags": ["GitHub Actions tutorial"]},
+        )
+
     def test_identifies_unchanged_generic_english_taxonomy_labels(self):
         source = {
             "genre": ["Data Privacy", "Cloud Computing", "Python Security"],

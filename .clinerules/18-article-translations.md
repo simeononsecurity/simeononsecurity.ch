@@ -436,6 +436,10 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
   `open-source`, `python interpreter` and `python security documentation`.
 - Retain exact taxonomy only for verified product names, acronyms or accepted
   local loanwords. Record each locale-specific reason.
+- The taxonomy copy review excludes the complete labels in
+  `FIXED_COURSE_TAXONOMY_LABELS` when both editions retain the same name or
+  identifier. Translate any attached descriptive words and retain punctuation
+  in exam codes such as `N10-009`.
 - If English tags include `Chocolatey`, preserve `Chocolatey`, `Puppet`,
   `Chef`, `Ansible` and `DoD STIG` exactly wherever present. Strict checks
   detect missing canonical tags in this context.
