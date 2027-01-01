@@ -170,6 +170,14 @@ SANは、ストレージ・リソースへの高速かつ低レイテンシの�
 
 ネットワークサービス、接続オプション、アーキテクチャフレームワークは、現代 の通信とデータ交換の基盤を形成している。DHCPはネットワーク構成を簡素化し、DNSはドメイン名をIPアドレスに変換し、NTPは正確な時刻同期を保証します。3層アーキテクチャやスパイン・リーフアーキテクチャなど、企業やデータセンターのネットワークアーキテクチャを理解することは、スケーラブルで効率的なネットワークの設計に役立ちます。さらに、クラウドの概念や接続オプションに精通することで、クラウド・サービスの活用について十分な情報を得た上で意思決定できるようになります。これらの基本概念を理解することで、ネットワーク管理者は、進化するビジネスニーズに対応する堅牢で信頼性の高いネットワーク・インフラストラクチャを構築することができます。
 
+## 参考文献
+
+- DHCP： [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNSだ： [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- クラウドの概念： [クラウドコンピューティングの概要](https://aws.amazon.com/what-is-cloud-computing/)
+- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## 試験の要点、IPv6 サービスと管理経路
 
 IPv6 ホストはステートレスアドレス自動設定（SLAAC）でルーター広告からアドレスを生成します。設計に応じて DHCPv6 も設定を提供します。DNSSEC は DNS データの出所と完全性を検証します。HTTPS または TLS を使う DNS はクライアントとリゾルバー間を暗号化しますが、応答内容の正しさまでは保証しません。NTP は時計を同期します。対応ネットワークでは高精度時刻同期プロトコルで同期精度を上げられます。Network Time Security は NTP 通信に認証を加えます。精度と信頼性の要件に合わせて時刻源と保護方法を選びます。
@@ -227,14 +235,6 @@ hosts ファイルは端末内で名前とアドレスを対応付けます。OS
 このポリシーでは A を承認します。同じリゾルバーについて、DoH 接続結果と 2 件の DNSSEC 検証結果を記録します。暗号化接続の成功で、この確認における通信経路の保護が分かります。署名済みの 2 件のレコードで、リゾルバーが検証を必須にしているか確かめます。
 
 [DNSSEC 検証の要件](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## 参考文献
-
-- DHCP： [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNSだ： [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- クラウドの概念： [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 次の学習項目
 

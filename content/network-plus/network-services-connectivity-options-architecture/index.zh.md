@@ -88,7 +88,7 @@ DNS 缓存保存回答以减少重复查询。TTL 限制正常运行时复用回
 
 NTP 层级表示服务器在同步体系中的位置。第一层服务器连接到 GNSS 接收机等参考时钟。通过 NTP 同步的服务器会公布比上游高一级的层级值。还应检查时钟偏差、网络延迟和时间源状态。[NTPv4 规范](https://www.rfc-editor.org/rfc/rfc5905)
 
-#### 客户端和服务器
+### 客户端和服务器
 
 在 NTP 基础设施中，客户端查询 NTP 服务器以获取准确的时间信息。NTP 服务器维护准确的时间基准，并为客户端提供同步服务。
 
@@ -170,6 +170,14 @@ SDN 具有灵活性、集中管理和可编程性，使企业能够根据不断�
 
 网络服务、连接选项和架构框架构成了现代通信和数据交换的基础。DHCP 简化了网络配置，DNS 将域名转换为 IP 地址，而 NTP 则确保了准确的时间同步。了解企业和数据中心网络架构，如三层架构、脊柱和叶子架构，有助于设计可扩展的高效网络。此外，熟悉云概念和连接选项还能让企业在利用云服务时做出明智的决策。掌握了这些基本概念，网络管理员就能构建稳健可靠的网络基础设施，满足企业不断发展的需求。
 
+## 参考文献
+
+- DHCP： [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS： [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- 云概念： [云计算概述](https://aws.amazon.com/what-is-cloud-computing/)
+- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## 考试要点：IPv6 服务与管理路径
 
 IPv6 主机使用无状态地址自动配置（SLAAC），根据路由器通告生成地址。根据网络设计，DHCPv6 也可提供配置。DNSSEC 验证 DNS 数据的来源和完整性。通过 HTTPS 或 TLS 传输 DNS 查询可加密客户端与解析器之间的通信，但仅凭加密不能保证返回数据正确。NTP 同步时钟。精确时间协议在支持的网络中提供更高的同步精度，Network Time Security 为 NTP 通信增加身份验证。根据精度和信任要求选择时间源与保护方式。
@@ -227,14 +235,6 @@ IPv6 主机使用无状态地址自动配置（SLAAC），根据路由器通告�
 按该策略批准 A。针对同一解析器，记录 DoH 连接结果和两次 DNSSEC 测试结果。加密连接成功证明此次检查的传输受到保护。两条签名记录用来检验解析器是否强制执行验证。
 
 [DNSSEC 验证要求](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## 参考文献
-
-- DHCP： [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS： [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- 云概念： [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 下一步
 

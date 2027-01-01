@@ -170,6 +170,14 @@ Les réseaux de stockage SAN sont essentiels pour les applications nécessitant 
 
 Les services de réseau, les options de connectivité et les cadres architecturaux constituent la base de la communication moderne et de l'échange de données. Le protocole DHCP simplifie la configuration du réseau, le protocole DNS traduit les noms de domaine en adresses IP et le protocole NTP assure une synchronisation précise du temps. La compréhension de l'architecture des réseaux d'entreprise et des centres de données, comme l'architecture à trois niveaux et l'architecture spine et leaf, permet de concevoir des réseaux évolutifs et efficaces. En outre, une bonne connaissance des concepts du cloud et des options de connectivité permet aux entreprises de prendre des décisions éclairées quant à l'utilisation des services du cloud. En maîtrisant ces concepts fondamentaux, les administrateurs réseau peuvent construire des infrastructures réseau robustes et fiables qui répondent aux besoins évolutifs des entreprises.
 
+## Références
+
+- DHCP : [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS : [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Concepts de l'informatique en nuage : [Présentation de l’informatique en nuage](https://aws.amazon.com/what-is-cloud-computing/)
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Objectifs de l’examen sur les services IPv6 et les voies d’administration
 
 Les hôtes IPv6 forment leurs adresses à partir des annonces de routeur par autoconfiguration sans état (SLAAC). Selon le réseau, DHCPv6 fournit aussi des paramètres. DNSSEC valide l’origine et l’intégrité des données DNS. DNS sur HTTPS et DNS sur TLS chiffrent les échanges entre client et résolveur sans garantir seuls l’exactitude des réponses. NTP synchronise les horloges. Le protocole de temps de précision resserre la synchronisation sur les réseaux compatibles. Network Time Security authentifie les échanges NTP. Choisissez la source de temps et sa protection selon les exigences de précision et de confiance.
@@ -227,14 +235,6 @@ Le laboratoire exige une connexion DNS sur HTTPS (DoH) authentifiée et la valid
 Autorisez A pour cette politique. Consignez le résultat de la connexion DoH et les deux résultats DNSSEC pour le même résolveur. La connexion chiffrée confirme la protection du transport pour cet essai. Les deux enregistrements signés servent à vérifier si le résolveur impose bien la validation.
 
 [Exigences de validation DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Références
-
-- DHCP : [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS : [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Concepts de l'informatique en nuage : [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Pour la suite
 

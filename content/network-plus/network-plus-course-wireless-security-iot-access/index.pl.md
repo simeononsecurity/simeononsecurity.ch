@@ -67,6 +67,11 @@ Podsumowując, zabezpieczenie sieci bezprzewodowych i zarządzanie dostępem IoT
 
 Pamiętaj, że zabezpieczanie sieci bezprzewodowych i urządzeń IoT to ciągły proces, który wymaga regularnej oceny, aktualizacji i proaktywnych działań. Nadając priorytet bezpieczeństwu i przestrzegając najlepszych praktyk, można zapewnić bezpieczniejsze i bardziej niezawodne środowisko bezprzewodowe.
 
+## Referencje
+
+- [NIST SP 800-48 Rev. 1 (wycofana, źródło historyczne)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
+
 ## Cele egzaminu dotyczące zagrożeń bezprzewodowych i dostępu
 
 Fałszywy bliźniak imituje zaufaną sieć bezprzewodową, by przyciągnąć klientów. Nieautoryzowany punkt dostępowy (AP) jest podłączony do zarządzanego środowiska lub działa w jego pobliżu bez zgody. Sieć gościnna oddziela gości od zasobów personelu. Portal dostępowy prowadzi przez procedurę dostępu, lecz nie zastępuje szyfrowania ani kontroli tożsamości. Dla sprzętu prywatnego (BYOD) ustal zasady rejestracji, dostępu i wycofania. Urządzeniom IoT przydziel tylko niezbędne trasy i usługi.
@@ -92,11 +97,6 @@ Wybierz reakcję na każde fikcyjne zgłoszenie. Do potwierdzenia dowodami trakt
 ### Rozpoznaj błędne założenie o przekazywaniu (cel 4.2)
 
 Przy **zalewie adresów MAC** przełącznik z pełną tablicą może przestać poznawać nowe cele. Zależnie od zasad ruch jednostkowy o nieznanym celu dociera wtedy do dodatkowych portów VLAN. **Zatrucie ARP** pozostawia na hoście błędne powiązanie sąsiada. Porównaj zdarzenia uczenia przełącznika z wpisem bramy na hoście. Nieoczekiwane powiązanie grozi błędnym dostarczeniem lub utratą łączności. Przed eskalacją sprawdź rejestry zatwierdzonych przełączeń awaryjnych.
-
-## Referencje
-
-- [NIST SP 800-48 Rev. 1 (wycofana, źródło historyczne)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
 
 ## Dalsza nauka
 

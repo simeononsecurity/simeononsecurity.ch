@@ -66,15 +66,17 @@ Nel contesto del modello OSI, i seguenti elementi contribuiscono all'incapsulame
 
 Le topologie di rete definiscono la disposizione fisica o logica dei dispositivi di rete e le interconnessioni tra di essi. Ogni topologia ha i suoi punti di forza e di debolezza e la scelta della topologia giusta dipende da vari fattori come la scalabilità, la tolleranza ai guasti e il costo.
 
-Topologia a maglie ###
+### Topologia a maglie
 
 In una topologia **mesh**, ogni dispositivo è collegato a ogni altro dispositivo, formando una rete completamente interconnessa. Questa ridondanza offre un'elevata tolleranza agli errori, ma può essere costosa e complessa da implementare. Le topologie mesh sono comunemente utilizzate nelle infrastrutture critiche e negli ambienti di calcolo ad alte prestazioni.
+
+Una maglia completa collega ogni coppia di dispositivi. Una maglia parziale offre collegamenti diretti solo tra alcuni dispositivi. Prima di stimare la tolleranza ai guasti, disegna i collegamenti effettivi e verifica quali percorsi alternativi restano disponibili.
 
 ### Topologia Star/Hub-and-Spoke
 
 In una topologia **stellare**, tutti i dispositivi sono collegati a un hub o switch centrale. L'hub funge da punto di connessione centrale, facilitando la comunicazione tra i dispositivi. Questa topologia è facile da gestire e fornisce un controllo centralizzato, ma può creare un singolo punto di guasto se l'hub si guasta.
 
-Topologia a bus ###
+### Topologia a bus
 
 In una topologia **bus**, tutti i dispositivi sono collegati a un'unica linea di comunicazione, chiamata bus. I dati vengono trasmessi in sequenza lungo il bus e i dispositivi ricevono i dati a loro destinati. Le topologie a bus sono semplici e convenienti, ma possono presentare congestioni di rete e hanno una scalabilità limitata.
 

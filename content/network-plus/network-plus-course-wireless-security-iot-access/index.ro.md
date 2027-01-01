@@ -67,6 +67,11 @@ ______
 
 Nu uitați că securizarea rețelelor wireless și a dispozitivelor IoT este un proces continuu care necesită evaluări, actualizări și măsuri proactive regulate. Prin prioritizarea securității și respectarea celor mai bune practici, puteți asigura un mediu wireless mai sigur și mai fiabil.
 
+## Referințe
+
+- [NIST SP 800-48 Rev. 1 (retrasă, referință istorică)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Examenul de certificare CompTIA Network+](https://www.comptia.org/certifications/network)
+
 ## Obiective de examen privind amenințările wireless și accesul
 
 O copie malițioasă imită o rețea wireless de încredere pentru a atrage clienți. Un punct de acces (AP) neautorizat se conectează la mediul administrat sau funcționează în apropiere fără aprobare. Rețeaua pentru oaspeți separă vizitatorii de resursele personalului. Un portal captiv ghidează accesul fără a înlocui criptarea sau controlul identității. Definește înscrierea, accesul și retragerea dispozitivelor personale (BYOD). Limitează dispozitivele IoT la rutele și serviciile necesare.
@@ -92,11 +97,6 @@ Un **server DHCP neautorizat** acordă adrese fără permisiune. Clientul ar put
 ### Identifică o presupunere greșită despre redirecționare (obiectivul 4.2)
 
 La **inundarea cu adrese MAC**, un comutator cu tabela plină riscă să nu mai învețe destinații noi. Conform politicii, traficul unicast necunoscut ajunge atunci la porturi suplimentare din VLAN. **Otrăvirea ARP** lasă pe gazdă o asociere incorectă cu un vecin. Compară evenimentele de învățare ale comutatorului cu intrarea porții de pe gazdă. O asociere neașteptată riscă livrarea greșită sau pierderea conexiunii. Verifică înregistrările comutărilor autorizate înainte de escaladare.
-
-## Referințe
-
-- [NIST SP 800-48 Rev. 1 (retrasă, referință istorică)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [Examenul de certificare CompTIA Network+](https://www.comptia.org/certifications/network)
 
 ## Pașii următori
 

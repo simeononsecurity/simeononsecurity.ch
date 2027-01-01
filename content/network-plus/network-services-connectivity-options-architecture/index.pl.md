@@ -170,6 +170,14 @@ Sieci SAN mają krytyczne znaczenie dla aplikacji wymagających szybkiego i woln
 
 Usługi sieciowe, opcje łączności i ramy architektoniczne stanowią podstawę nowoczesnej komunikacji i wymiany danych. DHCP upraszcza konfigurację sieci, DNS tłumaczy nazwy domen na adresy IP, a NTP zapewnia dokładną synchronizację czasu. Zrozumienie architektury sieci korporacyjnych i centrów danych, takich jak architektura trójwarstwowa oraz architektura kręgosłupa i liści, pomaga w projektowaniu skalowalnych i wydajnych sieci. Ponadto znajomość koncepcji chmury i opcji łączności umożliwia organizacjom podejmowanie świadomych decyzji dotyczących korzystania z usług w chmurze. Rozumiejąc te podstawowe pojęcia, administratorzy sieci mogą budować solidne i niezawodne infrastruktury sieciowe, które spełniają zmieniające się potrzeby firm.
 
+## Referencje
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Koncepcje chmury: [Wprowadzenie do przetwarzania w chmurze](https://aws.amazon.com/what-is-cloud-computing/)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Cele egzaminu dotyczące usług IPv6 i ścieżek zarządzania
 
 Hosty IPv6 tworzą adresy z ogłoszeń routera dzięki bezstanowej autokonfiguracji adresów (SLAAC). Zależnie od projektu również DHCPv6 dostarcza ustawienia. DNSSEC sprawdza pochodzenie i integralność danych DNS. DNS przez HTTPS i DNS przez TLS szyfrują transmisję między klientem a serwerem rozwiązującym nazwy, ale same nie gwarantują poprawności odpowiedzi. NTP synchronizuje zegary. Protokół precyzyjnego czasu zwiększa dokładność synchronizacji w obsługiwanych sieciach. Network Time Security uwierzytelnia wymianę NTP. Dobierz źródło czasu i ochronę do wymogów dokładności i zaufania.
@@ -227,14 +235,6 @@ Laboratorium wymaga uwierzytelnionego połączenia DNS przez HTTPS (DoH) i walid
 Zatwierdź A dla tej polityki. Zapisz wynik połączenia DoH i oba wyniki DNSSEC dla tego samego resolwera. Działające szyfrowane połączenie potwierdza ochronę transportu w tej próbie. Dwa podpisane rekordy pozwalają sprawdzić, czy resolver wymusza walidację.
 
 [Wymagania walidacji DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Referencje
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Koncepcje chmury: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Dalsza nauka
 

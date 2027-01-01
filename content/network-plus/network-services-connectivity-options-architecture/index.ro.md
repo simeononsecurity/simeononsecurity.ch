@@ -170,6 +170,14 @@ SAN-urile sunt esențiale pentru aplicațiile care necesită acces de mare vitez
 
 Serviciile de rețea, opțiunile de conectivitate și cadrele arhitecturale constituie fundamentul comunicațiilor moderne și al schimbului de date. DHCP simplifică configurarea rețelei, DNS traduce numele de domeniu în adrese IP, iar NTP asigură o sincronizare precisă a timpului. Înțelegerea arhitecturii rețelelor corporative și a centrelor de date, cum ar fi arhitectura pe trei niveluri și arhitectura de tip "spine and leaf", ajută la proiectarea unor rețele scalabile și eficiente. În plus, familiarizarea cu conceptele de cloud și opțiunile de conectivitate permite organizațiilor să ia decizii în cunoștință de cauză cu privire la valorificarea serviciilor de cloud. Prin însușirea acestor concepte fundamentale, administratorii de rețea pot construi infrastructuri de rețea robuste și fiabile care să răspundă nevoilor în evoluție ale întreprinderilor.
 
+## Referințe
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Concepte de cloud: [Prezentare generală a tehnologiei cloud](https://aws.amazon.com/what-is-cloud-computing/)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Obiective de examen privind serviciile IPv6 și căile de administrare
 
 Gazdele IPv6 formează adrese din anunțurile routerelor prin autoconfigurare fără stare (SLAAC). În funcție de proiect, DHCPv6 furnizează și el parametri. DNSSEC validează originea și integritatea datelor DNS. DNS prin HTTPS și DNS prin TLS criptează transportul între client și rezolvator, dar singure nu garantează corectitudinea răspunsului. NTP sincronizează ceasurile. Protocolul de timp precis oferă sincronizare mai exactă în rețelele compatibile. Network Time Security autentifică schimburile NTP. Alege sursa de timp și protecția după cerințele de precizie și încredere.
@@ -227,14 +235,6 @@ Laboratorul cere o conexiune autentificată de DNS prin HTTPS (DoH) și validare
 Aprobă A pentru această politică. Notează rezultatul conexiunii DoH și ambele rezultate DNSSEC pentru același rezolvor. Conexiunea criptată confirmă protecția transportului în această probă. Cele două înregistrări semnate arată dacă rezolvorul impune validarea.
 
 [Cerințe de validare DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Referințe
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Concepte de cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Pașii următori
 

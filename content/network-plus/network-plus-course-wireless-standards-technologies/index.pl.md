@@ -112,6 +112,13 @@ Pamiętaj, aby być na bieżąco z najnowszymi osiągnięciami i przepisami rzą
 
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
+**Który kanał wybrać?** Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+## Referencje
+
+- [Federalna Komisja Łączności USA (FCC)](https://www.fcc.gov/)
+- [Certyfikacje Wi-Fi Alliance](https://www.wi-fi.org/)
+
 ## Rozpoznaj sieć bezprzewodową i punkt dostępowy (cel 2.3)
 
 SSID to nazwa sieci widoczna dla klientów. W rozszerzonym zestawie usług wiele punktów dostępowych używa tego samego SSID, a każdy interfejs radiowy ma odrębny BSSID. Niezależne sieci w pobliżu też używają tych samych nazw. Ustal faktyczny punkt dostępowy na podstawie BSSID, kanału i wykazu kontrolera. Zgodność SSID nie dowodzi wspólnego zarządzania.
@@ -127,13 +134,6 @@ Zaplanuj na papierze drugi AP dla pracowników. Pozostaw oddzielny AP IoT ze wsp
 - **Sterowanie pasmem.** AP zachęca zgodne urządzenia do przejścia na inne pasmo, np. 5 GHz. Klient decyduje o połączeniu. Zanim uwzględnisz dodatkową pojemność, sprawdź obsługę 6 GHz po obu stronach.
 
 **Przejście między AP.** Laptop zmienia biuro. Sygnał pozostaje silny, zmienia się BSSID i uwierzytelnianie zawodzi. Najpierw porównaj profil zabezpieczeń i dzienniki uwierzytelniania drugiego AP. Gdy logowanie działa, lecz klient traci bramę, porównaj przydziały VLAN. Aby obliczyć stosunek sygnału do szumu (SNR) w dB, odejmij szum w dBm od mocy odebranej w dBm. Dla magazynu wynik wynosi `−74 − (−89) = 15 dB`.
-
-**Który kanał wybrać?** Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
-
-## Referencje
-
-- [Federalna Komisja Łączności USA (FCC)](https://www.fcc.gov/)
-- [Certyfikacje Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Dalsza nauka
 

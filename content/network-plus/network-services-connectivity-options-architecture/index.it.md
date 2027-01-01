@@ -170,6 +170,14 @@ Le SAN sono fondamentali per le applicazioni che richiedono un accesso ad alta v
 
 I servizi di rete, le opzioni di connettività e le strutture architettoniche costituiscono la base della comunicazione e dello scambio di dati moderni. Il DHCP semplifica la configurazione della rete, il DNS traduce i nomi di dominio in indirizzi IP e l'NTP garantisce una sincronizzazione temporale accurata. La comprensione dell'architettura di rete aziendale e dei data center, come l'architettura a tre livelli e l'architettura spine e foglie, aiuta a progettare reti scalabili ed efficienti. Inoltre, la familiarità con i concetti di cloud e le opzioni di connettività consente alle organizzazioni di prendere decisioni informate sullo sfruttamento dei servizi cloud. Imparando a conoscere questi concetti fondamentali, gli amministratori di rete possono realizzare infrastrutture di rete robuste e affidabili, in grado di soddisfare le esigenze in continua evoluzione delle aziende.
 
+## Riferimenti
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Concetti di cloud: [Introduzione al cloud computing](https://aws.amazon.com/what-is-cloud-computing/)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Obiettivi d’esame sui servizi IPv6 e i percorsi di gestione
 
 Gli host IPv6 generano indirizzi dagli annunci dei router tramite autoconfigurazione senza stato (SLAAC). Secondo il progetto, anche DHCPv6 fornisce parametri. DNSSEC convalida origine e integrità dei dati DNS. DNS su HTTPS e DNS su TLS cifrano il trasporto tra client e risolutore, ma da soli non garantiscono risposte corrette. NTP sincronizza gli orologi. Il protocollo di precisione temporale migliora la sincronizzazione nelle reti compatibili. Network Time Security autentica gli scambi NTP. Scegli fonte oraria e protezione secondo i requisiti di precisione e fiducia.
@@ -227,14 +235,6 @@ Il laboratorio richiede una connessione DNS su HTTPS (DoH) autenticata e la conv
 Approva A per questa politica. Registra l’esito della connessione DoH ed entrambi gli esiti DNSSEC per lo stesso resolver. La connessione cifrata conferma la protezione del trasporto in questa prova. I due record firmati servono a verificare se il resolver impone la convalida.
 
 [Requisiti per la convalida DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Riferimenti
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Concetti di cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Passi successivi
 

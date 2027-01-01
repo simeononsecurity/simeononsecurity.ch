@@ -112,6 +112,13 @@ Ricordate di rimanere aggiornati sugli ultimi progressi e sulle normative govern
 
 - [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
+**Quale canale scegliere?** Le misure del segnale e del rumore descrivono la qualità della ricezione. Verifica l’occupazione dei canali con un’analisi dello spettro e consulta l’inventario degli AP per individuare i canali assegnati agli AP vicini. In un altro esempio ipotetico, quattro AP vicini hanno a disposizione quattro canali contigui consentiti da 20 MHz ciascuno in un unico blocco da 80 MHz. Assegnare l’intero blocco a ogni AP obbliga tutti e quattro a riutilizzare lo stesso canale. Inizia con un canale distinto da 20 MHz per ogni AP. Prima di approvare il piano, confronta la velocità di trasferimento effettiva, il numero di ritrasmissioni e il tempo di occupazione del canale nell’ora di punta. [Guida di Cisco Meraki alle reti Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+## Riferimenti
+
+- [Commissione federale delle comunicazioni statunitense (FCC)](https://www.fcc.gov/)
+- [Certificazioni della Wi-Fi Alliance](https://www.wi-fi.org/)
+
 ## Identificare rete wireless e punto di accesso (obiettivo 2.3)
 
 L’SSID identifica la rete vista dai client. Un insieme di servizi esteso consente a più punti di accesso di condividere l’SSID con un BSSID distinto per interfaccia radio. Anche reti vicine indipendenti riusano lo stesso nome. Identifica il punto di accesso con BSSID, canale e inventario del controller. Lo stesso SSID non dimostra una gestione comune.
@@ -127,13 +134,6 @@ Un **AP autonomo** conserva la propria configurazione. Un **AP leggero** riceve 
 - **Orientamento di banda.** L’AP invita i client compatibili a usare un’altra banda, ad esempio 5 GHz. Il client decide l’associazione. Verifica il supporto di 6 GHz su entrambi prima di contare sulla capacità aggiuntiva.
 
 **Passaggio fra AP.** Un portatile cambia ufficio. Il segnale resta forte, cambia il BSSID e l’autenticazione fallisce. Verifica prima il profilo di sicurezza e i registri di autenticazione del secondo AP. Se l’autenticazione riesce ma il gateway diventa irraggiungibile, confronta le assegnazioni VLAN. Per ottenere il rapporto segnale-rumore (SNR) in dB sottrai il rumore in dBm dalla potenza ricevuta in dBm. In magazzino ottieni `−74 − (−89) = 15 dB`.
-
-**Quale canale scegliere?** Le misure del segnale e del rumore descrivono la qualità della ricezione. Verifica l’occupazione dei canali con un’analisi dello spettro e consulta l’inventario degli AP per individuare i canali assegnati agli AP vicini. In un altro esempio ipotetico, quattro AP vicini hanno a disposizione quattro canali contigui consentiti da 20 MHz ciascuno in un unico blocco da 80 MHz. Assegnare l’intero blocco a ogni AP obbliga tutti e quattro a riutilizzare lo stesso canale. Inizia con un canale distinto da 20 MHz per ogni AP. Prima di approvare il piano, confronta la velocità di trasferimento effettiva, il numero di ritrasmissioni e il tempo di occupazione del canale nell’ora di punta. [Guida di Cisco Meraki alle reti Wi-Fi ad alta densità](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
-
-## Riferimenti
-
-- [Commissione federale delle comunicazioni statunitense (FCC)](https://www.fcc.gov/)
-- [Certificazioni della Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Passaggi successivi
 

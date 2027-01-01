@@ -170,6 +170,14 @@ Las SAN son fundamentales para las aplicaciones que requieren un acceso de alta 
 
 Los servicios de red, las opciones de conectividad y los marcos arquitectónicos constituyen la base de la comunicación y el intercambio de datos modernos. DHCP simplifica la configuración de la red, DNS traduce los nombres de dominio en direcciones IP y NTP garantiza una sincronización horaria precisa. La comprensión de la arquitectura de redes corporativas y de centros de datos, como la arquitectura de tres niveles y la arquitectura de columna vertebral y hoja, ayuda a diseñar redes escalables y eficientes. Además, familiarizarse con los conceptos de la nube y las opciones de conectividad permite a las organizaciones tomar decisiones informadas sobre el aprovechamiento de los servicios en la nube. Al comprender estos conceptos fundamentales, los administradores de red pueden crear infraestructuras de red sólidas y fiables que satisfagan las necesidades cambiantes de las empresas.
 
+## Referencias
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Conceptos de nube: [Introducción a la computación en la nube](https://aws.amazon.com/what-is-cloud-computing/)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Objetivos del examen sobre servicios IPv6 y vías de administración
 
 Los equipos IPv6 forman direcciones a partir de anuncios de router mediante la autoconfiguración de direcciones sin estado (SLAAC). Según el diseño, DHCPv6 también aporta configuración. DNSSEC valida el origen y la integridad de los datos DNS. DNS sobre HTTPS y DNS sobre TLS cifran el transporte entre cliente y resolutor, pero por sí solos no garantizan respuestas correctas. NTP sincroniza relojes. El protocolo de tiempo de precisión mejora la sincronización en redes compatibles y Network Time Security autentica los intercambios NTP. Elige la fuente y la protección según la precisión y confianza necesarias.
@@ -227,14 +235,6 @@ El laboratorio exige una conexión autenticada de DNS sobre HTTPS (DoH) y valida
 Aprueba A para esta política. Registra el resultado de la conexión DoH y los dos resultados de DNSSEC del mismo resolutor. La conexión cifrada confirma la protección del transporte en esta prueba. Los registros firmados comprueban si el resolutor exige la validación.
 
 [Requisitos de validación de DNSSEC](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Referencias
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Conceptos de nube: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Siguientes pasos
 

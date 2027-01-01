@@ -67,6 +67,11 @@ In conclusione, la protezione delle reti wireless e la gestione degli accessi Io
 
 Ricordate che la sicurezza delle reti wireless e dei dispositivi IoT è un processo continuo che richiede valutazioni, aggiornamenti e misure proattive regolari. Dando priorità alla sicurezza e seguendo le best practice, è possibile garantire un ambiente wireless più sicuro e affidabile.
 
+## Riferimenti
+
+- [NIST SP 800-48 Rev. 1 (ritirata, riferimento storico)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Esame di certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
+
 ## Obiettivi d’esame sulle minacce wireless e i casi di accesso
 
 Un gemello malevolo imita una rete fidata per attirare client. Un punto di accesso (AP) abusivo è collegato all’ambiente gestito o opera nelle vicinanze senza autorizzazione. Una rete ospiti separa i visitatori dalle risorse del personale. Un portale di accesso guida l’utente senza sostituire cifratura e controlli d’identità. Definisci registrazione, accesso e dismissione dei dispositivi personali (BYOD). Limita i dispositivi IoT a rotte e servizi indispensabili.
@@ -92,11 +97,6 @@ Un **server DHCP abusivo** rilascia concessioni senza autorizzazione. Un client 
 ### Individuare un presupposto errato sull’inoltro (obiettivo 4.2)
 
 Con l’**inondazione di MAC**, uno switch con tabella piena rischia di non apprendere nuove destinazioni. Secondo le regole dello switch, il traffico unicast sconosciuto raggiunge altre porte della VLAN. L’**avvelenamento ARP** lascia invece un’associazione errata con un vicino sull’host. Confronta gli eventi di apprendimento dello switch con la voce del gateway sull’host interessato. Un’associazione inattesa rischia di deviare le consegne o interrompere la connessione. Prima di inoltrare la segnalazione verifica i registri delle commutazioni autorizzate.
-
-## Riferimenti
-
-- [NIST SP 800-48 Rev. 1 (ritirata, riferimento storico)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [Esame di certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
 
 ## Passaggi successivi
 

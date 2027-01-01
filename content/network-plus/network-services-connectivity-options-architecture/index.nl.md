@@ -170,6 +170,14 @@ SAN's zijn essentieel voor toepassingen die een snelle toegang met lage latentie
 
 Netwerkdiensten, connectiviteitsopties en architecturale raamwerken vormen de basis van moderne communicatie en gegevensuitwisseling. DHCP vereenvoudigt netwerkconfiguratie, DNS vertaalt domeinnamen naar IP-adressen en NTP zorgt voor nauwkeurige tijdsynchronisatie. Inzicht in bedrijfs- en datacenternetwerkarchitectuur, zoals de drielagenarchitectuur en spine- en leaf-architectuur, helpt bij het ontwerpen van schaalbare en efficiënte netwerken. Daarnaast stelt kennis van cloudconcepten en connectiviteitsopties organisaties in staat om weloverwogen beslissingen te nemen over het gebruik van cloudservices. Door deze fundamentele concepten te begrijpen, kunnen netwerkbeheerders robuuste en betrouwbare netwerkinfrastructuren bouwen die voldoen aan de veranderende behoeften van bedrijven.
 
+## Referenties
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Cloudconcepten: [Overzicht van cloudcomputing](https://aws.amazon.com/what-is-cloud-computing/)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Examendoelen voor IPv6-diensten en beheerpaden
 
 IPv6-hosts vormen adressen uit routeradvertenties via automatische adresconfiguratie zonder status (SLAAC). Afhankelijk van het ontwerp levert DHCPv6 ook instellingen. DNSSEC controleert herkomst en integriteit van DNS-gegevens. DNS via HTTPS en DNS via TLS versleutelen het transport tussen client en resolver, maar garanderen op zichzelf geen juiste antwoorden. NTP synchroniseert klokken. Het precisietijdprotocol zorgt op geschikte netwerken voor nauwkeuriger synchronisatie. Network Time Security voegt authenticatie toe aan NTP-verkeer. Kies tijdbron en beveiliging op basis van vereiste nauwkeurigheid en betrouwbaarheid.
@@ -227,14 +235,6 @@ Het lab vereist een geauthenticeerde verbinding voor DNS via HTTPS (DoH) en DNSS
 Keur A goed voor dit beleid. Leg voor dezelfde resolver het DoH-verbindingsresultaat en beide DNSSEC-resultaten vast. Een werkende versleutelde verbinding bevestigt de transportbeveiliging van deze controle. Met de twee ondertekende records toets je of de resolver validatie afdwingt.
 
 [Eisen voor DNSSEC-validatie](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Referenties
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Cloudconcepten: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Volgende stappen
 

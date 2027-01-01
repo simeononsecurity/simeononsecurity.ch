@@ -112,6 +112,13 @@ Nu uitați să vă țineți la curent cu cele mai recente progrese și reglement
 
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
+**Ce canal alegi?** Nivelurile măsurate ale semnalului și zgomotului descriu condițiile de recepție. Folosește analiza spectrului și inventarul AP-urilor pentru a verifica gradul de ocupare a canalelor și alocările AP-urilor vecine. Într-un alt exemplu fictiv, 4 AP-uri apropiate au la dispoziție 4 canale adiacente permise, fiecare de 20 MHz, într-un singur bloc de 80 MHz. Dacă aloci întregul bloc fiecărui AP, toate vor reutiliza aceleași canale. Alocă mai întâi fiecărui AP câte un canal diferit de 20 MHz. Înainte de a aproba planul, compară debitul efectiv, numărul de retransmisii și timpul de ocupare a canalului în ora de vârf. [Ghidul Cisco Meraki pentru rețele Wi-Fi cu densitate mare de clienți](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+## Referințe
+
+- [Comisia Federală pentru Comunicații din SUA (FCC)](https://www.fcc.gov/)
+- [Certificările Wi-Fi Alliance](https://www.wi-fi.org/)
+
 ## Identifică rețeaua wireless și punctul de acces (obiectivul 2.3)
 
 SSID este numele rețelei văzut de clienți. Un set extins de servicii permite mai multor puncte de acces să folosească același SSID, cu un BSSID diferit pe fiecare interfață radio. Rețele vecine independente pot reutiliza numele. Identifică punctul de acces folosind BSSID, canalul și inventarul controlerului. Același SSID nu dovedește o administrare comună.
@@ -127,13 +134,6 @@ Un **AP autonom** păstrează configurația proprie. Un **AP simplificat** prime
 - **Orientarea către altă bandă.** AP-ul încurajează clienții compatibili să folosească altă bandă, precum 5 GHz. Clientul decide asocierea. Verifică suportul pentru 6 GHz la ambele capete înainte să contezi pe capacitatea suplimentară.
 
 **Transfer între AP-uri.** Un laptop trece în alt birou. Semnalul rămâne puternic, BSSID se schimbă și autentificarea eșuează. Verifică întâi profilul de securitate și jurnalele de autentificare ale celui de-al doilea AP. Dacă autentificarea reușește dar clientul pierde poarta, compară atribuirile VLAN. Pentru raportul semnal-zgomot (SNR) în dB, scade zgomotul în dBm din puterea recepționată în dBm. În depozit rezultă `−74 − (−89) = 15 dB`.
-
-**Ce canal alegi?** Nivelurile măsurate ale semnalului și zgomotului descriu condițiile de recepție. Folosește analiza spectrului și inventarul AP-urilor pentru a verifica gradul de ocupare a canalelor și alocările AP-urilor vecine. Într-un alt exemplu fictiv, 4 AP-uri apropiate au la dispoziție 4 canale adiacente permise, fiecare de 20 MHz, într-un singur bloc de 80 MHz. Dacă aloci întregul bloc fiecărui AP, toate vor reutiliza aceleași canale. Alocă mai întâi fiecărui AP câte un canal diferit de 20 MHz. Înainte de a aproba planul, compară debitul efectiv, numărul de retransmisii și timpul de ocupare a canalului în ora de vârf. [Ghidul Cisco Meraki pentru rețele Wi-Fi cu densitate mare de clienți](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
-
-## Referințe
-
-- [Comisia Federală pentru Comunicații din SUA (FCC)](https://www.fcc.gov/)
-- [Certificările Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Pașii următori
 

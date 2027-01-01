@@ -67,6 +67,11 @@ En conclusión, la seguridad de las redes inalámbricas y la gestión del acceso
 
 Recuerde que la seguridad de las redes inalámbricas y los dispositivos IoT es un proceso continuo que requiere una evaluación periódica, actualizaciones y medidas proactivas. Al priorizar la seguridad y seguir las mejores prácticas, puede garantizar un entorno inalámbrico más seguro y fiable.
 
+## Referencias
+
+- [NIST SP 800-48 Rev. 1 (retirada, referencia histórica)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [Examen de certificación CompTIA Network+](https://www.comptia.org/certifications/network)
+
 ## Objetivos del examen sobre amenazas inalámbricas y casos de acceso
 
 Un gemelo malicioso imita una red de confianza para atraer clientes. Un punto de acceso (AP) no autorizado se conecta al entorno administrado u opera cerca de él. Una red de invitados separa a los visitantes de los recursos internos. Un portal cautivo guía el acceso sin sustituir el cifrado ni los controles de identidad. Define alta, acceso y baja de dispositivos personales (BYOD). Limita cada dispositivo IoT a las rutas y servicios imprescindibles.
@@ -92,11 +97,6 @@ Un **servidor DHCP no autorizado** ofrece concesiones sin permiso. Un cliente re
 ### Identificar un supuesto erróneo de reenvío (objetivo 4.2)
 
 Con **inundación de MAC**, un conmutador sin espacio en su tabla podría dejar de aprender destinos. Según su política, el tráfico unidifusión desconocido llega entonces a más puertos de la VLAN. El **envenenamiento ARP** deja una asociación de vecino errónea en el equipo. Compara eventos de aprendizaje con la entrada de la puerta de enlace del equipo afectado. Una asociación inesperada arriesga entregas incorrectas o desconexión. Revisa los registros de conmutaciones autorizadas antes de escalar.
-
-## Referencias
-
-- [NIST SP 800-48 Rev. 1 (retirada, referencia histórica)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [Examen de certificación CompTIA Network+](https://www.comptia.org/certifications/network)
 
 ## Siguientes pasos
 

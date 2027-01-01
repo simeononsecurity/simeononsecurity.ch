@@ -170,6 +170,14 @@ SANs sind entscheidend für Anwendungen, die einen schnellen und latenzarmen Zug
 
 Netzwerkdienste, Konnektivitätsoptionen und architektonische Rahmenbedingungen bilden die Grundlage für moderne Kommunikation und Datenaustausch. DHCP vereinfacht die Netzwerkkonfiguration, DNS übersetzt Domänennamen in IP-Adressen, und NTP sorgt für eine genaue Zeitsynchronisation. Das Verständnis der Netzwerkarchitektur von Unternehmen und Rechenzentren, wie z. B. der dreistufigen Architektur und der Spine- und Leaf-Architektur, hilft bei der Entwicklung skalierbarer und effizienter Netzwerke. Darüber hinaus ermöglicht die Kenntnis von Cloud-Konzepten und Konnektivitätsoptionen Unternehmen, fundierte Entscheidungen über die Nutzung von Cloud-Diensten zu treffen. Durch die Kenntnis dieser grundlegenden Konzepte können Netzwerkadministratoren robuste und zuverlässige Netzwerkinfrastrukturen aufbauen, die den sich wandelnden Anforderungen von Unternehmen gerecht werden.
 
+## Referenzen
+
+- DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
+- DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- Cloud-Konzepte: [Überblick über Cloud Computing](https://aws.amazon.com/what-is-cloud-computing/)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ## Prüfungsziele zu IPv6-Diensten und Verwaltungswegen
 
 IPv6-Hosts bilden mit zustandsloser Adressautokonfiguration (SLAAC) aus Routerankündigungen Adressen. Je nach Netz liefert DHCPv6 weitere Konfiguration. DNSSEC prüft Herkunft und Integrität von DNS-Daten. DNS über HTTPS und DNS über TLS verschlüsseln den Weg vom Client zum Resolver, garantieren allein aber keine korrekten Antworten. NTP synchronisiert Uhren. Das Präzisionszeitprotokoll PTP ermöglicht in geeigneten Netzen genaueren Gleichlauf. Network Time Security authentifiziert den NTP-Austausch. Wählen Sie Zeitquelle und Schutz nach Genauigkeits- und Vertrauensbedarf.
@@ -227,14 +235,6 @@ Das Labor verlangt eine authentifizierte DNS-over-HTTPS-Verbindung (DoH) und DNS
 Geben Sie A für diese Richtlinie frei. Protokollieren Sie das DoH-Ergebnis und beide DNSSEC-Testergebnisse desselben Resolvers. Die funktionierende verschlüsselte Verbindung bestätigt den Transportschutz in dieser Prüfung. Die beiden signierten Datensätze zeigen, ob der Resolver die Validierung durchsetzt.
 
 [Anforderungen an die DNSSEC-Validierung](https://www.rfc-editor.org/rfc/rfc4035#section-5)
-
-## Referenzen
-
-- DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
-- DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
-- Cloud-Konzepte: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
-- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Weiterführende Lektionen
 

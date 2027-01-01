@@ -67,6 +67,11 @@ Concluderend, het beveiligen van draadloze netwerken en het beheren van IoT-toeg
 
 Vergeet niet dat het beveiligen van draadloze netwerken en IoT-apparaten een continu proces is dat regelmatige evaluatie, updates en proactieve maatregelen vereist. Door beveiliging prioriteit te geven en beproefde werkwijzen te volgen, kunt u zorgen voor een veiligere en betrouwbaardere draadloze omgeving.
 
+## Referenties
+
+- [NIST SP 800-48 Rev. 1 (ingetrokken, historische bron)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
+- [CompTIA Network+-certificeringsexamen](https://www.comptia.org/certifications/network)
+
 ## Examendoelen voor draadloze dreigingen en toegangssituaties
 
 Een kwaadaardige dubbelganger imiteert een vertrouwd draadloos netwerk om clients te lokken. Een onbevoegd toegangspunt (AP) is zonder toestemming aangesloten op de beheerde omgeving of werkt in de buurt. Een gastnetwerk scheidt bezoekers van personeelsvoorzieningen. Een aanmeldportaal begeleidt toegang zonder versleuteling of identiteitscontrole te vervangen. Leg voor eigen apparaten (BYOD) aanmelding, toegang en afmelding vast. Beperk IoT-apparaten tot noodzakelijke routes en diensten.
@@ -92,11 +97,6 @@ Een **onbevoegde DHCP-server** verstrekt leases zonder toestemming. Een client k
 ### Een onjuiste aanname over doorsturen herkennen (doel 4.2)
 
 Bij **overbelasting met MAC-adressen** leert een switch met volle tabel soms geen nieuwe bestemmingen. Afhankelijk van het beleid bereikt onbekend unicastverkeer dan extra poorten binnen het VLAN. **ARP-vergiftiging** laat een onjuiste buurkoppeling op een host achter. Vergelijk de leergebeurtenissen van de switch met de gatewayvermelding van die host. Een onverwachte koppeling bedreigt aflevering of bereikbaarheid. Controleer goedgekeurde omschakelingen voordat je de melding doorzet.
-
-## Referenties
-
-- [NIST SP 800-48 Rev. 1 (ingetrokken, historische bron)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
-- [CompTIA Network+-certificeringsexamen](https://www.comptia.org/certifications/network)
 
 ## Volgende stappen
 
