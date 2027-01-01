@@ -352,6 +352,10 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
   in translated headings. The heading check excludes the listed identifiers
   with their original case. Translate the surrounding words and check
   the changes against the rendered heading IDs.
+- Preserve the canonical spelling of reviewed product names such as `GitHub`,
+  `Jira`, and `Packet Tracer` in localized headings. The checker excludes only
+  exact, case-sensitive product names from partial-heading matches. Review
+  unchanged full headings and copied wording next to a product name.
 - Missing segments or untranslated reader-facing English block creation and
   approval. Report incomplete work. Keep locales with placeholders or
   untranslated sections marked missing until a complete candidate passes.

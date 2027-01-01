@@ -2821,6 +2821,27 @@ class FencedProseTests(unittest.TestCase):
             ["can in can vérifier ce que le client can faire", "test in dns test de resolución"],
         )
 
+    def test_retains_product_names_in_mixed_language_headings(self):
+        source = "## Configure Jira\n## Review GitHub Actions\n## What Is Hermes Agent?\n## Get Packet Tracer"
+        localized = "## Jiraの権限を設定する\n## Vérifier les règles GitHub Actions\n## À quoi sert Hermes Agent ?\n## Télécharger Packet Tracer"
+
+        self.assertEqual(copied_english_headings(source, localized), [])
+
+    def test_keeps_unchanged_and_partly_copied_headings_with_products(self):
+        source = "## Configure Jira\n## Review GitHub Actions\n## Hermes Agent\n## Get Packet Tracer"
+        target = "## Configure Jira\n## Vérifier Actions de GitHub\n## Hermes Agent\n## Télécharger packet tracer"
+
+        self.assertEqual(
+            copied_english_headings(source, target),
+            [
+                "actions in vérifier actions de github",
+                "configure jira",
+                "hermes agent",
+                "packet in télécharger packet tracer",
+                "tracer in télécharger packet tracer",
+            ],
+        )
+
     def test_explicit_heading_ids_do_not_count_as_visible_english(self):
         source = "## Find the code owner {#find-code-owner}"
         localized = "## Trouver le responsable {#find-code-owner}"

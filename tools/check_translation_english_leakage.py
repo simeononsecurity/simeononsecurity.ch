@@ -2584,6 +2584,11 @@ FIXED_NETWORK_HEADING_IDENTIFIERS = re.compile(
     r"VLAN|vNIC|vSwitch|WAN|WLAN)\b"
 )
 
+FIXED_PRODUCT_NAMES_IN_HEADING_FRAGMENTS = re.compile(
+    r"(?<![A-Za-z0-9_])(?:ChatGPT|Claude Code|Claude|Confluence|GitHub Actions|GitHub|Git|Hermes Agent|"
+    r"Jira|OpenAI|Packet Tracer)(?![A-Za-z0-9_])"
+)
+
 
 def copied_english_headings(source: str, target: str) -> list[str]:
     """Find unchanged headings or heading fragments for human review."""
@@ -2598,11 +2603,12 @@ def copied_english_headings(source: str, target: str) -> list[str]:
     copied = []
     for _, visible_label in markdown_headings(target, normalize_labels=False):
         label = normalize(visible_label)
-        prose = normalize(FIXED_NETWORK_HEADING_IDENTIFIERS.sub(" ", visible_label))
-        if label in source_labels and any(char.isalpha() for char in prose):
+        heading_without_identifiers = FIXED_NETWORK_HEADING_IDENTIFIERS.sub(" ", visible_label)
+        if label in source_labels and any(char.isalpha() for char in heading_without_identifiers):
             copied.append(label)
             continue
-        target_words = set(prose.split())
+        prose = FIXED_PRODUCT_NAMES_IN_HEADING_FRAGMENTS.sub(" ", heading_without_identifiers)
+        target_words = set(normalize(prose).split())
         copied.extend(
             f"{word} in {label}"
             for word in sorted(source_words & target_words)
