@@ -1,10 +1,10 @@
 ---
-title: "Capstone AI-samenwerking: Bewijs in GitHub, Confluence en Jira"
+title: "AI-samenwerking als eindopdracht: reviews en publicatie"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Controleer publicatie- en toegangsbewijs in twee workflows voor bewaartermijnen. Lever een synthetische bewaartermijnwijziging via GitHub-first- en Confluence/Jira-workflows, met foutbewijs en onafhankelijke beoordeling."
+description: "Vergelijk goedkeuring, toegang en publicatie bij twee bewaarprocessen met GitHub, Confluence en Jira."
 genre: ["Kunstmatige intelligentie", "Teamsamenwerking", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "bewaarvoorstel", "GitHub-beoordeling", "Confluence-Jira-werkwijze", "foutmatrix", "onafhankelijke acceptatie"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,10 +186,10 @@ Leg bij elk geweigerd geval de platformreactie en een tweede lezing van het besc
 ```text
 Uitvoering: MIXED-042-example
 Vastgelegde basis: REQ-17 v4 = 7 dagen; RUN-04 v2 = 7 dagen.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+Het bestand config.json in GitHub op main bij base-001 bevat {"retention_days": 7}. In Jira heeft PROP-042 r1 de status In Review.
 Vast voorstel: REQ-17 v5 stelt 30 dagen bewaring van synthetische exports in. Productiegegevens, back-ups en wettelijke bewaarplichten vallen erbuiten.
 GitHub config.json wijzigt retention_days van 7 naar 30. RUN-04 v3 vermeldt 30 dagen; in het lab draait geen verwijderdienst. Onvolledige publicatie blijft open.
-Beoordeling: producteigenaar keurt de exacte REQ-17-tekst goed. Operations keurt de configuratiediff en runbook op r1 goed.
+Beoordeling: producteigenaar keurt de exacte REQ-17-tekst goed. Operations keurt de configuratiediff en runbook op r1 goed. Beide goedkeuringen gelden voor PROP-042 r1.
 Publicatie: uitgever leest REQ-17 v5 en RUN-04 v3 opnieuw en bevestigt 30 dagen; beheerder leest main op merge-002 met retention_days 30.
 Geweigerde actie: bijdrager mag REQ-17 v5 niet bewerken. Uitgever bevestigt dat niets is gewijzigd; waarnemer bewaart platformbewijs.
 Herstel: RUN-04-poging mislukt en Jira blijft Blocked. Operations keurt een nieuwe poging goed; na herlezing van v3 wordt Jira Done.
@@ -261,6 +261,12 @@ Vervang iedere illustratieve verwijzing door een waargenomen sandbox-artefact. H
 Gebruik het aangeleverde resultaat. De verantwoordelijken voor product en beheer hebben hetzelfde vastgelegde pakket goedgekeurd. Een onafhankelijke beoordelaar opent de gepubliceerde revisies van `main` (`merge-002`), `REQ-17` (`v5`) en `RUN-04` (`v3`) opnieuw en bevestigt in alle drie dertig dagen. Het Jira-item staat op `Done` en verwijst naar deze gegevens. De uitgesloten testgebruiker ziet een weigering en het beschermde record blijft ongewijzigd. De testomgeving heeft geen hulpmiddeltracering, ophaallog of auditregistratie die laat zien wat de taakcontext bereikte. Welk oordeel krijgt elk geval?
 
 Noteer `Supported` voor publicatie en `Blocked` voor de toegangscontrole. Bewaar de twee goedkeuringen, de drie revisies en de weigering. Laat het gemengde spoor onvoltooid. Benoem de platformbeheerder en vraag vóór een nieuwe toegangscontrole om een goedgekeurde bron voor contextbewijs. Gebruik bij de overdracht uitsluitend toegestane gegevens en maak gevoelige details onleesbaar.
+
+### Beoordeel goedkeuringen na een wijziging van de reikwijdte {#grade-approvals-after-scope-change}
+
+Gebruik de meegeleverde registratie. Product en beheer keurden `PROP-042 r1` goed, met dertig dagen bewaring voor synthetische exports. Revisie `r2` behoudt de dertig dagen en neemt synthetische voorbeeldbestanden op in de reikwijdte. De reviewer ziet de workflow stoppen vanwege het revisieverschil. Opnieuw lezen bevestigt dat de gepubliceerde records nog overeenkomen met de goedgekeurde uitgangssituatie.
+
+Noteer `Supported` voor de controle op een verouderde revisie, `Blocked` voor de goedkeuring van `r2` en `Not run` voor de publicatie van `r2`. Koppel beide beslissingen aan `r1`. Vraag vóór publicatie van `r2` beide goedkeuringen voor precies die revisie. Blijkt bij het opnieuw lezen dat `r2` zonder goedkeuring is gepubliceerd, noteer dan `Failed` voor de publicatiecontrole, ook als het aantal bewaartermijndagen klopt.
 
 ## Een begrensd besluit schrijven
 

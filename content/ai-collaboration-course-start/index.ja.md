@@ -1,7 +1,7 @@
 ---
 title: "AIコラボレーションコース：レビュー、公開、復旧"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "GitHub、Confluence、Jiraでレビューを含むAIワークフローを組み立てます。権限をテストし、公開内容を確認して、配信が一部にとどまった場合に復旧します。"
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [システム横断の公開](/articles/ai-collaboration-confluence-jira-publication/) | 修正済みの提案と公開台帳 · [ページが変わらないタイムアウトを評価する](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [マップ優先の検索](/articles/ai-collaboration-map-first-retrieval/) | 検索手順と任意のRAG評価 · [証拠が不足する拒否を判定する](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ずれ、復旧、引き継ぎ](/articles/ai-collaboration-drift-recovery-handoffs/) | 復旧の判断と新しい環境での検証 · [復旧保留中の引き継ぎを評価する](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 · [証拠が不足したアクセス拒否を評価する](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 · [証拠が不足したアクセス拒否を評価する](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [担当者が承認した版を確認する](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## 使い方
 

@@ -1,7 +1,7 @@
 ---
 title: "Corso di collaborazione con l’IA: revisione, pubblicazione e ripristino"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Crea flussi di lavoro con l’IA soggetti a revisione in GitHub, Confluence e Jira. Verifica i permessi e la pubblicazione e gestisci le consegne parziali."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corretta e registro delle pubblicazioni · [Valuta un timeout con la pagina invariata](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recupero con la mappa prima](/articles/ai-collaboration-map-first-retrieval/) | Procedura di ricerca e valutazione RAG facoltativa · [Valuta un rifiuto con prove mancanti](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Deriva, ripristino e passaggi di consegne](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisione di ripristino e verifica nuova · [Valuta un passaggio di consegne mentre il ripristino è sospeso](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/) | Due esecuzioni e accettazione indipendente · [Valuta un rifiuto con prove mancanti](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/) | Due esecuzioni e accettazione indipendente · [Valuta un rifiuto con prove mancanti](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Verifica quale revisione hanno approvato i responsabili](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Come usarlo
 

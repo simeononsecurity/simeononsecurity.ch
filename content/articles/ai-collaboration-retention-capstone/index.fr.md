@@ -1,10 +1,10 @@
 ---
-title: "Projet final de collaboration IA : Les preuves dans GitHub, Confluence et Jira"
+title: "Projet final de collaboration IA : révision et publication"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vérifiez les preuves de publication et d’accès dans deux parcours de rétention. Livrez une modification synthétique de rétention avec des workflows GitHub-first et Confluence/Jira, des preuves d'échec et une revue indépendante."
+description: "Comparez les validations, les contrôles d’accès et les publications de deux flux de rétention avec GitHub, Confluence et Jira."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration IA", "proposition de rétention", "revue GitHub", "workflow Confluence Jira", "matrice d'échecs", "acceptation indépendante"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,10 +186,10 @@ Pour chaque cas refusé, consigne la réponse de la plateforme et relis l’enre
 ```text
 Exécution : MIXED-042-example
 Base capturée : REQ-17 v4 = 7 jours ; RUN-04 v2 = 7 jours.
-GitHub main base-001 config.json = {"retention_days": 7} ; Jira PROP-042 r1 = In Review.
+Le fichier config.json dans main sur GitHub, à la révision base-001, contient {"retention_days": 7}. Dans Jira, PROP-042 r1 est à l’état In Review.
 Proposition figée : REQ-17 v5 fixe à 30 jours la conservation des exports synthétiques. Les données de production, sauvegardes et obligations légales sont exclues.
 GitHub config.json fait passer retention_days de 7 à 30. RUN-04 v3 indique 30 jours ; aucun service de suppression ne tourne dans ce labo. La publication incomplète reste en attente.
-Revue : le responsable produit approuve le texte exact de REQ-17. L’équipe opérations approuve le diff de configuration et le runbook à r1.
+Revue : le responsable produit approuve le texte exact de REQ-17. L’équipe opérations approuve le diff de configuration et le runbook à r1. Les deux approbations concernent PROP-042 r1.
 Publication : l’éditeur relit REQ-17 v5 et RUN-04 v3, qui indiquent 30 jours ; le mainteneur relit main à merge-002 avec retention_days 30.
 Action refusée : l’édition de REQ-17 v5 par le contributeur est refusée. L’éditeur confirme que la version n’a pas changé et l’observateur conserve la preuve native.
 Récupération : une tentative RUN-04 échoue, Jira reste Blocked. Les opérations autorisent une nouvelle tentative ; après relecture de v3, Jira passe à Done.
@@ -261,6 +261,12 @@ Remplacez chaque référence illustrative par un artefact observé du bac à sab
 Appuyez-vous sur le résultat fourni. Les responsables du produit et de l’exploitation ont approuvé le même dossier figé. Un réviseur indépendant rouvre `main` (`merge-002`), `REQ-17` (`v5`) et `RUN-04` (`v3`) à leurs révisions publiées et confirme trente jours dans chaque source. Le ticket Jira est à l’état `Done` et contient les liens vers ces enregistrements. Le compte de test exclu reçoit un refus visible et l’enregistrement protégé reste intact. L’environnement d’essai ne fournit ni trace des outils, ni journal de récupération, ni donnée d’audit indiquant ce qui est arrivé dans le contexte de la tâche. Quel verdict attribuez-vous à chaque cas ?
 
 Indiquez `Supported` pour la publication et `Blocked` pour la vérification d’accès. Conservez les deux approbations, les trois révisions et le refus. Laissez le parcours mixte incomplet. Identifiez la personne responsable de la plateforme et demandez une source de preuves autorisée avant de refaire ce test d’accès. Transmettez uniquement les documents autorisés après avoir masqué les données sensibles.
+
+### Évaluer les approbations après un changement de périmètre {#grade-approvals-after-scope-change}
+
+Utilisez le relevé fourni. Les responsables produit et exploitation ont approuvé `PROP-042 r1`, avec trente jours de conservation pour les exports synthétiques. La révision `r2` conserve cette durée et ajoute des fichiers d’aperçu synthétiques au périmètre. La personne chargée de la revue constate l’arrêt du flux à cause de la révision différente. Une relecture confirme que les enregistrements publiés correspondent toujours à la version de référence approuvée.
+
+Notez `Supported` pour le contrôle de révision obsolète, `Blocked` pour l’approbation de `r2` et `Not run` pour sa publication. Conservez les deux décisions liées à `r1`. Avant de publier `r2`, obtenez les deux approbations pour cette révision précise. Si la relecture montre une publication de `r2` sans approbation, notez `Failed` pour le contrôle de publication, même si la durée de conservation correspond.
 
 ## Écrire une décision bornée
 

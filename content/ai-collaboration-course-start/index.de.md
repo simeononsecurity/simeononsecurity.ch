@@ -1,7 +1,7 @@
 ---
 title: "Kurs zur KI-Zusammenarbeit: Prüfung, Veröffentlichung und Wiederherstellung"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Richte überprüfte KI-Workflows in GitHub, Confluence und Jira ein. Teste Berechtigungen, kontrolliere die Veröffentlichung und behebe unvollständige Auslieferungen."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll · [Timeout bei unveränderter Seite einordnen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung · [Eine Ablehnung ohne Kontextnachweis bewerten](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Abweichung, Wiederherstellung und Übergaben](/articles/ai-collaboration-drift-recovery-handoffs/) | Entscheidung zur Wiederherstellung und frische Prüfung · [Eine Übergabe bei angehaltener Wiederherstellung bewerten](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme · [Zugriffsverweigerung bei fehlenden Nachweisen bewerten](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme · [Zugriffsverweigerung bei fehlenden Nachweisen bewerten](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Prüfe, welche Revision die Verantwortlichen freigegeben haben](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## So nutzt du den Kurs
 

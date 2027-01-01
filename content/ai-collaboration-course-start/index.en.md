@@ -1,7 +1,7 @@
 ---
 title: "AI Collaboration Course: Review, Publication, and Recovery"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Build reviewed AI workflows across GitHub, Confluence, and Jira. Test permissions, verify publication, and recover from partial delivery."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/) | Fixed proposal and publication ledger · [Grade a timeout with an unchanged page](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Map-First Retrieval](/articles/ai-collaboration-map-first-retrieval/) | Lookup procedure and optional RAG evaluation · [Grade a denial with missing evidence](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Drift, Recovery, and Handoffs](/articles/ai-collaboration-drift-recovery-handoffs/) | Recovery decision and fresh verification · [Grade a handoff while recovery is on hold](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Retention Capstone](/articles/ai-collaboration-retention-capstone/) | Two runs and independent acceptance · [Grade a denial with missing evidence](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Retention Capstone](/articles/ai-collaboration-retention-capstone/) | Two runs and independent acceptance · [Grade a denial with missing evidence](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Verify which revision the owners approved](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## How to Use It
 

@@ -1,10 +1,10 @@
 ---
-title: "Capstone de Colaboração com IA: Evidências no GitHub, Confluence e Jira"
+title: "Projeto final de colaboração com IA: revisão e publicação"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifique as evidências de publicação e acesso em dois fluxos de retenção. Entregue uma alteração sintética de retenção por fluxos GitHub-first e Confluence/Jira, com evidências de falhas e revisão independente."
+description: "Compare aprovações, verificações de acesso e publicações em dois fluxos de retenção com GitHub, Confluence e Jira."
 genre: ["Inteligência Artificial", "Colaboração em Equipe", "Engenharia de Software"]
 tags: ["curso de colaboração com IA", "proposta de retenção", "revisão do GitHub", "fluxo Confluence Jira", "matriz de falhas", "aceitação independente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -184,10 +184,10 @@ Em cada recusa, registre a resposta da plataforma e o resultado de uma nova leit
 ```text
 Execução: MIXED-042-example
 Base capturada: REQ-17 v4 = 7 dias; RUN-04 v2 = 7 dias.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+O arquivo config.json em main no GitHub, na revisão base-001, contém {"retention_days": 7}. No Jira, PROP-042 r1 está em In Review.
 Proposta fixada: REQ-17 v5 define 30 dias para exportações sintéticas. Dados de produção, backups e retenção legal ficam excluídos.
 GitHub config.json altera retention_days de 7 para 30. RUN-04 v3 indica 30 dias; nenhum serviço de exclusão funciona no laboratório. A publicação incompleta fica pendente.
-Revisão: responsável pelo produto aprova o texto exato de REQ-17. Operações aprovam o diff de configuração e o runbook em r1.
+Revisão: responsável pelo produto aprova o texto exato de REQ-17. Operações aprovam o diff de configuração e o runbook em r1. As duas aprovações se referem a PROP-042 r1.
 Publicação: publicador relê REQ-17 v5 e RUN-04 v3 e confirma 30 dias; mantenedor lê main em merge-002 e retention_days 30.
 Ação negada: colaborador não pode editar REQ-17 v5. Publicador confirma que não mudou; observador guarda a evidência da plataforma.
 Recuperação: tentativa de RUN-04 falha e Jira permanece Blocked. Operações autorizam nova tentativa; após reler v3, Jira passa a Done.
@@ -259,6 +259,12 @@ Substitua cada referência ilustrativa por um artefato observado da sandbox. Rep
 Use o resultado fornecido. As pessoas responsáveis por produto e operações aprovaram o mesmo pacote fixo. Uma pessoa revisora independente reabre `main` (`merge-002`), `REQ-17` (`v5`) e `RUN-04` (`v3`) nas revisões publicadas e confirma trinta dias em cada fonte. O item do Jira está em `Done` e referencia esses registros. A conta de teste excluída recebe uma recusa visível e o registro protegido permanece intacto. O ambiente de testes não oferece rastros de ferramentas, logs de recuperação ou dados de auditoria que mostrem o que entrou no contexto da tarefa. Qual é a decisão para cada caso?
 
 Registre `Supported` para a publicação e `Blocked` para a verificação de acesso. Guarde as duas aprovações, as três revisões e a recusa. Mantenha a trilha mista incompleta. Identifique quem responde pela plataforma e solicite uma fonte autorizada de evidência sobre o contexto antes de repetir o teste. Na passagem de trabalho, inclua somente registros permitidos com os dados sensíveis ocultos.
+
+### Avalie as aprovações após uma mudança de escopo {#grade-approvals-after-scope-change}
+
+Use o registro fornecido. As equipes de produto e operações aprovaram `PROP-042 r1`, com retenção de trinta dias para exportações sintéticas. A revisão `r2` mantém os trinta dias e inclui arquivos sintéticos de visualização no escopo. A pessoa revisora observa a interrupção do fluxo por divergência de revisão. Uma nova leitura confirma que os registros publicados ainda correspondem à base aprovada.
+
+Registre `Supported` para a verificação de revisão desatualizada, `Blocked` para a aprovação de `r2` e `Not run` para a publicação de `r2`. Mantenha as duas decisões vinculadas a `r1`. Antes de publicar `r2`, obtenha as duas aprovações para essa revisão exata. Se a nova leitura mostrar que `r2` foi publicada sem aprovação, registre `Failed` no controle de publicação, mesmo se o prazo de retenção for o mesmo.
 
 ## Escreva uma decisão limitada
 

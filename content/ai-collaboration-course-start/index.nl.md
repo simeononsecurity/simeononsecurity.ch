@@ -1,7 +1,7 @@
 ---
 title: "Cursus AI-samenwerking: beoordelen, publiceren en herstellen"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Richt beoordeelde AI-werkprocessen in op GitHub, Confluence en Jira. Test machtigingen, controleer publicatie en herstel onvolledige leveringen."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publicatie over systemen heen](/articles/ai-collaboration-confluence-jira-publication/) | Vastgesteld voorstel en publicatiegrootboek · [Beoordeel een time-out bij een ongewijzigde pagina](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Zoeken vanaf een kaart](/articles/ai-collaboration-map-first-retrieval/) | Opzoekprocedure en optionele RAG-beoordeling · [Beoordeel een weigering met ontbrekend bewijs](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Drift, herstel en overdrachten](/articles/ai-collaboration-drift-recovery-handoffs/) | Herstelbesluit en nieuwe verificatie · [Beoordeel een overdracht terwijl het herstel stilligt](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/) | Twee runs en onafhankelijke acceptatie · [Beoordeel een weigering met ontbrekend bewijs](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/) | Twee runs en onafhankelijke acceptatie · [Beoordeel een weigering met ontbrekend bewijs](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Controleer welke revisie de verantwoordelijken hebben goedgekeurd](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Zo gebruik je de cursus
 

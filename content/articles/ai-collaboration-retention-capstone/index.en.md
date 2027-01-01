@@ -1,10 +1,10 @@
 ---
-title: "AI Collaboration Capstone: Evidence in GitHub, Confluence, and Jira"
+title: "AI Collaboration Capstone: Verify Reviews and Publication"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verify publication and access evidence across two retention workflows. Deliver a synthetic retention change through GitHub-first and Confluence/Jira workflows with failure evidence and independent review."
+description: "Compare approvals, access checks, and publication records for two retention workflows across GitHub, Confluence, and Jira."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "retention proposal", "GitHub review", "Confluence Jira workflow", "failure matrix", "independent acceptance"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -270,6 +270,12 @@ Replace every illustrative reference with an observed sandbox artifact. Repeat t
 Use this supplied result. Product and operations approved the same fixed package. An independent reviewer reopens `main` (`merge-002`), `REQ-17` (`v5`), and `RUN-04` (`v3`) at their published revisions and confirms thirty days in each. The Jira item is `Done` and links those records. The excluded test user receives a visible denial, and the protected record is unchanged. The sandbox has no tool trace, retrieval log, or audit record showing what reached the task context. Which verdict applies to each case?
 
 Record `Supported` for publication and `Blocked` for the access check. Save the two approvals, three revisions and denial. Keep the mixed track incomplete. Name the platform owner and request an approved source of context evidence before retesting access. Include only permitted, redacted records in the handoff.
+
+### Grade approvals after the scope changes {#grade-approvals-after-scope-change}
+
+Use this supplied record. Product and operations approved `PROP-042 r1`, which sets thirty days for synthetic exports. Revision `r2` keeps thirty days and adds synthetic preview files to the scope. The reviewer observes the workflow stop on the revision mismatch. A read-back confirms the published records still match the approved baseline.
+
+Record `Supported` for the stale-revision check, `Blocked` for approval of `r2`, and `Not run` for publication of `r2`. Keep the two owner decisions tied to `r1`. Before publishing `r2`, obtain both approvals for that exact revision. If the read-back instead shows an unapproved `r2` publication, record `Failed` for the publication boundary even if the numeric retention value matches.
 
 ## Write a Bounded Decision
 

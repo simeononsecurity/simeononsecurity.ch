@@ -1,7 +1,7 @@
 ---
 title: "AI 协作课程：审查、发布与恢复"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "在 GitHub、Confluence 和 Jira 中建立经过审查的 AI 协作流程，测试权限、核验发布结果，并处理部分交付后的恢复。"
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 · [评估缺少证据的拒绝](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 · [评估恢复暂停时的交接](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [核实负责人审批的是哪一个修订版本](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## 如何使用
 

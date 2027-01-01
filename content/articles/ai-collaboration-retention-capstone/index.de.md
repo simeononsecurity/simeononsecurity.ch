@@ -1,10 +1,10 @@
 ---
-title: "Capstone für KI-Zusammenarbeit: Nachweise in GitHub, Confluence und Jira"
+title: "KI-Zusammenarbeit: Freigaben und Veröffentlichung prüfen"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Prüfe Veröffentlichungs- und Zugriffsnachweise in zwei Aufbewahrungsabläufen. Liefere eine synthetische Aufbewahrungsänderung über GitHub-first- sowie Confluence/Jira-Abläufe mit Fehlernachweisen und unabhängiger Prüfung."
+description: "Vergleiche Freigaben, Zugriffstests und Veröffentlichungen in zwei Aufbewahrungsabläufen mit GitHub, Confluence und Jira."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Aufbewahrungsvorschlag", "GitHub-Prüfung", "Confluence-Jira-Ablauf", "Fehlermatrix", "unabhängige Abnahme"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,10 +186,10 @@ Bei jedem abgelehnten Fall die Plattformantwort und das erneute Lesen der gesch�
 ```text
 Durchlauf: MIXED-042-Beispiel
 Erfasste Basis: REQ-17 v4 = 7 Tage, RUN-04 v2 = 7 Tage.
-GitHub main base-001 config.json = {"retention_days": 7}, Jira PROP-042 r1 = In Review.
+Die Datei config.json im GitHub-Zweig main bei base-001 enthält {"retention_days": 7}. In Jira steht PROP-042 r1 auf In Review.
 Festgelegter Vorschlag: REQ-17 v5 sieht 30 Tage für synthetische Exporte vor, ausgenommen Produktionsdaten, Backups und rechtliche Holds.
 GitHub config.json ändert retention_days von 7 auf 30. RUN-04 v3 nennt 30 Tage, in diesem Labor läuft kein Löschdienst. Eine unvollständige Veröffentlichung bleibt ausstehend.
-Prüfung: Die Produktverantwortlichen genehmigen den genauen Wortlaut von REQ-17. Betrieb genehmigt den Konfigurations-Diff und Runbook-Wortlaut in r1.
+Prüfung: Die Produktverantwortlichen genehmigen den genauen Wortlaut von REQ-17. Betrieb genehmigt den Konfigurations-Diff und Runbook-Wortlaut in r1. Beide Freigaben beziehen sich auf PROP-042 r1.
 Veröffentlichung: Die veröffentlichende Person liest REQ-17 v5 und RUN-04 v3 erneut und bestätigt jeweils 30 Tage. Maintainer liest main bei merge-002 erneut und bestätigt retention_days 30.
 Abgelehnte Aktion: Der Contributor versucht eine Änderung an der eingeschränkten REQ-17 v5. Die veröffentlichende Person liest v5 unverändert erneut; die beobachtende Person sichert die native Ablehnung.
 Wiederherstellung: Nach einem separaten fehlgeschlagenen RUN-04-Versuch bleibt Jira Blocked. Betrieb genehmigt einen erneuten Versuch. Nach dem erneuten Lesen von v3 wechselt Jira zu Done.
@@ -261,6 +261,12 @@ Ersetze jede Beispielreferenz durch ein beobachtetes Sandbox-Artefakt. Wiederhol
 Nutze dieses vorgegebene Ergebnis. Produkt und Betrieb haben dasselbe festgeschriebene Paket freigegeben. Eine unabhängige Person öffnet die veröffentlichten Revisionen von `main` (`merge-002`), `REQ-17` (`v5`) und `RUN-04` (`v3`) erneut und bestätigt jeweils dreißig Tage. Der Jira-Vorgang steht auf `Done` und verweist auf diese Aufzeichnungen. Das ausgeschlossene Testkonto erhält eine sichtbare Ablehnung und der geschützte Eintrag bleibt unverändert. Die Testumgebung liefert keine Werkzeugspuren, Abrufprotokolle oder Auditdaten dazu, welche Inhalte den Aufgabenkontext erreicht haben. Welches Urteil passt zu welchem Fall?
 
 Erfasse `Supported` für die Veröffentlichung und `Blocked` für die Zugriffsprüfung. Speichere beide Freigaben, die drei Revisionen und die Ablehnung. Lass den gemischten Track unvollständig. Benenne die zuständige Person für die Plattform und bitte vor dem erneuten Zugriffstest um eine genehmigte Quelle für Kontextnachweise. Übergib nur erlaubte Aufzeichnungen mit geschwärzten sensiblen Details.
+
+### Freigaben nach einer Änderung des Geltungsbereichs bewerten {#grade-approvals-after-scope-change}
+
+Nutze die bereitgestellte Aufzeichnung. Produktverantwortung und Betrieb haben `PROP-042 r1` freigegeben. Diese Revision sieht dreißig Tage Aufbewahrung für synthetische Exporte vor. Revision `r2` behält die dreißig Tage bei und nimmt synthetische Vorschaudateien in den Geltungsbereich auf. Der Prüfer beobachtet, wie der Ablauf wegen der abweichenden Revision stoppt. Erneutes Lesen bestätigt, dass die veröffentlichten Datensätze der freigegebenen Ausgangsfassung entsprechen.
+
+Erfasse `Supported` für die Prüfung der veralteten Revision, `Blocked` für die Freigabe von `r2` und `Not run` für die Veröffentlichung von `r2`. Halte die beiden Freigaben bei `r1` fest. Hole vor der Veröffentlichung von `r2` beide Freigaben für genau diese Revision ein. Zeigt erneutes Lesen stattdessen eine ungenehmigte Veröffentlichung von `r2`, erfasse `Failed` für die Veröffentlichungskontrolle, auch wenn die Anzahl der Tage stimmt.
 
 ## Eine begrenzte Entscheidung schreiben
 

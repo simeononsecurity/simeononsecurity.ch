@@ -1,10 +1,10 @@
 ---
-title: "Capstone de colaborare AI: Dovezi în GitHub, Confluence și Jira"
+title: "Proiect final de colaborare cu IA: revizuire și publicare"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifică dovezile de publicare și acces în două fluxuri de retenție. Livrează o modificare sintetică de retenție prin fluxuri GitHub-first și Confluence/Jira, cu dovezi de eșec și evaluare independentă."
+description: "Compară aprobările, accesul și publicarea în două fluxuri de păstrare cu GitHub, Confluence și Jira."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "propunere de retenție", "evaluare GitHub", "flux Confluence Jira", "matrice de eșecuri", "acceptare independentă"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -184,10 +184,10 @@ Pentru fiecare refuz, consemnează răspunsul platformei și rezultatul recitiri
 ```text
 Rulare: MIXED-042-example
 Bază capturată: REQ-17 v4 = 7 zile; RUN-04 v2 = 7 zile.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+Fișierul config.json din ramura main pe GitHub, la revizia base-001, conține {"retention_days": 7}. În Jira, PROP-042 r1 are starea In Review.
 Propunere fixată: REQ-17 v5 stabilește 30 de zile pentru exporturile sintetice. Datele de producție, copiile de rezervă și obligațiile legale sunt excluse.
 GitHub config.json schimbă retention_days de la 7 la 30. RUN-04 v3 indică 30 de zile; în laborator nu rulează niciun serviciu de ștergere. Publicarea incompletă rămâne în așteptare.
-Revizuire: responsabilul de produs aprobă textul exact din REQ-17. Operațiunile aprobă diff-ul configurației și runbook-ul la r1.
+Revizuire: responsabilul de produs aprobă textul exact din REQ-17. Operațiunile aprobă diff-ul configurației și runbook-ul la r1. Ambele aprobări se referă la PROP-042 r1.
 Publicare: editorul recitește REQ-17 v5 și RUN-04 v3 și confirmă 30 de zile; administratorul citește main la merge-002 și retention_days 30.
 Acțiune refuzată: contributorului i se refuză editarea REQ-17 v5. Editorul confirmă că nu s-a schimbat; observatorul salvează dovada platformei.
 Recuperare: încercarea RUN-04 eșuează, Jira rămâne Blocked. Operațiunile aprobă reluarea; după recitirea v3, Jira trece la Done.
@@ -259,6 +259,12 @@ Decizie: susținută doar pentru fluxul sintetic GitHub-first
 Folosește rezultatul furnizat. Responsabilii de produs și de operațiuni au aprobat același pachet cu versiune fixă. Un evaluator independent redeschide reviziile publicate ale `main` (`merge-002`), `REQ-17` (`v5`) și `RUN-04` (`v3`) și confirmă treizeci de zile în fiecare sursă. Elementul Jira are starea `Done` și trimite la aceste înregistrări. Utilizatorul de test exclus vede un refuz, iar înregistrarea protejată rămâne neschimbată. Mediul de test nu oferă urme ale instrumentelor, jurnale de regăsire sau înregistrări de audit care să arate ce a ajuns în contextul sarcinii. Ce verdict atribui fiecărui caz?
 
 Notează `Supported` pentru publicare și `Blocked` pentru verificarea accesului. Păstrează cele două aprobări, cele trei revizii și refuzul. Lasă traseul mixt nefinalizat. Identifică responsabilul platformei și cere o sursă aprobată de dovezi despre context înainte de retestare. Include în predare doar înregistrări permise, cu informațiile sensibile mascate.
+
+### Evaluează aprobările după schimbarea domeniului de aplicare {#grade-approvals-after-scope-change}
+
+Folosește înregistrarea furnizată. Responsabilii de produs și operațiuni au aprobat `PROP-042 r1`, cu treizeci de zile de păstrare pentru exporturile sintetice. Revizia `r2` păstrează cele treizeci de zile și include și fișiere sintetice de previzualizare. Evaluatorul observă că fluxul se oprește din cauza reviziei diferite. Recitirea confirmă că înregistrările publicate corespund în continuare stării inițiale aprobate.
+
+Consemnează `Supported` pentru identificarea reviziei vechi, `Blocked` pentru aprobarea `r2` și `Not run` pentru publicarea `r2`. Păstrează cele două decizii asociate cu `r1`. Înainte de publicarea `r2`, obține ambele aprobări pentru această revizie exactă. Dacă recitirea arată că `r2` a fost publicată fără aprobare, consemnează `Failed` pentru controlul de publicare, chiar dacă perioada de păstrare coincide.
 
 ## Scrie o decizie limitată
 

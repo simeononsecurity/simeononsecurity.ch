@@ -1,10 +1,10 @@
 ---
-title: "AI 协作综合实践：GitHub、Confluence 与 Jira 证据核验"
+title: "AI 协作综合项目：核实审批与发布"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "核验两条留存期变更流程中的发布证据与访问证据。通过以 GitHub 为先的工作流以及 Confluence/Jira 工作流交付合成数据保留期限变更，并记录失败证据和独立审查结果。"
+description: "在 GitHub、Confluence 和 Jira 中，对照两条留存流程的审批、访问检查和发布记录。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "数据保留提案", "GitHub 审查", "Confluence Jira 工作流", "失败矩阵", "独立验收"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -184,10 +184,10 @@ capstone-evidence/
 ```text
 运行：MIXED-042-example
 捕获的基线：REQ-17 v4 = 7 天；RUN-04 v2 = 7 天。
-GitHub main base-001 config.json = {"retention_days": 7}；Jira PROP-042 r1 = In Review。
+GitHub 的 main 分支在 base-001 修订版中的 config.json 包含 {"retention_days": 7}。Jira 中 PROP-042 r1 的状态为 In Review。
 固定提案：REQ-17 v5 规定合成导出保留 30 天。生产数据、备份和法律保留均不包括在内。
 GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天；实验环境未运行删除服务。未完成的发布保持待处理。
-审查：产品负责人批准 REQ-17 的确切文本。运维负责人批准 r1 的配置差异和运行手册。
+审查：产品负责人批准 REQ-17 的确切文本。运维负责人批准 r1 的配置差异和运行手册。 两份审批均针对 PROP-042 r1。
 发布：发布者重读 REQ-17 v5 和 RUN-04 v3，确认均为 30 天；维护者在 merge-002 的 main 中确认 retention_days 30。
 被拒操作：贡献者编辑 REQ-17 v5 被拒。发布者确认内容未变，观察者保存平台原始证据。
 恢复：RUN-04 尝试失败，Jira 保持 Blocked。运维批准重试；重读 v3 后，Jira 转为 Done。
@@ -259,6 +259,12 @@ GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天�
 使用以下示例结果。产品负责人和运维负责人批准了同一份已定稿的材料。独立审查者重新打开 `main` (`merge-002`)、`REQ-17` (`v5`) 和 `RUN-04` (`v3`) 的已发布版本，确认三处留存期均为 30 天。Jira 工作项处于 `Done` 状态，并链接到这些记录。被排除的测试用户看到了拒绝提示，受保护记录未发生变化。测试环境没有工具追踪、检索日志或审计记录表明哪些内容进入了任务上下文。两个案例分别应如何评定？
 
 将发布案例标记为 `Supported`，将访问检查标记为 `Blocked`。保存两项批准、三个版本及拒绝记录，混合流程继续保持未完成。注明平台负责人，并在重新测试访问之前申请经过批准的上下文证据来源。交接材料只包含允许分享且已遮盖敏感内容的记录。
+
+### 在范围变更后评估审批证据 {#grade-approvals-after-scope-change}
+
+查看给定的记录。产品和运维负责人已批准 `PROP-042 r1`，这个版本规定将合成导出文件保留 30 天。`r2` 保留 30 天的期限，并把合成预览文件纳入范围。评审者观察到流程因修订版本不一致而停止。重新读取记录后确认，已发布的内容仍与获批的基线一致。
+
+将过期修订检查记为 `Supported`，将 `r2` 的审批记为 `Blocked`，将 `r2` 的发布记为 `Not run`。两位负责人原有的审批仍绑定 `r1`。发布 `r2` 之前，取得针对这一个版本的两份审批。如果重新读取时发现 `r2` 未获审批就已发布，即使留存天数相同，也应将发布控制记为 `Failed`。
 
 ## 写出有界决策
 

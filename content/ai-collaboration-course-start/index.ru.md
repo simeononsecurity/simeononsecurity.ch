@@ -1,7 +1,7 @@
 ---
 title: "Курс по совместной работе с ИИ: проверка, публикация и восстановление"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Настройте процессы работы с ИИ с проверкой в GitHub, Confluence и Jira. Проверьте права доступа и результаты публикации, а также отработайте восстановление после частичной доставки."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Публикация между системами](/articles/ai-collaboration-confluence-jira-publication/) | Исправленное предложение и реестр публикации · [Оцените тайм-аут, если страница осталась неизменной](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Поиск с приоритетом карты](/articles/ai-collaboration-map-first-retrieval/) | Процедура поиска и необязательная оценка RAG · [Оцените отказ при отсутствии доказательств](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Расхождения, восстановление и передача](/articles/ai-collaboration-drift-recovery-handoffs/) | Решение о восстановлении и новая проверка · [Оцените передачу работы при приостановленном восстановлении](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Итоговый проект по хранению](/articles/ai-collaboration-retention-capstone/) | Два прогона и независимая приёмка · [Оцените отказ при неполных доказательствах](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Итоговый проект по хранению](/articles/ai-collaboration-retention-capstone/) | Два прогона и независимая приёмка · [Оцените отказ при неполных доказательствах](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Проверьте, какую редакцию согласовали ответственные](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Как этим пользоваться
 

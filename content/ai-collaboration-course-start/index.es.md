@@ -1,7 +1,7 @@
 ---
 title: "Curso de colaboración con IA: revisión, publicación y recuperación"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Crea flujos de trabajo con IA sujetos a revisión en GitHub, Confluence y Jira. Prueba los permisos, verifica la publicación y resuelve las entregas parciales."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publicación entre sistemas](/articles/ai-collaboration-confluence-jira-publication/) | Propuesta corregida y libro de publicación · [Evalúa un tiempo de espera agotado con la página intacta](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recuperación con mapa primero](/articles/ai-collaboration-map-first-retrieval/) | Procedimiento de búsqueda y evaluación opcional de RAG · [Evalúa una denegación sin evidencia del contexto](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Desvíos, recuperación y traspasos](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisión de recuperación y verificación nueva · [Evaluar un traspaso con la recuperación en pausa](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Proyecto final de retención](/articles/ai-collaboration-retention-capstone/) | Dos ejecuciones y aceptación independiente · [Evalúa una denegación con pruebas incompletas](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Proyecto final de retención](/articles/ai-collaboration-retention-capstone/) | Dos ejecuciones y aceptación independiente · [Evalúa una denegación con pruebas incompletas](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Verifica qué revisión aprobaron los responsables](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Cómo usarlo
 

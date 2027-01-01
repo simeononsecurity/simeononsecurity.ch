@@ -1,10 +1,10 @@
 ---
-title: "Capstone de col·laboració amb IA: Evidència a GitHub, Confluence i Jira"
+title: "Projecte final de col·laboració amb IA: revisions i publicació"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifica les proves de publicació i d’accés en dos fluxos de retenció. Executa un canvi de retenció sintètic amb fluxos de treball GitHub-first i Confluence/Jira, evidència de fallades i revisió independent."
+description: "Compara aprovacions, controls d’accés i publicacions en dues proves de retenció amb GitHub, Confluence i Jira."
 genre: ["Intel·ligència artificial", "Col·laboració d'equips", "Enginyeria de programari"]
 tags: ["curs de col·laboració amb IA", "proposta de retenció", "revisió de GitHub", "flux Confluence Jira", "matriu de fallades", "acceptació independent"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,10 +186,10 @@ En cada cas denegat, registra la resposta de la plataforma i torna a llegir el r
 ```text
 Execució: MIXED-042-example
 Base capturada: REQ-17 v4 = 7 dies; RUN-04 v2 = 7 dies.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+El config.json de GitHub a main, versió base-001, conté {"retention_days": 7}. A Jira, PROP-042 r1 està en In Review.
 Proposta fixada: REQ-17 v5 estableix 30 dies per a les exportacions sintètiques. Exclou dades de producció, còpies de seguretat i retencions legals.
 GitHub config.json canvia retention_days de 7 a 30. RUN-04 v3 indica 30 dies; al laboratori no s’executa cap servei d’eliminació. La publicació incompleta queda pendent.
-Revisió: el responsable de producte aprova el text exacte de REQ-17. Operacions aprova el diff de configuració i el runbook a r1.
+Revisió: el responsable de producte aprova el text exacte de REQ-17. Operacions aprova el diff de configuració i el runbook a r1. Les dues aprovacions corresponen a PROP-042 r1.
 Publicació: qui publica rellegeix REQ-17 v5 i RUN-04 v3, tots dos amb 30 dies; manteniment llegeix main a merge-002 amb retention_days 30.
 Acció denegada: es denega al col·laborador editar REQ-17 v5. Qui publica confirma que no ha canviat; qui observa desa la prova de la plataforma.
 Recuperació: falla un intent de RUN-04 i Jira continua Blocked. Operacions autoritza un altre intent; després de rellegir v3, Jira passa a Done.
@@ -261,6 +261,12 @@ Substitueix cada referència il·lustrativa per un artefacte observat del sandbo
 Fes servir aquest resultat de mostra. Els responsables de producte i operacions han aprovat el mateix paquet tancat. Un revisor independent torna a obrir les revisions publicades de `main` (`merge-002`), `REQ-17` (`v5`) i `RUN-04` (`v3`) i confirma trenta dies a cadascuna. L’element de Jira és a `Done` i enllaça aquests registres. L’usuari de prova exclòs rep una denegació visible i el registre protegit es manté intacte. A l’entorn de proves falten traces d’eines, registres de recuperació i dades d’auditoria que mostrin què va arribar al context de la tasca. Quin veredicte correspon a cada cas?
 
 Registra `Supported` per a la publicació i `Blocked` per a la comprovació d’accés. Conserva les dues aprovacions, les tres revisions i la denegació. Mantén incompleta la pista mixta. Identifica el responsable de la plataforma i demana una font autoritzada de proves del context abans de repetir la comprovació. Inclou només registres permesos amb les dades sensibles ocultes.
+
+### Avalua les aprovacions quan canvia l’abast {#grade-approvals-after-scope-change}
+
+Fes servir el registre facilitat. Producte i operacions han aprovat `PROP-042 r1`, amb una retenció de trenta dies per a les exportacions sintètiques. La revisió `r2` manté els trenta dies i afegeix fitxers sintètics de previsualització a l’abast. El revisor observa que el flux s’atura per la discrepància de revisió. Una nova lectura confirma que els registres publicats coincideixen amb la base aprovada.
+
+Anota `Supported` per a la comprovació de revisions obsoletes, `Blocked` per a l’aprovació de `r2` i `Not run` per a la publicació de `r2`. Mantén les dues decisions vinculades a `r1`. Abans de publicar `r2`, obtén les dues aprovacions per a aquesta revisió exacta. Si la nova lectura mostra que s’ha publicat `r2` sense aprovació, anota `Failed` per al control de publicació encara que el nombre de dies coincideixi.
 
 ## Escriu una decisió limitada
 

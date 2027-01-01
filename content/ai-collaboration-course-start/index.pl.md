@@ -1,7 +1,7 @@
 ---
 title: "Kurs współpracy z AI: przegląd, publikacja i przywracanie"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Przygotuj procesy pracy z AI podlegające przeglądowi w GitHub, Confluence i Jira. Testuj uprawnienia, potwierdzaj publikację i obsługuj częściowe wdrożenia zmian."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publikacja między systemami](/articles/ai-collaboration-confluence-jira-publication/) | Poprawiona propozycja i rejestr publikacji · [Oceń przekroczenie czasu oczekiwania przy niezmienionej stronie](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Wyszukiwanie od mapy](/articles/ai-collaboration-map-first-retrieval/) | Procedura wyszukiwania i opcjonalna ocena RAG · [Oceń odmowę przy braku dowodów](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Rozbieżności, odzyskiwanie i przekazywanie](/articles/ai-collaboration-drift-recovery-handoffs/) | Decyzja o odzyskiwaniu i świeża weryfikacja · [Oceń przekazanie pracy przy wstrzymanym odzyskiwaniu](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Zadanie końcowe o retencji](/articles/ai-collaboration-retention-capstone/) | Dwa przebiegi i niezależna akceptacja · [Oceń odmowę przy brakujących dowodach](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Zadanie końcowe o retencji](/articles/ai-collaboration-retention-capstone/) | Dwa przebiegi i niezależna akceptacja · [Oceń odmowę przy brakujących dowodach](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Sprawdź, którą wersję zaakceptowali właściciele](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Jak z tego korzystać
 

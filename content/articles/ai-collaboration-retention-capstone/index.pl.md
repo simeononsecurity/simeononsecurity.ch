@@ -1,10 +1,10 @@
 ---
-title: "Capstone współpracy AI: Dowody w GitHub, Confluence i Jira"
+title: "Projekt końcowy współpracy z AI: przeglądy i publikacja"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Sprawdź dowody publikacji i dostępu w dwóch procesach zmiany retencji. Dostarcz syntetyczną zmianę retencji przez przepływy GitHub-first oraz Confluence/Jira, z dowodami awarii i niezależnym przeglądem."
+description: "Porównaj akceptację, dostęp i publikację w dwóch procesach retencji z GitHub, Confluence i Jira."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "propozycja retencji", "przegląd GitHub", "przepływ Confluence Jira", "macierz awarii", "niezależna akceptacja"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -184,10 +184,10 @@ Przy każdej odmowie zapisz odpowiedź platformy i wynik ponownego odczytu chron
 ```text
 Przebieg: MIXED-042-example
 Zarejestrowana baza: REQ-17 v4 = 7 dni; RUN-04 v2 = 7 dni.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+Plik config.json w gałęzi main w GitHub, w wersji base-001, zawiera {"retention_days": 7}. W Jira PROP-042 r1 ma status In Review.
 Zatwierdzona propozycja: REQ-17 v5 ustala 30 dni przechowywania syntetycznych eksportów. Dane produkcyjne, kopie zapasowe i retencja prawna są wyłączone.
 GitHub config.json zmienia retention_days z 7 na 30. RUN-04 v3 podaje 30 dni; w laboratorium nie działa usługa usuwania. Niepełna publikacja pozostaje oczekująca.
-Przegląd: właściciel produktu zatwierdza dokładny tekst REQ-17. Zespół operacji zatwierdza diff konfiguracji i runbook w r1.
+Przegląd: właściciel produktu zatwierdza dokładny tekst REQ-17. Zespół operacji zatwierdza diff konfiguracji i runbook w r1. Obie akceptacje dotyczą PROP-042 r1.
 Publikacja: wydawca ponownie odczytuje REQ-17 v5 i RUN-04 v3 z 30 dniami; opiekun odczytuje main przy merge-002 i retention_days 30.
 Odrzucone działanie: współpracownikowi odmówiono edycji REQ-17 v5. Wydawca potwierdza brak zmian, obserwator zapisuje dowód platformy.
 Odzyskiwanie: próba RUN-04 kończy się niepowodzeniem, Jira pozostaje Blocked. Operacje zatwierdzają ponowienie; po odczycie v3 Jira przechodzi do Done.
@@ -259,6 +259,12 @@ Zastąp każde ilustracyjne odwołanie zaobserwowanym artefaktem sandboxa. Powt�
 Skorzystaj z podanego wyniku. Osoby odpowiedzialne za produkt i operacje zatwierdziły tę samą ustaloną wersję pakietu. Niezależny recenzent ponownie otwiera opublikowane rewizje `main` (`merge-002`), `REQ-17` (`v5`) i `RUN-04` (`v3`) i w każdej potwierdza trzydzieści dni. Zadanie Jira ma status `Done` i odsyła do tych zapisów. Wykluczony użytkownik testowy widzi odmowę, a chroniony rekord pozostaje bez zmian. Środowisko testowe nie udostępnia śladów narzędzi, logów pobierania danych ani zapisów audytu wskazujących, co dotarło do kontekstu zadania. Jaki wynik przypiszesz każdemu przypadkowi?
 
 Zapisz `Supported` dla publikacji i `Blocked` dla kontroli dostępu. Zachowaj obie zgody, trzy rewizje i odmowę. Pozostaw tor mieszany nieukończony. Wskaż właściciela platformy i poproś o zatwierdzone źródło dowodów dotyczących kontekstu przed ponownym testem. Przekazuj wyłącznie dozwolone zapisy z zamaskowanymi danymi wrażliwymi.
+
+### Oceń akceptację po zmianie zakresu {#grade-approvals-after-scope-change}
+
+Skorzystaj z dostarczonego zapisu. Właściciele po stronie produktu i operacji zatwierdzili `PROP-042 r1`, przewidujący trzydzieści dni przechowywania syntetycznych eksportów. Wersja `r2` zachowuje trzydzieści dni i dodaje do zakresu syntetyczne pliki podglądu. Osoba sprawdzająca obserwuje zatrzymanie procesu z powodu rozbieżności wersji. Ponowny odczyt potwierdza, że opublikowane rekordy nadal odpowiadają zatwierdzonemu stanowi początkowemu.
+
+Zapisz `Supported` dla sprawdzenia nieaktualnej wersji, `Blocked` dla akceptacji `r2` i `Not run` dla publikacji `r2`. Zachowaj powiązanie obu decyzji z `r1`. Przed publikacją `r2` uzyskaj obie akceptacje dla tej konkretnej wersji. Jeśli ponowny odczyt pokaże publikację `r2` bez zgody, wpisz `Failed` dla kontroli publikacji, nawet gdy okres przechowywania jest zgodny.
 
 ## Napisz ograniczoną decyzję
 

@@ -1,10 +1,10 @@
 ---
-title: "Capstone de colaboración con IA: Evidencia en GitHub, Confluence y Jira"
+title: "Proyecto final de colaboración con IA: revisión y publicación"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifica las pruebas de publicación y de acceso en dos flujos de retención. Entrega un cambio sintético de retención mediante flujos GitHub-first y Confluence/Jira, con evidencia de fallos y revisión independiente."
+description: "Compara aprobaciones, acceso y publicaciones en dos flujos de retención con GitHub, Confluence y Jira."
 genre: ["Inteligencia artificial", "Colaboración de equipos", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "propuesta de retención", "revisión de GitHub", "flujo Confluence Jira", "matriz de fallos", "aceptación independiente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -186,10 +186,10 @@ En cada caso denegado, registra la respuesta de la plataforma y vuelve a leer el
 ```text
 Ejecución: ejemplo MIXED-042
 Base capturada: REQ-17 v4 = 7 días; RUN-04 v2 = 7 días.
-GitHub main base-001 config.json = {"retention_days": 7}; Jira PROP-042 r1 = In Review.
+El archivo config.json de GitHub en main, versión base-001, contiene {"retention_days": 7}. En Jira, PROP-042 r1 está en In Review.
 Propuesta fijada: REQ-17 v5 establece 30 días para las exportaciones sintéticas, excluidos los datos de producción, las copias de seguridad y las retenciones legales.
 GitHub config.json cambia retention_days de 7 a 30. RUN-04 v3 indica 30 días; en este laboratorio no se ejecuta ningún servicio de borrado. La publicación incompleta sigue pendiente.
-Revisión: la persona responsable de producto aprueba el texto exacto de REQ-17. Operaciones aprueba el diff de configuración y el texto del runbook en r1.
+Revisión: la persona responsable de producto aprueba el texto exacto de REQ-17. Operaciones aprueba el diff de configuración y el texto del runbook en r1. Ambas aprobaciones corresponden a PROP-042 r1.
 Publicación: la persona publicadora vuelve a leer REQ-17 v5 y RUN-04 v3 y confirma 30 días en ambos. Mantenimiento vuelve a leer main en merge-002 y confirma retention_days 30.
 Acción denegada: el colaborador intenta editar la REQ-17 v5 restringida. La persona publicadora vuelve a leer v5 sin cambios y quien observa guarda la denegación nativa.
 Recuperación: tras un intento separado y fallido de RUN-04, Jira sigue en Blocked. Operaciones autoriza otro intento. Después de volver a leer v3, Jira pasa a Done.
@@ -261,6 +261,12 @@ Sustituye cada referencia ilustrativa por un artefacto observado del sandbox. Re
 Usa este resultado de ejemplo. Los responsables de producto y operaciones aprobaron el mismo paquete cerrado. Un revisor independiente vuelve a abrir las revisiones publicadas de `main` (`merge-002`), `REQ-17` (`v5`) y `RUN-04` (`v3`) y confirma treinta días en cada una. El elemento de Jira está en `Done` y enlaza esos registros. El usuario de prueba excluido recibe una denegación visible y el registro protegido sigue intacto. El entorno de pruebas carece de trazas de herramientas, registros de recuperación de datos o datos de auditoría que muestren qué llegó al contexto de la tarea. ¿Qué veredicto corresponde a cada caso?
 
 Registra `Supported` para la publicación y `Blocked` para la comprobación de acceso. Guarda ambas aprobaciones, las tres revisiones y la denegación. Mantén incompleta la vía mixta. Identifica al responsable de la plataforma y pide una fuente autorizada de pruebas del contexto antes de repetir la comprobación de acceso. Entrega solo registros permitidos con los datos sensibles ocultos.
+
+### Evalúa las aprobaciones tras un cambio de alcance {#grade-approvals-after-scope-change}
+
+Usa el registro proporcionado. Producto y operaciones aprobaron `PROP-042 r1`, con treinta días de retención para las exportaciones sintéticas. La revisión `r2` conserva los treinta días y añade archivos de vista previa sintéticos al alcance. La persona revisora observa que el flujo se detiene por la discrepancia de revisión. Una nueva lectura confirma que los registros publicados siguen coincidiendo con la base aprobada.
+
+Registra `Supported` para la comprobación de la revisión obsoleta, `Blocked` para la aprobación de `r2` y `Not run` para la publicación de `r2`. Mantén ambas decisiones vinculadas a `r1`. Antes de publicar `r2`, obtén las dos aprobaciones para esa revisión exacta. Si la nueva lectura muestra una publicación de `r2` sin aprobar, registra `Failed` en el control de publicación aunque coincida la duración de la retención.
 
 ## Escribir una decisión limitada
 

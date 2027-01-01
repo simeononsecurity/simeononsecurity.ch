@@ -1,7 +1,7 @@
 ---
 title: "AI ਸਹਿਯੋਗ ਕੋਰਸ: ਸਮੀਖਿਆ, ਪ੍ਰਕਾਸ਼ਨ ਅਤੇ ਮੁੜ ਬਹਾਲੀ"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "GitHub, Confluence ਅਤੇ Jira ਵਿੱਚ ਸਮੀਖਿਆ ਵਾਲੇ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਬਣਾਓ। ਇਜਾਜ਼ਤਾਂ ਦੀ ਜਾਂਚ ਕਰੋ, ਪ੍ਰਕਾਸ਼ਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਅਧੂਰੀ ਸਪੁਰਦਗੀ ਨੂੰ ਸੁਧਾਰੋ।"
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [ਕ੍ਰਾਸ-ਸਿਸਟਮ ਪ੍ਰਕਾਸ਼ਨ](/articles/ai-collaboration-confluence-jira-publication/) | ਸੋਧਿਆ ਪ੍ਰਸਤਾਵ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਲੈਜਰ · [ਪੰਨਾ ਨਾ ਬਦਲੇ ਤਾਂ ਸਮਾਂ ਮੁੱਕਣ ਦੇ ਨਤੀਜੇ ਦੀ ਜਾਂਚ](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [ਨਕਸ਼ਾ-ਪਹਿਲਾਂ ਰਿਟ੍ਰੀਵਲ](/articles/ai-collaboration-map-first-retrieval/) | ਖੋਜ ਕਾਰਜਵਿਧੀ ਅਤੇ ਵਿਕਲਪਿਕ RAG ਮੁਲਾਂਕਣ · [ਗੁੰਮ ਸਬੂਤ ਵਾਲੀ ਰੱਦਗੀ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ਡ੍ਰਿਫਟ, ਰਿਕਵਰੀ ਅਤੇ ਹੈਂਡਆਫ](/articles/ai-collaboration-drift-recovery-handoffs/) | ਰਿਕਵਰੀ ਫੈਸਲਾ ਅਤੇ ਨਵੀਂ ਤਸਦੀਕ · [ਰੁਕੀ ਬਹਾਲੀ ਦੌਰਾਨ ਹਵਾਲਗੀ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [ਰੀਟੈਂਸ਼ਨ ਕੈਪਸਟੋਨ](/articles/ai-collaboration-retention-capstone/) | ਦੋ ਦੌਰ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ · [ਅਧੂਰੇ ਸਬੂਤ ਨਾਲ ਰੱਦ ਹੋਈ ਪਹੁੰਚ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [ਰੀਟੈਂਸ਼ਨ ਕੈਪਸਟੋਨ](/articles/ai-collaboration-retention-capstone/) | ਦੋ ਦੌਰ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ · [ਅਧੂਰੇ ਸਬੂਤ ਨਾਲ ਰੱਦ ਹੋਈ ਪਹੁੰਚ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [ਜਾਂਚੋ ਕਿ ਮਾਲਕਾਂ ਨੇ ਕਿਹੜੇ ਸੰਸਕਰਣ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੱਤੀ](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## ਇਸ ਨੂੰ ਕਿਵੇਂ ਵਰਤੀਏ
 

@@ -1,7 +1,7 @@
 ---
 title: "Curs de colaborare cu IA: revizuire, publicare și recuperare"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Construiește fluxuri de lucru cu IA supuse revizuirii în GitHub, Confluence și Jira. Testează permisiunile, verifică publicarea și remediază livrările parțiale."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publicare între sisteme](/articles/ai-collaboration-confluence-jira-publication/) | Propunere corectată și registru de publicare · [Evaluează expirarea timpului de răspuns când pagina rămâne neschimbată](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recuperare bazată pe hartă](/articles/ai-collaboration-map-first-retrieval/) | Procedură de căutare și evaluare RAG opțională · [Evaluează un refuz fără dovezi de context](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [Derivă, recuperare și predări](/articles/ai-collaboration-drift-recovery-handoffs/) | Decizie de recuperare și verificare nouă · [Evaluează predarea când recuperarea este suspendată](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/) | Două rulări și acceptare independentă · [Evaluează un refuz cu dovezi incomplete](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/) | Două rulări și acceptare independentă · [Evaluează un refuz cu dovezi incomplete](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [Verifică ce revizie au aprobat responsabilii](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## Cum să îl folosești
 

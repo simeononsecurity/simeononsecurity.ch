@@ -1,7 +1,7 @@
 ---
 title: "دورة التعاون بالذكاء الاصطناعي: المراجعة والنشر والاستعادة"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "أنشئ إجراءات تعاون بالذكاء الاصطناعي تخضع للمراجعة عبر GitHub وConfluence وJira. اختبر الصلاحيات، وتحقق من النشر، وعالج حالات التسليم الجزئي."
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر · [تقييم انتهاء المهلة مع بقاء الصفحة كما هي](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [الاسترجاع من الخريطة أولاً](/articles/ai-collaboration-map-first-retrieval/) | إجراء بحث وتقييم RAG اختياري · [قيّم رفضًا تنقصه الأدلة](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد · [تقييم التسليم أثناء تعليق الاستعادة](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل · [تقييم رفض الوصول عند غياب الأدلة](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل · [تقييم رفض الوصول عند غياب الأدلة](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [تحقّق من الإصدار الذي وافق عليه المالكون](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## كيفية استخدامها
 

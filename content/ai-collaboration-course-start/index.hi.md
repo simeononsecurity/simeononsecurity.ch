@@ -1,7 +1,7 @@
 ---
 title: "AI सहयोग कोर्स: समीक्षा, प्रकाशन और बहाली"
 date: 2026-10-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "GitHub, Confluence और Jira पर समीक्षा वाले AI कार्यप्रवाह बनाएँ। अनुमतियाँ जाँचें, प्रकाशन सत्यापित करें और अधूरी डिलीवरी को सुधारें।"
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर · [पृष्ठ न बदले तो समय-सीमा पार होने के परिणाम को परखें](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [मैप-फ़र्स्ट रिट्रीवल](/articles/ai-collaboration-map-first-retrieval/) | लुकअप प्रक्रिया और वैकल्पिक RAG मूल्यांकन · [गुम प्रमाण वाली अस्वीकृति का मूल्यांकन करें](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ड्रिफ़्ट, रिकवरी और हैंडऑफ़](/articles/ai-collaboration-drift-recovery-handoffs/) | रिकवरी निर्णय और नया सत्यापन · [रुकी हुई पुनर्प्राप्ति के दौरान हैंडऑफ़ का मूल्यांकन](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति · [अधूरे साक्ष्य के साथ अस्वीकृति का मूल्यांकन](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
+| **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति · [अधूरे साक्ष्य के साथ अस्वीकृति का मूल्यांकन](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [जाँचें कि स्वामियों ने किस संस्करण को मंज़ूरी दी](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
 
 ## इसका उपयोग कैसे करें
 
