@@ -1,11 +1,11 @@
 ---
 title: "Controle de acesso eficaz: melhores práticas para a segurança de TI"
 date: 2023-04-13
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Saiba como proteger dados e sistemas confidenciais implementando medidas eficazes de controle de acesso no seu ambiente de TI."
-tags: ["Controle de acesso", "Segurança de TI", "Cibersegurança", "Senhas", "Autenticação biométrica", "Controle de acesso baseado em funções", "Autenticação multifator", "Proteção de dados", "Avaliação de riscos", "Treinamento de funcionários", "Ferramentas de auditoria", "Ferramentas de relatórios", "Testes de intrusão", "Avaliação de vulnerabilidades", "Controle de acesso físico", "Controle de acesso lógico", "Regulamentos de conformidade", "HIPAA", "GDPR"]
+tags: ["Controle de acesso", "Segurança de TI", "Cibersegurança", "Senhas", "Autenticação biométrica", "Controle de acesso baseado em funções", "Autenticação multifator", "Proteção de dados", "Avaliação de riscos", "Treinamento de funcionários", "Ferramentas de auditoria", "Ferramentas de relatórios", "Testes de intrusão", "Avaliação de vulnerabilidades", "Controle de acesso físico", "Controle de acesso lógico", "Regulamentos de conformidade", "HIPAA", "RGPD"]
 cover: "/img/cover/A_locked_door_with_a_fingerprint_scanner.webp"
 coverAlt: "Uma porta trancada cuja única forma de entrada é um leitor de impressões digitais."
 coverCaption: ""
@@ -87,7 +87,7 @@ ______
 
 **Regulamentos governamentais sobre controle de acesso**
 
-As leis de muitos países exigem que as empresas implementem controles adequados para proteger dados confidenciais. Nos Estados Unidos, por exemplo, a HIPAA exige que os prestadores de serviços de saúde adotem salvaguardas técnicas e administrativas adequadas para proteger dados de pacientes. O GDPR da União Europeia exige medidas técnicas e organizacionais adequadas para proteger dados pessoais.
+As leis de muitos países exigem que as empresas implementem controles adequados para proteger dados confidenciais. Nos Estados Unidos, por exemplo, a HIPAA exige que os prestadores de serviços de saúde adotem salvaguardas técnicas e administrativas adequadas para proteger dados de pacientes. O RGPD da União Europeia exige medidas técnicas e organizacionais adequadas para proteger dados pessoais.
 
 ______
 

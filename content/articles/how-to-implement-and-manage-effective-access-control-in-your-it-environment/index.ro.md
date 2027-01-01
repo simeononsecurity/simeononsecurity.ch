@@ -1,11 +1,11 @@
 ---
 title: "Controlul eficient al accesului: bune practici pentru securitatea IT"
 date: 2023-04-13
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aflați cum să protejați datele și sistemele sensibile prin aplicarea unor măsuri eficiente de control al accesului în mediul dumneavoastră IT."
-tags: ["Controlul accesului", "Securitate IT", "Securitate cibernetică", "Parole", "Autentificare biometrică", "Control al accesului bazat pe roluri", "Autentificare multifactor", "Protecția datelor", "Evaluarea riscurilor", "Instruirea angajaților", "Instrumente de audit", "Instrumente de raportare", "Teste de penetrare", "Evaluarea vulnerabilităților", "Control fizic al accesului", "Control logic al accesului", "Reglementări de conformitate", "HIPAA", "GDPR"]
+tags: ["Controlul accesului", "Securitate IT", "Securitate cibernetică", "Parole", "Autentificare biometrică", "Control al accesului bazat pe roluri", "Autentificare multifactor", "Protecția datelor", "Evaluarea riscurilor", "Instruirea angajaților", "Instrumente de audit", "Instrumente de raportare", "Teste de penetrare", "Evaluarea vulnerabilităților", "Control fizic al accesului", "Control logic al accesului", "Reglementări de conformitate", "HIPAA", "RGPD"]
 cover: "/img/cover/A_locked_door_with_a_fingerprint_scanner.webp"
 coverAlt: "O ușă încuiată, la care singura modalitate de intrare este un cititor de amprente."
 coverCaption: ""
@@ -87,7 +87,7 @@ ______
 
 **Reglementări guvernamentale privind controlul accesului**
 
-Legile din multe țări obligă companiile să aplice măsuri adecvate de control al accesului pentru protejarea datelor sensibile. De exemplu, în Statele Unite, HIPAA obligă furnizorii de servicii medicale să aplice măsuri tehnice și administrative adecvate pentru protejarea datelor pacienților. GDPR al Uniunii Europene obligă companiile să aplice măsuri tehnice și organizatorice adecvate pentru protejarea datelor cu caracter personal.
+Legile din multe țări obligă companiile să aplice măsuri adecvate de control al accesului pentru protejarea datelor sensibile. De exemplu, în Statele Unite, HIPAA obligă furnizorii de servicii medicale să aplice măsuri tehnice și administrative adecvate pentru protejarea datelor pacienților. RGPD al Uniunii Europene obligă companiile să aplice măsuri tehnice și organizatorice adecvate pentru protejarea datelor cu caracter personal.
 
 ______
 

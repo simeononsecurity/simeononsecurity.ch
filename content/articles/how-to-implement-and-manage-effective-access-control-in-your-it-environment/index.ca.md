@@ -1,11 +1,11 @@
 ---
 title: "Control d’accés eficaç: bones pràctiques per a la seguretat informàtica"
 date: 2023-04-13
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apreneu a protegir les dades i els sistemes sensibles mitjançant mesures eficaces de control d’accés per al vostre entorn informàtic."
-tags: ["Control d’accés", "Seguretat informàtica", "Ciberseguretat", "Contrasenyes", "Autenticació biomètrica", "Control d’accés basat en rols", "Autenticació multifactor", "Protecció de dades", "Avaluació de riscos", "Formació dels empleats", "Eines d’auditoria", "Eines d’informes", "Proves de penetració", "Avaluació de vulnerabilitats", "Control d’accés físic", "Control d’accés lògic", "Normativa de compliment", "HIPAA", "GDPR"]
+tags: ["Control d’accés", "Seguretat informàtica", "Ciberseguretat", "Contrasenyes", "Autenticació biomètrica", "Control d’accés basat en rols", "Autenticació multifactor", "Protecció de dades", "Avaluació de riscos", "Formació dels empleats", "Eines d’auditoria", "Eines d’informes", "Proves de penetració", "Avaluació de vulnerabilitats", "Control d’accés físic", "Control d’accés lògic", "Normativa de compliment", "HIPAA", "RGPD"]
 cover: "/img/cover/A_locked_door_with_a_fingerprint_scanner.webp"
 coverAlt: "Una porta tancada amb un escàner d’empremtes digitals com a únic mitjà d’entrada."
 coverCaption: ""
@@ -87,7 +87,7 @@ ______
 
 **Normativa governamental sobre el control d’accés**
 
-Les lleis de molts països exigeixen que les empreses implantin controls adequats per protegir les dades sensibles. Als Estats Units, per exemple, la HIPAA obliga els proveïdors sanitaris a implantar salvaguardes tècniques i administratives adequades per protegir les dades dels pacients. El GDPR de la Unió Europea exigeix mesures tècniques i organitzatives adequades per protegir les dades personals.
+Les lleis de molts països exigeixen que les empreses implantin controls adequats per protegir les dades sensibles. Als Estats Units, per exemple, la HIPAA obliga els proveïdors sanitaris a implantar salvaguardes tècniques i administratives adequades per protegir les dades dels pacients. El RGPD de la Unió Europea exigeix mesures tècniques i organitzatives adequades per protegir les dades personals.
 
 ______
 

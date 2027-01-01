@@ -1,11 +1,11 @@
 ---
 title: "Effectieve toegangscontrole: Beste praktijken voor IT-beveiliging"
 date: 2023-04-13
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer hoe je gevoelige gegevens en systemen kunt beschermen door effectieve toegangscontrolemaatregelen te implementeren voor je IT-omgeving."
-tags: ["Toegangscontrole", "IT-beveiliging", "Cyberbeveiliging", "Wachtwoorden", "Biometrische verificatie", "Rolgebaseerde toegangscontrole", "Multi-factor verificatie", "Gegevensbescherming", "Risicobeoordeling", "Training voor werknemers", "Auditingtools", "Rapportagetools", "Penetratietesten", "Beoordeling van kwetsbaarheid", "Fysieke toegangscontrole", "Logische toegangscontrole", "Naleving voorschriften", "HIPAA", "GDPR"]
+tags: ["Toegangscontrole", "IT-beveiliging", "Cyberbeveiliging", "Wachtwoorden", "Biometrische verificatie", "Rolgebaseerde toegangscontrole", "Multi-factor verificatie", "Gegevensbescherming", "Risicobeoordeling", "Training voor werknemers", "Auditingtools", "Rapportagetools", "Penetratietesten", "Beoordeling van kwetsbaarheid", "Fysieke toegangscontrole", "Logische toegangscontrole", "Naleving voorschriften", "HIPAA", "AVG"]
 cover: "/img/cover/A_locked_door_with_a_fingerprint_scanner.webp"
 coverAlt: "Een gesloten deur met een vingerafdrukscanner als enige manier om binnen te komen."
 coverCaption: ""
@@ -87,7 +87,7 @@ ______
 
 **Overheidsvoorschriften inzake toegangscontrole**
 
-Veel landen hebben wetten en regels die bedrijven verplichten om gepaste toegangscontrolemaatregelen te implementeren om gevoelige gegevens te beschermen. In de Verenigde Staten bijvoorbeeld verplicht HIPAA zorgverleners om passende technische en administratieve beveiligingen te implementeren om patiëntgegevens te beschermen. De GDPR in de Europese Unie verplicht bedrijven om passende technische en organisatorische maatregelen te nemen om persoonlijke gegevens te beschermen.
+Veel landen hebben wetten en regels die bedrijven verplichten om gepaste toegangscontrolemaatregelen te implementeren om gevoelige gegevens te beschermen. In de Verenigde Staten bijvoorbeeld verplicht HIPAA zorgverleners om passende technische en administratieve beveiligingen te implementeren om patiëntgegevens te beschermen. De AVG in de Europese Unie verplicht bedrijven om passende technische en organisatorische maatregelen te nemen om persoonlijke gegevens te beschermen.
 
 ______
 
