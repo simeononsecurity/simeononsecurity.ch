@@ -236,7 +236,9 @@ PC-Aに誤ったデフォルトゲートウェイを設定します。ローカ�
 
 ### 提出物と合格基準
 
-**`26-tool-transcript.txt`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。ラボで許可された検査の結果を根拠に診断を説明します。
+**`26-tool-transcript.txt`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。
+
+**合格：** ラボで許可された検査の結果を根拠に診断を説明します。 実行したコマンドと診断の根拠となる記録を明示します。復旧後にサービスのテストを繰り返し、結果を記録します。
 
 [前の段階（英語）](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [次の段階](/network-plus/network-troubleshooting-methodology/)
 

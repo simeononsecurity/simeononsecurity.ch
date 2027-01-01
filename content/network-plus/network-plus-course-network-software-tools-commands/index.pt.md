@@ -236,7 +236,9 @@ Defina um gateway padrão errado no PC-A. Verifique separadamente enlace local, 
 
 ### Entrega e critério de aprovação
 
-Entregue **`26-tool-transcript.txt`** com objetivo, nós, risco, reversão, evidências iniciais, da falha e da recuperação e confirmação da limpeza. Sustente o diagnóstico com testes dentro do escopo do laboratório.
+Entregue **`26-tool-transcript.txt`** com objetivo, nós, risco, reversão, evidências iniciais, da falha e da recuperação e confirmação da limpeza.
+
+**Aprovado:** Sustente o diagnóstico com testes dentro do escopo do laboratório. Indique os comandos executados e identifique os registros que sustentam o diagnóstico. Repita o teste do serviço após a recuperação e registre o resultado.
 
 [Etapa anterior (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa seguinte](/network-plus/network-troubleshooting-methodology/)
 

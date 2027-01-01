@@ -236,7 +236,9 @@ Tragen Sie auf PC-A ein falsches Standardgateway ein. Prüfen Sie den lokalen Li
 
 ### Abgabe und Bestehensgrenze
 
-Reichen Sie **`26-tool-transcript.txt`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangszustand, Fehler, Wiederherstellung und Bereinigung ein. Belegen Sie die Diagnose mit zulässigen Prüfungen und gespeicherten Ergebnissen.
+Reichen Sie **`26-tool-transcript.txt`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangszustand, Fehler, Wiederherstellung und Bereinigung ein.
+
+**Bestanden:** Belegen Sie die Diagnose mit zulässigen Prüfungen und gespeicherten Ergebnissen. Nennen Sie die ausgeführten Befehle und die Nachweise für die Diagnose. Wiederholen Sie nach der Wiederherstellung den Diensttest und protokollieren Sie das Ergebnis.
 
 [Vorherige Station (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Nächste Station](/network-plus/network-troubleshooting-methodology/)
 

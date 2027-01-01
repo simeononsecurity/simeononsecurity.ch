@@ -236,7 +236,9 @@ Imposta un gateway predefinito errato su PC-A. Verifica separatamente collegamen
 
 ### Consegna e criterio di superamento
 
-Consegna **`26-tool-transcript.txt`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia. Dimostra la diagnosi con i controlli previsti per il laboratorio.
+Consegna **`26-tool-transcript.txt`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia.
+
+**Superato:** Dimostra la diagnosi con i controlli previsti per il laboratorio. Indica i comandi eseguiti e identifica i risultati registrati a sostegno della diagnosi. Ripeti il test del servizio dopo il ripristino e annota il risultato.
 
 [Tappa precedente (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Tappa successiva](/network-plus/network-troubleshooting-methodology/)
 

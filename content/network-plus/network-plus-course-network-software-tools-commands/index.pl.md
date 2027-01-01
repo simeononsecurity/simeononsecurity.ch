@@ -236,7 +236,9 @@ Ustaw błędną bramę domyślną na PC-A. Sprawdź osobno łącze lokalne, tras
 
 ### Wynik do oddania i warunek zaliczenia
 
-Oddaj **`26-tool-transcript.txt`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania. Uzasadnij diagnozę dowodami z zakresu ćwiczenia.
+Oddaj **`26-tool-transcript.txt`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania.
+
+**Zaliczenie:** Uzasadnij diagnozę dowodami z zakresu ćwiczenia. Wymień wykonane polecenia i wskaż zapisane wyniki stanowiące podstawę diagnozy. Po przywróceniu usługi powtórz jej test i zapisz wynik.
 
 [Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Następny etap](/network-plus/network-troubleshooting-methodology/)
 

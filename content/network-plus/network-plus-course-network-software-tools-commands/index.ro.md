@@ -236,7 +236,9 @@ Configurează pe PC-A un gateway implicit greșit. Verifică separat legătura l
 
 ### Livrabil și criteriu de promovare
 
-Predă **`26-tool-transcript.txt`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării. Susține diagnosticul prin teste limitate la laborator.
+Predă **`26-tool-transcript.txt`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării.
+
+**Promovat:** Susține diagnosticul prin teste limitate la laborator. Indică comenzile executate și identifică înregistrările care susțin diagnosticul. Repetă testul serviciului după restabilire și notează rezultatul.
 
 [Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa următoare](/network-plus/network-troubleshooting-methodology/)
 

@@ -236,7 +236,9 @@ LLDP 是 IEEE 制定的、与厂商无关的链路层发现协议。CDP 是 Cisc
 
 ### 交付要求与通过标准
 
-提交 **`26-tool-transcript.txt`**，包括目标、节点、风险、回滚、变更前证据、故障证据、恢复证据和清理结果。用实验范围内的检查结果说明诊断。
+提交 **`26-tool-transcript.txt`**，包括目标、节点、风险、回滚、变更前证据、故障证据、恢复证据和清理结果。
+
+**通过：** 用实验范围内的检查结果说明诊断。 列出执行的命令，指出支持诊断的具体记录。恢复后重复服务测试，并记录结果。
 
 [上一站（英语）](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [下一站](/network-plus/network-troubleshooting-methodology/)
 

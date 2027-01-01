@@ -236,7 +236,9 @@ Posa a PC-A una passarel·la predeterminada incorrecta. Comprova separadament l�
 
 ### Lliurament i criteri de superació
 
-Lliura **`26-tool-transcript.txt`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja. Justifica el diagnòstic amb comprovacions acotades al laboratori.
+Lliura **`26-tool-transcript.txt`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja.
+
+**Superat:** Justifica el diagnòstic amb comprovacions acotades al laboratori. Indica les ordres executades i identifica els registres que sustenten el diagnòstic. Repeteix la prova del servei després del restabliment i anota el resultat.
 
 [Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa següent](/network-plus/network-troubleshooting-methodology/)
 

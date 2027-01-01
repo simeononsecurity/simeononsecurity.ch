@@ -236,7 +236,9 @@ Indiquez une mauvaise passerelle par défaut à PC-A. Vérifiez séparément la 
 
 ### Travail à remettre et critère de réussite
 
-Remettez **`26-tool-transcript.txt`** avec l’objectif, les nœuds, le risque, le retour arrière, les preuves avant, pendant et après l’incident et la confirmation du nettoyage. Étayez le diagnostic avec des vérifications limitées au laboratoire.
+Remettez **`26-tool-transcript.txt`** avec l’objectif, les nœuds, le risque, le retour arrière, les preuves avant, pendant et après l’incident et la confirmation du nettoyage.
+
+**Réussite :** Étayez le diagnostic avec des vérifications limitées au laboratoire. Indiquez les commandes exécutées et identifiez les relevés qui étayent le diagnostic. Répétez le test du service après le rétablissement et consignez le résultat.
 
 [Étape précédente (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Étape suivante](/network-plus/network-troubleshooting-methodology/)
 

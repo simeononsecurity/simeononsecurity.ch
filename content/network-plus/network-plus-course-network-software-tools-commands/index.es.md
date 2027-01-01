@@ -236,7 +236,9 @@ Configura una puerta de enlace incorrecta en PC-A. Verifica por separado enlace 
 
 ### Entrega y criterio de aprobación
 
-Entrega **`26-tool-transcript.txt`** con propósito, nodos, riesgo, reversión, evidencia inicial, de fallo y de recuperación y confirmación de limpieza. Justifica el diagnóstico con pruebas limitadas al ámbito del laboratorio.
+Entrega **`26-tool-transcript.txt`** con propósito, nodos, riesgo, reversión, evidencia inicial, de fallo y de recuperación y confirmación de limpieza.
+
+**Aprobado:** Justifica el diagnóstico con pruebas limitadas al ámbito del laboratorio. Indica los comandos ejecutados e identifica los registros que respaldan el diagnóstico. Repite la prueba del servicio tras la recuperación y registra el resultado.
 
 [Etapa anterior (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa siguiente](/network-plus/network-troubleshooting-methodology/)
 

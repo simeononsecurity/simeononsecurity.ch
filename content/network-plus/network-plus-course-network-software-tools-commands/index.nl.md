@@ -236,7 +236,9 @@ Stel op PC-A een verkeerde standaardgateway in. Controleer de lokale verbinding,
 
 ### Inleveren en slaagcriterium
 
-Lever **`26-tool-transcript.txt`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs van beginsituatie, storing en herstel en bevestiging van opruimen. Onderbouw de diagnose met metingen binnen de afgesproken reikwijdte.
+Lever **`26-tool-transcript.txt`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs van beginsituatie, storing en herstel en bevestiging van opruimen.
+
+**Geslaagd:** Onderbouw de diagnose met metingen binnen de afgesproken reikwijdte. Vermeld de uitgevoerde opdrachten en benoem de vastgelegde resultaten die de diagnose onderbouwen. Herhaal na het herstel de servicetest en noteer de uitkomst.
 
 [Vorige stap (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Volgende stap](/network-plus/network-troubleshooting-methodology/)
 
