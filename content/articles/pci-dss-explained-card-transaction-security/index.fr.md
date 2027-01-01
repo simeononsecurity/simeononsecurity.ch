@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS expliqué : sécuriser la conformité des transactions par carte"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Découvrez le PCI-DSS, ses composants, la conformité et ses avantages pour protéger les données des cartes de paiement."
@@ -23,6 +23,8 @@ En cybersécurité, protéger les données sensibles des cartes de paiement est 
 ## Comprendre le PCI-DSS
 
 Le **PCI-DSS** n’est pas qu’un acronyme : il représente une approche complète de la cybersécurité pour les organisations qui gèrent des transactions par carte de paiement. La norme comprend **douze exigences**, chacune portant sur un aspect précis de la sécurité des données. Ces exigences sont réparties en six groupes logiquement liés, qui constituent un cadre de sécurité cohérent.
+
+Utilisez **PCI DSS v4.0.1** pour votre évaluation. La version 4.0 a été retirée le 31 décembre 2024. L’[annonce de la version par le PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirme l’entrée en vigueur des exigences différées le 31 mars 2025.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ La conformité au PCI-DSS concerne toutes les entités qui stockent, traitent ou
 
 ### Niveaux de conformité
 
-Le niveau de conformité qu’une organisation doit atteindre dépend du nombre de transactions qu’elle traite chaque année. Il existe quatre niveaux, avec des exigences différentes. Consultez le [document officiel du PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library) pour les détails exacts.
+Le **niveau de validation** détermine les justificatifs à fournir. La marque de paiement et l’acquéreur tiennent compte de facteurs tels que le volume de transactions, le canal et le statut de commerçant ou de prestataire. Le [programme de validation de Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) distingue par exemple quatre niveaux pour les commerçants et deux pour les prestataires. Confirmez auprès de votre acquéreur le niveau, le rapport ou le questionnaire requis et la date de remise avant de choisir la procédure.
 
 ## Atteindre et maintenir la conformité
 

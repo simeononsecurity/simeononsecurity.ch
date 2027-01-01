@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS spiegato: conformità sicura delle transazioni con carta"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scopri PCI-DSS, i suoi componenti, la conformità e i vantaggi per proteggere i dati delle carte di pagamento."
@@ -23,6 +23,8 @@ In un'epoca in cui le transazioni digitali sono diventate onnipresenti, la sicur
 ## Comprendere PCI-DSS
 
 **PCI-DSS** non è soltanto un acronimo: rappresenta un approccio completo alla sicurezza informatica per le organizzazioni che gestiscono transazioni con carte di pagamento. Lo standard comprende **dodici requisiti**, ciascuno dedicato a un aspetto specifico della sicurezza dei dati. Questi requisiti sono organizzati in sei gruppi logicamente correlati, che formano un framework di sicurezza coerente.
+
+Usa **PCI DSS v4.0.1** per la valutazione. La versione 4.0 è stata ritirata il 31 dicembre 2024. L’[avviso di pubblicazione del PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) conferma il 31 marzo 2025 come data di entrata in vigore dei requisiti differiti.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ La conformità a PCI-DSS riguarda tutte le entità che archiviano, elaborano o t
 
 ### Livelli di conformità
 
-Il livello di conformità richiesto a un'organizzazione dipende dal numero di transazioni elaborate ogni anno. Esistono quattro livelli, ciascuno con requisiti diversi. Per i dettagli precisi, consulta il [documento ufficiale del PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+Il **livello di convalida** determina le evidenze da presentare. Il circuito di pagamento e il soggetto acquirente tengono conto del volume e del canale delle transazioni e del ruolo di esercente o fornitore di servizi. Ad esempio, il [programma di convalida di Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) prevede quattro livelli per gli esercenti e due per i fornitori. Prima di scegliere la procedura, conferma con il soggetto acquirente il livello, il rapporto o questionario richiesto e la scadenza per l’invio.
 
 ## Raggiungere e mantenere la conformità
 

@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS explicado: cumplimiento seguro en transacciones con tarjeta"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Conoce PCI-DSS, sus componentes, el cumplimiento y sus beneficios para proteger los datos de las tarjetas de pago."
@@ -23,6 +23,8 @@ En una época en la que las transacciones digitales son omnipresentes, la seguri
 ## Comprender PCI-DSS
 
 **PCI-DSS** no es solo un acrónimo: representa un enfoque integral de ciberseguridad para las organizaciones que gestionan transacciones con tarjetas de pago. El estándar incluye **doce requisitos**, cada uno dedicado a un aspecto concreto de la seguridad de los datos. Estos requisitos se organizan en seis grupos relacionados lógicamente que forman un marco de seguridad coherente.
+
+Usa **PCI DSS v4.0.1** para tu evaluación. La versión 4.0 se retiró el 31 de diciembre de 2024. El [aviso de publicación del PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirma el 31 de marzo de 2025 como fecha de entrada en vigor de los requisitos aplazados.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ El cumplimiento de PCI-DSS se aplica a todas las entidades que almacenan, proces
 
 ### Niveles de cumplimiento
 
-El nivel de cumplimiento que debe alcanzar una organización depende del número de transacciones que procesa al año. Hay cuatro niveles, cada uno con requisitos distintos. Consulta el [documento oficial del PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library) para conocer los detalles exactos.
+El **nivel de validación** determina qué pruebas debes presentar. La marca de pago y la entidad adquirente tienen en cuenta factores como el volumen de transacciones, el canal y si actúas como comercio o proveedor de servicios. Por ejemplo, el [programa de validación de Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) establece cuatro niveles para comercios y dos para proveedores. Confirma con la entidad adquirente el nivel, el informe o cuestionario requerido y la fecha de entrega antes de elegir una vía de validación.
 
 ## Lograr y mantener el cumplimiento
 

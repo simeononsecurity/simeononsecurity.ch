@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS uitgelegd: veilige naleving van kaarttransacties"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Lees over PCI-DSS, de onderdelen, naleving en voordelen voor de bescherming van betaalkaartgegevens."
@@ -23,6 +23,8 @@ Nu digitale transacties overal voorkomen, is de beveiliging van betaalkaartgegev
 ## PCI-DSS begrijpen
 
 **PCI-DSS** is meer dan een afkorting. De standaard biedt organisaties die betaalkaarttransacties verwerken een alomvattende aanpak voor cybersecurity. De standaard bestaat uit **twaalf vereisten**, die elk een specifiek aspect van gegevensbeveiliging behandelen. De vereisten zijn verdeeld in zes logisch samenhangende groepen die samen een samenhangend beveiligingsraamwerk vormen.
+
+Gebruik **PCI DSS v4.0.1** voor de beoordeling. Versie 4.0 is op 31 december 2024 ingetrokken. Het [publicatiebericht van PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) bevestigt 31 maart 2025 als ingangsdatum voor de uitgestelde eisen.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ PCI-DSS-naleving geldt voor alle entiteiten die betaalkaartgegevens opslaan, ver
 
 ### Nalevingsniveaus
 
-Het vereiste nalevingsniveau hangt af van het aantal transacties dat een organisatie jaarlijks verwerkt. Er zijn vier niveaus, elk met eigen vereisten. Raadpleeg voor precieze informatie het [officiële document van de PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+Het **validatieniveau** bepaalt welk bewijs je indient. Het betaalmerk en de acquirer wegen onder meer transactievolume, transactiekanaal en de rol als handelaar of dienstverlener mee. Het [validatieprogramma van Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) vermeldt bijvoorbeeld vier niveaus voor handelaren en twee voor dienstverleners. Bevestig het niveau, het vereiste rapport of de vragenlijst en de uiterste inleverdatum bij je acquirer voordat je een procedure kiest.
 
 ## Naleving bereiken en behouden
 

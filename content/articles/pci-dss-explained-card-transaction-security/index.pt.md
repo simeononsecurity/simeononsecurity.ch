@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS explicado: conformidade segura em transações com cartão"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Conheça o PCI-DSS, seus componentes, a conformidade e os benefícios para proteger os dados de cartões de pagamento."
@@ -23,6 +23,8 @@ Em uma era na qual as transações digitais se tornaram onipresentes, a seguran�
 ## Entendendo o PCI-DSS
 
 **PCI-DSS** não é apenas uma sigla; representa uma abordagem abrangente de cibersegurança para organizações que lidam com transações de cartões de pagamento. O padrão reúne **doze requisitos**, cada um voltado a um aspecto específico da segurança de dados. Esses requisitos estão organizados em seis grupos logicamente relacionados, que formam uma estrutura de segurança coesa.
+
+Use **PCI DSS v4.0.1** na avaliação. A versão 4.0 foi retirada em 31 de dezembro de 2024. O [aviso de publicação do PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirma 31 de março de 2025 como a data de vigência dos requisitos adiados.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ A conformidade com PCI-DSS se aplica a todas as entidades que armazenam, process
 
 ### Níveis de conformidade
 
-O nível de conformidade que uma organização precisa alcançar depende do número de transações processadas por ano. Existem quatro níveis, cada um com requisitos diferentes. Consulte o [documento oficial do PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library) para obter detalhes precisos.
+O **nível de validação** determina as evidências a apresentar. A bandeira e o adquirente consideram fatores como volume e canal das transações e o papel de comerciante ou prestador de serviços. Por exemplo, o [programa de validação da Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) lista quatro níveis para comerciantes e dois para prestadores. Confirme com o adquirente o nível, o relatório ou questionário exigido e a data de entrega antes de escolher o procedimento.
 
 ## Alcançar e manter a conformidade
 

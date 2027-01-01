@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS explicat: compliment segur de les transaccions amb targeta"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Coneix el PCI-DSS, els seus components, el compliment i els avantatges de protegir les dades de les targetes de pagament."
@@ -23,6 +23,8 @@ En una època en què les transaccions digitals són omnipresents, la seguretat 
 ## Comprendre el PCI-DSS
 
 El **PCI-DSS** no és només una sigla; representa un enfocament integral de ciberseguretat per a les organitzacions que gestionen transaccions amb targetes de pagament. L'estàndard inclou **dotze requisits**, cadascun centrat en un aspecte específic de la seguretat de les dades. Els requisits s'organitzen en sis grups lògicament relacionats que formen un marc de seguretat coherent.
+
+Feu servir **PCI DSS v4.0.1** per a l’avaluació. La versió 4.0 es va retirar el 31 de desembre de 2024. L’[avís de publicació del PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirma el 31 de març de 2025 com a data d’entrada en vigor dels requisits ajornats.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ El compliment del PCI-DSS s'aplica a totes les entitats que emmagatzemen, tracte
 
 ### Nivells de compliment
 
-El nivell de compliment que ha d'assolir una organització depèn del nombre de transaccions que processa cada any. Hi ha quatre nivells, cadascun amb requisits diferents. Per conèixer els detalls exactes, consulta el [document oficial del PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+El **nivell de validació** determina les evidències que heu de presentar. La marca de pagament i l’adquirent tenen en compte el volum de transaccions, el canal i si sou un comerç o un proveïdor de serveis. Per exemple, el [programa de validació de Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) estableix quatre nivells per a comerços i dos per a proveïdors. Confirmeu amb l’adquirent el nivell, l’informe o qüestionari necessari i la data de lliurament abans de triar com fer la validació.
 
 ## Assolir i mantenir el compliment
 

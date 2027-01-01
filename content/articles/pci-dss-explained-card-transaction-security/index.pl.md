@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS: bezpieczna zgodność przy transakcjach kartowych"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Poznaj PCI-DSS, jego elementy, zasady zgodności i korzyści dla ochrony danych kart płatniczych."
@@ -23,6 +23,8 @@ W czasach powszechnych transakcji cyfrowych bezpieczeństwo danych kart płatnic
 ## Zrozumienie PCI-DSS
 
 **PCI-DSS** to nie tylko skrót. Oznacza kompleksowe podejście do cyberbezpieczeństwa organizacji obsługujących transakcje kartami płatniczymi. Standard zawiera **dwanaście wymagań**, z których każde dotyczy konkretnego aspektu bezpieczeństwa danych. Wymagania te tworzą sześć logicznie powiązanych grup, które składają się na spójne ramy bezpieczeństwa.
+
+Do oceny użyj **PCI DSS v4.0.1**. Wersję 4.0 wycofano 31 grudnia 2024 r. [Komunikat PCI SSC o wydaniu](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) potwierdza, że odroczone wymagania weszły w życie 31 marca 2025 r.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ Zgodność z PCI-DSS obejmuje wszystkie podmioty, które przechowują, przetwarz
 
 ### Poziomy zgodności
 
-Wymagany poziom zgodności zależy od rocznej liczby transakcji przetwarzanych przez organizację. Istnieją cztery poziomy o różnych wymaganiach. Szczegółowe informacje zawiera [oficjalny dokument PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+**Poziom walidacji** określa wymagane dowody. Organizacja płatnicza i agent rozliczeniowy uwzględniają między innymi liczbę i kanał transakcji oraz rolę sprzedawcy lub dostawcy usług. Na przykład [program walidacji Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) obejmuje cztery poziomy dla sprzedawców i dwa dla dostawców usług. Zanim wybierzesz tryb walidacji, potwierdź u agenta rozliczeniowego poziom, wymagany raport lub kwestionariusz oraz termin złożenia.
 
 ## Osiąganie i utrzymywanie zgodności
 

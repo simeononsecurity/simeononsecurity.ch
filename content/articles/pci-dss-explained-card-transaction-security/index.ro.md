@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS explicat: conformitatea sigură a tranzacțiilor cu cardul"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aflați despre PCI-DSS, componentele sale, conformitate și beneficiile protejării datelor cardurilor de plată."
@@ -23,6 +23,8 @@ coverCaption: "Tranzacții securizate: PCI-DSS vă protejează datele"
 ## Înțelegerea PCI-DSS
 
 **PCI-DSS** nu este doar un acronim, ci reprezintă o abordare cuprinzătoare a securității cibernetice pentru organizațiile care gestionează tranzacții cu carduri de plată. Standardul cuprinde **douăsprezece cerințe**, fiecare abordând un aspect specific al securității datelor. Acestea sunt organizate în șase grupuri corelate logic, care formează un cadru coerent de securitate.
+
+Folosiți **PCI DSS v4.0.1** pentru evaluare. Versiunea 4.0 a fost retrasă la 31 decembrie 2024. [Anunțul de publicare al PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirmă că cerințele amânate au intrat în vigoare la 31 martie 2025.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ Conformitatea PCI-DSS se aplică tuturor entităților care stochează, procesea
 
 ### Niveluri de conformitate
 
-Nivelul de conformitate pe care trebuie să îl atingă o organizație depinde de numărul de tranzacții procesate anual. Există patru niveluri, fiecare cu cerințe diferite. Pentru detalii exacte, consultați [documentul oficial al PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+**Nivelul de validare** stabilește ce dovezi trebuie depuse. Marca de plată și instituția acceptatoare iau în calcul volumul și canalul tranzacțiilor și rolul de comerciant sau de furnizor de servicii. De exemplu, [programul de validare Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) prevede patru niveluri pentru comercianți și două pentru furnizori. Confirmați cu instituția acceptatoare nivelul, raportul sau chestionarul cerut și termenul de depunere înainte de a alege procedura.
 
 ## Obținerea și menținerea conformității
 

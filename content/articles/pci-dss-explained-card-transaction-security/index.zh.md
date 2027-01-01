@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS 详解：保障银行卡交易安全与合规"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "了解 PCI-DSS 的组成、合规要求，以及保护支付卡数据的益处。"
@@ -23,6 +23,8 @@ coverCaption: "保障安全交易：PCI-DSS 保护您的数据"
 ## 了解 PCI-DSS
 
 **PCI-DSS** 不只是一个缩写。它代表着面向处理支付卡交易组织的综合网络安全方法。该标准包含**十二项要求**，分别针对数据安全的特定方面。这些要求分为六个逻辑相关的组，共同构成一致的安全框架。
+
+请使用 **PCI DSS v4.0.1** 进行评估。4.0 版已于 2024 年 12 月 31 日退役。[PCI SSC 发布公告](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1)确认，延期实施的要求已于 2025 年 3 月 31 日生效。
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ PCI-DSS 适用于所有存储、处理或传输支付卡数据的实体，包括
 
 ### 合规级别
 
-组织需要达到的合规级别取决于其每年处理的交易数量。标准设有四个级别，各有不同要求。具体信息请参阅 [PCI Security Standards Council 官方文件](https://www.pcisecuritystandards.org/document_library)。
+**合规验证级别**决定需要提交哪些证据。支付品牌和收单机构会参考交易量、交易渠道，以及企业是商户还是服务提供商等因素。例如，[万事达卡验证计划](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html)为商户设有四个级别，为服务提供商设有两个级别。选择验证方式前，请向收单机构确认所在级别、所需的报告或问卷及提交期限。
 
 ## 实现并维持合规
 

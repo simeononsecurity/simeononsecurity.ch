@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS erklärt: Sichere Compliance bei Kartentransaktionen"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Erfahren Sie mehr über PCI-DSS, seine Bestandteile, die Compliance und den Schutz von Zahlungskartendaten."
@@ -23,6 +23,8 @@ In einer Zeit, in der digitale Transaktionen allgegenwärtig sind, ist die Siche
 ## PCI-DSS verstehen
 
 **PCI-DSS** ist mehr als ein Akronym. Der Standard steht für einen umfassenden Cybersicherheitsansatz für Organisationen, die Zahlungskartentransaktionen abwickeln. Er umfasst **zwölf Anforderungen**, die jeweils einen bestimmten Aspekt der Datensicherheit behandeln. Diese Anforderungen sind in sechs logisch zusammengehörige Gruppen gegliedert und bilden gemeinsam einen einheitlichen Sicherheitsrahmen.
+
+Verwenden Sie **PCI DSS v4.0.1** für Ihre Bewertung. Version 4.0 wurde am 31. Dezember 2024 außer Kraft gesetzt. Die [Veröffentlichungsmitteilung des PCI SSC](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) bestätigt den 31. März 2025 als Stichtag für die später wirksam gewordenen Anforderungen.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ PCI-DSS gilt für alle Stellen, die Zahlungskartendaten speichern, verarbeiten o
 
 ### Compliance-Stufen
 
-Welche Compliance-Stufe eine Organisation erreichen muss, hängt von der Zahl der jährlich verarbeiteten Transaktionen ab. Es gibt vier Stufen mit jeweils unterschiedlichen Anforderungen. Genaue Einzelheiten enthält das [offizielle Dokument des PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library).
+Die **Nachweisstufe** bestimmt, welche Belege Sie einreichen. Kartenorganisation und Acquirer berücksichtigen etwa Transaktionsvolumen, Vertriebskanal und die Rolle als Händler oder Dienstleister. Das [Nachweisprogramm von Mastercard](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) führt beispielsweise vier Händlerstufen und zwei Dienstleisterstufen auf. Klären Sie vor der Wahl des Verfahrens Stufe, erforderlichen Bericht oder Fragebogen und Abgabedatum mit Ihrem Acquirer.
 
 ## Compliance erreichen und aufrechterhalten
 

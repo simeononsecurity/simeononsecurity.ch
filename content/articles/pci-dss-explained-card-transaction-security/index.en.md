@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSS Explained: Secure Card Transaction Compliance"
 date: 2023-11-09
-lastmod: 2026-10-21
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn about PCI-DSS, its components, compliance, and benefits for safeguarding payment card data."
@@ -25,6 +25,8 @@ In an era where digital transactions have become ubiquitous, the security of pay
 ## Understanding PCI-DSS
 
 **PCI-DSS** isn't just an acronym; it represents a comprehensive approach to cybersecurity for organizations handling payment card transactions. The standard comprises a set of **twelve requirements**, each addressing specific aspects of data security. These requirements are structured into six logically related groups, forming a cohesive security framework.
+
+Use **PCI DSS v4.0.1** for your assessment. Version 4.0 retired on December 31, 2024. The [PCI SSC release notice](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1) confirms March 31, 2025 as the effective date for the future-dated requirements.
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -52,7 +54,7 @@ PCI-DSS compliance extends to all entities that store, process, or transmit paym
 
 ### Levels of Compliance
 
-The level of compliance an organization must achieve is determined by the number of transactions it processes annually. Four levels exist, with varying requirements for each. Refer to the [PCI Security Standards Council's official document](https://www.pcisecuritystandards.org/document_library) for precise details.
+A **validation level** determines what evidence you submit. Your payment brand and acquirer use factors such as transaction volume, channel, and whether you are a merchant or service provider. For example, [Mastercard’s validation program](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html) lists four merchant levels and two service-provider levels. Confirm your level, required report or questionnaire, and submission date with your acquirer before choosing a validation route.
 
 ## Achieving and Maintaining Compliance
 

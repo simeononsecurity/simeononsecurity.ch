@@ -1,7 +1,7 @@
 ---
 title: "PCI-DSSの解説: カード取引の安全性と準拠"
 date: 2023-11-09
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "PCI-DSSの構成要素、準拠要件、決済カードデータを保護する利点を解説します。"
@@ -23,6 +23,8 @@ coverCaption: "安全な取引を実現: PCI-DSSがデータを保護"
 ## PCI-DSSを理解する
 
 **PCI-DSS**は単なる略語ではありません。決済カード取引を扱う組織向けの包括的なサイバーセキュリティの取り組みを示します。この基準には、データセキュリティの各側面に対応する**12の要件**があります。要件は論理的に関連する6つのグループに整理され、一貫したセキュリティの枠組みを構成します。
+
+評価には **PCI DSS v4.0.1** を使用します。バージョン 4.0 は2024年12月31日に廃止されました。[PCI SSC のリリース告知](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1)によると、適用が延期されていた要件は2025年3月31日に発効しました。
 
 {{< youtube id="Y35CV4tNKz0" >}}
 
@@ -50,7 +52,7 @@ PCI-DSSへの準拠は、決済カードデータを保存、処理、または�
 
 ### 準拠レベル
 
-組織に求められる準拠レベルは、年間に処理する取引件数で決まります。要件の異なる4つのレベルがあります。正確な詳細は[PCI Security Standards Councilの公式文書](https://www.pcisecuritystandards.org/document_library)を参照してください。
+**準拠確認レベル**によって提出する証拠が決まります。決済ブランドと加盟店契約会社は、取引件数や決済経路、加盟店かサービス提供事業者かなどを考慮します。たとえば、[Mastercard の準拠確認プログラム](https://www.mastercard.us/en-us/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html)では加盟店に4段階、サービス提供事業者に2段階があります。確認方法を選ぶ前に、レベル、必要な報告書または質問票、提出期限を加盟店契約会社に確認します。
 
 ## 準拠の達成と維持
 
