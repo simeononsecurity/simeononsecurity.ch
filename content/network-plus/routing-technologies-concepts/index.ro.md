@@ -166,7 +166,7 @@ Continuă cu [Gestionarea lățimii de bandă și QoS (în engleză)](https://si
 
 Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `06-before`.
 
-Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include cel mai lung prefix, sursa, metricile, rutele statice și implicite, costul OSPF, NAT, PAT, FHRP, VIP și subinterfețele. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
+**Configurează și verifică:** Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include cel mai lung prefix, sursa, metricile, rutele statice și implicite, costul OSPF, NAT, PAT, FHRP, VIP și subinterfețele. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
 
 ### Introdu o defecțiune și restabilește serviciul
 
@@ -174,7 +174,9 @@ Adaugă o rută mai specifică cu saltul următor greșit. Salvează dovezi desp
 
 ### Documentul de predat și criteriul de promovare
 
-Predă `06-routing-technologies-concepts.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test. Raportul acoperă toate temele și dovedește diagnosticul, restabilirea serviciului și eliminarea modificărilor de test.
+Predă **`06-routing-technologies-concepts.md`** cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+
+**Promovare:** Raportul acoperă toate temele și dovedește diagnosticul, restabilirea serviciului și eliminarea modificărilor de test.
 
 [Etapa anterioară](/network-plus/network-services-connectivity-options-architecture/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

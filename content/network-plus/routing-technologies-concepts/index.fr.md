@@ -166,7 +166,7 @@ Poursuivez avec [Gestion de la bande passante et qualité de service (en anglais
 
 Étendez la [topologie commune du cours](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez l’état initial sous le nom `06-before`.
 
-Préparez un schéma, une configuration, une capture, un journal, un ticket ou un compte rendu de test. Couvrez le préfixe le plus long, la source, les métriques, les routes statiques et par défaut, le coût OSPF, NAT, PAT, FHRP, les VIP et les sous-interfaces. Associez chaque décision à R1, R2, SW1, SW2, AP1, SRV1 ou à un terminal. Notez le résultat attendu et le résultat observé.
+**Configurez et vérifiez :** Préparez un schéma, une configuration, une capture, un journal, un ticket ou un compte rendu de test. Couvrez le préfixe le plus long, la source, les métriques, les routes statiques et par défaut, le coût OSPF, NAT, PAT, FHRP, les VIP et les sous-interfaces. Associez chaque décision à R1, R2, SW1, SW2, AP1, SRV1 ou à un terminal. Notez le résultat attendu et le résultat observé.
 
 ### Introduire une panne et rétablir le service
 
@@ -174,7 +174,9 @@ Ajoutez une route plus spécifique vers un saut suivant incorrect. Conservez le 
 
 ### Document à remettre et critère de réussite
 
-Remettez `06-routing-technologies-concepts.md` avec l’objectif, les nœuds touchés, le risque, le retour arrière et les preuves de l’état initial, de la panne, du rétablissement et du nettoyage. Le compte rendu couvre chaque thème, étaye le diagnostic et confirme la remise en service et le nettoyage.
+Remettez **`06-routing-technologies-concepts.md`** avec l’objectif, les nœuds touchés, le risque, le retour arrière et les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
+
+**Réussite :** Le compte rendu couvre chaque thème, étaye le diagnostic et confirme la remise en service et le nettoyage.
 
 [Étape précédente](/network-plus/network-services-connectivity-options-architecture/) | [Étape suivante (en anglais)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

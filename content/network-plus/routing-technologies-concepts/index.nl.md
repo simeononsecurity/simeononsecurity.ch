@@ -166,7 +166,7 @@ Ga verder met [Bandbreedtebeheer en QoS (Engels)](https://simeononsecurity.com/n
 
 Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `06-before`.
 
-Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel het langste prefix, routebronnen, metriek, statische en standaardroutes, OSPF-kosten, NAT, PAT, FHRP, VIP’s en subinterfaces. Koppel keuzes aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
+**Bouw en controleer:** Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel het langste prefix, routebronnen, metriek, statische en standaardroutes, OSPF-kosten, NAT, PAT, FHRP, VIP’s en subinterfaces. Koppel keuzes aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
 
 ### Storing invoeren en herstellen
 
@@ -174,7 +174,9 @@ Voeg een specifiekere route toe met een verkeerde volgende hop. Leg route en pad
 
 ### Inleveren en beoordelingscriterium
 
-Lever `06-routing-technologies-concepts.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming. Het verslag behandelt alle onderwerpen en onderbouwt diagnose, herstel en opruiming.
+Lever **`06-routing-technologies-concepts.md`** in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+
+**Geslaagd:** Het verslag behandelt alle onderwerpen en onderbouwt diagnose, herstel en opruiming.
 
 [Vorige stap](/network-plus/network-services-connectivity-options-architecture/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

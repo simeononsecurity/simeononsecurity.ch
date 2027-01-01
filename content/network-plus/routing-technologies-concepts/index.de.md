@@ -166,7 +166,7 @@ Lies [Bandbreitenverwaltung und QoS (auf Englisch)](https://simeononsecurity.com
 
 Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichere den Ausgangszustand als `06-before`.
 
-Erstelle eine Skizze, Konfiguration, Aufzeichnung, ein Protokoll, Ticket oder einen Testbericht. Decke längste Präfixübereinstimmung, Routenquelle, Metriken, statische und Standardrouten, OSPF-Kosten, NAT, PAT, FHRP, VIPs und Unterinterfaces ab. Ordne jede Entscheidung R1, R2, SW1, SW2, AP1, SRV1 oder einem Endgerät zu. Notiere Erwartung und Beobachtung.
+**Aufbauen und prüfen:** Erstelle eine Skizze, Konfiguration, Aufzeichnung, ein Protokoll, Ticket oder einen Testbericht. Decke längste Präfixübereinstimmung, Routenquelle, Metriken, statische und Standardrouten, OSPF-Kosten, NAT, PAT, FHRP, VIPs und Unterinterfaces ab. Ordne jede Entscheidung R1, R2, SW1, SW2, AP1, SRV1 oder einem Endgerät zu. Notiere Erwartung und Beobachtung.
 
 ### Störung einführen und beheben
 
@@ -174,7 +174,9 @@ Füge eine spezifischere Route mit falschem nächsten Sprung hinzu. Sichere Rout
 
 ### Abgabe und Bestehensbedingung
 
-Reiche `06-routing-technologies-concepts.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Bereinigung. Der Bericht deckt jedes Thema ab, stützt die Diagnose und belegt Dienstwiederherstellung und Bereinigung.
+Reiche **`06-routing-technologies-concepts.md`** ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Bereinigung.
+
+**Bestanden:** Der Bericht deckt jedes Thema ab, stützt die Diagnose und belegt Dienstwiederherstellung und Bereinigung.
 
 [Vorherige Aufgabe](/network-plus/network-services-connectivity-options-architecture/) | [Nächste Aufgabe (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

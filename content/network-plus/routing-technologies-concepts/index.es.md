@@ -166,7 +166,7 @@ Continúa con [Gestión del ancho de banda y QoS (en inglés)](https://simeonons
 
 Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial con el nombre `06-before`.
 
-Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye la coincidencia del prefijo más largo, origen, métricas, rutas estáticas y por defecto, coste OSPF, NAT, PAT, FHRP, VIP y subinterfaces. Relaciona cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra resultados esperados y observados.
+**Configura y verifica:** Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye la coincidencia del prefijo más largo, origen, métricas, rutas estáticas y por defecto, coste OSPF, NAT, PAT, FHRP, VIP y subinterfaces. Relaciona cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra resultados esperados y observados.
 
 ### Introducir un fallo y recuperarse
 
@@ -174,7 +174,9 @@ Añade una ruta más específica con un siguiente salto incorrecto. Guarda prueb
 
 ### Entrega y criterio de aprobación
 
-Entrega `06-routing-technologies-concepts.md` con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, fallo, recuperación y limpieza. El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
+Entrega **`06-routing-technologies-concepts.md`** con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, fallo, recuperación y limpieza.
+
+**Aprobado:** El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
 
 [Punto de control anterior](/network-plus/network-services-connectivity-options-architecture/) | [Punto de control siguiente (en inglés)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

@@ -166,7 +166,7 @@ Przejdź do [zarządzania przepustowością i QoS (po angielsku)](https://simeon
 
 Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `06-before`.
 
-Przygotuj schemat, konfigurację, zapis ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij najdłuższe dopasowanie prefiksu, źródło trasy, metryki, trasy statyczne i domyślne, koszt OSPF, NAT, PAT, FHRP, VIP i podinterfejsy. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
+**Zbuduj i zweryfikuj:** Przygotuj schemat, konfigurację, zapis ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij najdłuższe dopasowanie prefiksu, źródło trasy, metryki, trasy statyczne i domyślne, koszt OSPF, NAT, PAT, FHRP, VIP i podinterfejsy. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
 
 ### Wprowadź usterkę i przywróć usługę
 
@@ -174,7 +174,9 @@ Dodaj bardziej szczegółową trasę z błędnym następnym skokiem. Zapisz dowo
 
 ### Dokument do oddania i warunek zaliczenia
 
-Oddaj `06-routing-technologies-concepts.md` z celem, objętymi zmianą węzłami, ryzykiem, metodą wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych. Dokument porusza wszystkie tematy i dostarcza dowodów diagnozy, przywrócenia i usunięcia zmian.
+Oddaj **`06-routing-technologies-concepts.md`** z celem, objętymi zmianą węzłami, ryzykiem, metodą wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+
+**Zaliczenie:** Dokument porusza wszystkie tematy i dostarcza dowodów diagnozy, przywrócenia i usunięcia zmian.
 
 [Poprzedni etap](/network-plus/network-services-connectivity-options-architecture/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 

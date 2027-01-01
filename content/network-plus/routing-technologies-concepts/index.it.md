@@ -166,7 +166,7 @@ Prosegui con [Gestione della larghezza di banda e QoS (in inglese)](https://sime
 
 Estendi la [topologia condivisa del corso](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `06-before`.
 
-Crea uno schema, una configurazione, una cattura, un log, un ticket o un rapporto di test. Includi prefisso più lungo, fonte, metriche, rotte statiche e predefinite, costo OSPF, NAT, PAT, FHRP, VIP e sottointerfacce. Collega ogni scelta a R1, R2, SW1, SW2, AP1, SRV1 o a un dispositivo finale. Annota risultato atteso e osservato.
+**Configura e verifica:** Crea uno schema, una configurazione, una cattura, un log, un ticket o un rapporto di test. Includi prefisso più lungo, fonte, metriche, rotte statiche e predefinite, costo OSPF, NAT, PAT, FHRP, VIP e sottointerfacce. Collega ogni scelta a R1, R2, SW1, SW2, AP1, SRV1 o a un dispositivo finale. Annota risultato atteso e osservato.
 
 ### Introdurre un guasto e ripristinare il servizio
 
@@ -174,7 +174,9 @@ Aggiungi una rotta più specifica con salto successivo errato. Salva le prove de
 
 ### Consegna e criterio di superamento
 
-Consegna `06-routing-technologies-concepts.md` con scopo, nodi interessati, rischio, annullamento della modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova. Il rapporto copre tutti i temi e dimostra diagnosi, ripristino e rimozione delle modifiche di prova.
+Consegna **`06-routing-technologies-concepts.md`** con scopo, nodi interessati, rischio, annullamento della modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova.
+
+**Superato:** Il rapporto copre tutti i temi e dimostra diagnosi, ripristino e rimozione delle modifiche di prova.
 
 [Tappa precedente](/network-plus/network-services-connectivity-options-architecture/) | [Tappa successiva (in inglese)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
 
