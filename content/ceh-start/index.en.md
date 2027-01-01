@@ -1,10 +1,10 @@
 ---
-title: "EC-Council CEH v13 Course and Defensive Evidence Cases"
+title: "EC-Council CEH v13 Course and Defensive Verification Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Review incident records, verify remediation, and work through a cryptographic advisory."
-lastmod: 2026-12-31
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incident evidence, signing policy, and cryptographic patches."
+lastmod: 2027-01-01
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
 course_landing: true
@@ -71,7 +71,7 @@ For each supplied record, name the affected asset or identity, the observation t
 | 6. Wireless Network Hacking | [Wireless incident observations](/ceh/hacking-wireless-networks/#reconcile-wireless-incident-with-policy) |
 | 7. Mobile Platform, IoT, and OT Hacking | [Mobile integrity](/ceh/hacking-mobile-platforms/#review-two-mobile-integrity-results), [device and process evidence](/ceh/iot-ot-hacking/#escalate-device-identity-and-process-visibility) |
 | 8. Cloud Computing | [Cloud access verification](/ceh/cloud-computing-threats/#verify-affected-cloud-access-decision) |
-| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) |
+| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verify the running library](/ceh/cryptography-and-pki/#verify-running-crypto-patch) |
 
 Record these results as defensive evidence practice. Use the official blueprint to track remaining exam topics and the kind of assessment each requires.
 
@@ -268,6 +268,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - Understand **TLS/SSL handshake processes** and how weak cipher suites expose encrypted traffic
 - Apply cryptographic best practices including **key management, forward secrecy**, and algorithm selection
 - [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
+- [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 
 -----
 

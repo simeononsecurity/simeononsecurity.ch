@@ -1,6 +1,6 @@
 ---
 title: "CompTIA, Cisco & Cybersecurity Courses and Playbooks"
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 description: "Explore hands-on AI, incident response, cloud IAM, secure CI/CD, red team, personal security, career, and certification courses and playbooks."
 genre: ["CompTIA courses", "Cisco courses", "EC-Council courses", "ISC2 exams", "Cybersecurity careers", "Certification preparation", "Networking fundamentals", "Network security", "Ethical hacking", "Information security management"]
 tags: ["AI workflow course", "AI collaboration course", "coding agents", "red team course", "personal security course", "CompTIA", "CompTIA courses", "CompTIA certification", "CompTIA training", "CompTIA Network Plus", "CompTIA Security Plus", "CompTIA CySA Plus", "CompTIA PenTest Plus", "CompTIA CASP Plus", "CompTIA SecAI Plus", "CompTIA SecOT Plus", "Cisco", "Cisco courses", "Cisco certification", "Cisco training", "CCNA", "CCNP", "CCIE", "EC-Council", "EC-Council courses", "EC-Council certification", "EC-Council training", "CEH", "ECSA", "CHFI", "LPT", "ISC2", "ISC2 exams", "ISC2 certification", "ISC2 training", "CISSP", "CCSP", "SSCP", "Cybersecurity careers", "IT career playbook", "software development career playbook", "resume optimization"]
@@ -68,7 +68,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### EC-Council Courses
 
-- #### [EC-Council CEH v13 Course and Defensive Evidence Cases](/ceh-start/) {#certified-ethical-hacker-ceh-v13-course}
+- #### [EC-Council CEH v13 Course and Defensive Verification Cases](/ceh-start/) {#certified-ethical-hacker-ceh-v13-course}
 
 ### ISC2 Courses
 

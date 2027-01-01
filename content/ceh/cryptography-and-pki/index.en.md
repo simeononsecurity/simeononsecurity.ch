@@ -1,10 +1,10 @@
 ---
-title: "CEH v13: Cryptography, PKI, and Advisory Response"
+title: "CEH v13: Cryptography, PKI, and Advisory Verification"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 cryptography and PKI. Use a supplied advisory and signing inventory to scope a change, verify failover, and preserve archive access."
-lastmod: 2026-12-31
+description: "Study CEH v13 cryptography and PKI. Use advisory records to verify signing policy, archive access, and running patches."
+lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
 cover: "/img/cover/ceh-v13-cryptography-pki-illustration.webp"
@@ -113,6 +113,18 @@ A fictional issuer ends new signature generation under profile `SIGN-1` at 18:00
 | Archive verifier, 18:16 UTC | A second artifact verifies under `SIGN-1` but lacks trusted evidence of its signing time. | Leave the exception unverified. A valid signature alone does not establish when the artifact was signed. |
 
 **Close the change after a failover retest.** The signing owner updates the standby and records a new signature under `SIGN-2` from each path. The verification owner confirms the normal release policy accepts both results and rejects a new `SIGN-1` signature, using the supplied records. Retest the archive separately with one eligible record and one without evidence of signing time. Keep the advisory version and each result with the release decision.
+
+### Verify the cryptographic library in service {#verify-running-crypto-patch}
+
+A fictional vendor advisory reports incorrect certificate expiration checks in library build `LIB-A` and identifies `LIB-B` as fixed. Each service path uses an approved cipher suite. Compare the inventory with the running service records and decide which path still needs remediation.
+
+| Path | Supplied record | Decision |
+|---|---|---|
+| Primary | The current worker's startup record identifies `LIB-B`. The client accepts the approved certificate and rejects an expired certificate. | Record the primary as verified against the advisory. |
+| Standby | The package inventory lists `LIB-B`. The active worker started before installation and its startup record identifies `LIB-A`. | Record the standby as affected. Withhold failover approval until the standby runs the fixed build and passes the same client checks. |
+| Recovery worker | The deployment receipt lists `LIB-B`. No current worker record or client result is available. | Leave recovery unverified. Request both records before signing off. |
+
+Attach the advisory revision, the running build from each worker, and the two client results to the change record. Use the same client policy on every path. In the supplied checks, both certificates share the approved issuer and expected service name. Require an expiration error for the expired certificate. [NIST guidance on patch verification](https://csrc.nist.gov/pubs/sp/800/40/r4/final)
 
 ## Next Steps
 
