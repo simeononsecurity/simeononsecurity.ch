@@ -1,7 +1,7 @@
 ---
 title: "Flusso di lavoro degli agenti IA di GitHub: AGENTS.md, manifesti e Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Cattura i manifesti di contesto, carica le policy degli agenti e valida le proposte di conservazione con controlli GitHub Actions basati su una base attendibile."
@@ -159,7 +159,7 @@ jobs:
 
 **Il pin immutabile del checkout** identifica una release nota, non la release più recente. Revisiona gli aggiornamenti delle dipendenze separatamente. Questo workflow non contiene segreti di produzione, credenziali di pubblicazione o chiamate a modelli. Non sostituire **`pull_request_target`** durante l'esecuzione di codice candidato non attendibile.
 
-Nella PR, apri **Checks** per trovare il job `pilot-consistency`, poi apri il suo log. Anche la scheda **Actions** del repository elenca l'esecuzione del workflow per commit. Salva in `consistency-results.txt` l'URL dell'esecuzione, il nome del job, l'ID del commit e le righe rilevanti di errore o successo. Per le PR da fork, controlla i permessi del workflow e lo stato di approvazione del repository prima di aspettarti l'avvio del job. Un job in attesa di approvazione è Not run, non Passed. Tieni i segreti fuori dal workflow e dai log dei candidati.
+Nella PR, apri **Checks** per trovare il job `pilot-consistency`, poi apri il suo log. Anche la scheda **Actions** del repository elenca l'esecuzione del workflow per commit. Salva in `consistency-results.txt` l'URL dell'esecuzione, il nome del job, l'ID del commit e le righe rilevanti di errore o successo. Dopo una correzione, conserva i riferimenti sia all’esecuzione fallita sia a quella riuscita. Per le PR da fork, controlla i permessi del workflow e lo stato di approvazione del repository prima di aspettarti l'avvio del job. Un job in attesa di approvazione è Not run, non Passed. Tieni i segreti fuori dal workflow e dai log dei candidati.
 
 **Il verificatore attendibile legge il JSON del candidato come dati.** Le modifiche al verificatore del candidato richiedono una revisione separata del maintainer prima di diventare attendibili. La definizione del workflow resta una superficie di controllo sensibile alla revisione. Non protegge da un autore ostile che riscriva il proprio job candidato. Proteggi i percorsi del workflow e ispeziona il loro diff.
 

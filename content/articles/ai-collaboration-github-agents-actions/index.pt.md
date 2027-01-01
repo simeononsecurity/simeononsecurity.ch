@@ -1,7 +1,7 @@
 ---
 title: "Fluxo de trabalho de agentes de IA no GitHub: AGENTS.md, manifestos e Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Registre manifestos de contexto, carregue políticas de agentes e valide propostas de retenção com verificações do GitHub Actions em uma base confiável."
@@ -159,7 +159,7 @@ jobs:
 
 **O pin imutável do checkout** identifica uma versão conhecida, não a versão mais recente. Revise as atualizações de dependências separadamente. Este fluxo não usa segredos de produção, credenciais de publicação nem chamadas a modelos. Não substitua **`pull_request_target`** ao executar código candidato não confiável.
 
-No PR, abra **Checks** para localizar o trabalho `pilot-consistency` e depois o log. A guia **Actions** do repositório também lista a execução do fluxo por commit. Salve a URL da execução, o nome do trabalho, o ID do commit e as linhas relevantes de falha ou sucesso em `consistency-results.txt`. Depois de corrigir, mantenha as referências às execuções com falha e aprovadas. Em PRs de forks, inspecione as permissões do fluxo do repositório e o estado de aprovação antes de esperar que um trabalho inicie. Mantenha segredos fora do fluxo e dos logs do candidato.
+No PR, abra **Checks** para localizar o trabalho `pilot-consistency` e depois o log. A guia **Actions** do repositório também lista a execução do fluxo por commit. Salve a URL da execução, o nome do trabalho, o ID do commit e as linhas relevantes de falha ou sucesso em `consistency-results.txt`. Depois de corrigir, mantenha as referências às execuções com falha e bem-sucedidas. Em PRs de forks, inspecione as permissões do fluxo do repositório e o estado de aprovação antes de esperar que um trabalho inicie. Registre o trabalho que aguarda aprovação como `Not run` (não executado). Reserve `Passed` para uma execução que passou na verificação. Mantenha segredos fora do fluxo e dos logs do candidato.
 
 **O verificador confiável lê o JSON candidato como dados.** Alterações no verificador do candidato exigem revisão separada da pessoa mantenedora antes de se tornarem confiáveis. A definição do fluxo continua sendo uma superfície de controle sensível à revisão. Ela não protege contra alguém que reescreva o próprio trabalho candidato. Proteja os caminhos de fluxo e inspecione os diffs.
 

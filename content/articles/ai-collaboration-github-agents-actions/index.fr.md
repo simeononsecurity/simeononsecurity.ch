@@ -1,7 +1,7 @@
 ---
 title: "Flux d'agents IA GitHub : AGENTS.md, manifestes et Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Capturez les manifestes de contexte, chargez les politiques des agents et validez les propositions de conservation avec des contrôles GitHub Actions fondés sur une base fiable."
@@ -159,7 +159,7 @@ jobs:
 
 **L'ancrage immuable du checkout** identifie une version connue, et non la plus récente. Examinez séparément les mises à jour de dépendances. Ce workflow ne contient aucun secret de production, identifiant de publication ni appel de modèle. Ne remplacez pas **`pull_request_target`** pendant l'exécution de code candidat non fiable.
 
-Dans la PR, ouvrez **Checks** pour trouver le job `pilot-consistency`, puis ouvrez son journal. L'onglet **Actions** du dépôt liste aussi l'exécution du workflow par commit. Enregistrez l'URL d'exécution, le nom du job, l'identifiant du commit et les lignes pertinentes d'échec ou de succès dans `consistency-results.txt`. Pour les PR provenant de forks, inspectez les permissions du workflow et l'état d'approbation du dépôt avant d'attendre le démarrage d'un job. Un job en attente d'approbation est Not run, et non Passed. Gardez les secrets hors du workflow et des journaux candidats.
+Dans la PR, ouvrez **Checks** pour trouver le job `pilot-consistency`, puis ouvrez son journal. L'onglet **Actions** du dépôt liste aussi l'exécution du workflow par commit. Enregistrez l'URL d'exécution, le nom du job, l'identifiant du commit et les lignes pertinentes d'échec ou de succès dans `consistency-results.txt`. Après une correction, conservez les références de l’exécution qui a échoué et de celle qui a réussi. Pour les PR provenant de forks, inspectez les permissions du workflow et l'état d'approbation du dépôt avant d'attendre le démarrage d'un job. Un job en attente d'approbation est Not run, et non Passed. Gardez les secrets hors du workflow et des journaux candidats.
 
 **Le vérificateur fiable lit le JSON candidat comme des données.** Les changements du vérificateur candidat nécessitent une revue séparée du mainteneur avant de devenir fiables. La définition du workflow reste une surface de contrôle sensible à la revue. Elle ne constitue pas une preuve contre un auteur hostile qui réécrirait son propre job candidat. Protégez les chemins du workflow et inspectez leur diff.
 

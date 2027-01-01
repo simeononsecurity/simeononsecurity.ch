@@ -1,7 +1,7 @@
 ---
 title: "Flux de treball d’agents d’IA a GitHub: AGENTS.md, manifestos i Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Registra manifests de context, carrega polítiques d’agents i valida propostes de retenció amb comprovacions de GitHub Actions sobre una base de confiança."
@@ -159,7 +159,7 @@ jobs:
 
 **El pin immutable del checkout** identifica una versió coneguda, no la més recent. Revisa les actualitzacions de dependències per separat. Aquest flux no té secrets de producció, credencials de publicació ni crides a models. No substitueixis **`pull_request_target`** quan s’executi codi candidat no fiable.
 
-Al PR, obre **Checks** per trobar el job `pilot-consistency` i després el seu registre. La pestanya **Actions** del repositori també mostra l’execució del flux per commit. Desa l’URL d’execució, el nom del job, l’ID del commit i les línies rellevants d’error o èxit a `consistency-results.txt`. Després d’una reparació, conserva les referències tant de l’execució fallida com de la reeixida. Per als PR de forks, inspecciona els permisos del flux del repositori i l’estat d’aprovació abans d’esperar que s’iniciï un job. No posis secrets al flux ni als registres del candidat.
+Al PR, obre **Checks** per trobar el job `pilot-consistency` i després el seu registre. La pestanya **Actions** del repositori també mostra l’execució del flux per commit. Desa l’URL d’execució, el nom del job, l’ID del commit i les línies rellevants d’error o èxit a `consistency-results.txt`. Després d’una reparació, conserva les referències tant de l’execució fallida com de la reeixida. Per als PR de forks, inspecciona els permisos del flux del repositori i l’estat d’aprovació abans d’esperar que s’iniciï un job. Registra com a `Not run` (sense executar) el treball pendent d’aprovació. Reserva `Passed` per al treball que s’ha executat i ha superat la comprovació. No posis secrets al flux ni als registres del candidat.
 
 **El verificador de confiança llegeix el JSON candidat com a dades.** Els canvis al verificador del candidat requereixen una revisió separada de la persona mantenidora abans de ser fiables. La definició del flux continua sent una superfície de control sensible a la revisió. No impedeix que algú reescrigui el seu propi job candidat. Protegeix les rutes dels fluxos i revisa’n el diff.
 

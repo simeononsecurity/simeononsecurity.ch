@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI-agentworkflow: AGENTS.md, manifesten en Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leg contextmanifesten vast, laad agentbeleid en valideer voorstellen voor bewaartermijnen met GitHub Actions-controles tegen een vertrouwde basis."
@@ -159,7 +159,7 @@ jobs:
 
 **De onveranderlijke checkout-pin** identificeert een bekende release, niet de nieuwste release. Review dependency-updates apart. Deze workflow bevat geen productiesecrets, publicatiegegevens of modelaanroepen. Vervang **`pull_request_target`** niet wanneer je onbetrouwbare kandidaatcode uitvoert.
 
-Open in de PR **Checks**, zoek job `pilot-consistency` en open het log. Het tabblad **Actions** van de repository toont de workflowrun ook per commit. Bewaar de run-URL, jobnaam, commit-ID en relevante fout- of succesregels in `consistency-results.txt`. Controleer bij forks eerst de workflowrechten en goedkeuringsstatus van de repository. Een job die op goedkeuring wacht is Not run, niet Passed. Houd secrets buiten de workflow en kandidaatlogs.
+Open in de PR **Checks**, zoek job `pilot-consistency` en open het log. Het tabblad **Actions** van de repository toont de workflowrun ook per commit. Bewaar de run-URL, jobnaam, commit-ID en relevante fout- of succesregels in `consistency-results.txt`. Bewaar na een herstel zowel de verwijzing naar de mislukte uitvoering als die naar de geslaagde uitvoering. Controleer bij forks eerst de workflowrechten en goedkeuringsstatus van de repository. Een job die op goedkeuring wacht is Not run, niet Passed. Houd secrets buiten de workflow en kandidaatlogs.
 
 **De vertrouwde checker leest kandidaat-JSON als data.** Wijzigingen aan de kandidaatchecker vereisen een aparte maintainerreview voordat ze vertrouwd worden. De workflowdefinitie blijft een gevoelig controlepunt. Ze beschermt niet tegen een aanvaller die de eigen kandidaatjob herschrijft. Bescherm workflowpaden en inspecteer de diff.
 

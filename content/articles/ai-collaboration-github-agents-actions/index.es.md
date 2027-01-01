@@ -1,7 +1,7 @@
 ---
 title: "Flujo de trabajo de agentes de IA en GitHub: AGENTS.md, manifiestos y Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Registra manifiestos de contexto, carga políticas de agentes y valida propuestas de retención con comprobaciones de GitHub Actions sobre una base confiable."
@@ -159,7 +159,7 @@ jobs:
 
 **El pin inmutable del checkout** identifica una versión conocida, no la versión más reciente. Revisa las actualizaciones de dependencias por separado. Este flujo no contiene secretos de producción, credenciales de publicación ni llamadas a modelos. No sustituyas **`pull_request_target`** cuando se ejecute código candidato no confiable.
 
-En el PR, abre **Checks** para encontrar el trabajo `pilot-consistency` y luego su registro. La pestaña **Actions** del repositorio también muestra la ejecución del flujo por commit. Guarda la URL de la ejecución, el nombre del trabajo, el ID de commit y las líneas relevantes de error o éxito en `consistency-results.txt`. Después de una reparación, conserva referencias a las ejecuciones fallidas y correctas. En los PR desde forks, revisa los permisos del flujo del repositorio y el estado de aprobación antes de esperar que se inicie el trabajo. Mantén los secretos fuera del flujo y de los registros del candidato.
+En el PR, abre **Checks** para encontrar el trabajo `pilot-consistency` y luego su registro. La pestaña **Actions** del repositorio también muestra la ejecución del flujo por commit. Guarda la URL de la ejecución, el nombre del trabajo, el ID de commit y las líneas relevantes de error o éxito en `consistency-results.txt`. Después de una reparación, conserva referencias a las ejecuciones fallidas y correctas. En los PR desde forks, revisa los permisos del flujo del repositorio y el estado de aprobación antes de esperar que se inicie el trabajo. Registra como `Not run` (sin ejecutar) el trabajo que espera aprobación. Usa `Passed` tras una ejecución que supere la comprobación. Mantén los secretos fuera del flujo y de los registros del candidato.
 
 **El verificador confiable lee el JSON candidato como datos.** Los cambios al verificador candidato requieren una revisión independiente de la persona mantenedora antes de volverse confiables. La definición del flujo sigue siendo una superficie de control sensible a revisión. No impide que alguien reescriba su propio trabajo candidato. Protege las rutas de flujos e inspecciona sus diffs.
 

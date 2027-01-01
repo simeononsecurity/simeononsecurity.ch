@@ -1,7 +1,7 @@
 ---
 title: "Fluxul de lucru pentru agenți AI în GitHub: AGENTS.md, manifeste și Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Înregistrează manifeste de context, încarcă politici pentru agenți și validează propuneri de retenție cu verificări GitHub Actions pe o bază de încredere."
@@ -159,7 +159,7 @@ jobs:
 
 **Pinul imuabil al checkoutului** identifică o versiune cunoscută, nu cea mai nouă. Revizuiește separat actualizările dependențelor. Acest flux nu folosește secrete de producție, acreditări de publicare sau apeluri către modele. Nu înlocui **`pull_request_target`** când se execută cod candidat neîncredere.
 
-În PR, deschide **Checks** pentru a găsi jobul `pilot-consistency`, apoi deschide jurnalul său. Fila **Actions** a depozitului afișează și rulările fluxului după commit. Salvează URL-ul rulării, numele jobului, ID-ul commitului și liniile relevante de eșec sau succes în `consistency-results.txt`. După o remediere, păstrează referințele la rularea eșuată și la cea reușită. Pentru PR-uri din fork, inspectează permisiunile fluxului din depozit și starea aprobării înainte să aștepți pornirea unui job. Nu pune secrete în flux sau în jurnalele candidatului.
+În PR, deschide **Checks** pentru a găsi jobul `pilot-consistency`, apoi deschide jurnalul său. Fila **Actions** a depozitului afișează și rulările fluxului după commit. Salvează URL-ul rulării, numele jobului, ID-ul commitului și liniile relevante de eșec sau succes în `consistency-results.txt`. După o remediere, păstrează referințele la rularea eșuată și la cea reușită. Pentru PR-uri din fork, inspectează permisiunile fluxului din depozit și starea aprobării înainte să aștepți pornirea unui job. Notează `Not run` (neexecutată) pentru sarcina care așteaptă aprobarea. Folosește `Passed` după o execuție care trece verificarea. Nu pune secrete în flux sau în jurnalele candidatului.
 
 **Verificatorul de încredere citește JSON-ul candidatului ca date.** Modificările verificatorului candidatului necesită o revizuire separată a administratorului înainte să devină de încredere. Definiția fluxului rămâne o suprafață de control sensibilă la revizuire. Ea nu protejează împotriva unui autor care își rescrie propriul job candidat. Protejează căile fluxurilor și inspectează diff-ul lor.
 

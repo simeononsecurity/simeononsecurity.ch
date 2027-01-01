@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI एजेंट वर्कफ़्लो: AGENTS.md, मैनिफेस्ट और Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "कॉन्टेक्स्ट मैनिफेस्ट कैप्चर करें, एजेंट नीतियां लोड करें और विश्वसनीय बेस के साथ GitHub Actions जांच द्वारा रिटेंशन प्रस्तावों को सत्यापित करें।"
@@ -159,7 +159,7 @@ jobs:
 
 **अपरिवर्तनीय checkout pin** ज्ञात release की पहचान करता है, नवीनतम release की नहीं। dependency upgrades की अलग समीक्षा करें। इस workflow में production secrets, publication credentials या model calls नहीं हैं। अविश्वसनीय candidate code चलाते समय **`pull_request_target`** का विकल्प न दें।
 
-PR में **Checks** खोलकर `pilot-consistency` job खोजें और उसका log खोलें। रिपॉजिटरी का **Actions** टैब commit के अनुसार workflow run भी दिखाता है। run URL, job नाम, commit ID और संबंधित failure या success lines `consistency-results.txt` में रखें। fork PR के लिए job शुरू होने की अपेक्षा से पहले workflow permissions और repository approval state जांचें। approval की प्रतीक्षा कर रहा job Not run है, Passed नहीं। secrets को workflow और candidate logs से बाहर रखें।
+PR में **Checks** खोलें, `pilot-consistency` कार्य खोजें और उसका लॉग देखें। रिपॉज़िटरी के **Actions** टैब में भी कमिट के आधार पर कार्यप्रवाह की रन दिखती हैं। रन का URL, कार्य का नाम, कमिट ID और विफलता या सफलता दिखाने वाली पंक्तियाँ `consistency-results.txt` में रखें। सुधार के बाद विफल और सफल दोनों रन के संदर्भ रखें। फ़ोर्क से आए PR की रन शुरू होने से पहले रिपॉज़िटरी में कार्यप्रवाह की अनुमतियाँ और मंज़ूरी की स्थिति जाँचें। मंज़ूरी की प्रतीक्षा कर रहे कार्य को `Not run` (चला नहीं) दर्ज करें। चली हुई जाँच सफल होने पर `Passed` लिखें। कार्यप्रवाह और प्रस्तावित बदलाव के लॉग में गोपनीय जानकारी न रखें।
 
 **विश्वसनीय checker candidate JSON को data की तरह पढ़ता है।** candidate checker के बदलाव trusted बनने से पहले maintainer की अलग समीक्षा मांगते हैं। workflow definition समीक्षा-संवेदनशील control surface है। यह अपने candidate job को बदलने वाले हमलावर के विरुद्ध पूर्ण enforcement नहीं है। workflow paths सुरक्षित करें और diff जांचें।
 
@@ -272,7 +272,7 @@ FAIL: IMPLEMENTATION_CONFLICT
 5. पुष्टि कि कोई मर्ज या मालिक की मंज़ूरी नहीं हुई
 ```
 
-**CI run की तुलना reviewed commit से करें।** पुरानी सफल run अपनी original revision से जुड़ी है। वर्तमान PR commit, workflow diff, trusted checkout reference और चुनी गई required job जांचें। Validation छोड़ने के बाद success बताने वाला workflow intended consistency test नहीं है।
+**समीक्षा किए गए कमिट से CI जाँच का मिलान करें।** पिछली सफल रन अपने मूल संशोधन का प्रमाण है। PR का मौजूदा कमिट, कार्यप्रवाह में बदलाव, विश्वसनीय स्रोत का संदर्भ और चुना गया अनिवार्य कार्य जाँचें। सत्यापन छोड़े जाने पर सफलता का संकेत दस्तावेज़ों की संगति सिद्ध नहीं करता।
 
 **काम पूरा होने की जाँच।** आपस में मेल खाते प्रस्तावित रिकॉर्ड, दोबारा उत्पन्न किए गए टकराव और पुराने आधार की अस्वीकृति का प्रमाण रखें। बताएँ कि इनमें से किसी से भी स्वामी की मंज़ूरी क्यों सिद्ध नहीं होती। ब्राउज़र वाले पाठ में यही मानदंड हैं। वहाँ योगदानकर्ताओं को स्थानीय कमांड नहीं चलानी पड़ती।
 

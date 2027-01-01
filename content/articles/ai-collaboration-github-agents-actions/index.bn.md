@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI এজেন্ট ওয়ার্কফ্লো: AGENTS.md, ম্যানিফেস্ট ও Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "কনটেক্সট ম্যানিফেস্ট নথিভুক্ত করুন, এজেন্ট নীতি লোড করুন এবং বিশ্বস্ত বেসে GitHub Actions যাচাই দিয়ে রিটেনশন প্রস্তাব যাচাই করুন।"
@@ -159,7 +159,7 @@ jobs:
 
 **Immutable checkout pin** একটি পরিচিত release নির্দেশ করে, সর্বশেষ release নয়। Dependency upgrade আলাদাভাবে review করুন। এই workflow-তে production secret, publication credential বা model call নেই। Untrusted candidate code চালানোর সময় **`pull_request_target`** ব্যবহার করবেন না।
 
-PR-এ **Checks** খুলে `pilot-consistency` job খুঁজে তার log দেখুন। রিপোজিটরির **Actions** tab-এ commit অনুসারে workflow run-ও দেখা যায়। `consistency-results.txt`-এ run URL, job name, commit ID এবং প্রাসঙ্গিক failure বা success line সংরক্ষণ করুন। মেরামতের পরে ব্যর্থ ও সফল দুই run-এর reference রাখুন। Fork PR-এ job শুরুর অপেক্ষা করার আগে রিপোজিটরির workflow permission ও approval state পরীক্ষা করুন। Workflow বা candidate log-এ secret রাখবেন না।
+PR-এ **Checks** খুলে `pilot-consistency` কাজটি খুঁজুন এবং তার লগ দেখুন। রিপোজিটরির **Actions** ট্যাবেও কমিট অনুযায়ী কর্মপ্রবাহের ফল দেখা যায়। চালনার URL, কাজের নাম, কমিট ID এবং ব্যর্থতা বা সাফল্য দেখানো লগের লাইন `consistency-results.txt`-এ রাখুন। সংশোধনের পর ব্যর্থ ও সফল দুই চালনার সূত্রই রাখুন। ফর্ক থেকে আসা PR-এর কাজের জন্য রিপোজিটরির কর্মপ্রবাহের অনুমতি ও অনুমোদনের অবস্থা যাচাই করুন। অনুমোদনের অপেক্ষায় থাকা কাজকে `Not run` (চালানো হয়নি) লিখুন। যাচাই চালিয়ে পাস করলে `Passed` লিখুন। কর্মপ্রবাহ বা প্রস্তাবিত পরিবর্তনের লগে গোপন তথ্য রাখবেন না।
 
 **বিশ্বস্ত checker candidate JSON-কে data হিসেবে পড়ে।** Candidate checker-এর পরিবর্তন বিশ্বস্ত হওয়ার আগে রক্ষণাবেক্ষকারীকে আলাদাভাবে review করতে হবে। Workflow definition নিজেই review-সংবেদনশীল control surface। কেউ নিজের candidate job rewrite করলে এটি প্রতিরোধ করে না। Workflow path সুরক্ষিত রাখুন এবং diff পরীক্ষা করুন।
 
@@ -272,7 +272,7 @@ FAIL: IMPLEMENTATION_CONFLICT
 5. মার্জ বা মালিকের অনুমোদন করা হয়নি, তার নিশ্চিতকরণ
 ```
 
-**CI run-কে পর্যালোচিত commit-এর সঙ্গে তুলনা করুন।** পুরোনো সফল run তার মূল revision-এর জন্যই প্রযোজ্য। PR-এর বর্তমান commit, workflow diff, trusted checkout reference এবং নির্বাচিত আবশ্যিক job পরীক্ষা করুন। Validation বাদ দিয়ে success জানানো workflow উদ্দেশ্য করা consistency test চালায়নি।
+**পর্যালোচিত কমিটের সঙ্গে CI যাচাই মেলান।** পুরোনো সফল যাচাইটি তার মূল সংশোধনের প্রমাণ। PR-এর বর্তমান কমিট, কর্মপ্রবাহের পরিবর্তন, বিশ্বস্ত উৎসের উল্লেখ এবং নির্বাচিত আবশ্যিক কাজ যাচাই করুন। যাচাইয়ের ধাপ বাদ দিয়ে সাফল্য দেখানো কর্মপ্রবাহ থেকে নথিগুলোর সামঞ্জস্যের প্রমাণ পাওয়া যায় না।
 
 **সমাপ্তির যাচাই।** পরস্পরের সঙ্গে মেলে এমন প্রস্তাবিত নথি, পুনরায় তৈরি করা অমিল এবং পুরোনো ভিত্তি প্রত্যাখ্যানের প্রমাণ রাখুন। এগুলোর কোনোটিই কেন মালিকের অনুমোদন প্রমাণ করে না, তা ব্যাখ্যা করুন। ব্রাউজারের পাঠেও একই মানদণ্ড প্রযোজ্য। সেখানে অবদানকারীদের স্থানীয় কমান্ড চালাতে হয় না।
 

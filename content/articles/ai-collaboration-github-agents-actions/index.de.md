@@ -1,7 +1,7 @@
 ---
 title: "GitHub-KI-Agenten-Workflow: AGENTS.md, Manifeste und Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Erfasse Kontextmanifeste, lade Agentenrichtlinien und prüfe Vorschläge zur Aufbewahrungsdauer mit GitHub-Actions-Prüfungen auf vertrauenswürdiger Basis."
@@ -159,7 +159,7 @@ jobs:
 
 **Der unveränderliche Checkout-Pin** kennzeichnet ein bekanntes Release und nicht das neueste Release. Prüfe Abhängigkeits-Upgrades separat. Dieser Workflow verwendet keine Produktionsgeheimnisse, Veröffentlichungs-Credentials oder Modellaufrufe. Ersetze **`pull_request_target`** nicht, wenn nicht vertrauenswürdiger Kandidatencode ausgeführt wird.
 
-Öffne im PR **Checks**, um den Job `pilot-consistency` zu finden, und dann dessen Protokoll. Die Registerkarte **Actions** des Repositorys listet den Workflow-Lauf ebenfalls nach Commit. Speichere die Lauf-URL, den Jobnamen, die Commit-ID und relevante Fehler- oder Erfolgszeilen in `consistency-results.txt`. Bewahre nach einer Reparatur die Verweise auf fehlgeschlagene und erfolgreiche Läufe auf. Prüfe bei Fork-PRs die Workflow-Berechtigungen und den Genehmigungsstatus des Repositorys, bevor du einen Jobstart erwartest. Halte Geheimnisse aus dem Workflow und Kandidatenprotokollen heraus.
+Öffne im PR **Checks**, um den Job `pilot-consistency` zu finden, und dann dessen Protokoll. Die Registerkarte **Actions** des Repositorys listet den Workflow-Lauf ebenfalls nach Commit. Speichere die Lauf-URL, den Jobnamen, die Commit-ID und relevante Fehler- oder Erfolgszeilen in `consistency-results.txt`. Bewahre nach einer Reparatur die Verweise auf fehlgeschlagene und erfolgreiche Läufe auf. Prüfe bei Fork-PRs die Workflow-Berechtigungen und den Genehmigungsstatus des Repositorys, bevor du einen Jobstart erwartest. Erfasse einen Job mit ausstehender Genehmigung als `Not run` (nicht ausgeführt). Verwende `Passed`, wenn ein ausgeführter Job die Prüfung bestanden hat. Halte Geheimnisse aus dem Workflow und Kandidatenprotokollen heraus.
 
 **Der vertrauenswürdige Prüfer liest Kandidaten-JSON als Daten.** Änderungen am Kandidatenprüfer müssen separat von einem Maintainer geprüft werden, bevor sie vertrauenswürdig werden. Die Workflow-Definition bleibt eine prüfungssensible Kontrollfläche. Sie verhindert nicht, dass jemand den eigenen Kandidaten-Job umschreibt. Schütze Workflow-Pfade und prüfe deren Diff.
 

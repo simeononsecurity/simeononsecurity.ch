@@ -1,7 +1,7 @@
 ---
 title: "Przepływ pracy agentów AI w GitHub: AGENTS.md, manifesty i Actions"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Zapisuj manifesty kontekstu, ładuj zasady dla agentów i sprawdzaj propozycje zmian okresu przechowywania za pomocą zaufanych kontroli GitHub Actions."
@@ -159,7 +159,7 @@ jobs:
 
 **Niezmienny identyfikator wersji** wskazuje znane wydanie, a nie najnowszą wersję. Aktualizacje zależności sprawdzaj osobno. Ten przepływ nie używa tajemnic produkcyjnych, poświadczeń do publikacji ani wywołań modelu. Nie zastępuj **`pull_request_target`**, gdy przepływ uruchamia niezaufany kod kandydata.
 
-W PR otwórz **Checks**, aby znaleźć zadanie `pilot-consistency`, a następnie jego log. Karta **Actions** repozytorium wyświetla również uruchomienie przepływu według commitu. Zapisz adres URL uruchomienia, nazwę zadania, identyfikator commitu i istotne wiersze błędu lub powodzenia w `consistency-results.txt`. Po naprawie zachowaj odwołania do przebiegu nieudanego i poprawnego. W przypadku PR z forka sprawdź uprawnienia przepływu repozytorium i stan zatwierdzenia przed oczekiwaniem na uruchomienie zadania. Nie umieszczaj sekretów w przepływie ani logach kandydata.
+W PR otwórz **Checks**, aby znaleźć zadanie `pilot-consistency`, a następnie jego log. Karta **Actions** repozytorium wyświetla również uruchomienie przepływu według commitu. Zapisz adres URL uruchomienia, nazwę zadania, identyfikator commitu i istotne wiersze błędu lub powodzenia w `consistency-results.txt`. Po naprawie zachowaj odwołania do przebiegu nieudanego i poprawnego. W przypadku PR z forka sprawdź uprawnienia przepływu repozytorium i stan zatwierdzenia przed oczekiwaniem na uruchomienie zadania. Zapisz zadanie oczekujące na zatwierdzenie jako `Not run` (nieuruchomione). Użyj `Passed` po wykonaniu zadania, które przeszło kontrolę. Nie umieszczaj sekretów w przepływie ani logach kandydata.
 
 **Zaufany kontroler odczytuje kandydacki JSON jako dane.** Zmiany kontrolera kandydata wymagają osobnego przeglądu opiekuna, zanim staną się zaufane. Definicja przepływu pozostaje kontrolą wymagającą przeglądu. Nie zapewnia ochrony przed autorem, który zmienia własne zadanie kandydata. Chroń ścieżki przepływu i sprawdzaj ich różnice.
 
