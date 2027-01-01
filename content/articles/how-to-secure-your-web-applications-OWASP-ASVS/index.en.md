@@ -1,7 +1,7 @@
 ---
 title: "Securing Your Web Applications with OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Use OWASP ASVS to organize web application security requirements, testing, and verification evidence."
@@ -23,27 +23,27 @@ ______
 
 ## Understanding the OWASP ASVS
 
-The [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) is a community-driven project that defines a standard for web application security. It consists of **four levels of verification** that provide a progressively more secure baseline for applications, allowing organizations to choose the level that best suits their needs.
+The OWASP ASVS is a community-driven project that defines a standard for web application security. The standard defines **three verification levels**. Choose a level for the application’s risk and pin the release used for your assessment. The [OWASP ASVS 5.0.0 release](https://owasp.org/www-project-application-security-verification-standard/) was published on May 30, 2025.
 
 ______
 
-## The Four Levels of Verification
+## The Three Levels of Verification {#the-four-levels-of-verification}
 
 ### Level 1: Opportunistic
 
-This level targets low-risk applications and provides a basic security foundation. It includes **automated security testing** to identify and mitigate common vulnerabilities.
+This level targets low-risk applications and provides a basic security foundation. Use **automated security testing** to find common vulnerabilities, and verify any applicable requirements the scanner cannot assess.
 
 ### Level 2: Standard
 
-This level is designed for applications with a moderate risk profile. It includes more comprehensive security controls and requires manual security testing to validate the application's security posture.
+Level 2 covers a broad baseline of application security requirements. Use **manual security testing** alongside automation when a requirement needs review of code, design, or configuration.
 
 ### Level 3: Advanced
 
-This level is for high-risk applications that require advanced security measures. It mandates strict security controls and requires a thorough security review, including code review, penetration testing, and threat modeling.
+Level 3 adds **high-assurance requirements** for applications with greater security needs. Choose evidence suited to each requirement, such as code review, authorized penetration testing, or threat modeling.
 
-### Level 4: Maximum
+### Evidence for High-Risk Systems {#level-4-maximum}
 
-This level is reserved for applications with the highest security requirements, such as those handling sensitive data or critical infrastructure. It demands the most rigorous security measures, including extensive documentation and verification of all security controls.
+For applications handling highly sensitive data or supporting critical infrastructure, document how you verified the applicable **Level 3 requirements**. Record any extra checks your risk assessment calls for separately. Cite each result with the release and requirement ID, such as **`v5.0.0-1.2.5`**, so reviewers know which edition to open.
 
 ______
 

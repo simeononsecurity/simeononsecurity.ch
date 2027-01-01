@@ -1,7 +1,7 @@
 ---
 title: "Securizarea aplicațiilor web cu OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Folosiți OWASP ASVS pentru a organiza cerințele de securitate, testele și dovezile de verificare pentru aplicațiile web."
@@ -23,27 +23,27 @@ ______
 
 ## Înțelegerea OWASP ASVS
 
-[OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) este un proiect comunitar care definește un standard pentru securitatea aplicațiilor web. Include **patru niveluri de verificare**, care oferă o bază de securitate progresiv mai solidă și permit organizațiilor să aleagă nivelul potrivit nevoilor lor.
+OWASP ASVS este un proiect comunitar care definește un standard de securitate pentru aplicații web. Standardul prevede **trei niveluri de verificare**. Alegeți nivelul în funcție de riscul aplicației și fixați versiunea folosită la evaluare. [Versiunea 5.0.0 a OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) a fost publicată la 30 mai 2025.
 
 ______
 
-## Cele patru niveluri de verificare
+## Cele trei niveluri de verificare {#cele-patru-niveluri-de-verificare}
 
 ### Nivelul 1: Oportunist
 
-Acest nivel se adresează aplicațiilor cu risc scăzut și oferă o bază elementară de securitate. Include **teste automate de securitate** pentru identificarea și reducerea vulnerabilităților comune.
+Acest nivel asigură o bază de securitate pentru aplicațiile cu risc scăzut. Folosiți **teste de securitate automatizate** pentru a găsi vulnerabilități obișnuite și verificați cerințele aplicabile pe care scanerul nu le poate evalua.
 
 ### Nivelul 2: Standard
 
-Acest nivel este destinat aplicațiilor cu un profil de risc moderat. Include controale de securitate mai cuprinzătoare și impune testare manuală pentru validarea nivelului de securitate al aplicației.
+Nivelul 2 acoperă un set larg de cerințe de securitate a aplicațiilor. Completați automatizarea cu **teste de securitate manuale** când o cerință impune verificarea codului, proiectării sau configurației.
 
 ### Nivelul 3: Avansat
 
-Acest nivel este destinat aplicațiilor cu risc ridicat, care necesită măsuri de securitate avansate. Impune controale stricte și o analiză aprofundată a securității, inclusiv examinarea codului, teste de penetrare și modelarea amenințărilor.
+Nivelul 3 adaugă **cerințe cu un grad ridicat de asigurare** pentru aplicații cu nevoi sporite de securitate. Alegeți dovezile potrivite fiecărei cerințe, cum ar fi revizuirea codului, testele de penetrare autorizate sau modelarea amenințărilor.
 
-### Nivelul 4: Maxim
+### Dovezi pentru sisteme cu risc ridicat {#nivelul-4-maxim}
 
-Acest nivel este rezervat aplicațiilor cu cele mai stricte cerințe de securitate, de exemplu celor care gestionează date sensibile sau infrastructură critică. Necesită cele mai riguroase măsuri, documentație amplă și verificarea tuturor controalelor de securitate.
+Dacă aplicația tratează date foarte sensibile sau susține infrastructuri critice, consemnați cum ați verificat **cerințele de nivel 3** aplicabile. Notați separat verificările suplimentare rezultate din evaluarea riscurilor. Includeți în fiecare rezultat versiunea și identificatorul cerinței, de exemplu **`v5.0.0-1.2.5`**, pentru ca în revizuire să fie folosită ediția corectă.
 
 ______
 

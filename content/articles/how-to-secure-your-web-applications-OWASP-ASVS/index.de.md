@@ -1,7 +1,7 @@
 ---
 title: "Absicherung Ihrer Webanwendungen mit OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Nutzen Sie OWASP ASVS, um Sicherheitsanforderungen, Tests und Verifizierungsnachweise für Webanwendungen zu strukturieren."
@@ -23,27 +23,27 @@ ______
 
 ## Verständnis der OWASP ASVS
 
-Der [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) ist ein von der Community getragenes Projekt, das einen Standard für die Sicherheit von Webanwendungen definiert. Er umfasst **vier Prüfungsstufen**, die schrittweise eine sicherere Basis für Anwendungen bieten. So können Unternehmen eine Stufe wählen, die ihren Anforderungen entspricht.
+OWASP ASVS ist ein Gemeinschaftsprojekt, das einen Sicherheitsstandard für Webanwendungen definiert. Der Standard sieht **drei Prüfstufen** vor. Wählen Sie eine Stufe nach dem Risiko der Anwendung und legen Sie die Version für Ihre Prüfung fest. Die [Ausgabe OWASP ASVS 5.0.0](https://owasp.org/www-project-application-security-verification-standard/) erschien am 30. Mai 2025.
 
 ______
 
-## Die vier Verifizierungsstufen
+## Die drei Prüfstufen {#die-vier-verifizierungsstufen}
 
 ### Stufe 1: Opportunistisch
 
-Diese Stufe zielt auf Anwendungen mit geringem Risiko ab und bietet eine grundlegende Sicherheitsgrundlage. Sie umfasst **automatisierte Sicherheitstests**, um allgemeine Schwachstellen zu identifizieren und zu entschärfen.
+Diese Stufe bietet einen Grundschutz für Anwendungen mit niedrigem Risiko. Nutzen Sie **automatisierte Sicherheitstests**, um häufige Schwachstellen zu finden. Prüfen Sie auch die anwendbaren Anforderungen, die der Scanner nicht bewerten kann.
 
 ### Stufe 2: Standard
 
-Diese Stufe ist für Anwendungen mit einem mäßigen Risikoprofil gedacht. Sie umfasst umfassendere Sicherheitskontrollen und erfordert manuelle Sicherheitstests, um die Sicherheitslage der Anwendung zu überprüfen.
+Stufe 2 deckt ein breites Spektrum an Anforderungen für die Anwendungssicherheit ab. Ergänzen Sie automatisierte Prüfungen durch **manuelle Sicherheitstests**, wenn Sie für eine Anforderung Code, Entwurf oder Konfiguration prüfen müssen.
 
 ### Stufe 3: Erweitert
 
-Diese Stufe ist für Anwendungen mit hohem Risikoprofil gedacht, die erweiterte Sicherheitsmaßnahmen erfordern. Sie schreibt strenge Sicherheitskontrollen vor und erfordert eine gründliche Sicherheitsüberprüfung, einschließlich Codeüberprüfung, Penetrationstests und Bedrohungsmodellierung.
+Stufe 3 ergänzt **Anforderungen für ein hohes Sicherheitsniveau** bei Anwendungen mit erhöhtem Schutzbedarf. Wählen Sie passende Nachweise je Anforderung, etwa Codeprüfung, autorisierte Penetrationstests oder Bedrohungsmodellierung.
 
-### Stufe 4: Maximal
+### Nachweise für Systeme mit hohem Risiko {#stufe-4-maximal}
 
-Diese Stufe ist für Anwendungen mit den höchsten Sicherheitsanforderungen reserviert, z. B. für Anwendungen, die mit sensiblen Daten oder kritischer Infrastruktur arbeiten. Sie erfordert die strengsten Sicherheitsmaßnahmen, einschließlich einer umfassenden Dokumentation und Überprüfung aller Sicherheitskontrollen.
+Verarbeitet die Anwendung hochsensible Daten oder unterstützt sie kritische Infrastruktur, dokumentieren Sie die Prüfung der einschlägigen **Anforderungen der Stufe 3**. Erfassen Sie zusätzliche Prüfungen aus der Risikobewertung separat. Nennen Sie bei jedem Ergebnis Version und Anforderungskennung, etwa **`v5.0.0-1.2.5`**, damit Prüfer die richtige Ausgabe finden.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Zabezpiecz swoje aplikacje internetowe za pomocą OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Uporządkuj wymagania bezpieczeństwa aplikacji internetowych, testy i dowody weryfikacji za pomocą OWASP ASVS."
@@ -23,27 +23,27 @@ ______
 
 ## Zrozumienie OWASP ASVS
 
-[OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) jest projektem kierowanym przez społeczność, który definiuje standard bezpieczeństwa aplikacji internetowych. Składa się on z **czterech poziomów weryfikacji**, które zapewniają stopniowo coraz bezpieczniejsze podstawy dla aplikacji, pozwalając organizacjom na wybór poziomu, który najlepiej odpowiada ich potrzebom.
+OWASP ASVS to społecznościowy projekt określający standard bezpieczeństwa aplikacji internetowych. Standard wyróżnia **trzy poziomy weryfikacji**. Dobierz poziom do ryzyka aplikacji i ustal wersję stosowaną do oceny. [Wersja OWASP ASVS 5.0.0](https://owasp.org/www-project-application-security-verification-standard/) ukazała się 30 maja 2025 r.
 
 ______
 
-## Cztery poziomy weryfikacji
+## Trzy poziomy weryfikacji {#cztery-poziomy-weryfikacji}
 
 ### Poziom 1: Oportunistyczny
 
-Ten poziom jest przeznaczony dla aplikacji o niskim ryzyku i zapewnia podstawowe podstawy bezpieczeństwa. Obejmuje **automatyczne testowanie bezpieczeństwa** w celu zidentyfikowania i złagodzenia typowych podatności.
+Ten poziom zapewnia podstawę zabezpieczeń aplikacji o niskim ryzyku. Użyj **automatycznych testów bezpieczeństwa**, aby znaleźć typowe podatności, i sprawdź także wymagania, których skaner nie potrafi ocenić.
 
 ### Poziom 2: Standardowy
 
-Ten poziom jest przeznaczony dla aplikacji o umiarkowanym profilu ryzyka. Obejmuje bardziej kompleksowe kontrole bezpieczeństwa i wymaga ręcznego testowania bezpieczeństwa w celu sprawdzenia stanu bezpieczeństwa aplikacji.
+Poziom 2 obejmuje szeroki zestaw podstawowych wymagań bezpieczeństwa aplikacji. Uzupełnij automatyzację o **ręczne testy bezpieczeństwa**, gdy wymaganie wymaga przeglądu kodu, projektu lub konfiguracji.
 
 ### Poziom 3: Zaawansowany
 
-Ten poziom przeznaczony jest dla aplikacji o wysokim ryzyku, które wymagają zaawansowanych środków bezpieczeństwa. Nakazuje ścisłe kontrole bezpieczeństwa i wymaga dokładnego przeglądu bezpieczeństwa, w tym przeglądu kodu, testów penetracyjnych i modelowania zagrożeń.
+Poziom 3 dodaje **wymagania wysokiego poziomu pewności** dla aplikacji o większych potrzebach w zakresie bezpieczeństwa. Dobierz dowody do wymagania, takie jak przegląd kodu, autoryzowane testy penetracyjne lub modelowanie zagrożeń.
 
-### Poziom 4: Maksymalny
+### Dowody dla systemów wysokiego ryzyka {#poziom-4-maksymalny}
 
-Ten poziom jest zarezerwowany dla aplikacji o najwyższych wymaganiach bezpieczeństwa, takich jak te obsługujące wrażliwe dane lub infrastrukturę krytyczną. Wymaga najbardziej rygorystycznych środków bezpieczeństwa, w tym obszernej dokumentacji i weryfikacji wszystkich kontroli bezpieczeństwa.
+Jeśli aplikacja przetwarza wyjątkowo wrażliwe dane lub wspiera infrastrukturę krytyczną, udokumentuj weryfikację mających zastosowanie **wymagań poziomu 3**. Dodatkowe kontrole wynikające z oceny ryzyka zapisz osobno. Przy każdym wyniku podaj wersję i identyfikator wymagania, na przykład **`v5.0.0-1.2.5`**, aby recenzenci mogli użyć właściwej edycji.
 
 ______
 

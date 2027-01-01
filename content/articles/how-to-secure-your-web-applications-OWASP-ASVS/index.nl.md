@@ -1,7 +1,7 @@
 ---
 title: "Uw webtoepassingen beveiligen met OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Gebruik OWASP ASVS om beveiligingseisen, tests en verificatiebewijs voor webapplicaties te ordenen."
@@ -23,27 +23,27 @@ ______
 
 ## Inzicht in de OWASP ASVS
 
-De [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) is een community-gedreven project dat een standaard definieert voor de beveiliging van webtoepassingen. Het bestaat uit **vier verificatieniveaus** die een geleidelijk veiliger basis bieden voor toepassingen, zodat organisaties het niveau kunnen kiezen dat het best bij hun behoeften past.
+OWASP ASVS is een gemeenschapsproject dat een beveiligingsnorm voor webapplicaties vastlegt. De norm kent **drie verificatieniveaus**. Kies een niveau op basis van het risico van de applicatie en leg de versie voor je beoordeling vast. [OWASP ASVS versie 5.0.0](https://owasp.org/www-project-application-security-verification-standard/) verscheen op 30 mei 2025.
 
 ______
 
-## De vier verificatieniveaus
+## De drie verificatieniveaus {#de-vier-verificatieniveaus}
 
 ### Niveau 1: Opportunistisch
 
-Dit niveau is gericht op toepassingen met een laag risico en biedt een basisbeveiliging. Het omvat **geautomatiseerde beveiligingstests** om algemene kwetsbaarheden te identificeren en te beperken.
+Dit niveau biedt een beveiligingsbasis voor applicaties met een laag risico. Gebruik **geautomatiseerde beveiligingstests** om veelvoorkomende kwetsbaarheden op te sporen en verifieer ook de toepasselijke eisen die de scanner niet kan beoordelen.
 
 ### Niveau 2: Standaard
 
-Dit niveau is bedoeld voor toepassingen met een matig risicoprofiel. Het omvat uitgebreidere beveiligingscontroles en vereist handmatige beveiligingstests om de beveiliging van de toepassing te valideren.
+Niveau 2 omvat een brede basis aan eisen voor applicatiebeveiliging. Vul automatisering aan met **handmatige beveiligingstests** als een eis om beoordeling van code, ontwerp of configuratie vraagt.
 
 ### Niveau 3: Geavanceerd
 
-Dit niveau is voor toepassingen met een hoog risico die geavanceerde beveiligingsmaatregelen vereisen. Het vereist strenge beveiligingscontroles en een grondige beveiligingsbeoordeling, waaronder codebeoordeling, penetratietests en modellering van bedreigingen.
+Niveau 3 voegt **eisen voor een hoge mate van zekerheid** toe voor applicaties met grotere beveiligingsbehoeften. Kies per eis passend bewijs, zoals een codebeoordeling, geautoriseerde penetratietests of dreigingsmodellering.
 
-### Niveau 4: Maximaal
+### Bewijs voor systemen met een hoog risico {#niveau-4-maximaal}
 
-Dit niveau is gereserveerd voor toepassingen met de hoogste beveiligingseisen, zoals toepassingen die gevoelige gegevens of kritieke infrastructuur verwerken. Het vereist de strengste beveiligingsmaatregelen, waaronder uitgebreide documentatie en verificatie van alle beveiligingscontroles.
+Verwerkt de applicatie zeer gevoelige gegevens of ondersteunt ze kritieke infrastructuur, leg dan vast hoe je de toepasselijke **eisen van niveau 3** hebt geverifieerd. Noteer extra controles uit je risicobeoordeling apart. Vermeld bij elk resultaat de versie en de identificatiecode van de eis, zoals **`v5.0.0-1.2.5`**, zodat beoordelaars de juiste editie raadplegen.
 
 ______
 

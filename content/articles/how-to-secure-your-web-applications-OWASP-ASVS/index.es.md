@@ -1,7 +1,7 @@
 ---
 title: "Proteja sus aplicaciones web con OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Organice con OWASP ASVS los requisitos de seguridad, las pruebas y las evidencias de verificación de aplicaciones web."
@@ -23,27 +23,27 @@ ______
 
 ## Entender el OWASP ASVS
 
-El [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) es un proyecto impulsado por la comunidad que define un estándar para la seguridad de las aplicaciones web. Consta de **cuatro niveles de verificación** que proporcionan una base progresivamente más segura para las aplicaciones, lo que permite a las organizaciones elegir el nivel que mejor se adapte a sus necesidades.
+OWASP ASVS es un proyecto comunitario que define un estándar de seguridad para aplicaciones web. El estándar establece **tres niveles de verificación**. Elige el nivel según el riesgo de la aplicación y fija la versión que se usará en la evaluación. La [versión 5.0.0 de OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) se publicó el 30 de mayo de 2025.
 
 ______
 
-## Los cuatro niveles de verificación
+## Los tres niveles de verificación {#los-cuatro-niveles-de-verificación}
 
 ### Nivel 1: Oportunista
 
-Este nivel está dirigido a aplicaciones de bajo riesgo y proporciona una base de seguridad básica. Incluye **pruebas de seguridad automatizadas** para identificar y mitigar vulnerabilidades comunes.
+Este nivel ofrece una base de seguridad para aplicaciones de bajo riesgo. Usa **pruebas de seguridad automatizadas** para encontrar vulnerabilidades comunes y verifica los requisitos aplicables que el escáner no pueda evaluar.
 
 ### Nivel 2: Estándar
 
-Este nivel está diseñado para aplicaciones con un perfil de riesgo moderado. Incluye controles de seguridad más exhaustivos y requiere pruebas de seguridad manuales para validar la postura de seguridad de la aplicación.
+El nivel 2 abarca un conjunto amplio de requisitos de seguridad de aplicaciones. Combina **pruebas de seguridad manuales** con la automatización si un requisito necesita una revisión del código, el diseño o la configuración.
 
 ### Nivel 3: Avanzado
 
-Este nivel es para aplicaciones de alto riesgo que requieren medidas de seguridad avanzadas. Impone controles de seguridad estrictos y requiere una revisión exhaustiva de la seguridad, incluida la revisión del código, pruebas de penetración y modelado de amenazas.
+El nivel 3 añade **requisitos de alta garantía** para aplicaciones con mayores necesidades de seguridad. Elige pruebas adecuadas para cada requisito, como la revisión de código, las pruebas de penetración autorizadas o el modelado de amenazas.
 
-### Nivel 4: Máximo
+### Evidencias para sistemas de alto riesgo {#nivel-4-máximo}
 
-Este nivel está reservado para aplicaciones con los requisitos de seguridad más exigentes, como las que manejan datos confidenciales o infraestructuras críticas. Exige las medidas de seguridad más rigurosas, incluida una amplia documentación y verificación de todos los controles de seguridad.
+Si la aplicación maneja datos muy sensibles o da servicio a infraestructuras críticas, documenta cómo verificaste los **requisitos de nivel 3** aplicables. Registra por separado las comprobaciones adicionales que indique tu evaluación de riesgos. Anota en cada resultado la versión y el identificador de requisito, como **`v5.0.0-1.2.5`**, para que la revisión use la edición correcta.
 
 ______
 

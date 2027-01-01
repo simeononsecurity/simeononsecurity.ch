@@ -1,7 +1,7 @@
 ---
 title: "Protegeix les aplicacions web amb OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Utilitza OWASP ASVS per organitzar els requisits de seguretat, les proves i les evidències de verificació de les aplicacions web."
@@ -23,27 +23,27 @@ ______
 
 ## Entendre l'OWASP ASVS
 
-L'[OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) és un projecte impulsat per la comunitat que defineix un estàndard per a la seguretat de les aplicacions web. Consta de **quatre nivells de verificació**, que ofereixen una base de seguretat progressivament més sòlida i permeten a les organitzacions triar el nivell que s'adapta millor a les seves necessitats.
+OWASP ASVS és un projecte comunitari que defineix un estàndard de seguretat per a aplicacions web. L’estàndard fixa **tres nivells de verificació**. Trieu el nivell segons el risc de l’aplicació i fixeu la versió que fareu servir per avaluar-la. La [versió 5.0.0 d’OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) es va publicar el 30 de maig de 2025.
 
 ______
 
-## Els quatre nivells de verificació
+## Els tres nivells de verificació {#els-quatre-nivells-de-verificació}
 
 ### Nivell 1: Oportunista
 
-Aquest nivell s'adreça a aplicacions de risc baix i proporciona una base de seguretat inicial. Inclou **proves de seguretat automatitzades** per identificar i mitigar vulnerabilitats habituals.
+Aquest nivell ofereix una base de seguretat per a aplicacions de risc baix. Feu servir **proves de seguretat automatitzades** per trobar vulnerabilitats habituals i verifiqueu els requisits aplicables que l’escàner no pugui avaluar.
 
 ### Nivell 2: Estàndard
 
-Aquest nivell està pensat per a aplicacions amb un perfil de risc moderat. Inclou controls de seguretat més complets i requereix proves manuals per validar la postura de seguretat de l'aplicació.
+El nivell 2 cobreix una base àmplia de requisits de seguretat d’aplicacions. Combineu les eines automàtiques amb **proves de seguretat manuals** si un requisit exigeix revisar el codi, el disseny o la configuració.
 
 ### Nivell 3: Avançat
 
-Aquest nivell és per a aplicacions d'alt risc que necessiten mesures de seguretat avançades. Exigeix controls estrictes i una revisió de seguretat exhaustiva, amb revisió del codi, proves de penetració i modelatge d'amenaces.
+El nivell 3 afegeix **requisits d’alta garantia** per a aplicacions amb necessitats de seguretat més elevades. Trieu les evidències adequades per a cada requisit, com ara revisió de codi, proves de penetració autoritzades o modelatge d’amenaces.
 
-### Nivell 4: Màxim
+### Evidències en sistemes de risc alt {#nivell-4-màxim}
 
-Aquest nivell es reserva per a aplicacions amb els requisits de seguretat més alts, com ara les que tracten dades sensibles o infraestructura crítica. Exigeix les mesures més rigoroses, documentació extensa i verificació de tots els controls de seguretat.
+Si l’aplicació tracta dades molt sensibles o dona suport a infraestructures crítiques, documenteu com heu verificat els **requisits del nivell 3** aplicables. Anoteu per separat les comprovacions addicionals que indiqui l’avaluació de riscos. Incloeu la versió i l’identificador del requisit amb cada resultat, per exemple **`v5.0.0-1.2.5`**, perquè es pugui consultar l’edició correcta.
 
 ______
 

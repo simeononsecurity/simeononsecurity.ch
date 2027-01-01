@@ -1,7 +1,7 @@
 ---
 title: "Proteggere le applicazioni web con OWASP ASVS"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Usa OWASP ASVS per organizzare i requisiti di sicurezza, i test e le prove di verifica delle applicazioni web."
@@ -23,27 +23,27 @@ ______
 
 ## Comprendere l'ASVS di OWASP
 
-L’[OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) è un progetto guidato dalla comunità che definisce uno standard per la sicurezza delle applicazioni web. Consiste in **quattro livelli di verifica** che forniscono una base progressivamente più sicura per le applicazioni, consentendo alle organizzazioni di scegliere il livello più adatto alle proprie esigenze.
+OWASP ASVS è un progetto comunitario che definisce uno standard di sicurezza per le applicazioni web. Lo standard prevede **tre livelli di verifica**. Scegli il livello in base al rischio dell’applicazione e fissa la versione usata per la valutazione. La [versione 5.0.0 di OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) è uscita il 30 maggio 2025.
 
 ______
 
-## I quattro livelli di verifica
+## I tre livelli di verifica {#i-quattro-livelli-di-verifica}
 
 ### Livello 1: Opportunistico
 
-Questo livello si rivolge ad applicazioni a basso rischio e fornisce una base di sicurezza di base. Include **test di sicurezza automatizzati** per identificare e mitigare le vulnerabilità comuni.
+Questo livello fornisce una base di sicurezza per le applicazioni a basso rischio. Usa **test di sicurezza automatizzati** per trovare le vulnerabilità comuni e verifica anche i requisiti applicabili che lo strumento di scansione non riesce a valutare.
 
 ### Livello 2: Standard
 
-Questo livello è progettato per applicazioni con un profilo di rischio moderato. Include controlli di sicurezza più completi e richiede test di sicurezza manuali per convalidare la posizione di sicurezza dell'applicazione.
+Il livello 2 copre un ampio insieme di requisiti di sicurezza applicativa. Affianca **test di sicurezza manuali** a quelli automatici quando un requisito richiede un esame del codice, della progettazione o della configurazione.
 
 ### Livello 3: Avanzato
 
-Questo livello è destinato alle applicazioni ad alto rischio che richiedono misure di sicurezza avanzate. Impone controlli di sicurezza rigorosi e richiede una revisione approfondita della sicurezza, che comprende la revisione del codice, test di penetrazione e modellazione delle minacce.
+Il livello 3 aggiunge **requisiti ad alta garanzia** per applicazioni con maggiori esigenze di sicurezza. Scegli evidenze adatte a ogni requisito, come la revisione del codice, i test di intrusione autorizzati o la modellazione delle minacce.
 
-### Livello 4: Massimo
+### Evidenze per sistemi ad alto rischio {#livello-4-massimo}
 
-Questo livello è riservato alle applicazioni con i più alti requisiti di sicurezza, come quelle che gestiscono dati sensibili o infrastrutture critiche. Richiede le misure di sicurezza più rigorose, compresa un'ampia documentazione e la verifica di tutti i controlli di sicurezza.
+Se l’applicazione tratta dati molto sensibili o supporta infrastrutture critiche, documenta come hai verificato i **requisiti di livello 3** applicabili. Registra a parte i controlli aggiuntivi emersi dalla valutazione dei rischi. Associa a ogni risultato la versione e l’identificativo del requisito, ad esempio **`v5.0.0-1.2.5`**, per rendere chiara l’edizione da consultare.
 
 ______
 
