@@ -129,7 +129,7 @@ Prüfe den Wechsel der Zuständigkeit in einem separaten Pull Request. Erfasse f
 | **Mitwirkender reicht einen Branch ein** | Vorschlag erlaubt |
 | **Mitwirkender veröffentlicht direkt** | Geschützte Veröffentlichung abgelehnt |
 | **Ein Reviewer stimmt zu** | Merge wegen Review-Schwelle blockiert |
-| **Neuer Commit folgt dem Review** | Neue Zustimmung erforderlich |
+| **Vorgeschlagener Diff ändert sich nach der Freigabe** | Die Regel für veraltete Freigaben erfordert eine neue Freigabe |
 | **Sensible Datei ohne Eigentümerabdeckung** | Vor Veröffentlichung reparieren |
 
 **Nutze die Browsersitzung des Mitwirkenden, um den Weg zu prüfen.** GitHub's Webeditor bearbeitet keinen geschützten **`main`**-Branch. Eine Aufforderung zum Erstellen eines Branches zeigt den unterstützten Browserweg. Sie beweist nicht, dass der Server einen direkten Push abgelehnt hat. Für Plattform-Ablehnungsbelege soll ein Mitwirkender mit genehmigtem lokalem Git-Zugriff einen harmlosen direkten Push auf **`main`** versuchen und die Serverantwort aufbewahren. Markiere diesen Ablehnungstest als Blockiert, wenn lokaler Zugriff fehlt.

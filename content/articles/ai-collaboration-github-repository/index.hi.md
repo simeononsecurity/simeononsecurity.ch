@@ -118,7 +118,7 @@ GitHub द्वारा पहचान के लिए स्वामिय
 4. **“ऊपर दी गई सेटिंग्स को बायपास करने की अनुमति न दें” विकल्प सक्षम करें।** force pushes और deletion बंद रखें।
 5. अगले module में पहले run के बाद **consistency check जोड़ें**। merge से पहले branches को up to date आवश्यक करें।
 
-**दो approvals संख्या लागू करते हैं, business-role membership नहीं।** CODEOWNERS path-based owner coverage जोड़ता है। Maintainer दो role attestations भी जाँचता है। इस procedural control को स्पष्ट रूप से दर्ज करें, इसे automated two-role enforcement न कहें।
+**दो मंज़ूरियों का नियम केवल संख्या लागू करता है।** CODEOWNERS का नियम तय करता है कि फ़ाइल के लिए किस स्वामी की समीक्षा चाहिए। रखरखावकर्ता उत्पाद और संचालन के स्वामियों की पुष्टि अलग से जाँचता है। भूमिका के हिसाब से मंज़ूरी की इस जाँच को प्रक्रियागत नियंत्रण के तौर पर दर्ज करें।
 
 **Administrators configuration प्रबंधित करते रहते हैं।** परीक्षण से पहले और बाद में rule capture करें। contributor denial दिखाने के लिए agent को administrator access या privileged token न दें।
 
@@ -126,11 +126,11 @@ GitHub द्वारा पहचान के लिए स्वामिय
 
 | प्रयास | अपेक्षित परिणाम |
 |---|---|
-| **Contributor branch submit करता है** | Proposal permitted |
-| **Contributor सीधे publish करता है** | Protected publication denied |
-| **एक reviewer approve करता है** | Review threshold से merge blocked |
-| **Review के बाद नया commit आता है** | Fresh approval required |
-| **Sensitive file में owner coverage नहीं है** | Publication से पहले repair |
+| **योगदानकर्ता शाखा जमा करता है** | प्रस्ताव जमा करने की अनुमति है |
+| **योगदानकर्ता सीधे प्रकाशित करने की कोशिश करता है** | सुरक्षित शाखा पर प्रकाशन अस्वीकृत होता है |
+| **एक समीक्षक मंज़ूरी देता है** | मंज़ूरियों की आवश्यक संख्या पूरी न होने से मर्ज रुकता है |
+| **मंज़ूरी के बाद प्रस्तावित बदलावों का अंतर बदलता है** | पुरानी मंज़ूरी रद्द करने के नियम के तहत नई मंज़ूरी आवश्यक है |
+| **संवेदनशील फ़ाइल का स्वामी तय नहीं है** | प्रकाशन से पहले स्वामित्व का नियम ठीक करें |
 
 **मार्ग की जाँच के लिए contributor का browser session इस्तेमाल करें।** GitHub web editor protected **`main`** branch को edit नहीं करता। Branch बनाने का prompt supported browser route दिखाता है। यह साबित नहीं करता कि server ने direct push reject किया। Platform-denial evidence के लिए approved local Git access वाले contributor से protected **`main`** पर harmless direct push करवाएँ और server response रखें। Local access न होने पर इस denial test को Blocked चिह्नित करें।
 
@@ -236,7 +236,7 @@ RUN-04 -> runbook.md
 
 योगदानकर्ता के रूप में **`docs/policy.md` में संपादन का प्रस्ताव दें**। तय करें कि केवल रखरखावकर्ता की स्वीकृति से नीति-मालिक की स्वीकृति स्थापित होती है या नहीं।
 
-**अपेक्षित तर्क:** समीक्षा की संख्या अकेले अधिकार स्थापित नहीं करती। Path के लिए नीति-मालिक का समावेश और वर्तमान भूमिका समीक्षा चाहिए। लागू न किए गए भूमिका-विशिष्ट नियमों को प्रक्रियागत नियंत्रण के रूप में सूचीबद्ध करें।
+**अपेक्षित तर्क।** समीक्षाओं की संख्या से मंज़ूरी देने के अधिकार का पता नहीं चलता। आधार शाखा में फ़ाइल पर नीति स्वामी का नियम लागू होना चाहिए और मौजूदा बदलाव की उनकी समीक्षा चाहिए। जिस भूमिका की पुष्टि प्लेटफ़ॉर्म नहीं करता, उसे प्रक्रियागत नियंत्रण के रूप में दर्ज करें।
 
 ## मुख्य संदर्भ
 

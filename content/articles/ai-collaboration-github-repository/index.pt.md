@@ -128,7 +128,7 @@ Revise a troca de responsável em outra pull request. Para a alteração da pol�
 | **Colaborador envia uma branch** | Proposta permitida |
 | **Colaborador publica diretamente** | Publicação protegida recusada |
 | **Uma pessoa revisora aprova** | Merge bloqueado pelo limite de revisões |
-| **Novo commit depois da revisão** | Nova aprovação necessária |
+| **As diferenças da proposta mudam após a aprovação** | A regra de descarte exige uma nova aprovação |
 | **Arquivo sensível sem responsável** | Corrigir antes da publicação |
 
 **Use a sessão de navegador do colaborador para inspecionar o caminho.** O editor web do GitHub não edita a branch protegida **`main`**. Uma solicitação para criar uma branch mostra o caminho compatível pelo navegador. Ela não prova que o servidor recusou um push direto. Para evidências de recusa da plataforma, peça a um colaborador com acesso local Git aprovado que tente um push direto inofensivo para a **`main`** protegida e guarde a resposta do servidor. Marque esse teste como bloqueado quando o acesso local não estiver disponível.

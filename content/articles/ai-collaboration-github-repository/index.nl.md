@@ -129,7 +129,7 @@ Laat de eigenaarswijziging in een afzonderlijk pull request beoordelen. Leg voor
 | **Bijdrager dient een branch in** | Voorstel toegestaan |
 | **Bijdrager publiceert rechtstreeks** | Beschermde publicatie geweigerd |
 | **Eén reviewer keurt goed** | Merge geblokkeerd door de reviewdrempel |
-| **Nieuwe commit volgt op review** | Nieuwe goedkeuring vereist |
+| **De voorgestelde diff verandert na goedkeuring** | De regel voor verouderde reviews vereist opnieuw goedkeuring |
 | **Gevoelig bestand heeft geen eigenaarsdekking** | Herstellen vóór publicatie |
 
 **Gebruik de browsersessie van de bijdrager om de route te onderzoeken.** GitHubs webeditor bewerkt geen beschermde **`main`**-branch. Een prompt om een branch te maken toont de ondersteunde browserroute. Dit bewijst niet dat de server een directe push heeft geweigerd. Laat voor platform-weigeringsbewijs een bijdrager met goedgekeurde lokale Git-toegang een onschadelijke directe push naar beschermde **`main`** proberen en bewaar het serverantwoord. Markeer de weigeringstest als Blocked wanneer lokale toegang ontbreekt.

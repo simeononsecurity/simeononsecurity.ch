@@ -128,7 +128,7 @@ Revizuiește schimbarea responsabilului într-o cerere separată. Pentru editare
 | **Colaboratorul trimite o ramură** | Propunere permisă |
 | **Colaboratorul publică direct** | Publicarea protejată este refuzată |
 | **Un recenzor aprobă** | Merge blocat de pragul de revizuire |
-| **Un commit nou vine după revizuire** | Este necesară o aprobare nouă |
+| **Diferențele propunerii se schimbă după aprobare** | Regula de anulare cere o aprobare nouă |
 | **Fișier sensibil fără proprietar** | Repară înainte de publicare |
 
 **Folosește sesiunea de browser a colaboratorului pentru a inspecta traseul.** Editorul web GitHub nu editează ramura **`main`** protejată. Solicitarea de creare a unei ramuri arată traseul acceptat prin browser. Nu dovedește că serverul a respins un push direct. Pentru dovezi de refuz din partea platformei, cere unui colaborator cu acces Git local aprobat să încerce un push direct inofensiv către **`main`** protejată și păstrează răspunsul serverului. Marchează testul de refuz drept blocat dacă accesul local nu este disponibil.

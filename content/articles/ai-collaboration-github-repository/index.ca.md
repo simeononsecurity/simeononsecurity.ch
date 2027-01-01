@@ -129,7 +129,7 @@ Revisa el canvi de propietat en una sol·licitud separada. Per a l’edició de 
 | **El col·laborador envia una branca** | Proposta permesa |
 | **El col·laborador publica directament** | Publicació protegida denegada |
 | **Un revisor aprova** | La fusió queda bloquejada pel llindar de revisió |
-| **Un commit nou segueix la revisió** | Cal una aprovació nova |
+| **Les diferències de la proposta canvien després de l’aprovació** | La regla d’aprovacions obsoletes exigeix una nova aprovació |
 | **Un fitxer sensible no té cobertura de propietari** | Reparar abans de publicar |
 
 **Usa la sessió de navegador del col·laborador per inspeccionar la ruta.** L'editor web de GitHub no edita una branca **`main`** protegida. Un avís per crear una branca mostra la ruta compatible amb el navegador. No demostra que el servidor hagi rebutjat un push directe. Per obtenir evidència de denegació de plataforma, fes que un col·laborador amb accés Git local aprovat intenti un push directe i inofensiu a **`main`** protegida i conserva la resposta del servidor. Marca aquesta prova de denegació com a Bloquejada quan no hi hagi accés local.

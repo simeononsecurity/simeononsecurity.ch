@@ -128,7 +128,7 @@ Przekaż zmianę właściciela do przeglądu w osobnym pull requeście. Dla zmia
 | **Współpracownik wysyła gałąź** | Propozycja dozwolona |
 | **Współpracownik publikuje bezpośrednio** | Chroniona publikacja odrzucona |
 | **Jedna osoba zatwierdza** | Scalanie zablokowane przez próg recenzji |
-| **Po recenzji pojawia się nowy commit** | Wymagana jest świeża akceptacja |
+| **Proponowane różnice zmieniają się po akceptacji** | Reguła unieważniania akceptacji wymaga ponownej zgody |
 | **Wrażliwy plik nie ma przypisanego właściciela** | Napraw przed publikacją |
 
 **Użyj sesji przeglądarki współpracownika, aby sprawdzić ścieżkę.** Edytor internetowy GitHuba nie edytuje chronionej gałęzi **`main`**. Prośba o utworzenie gałęzi pokazuje obsługiwaną ścieżkę w przeglądarce. Nie dowodzi, że serwer odrzucił bezpośredni push. Aby uzyskać dowód odmowy platformy, poproś współpracownika z zatwierdzonym lokalnym dostępem Git o próbę nieszkodliwego bezpośredniego pushu do chronionej gałęzi **`main`** i zachowaj odpowiedź serwera. Oznacz test odmowy jako Zablokowany, jeśli lokalny dostęp jest niedostępny.

@@ -129,7 +129,7 @@ Revisa el cambio de propietario en otra solicitud. Para el cambio de política, 
 | **El colaborador envía una rama** | Propuesta permitida |
 | **El colaborador publica directamente** | Publicación protegida denegada |
 | **Un revisor aprueba** | La fusión queda bloqueada por el umbral de revisión |
-| **Un commit nuevo sigue a la revisión** | Se requiere una aprobación nueva |
+| **Las diferencias de la propuesta cambian tras la aprobación** | La regla de aprobaciones obsoletas exige una nueva aprobación |
 | **Un archivo sensible carece de cobertura de propietario** | Reparar antes de publicar |
 
 **Usa la sesión de navegador del colaborador para inspeccionar la ruta.** El editor web de GitHub no edita una rama **`main`** protegida. Un aviso para crear una rama muestra la ruta compatible con el navegador. No demuestra que el servidor haya rechazado un push directo. Para obtener evidencia de denegación de plataforma, pide a un colaborador con acceso Git local aprobado que intente un push directo e inofensivo a **`main`** protegida y conserva la respuesta del servidor. Marca esta prueba de denegación como Bloqueada cuando no haya acceso local.

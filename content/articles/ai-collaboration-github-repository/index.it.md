@@ -129,7 +129,7 @@ Esamina il cambio di responsabile in una pull request separata. Per la modifica 
 | **Il collaboratore invia un branch** | Proposta consentita |
 | **Il collaboratore pubblica direttamente** | Pubblicazione protetta rifiutata |
 | **Un revisore approva** | Merge bloccato dalla soglia di revisione |
-| **Un nuovo commit segue la revisione** | Nuova approvazione richiesta |
+| **Il diff della proposta cambia dopo l’approvazione** | La regola sulle approvazioni superate richiede una nuova approvazione |
 | **Un file sensibile non ha copertura del proprietario** | Correggere prima della pubblicazione |
 
 **Usa la sessione browser del collaboratore per esaminare il percorso.** L'editor web di GitHub non modifica un branch **`main`** protetto. Un prompt per creare un branch mostra il percorso browser supportato. Non dimostra che il server abbia rifiutato un push diretto. Per l'evidenza del rifiuto della piattaforma, chiedi a un collaboratore con accesso Git locale approvato di tentare un push diretto innocuo verso **`main`** protetto e conserva la risposta del server. Segna il test di rifiuto come Bloccato quando l'accesso locale non è disponibile.

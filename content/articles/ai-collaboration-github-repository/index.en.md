@@ -129,7 +129,7 @@ Review the ownership change in a separate pull request. For the policy edit, rec
 | **Contributor submits a branch** | Proposal permitted |
 | **Contributor publishes directly** | Protected publication denied |
 | **One reviewer approves** | Merge blocked by review threshold |
-| **New commit follows review** | Fresh approval required |
+| **Proposed diff changes after approval** | The stale-review rule requires fresh approval |
 | **Sensitive file lacks owner coverage** | Repair before publication |
 
 **Use the contributor's browser session to inspect the route.** GitHub's web editor does not edit a protected **`main`** branch. A prompt to create a branch shows the supported browser route. It does not prove the server rejected a direct push. For platform-denial evidence, have a contributor with approved local Git access attempt a harmless direct push to protected **`main`** and retain the server response. Mark this denial test Blocked when local access is unavailable.

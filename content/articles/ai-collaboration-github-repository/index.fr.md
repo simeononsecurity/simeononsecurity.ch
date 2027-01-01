@@ -129,7 +129,7 @@ Examinez le changement de responsable dans une demande de fusion distincte. Pour
 | **Le contributeur soumet une branche** | Proposition autorisée |
 | **Le contributeur publie directement** | Publication protégée refusée |
 | **Un réviseur approuve** | Fusion bloquée par le seuil de revue |
-| **Un nouveau commit suit la revue** | Nouvelle approbation requise |
+| **Les différences de la proposition changent après approbation** | La règle de révocation impose une nouvelle approbation |
 | **Un fichier sensible n'a pas de couverture de propriétaire** | Réparer avant publication |
 
 **Utilisez la session navigateur du contributeur pour examiner le parcours.** L'éditeur web de GitHub ne modifie pas une branche **`main`** protégée. Une invite proposant de créer une branche montre le parcours navigateur pris en charge. Elle ne prouve pas que le serveur a rejeté un push direct. Pour obtenir une preuve de refus par la plateforme, demandez à un contributeur disposant d'un accès Git local approuvé d'essayer un push direct inoffensif vers **`main`** protégée et conservez la réponse du serveur. Marquez ce test de refus comme Bloqué lorsque l'accès local est indisponible.
