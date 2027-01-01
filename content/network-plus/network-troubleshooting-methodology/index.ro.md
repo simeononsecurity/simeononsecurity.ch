@@ -34,7 +34,7 @@ ______
 
 Odată ce ați adunat informațiile necesare, următorul pas este să **stabiliți o teorie a cauzei probabile**. Acest lucru implică luarea în considerare a mai multor abordări și utilizarea modelului **OSI** ca un cadru pentru depanare.
 
-Modelul **OSI (Open Systems Interconnection)** este un model conceptual care descrie modul în care diferite protocoale de rețea interacționează și permit comunicarea între dispozitive. Acesta este format din șapte straturi: **Fizic, legătură de date, rețea, transport, sesiune, prezentare și aplicație**. Analizând simptomele și identificând stratul care este afectat, puteți restrânge cauzele potențiale.
+Modelul **OSI (interconectarea sistemelor deschise)** este un model conceptual care descrie modul în care diferite protocoale de rețea interacționează și permit comunicarea între dispozitive. Acesta este format din șapte straturi: **Fizic, legătură de date, rețea, transport, sesiune, prezentare și aplicație**. Analizând simptomele și identificând stratul care este afectat, puteți restrânge cauzele potențiale.
 
 De exemplu, dacă problema este legată de conectivitatea la internet, aceasta ar putea fi cauzată de o problemă la nivelul **Rețea**, cum ar fi o adresare IP incorectă sau probleme de rutare. Utilizând modelul OSI, puteți elabora o teorie despre cauza probabilă și vă puteți concentra eforturile de depanare în consecință.
 

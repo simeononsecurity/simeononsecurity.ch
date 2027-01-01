@@ -20,7 +20,7 @@ Les principes fondamentaux de la mise en réseau jouent un rôle crucial dans le
 
 ## Aperçu du modèle OSI et des concepts d'encapsulation
 
-Le modèle **OSI (Open Systems Interconnection)** est un cadre conceptuel qui définit les fonctions d'un réseau en sept couches différentes. Chaque couche a des responsabilités spécifiques et interagit avec les couches supérieures et inférieures. Il est essentiel de comprendre le modèle OSI pour comprendre comment les données sont transmises et traitées sur un réseau.
+Le modèle **OSI (interconnexion de systèmes ouverts)** est un cadre conceptuel qui définit les fonctions d'un réseau en sept couches différentes. Chaque couche a des responsabilités spécifiques et interagit avec les couches supérieures et inférieures. Il est essentiel de comprendre le modèle OSI pour comprendre comment les données sont transmises et traitées sur un réseau.
 
 ### Couches du modèle OSI
 

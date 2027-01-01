@@ -20,7 +20,7 @@ Podstawy sieci odgrywają kluczową rolę w dzisiejszym połączonym świecie. N
 
 ## Przegląd modelu OSI i koncepcji enkapsulacji
 
-Model **OSI (Open Systems Interconnection)** to ramy koncepcyjne, które definiują funkcje sieci w siedmiu różnych warstwach. Każda warstwa ma określone obowiązki i współdziała z warstwami powyżej i poniżej. Zrozumienie modelu OSI jest niezbędne do zrozumienia, w jaki sposób dane są przesyłane i przetwarzane w sieci.
+Model **OSI (współdziałanie systemów otwartych)** to ramy koncepcyjne, które definiują funkcje sieci w siedmiu różnych warstwach. Każda warstwa ma określone obowiązki i współdziała z warstwami powyżej i poniżej. Zrozumienie modelu OSI jest niezbędne do zrozumienia, w jaki sposób dane są przesyłane i przetwarzane w sieci.
 
 ### Warstwy modelu OSI
 

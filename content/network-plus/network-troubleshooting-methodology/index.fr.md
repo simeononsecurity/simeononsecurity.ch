@@ -34,7 +34,7 @@ ______
 
 Une fois que vous avez rassemblé les informations nécessaires, l'étape suivante consiste à **établir une théorie de la cause probable**. Cela implique d'envisager plusieurs approches et d'utiliser le modèle **OSI** comme cadre de dépannage.
 
-Le modèle **OSI (Open Systems Interconnection)** est un modèle conceptuel qui décrit comment les différents protocoles de réseau interagissent et permettent la communication entre les appareils. Il se compose de sept couches : **Physique, Liaison de données, Réseau, Transport, Session, Présentation et Application**. En analysant les symptômes et en identifiant la couche affectée, vous pouvez réduire les causes potentielles.
+Le modèle **OSI (interconnexion de systèmes ouverts)** est un modèle conceptuel qui décrit comment les différents protocoles de réseau interagissent et permettent la communication entre les appareils. Il se compose de sept couches : **Physique, Liaison de données, Réseau, Transport, Session, Présentation et Application**. En analysant les symptômes et en identifiant la couche affectée, vous pouvez réduire les causes potentielles.
 
 Par exemple, si le problème est lié à la connectivité internet, il peut être causé par un problème au niveau de la couche **Réseau**, tel qu'un adressage IP incorrect ou des problèmes de routage. En utilisant le modèle OSI, vous pouvez élaborer une théorie sur la cause probable et concentrer vos efforts de dépannage en conséquence.
 

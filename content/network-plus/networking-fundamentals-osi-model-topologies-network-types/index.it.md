@@ -20,7 +20,7 @@ I fondamenti della rete svolgono un ruolo cruciale nel mondo interconnesso di og
 
 ## Panoramica del modello OSI e dei concetti di incapsulamento
 
-Il **modello OSI (Open Systems Interconnection)** è un quadro concettuale che definisce le funzioni di una rete in sette diversi livelli. Ogni livello ha responsabilità specifiche e interagisce con i livelli superiori e inferiori. La comprensione del modello OSI è essenziale per capire come i dati vengono trasmessi ed elaborati attraverso una rete.
+Il **modello OSI (interconnessione di sistemi aperti)** è un quadro concettuale che definisce le funzioni di una rete in sette diversi livelli. Ogni livello ha responsabilità specifiche e interagisce con i livelli superiori e inferiori. La comprensione del modello OSI è essenziale per capire come i dati vengono trasmessi ed elaborati attraverso una rete.
 
 ### Livelli del modello OSI
 

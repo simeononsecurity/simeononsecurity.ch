@@ -20,7 +20,7 @@ In der vernetzten Welt von heute spielen die Grundlagen der Vernetzung eine ents
 
 ## Überblick über das OSI-Modell und Verkapselungskonzepte
 
-Das **OSI (Open Systems Interconnection)-Modell** ist ein konzeptioneller Rahmen, der die Funktionen eines Netzwerks in sieben verschiedenen Schichten definiert. Jede Schicht hat spezifische Verantwortlichkeiten und interagiert mit den darüber und darunter liegenden Schichten. Das Verständnis des OSI-Modells ist wichtig, um zu verstehen, wie Daten über ein Netzwerk übertragen und verarbeitet werden.
+Das **OSI-Modell (Verbindung offener Systeme)** ist ein konzeptioneller Rahmen, der die Funktionen eines Netzwerks in sieben verschiedenen Schichten definiert. Jede Schicht hat spezifische Verantwortlichkeiten und interagiert mit den darüber und darunter liegenden Schichten. Das Verständnis des OSI-Modells ist wichtig, um zu verstehen, wie Daten über ein Netzwerk übertragen und verarbeitet werden.
 
 ### OSI-Modell-Schichten
 

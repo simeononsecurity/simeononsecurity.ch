@@ -20,7 +20,7 @@ Netwerkfundamenten spelen een cruciale rol in de onderling verbonden wereld van 
 
 ## Overzicht van het OSI-model en inkapselingsconcepten
 
-Het **OSI (Open Systems Interconnection) model** is een conceptueel raamwerk dat de functies van een netwerk definieert in zeven verschillende lagen. Elke laag heeft specifieke verantwoordelijkheden en interageert met de lagen erboven en eronder. Inzicht in het OSI-model is essentieel om te begrijpen hoe gegevens over een netwerk worden verzonden en verwerkt.
+Het **OSI-model (onderlinge verbinding van open systemen)** is een conceptueel raamwerk dat de functies van een netwerk definieert in zeven verschillende lagen. Elke laag heeft specifieke verantwoordelijkheden en interageert met de lagen erboven en eronder. Inzicht in het OSI-model is essentieel om te begrijpen hoe gegevens over een netwerk worden verzonden en verwerkt.
 
 ### OSI Model Lagen
 

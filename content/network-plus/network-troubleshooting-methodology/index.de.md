@@ -34,7 +34,7 @@ ______
 
 Sobald Sie die notwendigen Informationen gesammelt haben, besteht der nächste Schritt darin, eine **Theorie der wahrscheinlichen Ursache** aufzustellen. Dazu müssen Sie mehrere Ansätze in Betracht ziehen und das **OSI-Modell** als Rahmen für die Fehlersuche verwenden.
 
-Das **OSI-Modell (Open Systems Interconnection)** ist ein konzeptionelles Modell, das beschreibt, wie verschiedene Netzwerkprotokolle zusammenwirken und die Kommunikation zwischen Geräten ermöglichen. Es besteht aus sieben Schichten: **Physikalisch, Datenverbindung, Netzwerk, Transport, Sitzung, Präsentation und Anwendung**. Durch die Analyse der Symptome und die Feststellung, welche Schicht betroffen ist, können Sie die möglichen Ursachen eingrenzen.
+Das **OSI-Modell (Verbindung offener Systeme)** ist ein konzeptionelles Modell, das beschreibt, wie verschiedene Netzwerkprotokolle zusammenwirken und die Kommunikation zwischen Geräten ermöglichen. Es besteht aus sieben Schichten: **Physikalisch, Datenverbindung, Netzwerk, Transport, Sitzung, Präsentation und Anwendung**. Durch die Analyse der Symptome und die Feststellung, welche Schicht betroffen ist, können Sie die möglichen Ursachen eingrenzen.
 
 Wenn das Problem beispielsweise mit der Internetkonnektivität zusammenhängt, könnte es durch ein Problem auf der **Netzwerkebene** verursacht werden, z. B. durch eine falsche IP-Adressierung oder Routing-Probleme. Mithilfe des OSI-Modells können Sie eine Theorie über die wahrscheinliche Ursache entwickeln und Ihre Bemühungen zur Fehlerbehebung entsprechend ausrichten.
 

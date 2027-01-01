@@ -20,7 +20,7 @@ Bazele rețelelor joacă un rol crucial în lumea interconectată de astăzi. Fi
 
 ## Prezentare generală a modelului OSI și a conceptelor de încapsulare
 
-Modelul **OSI (Open Systems Interconnection)** este un cadru conceptual care definește funcțiile unei rețele în șapte straturi diferite. Fiecare strat are responsabilități specifice și interacționează cu straturile de deasupra și de sub el. Înțelegerea modelului OSI este esențială pentru a înțelege modul în care sunt transmise și procesate datele într-o rețea.
+Modelul **OSI (interconectarea sistemelor deschise)** este un cadru conceptual care definește funcțiile unei rețele în șapte straturi diferite. Fiecare strat are responsabilități specifice și interacționează cu straturile de deasupra și de sub el. Înțelegerea modelului OSI este esențială pentru a înțelege modul în care sunt transmise și procesate datele într-o rețea.
 
 ### Modelul OSI Straturi
 

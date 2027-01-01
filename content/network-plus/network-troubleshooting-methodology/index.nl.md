@@ -34,7 +34,7 @@ ______
 
 Als u de benodigde informatie hebt verzameld, is de volgende stap het **vaststellen van een theorie over de waarschijnlijke oorzaak**. Hierbij worden meerdere benaderingen overwogen en wordt het **OSI-model** gebruikt als raamwerk voor probleemoplossing.
 
-Het **OSI-model (Open Systems Interconnection)** is een conceptueel model dat beschrijft hoe verschillende netwerkprotocollen op elkaar inwerken en communicatie tussen apparaten mogelijk maken. Het bestaat uit zeven lagen: **Fysiek, Data Link, Netwerk, Transport, Sessie, Presentatie en Applicatie**. Door de symptomen te analyseren en vast te stellen welke laag is aangetast, kunt u de mogelijke oorzaken beperken.
+Het **OSI-model (onderlinge verbinding van open systemen)** is een conceptueel model dat beschrijft hoe verschillende netwerkprotocollen op elkaar inwerken en communicatie tussen apparaten mogelijk maken. Het bestaat uit zeven lagen: **Fysiek, Data Link, Netwerk, Transport, Sessie, Presentatie en Applicatie**. Door de symptomen te analyseren en vast te stellen welke laag is aangetast, kunt u de mogelijke oorzaken beperken.
 
 Als het probleem bijvoorbeeld te maken heeft met internetconnectiviteit, kan het worden veroorzaakt door een probleem op de laag **Netwerk**, zoals onjuiste IP-adressering of routeringsproblemen. Door het OSI-model te gebruiken, kunt u een theorie ontwikkelen over de waarschijnlijke oorzaak en uw inspanningen voor probleemoplossing daarop richten.
 

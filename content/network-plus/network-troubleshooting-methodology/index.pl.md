@@ -34,7 +34,7 @@ ______
 
 Po zebraniu niezbędnych informacji, następnym krokiem jest **ustalenie teorii prawdopodobnej przyczyny**. Wiąże się to z rozważeniem wielu podejść i wykorzystaniem **modelu OSI** jako ramy do rozwiązywania problemów.
 
-Model **OSI (Open Systems Interconnection)** to model koncepcyjny, który opisuje, w jaki sposób różne protokoły sieciowe współdziałają i umożliwiają komunikację między urządzeniami. Składa się on z siedmiu warstw: **fizycznej, łącza danych, sieci, transportu, sesji, prezentacji i aplikacji**. Analizując objawy i identyfikując, która warstwa jest dotknięta, można zawęzić potencjalne przyczyny.
+Model **OSI (współdziałanie systemów otwartych)** to model koncepcyjny, który opisuje, w jaki sposób różne protokoły sieciowe współdziałają i umożliwiają komunikację między urządzeniami. Składa się on z siedmiu warstw: **fizycznej, łącza danych, sieci, transportu, sesji, prezentacji i aplikacji**. Analizując objawy i identyfikując, która warstwa jest dotknięta, można zawęzić potencjalne przyczyny.
 
 Na przykład, jeśli problem jest związany z łącznością internetową, może być spowodowany przez problem w warstwie **Sieci**, taki jak nieprawidłowe adresowanie IP lub problemy z routingiem. Korzystając z modelu OSI, można opracować teorię na temat prawdopodobnej przyczyny i odpowiednio skoncentrować wysiłki związane z rozwiązywaniem problemów.
 

@@ -34,7 +34,7 @@ ______
 
 Una volta raccolte le informazioni necessarie, il passo successivo è quello di **stabilire una teoria della causa probabile**. Ciò comporta la considerazione di più approcci e l'utilizzo del **modelloOSI** come quadro di riferimento per la risoluzione dei problemi.
 
-Il modello **OSI (Open Systems Interconnection)** è un modello concettuale che descrive come i diversi protocolli di rete interagiscono e consentono la comunicazione tra i dispositivi. È composto da sette livelli: **Fisico, Data Link, Rete, Trasporto, Sessione, Presentazione e Applicazione**. Analizzando i sintomi e identificando il livello interessato, è possibile restringere le cause potenziali.
+Il modello **OSI (interconnessione di sistemi aperti)** è un modello concettuale che descrive come i diversi protocolli di rete interagiscono e consentono la comunicazione tra i dispositivi. È composto da sette livelli: **Fisico, Data Link, Rete, Trasporto, Sessione, Presentazione e Applicazione**. Analizzando i sintomi e identificando il livello interessato, è possibile restringere le cause potenziali.
 
 Ad esempio, se il problema è legato alla connettività Internet, potrebbe essere causato da un problema al livello **Rete**, come un indirizzamento IP errato o problemi di routing. Utilizzando il modello OSI, è possibile sviluppare una teoria sulla probabile causa e concentrare gli sforzi di risoluzione dei problemi di conseguenza.
 
