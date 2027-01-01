@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course and Defensive Verification Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Verify incidents, signed releases after a key compromise, and recovery evidence."
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Practice defensive verification of incidents, signing key recovery, and cryptographic advisory fixes."
 lastmod: 2027-01-01
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -269,6 +269,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - Apply cryptographic best practices including **key management, forward secrecy**, and algorithm selection
 - [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
+- [Verify a backported cryptographic fix](/ceh/cryptography-and-pki/#verify-a-backported-cryptographic-fix) by checking the distributor advisory, package origin, and deployed build
 - [Verify releases after a signing key compromise](/ceh/cryptography-and-pki/#verify-release-after-signing-key-compromise) by checking the replacement key and current policy on each install path
 - [Verify revocation and active sessions](/ceh/cryptography-and-pki/#verify-revocation-and-active-sessions) after a client key compromise
 - [Choose verification without sharing a signing secret](/ceh/cryptography-and-pki/#choose-verification-without-a-signing-secret) when an independent auditor must verify a release

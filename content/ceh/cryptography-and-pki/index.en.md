@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Verify Encryption, PKI, and Key Compromise Recovery"
+title: "CEH v13: Encryption, PKI, and Cryptographic Advisory Response"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Verify CEH v13 encryption, recipient certificates, and release policy after a signing key compromise. Check disk recovery after key rotation."
+description: "Verify encryption, PKI, and signing key recovery for CEH v13. Match cryptographic advisories to deployed packages and verify remediation on each supported path."
 lastmod: 2027-01-01
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -161,6 +161,18 @@ A fictional advisory applies to release family `V7` when the service uses its le
 **Disposition.** Record the primary configuration as outside the affected condition at the time checked. Treat the standby as affected and withhold fallback approval. Leave recovery under investigation until its effective policy is observed. Ask the service owner to apply the approved policy and verify that approved imports still succeed and the disabled option stays unavailable after restart on each applicable path.
 
 **Evidence to retain.** Track the advisory revision, deployed release and policy revision, tested path, service response, and timestamp. Carry forward an exception only for the configuration supported by the evidence.
+
+### Verify an advisory fix backported by a distributor {#verify-a-backported-cryptographic-fix}
+
+A fictional upstream advisory lists release `7.4` as fixed. The distributor's advisory lists package `7.2-r9` as fixed for its supported release because the distributor backported the correction. An inventory rule flags every upstream version below `7.4`. Review the distributor advisory, package origin, and running build for each path before deciding which report to close.
+
+| Path | Supplied record | Decision |
+|---|---|---|
+| Managed service | The running worker comes from the distributor's signed `7.2-r9` package for the supported release. The service passes the vendor's verification check. | Close the finding for this path. Record which distributor advisory and exact package support the decision. |
+| Bundled service | The application reports upstream `7.2`. Its bundled library comes from the application vendor, whose advisory lists no fix for this build. | Keep the finding open. Ask the application owner for the vendor's approved update and repeat the service verification on the updated build. |
+| Recovery image | The image manifest lists `7.2-r9`, with no publisher or running service evidence. | Leave this path unverified. Confirm publisher and release family, then verify the running component after a recovery rehearsal. |
+
+**Close by path.** Attach the advisory revision, package origin, deployed release, running build, and check result. A distributor's backport applies to its identified package and release. [NIST SP 800-40 Rev. 4 on enterprise patch management](https://csrc.nist.gov/pubs/sp/800/40/r4/final) · [Red Hat guidance on security backports](https://access.redhat.com/security/updates/backporting)
 
 ### Verify releases after a signing key compromise {#verify-release-after-signing-key-compromise}
 
