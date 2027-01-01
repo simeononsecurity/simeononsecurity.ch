@@ -1,7 +1,7 @@
 ---
 title: "Controle de acesso eficaz: melhores práticas para a segurança de TI"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Saiba como proteger dados e sistemas confidenciais implementando medidas eficazes de controle de acesso no seu ambiente de TI."
@@ -45,7 +45,7 @@ Um controle de acesso eficaz exige uma abordagem abrangente com medidas físicas
 
 3. **Implemente controles lógicos**: Use senhas, autenticação biométrica e controle de acesso baseado em funções. Escolha as medidas de acordo com a avaliação de riscos.
 
-4. **Aplique políticas de senhas**: Senhas são uma forma comum de controle lógico. Adote políticas de [senhas fortes](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) que exijam senhas complexas e trocas regulares.
+4. **Aplique políticas de senhas**: Senhas são uma forma comum de controle lógico. Adote políticas de [senhas fortes](/articles/how-to-create-strong-passwords/). Exija senhas longas e compare-as com uma lista de valores fracos ou comprometidos conhecidos. As [orientações do NIST sobre senhas](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) exigem a troca diante de evidências de comprometimento e descartam trocas periódicas e combinações obrigatórias de caracteres.
 
 5. **Implemente autenticação multifator**: Ela exige mais de um fator para verificar a identidade, como uma senha e uma impressão digital, ou um cartão inteligente e um PIN. É uma maneira eficaz de aumentar a segurança do ambiente de TI.
 
@@ -70,6 +70,18 @@ Gerenciar o controle de acesso pode ser complexo e exige atenção contínua par
 4. **Teste os controles regularmente**: Faça testes de intrusão, avaliações de vulnerabilidades e outros testes para identificar possíveis pontos fracos.
 
 5. **Limite o acesso privilegiado**: Esse é o nível mais alto de acesso em um ambiente de TI. Restrinja-o a quem precisa dele para exercer suas funções. Conceda-o somente quando necessário e não o compartilhe entre vários usuários.
+
+______
+
+## Ensaie uma mudança de função
+
+Uma pessoa passa do suporte para o faturamento. Use uma **planilha em branco** e a fatura fictícia `INV-104`. Atribua primeiro as permissões às funções conforme a [explicação do NIST sobre controle de acesso baseado em funções](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Escreva as regras.** O suporte consulta a situação da fatura. O faturamento consulta a situação e altera o endereço de cobrança. Sem essas funções, nenhuma das duas ações é permitida.
+2. **Registre o estado inicial.** Com a função de suporte, registre uma consulta autorizada e uma alteração negada. Na planilha, atribua a função de faturamento e retire a de suporte. Registre as duas ações.
+3. **Verifique a nova atribuição.** A função de faturamento sozinha deve permitir as duas ações. Retire a função e repita as duas verificações. Espere duas negativas. Confira o histórico de funções separadamente, pois alterar o endereço não comprova a retirada da função anterior.
+
+O **resultado esperado** é um registro com seis decisões e um histórico indicando suporte, faturamento e, por fim, nenhuma função. Se alguma ação continuar permitida, verifique permissões diretas ou herdadas de grupos. Repita o teste em uma sessão nova, em um ambiente de testes autorizado, para descobrir se a sessão anterior reteve o acesso. Mantenha a divergência em aberto até documentar as negativas previstas e a retirada da função.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Effectieve toegangscontrole: Beste praktijken voor IT-beveiliging"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Leer hoe je gevoelige gegevens en systemen kunt beschermen door effectieve toegangscontrolemaatregelen te implementeren voor je IT-omgeving."
@@ -45,7 +45,7 @@ Het implementeren van effectieve toegangscontrole vereist een uitgebreide aanpak
 
 3. **Logische controles** implementeren: Logische controles zijn een essentieel onderdeel van toegangscontrole. Dit omvat maatregelen zoals wachtwoorden, biometrische verificatie en toegangscontrole op basis van rollen. Logische controles moeten worden geïmplementeerd op basis van de resultaten van uw risicobeoordeling.
 
-4. **Verplicht wachtwoordbeleid**: Wachtwoorden zijn een veelgebruikte vorm van logische toegangscontrole. Om ervoor te zorgen dat wachtwoorden effectief zijn, moeten bedrijven een sterk wachtwoordbeleid handhaven. Het wachtwoordbeleid moet gebruikers verplichten om [sterke wachtwoorden](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) aan te maken en deze regelmatig te wijzigen.
+4. **Verplicht wachtwoordbeleid**: Wachtwoorden zijn een veelgebruikte vorm van logische toegangscontrole. Om ervoor te zorgen dat wachtwoorden effectief zijn, moeten bedrijven een sterk wachtwoordbeleid handhaven. Vereis lange, [sterke wachtwoorden](/articles/how-to-create-strong-passwords/) en controleer ze op bekende zwakke of gelekte waarden. De [NIST-richtlijnen voor wachtwoorden](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) schrijven een wijziging voor bij aanwijzingen voor compromittering en sluiten periodieke wijzigingen en verplichte tekencombinaties uit.
 
 5. **Implementeer Multi-Factor Authenticatie**: Multi-factor authenticatie is een effectieve manier om de beveiliging van uw IT-omgeving te verhogen. Bij multifactorauthenticatie moeten gebruikers meer dan één vorm van authenticatie opgeven, zoals een wachtwoord en een vingerafdruk of een smartcard en een pincode.
 
@@ -61,7 +61,7 @@ ______
 
 Het beheren van toegangscontrole kan een complex proces zijn en het vereist voortdurende aandacht om ervoor te zorgen dat toegangscontrolemaatregelen effectief zijn. Hier volgen enkele tips voor het beheren van toegangscontrole in uw IT-omgeving:
 
-1. **Train medewerkers**: Toegangscontrole is alleen effectief als werknemers begrijpen hoe ze het correct moeten gebruiken. Bedrijven moeten regelmatig trainingen geven over toegangscontrolemaatregelen, wachtwoordbeleid en andere best practices op het gebied van beveiliging.
+1. **Train medewerkers**: Toegangscontrole is alleen effectief als werknemers begrijpen hoe ze het correct moeten gebruiken. Bedrijven moeten regelmatig trainingen geven over toegangscontrolemaatregelen, wachtwoordbeleid en andere beproefde werkwijzen op het gebied van beveiliging.
 
 2. **Monitor activiteit**: Het monitoren van gebruikersactiviteiten is essentieel voor het detecteren van potentiële beveiligingsincidenten. Bedrijven moeten monitoringtools implementeren waarmee ze gebruikersactiviteiten kunnen monitoren en verdacht gedrag kunnen detecteren.
 
@@ -70,6 +70,18 @@ Het beheren van toegangscontrole kan een complex proces zijn en het vereist voor
 4. **Test toegangscontroles regelmatig**: Toegangscontroles moeten regelmatig worden getest om ervoor te zorgen dat ze effectief zijn. Bedrijven moeten penetratietests, kwetsbaarheidsbeoordelingen en andere tests uitvoeren om mogelijke zwakke plekken in hun toegangscontroles te identificeren.
 
 5. **Beperk Bevoorrechte toegang**: Bevoorrechte toegang is het hoogste toegangsniveau in een IT-omgeving en mag alleen worden beperkt tot gebruikers die deze toegang nodig hebben om hun taken uit te voeren. Bedrijven moeten maatregelen implementeren om ervoor te zorgen dat bevoorrechte toegang alleen wordt verleend wanneer dat nodig is en niet wordt gedeeld door meerdere gebruikers.
+
+______
+
+## Oefen een rolwijziging
+
+Een medewerker gaat van de helpdesk naar facturatie. Gebruik een **leeg werkblad** en de fictieve factuur `INV-104`. Koppel rechten eerst aan rollen volgens de [NIST-uitleg over rolgebaseerde toegangscontrole](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Schrijf de regels op.** De helpdesk leest de factuurstatus. Facturatie leest de status en wijzigt het factuuradres. Zonder een van beide rollen zijn beide handelingen verboden.
+2. **Leg de beginsituatie vast.** Noteer met de helpdeskrol een geslaagde inzage en een geweigerde adreswijziging. Voeg op het werkblad de facturatierol toe en verwijder de helpdeskrol. Leg beide acties vast.
+3. **Controleer de nieuwe toewijzing.** Met alleen de facturatierol moeten beide handelingen lukken. Verwijder deze rol en herhaal beide controles. Verwacht twee weigeringen. Controleer het rollenoverzicht apart. Een geslaagde adreswijziging bewijst niet dat de vorige rol is ingetrokken.
+
+Het **verwachte resultaat** is een overzicht van zes beslissingen en een rolgeschiedenis met helpdesk, facturatie en daarna geen rol. Controleer bij aanhoudende toegang of er rechtstreeks of via een groep rechten zijn toegekend. Herhaal de controle in een geautoriseerde testomgeving met een nieuwe sessie om te zien of de oude sessie nog toegang had. Houd de afwijking open tot zowel de weigeringen als het intrekken van de rol zijn aangetoond.
 
 ______
 

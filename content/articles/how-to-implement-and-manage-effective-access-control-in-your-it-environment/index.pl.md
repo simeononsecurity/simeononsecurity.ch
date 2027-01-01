@@ -1,7 +1,7 @@
 ---
 title: "Skuteczna kontrola dostępu: Najlepsze praktyki w zakresie bezpieczeństwa IT"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Dowiedz się, jak chronić wrażliwe dane i systemy, wdrażając skuteczne środki kontroli dostępu do środowiska IT."
@@ -45,7 +45,7 @@ Wdrożenie skutecznej kontroli dostępu wymaga kompleksowego podejścia, które 
 
 3. **Wdrożenie kontroli logicznych**: Kontrole logiczne są istotną częścią kontroli dostępu. Obejmują one takie środki, jak hasła, uwierzytelnianie biometryczne i kontrola dostępu oparta na rolach. Kontrole logiczne powinny być wdrażane w oparciu o wyniki oceny ryzyka.
 
-4. **Wdrożenie zasad dotyczących haseł**: Hasła są powszechną formą logicznej kontroli dostępu. Aby zapewnić skuteczność haseł, firmy powinny egzekwować silne zasady dotyczące haseł. Zasady dotyczące haseł powinny wymagać od użytkowników tworzenia [silnych i złożonych haseł](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) i ich regularnej zmiany.
+4. **Wdrożenie zasad dotyczących haseł**: Hasła są powszechną formą logicznej kontroli dostępu. Aby zapewnić skuteczność haseł, firmy powinny egzekwować silne zasady dotyczące haseł. Wymagaj długich i [silnych haseł](/articles/how-to-create-strong-passwords/) i porównuj je z listą znanych słabych lub ujawnionych wartości. [Wytyczne NIST dotyczące haseł](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) wymagają zmiany w razie dowodów przejęcia hasła oraz wykluczają okresową zmianę i obowiązkową mieszankę typów znaków.
 
 5. **Wdrożenie uwierzytelniania wieloskładnikowego**: Uwierzytelnianie wieloskładnikowe to skuteczny sposób na zwiększenie bezpieczeństwa środowiska IT. Uwierzytelnianie wieloskładnikowe wymaga od użytkowników podania więcej niż jednej formy uwierzytelniania, takiej jak hasło i odcisk palca lub karta inteligentna i kod PIN.
 
@@ -70,6 +70,18 @@ Zarządzanie kontrolą dostępu może być złożonym procesem i wymaga ciągłe
 4. **Regularne testowanie kontroli dostępu**: Kontrole dostępu powinny być regularnie testowane w celu zapewnienia ich skuteczności. Firmy powinny przeprowadzać testy penetracyjne, oceny podatności i inne testy w celu zidentyfikowania potencjalnych słabości kontroli dostępu.
 
 5. **Ograniczenie dostępu uprzywilejowanego**: Dostęp uprzywilejowany jest najwyższym poziomem dostępu w środowisku IT i powinien być ograniczony tylko do tych użytkowników, którzy potrzebują go do wykonywania swoich zadań. Firmy powinny wdrożyć środki zapewniające, że uprzywilejowany dostęp jest przyznawany tylko wtedy, gdy jest to konieczne i nie jest współdzielony przez wielu użytkowników.
+
+______
+
+## Przećwicz zmianę roli
+
+Pracownik przechodzi z pomocy technicznej do działu rozliczeń. Weź **pusty arkusz** i fikcyjną fakturę `INV-104`. Najpierw przypisz uprawnienia rolom według [opisu kontroli dostępu opartej na rolach opracowanego przez NIST](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Zapisz zasady.** Pomoc techniczna odczytuje stan faktury. Dział rozliczeń odczytuje stan i zmienia adres rozliczeniowy. Bez żadnej z tych ról obie operacje są zabronione.
+2. **Zapisz stan początkowy.** W roli pomocy technicznej zanotuj udany odczyt stanu i odmowę zmiany adresu. W arkuszu dodaj rolę rozliczeń i usuń rolę pomocy technicznej. Zapisz obie zmiany.
+3. **Sprawdź nowe przypisanie.** Sama rola rozliczeń powinna zezwalać na obie operacje. Usuń ją i powtórz oba testy. Oczekuj dwóch odmów. Oddzielnie sprawdź ewidencję ról. Udana zmiana adresu nie dowodzi usunięcia poprzedniej roli.
+
+**Oczekiwany wynik** to sześć decyzji i historia przypisań obejmująca pomoc techniczną, rozliczenia i wreszcie brak roli. Jeśli któraś operacja nadal się udaje, sprawdź uprawnienia bezpośrednie i odziedziczone z grup. W autoryzowanym środowisku testowym powtórz kontrolę w nowej sesji, by ustalić, czy poprzednia zachowała dostęp. Zamknij zgłoszenie dopiero po uzyskaniu dowodów oczekiwanych odmów i usunięcia roli.
 
 ______
 

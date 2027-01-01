@@ -1,7 +1,7 @@
 ---
 title: "Controlul eficient al accesului: bune practici pentru securitatea IT"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aflați cum să protejați datele și sistemele sensibile prin aplicarea unor măsuri eficiente de control al accesului în mediul dumneavoastră IT."
@@ -45,7 +45,7 @@ Controlul eficient al accesului necesită o abordare cuprinzătoare, care includ
 
 3. **Implementați controale logice**: Folosiți parole, autentificare biometrică și control al accesului bazat pe roluri. Stabiliți măsurile pe baza evaluării riscurilor.
 
-4. **Aplicați politici privind parolele**: Parolele sunt o formă obișnuită de control logic al accesului. Adoptați politici pentru [parole puternice](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) și cereți utilizatorilor să creeze parole complexe, pe care să le schimbe periodic.
+4. **Aplicați politici privind parolele**: Parolele sunt o formă obișnuită de control logic al accesului. Adoptați politici pentru [parole puternice](/articles/how-to-create-strong-passwords/). Cereți parole lungi și verificați-le în raport cu o listă de valori slabe sau compromise cunoscute. [Îndrumările NIST privind parolele](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) cer schimbarea în caz de dovezi ale compromiterii și exclud schimbările periodice și combinațiile obligatorii de caractere.
 
 5. **Implementați autentificarea multifactor**: Aceasta cere mai mult de un factor pentru verificarea identității, de exemplu o parolă și o amprentă sau un card inteligent și un PIN. Este o modalitate eficientă de a crește securitatea mediului IT.
 
@@ -70,6 +70,18 @@ Gestionarea controlului accesului poate fi complexă și necesită atenție cont
 4. **Testați periodic controalele**: Efectuați teste de penetrare, evaluări ale vulnerabilităților și alte teste pentru a identifica punctele slabe.
 
 5. **Limitați accesul privilegiat**: Acesta este cel mai înalt nivel de acces într-un mediu IT. Acordați-l doar utilizatorilor care au nevoie de el pentru sarcinile lor. Permiteți-l numai când este necesar și nu îl partajați între mai mulți utilizatori.
+
+______
+
+## Exersați schimbarea unui rol
+
+Un angajat trece de la asistență la facturare. Folosiți o **fișă de lucru goală** și factura fictivă `INV-104`. Atribuiți întâi permisiunile rolurilor, conform [prezentării NIST despre controlul accesului bazat pe roluri](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Scrieți regulile.** Asistența citește starea facturii. Facturarea citește starea și modifică adresa de facturare. În lipsa ambelor roluri, niciuna dintre acțiuni nu este permisă.
+2. **Notați starea inițială.** Cu rolul de asistență, înregistrați o citire reușită și o modificare refuzată. În fișă, adăugați rolul de facturare și eliminați rolul de asistență. Notați ambele modificări.
+3. **Verificați noua atribuire.** Rolul de facturare trebuie să permită singur ambele acțiuni. Eliminați-l și repetați ambele verificări. Așteptați două refuzuri. Verificați separat atribuirea rolurilor. Modificarea reușită a adresei nu dovedește eliminarea rolului anterior.
+
+**Rezultatul așteptat** este un registru cu șase decizii și un istoric cu rolul de asistență, rolul de facturare și, în final, niciun rol. Dacă o acțiune este încă permisă, verificați permisiunile directe și moștenite din grupuri. Într-un mediu de test autorizat, repetați verificarea cu o sesiune nouă pentru a afla dacă sesiunea veche a păstrat accesul. Păstrați neconcordanța deschisă până aveți dovezi atât pentru refuzurile așteptate, cât și pentru eliminarea rolului.
 
 ______
 

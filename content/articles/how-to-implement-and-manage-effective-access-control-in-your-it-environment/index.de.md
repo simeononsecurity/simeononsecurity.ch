@@ -1,7 +1,7 @@
 ---
 title: "Effektive Zugangskontrolle: Best Practices für die IT-Sicherheit"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Erfahren Sie, wie Sie sensible Daten und Systeme schützen können, indem Sie wirksame Maßnahmen zur Zugriffskontrolle in Ihrer IT-Umgebung implementieren."
@@ -45,7 +45,7 @@ Die Umsetzung einer wirksamen Zugangskontrolle erfordert einen umfassenden Ansat
 
 3. **Implementieren Sie logische Kontrollen**: Logische Kontrollen sind ein wesentlicher Bestandteil der Zugangskontrolle. Dazu gehören Maßnahmen wie Passwörter, biometrische Authentifizierung und rollenbasierte Zugangskontrolle. Logische Kontrollen sollten auf der Grundlage der Ergebnisse Ihrer Risikobewertung implementiert werden.
 
-4. **Durchsetzung von Passwortrichtlinien**: Passwörter sind eine gängige Form der logischen Zugangskontrolle. Um die Wirksamkeit von Passwörtern zu gewährleisten, sollten Unternehmen strenge Passwortrichtlinien durchsetzen. Passwortrichtlinien sollten die Benutzer dazu verpflichten, [starke Passwörter](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) zu erstellen und diese regelmäßig zu ändern.
+4. **Durchsetzung von Passwortrichtlinien**: Passwörter sind eine gängige Form der logischen Zugangskontrolle. Um die Wirksamkeit von Passwörtern zu gewährleisten, sollten Unternehmen strenge Passwortrichtlinien durchsetzen. Verlangen Sie [starke Passwörter](/articles/how-to-create-strong-passwords/) mit ausreichender Länge und gleichen Sie sie mit bekannten schwachen oder kompromittierten Werten ab. Die [NIST-Leitlinien für Passwörter](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) verlangen eine Änderung bei Hinweisen auf eine Kompromittierung und schließen routinemäßige Wechsel und vorgeschriebene Zeichenmischungen aus.
 
 5. **Implementieren Sie die Multi-Faktor-Authentifizierung**: Die Multi-Faktor-Authentifizierung ist ein wirksames Mittel, um die Sicherheit Ihrer IT-Umgebung zu erhöhen. Bei der Multi-Faktor-Authentifizierung müssen die Benutzer mehr als eine Form der Authentifizierung angeben, z. B. ein Passwort und einen Fingerabdruck oder eine Smartcard und eine PIN.
 
@@ -70,6 +70,18 @@ Die Verwaltung der Zugangskontrolle kann ein komplexer Prozess sein, der ständi
 4. **Regelmäßige Tests der Zugriffskontrollen**: Zugangskontrollen sollten regelmäßig getestet werden, um sicherzustellen, dass sie wirksam sind. Unternehmen sollten Penetrationstests, Schwachstellenbewertungen und andere Tests durchführen, um potenzielle Schwachstellen in ihren Zugangskontrollen zu ermitteln.
 
 5. **Beschränkung des privilegierten Zugriffs**: Privilegierter Zugriff ist die höchste Zugriffsstufe in einer IT-Umgebung und sollte nur denjenigen Benutzern gewährt werden, die ihn zur Erfüllung ihrer Aufgaben benötigen. Unternehmen sollten Maßnahmen ergreifen, um sicherzustellen, dass privilegierter Zugriff nur bei Bedarf gewährt wird und nicht von mehreren Benutzern gemeinsam genutzt wird.
+
+______
+
+## Einen Rollenwechsel erproben
+
+Eine Person wechselt vom technischen Support in die Abrechnung. Nutzen Sie ein **leeres Arbeitsblatt** und die fiktive Rechnung `INV-104`. Ordnen Sie die Berechtigungen zuerst Rollen zu. Eine Grundlage bietet die [NIST-Übersicht zur rollenbasierten Zugriffskontrolle](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Regeln festhalten.** Der Support liest den Rechnungsstatus. Die Abrechnung liest den Status und ändert die Rechnungsadresse. Ohne eine der beiden Rollen fehlen beide Berechtigungen.
+2. **Ausgangslage erfassen.** Halten Sie mit der Supportrolle den erfolgreichen Lesezugriff und die verweigerte Adressänderung fest. Fügen Sie im Arbeitsblatt die Abrechnungsrolle hinzu und entziehen Sie die Supportrolle. Dokumentieren Sie beides.
+3. **Neue Zuordnung prüfen.** Die Abrechnungsrolle allein soll beides erlauben. Entziehen Sie auch diese Rolle und wiederholen Sie beide Prüfungen. Erwartet werden zwei Verweigerungen. Prüfen Sie die Rollenzuordnung separat. Eine erfolgreiche Adressänderung belegt den Entzug der alten Rolle nicht.
+
+Das **erwartete Ergebnis** umfasst sechs Entscheidungen und einen Rollenverlauf von Support über Abrechnung bis zu keiner Rolle. Prüfen Sie bei weiter bestehendem Zugriff direkt erteilte oder über Gruppen geerbte Rechte. Wiederholen Sie die Prüfung in einer autorisierten Testumgebung mit einer neuen Sitzung, um verbliebene Rechte aus der alten Sitzung zu erkennen. Lassen Sie den Befund offen, bis beide erwarteten Verweigerungen und der Rollenentzug belegt sind.
 
 ______
 

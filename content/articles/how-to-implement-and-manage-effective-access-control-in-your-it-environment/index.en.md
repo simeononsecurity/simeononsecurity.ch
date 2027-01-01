@@ -1,7 +1,7 @@
 ---
 title: "Effective Access Control: Best Practices for IT Security"
 date: 2023-04-13
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn how to protect sensitive data and systems by implementing effective access control measures for your IT environment."
@@ -45,7 +45,7 @@ Implementing effective access control requires a comprehensive approach that inc
 
 3. **Implement Logical Controls**: Logical controls are an essential part of access control. This includes measures such as passwords, biometric authentication, and role-based access control. Logical controls should be implemented based on the results of your risk assessment.
 
-4. **Enforce Password Policies**: Passwords are a common form of logical access control. To ensure that passwords are effective, businesses should enforce [strong password](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) policies. Password policies should require users to create strong, complex passwords and to change them regularly.
+4. **Enforce Password Policies**: Passwords are a common form of logical access control. To ensure that passwords are effective, businesses should enforce [strong password](/articles/how-to-create-strong-passwords/) policies. Require long passwords and screen them against known weak or compromised values. The [NIST password guidance](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) calls for a change when there is evidence of compromise and rules out scheduled rotation and mandatory character mixtures.
 
 5. **Implement Multi-Factor Authentication**: Multi-factor authentication is an effective way to increase the security of your IT environment. Multi-factor authentication requires users to provide more than one form of authentication, such as a password and a fingerprint or a smart card and a PIN.
 
@@ -70,6 +70,18 @@ Managing access control can be a complex process, and it requires ongoing attent
 4. **Regularly Test Access Controls**: Access controls should be regularly tested to ensure that they're effective. Businesses should conduct penetration testing, vulnerability assessments, and other tests to identify potential weaknesses in their access controls.
 
 5. **Limit Privileged Access**: Privileged access is the highest level of access in an IT environment, and it should be limited only to those users who require it to perform their job functions. Businesses should implement measures to ensure that privileged access is granted only when necessary and not shared among multiple users.
+
+______
+
+## Rehearse a Role Change
+
+A help-desk employee moves to billing. Use a **blank worksheet** and the fictional invoice `INV-104`. Assign permissions to roles first, as described in [NIST's role-based access control overview](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Write the rules.** Help desk reads invoice status. Billing reads status and edits the billing address. A user without either role has neither permission.
+2. **Record the baseline.** With help desk assigned, record a successful status read and a denied address edit. Add billing and remove help desk in the worksheet. Record both actions.
+3. **Check the new assignment.** Billing alone should allow both actions. Remove billing and repeat both checks. Expect two denials. Verify the membership record separately, since a successful billing edit gives no evidence about whether the old role was removed.
+
+The **expected result** is a record of six decisions and a membership history showing help desk, billing, then no role. If either action still passes after removal, check for a direct grant or inherited group. In an authorized test environment, repeat with a fresh session to check whether the old session retained access. Keep the discrepancy open until the expected denials and role removal both appear in the evidence.
 
 ______
 

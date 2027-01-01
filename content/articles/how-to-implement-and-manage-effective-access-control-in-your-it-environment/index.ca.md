@@ -1,7 +1,7 @@
 ---
 title: "Control d’accés eficaç: bones pràctiques per a la seguretat informàtica"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Apreneu a protegir les dades i els sistemes sensibles mitjançant mesures eficaces de control d’accés per al vostre entorn informàtic."
@@ -45,7 +45,7 @@ Un control d’accés eficaç requereix un enfocament integral que combini mesur
 
 3. **Implanteu controls lògics**: Feu servir contrasenyes, autenticació biomètrica i control d’accés basat en rols. Trieu les mesures d’acord amb l’avaluació de riscos.
 
-4. **Apliqueu polítiques de contrasenyes**: Les contrasenyes són un mètode habitual de control lògic. Establiu polítiques de [contrasenyes segures](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) que exigeixin contrasenyes complexes i que es canviïn periòdicament.
+4. **Apliqueu polítiques de contrasenyes**: Les contrasenyes són un mètode habitual de control lògic. Establiu polítiques de [contrasenyes segures](/articles/how-to-create-strong-passwords/). Exigiu contrasenyes llargues i compareu-les amb una llista de valors febles o compromesos coneguts. La [guia de contrasenyes del NIST](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) indica que cal exigir un canvi si hi ha indicis que la contrasenya està compromesa i descarta els canvis programats i les combinacions de caràcters obligatòries.
 
 5. **Implanteu l’autenticació multifactor**: Aquest mètode demana més d’un factor per verificar la identitat, com ara una contrasenya i una empremta digital, o una targeta intel·ligent i un PIN. És una manera eficaç d’augmentar la seguretat de l’entorn informàtic.
 
@@ -70,6 +70,18 @@ La gestió del control d’accés pot ser complexa i requereix atenció continua
 4. **Poseu a prova els controls periòdicament**: Feu proves de penetració, avaluacions de vulnerabilitats i altres proves per detectar possibles punts febles.
 
 5. **Limiteu l’accés privilegiat**: L’accés privilegiat és el nivell més alt d’accés en un entorn informàtic. Reserveu-lo per als usuaris que el necessiten per fer la seva feina. Concediu-lo només quan calgui i no el compartiu entre diversos usuaris.
+
+______
+
+## Assageu un canvi de rol
+
+Una persona del servei de suport passa a facturació. Feu servir un **full de treball en blanc** i la factura fictícia `INV-104`. Assignar els permisos primer als rols segueix el [model de control d’accés basat en rols del NIST](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Escriviu les regles.** Suport consulta l’estat de la factura. Facturació consulta l’estat i edita l’adreça de facturació. Sense cap d’aquests rols, no hi ha cap dels dos permisos.
+2. **Anoteu la situació inicial.** Amb el rol de suport, registreu una consulta correcta i una edició denegada. Afegiu el rol de facturació i retireu el de suport al full. Anoteu tots dos canvis.
+3. **Comproveu l’assignació nova.** El rol de facturació ha de permetre totes dues accions. Retireu-lo i repetiu les dues proves. Espereu dues denegacions. Verifiqueu l’historial de rols per separat, perquè editar l’adreça amb èxit no demostra que s’hagi retirat el rol anterior.
+
+El **resultat esperat** és un registre de sis decisions i un historial que mostra suport, facturació i finalment cap rol. Si encara es permet alguna acció després de la retirada, examineu els permisos directes i els heretats d’un grup. Repetiu la prova en una sessió nova dins d’un entorn de proves autoritzat per detectar permisos retinguts per la sessió anterior. Manteniu la incidència oberta fins que constin les denegacions esperades i la retirada del rol.
 
 ______
 

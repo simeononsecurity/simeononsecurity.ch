@@ -1,7 +1,7 @@
 ---
 title: "Contrôle d'accès efficace : Bonnes pratiques pour la sécurité informatique"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Apprenez à protéger les données et les systèmes sensibles en mettant en œuvre des mesures de contrôle d'accès efficaces pour votre environnement informatique."
@@ -45,7 +45,7 @@ La mise en œuvre d'un contrôle d'accès efficace nécessite une approche globa
 
 3. **Mettre en œuvre les contrôles logiques** : Les contrôles logiques sont un élément essentiel du contrôle d'accès. Ils comprennent des mesures telles que les mots de passe, l'authentification biométrique et le contrôle d'accès basé sur les rôles. Les contrôles logiques doivent être mis en œuvre en fonction des résultats de l'évaluation des risques.
 
-4. **Appliquer les politiques relatives aux mots de passe** : Les mots de passe sont une forme courante de contrôle d'accès logique. Pour garantir l'efficacité des mots de passe, les entreprises doivent mettre en œuvre des politiques de mot de passe strictes. Ces politiques doivent exiger des utilisateurs qu'ils créent [mots de passe forts](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) et complexes et qu'ils les changent régulièrement.
+4. **Appliquer les politiques relatives aux mots de passe** : Les mots de passe sont une forme courante de contrôle d'accès logique. Pour garantir l'efficacité des mots de passe, les entreprises doivent mettre en œuvre des politiques de mot de passe strictes. Exigez des [mots de passe robustes](/articles/how-to-create-strong-passwords/) et longs, puis comparez-les aux valeurs faibles ou compromises connues. Les [recommandations du NIST sur les mots de passe](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) prévoient un changement en présence d’indices de compromission et excluent le renouvellement périodique et les mélanges de caractères imposés.
 
 5. **Mettre en œuvre l'authentification multifactorielle** : L'authentification multifactorielle est un moyen efficace de renforcer la sécurité de votre environnement informatique. L'authentification multifactorielle exige des utilisateurs qu'ils fournissent plus d'une forme d'authentification, comme un mot de passe et une empreinte digitale ou une carte à puce et un code PIN.
 
@@ -70,6 +70,18 @@ La gestion du contrôle d'accès peut être un processus complexe et nécessite 
 4. **Tester régulièrement les contrôles d'accès** : Les contrôles d'accès doivent être testés régulièrement pour s'assurer de leur efficacité. Les entreprises doivent effectuer des tests de pénétration, des évaluations de vulnérabilité et d'autres tests pour identifier les faiblesses potentielles de leurs contrôles d'accès.
 
 5. **Limiter les accès privilégiés** : L'accès privilégié est le niveau d'accès le plus élevé dans un environnement informatique, et il doit être limité aux seuls utilisateurs qui en ont besoin pour exercer leurs fonctions. Les entreprises doivent mettre en œuvre des mesures visant à garantir que l'accès privilégié n'est accordé qu'en cas de nécessité et qu'il n'est pas partagé entre plusieurs utilisateurs.
+
+______
+
+## Simuler un changement de rôle
+
+Une personne quitte l’assistance pour la facturation. Utilisez une **feuille de travail vierge** et la facture fictive `INV-104`. Attribuez d’abord les autorisations aux rôles, selon la [présentation du contrôle d’accès par rôle du NIST](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Écrivez les règles.** L’assistance consulte l’état de la facture. La facturation consulte cet état et modifie l’adresse de facturation. Sans l’un de ces rôles, les deux actions sont refusées.
+2. **Consignez l’état initial.** Avec le rôle d’assistance, notez une consultation autorisée et une modification refusée. Sur la feuille, ajoutez le rôle de facturation et retirez celui d’assistance. Consignez les deux changements.
+3. **Vérifiez la nouvelle attribution.** Le rôle de facturation seul doit permettre les deux actions. Retirez-le et répétez les deux tests. Attendez deux refus. Contrôlez séparément l’historique des rôles. Une modification réussie ne prouve pas le retrait de l’ancien rôle.
+
+Le **résultat attendu** comprend six décisions et un historique indiquant le rôle d’assistance, puis celui de facturation, puis aucun rôle. Si une action reste autorisée après le retrait, vérifiez les droits directs ou hérités d’un groupe. Dans un environnement de test autorisé, répétez le contrôle dans une nouvelle session pour savoir si l’ancienne conserve des droits. Gardez l’écart ouvert jusqu’à disposer des preuves des refus attendus et du retrait du rôle.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Control de acceso eficaz: Buenas prácticas para la seguridad informática"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprenda a proteger los datos y sistemas confidenciales aplicando medidas eficaces de control de acceso a su entorno informático."
@@ -45,7 +45,7 @@ La implantación de un control de acceso eficaz requiere un enfoque global que i
 
 3. **Implantar controles lógicos**: Los controles lógicos son una parte esencial del control de acceso. Esto incluye medidas como contraseñas, autenticación biométrica y control de acceso basado en roles. Los controles lógicos deben implantarse en función de los resultados de su evaluación de riesgos.
 
-4. **Aplicar políticas de contraseñas**: Las contraseñas son una forma común de control de acceso lógico. Para asegurar que las contraseñas son efectivas, las empresas deben aplicar políticas de [contraseñas seguras](https://simeononsecurity.com/articles/how-to-create-strong-passwords/). Las políticas de contraseñas deben exigir a los usuarios que creen contraseñas fuertes y complejas y que las cambien con regularidad.
+4. **Aplicar políticas de contraseñas**: Las contraseñas son una forma común de control de acceso lógico. Para asegurar que las contraseñas son efectivas, las empresas deben aplicar políticas de [contraseñas seguras](/articles/how-to-create-strong-passwords/). Exige contraseñas largas y compáralas con una lista de valores débiles o comprometidos conocidos. Las [directrices del NIST sobre contraseñas](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) indican que se debe exigir un cambio si hay indicios de que la contraseña está comprometida y descartan los cambios programados y las combinaciones obligatorias de caracteres.
 
 5. **Implantar la autenticación multifactor**: La autenticación multifactor es una forma eficaz de aumentar la seguridad de su entorno de TI. La autenticación multifactor requiere que los usuarios proporcionen más de una forma de autenticación, como una contraseña y una huella dactilar o una tarjeta inteligente y un PIN.
 
@@ -70,6 +70,18 @@ La gestión del control de acceso puede ser un proceso complejo y requiere una a
 4. **Probar periódicamente los controles de acceso**: Los controles de acceso deben probarse regularmente para garantizar su eficacia. Las empresas deben realizar pruebas de penetración, evaluaciones de vulnerabilidad y otras pruebas para identificar posibles puntos débiles en sus controles de acceso.
 
 5. **Limitar el acceso con privilegios**: El acceso privilegiado es el nivel más alto de acceso en un entorno de TI, y debe limitarse sólo a aquellos usuarios que lo requieran para realizar sus funciones de trabajo. Las empresas deben aplicar medidas para garantizar que el acceso privilegiado se conceda sólo cuando sea necesario y no se comparta entre varios usuarios.
+
+______
+
+## Ensaya un cambio de rol
+
+Una persona pasa de soporte a facturación. Usa una **hoja de trabajo en blanco** y la factura ficticia `INV-104`. Asigna primero los permisos a los roles según la [introducción del NIST al control de acceso basado en roles](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Escribe las reglas.** Soporte consulta el estado de la factura. Facturación consulta el estado y edita la dirección de facturación. Sin ninguno de los dos roles, no se permite ninguna acción.
+2. **Registra el punto de partida.** Con el rol de soporte, anota una consulta permitida y una edición denegada. En la hoja, añade el rol de facturación y retira el de soporte. Registra ambos cambios.
+3. **Comprueba la nueva asignación.** El rol de facturación por sí solo debería permitir ambas acciones. Retíralo y repite las dos pruebas. Espera dos denegaciones. Comprueba el historial de roles por separado, porque editar la dirección no demuestra que se haya retirado el rol anterior.
+
+El **resultado esperado** es un registro de seis decisiones y un historial con el rol de soporte, luego el de facturación y al final ninguno. Si alguna acción sigue permitida tras quitar el rol, comprueba los permisos directos y los heredados de grupos. En un entorno de pruebas autorizado, repite la prueba con una sesión nueva para saber si la anterior conservaba acceso. Mantén abierta la incidencia hasta reunir pruebas de las denegaciones previstas y de la retirada del rol.
 
 ______
 

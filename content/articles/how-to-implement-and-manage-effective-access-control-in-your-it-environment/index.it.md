@@ -1,7 +1,7 @@
 ---
 title: "Controllo degli accessi efficace: Le migliori pratiche per la sicurezza informatica"
 date: 2023-04-13
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Scoprite come proteggere i dati e i sistemi sensibili implementando misure efficaci di controllo degli accessi per il vostro ambiente IT."
@@ -45,7 +45,7 @@ L'implementazione di un controllo degli accessi efficace richiede un approccio c
 
 3. **Implementare i controlli logici**: I controlli logici sono una parte essenziale del controllo degli accessi. Comprendono misure quali password, autenticazione biometrica e controllo degli accessi basato sui ruoli. I controlli logici devono essere implementati in base ai risultati della valutazione del rischio.
 
-4. **Applicare le politiche sulle password**: Le password sono una forma comune di controllo logico dell'accesso. Per garantire l'efficacia delle password, le aziende devono applicare politiche di password forti. Le politiche sulle password devono richiedere agli utenti di creare [password forti e complesse](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) e di cambiarle regolarmente.
+4. **Applicare le politiche sulle password**: Le password sono una forma comune di controllo logico dell'accesso. Per garantire l'efficacia delle password, le aziende devono applicare politiche di password forti. Richiedi [password robuste](/articles/how-to-create-strong-passwords/) e lunghe e confrontale con un elenco di valori deboli o compromessi noti. Le [linee guida NIST sulle password](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver) richiedono un cambio in presenza di prove di compromissione ed escludono sia la rotazione periodica sia le combinazioni obbligatorie di caratteri.
 
 5. **Implement Multi-Factor Authentication**: L'autenticazione a più fattori è un modo efficace per aumentare la sicurezza dell'ambiente IT. L'autenticazione a più fattori richiede agli utenti di fornire più di una forma di autenticazione, ad esempio una password e un'impronta digitale o una smart card e un PIN.
 
@@ -70,6 +70,18 @@ La gestione del controllo degli accessi può essere un processo complesso e rich
 4. **Test regolare dei controlli di accesso**: I controlli di accesso devono essere testati regolarmente per garantirne l'efficacia. Le aziende dovrebbero condurre test di penetrazione, valutazioni di vulnerabilità e altri test per identificare potenziali punti deboli nei controlli di accesso.
 
 5. **Limitare l'accesso privilegiato**: L'accesso privilegiato è il livello più alto di accesso in un ambiente IT e deve essere limitato solo agli utenti che lo richiedono per svolgere le loro funzioni lavorative. Le aziende devono implementare misure per garantire che l'accesso privilegiato sia concesso solo quando necessario e non condiviso tra più utenti.
+
+______
+
+## Simula un cambio di ruolo
+
+Una persona passa dall’assistenza alla fatturazione. Usa un **foglio di lavoro vuoto** e la fattura fittizia `INV-104`. Assegna prima i permessi ai ruoli secondo la [panoramica NIST sul controllo degli accessi basato sui ruoli](https://csrc.nist.gov/projects/role-based-access-control).
+
+1. **Scrivi le regole.** L’assistenza consulta lo stato della fattura. La fatturazione consulta lo stato e modifica l’indirizzo di fatturazione. Senza uno dei due ruoli, entrambe le operazioni sono vietate.
+2. **Registra lo stato iniziale.** Con il ruolo di assistenza, annota una consultazione riuscita e una modifica negata. Nel foglio aggiungi il ruolo di fatturazione e rimuovi quello di assistenza. Registra entrambe le modifiche.
+3. **Verifica la nuova assegnazione.** Il solo ruolo di fatturazione deve permettere entrambe le operazioni. Rimuovilo e ripeti le due verifiche. Aspettati due rifiuti. Controlla separatamente la cronologia dei ruoli. Modificare l’indirizzo con successo non prova la rimozione del ruolo precedente.
+
+Il **risultato atteso** è un registro di sei decisioni e una cronologia che mostra il ruolo di assistenza, poi quello di fatturazione e infine nessun ruolo. Se un’operazione è ancora consentita, verifica i permessi diretti o ereditati da un gruppo. In un ambiente di prova autorizzato ripeti il controllo con una nuova sessione per capire se quella precedente conservava l’accesso. Lascia aperta la discrepanza finché non risultano sia i rifiuti attesi sia la rimozione del ruolo.
 
 ______
 
