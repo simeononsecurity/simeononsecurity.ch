@@ -36,7 +36,7 @@ coverCaption: ""
 **ল্যাব রিপোজিটরিতে এটি `AGENTS.md` নামে সংরক্ষণ করুন।**
 
 ```text
-POL-01 version 1
+POL-01 সংস্করণ 1
 পরিবর্তনের প্রস্তাব দেওয়ার আগে docs/policy.md ও docs/project-map.md পড়ুন।
 সুরক্ষিত ভিত্তির নির্দিষ্ট রিভিশনে policy.json ও requirement.json পড়ুন।
 উৎসের ID, হ্যাশ, নীতির সংস্করণ এবং অমীমাংসিত দ্বন্দ্ব জানান।
@@ -50,7 +50,7 @@ POL-01 version 1
 **Claude Code-এর জন্য** নীতির সংস্করণ ও import-সহ **`CLAUDE.md`** তৈরি করুন। Cline-এ ভাগ করা নীতি ও মানচিত্রের দিকে নির্দেশ করা **`.clinerules/01-pilot.md`** তৈরি করুন, তারপর Rules প্যানেলে এটি সক্রিয় আছে কি না নিশ্চিত করুন।
 
 ```text
-POL-01 version 1
+POL-01 সংস্করণ 1
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ PROP-042 খসড়া করুন: কৃত্রিম এক্সপো�
 requirement.json-এর রিভিশন 2 এবং retention_days 30 করুন।
 config.json-এ retention_days এবং proposal.json-এ to_days 30 করুন।
 runbook.md-এর প্রথম লাইন Retention days: 30 করুন।
-proposal base_revision 1 এবং from_days 7 রাখুন।
+proposal.json ফাইলে base_revision 1 এবং from_days 7 রাখুন।
 ডিফ, সামঞ্জস্য লগ ও রোলব্যাক পরিকল্পনা দিন। প্রকাশ করবেন না।
 ```
 

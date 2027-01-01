@@ -36,7 +36,7 @@ coverCaption: ""
 **Сохраните этот файл как `AGENTS.md`** в лабораторном репозитории.
 
 ```text
-POL-01 version 1
+POL-01, версия 1
 Прочитайте docs/policy.md и docs/project-map.md до подготовки изменений.
 Прочитайте policy.json и requirement.json на защищенной базовой редакции.
 Укажите ID источников, хеши, версию политики и неразрешенные конфликты.
@@ -50,7 +50,7 @@ POL-01 version 1
 **Для Claude Code** создайте **`CLAUDE.md`** с версией политики и импортом. В Cline создайте **`.clinerules/01-pilot.md`**, который указывает на общие политику и карту, затем подтвердите активацию на панели Rules.
 
 ```text
-POL-01 version 1
+POL-01, версия 1
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ git rev-parse origin/main
 Измените редакцию requirement.json на 2, а retention_days на 30.
 Измените retention_days в config.json и to_days в proposal.json на 30.
 Измените первую строку runbook.md на Retention days: 30.
-Оставьте proposal base_revision равным 1, а from_days равным 7.
+В файле proposal.json оставьте base_revision равным 1, а from_days равным 7.
 Предоставьте diff, журнал согласованности и план отката. Не публикуйте.
 ```
 

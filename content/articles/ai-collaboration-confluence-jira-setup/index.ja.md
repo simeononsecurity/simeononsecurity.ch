@@ -42,7 +42,7 @@ coverCaption: ""
 | コントリビューター、オーナー、公開担当者、除外ユーザーの個別アカウント | ロール別に許可と拒否のテストを実行 | 未テストのロールを「ブロック」と記録 |
 | リポジトリの保守担当者と保護ブランチ | レビュー済みの実装経路をリンク | 混在型で公開する前に GitHub-first の手順を完了 |
 
-2026 年 10 月時点では、ページアクセスに **Share** または制限コントロールを使い、広範な権限には Confluence の **Space settings** にある権限領域を使います。Jira では **Settings > Work items > Permission schemes** からラボ用スキームを設定します。会社管理 Jira のワークフローエディターで遷移を制御します。UI のラベルやプランの機能はテナントによって異なります。以下の手順に進む前に、実際の画面経路とプランを証跡に記録してください。[Confluence のページ単位の権限](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)と[Jira の権限スキーム](https://support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/)を参照してください。
+2026 年 10 月時点では、ページアクセスに **Share** または制限コントロールを使い、広範な権限には Confluence の **`Space settings`** (スペース設定) にある権限領域を使います。Jira では **`Settings > Work items > Permission schemes`** からラボ用スキームを設定します。会社管理 Jira のワークフローエディターで遷移を制御します。UI のラベルやプランの機能はテナントによって異なります。以下の手順に進む前に、実際の画面経路とプランを証跡に記録してください。[Confluence のページ単位の権限](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)と[Jira の権限スキーム](https://support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/)を参照してください。
 
 ## 正式な根拠ページの作成
 
@@ -114,8 +114,8 @@ snapshot_rule: repository requirement copies are not authoritative
 ## Jira 権限の設定
 
 1. **会社管理のラボ用スペースを作成し、権限スキームを専用のラボ用スキームに複製します。** 本番の共有スキームは編集しません。
-2. **Settings、Work items、Permission Schemes**を開き、ラボ用スキームを選択して権限を更新します。
-3. **コントリビューターに閲覧、作成、コメントの権限を付与します。** 管理者権限は制限します。編集と **Transition work items** の権限を明示的に確認します。
+2. **`Settings`、`Work items`、`Permission Schemes`**を開き、ラボ用スキームを選択して権限を更新します。
+3. **コントリビューターに閲覧、作成、コメントの権限を付与します。** 管理者権限は制限します。編集と **`Transition work items`** (作業項目のステータス変更) の権限を明示的に確認します。
 4. **スキームをラボ用スペースに関連付け、**本番スペースと共有されていないことを確認します。
 5. 作業項目として **PROP-042 を作成します。** 生成されたキーをマップに記録し、説明内では PROP-042 を論理的な提案 ID として維持します。
 

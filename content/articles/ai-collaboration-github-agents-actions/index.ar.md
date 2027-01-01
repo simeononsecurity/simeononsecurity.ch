@@ -36,7 +36,7 @@ coverCaption: ""
 **احفظ هذا في ملف باسم `AGENTS.md`** داخل مستودع المختبر.
 
 ```text
-POL-01 version 1
+الإصدار 1 من POL-01
 اقرأ docs/policy.md و docs/project-map.md قبل اقتراح التغييرات.
 اقرأ policy.json و requirement.json عند المراجعة الأساسية المحمية.
 أبلغ عن معرّفات المصادر والتجزئات وإصدار السياسة والتعارضات غير المحلولة.
@@ -50,7 +50,7 @@ POL-01 version 1
 **في Claude Code،** أنشئ ملف **`CLAUDE.md`** يتضمن إصدار السياسة واستيرادها. وفي Cline، أنشئ **`.clinerules/01-pilot.md`** يشير إلى السياسة والخريطة المشتركتين، ثم تأكد من تفعيلها في لوحة Rules.
 
 ```text
-POL-01 version 1
+الإصدار 1 من POL-01
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ git rev-parse origin/main
 غيّر مراجعة requirement.json إلى 2 و retention_days إلى 30.
 غيّر retention_days في config.json و to_days في proposal.json إلى 30.
 غيّر السطر الأول في runbook.md إلى Retention days: 30.
-أبقِ proposal base_revision عند 1 و from_days عند 7.
+في ملف proposal.json، أبقِ base_revision عند 1 وfrom_days عند 7.
 قدّم الفرق وسجل الاتساق وخطة التراجع. لا تنشر.
 ```
 

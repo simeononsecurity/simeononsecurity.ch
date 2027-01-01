@@ -36,7 +36,7 @@ coverCaption: ""
 **इसे लैब रिपॉजिटरी में `AGENTS.md` के रूप में सेव करें।**
 
 ```text
-POL-01 version 1
+POL-01 का संस्करण 1
 बदलाव सुझाने से पहले docs/policy.md और docs/project-map.md पढ़ें।
 सुरक्षित आधार संशोधन पर policy.json और requirement.json पढ़ें।
 स्रोत ID, हैश, नीति संस्करण और अनसुलझे टकराव बताएँ।
@@ -50,7 +50,7 @@ POL-01 version 1
 **Claude Code के लिए**, नीति संस्करण और import के साथ **`CLAUDE.md`** बनाएं। Cline के लिए साझा नीति और मैप की ओर संकेत करता हुआ **`.clinerules/01-pilot.md`** बनाएं, फिर Rules पैनल में सक्रियण की पुष्टि करें।
 
 ```text
-POL-01 version 1
+POL-01 का संस्करण 1
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ PROP-042 का मसौदा बनाएँ: कृत्रिम निर
 requirement.json संशोधन 2 और retention_days 30 करें।
 config.json में retention_days और proposal.json में to_days 30 करें।
 runbook.md की पहली पंक्ति Retention days: 30 करें।
-proposal base_revision 1 और from_days 7 रखें।
+proposal.json फ़ाइल में base_revision को 1 और from_days को 7 पर रखें।
 diff, संगति लॉग और वापसी योजना दें। प्रकाशित न करें।
 ```
 

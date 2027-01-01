@@ -186,7 +186,7 @@ capstone-evidence/
 捕获的基线：REQ-17 v4 = 7 天；RUN-04 v2 = 7 天。
 GitHub 的 main 分支在 base-001 修订版中的 config.json 包含 {"retention_days": 7}。Jira 中 PROP-042 r1 的状态为 In Review。
 固定提案：REQ-17 v5 规定合成导出保留 30 天。生产数据、备份和法律保留均不包括在内。
-GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天；实验环境未运行删除服务。未完成的发布保持待处理。
+GitHub 中 config.json 的 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天；实验环境未运行删除服务。未完成的发布保持待处理。
 审查：产品负责人批准 REQ-17 的确切文本。运维负责人批准 r1 的配置差异和运行手册。 两份审批均针对 PROP-042 r1。
 发布：发布者重读 REQ-17 v5 和 RUN-04 v3，确认均为 30 天；维护者在 merge-002 的 main 中确认 retention_days 30。
 被拒操作：贡献者编辑 REQ-17 v5 被拒。发布者确认内容未变，观察者保存平台原始证据。

@@ -36,7 +36,7 @@ coverCaption: ""
 **次の内容をラボリポジトリの `AGENTS.md` として保存します。**
 
 ```text
-POL-01 version 1
+POL-01 バージョン 1
 変更を提案する前に docs/policy.md と docs/project-map.md を読みます。
 保護された基準リビジョンの policy.json と requirement.json を読みます。
 ソース ID、ハッシュ、ポリシーの版、未解決の競合を報告します。
@@ -50,7 +50,7 @@ POL-01 version 1
 **Claude Code の場合は**、ポリシーバージョンと import を含む **`CLAUDE.md`** を作成します。Cline の場合は共有ポリシーとマップを参照する **`.clinerules/01-pilot.md`** を作成し、Rules パネルで有効化を確認します。
 
 ```text
-POL-01 version 1
+POL-01 バージョン 1
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ PROP-042 を作成します。合成エクスポートの保持期間を7日か�
 requirement.json の改訂を2に、retention_days を30にします。
 config.json の retention_days と proposal.json の to_days を30にします。
 runbook.md の1行目を Retention days: 30 にします。
-proposal base_revision は1、from_days は7のままにします。
+proposal.json の base_revision は 1、from_days は 7 のままにします。
 差分、整合性ログ、ロールバック計画を提出します。公開しません。
 ```
 

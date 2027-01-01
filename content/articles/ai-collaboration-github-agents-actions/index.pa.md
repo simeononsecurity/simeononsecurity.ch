@@ -36,7 +36,7 @@ coverCaption: ""
 **ਲੈਬ ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਇਹ `AGENTS.md` ਵਜੋਂ ਸੰਭਾਲੋ।**
 
 ```text
-POL-01 version 1
+POL-01 ਦਾ ਵਰਜਨ 1
 ਬਦਲਾਅ ਸੁਝਾਉਣ ਤੋਂ ਪਹਿਲਾਂ docs/policy.md ਅਤੇ docs/project-map.md ਪੜ੍ਹੋ।
 ਸੁਰੱਖਿਅਤ ਆਧਾਰ ਰਿਵਿਜ਼ਨ ਉੱਤੇ policy.json ਅਤੇ requirement.json ਪੜ੍ਹੋ।
 ਸਰੋਤ ID, ਹੈਸ਼, ਨੀਤੀ ਦਾ ਵਰਜਨ ਅਤੇ ਨਾ ਸੁਲਝੇ ਟਕਰਾਅ ਦੱਸੋ।
@@ -50,7 +50,7 @@ POL-01 version 1
 **Claude Code ਲਈ,** ਨੀਤੀ ਦੇ ਵਰਜਨ ਅਤੇ import ਵਾਲੀ **`CLAUDE.md`** ਬਣਾਓ। Cline ਵਿੱਚ ਸਾਂਝੀ ਨੀਤੀ ਅਤੇ ਨਕਸ਼ੇ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਨ ਵਾਲੀ **`.clinerules/01-pilot.md`** ਬਣਾਓ। ਫਿਰ Rules ਪੈਨਲ ਵਿੱਚ ਇਸ ਦੇ ਚਾਲੂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।
 
 ```text
-POL-01 version 1
+POL-01 ਦਾ ਵਰਜਨ 1
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ PROP-042 ਦਾ ਖਰੜਾ ਬਣਾਓ: ਕ੍ਰਿਤ੍ਰਿਮ ਐਕਸ
 requirement.json ਦਾ ਰਿਵਿਜ਼ਨ 2 ਅਤੇ retention_days 30 ਕਰੋ।
 config.json ਵਿੱਚ retention_days ਅਤੇ proposal.json ਵਿੱਚ to_days 30 ਕਰੋ।
 runbook.md ਦੀ ਪਹਿਲੀ ਲਾਈਨ Retention days: 30 ਕਰੋ।
-proposal base_revision 1 ਅਤੇ from_days 7 ਹੀ ਰੱਖੋ।
+proposal.json ਫਾਈਲ ਵਿੱਚ base_revision ਨੂੰ 1 ਅਤੇ from_days ਨੂੰ 7 ਹੀ ਰੱਖੋ।
 diff, ਇਕਸਾਰਤਾ ਲਾਗ ਅਤੇ ਵਾਪਸੀ ਯੋਜਨਾ ਦਿਓ। ਪ੍ਰਕਾਸ਼ਿਤ ਨਾ ਕਰੋ।
 ```
 

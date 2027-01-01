@@ -110,7 +110,7 @@ List missing access and assumptions before editing.
 Change requirement.json revision to 2 and retention_days to 30.
 Change config.json retention_days and proposal.json to_days to 30.
 Change runbook.md first line to Retention days: 30.
-Keep proposal base_revision 1 and from_days 7.
+In proposal.json, keep base_revision at 1 and from_days at 7.
 Produce a diff, consistency log, and rollback plan. Do not publish.
 ```
 

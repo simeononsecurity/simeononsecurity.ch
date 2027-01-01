@@ -140,7 +140,7 @@ coverCaption: ""
 ```text
 提议的 REQ-17 v5：“合成导出文件从创建之日起保留 30 天。本试点不包含生产数据、备份或法律保全。在 GitHub 配置和 RUN-04 回读结果符合此批准文本之前，交付保持待处理状态。”
 
-GitHub config.json，相对于 base-001 的提议更改：
+相对于 base-001，对 GitHub 中的 config.json 提议如下更改：
 -  "retention_days": 7
 +  "retention_days": 30
 

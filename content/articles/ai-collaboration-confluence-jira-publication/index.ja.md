@@ -140,7 +140,7 @@ runbookの修正: 確定したRUN-04の文面と復旧範囲
 ```text
 提案するREQ-17 v5: "合成エクスポートファイルは作成時から30日間保持する。このパイロットでは本番データ、バックアップ、法的保全を対象外とする。GitHubの設定とRUN-04の再読み込み結果がこの承認済み文面と一致するまで、引き渡しは保留する。"
 
-GitHub config.json、base-001に対する提案変更:
+GitHub の config.json について、base-001 との差分として提案する変更:
 -  "retention_days": 7
 +  "retention_days": 30
 

@@ -188,7 +188,7 @@ capstone-evidence/
 取得した基準: REQ-17 v4 = 7日、RUN-04 v2 = 7日。
 GitHub の main の base-001 にある config.json は {"retention_days": 7} です。Jira の PROP-042 r1 は In Review です。
 確定した提案: REQ-17 v5 は合成エクスポートを30日保持する。実運用データ、バックアップ、法的保全は対象外。
-GitHub config.json の retention_days を7から30に変更。RUN-04 v3 は30日を記載。ラボで削除サービスは稼働せず、未完了の公開は保留。
+GitHub の config.json で retention_days を 7 から 30 に変更します。RUN-04 v3 は30日を記載。ラボで削除サービスは稼働せず、未完了の公開は保留。
 レビュー: プロダクト責任者がREQ-17の正確な文面を承認。運用担当者がr1の設定差分とrunbookを承認。 二つの承認はどちらも PROP-042 r1 が対象です。
 公開: 公開担当者がREQ-17 v5とRUN-04 v3を再読し30日を確認。保守担当者がmerge-002のmainでretention_days 30を確認。
 拒否された操作: 担当者によるREQ-17 v5の編集を拒否。公開担当者が未変更を確認し、観察者がプラットフォームの証拠を保存。

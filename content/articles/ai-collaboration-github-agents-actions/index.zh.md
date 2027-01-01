@@ -36,7 +36,7 @@ coverCaption: ""
 **在实验室仓库中将以下内容保存为 `AGENTS.md`。**
 
 ```text
-POL-01 version 1
+POL-01 第 1 版
 提出更改前，阅读 docs/policy.md 和 docs/project-map.md。
 在受保护的基准修订版本中阅读 policy.json 和 requirement.json。
 报告来源 ID、哈希、策略版本和未解决的冲突。
@@ -50,7 +50,7 @@ POL-01 version 1
 **对于 Claude Code，**创建包含策略版本和导入语句的 **`CLAUDE.md`**。对于 Cline，创建 **`.clinerules/01-pilot.md`**，使其指向共享策略和映射，然后在 Rules 面板中确认规则已启用。
 
 ```text
-POL-01 version 1
+POL-01 第 1 版
 @AGENTS.md
 ```
 
@@ -110,7 +110,7 @@ git rev-parse origin/main
 将 requirement.json 修订版本改为 2，并将 retention_days 设为 30。
 将 config.json 中的 retention_days 和 proposal.json 中的 to_days 设为 30。
 将 runbook.md 第一行改为 Retention days: 30。
-保持 proposal base_revision 为 1，from_days 为 7。
+在 proposal.json 中保留 base_revision 为 1、from_days 为 7。
 提供差异、 一致性日志和回滚计划。不要发布。
 ```
 

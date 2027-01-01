@@ -42,7 +42,7 @@ coverCaption: ""
 | 为贡献者、负责人、发布者和排除用户创建独立账户 | 按角色执行允许和拒绝测试 | 将未测试的角色标记为“已阻止” |
 | 仓库维护者和受保护分支 | 链接经过审查的实现路径 | 混合发布前先完成 GitHub 优先路径 |
 
-截至 2026 年 10 月，使用页面上的 **Share** 或限制控件管理页面访问；在 Confluence 的 **Space settings** 权限区域设置更广泛的授权；在 Jira 中打开 **Settings > Work items > Permission schemes** 配置实验室方案。公司管理 Jira 的工作流编辑器控制状态转换。不同租户的 UI 标签和套餐功能可能不同。执行这些步骤前，请在证据中记录实际路径和套餐。请参阅 [Confluence 页面级权限](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)和 [Jira 权限方案](https://support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/)。
+截至 2026 年 10 月，使用页面上的 **Share** 或限制控件管理页面访问；在 Confluence 的 **`Space settings`** (空间设置) 权限区域设置更广泛的授权；在 Jira 中打开 **`Settings > Work items > Permission schemes`** 配置实验室方案。公司管理 Jira 的工作流编辑器控制状态转换。不同租户的 UI 标签和套餐功能可能不同。执行这些步骤前，请在证据中记录实际路径和套餐。请参阅 [Confluence 页面级权限](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)和 [Jira 权限方案](https://support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/)。
 
 ## 创建正式依据页面
 
@@ -114,8 +114,8 @@ snapshot_rule: repository requirement copies are not authoritative
 ## 设置 Jira 权限
 
 1. **创建公司管理的实验室空间**，并将权限方案复制到专用实验室方案。不要修改共享的生产方案。
-2. **打开 Settings、Work items、Permission Schemes**，选择实验室方案并更新授权。
-3. **授予贡献者浏览、创建和评论权限。**限制管理权限。明确检查编辑权限和 **Transition work items** 权限。
+2. **打开 `Settings`、`Work items`、`Permission Schemes`**，选择实验室方案并更新授权。
+3. **授予贡献者浏览、创建和评论权限。**限制管理权限。明确检查编辑权限和 **`Transition work items`** (更改工作项状态) 权限。
 4. **将方案关联到实验室空间**，并确认没有生产空间共享该方案。
 5. **创建 PROP-042 工作项。**在映射中记录生成的键，并在描述中保留 PROP-042 作为逻辑提案 ID。
 
