@@ -1,7 +1,7 @@
 ---
 title: "Bien placer les points d’accès pour optimiser la couverture Wi-Fi"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Découvrez les bonnes pratiques de placement des points d’accès pour optimiser la connectivité sans fil, réduire les interférences et assurer de bonnes performances réseau."
@@ -124,6 +124,22 @@ En suivant ces recommandations, vous pourrez **bien placer les points d’accès
 5. **Optimisez l’attribution des canaux :** affectez des canaux non chevauchants aux points d’accès de chaque étage pour réduire les interférences sur le même canal. Les **analyseurs de spectre** aident à repérer la congestion et à choisir les canaux appropriés.
 
 Pour placer des points d’accès dans un bâtiment à plusieurs étages, tenez compte des caractéristiques de l’environnement. Une étude détaillée et un placement stratégique vous aideront à obtenir une **connexion fiable** et une **couverture homogène** à tous les étages.
+
+### Comparer deux emplacements du point d’accès
+
+Servez-vous des **relevés fictifs** pour choisir entre le couloir et le salon. Pour une comparaison réelle, utilisez un point d’accès de rechange sur un réseau de test, le même appareil client et la même bande, ainsi qu’une page de test locale. Conservez les mêmes paramètres radio aux deux emplacements. Le [guide Cisco de mesure de la couverture sans fil](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explique pourquoi les besoins dépendent du client et de l’usage.
+
+1. **Marquez deux lieux de test.** Choisissez le bureau et la chambre la plus éloignée. À chaque endroit, relevez le point d’accès connecté et son signal en dBm. Rechargez la page locale trois fois avec le cache désactivé.
+2. **Évaluez les deux emplacements.** Pour cet exercice, exigez au moins −70 dBm et trois chargements réussis à chaque lieu. Appliquez la même règle aux quatre relevés.
+
+| Lieu du test | Couloir | Salon |
+| --- | ---: | ---: |
+| **Bureau** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Chambre** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Choix attendu.** Le couloir réussit dans les deux pièces. Vérifiez le lieu le plus faible pour chaque emplacement. Le meilleur signal au bureau lors de l’essai depuis le salon ne compense pas l’échec dans la chambre.
+
+Si **aucun emplacement ne réussit**, vérifiez le point d’accès et la bande affichés par le client. Testez la page depuis un appareil raccordé par câble, puis recommencez aux mêmes endroits. Si le test filaire réussit et que les deux emplacements Wi-Fi échouent encore, essayez un troisième emplacement avant de fixer l’appareil.
 
 ## Bonnes pratiques pour installer des points d’accès Wi-Fi
 

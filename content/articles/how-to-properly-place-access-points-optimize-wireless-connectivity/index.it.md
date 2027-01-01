@@ -1,7 +1,7 @@
 ---
 title: "Come posizionare gli access point per ottimizzare la copertura wireless"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Scopri le buone pratiche per posizionare gli access point, ottimizzare la connettività wireless, ridurre le interferenze e mantenere efficiente la rete."
@@ -124,6 +124,22 @@ Valuta regolarmente le prestazioni della rete e apporta le modifiche necessarie 
 5. **Ottimizza l’assegnazione dei canali:** assegna canali non sovrapposti agli access point di ciascun piano per ridurre le interferenze co-canale. Gli **analizzatori di spettro** aiutano a rilevare la congestione dei canali e a scegliere quelli più adatti.
 
 Quando posizioni access point in un edificio su più piani, considera le caratteristiche specifiche dell’ambiente. Un sopralluogo tecnico dettagliato e un posizionamento strategico aiutano a garantire **connettività affidabile** e **copertura uniforme** su tutti i piani.
+
+### Confronta due posizioni del punto di accesso
+
+Usa le **misure fittizie** qui sotto per scegliere tra corridoio e soggiorno. Per un confronto reale, usa un punto di accesso di riserva su una rete di prova, lo stesso client e la stessa banda, e una pagina di prova locale. Mantieni fisse le impostazioni radio. La [guida Cisco alle misure di copertura wireless sul posto](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) spiega perché i requisiti dipendono dal client e dall’uso.
+
+1. **Segna due punti di prova.** Scegli la scrivania e la camera più lontana. Per ogni punto, annota il punto di accesso connesso e il segnale in dBm. Ricarica tre volte la pagina locale con la cache disattivata.
+2. **Valuta entrambe le posizioni.** Per questo esercizio, esigi almeno −70 dBm e tre caricamenti riusciti in ciascun punto. Applica la stessa regola a tutte e quattro le misure.
+
+| Punto di prova | Corridoio | Soggiorno |
+| --- | ---: | ---: |
+| **Scrivania** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Camera** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Scelta attesa.** Il corridoio supera la prova in entrambe le stanze. Controlla la stanza con il risultato peggiore per ogni posizione. Il segnale più forte alla scrivania con il punto di accesso in soggiorno non compensa l’esito negativo in camera.
+
+Se **nessuna posizione supera la prova**, controlla il punto di accesso e la banda indicati dal client, prova la pagina da un dispositivo connesso via cavo e ripeti negli stessi punti. Se via cavo funziona e le due posizioni Wi-Fi continuano a fallire, provane una terza prima di montare il dispositivo.
 
 ## Buone pratiche per installare access point Wi-Fi
 

@@ -1,7 +1,7 @@
 ---
 title: "Com col·locar punts d’accés per optimitzar la cobertura Wi-Fi"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprèn a col·locar punts d’accés per millorar la connectivitat sense fil, reduir les interferències i mantenir un bon rendiment de la xarxa."
@@ -122,6 +122,22 @@ Revisa el rendiment de la xarxa periòdicament i ajusta la col·locació quan ca
 5. **Distribueix els canals:** assigna canals que no se superposin als punts de cada planta. Els **analitzadors d’espectre** ajuden a detectar canals congestionats i triar-ne d’adequats.
 
 En un edifici de diverses plantes, tingues en compte les característiques de l’entorn. Un estudi detallat i una col·locació estratègica poden garantir **connectivitat fiable** i **cobertura constant** a totes les plantes.
+
+### Compareu dues ubicacions del punt d’accés
+
+Feu servir les **lectures fictícies** per triar entre el passadís i la sala d’estar. Per a una comparació real, feu servir un punt d’accés de recanvi en una xarxa de prova, el mateix client i la mateixa banda, i una pàgina de prova local. Mantingueu la configuració de ràdio en totes dues ubicacions. La [guia de Cisco per estudiar la cobertura sense fils](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explica per què els requisits depenen del client i de l’ús.
+
+1. **Marqueu dos punts de prova.** Trieu l’escriptori i el dormitori més llunyà. A cada punt, anoteu el punt d’accés connectat i el seu senyal en dBm. Carregueu de nou la pàgina local tres vegades amb la memòria cau desactivada.
+2. **Puntueu les dues ubicacions.** En aquest exercici, exigiu com a mínim −70 dBm i tres càrregues correctes a cada punt. Apliqueu el mateix criteri a les quatre lectures.
+
+| Punt de prova | Passadís | Sala d’estar |
+| --- | ---: | ---: |
+| **Escriptori** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Dormitori** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Tria esperada.** El passadís supera la prova a totes dues habitacions. Confirmeu-ho comprovant l’habitació amb el senyal més feble de cada ubicació. El senyal més fort a l’escriptori quan el punt d’accés és a la sala d’estar no compensa la fallada al dormitori.
+
+Si **cap ubicació supera la prova**, comproveu el punt d’accés i la banda que indica el client, proveu la pàgina des d’un dispositiu connectat per cable i repetiu la prova als mateixos punts. Si la prova per cable funciona i fallen totes dues ubicacions amb Wi-Fi, proveu-ne una tercera abans de fixar el dispositiu.
 
 ## Bones pràctiques per instal·lar punts d’accés Wi-Fi
 

@@ -1,7 +1,7 @@
 ---
 title: "Cum să amplasezi punctele de acces pentru o acoperire Wi-Fi optimă"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Află cum să amplasezi punctele de acces pentru a îmbunătăți conexiunea wireless, a reduce interferențele și a menține performanța rețelei."
@@ -122,6 +122,22 @@ Verifică periodic performanța rețelei și ajustează amplasarea când este ne
 5. **Alocă optim canalele:** Folosește canale care nu se suprapun între etaje pentru a reduce interferențele. **Analizoarele de spectru** ajută la identificarea canalelor aglomerate și alegerea celor potrivite.
 
 Ține cont de caracteristicile clădirii. O analiză detaliată și amplasarea strategică pot asigura **conectivitate fiabilă** și **acoperire uniformă** la toate etajele.
+
+### Comparați două poziții ale punctului de acces
+
+Folosiți **valorile fictive** pentru a alege între hol și sufragerie. Pentru o comparație reală, folosiți un punct de acces de rezervă pe o rețea de test, același client și aceeași bandă, precum și o pagină de test locală. Mențineți aceleași setări radio. [Ghidul Cisco pentru evaluarea acoperirii fără fir](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explică de ce cerințele depind de client și de utilizare.
+
+1. **Marcați două locuri de test.** Alegeți biroul și dormitorul îndepărtat. În fiecare loc, notați punctul de acces conectat și semnalul în dBm. Reîncărcați pagina locală de trei ori cu memoria cache dezactivată.
+2. **Evaluați ambele poziții.** În acest exercițiu, cereți minimum −70 dBm și trei încărcări reușite în fiecare loc. Aplicați aceeași regulă tuturor celor patru măsurători.
+
+| Locul de test | Hol | Sufragerie |
+| --- | ---: | ---: |
+| **Birou** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Dormitor** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Alegerea așteptată.** Holul trece testul în ambele camere. Verificați locul cu rezultatul cel mai slab pentru fiecare poziție. Semnalul mai puternic la birou în testul cu punctul din sufragerie nu compensează eșecul din dormitor.
+
+Dacă **ambele poziții eșuează**, verificați punctul de acces și banda afișate de client. Testați pagina de pe un dispozitiv conectat prin cablu, apoi repetați în aceleași locuri. Dacă testul prin cablu reușește și ambele poziții Wi-Fi încă eșuează, încercați o a treia poziție înainte de montare.
 
 ## Bune practici pentru instalarea punctelor Wi-Fi
 

@@ -1,7 +1,7 @@
 ---
 title: "How to Place Access Points: Optimize Wireless Coverage"
 date: 2023-08-05
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn the best practices for placing access points to optimize wireless connectivity, minimize interference, and ensure smooth performance for your network."
@@ -125,6 +125,22 @@ Remember to regularly assess your network performance and make adjustments as ne
 5. **Optimize Channel Allocation:** Allocate non-overlapping channels to access points on each floor to minimize co-channel interference. Tools like **spectrum analyzers** can assist in identifying channel congestion and selecting the most suitable channels.
 
 When placing access points in a multi-story building, you need to consider the unique characteristics of the environment. By conducting a detailed site survey and strategically positioning access points, you can ensure **reliable connectivity** and **consistent coverage** across all floors.
+
+### Compare Two Access Point Positions
+
+Use the **fictional readings** below to choose between a hall and a living-room position. For a real comparison, use a spare access point on a test network, the same client and band, and a local test page. Keep radio settings fixed between positions. Cisco's [wireless site-survey guide](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explains why coverage requirements depend on the client and workload.
+
+1. **Mark two test spots.** Use the desk and far bedroom. At each spot, record the connected access point and its signal in dBm. Reload the local page three times with caching disabled.
+2. **Score both positions.** For this exercise, require at least −70 dBm and three successful loads at each spot. Use the same rule for all four readings.
+
+| Test spot | Hall | Living room |
+|---|---:|---:|
+| **Desk** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Bedroom** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Expected choice.** The hall passes in both rooms. Confirm by checking the weakest room for each position. The stronger desk signal in the living-room trial does not compensate for the failure in the bedroom.
+
+If **neither position passes**, verify the access point and band shown by the client, check the page from a wired device, then repeat at the same spots. If the wired test succeeds and both Wi-Fi positions still fail, try a third position before mounting the device.
 
 ## Best Practices for Installing WiFi Access Points
 

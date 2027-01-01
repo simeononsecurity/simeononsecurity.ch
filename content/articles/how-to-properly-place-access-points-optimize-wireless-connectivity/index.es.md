@@ -1,7 +1,7 @@
 ---
 title: "Cómo colocar puntos de acceso para optimizar la cobertura inalámbrica"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprende las mejores prácticas para colocar puntos de acceso, optimizar la conectividad inalámbrica, reducir las interferencias y mantener el buen rendimiento de tu red."
@@ -124,6 +124,22 @@ Evalúa el rendimiento de la red con regularidad y ajusta la configuración cuan
 5. **Optimiza la asignación de canales:** asigna canales no superpuestos a los puntos de acceso de cada planta para reducir la interferencia cocanal. Los **analizadores de espectro** ayudan a detectar la congestión y elegir los canales adecuados.
 
 Al colocar puntos de acceso en un edificio de varias plantas, ten en cuenta las características específicas del entorno. Un estudio detallado y una ubicación estratégica permiten lograr **conectividad fiable** y **cobertura uniforme** en todas las plantas.
+
+### Compara dos ubicaciones del punto de acceso
+
+Usa estas **lecturas ficticias** para elegir entre el pasillo y el salón. Para una comparación real, usa un punto de acceso de repuesto en una red de pruebas, el mismo cliente y la misma banda, y una página de prueba local. Mantén fija la configuración de radio. La [guía de Cisco para medir la cobertura inalámbrica](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explica por qué las necesidades dependen del cliente y del uso.
+
+1. **Marca dos puntos de prueba.** Usa el escritorio y el dormitorio más alejado. En cada sitio, anota el punto de acceso conectado y su señal en dBm. Vuelve a cargar tres veces la página local con la caché desactivada.
+2. **Evalúa ambas ubicaciones.** En este ejercicio, exige como mínimo −70 dBm y tres cargas correctas en cada punto. Aplica la misma regla a las cuatro lecturas.
+
+| Punto de prueba | Pasillo | Salón |
+| --- | ---: | ---: |
+| **Escritorio** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Dormitorio** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Elección esperada.** El pasillo supera la prueba en las dos habitaciones. Compruébalo revisando el punto más débil de cada ubicación. La mejor señal en el escritorio durante la prueba del salón no compensa el fallo en el dormitorio.
+
+Si **ninguna ubicación supera la prueba**, comprueba el punto de acceso y la banda que muestra el cliente. Prueba la página desde un equipo conectado por cable y repite en los mismos puntos. Si por cable funciona y las dos ubicaciones Wi-Fi siguen fallando, prueba una tercera antes de montar el equipo.
 
 ## Mejores prácticas para instalar puntos de acceso Wi-Fi
 

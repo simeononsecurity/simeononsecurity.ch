@@ -1,7 +1,7 @@
 ---
 title: "Toegangspunten plaatsen voor optimale wifi-dekking"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Lees hoe je toegangspunten het beste plaatst voor een betere draadloze verbinding, minder storing en betrouwbare netwerkprestaties."
@@ -122,6 +122,22 @@ Controleer de netwerkprestaties regelmatig en pas de plaatsing waar nodig aan vo
 5. **Verdeel kanalen zorgvuldig:** Gebruik op elke verdieping niet-overlappende kanalen om storing op hetzelfde kanaal te beperken. **Spectrumanalyzers** helpen drukke kanalen op te sporen en geschikte kanalen te kiezen.
 
 Houd bij plaatsing in een gebouw met meerdere verdiepingen rekening met de omgeving. Met een uitgebreid locatieonderzoek en strategische plaatsing bereik je een **betrouwbare verbinding** en **gelijkmatige dekking** op alle verdiepingen.
+
+### Vergelijk twee plekken voor een toegangspunt
+
+Kies tussen de gang en de woonkamer aan de hand van de **fictieve metingen** hieronder. Gebruik voor een echte vergelijking een reservetoegangspunt op een testnetwerk, hetzelfde apparaat en dezelfde frequentieband, en een lokale testpagina. Houd de radio-instellingen gelijk. De [Cisco-handleiding voor het meten van draadloze dekking](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) legt uit waarom het apparaat en het gebruik bepalen hoeveel dekking nodig is.
+
+1. **Markeer twee meetplekken.** Gebruik het bureau en de verste slaapkamer. Noteer op elke plek het verbonden toegangspunt en de signaalsterkte in dBm. Herlaad de lokale pagina drie keer met de cache uitgeschakeld.
+2. **Beoordeel beide opstellingen.** Vereis in deze oefening minimaal −70 dBm en drie geslaagde laadpogingen per meetplek. Pas dezelfde regel op alle vier de metingen toe.
+
+| Meetplek | Gang | Woonkamer |
+| --- | ---: | ---: |
+| **Bureau** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Slaapkamer** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Verwachte keuze.** De gang voldoet in beide kamers. Controleer bij elke opstelling de zwakste plek. Het sterkere bureausignaal bij plaatsing in de woonkamer maakt het slechte resultaat in de slaapkamer niet goed.
+
+Als **beide opstellingen afvallen**, controleer je het toegangspunt en de band die het apparaat toont. Test de pagina vanaf een bekabeld apparaat en herhaal de meting op dezelfde plekken. Werkt de bekabelde test en vallen beide wifi-opstellingen nog steeds af, probeer dan een derde plek vóór de montage.
 
 ## Goede werkwijzen voor de installatie van wifi-toegangspunten
 

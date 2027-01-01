@@ -1,7 +1,7 @@
 ---
 title: "Como posicionar pontos de acesso para otimizar a cobertura Wi-Fi"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprenda a posicionar pontos de acesso para melhorar a conectividade sem fio, reduzir interferências e manter o bom desempenho da rede."
@@ -122,6 +122,22 @@ Verifique o desempenho da rede regularmente e ajuste o posicionamento quando nec
 5. **Distribua os canais:** Atribua canais que não se sobreponham aos pontos de cada andar. **Analisadores de espectro** ajudam a detectar congestionamento e escolher os canais adequados.
 
 Ao instalar pontos em um edifício com vários andares, considere as características específicas do ambiente. Uma vistoria detalhada e o posicionamento estratégico ajudam a garantir **conectividade confiável** e **cobertura consistente** em todos os pisos.
+
+### Compare duas posições do ponto de acesso
+
+Use as **medições fictícias** abaixo para escolher entre o corredor e a sala de estar. Para uma comparação real, use um ponto de acesso reserva em uma rede de teste, o mesmo cliente e a mesma faixa, e uma página de teste local. Mantenha os ajustes de rádio iguais nas duas posições. O [guia da Cisco sobre medição de cobertura sem fio](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) explica como os requisitos dependem do cliente e do uso.
+
+1. **Marque dois locais de teste.** Escolha a mesa de trabalho e o quarto mais distante. Em cada local, registre o ponto de acesso conectado e o sinal em dBm. Recarregue a página local três vezes com o cache desativado.
+2. **Avalie as duas posições.** Neste exercício, exija pelo menos −70 dBm e três carregamentos bem-sucedidos em cada local. Aplique o mesmo critério às quatro medições.
+
+| Local de teste | Corredor | Sala de estar |
+| --- | ---: | ---: |
+| **Mesa de trabalho** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Quarto** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Escolha esperada.** O corredor passa nos dois cômodos. Confira o local com o pior resultado em cada posição. O sinal mais forte na mesa durante o teste com o ponto na sala não compensa a falha no quarto.
+
+Se **nenhuma posição passar**, confira o ponto de acesso e a faixa informados pelo cliente. Teste a página em um equipamento conectado por cabo e repita nos mesmos locais. Se o teste com cabo funcionar e as duas posições de Wi-Fi ainda falharem, tente uma terceira antes de instalar o equipamento.
 
 ## Boas práticas para instalar pontos de acesso Wi-Fi
 

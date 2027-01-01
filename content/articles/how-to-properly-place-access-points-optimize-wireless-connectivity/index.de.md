@@ -1,7 +1,7 @@
 ---
 title: "WLAN-Abdeckung optimieren: Access Points richtig platzieren"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Erfahren Sie, wie Sie Access Points optimal platzieren, um die WLAN-Verbindung zu verbessern, Störungen zu verringern und eine zuverlässige Netzwerkleistung sicherzustellen."
@@ -124,6 +124,22 @@ Prüfen Sie die Netzwerkleistung regelmäßig und passen Sie die Platzierung bei
 5. **Verteilen Sie die Kanäle sinnvoll:** Verwenden Sie auf den einzelnen Etagen nicht überlappende Kanäle, um Gleichkanalstörungen zu verringern. **Spektrumanalysatoren** helfen, stark belegte Kanäle zu erkennen und geeignete Kanäle auszuwählen.
 
 Bei der Platzierung in einem mehrstöckigen Gebäude müssen Sie die besonderen Eigenschaften der Umgebung berücksichtigen. Eine gründliche Standortanalyse und strategische Platzierung sorgen für **zuverlässige Verbindungen** und **gleichmäßige Abdeckung** auf allen Etagen.
+
+### Zwei Standorte für den WLAN-Zugangspunkt vergleichen
+
+Verwenden Sie die **fiktiven Messwerte**, um zwischen Flur und Wohnzimmer zu wählen. Nutzen Sie für einen realen Vergleich einen Ersatz-Zugangspunkt im Testnetz, dasselbe Endgerät und Frequenzband sowie eine lokale Testseite. Behalten Sie an beiden Standorten dieselben Funkeinstellungen bei. Ciscos [Leitfaden zur WLAN-Funkmessung vor Ort](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) erläutert, wie Endgerät und Anwendung den Abdeckungsbedarf bestimmen.
+
+1. **Zwei Messpunkte festlegen.** Wählen Sie den Schreibtisch und das weiter entfernte Schlafzimmer. Notieren Sie an jedem Punkt den verbundenen Zugangspunkt und seine Signalstärke in dBm. Laden Sie die lokale Seite bei deaktiviertem Cache dreimal neu.
+2. **Beide Standorte bewerten.** Für diese Übung muss jeder Messpunkt mindestens −70 dBm erreichen und die Seite dreimal erfolgreich laden. Wenden Sie dieselbe Regel auf alle vier Messwerte an.
+
+| Messpunkt | Flur | Wohnzimmer |
+| --- | ---: | ---: |
+| **Schreibtisch** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Schlafzimmer** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Erwartete Wahl.** Der Flur besteht in beiden Räumen. Prüfen Sie zur Bestätigung den jeweils schwächsten Raum. Der bessere Empfang am Schreibtisch beim Versuch mit dem Wohnzimmer gleicht das Ergebnis im Schlafzimmer nicht aus.
+
+Wenn **beide Standorte durchfallen**, prüfen Sie den angezeigten Zugangspunkt und das Frequenzband am Endgerät. Testen Sie die Seite per Kabel und wiederholen Sie die WLAN-Prüfung an denselben Messpunkten. Wenn der Kabeltest gelingt und beide WLAN-Standorte weiterhin durchfallen, testen Sie vor der Montage einen dritten Standort.
 
 ## bewährte Verfahren für die Installation von WLAN-Access-Points
 

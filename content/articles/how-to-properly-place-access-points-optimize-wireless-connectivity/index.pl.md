@@ -1,7 +1,7 @@
 ---
 title: "Jak rozmieścić punkty dostępowe, aby poprawić zasięg Wi-Fi"
 date: 2023-08-05
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Poznaj sprawdzone sposoby rozmieszczania punktów dostępowych, które poprawiają łączność bezprzewodową, ograniczają zakłócenia i zapewniają stabilne działanie sieci."
@@ -122,6 +122,22 @@ Regularnie sprawdzaj wydajność sieci i w razie potrzeby zmieniaj położenie p
 5. **Dobierz kanały:** Przydziel niepokrywające się kanały na poszczególnych piętrach. **Analizatory widma** pomagają znaleźć zatłoczone kanały i wybrać odpowiednie częstotliwości.
 
 W budynku wielopiętrowym uwzględnij jego specyfikę. Szczegółowy audyt lokalizacji i strategiczne rozmieszczenie punktów zapewnią **niezawodną łączność** i **równomierny zasięg** na każdym piętrze.
+
+### Porównaj dwie lokalizacje punktu dostępowego
+
+Wybierz między korytarzem a salonem na podstawie **fikcyjnych pomiarów**. Do rzeczywistego porównania użyj zapasowego punktu dostępowego w sieci testowej, tego samego klienta i pasma oraz lokalnej strony testowej. Zachowaj te same ustawienia radiowe. [Poradnik Cisco dotyczący pomiarów zasięgu sieci bezprzewodowej](https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/116057-site-survey-guidelines-wlan-00.html) wyjaśnia, dlaczego wymagania zależą od klienta i zastosowania.
+
+1. **Wyznacz dwa miejsca pomiaru.** Wybierz biurko i odległą sypialnię. W każdym miejscu zapisz punkt dostępowy, z którym łączy się klient, i poziom sygnału w dBm. Przy wyłączonej pamięci podręcznej odśwież lokalną stronę trzy razy.
+2. **Oceń obie lokalizacje.** W tym ćwiczeniu wymagaj co najmniej −70 dBm i trzech udanych wczytań w każdym miejscu. Zastosuj tę samą zasadę do wszystkich czterech pomiarów.
+
+| Miejsce pomiaru | Korytarz | Salon |
+| --- | ---: | ---: |
+| **Biurko** | −61 dBm, 3/3 | −55 dBm, 3/3 |
+| **Sypialnia** | −69 dBm, 3/3 | −73 dBm, 2/3 |
+
+**Oczekiwany wybór.** Korytarz spełnia warunki w obu pokojach. Sprawdź najgorszy wynik dla każdej lokalizacji. Silniejszy sygnał przy biurku podczas próby z salonem nie wyrównuje nieudanego wyniku w sypialni.
+
+Jeśli **obie lokalizacje zawiodą**, sprawdź punkt dostępowy i pasmo wyświetlane przez klienta. Przetestuj stronę z urządzenia podłączonego przewodem i ponów pomiary w tych samych miejscach. Jeśli próba przewodowa się powiedzie, a obie lokalizacje Wi-Fi nadal zawiodą, wypróbuj trzecią przed zamontowaniem urządzenia.
 
 ## Dobre praktyki instalacji punktów Wi-Fi
 
