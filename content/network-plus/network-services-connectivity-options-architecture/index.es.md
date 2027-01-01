@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Servicios de red, retransmisión DHCP y recuperación de DNS"
 date: 2023-07-04
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Diagnostica fallos de concesión con pruebas del cliente, el agente y el servidor. Practica la retransmisión DHCP, las vistas DNS, la protección de transferencias de zona y la recuperación de acceso para N10-009."
@@ -38,7 +38,7 @@ Por otro lado, la asignación dinámica consiste en asignar las direcciones IP d
 
 Cuando un dispositivo obtiene una dirección IP de un servidor DHCP, lo hace por un periodo específico llamado tiempo de arrendamiento. Los tiempos de arrendamiento se pueden personalizar para satisfacer los requisitos del entorno de red. Además, las opciones de alcance de DHCP pueden configurarse para proporcionar parámetros adicionales, como direcciones de servidor DNS y pasarelas predeterminadas, a los dispositivos.
 
-### Relevo DHCP y Ayudante IP/Remisión UPD
+### Retransmisión DHCP, IP helper y reenvío UDP {#relevo-dhcp-y-ayudante-ipremisión-upd}
 
 Un agente de retransmisión DHCP reenvía mensajes entre clientes y servidores de distintas subredes. En un diseño IPv4 básico, el servidor usa `giaddr`, la dirección del agente, para escoger la subred del cliente y el grupo de direcciones. Compara el valor recibido con el ámbito seleccionado para distinguir un fallo de retransmisión de un problema del grupo. [RFC 2131, sección 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
