@@ -1,7 +1,7 @@
 ---
 title: "Lektion 2: Ollama, vLLM, llama.cpp und Strata: Ein lokales Inferenz-Backend im Jahr 2026 wählen"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Vergleiche Ollama, vLLM, llama.cpp und Strata als Inferenz-Backend hinter einem OpenAI-kompatiblen Broker. Ladezyklus, Gesundheitsprüfungen, Multi-GPU und eine Entscheidungstabelle für 2026."
@@ -66,7 +66,7 @@ ______
 | **llama.cpp** | Lädt ein GGUF beim Prozessstart. Der Broker startet und stoppt den `llama-server`-Prozess |
 | **Strata** | Laden beim Prozessstart. Der Broker verwaltet Start und Stopp. Natives Leerlaufverhalten ist nicht dokumentiert |
 
-Ollamas Laden bei Bedarf folgt der [Ollama-API](https://github.com/ollama/ollama/blob/main/docs/api.md), in der `keep_alive` standardmäßig `5m` ist und ein Wert von `0` das Modell sofort entlädt. Der Broker steuert das nativ, statt einen Prozess zu beenden. Bei vLLM, llama.cpp und Strata bedeutet "Entladen bei Leerlauf", dass der Broker den Kindprozess in seinem Leerlaufdurchgang stoppt und den belegten VRAM freigibt.
+Ollamas Laden bei Bedarf folgt der [API-Referenz von Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md), in der `keep_alive` standardmäßig `5m` ist und ein Wert von `0` das Modell sofort entlädt. Der Broker steuert das nativ, statt einen Prozess zu beenden. Bei vLLM, llama.cpp und Strata bedeutet "Entladen bei Leerlauf", dass der Broker den Kindprozess in seinem Leerlaufdurchgang stoppt und den belegten VRAM freigibt.
 
 **Ein Hinweis zum Leerlaufverhalten von vLLM.** vLLM bietet native Schlafmodus-Endpunkte, um den Speicher der Engine ohne vollen Neustart freizugeben und neu zu laden. Ein Broker, der den Prozess stoppt, nutzt diese Endpunkte nicht. Schränke jede Aussage "Leerlauf gibt VRAM frei" für vLLM auf das Prozessstopp-Verhalten ein, solange dein Broker den Schlafmodus nicht ansteuert.
 

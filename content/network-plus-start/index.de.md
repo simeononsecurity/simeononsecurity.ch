@@ -26,7 +26,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 ## Ressourcen
 
-Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Der AzureEdge-Link unten führt zur Version 4.0.
+Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele für N10-009 (PDF v6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Der AzureEdge-Link unten führt zur Version 4.0.
 
 - [Tipps zum Bestehen von CompTIA-Prüfungen](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ Übungstest (auf Englisch)](/network-plus-practice-test/)
@@ -115,7 +115,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Prinzipien und Techniken von Quality of Service (QoS) erklären
 - QoS zur Priorisierung von Netzwerkverkehr umsetzen
 
-### [Ethernet-Switching-Funktionen und Konfigurationen (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ethernet-switching-funktionen-und-konfigurationen}
+### [VLANs, Switchports und Portsicherheit (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) {#ethernet-switching-funktionen-und-konfigurationen}
 
 - VLANs und Voice-VLANs konfigurieren und bereitstellen
 - Portkonfigurationen, Tagging und Aggregation erklären
@@ -654,7 +654,7 @@ Nutzen Sie diese Zuordnung zusammen mit der PDF-Datei in Version 6.0 unter „Ak
 | 1.7 IPv4-Netzwerkadressierung | [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
 | 1.8 Moderne Netzwerkumgebungen | [Cloud-Computing und Infrastrukturkonzepte (auf Englisch)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Netzwerkdienste, Konnektivitätsoptionen und Architektur](/network-plus/network-services-connectivity-options-architecture/), [Härtungstechniken für Netzwerke (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 2.1 Routing-Techniken | [Routing-Technologien und Konzepte](/network-plus/routing-technologies-concepts/) |
-| 2.2 Switching-Techniken und Funktionen | [Ethernet-Switching-Funktionen und Konfigurationen (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
+| 2.2 Switching-Techniken und Funktionen | [VLANs, Switchports und Portsicherheit (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 Drahtlose Geräte und Techniken | [Funkstandards und Technologien](/network-plus/network-plus-course-wireless-standards-technologies/), [Funksicherheit und IoT-Zugriff](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Physische Installationen | [Umweltfaktoren und Sensoren (auf Englisch)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Physische Sicherheit und ihre Bedeutung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 3.1 Organisatorische Prozesse und Verfahren | [Pläne, Verfahren und Richtlinien (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Dokumentation und Richtlinien (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [Patch- und Firmware-Management (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
@@ -677,7 +677,7 @@ Ziehen Sie bei der Prüfung der genannten Punkte im offiziellen Dokument der Ver
 
 | Unterpunkt des Prüfungsziels | Zugehörige Lektionen |
 |---|---|
-| 3.2 Portspiegelung und SNMP-Versionen | [Ethernet-Switching-Funktionen und Konfigurationen (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/), [Härtungstechniken für Netzwerke (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 3.2 Portspiegelung und SNMP-Versionen | [VLANs, Switchports und Portsicherheit (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/), [Härtungstechniken für Netzwerke (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 3.5 Clientlose VPNs, VPNs mit geteiltem oder vollständigem Tunnel, Sprungserver und Verwaltung innerhalb oder außerhalb des Nutznetzes | [Netzwerkdienste, Konnektivitätsoptionen und Architektur](/network-plus/network-services-connectivity-options-architecture/), [Netzwerk-Softwarewerkzeuge und Befehle](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 4.1 Locksysteme und Speicherort der Daten | [Erkennungs- und Präventionsmethoden (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Dokumentation und Richtlinien (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 VLAN-Wechsel durch Angriffe, Durchsuchen von Abfällen und Blick über die Schulter | [Erkennungs- und Präventionsmethoden (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Physische Sicherheit und ihre Bedeutung (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |

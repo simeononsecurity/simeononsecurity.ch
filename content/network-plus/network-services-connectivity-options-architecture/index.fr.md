@@ -42,7 +42,7 @@ Lorsqu'un appareil obtient une adresse IP d'un serveur DHCP, il le fait pour une
 
 ### Relais DHCP et aide IP/transfert UDP
 
-Un relais DHCP transmet les messages entre des clients et des serveurs situés sur des sous-réseaux différents. Dans un réseau IPv4 simple, le serveur choisit le sous-réseau et la plage à partir de l’adresse de relais `giaddr`. Comparez cette adresse à la plage sélectionnée pour distinguer un défaut de relais d’un problème de plage. [RFC 2131, section 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
+Un relais DHCP transmet les messages entre des clients et des serveurs situés sur des sous-réseaux différents. Dans un réseau IPv4 simple, le serveur choisit le sous-réseau et la plage à partir de l’adresse de relais `giaddr`. Comparez cette adresse à la plage sélectionnée pour distinguer un défaut de relais d’un problème de plage. [Traitement du message DHCPDISCOVER dans le RFC 2131 (§ 4.3.1)](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
 ## DNS : Traduire les noms en adresses IP
 

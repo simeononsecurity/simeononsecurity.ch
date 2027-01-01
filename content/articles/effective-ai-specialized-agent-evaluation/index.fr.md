@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw et Hermes Agent : une évaluation pratique"
 date: 2026-10-10
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Évaluez des agents d’IA spécialisés et persistants à l’aide d’un inventaire des accès, d’un examen des déclencheurs, d’un relevé des flux de données et d’une décision de pilote."
@@ -43,7 +43,7 @@ coverCaption: ""
 
 **OpenClaw** est une plateforme d’agents open source dotée d’une passerelle, de canaux de messagerie, d’outils, d’une mémoire, de connexions MCP et de sous-agents. Sa [présentation](https://docs.openclaw.ai/start/why-openclaw), son [guide de connexion MCP](https://docs.openclaw.ai/tools/mcp) et son [guide des sous-agents](https://docs.openclaw.ai/tools/subagents) décrivent ces composants. Avant un pilote, vérifiez les paramètres actifs des canaux, des outils et de l’isolation.
 
-**Hermes Agent** est l’application d’agents de Nous Research. La famille de modèles Hermes est distincte. Sa [documentation](https://hermes-agent.nousresearch.com/docs/), son [guide de délégation](https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation) et son [guide de configuration](https://hermes-agent.nousresearch.com/docs/user-guide/configuration/) couvrent l’interface en ligne de commande, la messagerie, les outils, la mémoire et les tâches déléguées. Son [guide de mémoire](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory/) décrit les stockages locaux et l’approbation des écritures. La valeur par défaut documentée pour `memory.write_approval` et `skills.write_approval` est `false`. Activez l’approbation ou désactivez le stockage concerné pour un pilote nécessitant la vérification des écritures. Vérifiez la configuration en cours avant de vous fier à l’un ou l’autre de ces contrôles.
+**Hermes Agent** est l’application d’agents de Nous Research. La famille de modèles Hermes est distincte. Sa [référence officielle pour Hermes Agent](https://hermes-agent.nousresearch.com/docs/), son [guide de délégation](https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation) et son [guide de configuration](https://hermes-agent.nousresearch.com/docs/user-guide/configuration/) couvrent l’interface en ligne de commande, la messagerie, les outils, la mémoire et les tâches déléguées. Son [guide de mémoire](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory/) décrit les stockages locaux et l’approbation des écritures. La valeur par défaut documentée pour `memory.write_approval` et `skills.write_approval` est `false`. Activez l’approbation ou désactivez le stockage concerné pour un pilote nécessitant la vérification des écritures. Vérifiez la configuration en cours avant de vous fier à l’un ou l’autre de ces contrôles.
 
 | Point d’évaluation | OpenClaw | Hermes Agent |
 |---|---|---|

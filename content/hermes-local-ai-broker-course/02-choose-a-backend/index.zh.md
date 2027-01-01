@@ -1,7 +1,7 @@
 ---
 title: "第 2 课：Ollama、vLLM、llama.cpp 和 Strata：2026 年如何选择本地推理后端"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。"
@@ -66,7 +66,7 @@ ______
 | **llama.cpp** | 进程启动时加载一个 GGUF。代理服务启动和停止 `llama-server` 进程 |
 | **Strata** | 进程启动时加载。代理服务管理启动和停止。原生空闲行为未记录 |
 
-Ollama 的延迟加载遵循 [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md)，其中 `keep_alive` 默认 `5m`，值为 `0` 会立即卸载模型。代理服务原生驱动这一行为，而不是杀死进程。对于 vLLM、llama.cpp 和 Strata，“空闲卸载”意味着代理服务在空闲扫描时停止子进程，释放进程占用的显存。
+Ollama 的延迟加载遵循 [Ollama 的 API 参考](https://github.com/ollama/ollama/blob/main/docs/api.md)，其中 `keep_alive` 默认 `5m`，值为 `0` 会立即卸载模型。代理服务原生驱动这一行为，而不是杀死进程。对于 vLLM、llama.cpp 和 Strata，“空闲卸载”意味着代理服务在空闲扫描时停止子进程，释放进程占用的显存。
 
 **关于 vLLM 空闲行为的一个注意点。** vLLM 暴露原生睡眠模式端点，可在不完全重启的情况下释放并重载引擎内存。代理服务停止进程不会使用这些端点。除非你的代理服务驱动睡眠模式，否则把 vLLM 的“空闲释放显存”说法限定为进程停止行为。
 

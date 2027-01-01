@@ -1,7 +1,7 @@
 ---
 title: "Les 2: Ollama, vLLM, llama.cpp en Strata: een lokale inferentiebackend kiezen in 2026"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Vergelijk Ollama, vLLM, llama.cpp en Strata als de inferentiebackend achter een OpenAI-compatibele broker. Laadlevenscyclus, gezondheidscontroles, multi-GPU en een beslissingstabel voor 2026."
@@ -66,7 +66,7 @@ ______
 | **llama.cpp** | Laadt één GGUF bij processtart. De broker start en stopt het `llama-server`-proces |
 | **Strata** | Laden bij processtart. De broker beheert het starten en stoppen. Native inactiefgedrag is niet gedocumenteerd |
 
-Het luie laden van Ollama volgt de [Ollama-API](https://github.com/ollama/ollama/blob/main/docs/api.md), waar `keep_alive` standaard `5m` is en een waarde van `0` het model meteen ontlaadt. De broker stuurt dit native aan in plaats van een proces te doden. Voor vLLM, llama.cpp en Strata betekent "ontladen bij inactiviteit" dat de broker het kindproces stopt tijdens zijn inactieve veeg, waardoor de VRAM vrijkomt die het proces vasthield.
+Het luie laden van Ollama volgt de [API-handleiding van Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md), waar `keep_alive` standaard `5m` is en een waarde van `0` het model meteen ontlaadt. De broker stuurt dit native aan in plaats van een proces te doden. Voor vLLM, llama.cpp en Strata betekent "ontladen bij inactiviteit" dat de broker het kindproces stopt tijdens zijn inactieve veeg, waardoor de VRAM vrijkomt die het proces vasthield.
 
 **Eén voorbehoud bij het inactiefgedrag van vLLM.** vLLM biedt native sleep-mode-eindpunten om enginegeheugen vrij te geven en opnieuw te laden zonder volledige herstart. Een broker die het proces stopt, gebruikt die eindpunten niet. Beperk elke bewering dat "inactiviteit VRAM vrijgeeft" voor vLLM tot het stoppengedrag van het proces, tenzij uw broker de slaapmodus aanstuurt.
 
@@ -85,7 +85,7 @@ ______
 
 Ollama's `GET /api/ps` springt eruit. Het rapporteert wat nu in VRAM en RAM resident is, een weergave die de andere drie niet geven zonder te laden.
 
-**Behandel llama.cpp `/health` als een gereedheidspoort, niet als een pure levendigheidsping.** De [server-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) documenteert een 503-antwoord dat "Loading model" rapporteert tijdens het laden van gewichten en een 200-antwoord dat `{"status":"ok"}` rapporteert zodra klaar. Houd rekening met het 503-venster wanneer u gereedheidstime-outs afstemt.
+**Behandel llama.cpp `/health` als een gereedheidspoort, niet als een pure levendigheidsping.** De [README van de llama.cpp-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) documenteert een 503-antwoord dat "Loading model" rapporteert tijdens het laden van gewichten en een 200-antwoord dat `{"status":"ok"}` rapporteert zodra klaar. Houd rekening met het 503-venster wanneer u gereedheidstime-outs afstemt.
 
 Een minimaal sonderingspaar ziet er zo uit. Beide commando's zijn ongetest en illustratief, en host en poort zijn plaatshouders volgens de redactieregel.
 
@@ -167,7 +167,7 @@ Vergelijk het piekgebruik tijdens je langste geplande verzoek met de beschikbare
 
 ## Strata en het geval van het oversized model
 
-**Strata bestaat voor één taak: een model draaien dat veel groter is dan de GPU.** Het [Strata-project](https://github.com/Niko1221/Strata) draait Qwen3.8-Flash-Next, een mixture-of-experts-model met 125 miljard parameters, op een gaming-pc door vaak gebruikte experts op de kaart te houden en de volledige expertset in systeem-RAM. Het project heeft een MIT-licentie en is gebouwd op llama.cpp en ggml.
+**Strata bestaat voor één taak: een model draaien dat veel groter is dan de GPU.** Het [programma Strata](https://github.com/Niko1221/Strata) draait Qwen3.8-Flash-Next, een mixture-of-experts-model met 125 miljard parameters, op een gaming-pc door vaak gebruikte experts op de kaart te houden en de volledige expertset in systeem-RAM. Het project heeft een MIT-licentie en is gebouwd op llama.cpp en ggml.
 
 Een gepubliceerde run door een derde illustreert de geheugensplitsing. Op een RTX 4060 Ti met 16GB VRAM en 64GB RAM laadde de gerapporteerde configuratie 46,84 GiB aan expertgewichten en hield 4.431 experts resident op 8,45 GiB GPU-geheugen, met IQ3_S op 65.536 context. Die cijfers beschrijven één gerapporteerde run op een mixture-of-experts-model. Generaliseer ze niet naar een dense 7B- of 27B-model. Het [artikel over lokaal coderen met Strata en OpenCode](/articles/strata-opencode-local-coding-agent-16gb/) behandelt deze configuratie volledig.
 

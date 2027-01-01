@@ -26,7 +26,7 @@ coverCaption: "Propulsez votre carrière réseau"
 
 ## Ressources
 
-Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) pour les intitulés actuels des sujets. Le lien AzureEdge ci-dessous mène à la version 4.0.
+Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) pour les intitulés actuels des sujets. Le lien AzureEdge ci-dessous mène à la version 4.0.
 
 - [Conseils pour réussir les examens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Examen de pratique Network+](/network-plus-practice-test/)
@@ -178,7 +178,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Cycle de vie des systèmes et son impact sur l'exploitation réseau
 - Procédures d'exploitation standard (SOP) pour la gestion du réseau
 
-### [Documentation et politiques (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentation-et-politiques}
+### [Schémas et dossiers réseau (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) {#documentation-et-politiques}
 - Importance des documents et politiques organisationnels
 - Panorama de la documentation courante : schémas réseau, schémas de câblage
 - Rapports d'étude de site et rapports d'audit et d'évaluation
@@ -657,7 +657,7 @@ Utilisez ce tableau avec le PDF de la version 6.0 dans la section « Périmètre
 | 2.2 Technologies et fonctions de commutation | [Fonctions et configurations de commutation Ethernet (en anglais)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
 | 2.3 Équipements et technologies sans fil | [Normes et technologies sans fil](/network-plus/network-plus-course-wireless-standards-technologies/), [Sécurité sans fil et accès IoT](/network-plus/network-plus-course-wireless-security-iot-access/) |
 | 2.4 Installations physiques | [Facteurs environnementaux et capteurs (en anglais)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/), [Sécurité physique et son importance (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
-| 3.1 Processus et procédures de l’organisation | [Plans, procédures et politiques (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Documentation et politiques (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [Gestion des correctifs et des micrologiciels (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
+| 3.1 Processus et procédures de l’organisation | [Plans, procédures et politiques (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Schémas et dossiers réseau (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), [Gestion des correctifs et des micrologiciels (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
 | 3.2 Technologies de surveillance réseau | [Surveillance et gestion des performances (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Journaux réseau et journalisation (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), [Outils logiciels et commandes réseau](/network-plus/network-plus-course-network-software-tools-commands/) |
 | 3.3 Principes de reprise après sinistre | [Disponibilité et résilience du réseau (en anglais)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/), [Sauvegarde et restauration (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) |
 | 3.4 Services réseau IPv4 et IPv6 | [Services réseau, options de connectivité et architecture](/network-plus/network-services-connectivity-options-architecture/), [Protocole de résolution d'adresse (ARP) et protocole de découverte de voisins (NDP)](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/), [Câbles, connecteurs et adressage IP (en anglais)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
@@ -679,7 +679,7 @@ Consultez aussi ces leçons en vérifiant les points indiqués dans le document 
 |---|---|
 | 3.2 Recopie de ports et versions de SNMP | [Fonctions et configurations de commutation Ethernet (en anglais)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/), [Techniques de durcissement réseau (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
 | 3.5 VPN sans client, à tunnel fractionné ou intégral, bastions et gestion dans la bande ou hors bande | [Services réseau, options de connectivité et architecture](/network-plus/network-services-connectivity-options-architecture/), [Outils logiciels et commandes réseau](/network-plus/network-plus-course-network-software-tools-commands/) |
-| 4.1 Pots de miel et localisation des données | [Méthodes de détection et de prévention (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Documentation et politiques (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
+| 4.1 Pots de miel et localisation des données | [Méthodes de détection et de prévention (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Schémas et dossiers réseau (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
 | 4.2 Saut de VLAN, fouille des poubelles et observation par-dessus l’épaule | [Méthodes de détection et de prévention (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/), [Sécurité physique et son importance (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
 | 5.4 Itinérance sans fil | [Normes et technologies sans fil](/network-plus/network-plus-course-wireless-standards-technologies/) |
 | 5.5 Générateur de tonalité et localisateur visuel de défauts | [Dépannage des problèmes de connectivité des câbles (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
