@@ -46,7 +46,7 @@ coverCaption: ""
 
 ## 创建正式依据页面
 
-1. **创建一个名为 `Export Service Lab` 的 Confluence 空间。**通过可用的网站或空间控件关闭匿名访问和公开共享。
+1. **创建 Confluence 空间**，命名为 **`Export Service Lab`**。通过可用的网站或空间控件关闭匿名访问和公开共享。
 2. **创建已发布页面**，不要创建实时文档。页面名称为 **`REQ-17 Export Retention`**、**`RUN-04 Export Cleanup`** 和 **`Decision Register`**。
 3. 以产品负责人的身份，**发布下面的初始需求。**在仓库映射中记录实际页面 ID 和版本。
 4. 以运营负责人的身份，**发布 RUN-04**，注明七天保留期，并说明本实验室不会运行删除任务。
