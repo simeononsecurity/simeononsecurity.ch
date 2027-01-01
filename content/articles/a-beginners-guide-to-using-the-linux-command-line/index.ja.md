@@ -1,7 +1,7 @@
 ---
 title: "初心者のためのガイド：サイバーセキュリティのためのLinuxコマンドライン活用"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "サイバーセキュリティのためのLinuxコマンドラインの使い方を、基本的なコマンドと高度なコマンドを交えてご紹介します。"
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 上記の例では、ファイル「logfile.txt」において、"p "で始まり "y "で終わる単語を含むすべての行を検索しています。正規表現「p.*y」は、「p」で始まり「y」で終わる文字列と、その間にある任意の数の文字にマッチします。このコマンドは、セキュリティ上の脅威やパフォーマンスの問題を特定するのに役立つログファイルのパターンを見つけるのに便利です。
 
+
+### 状態一覧から完全一致する失敗を数える
+
+練習用の処理は、1行に1つの状態を出力します。GNU `grep` が入った Linux シェルで、次の4行のサンプルから失敗した実行を探します。コマンドが読み込むのは与えたテキストだけです。
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+`-F` は `FAIL` を文字列としてそのまま扱い、`-x` は行全体の一致を求めます。`-n` は行番号を表示し、`-c` は一致した行を数えます。
+
+`3` が出たら、`-x` が抜けていないか確認してください。部分一致では `FAIL_RETRY` も含まれます。終了ステータス `1` とともに `0` が出たら、入力を表示して綴り、大文字と小文字、末尾の空白を確認します。終了ステータス `2` の場合は、件数を使う前にエラーを解消してください。[GNU grep の照合オプション](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html)と[終了ステータス](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html)を参照してください。
 
 ### モードを変更する
 

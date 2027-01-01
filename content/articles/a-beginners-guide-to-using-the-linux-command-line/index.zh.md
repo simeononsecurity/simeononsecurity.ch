@@ -1,7 +1,7 @@
 ---
 title: "新手指南：使用 Linux 命令行确保网络安全"
 date: 2023-03-13
-lastmod: 2026-11-15
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "学习如何使用 Linux 命令行的基本和高级命令来保护网络安全。"
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 在上例中，命令搜索文件 "logfile.txt "中包含以 "p "开头、"y "结尾的所有行。正则表达式 "p.*y "匹配任何以 "p "开头、"y "结尾的字符串，中间可包含任意数量的字符。该命令用于查找日志文件中的模式，有助于识别安全威胁或性能问题。
 
+
+### 统计状态列表中完全匹配的失败记录
+
+练习任务每行输出一个状态。在装有 GNU `grep` 的 Linux 命令行中，用下面四条模拟状态找出失败的运行记录。命令只读取给出的文本。
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+`-F` 把 `FAIL` 当作普通文本处理。`-x` 要求整行匹配。`-n` 显示行号，`-c` 统计匹配的行数。
+
+如果得到 `3`，检查是否漏掉 `-x`。子字符串搜索也会匹配 `FAIL_RETRY`。如果计数是 `0` 且退出状态为 `1`，显示输入并检查拼写、大小写和行尾空格。退出状态为 `2` 时，先解决错误，再使用计数。参阅 [GNU grep 的匹配选项](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html)和[退出状态](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html)。
 
 ### 更改模式
 

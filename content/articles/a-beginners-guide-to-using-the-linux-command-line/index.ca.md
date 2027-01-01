@@ -1,7 +1,7 @@
 ---
 title: "Guia per a principiants: utilitzar la línia d’ordres de Linux en ciberseguretat"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprèn a utilitzar la línia d’ordres de Linux en ciberseguretat amb ordres bàsiques i avançades."
@@ -106,6 +106,26 @@ $ grep "p.*y" logfile.txt
 ```
 
 A l’exemple anterior, l’ordre cerca a "logfile.txt" línies amb una paraula que comença amb "p" i acaba amb "y". L’expressió regular "p.*y" coincideix amb qualsevol cadena que comenci amb "p" i acabi amb "y", amb qualsevol nombre de caràcters entremig. Aquesta ordre ajuda a trobar patrons als registres que poden indicar amenaces de seguretat o problemes de rendiment.
+
+### Compta les fallades exactes en una llista d'estats
+
+Una tasca de pràctica mostra un estat per línia. En un intèrpret d'ordres de Linux amb GNU `grep`, fes servir aquestes quatre línies de prova per trobar les execucions fallides. Les ordres només llegeixen el text proporcionat.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+L'opció `-F` tracta `FAIL` com a text literal. `-x` exigeix una coincidència de línia sencera. `-n` mostra els números de línia i `-c` compta les línies coincidents.
+
+Si surt `3`, comprova si falta `-x`. Una cerca parcial inclou `FAIL_RETRY`. Si surt `0` amb el codi de sortida `1`, mostra l'entrada i revisa l'ortografia, les majúscules i els espais finals. Si el codi de sortida és `2`, resol l'error abans d'usar el recompte. Consulta les [opcions de coincidència de GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) i els [codis de sortida](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Canviar els permisos
 

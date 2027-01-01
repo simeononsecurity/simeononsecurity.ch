@@ -1,7 +1,7 @@
 ---
 title: "Handleiding voor beginners: Linux Command Line gebruiken voor cyberbeveiliging"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer hoe u de Linux-opdrachtregel kunt gebruiken voor cyberbeveiliging met basis- en geavanceerde commando's."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 In het bovenstaande voorbeeld zoekt de opdracht naar alle regels die een woord bevatten dat begint met "p" en eindigt met "y" in het bestand "logfile.txt". De reguliere uitdrukking "p.*y" komt overeen met elke tekenreeks die begint met "p" en eindigt met "y", met een willekeurig aantal tekens ertussen. Dit commando is handig voor het vinden van patronen in logbestanden die kunnen helpen bij het identificeren van beveiligingsrisico's of prestatieproblemen.
 
+
+### Tel exacte fouten in een statuslijst
+
+Een oefentaak toont één status per regel. Gebruik in een Linux-shell met GNU `grep` deze vier fictieve statusregels om mislukte uitvoeringen te vinden. De opdrachten lezen alleen de aangeleverde tekst.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+De optie `-F` behandelt `FAIL` als letterlijke tekst. `-x` vereist een overeenkomst met de hele regel. `-n` toont regelnummers en `-c` telt overeenkomende regels.
+
+Krijg je `3`, controleer dan of `-x` ontbreekt. Een gedeeltelijke zoekopdracht telt ook `FAIL_RETRY` mee. Zie je `0` met afsluitcode `1`, toon dan de invoer en controleer spelling, hoofdletters en spaties aan het einde van regels. Los een fout met afsluitcode `2` op voordat je het aantal gebruikt. Zie de [zoekopties van GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) en de [afsluitcodes](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Wijzig modus
 

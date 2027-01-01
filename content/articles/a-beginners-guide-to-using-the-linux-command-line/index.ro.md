@@ -1,7 +1,7 @@
 ---
 title: "Ghid pentru începători: Utilizarea liniei de comandă Linux pentru securitatea cibernetică"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Învățați cum să utilizați linia de comandă Linux pentru securitatea cibernetică cu comenzi de bază și avansate."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 În exemplul de mai sus, comanda caută toate liniile care conțin un cuvânt care începe cu "p" și se termină cu "y" în fișierul "logfile.txt". Expresia regulată "p.*y" se potrivește cu orice șir care începe cu "p" și se termină cu "y", cu orice număr de caractere între ele. Această comandă este utilă pentru a găsi modele în fișierele jurnal care pot ajuta la identificarea amenințărilor de securitate sau a problemelor de performanță.
 
+
+### Numără eșecurile cu potrivire exactă dintr-o listă de stări
+
+O sarcină de probă afișează o stare pe fiecare linie. Folosește aceste patru linii fictive într-un interpretor de comenzi Linux cu GNU `grep` pentru a găsi rulările eșuate. Comenzile citesc doar textul furnizat.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+Opțiunea `-F` tratează `FAIL` ca text literal. `-x` cere potrivirea întregii linii. `-n` afișează numerele de linie, iar `-c` numără liniile potrivite.
+
+Dacă obții `3`, verifică dacă lipsește `-x`. O căutare parțială include și `FAIL_RETRY`. Dacă obții `0` cu codul de ieșire `1`, afișează intrarea și verifică ortografia, majusculele și spațiile de la sfârșitul liniei. Dacă primești codul de ieșire `2`, rezolvă eroarea înainte să folosești numărul. Consultă [opțiunile de potrivire GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) și [codurile de ieșire](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Schimbarea permisiunilor
 

@@ -1,7 +1,7 @@
 ---
 title: "Beginner's Guide: Using Linux Command Line for Cybersecurity"
 date: 2023-03-13
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn how to use Linux command line for cybersecurity with basic and advanced commands."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 In the above example, the command searches for all lines that contain a word that starts with "p" and ends with "y" in the file "logfile.txt". The regular expression "p.*y" matches any string that starts with "p" and ends with "y", with any number of characters in between. This command is useful for finding patterns in log files that can help identify security threats or performance issues.
 
+
+### Count exact failures in a status list
+
+A practice job prints one status per line. In a Linux shell with GNU `grep`, use these four synthetic status lines to find failed runs. The commands read only the supplied text.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+The `-F` flag treats `FAIL` as literal text. The `-x` flag requires a whole line. The `-n` flag shows line numbers and `-c` counts matching lines.
+
+If you get `3`, check for a missing `-x`: a substring search includes `FAIL_RETRY`. If you get `0` with exit status `1`, print the input and check spelling, case and trailing spaces. Treat exit status `2` as an error before using the count. See the [GNU grep matching options](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) and [exit statuses](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Change Mode
 

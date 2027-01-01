@@ -1,7 +1,7 @@
 ---
 title: "Guida per principianti: Uso della riga di comando di Linux per la sicurezza informatica"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Imparate a utilizzare la riga di comando di Linux per la sicurezza informatica con comandi di base e avanzati."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 Nell'esempio precedente, il comando cerca tutte le righe che contengono una parola che inizia con "p" e finisce con "y" nel file "logfile.txt". L'espressione regolare "p.*y" corrisponde a qualsiasi stringa che inizia con "p" e finisce con "y", con qualsiasi numero di caratteri intermedi. Questo comando è utile per trovare schemi nei file di log che possono aiutare a identificare minacce alla sicurezza o problemi di prestazioni.
 
+
+### Contare i fallimenti esatti in un elenco di stati
+
+Un'attività di prova stampa uno stato per riga. In una shell Linux con GNU `grep`, usa queste quattro righe sintetiche per trovare le esecuzioni fallite. I comandi leggono solo il testo fornito.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+L'opzione `-F` tratta `FAIL` come testo letterale. `-x` richiede la corrispondenza dell'intera riga. `-n` mostra i numeri di riga e `-c` conta le righe corrispondenti.
+
+Se ottieni `3`, controlla che non manchi `-x`. Una ricerca parziale include `FAIL_RETRY`. Se ottieni `0` con il codice di uscita `1`, stampa l'input e controlla la grafia, le maiuscole e gli spazi a fine riga. Risolvi l'errore prima di usare il conteggio se il codice di uscita è `2`. Vedi le [opzioni di corrispondenza di GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) e i [codici di uscita](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Cambia modalità
 

@@ -1,7 +1,7 @@
 ---
 title: "Guide du débutant : utiliser la ligne de commande Linux pour la cybersécurité"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez à utiliser la ligne de commande Linux pour la cybersécurité, avec des commandes de base et avancées."
@@ -106,6 +106,26 @@ $ grep "p.*y" logfile.txt
 ```
 
 Dans l’exemple ci-dessus, la commande recherche dans "logfile.txt" les lignes contenant un mot qui commence par "p" et se termine par "y". L’expression régulière "p.*y" correspond à toute chaîne commençant par "p" et finissant par "y", avec un nombre quelconque de caractères entre les deux. Cette commande aide à trouver dans les journaux des motifs susceptibles de révéler des menaces ou des problèmes de performance.
+
+### Compter les échecs exacts dans une liste d'états
+
+Une tâche d'exercice affiche un état par ligne. Dans un interpréteur de commandes Linux avec GNU `grep`, utilise ces quatre lignes fictives pour repérer les exécutions en échec. Les commandes lisent uniquement le texte fourni.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+L'option `-F` traite `FAIL` comme du texte littéral. `-x` exige une correspondance sur toute la ligne. `-n` affiche les numéros de ligne et `-c` compte les lignes correspondantes.
+
+Si tu obtiens `3`, vérifie si `-x` manque. Une recherche partielle inclut `FAIL_RETRY`. Si tu obtiens `0` avec le code de sortie `1`, affiche l'entrée et vérifie l'orthographe, la casse et les espaces en fin de ligne. Si le code de sortie est `2`, résous l'erreur avant d'utiliser le compte. Consulte les [options de recherche de GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) et les [codes de sortie](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Modifier les permissions
 

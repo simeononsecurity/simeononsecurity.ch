@@ -1,7 +1,7 @@
 ---
 title: "Guía para principiantes: Uso de la línea de comandos de Linux para la ciberseguridad"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprenda a utilizar la línea de comandos de Linux para la ciberseguridad con comandos básicos y avanzados."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 En el ejemplo anterior, el comando busca todas las líneas que contengan una palabra que empiece por "p" y termine por "y" en el archivo "logfile.txt". La expresión regular "p.*y" coincide con cualquier cadena que empiece por "p" y termine por "y", con cualquier número de caracteres intermedios. Este comando es útil para encontrar patrones en archivos de registro que pueden ayudar a identificar amenazas de seguridad o problemas de rendimiento.
 
+
+### Cuenta los fallos exactos en una lista de estados
+
+Una tarea de práctica muestra un estado por línea. Usa estas cuatro líneas sintéticas en una consola de Linux con GNU `grep` para encontrar las ejecuciones fallidas. Los comandos solo leen el texto proporcionado.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+La opción `-F` trata `FAIL` como texto literal. `-x` exige que coincida toda la línea. `-n` muestra los números de línea y `-c` cuenta las líneas coincidentes.
+
+Si obtienes `3`, comprueba si falta `-x`. Una búsqueda parcial incluye `FAIL_RETRY`. Si obtienes `0` con el código de salida `1`, muestra la entrada y revisa la ortografía, las mayúsculas y los espacios finales. Resuelve el error si el código de salida es `2` antes de usar el recuento. Consulta las [opciones de coincidencia de GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) y los [códigos de salida](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Cambiar modo
 

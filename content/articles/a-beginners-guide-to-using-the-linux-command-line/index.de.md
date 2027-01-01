@@ -1,7 +1,7 @@
 ---
 title: "Einsteigerleitfaden: Linux-Kommandozeile für die Cybersicherheit"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Lernen Sie grundlegende und fortgeschrittene Linux-Befehle für die Cybersicherheit kennen."
@@ -106,6 +106,26 @@ $ grep "p.*y" logfile.txt
 ```
 
 Im obigen Beispiel sucht der Befehl in "logfile.txt" nach Zeilen mit einem Wort, das mit "p" beginnt und mit "y" endet. Der reguläre Ausdruck "p.*y" entspricht jeder Zeichenfolge, die mit "p" beginnt und mit "y" endet, unabhängig von der Anzahl der Zeichen dazwischen. So finden Sie Muster in Protokollen, die auf Sicherheitsbedrohungen oder Leistungsprobleme hinweisen können.
+
+### Exakte Fehler in einer Statusliste zählen
+
+Ein Übungsauftrag gibt pro Zeile einen Status aus. Verwende die vier künstlichen Statuszeilen in einer Linux-Shell mit GNU `grep`, um fehlgeschlagene Läufe zu finden. Die Befehle lesen nur den eingegebenen Text.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+`-F` behandelt `FAIL` als wörtlichen Text. `-x` verlangt eine Übereinstimmung der ganzen Zeile. `-n` zeigt die Zeilennummern an und `-c` zählt die passenden Zeilen.
+
+Prüfe bei einer `3`, ob `-x` fehlt. Eine Teilstringsuche erfasst auch `FAIL_RETRY`. Erscheint `0` mit dem Rückgabewert `1`, gib die Eingabe aus und prüfe Schreibweise, Groß- und Kleinschreibung und Leerzeichen am Zeilenende. Bei Rückgabewert `2` kläre den Fehler, bevor du die Anzahl verwendest. Siehe die [Suchoptionen von GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) und die [Rückgabewerte](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Berechtigungen ändern
 

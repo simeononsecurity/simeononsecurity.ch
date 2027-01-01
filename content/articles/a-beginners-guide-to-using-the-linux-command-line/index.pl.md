@@ -1,7 +1,7 @@
 ---
 title: "Przewodnik dla początkujących: Korzystanie z wiersza poleceń Linux dla cyberbezpieczeństwa"
 date: 2023-03-13
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Dowiedz się, jak korzystać z wiersza poleceń systemu Linux w celu zapewnienia cyberbezpieczeństwa za pomocą podstawowych i zaawansowanych poleceń."
@@ -111,6 +111,26 @@ $ grep "p.*y" logfile.txt
 
 W powyższym przykładzie polecenie wyszukuje wszystkie wiersze zawierające słowo zaczynające się na "p" i kończące się na "y" w pliku "logfile.txt". Wyrażenie regularne "p.*y" pasuje do każdego ciągu znaków zaczynającego się od "p" i kończącego się na "y", z dowolną liczbą znaków pomiędzy nimi. Polecenie to jest przydatne do znajdowania wzorców w plikach dziennika, które mogą pomóc w identyfikacji zagrożeń bezpieczeństwa lub problemów z wydajnością.
 
+
+### Policz dokładne wpisy o niepowodzeniu na liście stanów
+
+Zadanie ćwiczebne wypisuje jeden stan w każdym wierszu. Użyj czterech przykładowych wierszy w powłoce Linuksa z GNU `grep`, aby znaleźć nieudane wykonania. Polecenia odczytują wyłącznie podany tekst.
+
+```bash
+statuses=$(printf '%s\n' OK FAIL FAIL_RETRY FAIL)
+printf '%s\n' "$statuses" | grep -nFx 'FAIL'
+printf '%s\n' "$statuses" | grep -cFx 'FAIL'
+```
+
+```text
+2:FAIL
+4:FAIL
+2
+```
+
+Opcja `-F` traktuje `FAIL` jako tekst dosłowny. `-x` wymaga dopasowania całego wiersza. `-n` pokazuje numery wierszy, a `-c` zlicza pasujące wiersze.
+
+Jeśli widzisz `3`, sprawdź, czy nie brakuje `-x`. Wyszukiwanie fragmentu obejmuje też `FAIL_RETRY`. Jeśli widzisz `0` i kod zakończenia `1`, wyświetl wejście i sprawdź pisownię, wielkość liter i końcowe spacje. Przy kodzie zakończenia `2` najpierw wyjaśnij błąd. Zobacz [opcje dopasowania GNU grep](https://www.gnu.org/software/grep/manual/html_node/Matching-Control.html) i [kody zakończenia](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html).
 
 ### Zmień tryb
 
