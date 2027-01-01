@@ -1,7 +1,7 @@
 ---
 title: "Der Leitfaden für Einsteiger zur CISSP-Zertifizierung: Tipps zur Prüfungsvorbereitung"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Lernen Sie die Schritte zur Vorbereitung und zum Bestehen der CISSP-Prüfung, einer angesehenen Zertifizierung für Informationssicherheitsexperten."
@@ -31,13 +31,13 @@ Die Vorbereitung auf die CISSP-Prüfung kann eine entmutigende Aufgabe sein, abe
 
 ### Schritt 1: Erfüllen Sie die Zulassungsvoraussetzungen
 
-Bevor Sie mit der Vorbereitung beginnen, sollten Sie prüfen, ob Sie die Zulassungsvoraussetzungen für die [CISSP-Zertifizierung](https://www.isc2.org/Certifications/CISSP) erfüllen. Kandidaten benötigen mindestens fünf Jahre kumulative, bezahlte Berufserfahrung in Vollzeit in zwei oder mehr der acht Bereiche des CISSP Common Body of Knowledge (CBK).
+Für die Zertifizierung verlangt ISC2 **fünf Jahre Berufserfahrung** in mindestens zwei der acht CISSP-Wissensgebiete (CBK). Ein anerkannter Abschluss oder Nachweis ersetzt bis zu einem Jahr. Geeignete Teilzeitarbeit und Praktika werden ebenfalls angerechnet. Lesen Sie die [Erfahrungsanforderungen von ISC2](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Alternativ können Bewerber die Zulassungsvoraussetzungen auch mit vier Jahren Berufserfahrung und einem entsprechenden Hochschulabschluss oder einem anderen anerkannten Zeugnis erfüllen.
+Sie dürfen die Prüfung auch vor Erfüllung der Berufserfahrung ablegen. Nach dem Bestehen haben Sie über den Weg **Associate of ISC2** sechs Jahre Zeit, die erforderliche Erfahrung zu erwerben. Sobald die Anforderungen erfüllt sind, folgen Sie dem [Bestätigungsverfahren von ISC2](https://www.isc2.org/endorsement).
 
 ### Schritt 2: Verstehen Sie das Prüfungsformat
 
-Die CISSP-Prüfung ist eine computergestützte Prüfung, die aus 250 Multiple-Choice-Fragen besteht. Die Kandidaten haben sechs Stunden Zeit, um die Prüfung zu absolvieren. Um die Prüfung zu bestehen, müssen 700 von 1.000 Punkten erreicht werden.
+ISC2 führt die CISSP-Prüfung als **adaptiven Computertest (CAT)** durch. Sie umfasst **100 bis 150 Aufgaben** und dauert höchstens **drei Stunden**. Zum Bestehen sind **700 von 1.000 Punkten** erforderlich. *ISC2 plant ab dem 15. April 2027 einen neuen Prüfungsstoffplan.* Richten Sie Ihren Lernplan anhand des [offiziellen CISSP-Prüfungsstoffplans](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) nach Ihrem Prüfungstermin aus.
 
 Es ist wichtig, das Prüfungsformat zu verstehen und sich mit den Arten von Fragen vertraut zu machen, die gestellt werden können. (ISC)² bietet Studienressourcen und Übungsprüfungen an, um die Kandidaten bei der Vorbereitung zu unterstützen.
 
@@ -51,7 +51,7 @@ Den Kandidaten stehen verschiedene Lernmaterialien zur Verfügung, wie z. B. Leh
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (bevorzugt)](https://www.pluralsight.com/)
-- [Offizieller Lernleitfaden und Übungstests](https://amzn.to/3LAu3Ly)
+- [ISC2-Materialien zum CISSP-Selbststudium](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Offizieller Lernleitfaden und Übungstests, Ausgabe vom Juni 2021](https://amzn.to/3LAu3Ly))
 - [Weitere Lernressourcen](https://simeononsecurity.com/recommendations/learning_resources)
 - [CISSP-Übungstest von SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Den Kandidaten stehen verschiedene Lernmaterialien zur Verfügung, wie z. B. Leh
 
 Es ist wichtig, mehrere Übungsprüfungen zu absolvieren, um sich mit den Arten von Fragen vertraut zu machen, die gestellt werden könnten, und um Fähigkeiten zum Zeitmanagement zu entwickeln.
 
-- [Offizieller Lernleitfaden und Übungstests](https://amzn.to/3LAu3Ly)
+- [ISC2-Materialien zum CISSP-Selbststudium](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Offizieller Lernleitfaden und Übungstests, Ausgabe vom Juni 2021](https://amzn.to/3LAu3Ly))
 - [CISSP-Übungstest von SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Schritt 5: Anmeldung zur Prüfung
 
-Sobald Sie die Zulassungsvoraussetzungen erfüllt und sich auf die Prüfung vorbereitet haben, ist es an der Zeit, sich anzumelden. Die CISSP-Prüfung kann über (ISC)² oder Pearson VUE angemeldet werden.
+Sobald Sie bereit sind, buchen Sie die **CISSP-Prüfung** über ISC2 oder Pearson VUE. Wählen Sie zuerst den Prüfungstermin und dann den Prüfungsstoffplan für die letzte Übungsphase.
 
 Die Kandidaten sollten sich vergewissern, dass sie über alle erforderlichen Unterlagen und Ausweise verfügen, bevor sie die Prüfung ansetzen.
 

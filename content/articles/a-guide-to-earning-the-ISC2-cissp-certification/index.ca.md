@@ -1,7 +1,7 @@
 ---
 title: "Guia per a principiants sobre la certificació CISSP: consells per preparar l'examen"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprèn quins passos cal seguir per preparar-te i aprovar l'examen CISSP, una certificació prestigiosa per a professionals de la seguretat de la informació."
@@ -31,13 +31,13 @@ Preparar-se per a l'examen CISSP pot ser difícil, però hi ha diverses mesures 
 
 ### Pas 1: complir els requisits d'elegibilitat
 
-Abans de començar, comprova que compleixes els requisits de la [certificació CISSP](https://www.isc2.org/Certifications/CISSP). Cal tenir almenys cinc anys d'experiència laboral remunerada a jornada completa, acumulats en dos o més dels vuit dominis del Common Body of Knowledge (CBK) del CISSP.
+Per obtenir la certificació, ISC2 exigeix **cinc anys d’experiència acumulada** en almenys dos dels vuit dominis del cos comú de coneixements del CISSP (CBK). Un títol admès o una credencial aprovada substitueix fins a un any, i la feina a temps parcial i les pràctiques també compten si compleixen els criteris. Consulteu els [requisits d’experiència d’ISC2](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-També es pot complir el requisit amb quatre anys d'experiència laboral i un títol universitari aplicable o una altra credencial aprovada.
+Podeu fer l’examen abans de complir el requisit d’experiència. Si l’aproveu, la via **Associate of ISC2** us dona sis anys per adquirir l’experiència requerida. Quan compliu els requisits de certificació, seguiu el [procés d’aval d’ISC2](https://www.isc2.org/endorsement).
 
 ### Pas 2: entendre el format de l'examen
 
-L'examen CISSP és informatitzat i consta de 250 preguntes d'opció múltiple. Els candidats disposen de sis hores per completar-lo. La puntuació mínima per aprovar és de 700 sobre 1.000.
+ISC2 fa servir una **prova adaptativa per ordinador (CAT)** per al CISSP. Té **entre 100 i 150 ítems** i un límit de **tres hores**. Calen **700 punts sobre 1.000** per aprovar. *ISC2 preveu aplicar un temari nou el 15 d’abril de 2027.* Ajusteu el pla d’estudi a la data de l’examen amb el [temari oficial del CISSP](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Entén el format i familiaritza't amb els tipus de preguntes que poden aparèixer. (ISC)² ofereix recursos d'estudi i exàmens pràctics per preparar-se.
 
@@ -51,7 +51,7 @@ Hi ha diversos materials disponibles, com ara llibres, cursos en línia i grups 
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (recomanat)](https://www.pluralsight.com/)
-- [Guia d'estudi oficial i proves pràctiques](https://amzn.to/3LAu3Ly)
+- [Recursos d’autoestudi d’ISC2 per al CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guia d'estudi oficial i proves pràctiques, edició de juny de 2021](https://amzn.to/3LAu3Ly))
 - [Més recursos d'aprenentatge](https://simeononsecurity.com/recommendations/learning_resources)
 - [Prova pràctica CISSP de SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Els exàmens pràctics permeten avaluar els coneixements i detectar els temes qu
 
 Fes diverses proves per familiaritzar-te amb els tipus de preguntes i desenvolupar habilitats de gestió del temps.
 
-- [Guia d'estudi oficial i proves pràctiques](https://amzn.to/3LAu3Ly)
+- [Recursos d’autoestudi d’ISC2 per al CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guia d'estudi oficial i proves pràctiques, edició de juny de 2021](https://amzn.to/3LAu3Ly))
 - [Prova pràctica CISSP de SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Pas 5: inscriure's a l'examen
 
-Quan compleixis els requisits i t'hagis preparat, inscriu-te a l'examen. Pots reservar una data per a l'examen CISSP a través d'(ISC)² o de Pearson VUE.
+Quan estigueu a punt, reserveu l’**examen CISSP** a través d’ISC2 o Pearson VUE. Trieu la data de l’examen abans de fixar el temari per a l’última fase de pràctica.
 
 Abans de reservar, comprova que tens tota la documentació i la identificació necessàries.
 

@@ -1,7 +1,7 @@
 ---
 title: "The Beginner's Guide to CISSP Certification: Exam Preparation Tips"
 date: 2023-05-15
-lastmod: 2026-10-11
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn the steps to prepare for and pass the CISSP exam, a prestigious certification for information security professionals."
@@ -31,13 +31,13 @@ Preparing for the CISSP exam can be a daunting task, but there are several thing
 
 ### Step 1: Meet the eligibility requirements
 
-Before beginning the preparation process, it is important to ensure that you meet the eligibility requirements for the [CISSP certification.](https://www.isc2.org/Certifications/CISSP) Candidates must have a minimum of five years of cumulative, paid, full-time work experience in two or more of the eight domains of the CISSP Common Body of Knowledge (CBK).
+ISC2 requires **five years of cumulative experience** across at least two of the eight CISSP Common Body of Knowledge (CBK) domains for certification. An eligible degree or approved credential covers up to one year, and qualifying part-time work or internships count. See the [ISC2 experience rules](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Alternatively, candidates can meet the eligibility requirements with four years of work experience and an applicable college degree or other approved credential.
+You may take the exam before meeting the work requirement. If you pass, the **Associate of ISC2** pathway gives you six years to earn the required experience. Follow the [ISC2 endorsement process](https://www.isc2.org/endorsement) when you meet the certification requirements.
 
 ### Step 2: Understand the exam format
 
-The CISSP exam is a computer-based exam that consists of 250 multiple-choice questions. Candidates have six hours to complete the exam, and a passing score is 700 out of 1,000 points.
+ISC2 uses **computerized adaptive testing (CAT)** for the CISSP exam. The exam has **100 to 150 items** and a **three-hour limit**. The passing score is **700 out of 1,000 points**. *ISC2 plans a new outline effective April 15, 2027.* Match your study plan to your exam date using the [official CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 It is important to understand the format of the exam and become familiar with the types of questions that may be asked. (ISC)² offers study resources and practice exams to help candidates prepare.
 
@@ -51,7 +51,7 @@ There are various study materials available to candidates, such as textbooks, on
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (Preferred)](https://www.pluralsight.com/)
-- [Official Study Guide and Practice Tests](https://amzn.to/3LAu3Ly)
+- [ISC2 CISSP self-study resources](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Official Study Guide and Practice Tests, June 2021 edition](https://amzn.to/3LAu3Ly))
 - [More Learning Resources](https://simeononsecurity.com/recommendations/learning_resources)
 - [SimeonOnSecurity's CISSP Practice Test](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Practice exams are a great way to gauge your knowledge and identify areas where 
 
 It is important to take multiple practice exams to become familiar with the types of questions that may be asked and develop time management skills.
 
-- [Official Study Guide and Practice Tests](https://amzn.to/3LAu3Ly)
+- [ISC2 CISSP self-study resources](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Official Study Guide and Practice Tests, June 2021 edition](https://amzn.to/3LAu3Ly))
 - [SimeonOnSecurity's CISSP Practice Test](https://simeononsecurity.com/cissp-practice-test)
 
 ### Step 5: Register for the exam
 
-Once you have met the eligibility requirements and prepared for the exam, it is time to register. The CISSP exam can be scheduled through (ISC)² or Pearson VUE.
+When you are ready, schedule the **CISSP exam** through ISC2 or Pearson VUE. Select your test date before choosing the exam outline for your final practice.
 
 Candidates should ensure they have all the necessary documentation and identification before scheduling the exam.
 

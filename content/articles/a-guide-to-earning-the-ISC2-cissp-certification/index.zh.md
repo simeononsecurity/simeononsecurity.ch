@@ -1,7 +1,7 @@
 ---
 title: "CISSP 认证入门指南：考试准备建议"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "了解如何准备并通过面向信息安全专业人士的知名 CISSP 考试。"
@@ -31,13 +31,13 @@ coverCaption: ""
 
 ### 第 1 步：满足资格要求
 
-开始备考前，请确认自己满足 [CISSP 认证](https://www.isc2.org/Certifications/CISSP)的资格要求。考生必须在 CISSP Common Body of Knowledge (CBK) 的八个领域中至少两个领域，累计拥有五年或以上带薪全职工作经验。
+取得认证需要在 CISSP 通用知识体系（CBK）的八个领域中至少两个领域具备**累计五年工作经验**。符合条件的学位或获认可的资质最多抵扣一年，符合条件的兼职工作和实习也可计入。请查看 [ISC2 的工作经验要求](https://www.isc2.org/certifications/cissp/cissp-experience-requirements)。
 
-另一种方式是具备四年工作经验，并持有相关大学学位或其他获批资历。
+工作经验不足时也可先参加考试。考试通过后，**Associate of ISC2** 路径允许你在六年内积累所需经验。满足认证要求后，按 [ISC2 的背书流程](https://www.isc2.org/endorsement)办理。
 
 ### 第 2 步：了解考试形式
 
-CISSP 考试在计算机上进行，包含 250 道选择题。考生有六小时完成考试，满分 1,000 分，700 分为通过线。
+ISC2 的 CISSP 考试采用**计算机自适应测试（CAT）**。考试包含 **100 至 150 道题**，限时**三小时**。及格分数为 **1,000 分中的 700 分**。*ISC2 计划自 2027 年 4 月 15 日起采用新大纲。* 请以考试日期为准，参考 [CISSP 官方考试大纲](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)制定复习计划。
 
 了解考试形式，并熟悉可能出现的问题类型。(ISC)² 提供学习资源和模拟考试，帮助考生备考。
 
@@ -51,7 +51,7 @@ CISSP 考试在计算机上进行，包含 250 道选择题。考生有六小时
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (首选)](https://www.pluralsight.com/)
-- [官方学习指南和模拟测试](https://amzn.to/3LAu3Ly)
+- [ISC2 的 CISSP 自学资源](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([官方学习指南和模拟测试, 2021 年 6 月版](https://amzn.to/3LAu3Ly))
 - [更多学习资源](https://simeononsecurity.com/recommendations/learning_resources)
 - [SimeonOnSecurity 的 CISSP 模拟考试](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ CISSP 考试在计算机上进行，包含 250 道选择题。考生有六小时
 
 多做几套模拟题，熟悉题型并培养时间管理能力。
 
-- [官方学习指南和模拟测试](https://amzn.to/3LAu3Ly)
+- [ISC2 的 CISSP 自学资源](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([官方学习指南和模拟测试, 2021 年 6 月版](https://amzn.to/3LAu3Ly))
 - [SimeonOnSecurity 的 CISSP 模拟考试](https://simeononsecurity.com/cissp-practice-test)
 
 ### 第 5 步：报名考试
 
-满足资格要求并完成准备后，就可以报名。考生可通过 (ISC)² 或 Pearson VUE 预约 CISSP 考试。
+准备好后，通过 ISC2 或 Pearson VUE 预约 **CISSP 考试**。先确定考试日期，再选择最后一轮练习所依据的大纲。
 
 预约前请确认已备齐所有必要文件和身份证明。
 

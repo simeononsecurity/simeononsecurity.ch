@@ -1,7 +1,7 @@
 ---
 title: "Ghidul începătorului pentru certificarea CISSP: Sfaturi pentru pregătirea examenului"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aflați pașii de pregătire și de promovare a examenului CISSP, o certificare prestigioasă pentru profesioniștii din domeniul securității informațiilor."
@@ -31,13 +31,13 @@ Pregătirea pentru examenul CISSP poate fi o sarcină descurajantă, dar există
 
 ### Pasul 1: Îndepliniți cerințele de eligibilitate
 
-Înainte de a începe pregătirea, verificați dacă îndepliniți condițiile de eligibilitate pentru [certificarea CISSP](https://www.isc2.org/Certifications/CISSP). Candidații trebuie să aibă cel puțin cinci ani de experiență profesională cumulată, plătită și cu normă întreagă în două sau mai multe dintre cele opt domenii ale CISSP Common Body of Knowledge (CBK).
+Pentru certificare, ISC2 cere **cinci ani de experiență cumulată** în cel puțin două dintre cele opt domenii ale corpului comun de cunoștințe CISSP (CBK). O diplomă eligibilă sau o acreditare aprobată acoperă cel mult un an. Munca cu fracțiune de normă și stagiile eligibile se iau și ele în calcul. Consultați [regulile ISC2 privind experiența](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Alternativ, candidații pot îndeplini cerințele de eligibilitate cu patru ani de experiență profesională și o diplomă universitară aplicabilă sau o altă acreditare aprobată.
+Puteți susține examenul înainte de a îndeplini cerința de experiență. Dacă îl promovați, traseul **Associate of ISC2** vă oferă șase ani pentru acumularea experienței necesare. Urmați [procedura ISC2 de confirmare](https://www.isc2.org/endorsement) după ce îndepliniți cerințele de certificare.
 
 ### Pasul 2: Înțelegeți formatul examenului
 
-Examenul CISSP este un examen pe calculator care constă în 250 de întrebări cu variante multiple de răspuns. Candidații au la dispoziție șase ore pentru a finaliza examenul, iar un punctaj de trecere este de 700 de puncte din 1.000 de puncte.
+ISC2 folosește un **test adaptiv computerizat (CAT)** pentru CISSP. Examenul are **între 100 și 150 de itemi** și o limită de **trei ore**. Pentru promovare sunt necesare **700 de puncte din 1.000**. *ISC2 prevede o nouă programă de la 15 aprilie 2027.* Adaptați planul de studiu la data examenului folosind [programa oficială CISSP](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Este important să înțelegeți formatul examenului și să vă familiarizați cu tipurile de întrebări care pot fi adresate. (ISC)² oferă resurse de studiu și examene practice pentru a ajuta candidații să se pregătească.
 
@@ -51,7 +51,7 @@ Există diverse materiale de studiu la dispoziția candidaților, cum ar fi manu
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [Pluralsight (preferat)](https://www.pluralsight.com/)
-- [Ghid oficial de studiu și teste practice](https://amzn.to/3LAu3Ly)
+- [Resurse ISC2 de studiu individual pentru CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Ghid oficial de studiu și teste practice, ediția din iunie 2021](https://amzn.to/3LAu3Ly))
 - [Mai multe resurse de învățare](https://simeononsecurity.com/recommendations/learning_resources)
 - [Test de practică CISSP de la SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Examenele de practică sunt o modalitate excelentă de a vă evalua cunoștințe
 
 Este important să dați mai multe examene de practică pentru a vă familiariza cu tipurile de întrebări care pot fi puse și pentru a vă dezvolta abilitățile de gestionare a timpului.
 
-- [Ghid oficial de studiu și teste practice](https://amzn.to/3LAu3Ly)
+- [Resurse ISC2 de studiu individual pentru CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Ghid oficial de studiu și teste practice, ediția din iunie 2021](https://amzn.to/3LAu3Ly))
 - [Test de practică CISSP de la SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Pasul 5: Înscrieți-vă la examen
 
-După ce ați îndeplinit cerințele de eligibilitate și v-ați pregătit pentru examen, este timpul să vă înscrieți. Examenul CISSP poate fi programat prin intermediul (ISC)² sau Pearson VUE.
+Când sunteți pregătit, programați **examenul CISSP** prin ISC2 sau Pearson VUE. Alegeți data înainte de a stabili programa pentru ultima rundă de exerciții.
 
 Candidații trebuie să se asigure că au toate documentele și actele de identificare necesare înainte de a programa examenul.
 

@@ -1,7 +1,7 @@
 ---
 title: "De beginnersgids voor CISSP-certificering: Tips voor examenvoorbereiding"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer de stappen ter voorbereiding op en het slagen voor het CISSP-examen, een prestigieuze certificering voor informatiebeveiligers."
@@ -31,13 +31,13 @@ Voorbereiding op het CISSP examen kan een ontmoedigende taak zijn, maar er zijn 
 
 ### Stap 1: voldoen aan de toelatingseisen
 
-Controleer voordat u met de voorbereiding begint of u voldoet aan de toelatingseisen voor de [CISSP-certificering](https://www.isc2.org/Certifications/CISSP). Kandidaten moeten minimaal vijf jaar cumulatieve, betaalde werkervaring in voltijd hebben in twee of meer van de acht domeinen van de CISSP Common Body of Knowledge (CBK).
+Voor certificering eist ISC2 **vijf jaar gecombineerde werkervaring** in minstens twee van de acht domeinen van de gemeenschappelijke CISSP-kennisbasis (CBK). Een erkend diploma of goedgekeurd certificaat vervangt maximaal één jaar. Deeltijdwerk en stages tellen mee als ze aan de voorwaarden voldoen. Raadpleeg de [ervaringsregels van ISC2](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Kandidaten kunnen ook aan de toelatingsvoorwaarden voldoen met vier jaar werkervaring en een toepasselijke universitaire graad of een andere goedgekeurde kwalificatie.
+Je mag het examen afleggen voordat je aan de ervaringseis voldoet. Als je slaagt, heb je via het traject **Associate of ISC2** zes jaar om de vereiste ervaring op te doen. Volg de [bevestigingsprocedure van ISC2](https://www.isc2.org/endorsement) zodra je aan de certificeringseisen voldoet.
 
 ### Stap 2: De examenvorm begrijpen
 
-Het CISSP-examen is een op de computer gebaseerd examen dat bestaat uit 250 meerkeuzevragen. Kandidaten hebben zes uur de tijd om het examen af te leggen, en een slagingspercentage is 700 van de 1000 punten.
+ISC2 gebruikt voor CISSP een **adaptieve computertoets (CAT)**. Het examen telt **100 tot 150 opgaven** en duurt maximaal **drie uur**. De vereiste score is **700 van de 1.000 punten**. *ISC2 plant vanaf 15 april 2027 een nieuw examenprogramma.* Stem je studieplan af op je examendatum met het [officiële CISSP-examenprogramma](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Het is belangrijk om de opzet van het examen te begrijpen en vertrouwd te raken met de soorten vragen die gesteld kunnen worden. (ISC)² biedt studiehulpmiddelen en oefenexamens om kandidaten te helpen zich voor te bereiden.
 
@@ -51,7 +51,7 @@ Er zijn verschillende studiematerialen beschikbaar voor kandidaten, zoals studie
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (Voorkeur)](https://www.pluralsight.com/)
-- [Officiële studiegids en oefentoetsen](https://amzn.to/3LAu3Ly)
+- [ISC2-materiaal voor CISSP-zelfstudie](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Officiële studiegids en oefentoetsen, editie van juni 2021](https://amzn.to/3LAu3Ly))
 - [Meer leermiddelen](https://simeononsecurity.com/recommendations/learning_resources)
 - [Oefentoets CISSP van SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Oefenexamens zijn een goede manier om uw kennis te meten en te bepalen op welke 
 
 Het is belangrijk om meerdere oefenexamens te maken om vertrouwd te raken met de soorten vragen die gesteld kunnen worden en om tijdmanagementvaardigheden te ontwikkelen.
 
-- [Officiële studiegids en oefentoetsen](https://amzn.to/3LAu3Ly)
+- [ISC2-materiaal voor CISSP-zelfstudie](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Officiële studiegids en oefentoetsen, editie van juni 2021](https://amzn.to/3LAu3Ly))
 - [Oefentoets CISSP van SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Stap 5: Schrijf je in voor het examen
 
-Zodra u aan de toelatingseisen hebt voldaan en u hebt voorbereid op het examen, is het tijd om u in te schrijven. Het CISSP examen kan worden ingepland via (ISC)² of Pearson VUE.
+Reserveer het **CISSP-examen** via ISC2 of Pearson VUE als je er klaar voor bent. Kies de examendatum voordat je het programma voor de laatste oefenronde bepaalt.
 
 Kandidaten moeten ervoor zorgen dat ze alle nodige documentatie en identificatie hebben voordat ze het examen inplannen.
 

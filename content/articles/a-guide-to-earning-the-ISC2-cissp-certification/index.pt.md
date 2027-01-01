@@ -1,7 +1,7 @@
 ---
 title: "Guia para iniciantes sobre a certificação CISSP: dicas de preparação para o exame"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Conheça as etapas para se preparar e passar no exame CISSP, uma certificação valorizada por profissionais de segurança da informação."
@@ -31,13 +31,13 @@ Preparar-se para o exame CISSP pode ser difícil. Algumas medidas ajudam os cand
 
 ### Etapa 1: atender aos requisitos de elegibilidade
 
-Antes de começar, confirme se você atende aos requisitos da [certificação CISSP](https://www.isc2.org/Certifications/CISSP). É necessário ter pelo menos cinco anos de experiência profissional remunerada e em tempo integral, acumulada em dois ou mais dos oito domínios do Common Body of Knowledge (CBK) do CISSP.
+Para a certificação, a ISC2 exige **cinco anos de experiência acumulada** em pelo menos dois dos oito domínios do corpo comum de conhecimento do CISSP (CBK). Um diploma elegível ou uma credencial aprovada cobre até um ano. Trabalho de meio período e estágios que atendam aos critérios também contam. Consulte as [regras de experiência da ISC2](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Outra opção é ter quatro anos de experiência e um diploma universitário aplicável ou outra credencial aprovada.
+Você pode fazer a prova antes de atender ao requisito de experiência. Se passar, a modalidade **Associate of ISC2** oferece seis anos para obter a experiência exigida. Siga o [processo de endosso da ISC2](https://www.isc2.org/endorsement) ao cumprir os requisitos da certificação.
 
 ### Etapa 2: entender o formato do exame
 
-O exame CISSP é computadorizado e contém 250 questões de múltipla escolha. Os candidatos têm seis horas para concluí-lo. A nota mínima é 700 de 1.000 pontos.
+A ISC2 usa um **teste adaptativo por computador (CAT)** para o CISSP. A prova tem **de 100 a 150 itens** e limite de **três horas**. A pontuação mínima é de **700 em 1.000 pontos**. *A ISC2 prevê um novo programa a partir de 15 de abril de 2027.* Ajuste o plano de estudos à data da prova consultando o [programa oficial do exame CISSP](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Entenda o formato e familiarize-se com os tipos de questão. A (ISC)² oferece recursos de estudo e exames práticos para ajudar na preparação.
 
@@ -51,7 +51,7 @@ Há vários materiais disponíveis, como livros, cursos on-line e grupos de estu
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (Preferido)](https://www.pluralsight.com/)
-- [Guia de estudo oficial e testes práticos](https://amzn.to/3LAu3Ly)
+- [Recursos de estudo independente da ISC2 para o CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guia de estudo oficial e testes práticos, edição de junho de 2021](https://amzn.to/3LAu3Ly))
 - [Mais recursos de aprendizagem](https://simeononsecurity.com/recommendations/learning_resources)
 - [Teste prático CISSP da SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Os exames práticos ajudam a avaliar seu conhecimento e identificar os assuntos 
 
 Faça vários exames para conhecer os tipos de questão e desenvolver habilidades de gestão do tempo.
 
-- [Guia de estudo oficial e testes práticos](https://amzn.to/3LAu3Ly)
+- [Recursos de estudo independente da ISC2 para o CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guia de estudo oficial e testes práticos, edição de junho de 2021](https://amzn.to/3LAu3Ly))
 - [Teste prático CISSP da SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Etapa 5: inscrever-se no exame
 
-Depois de atender aos requisitos e se preparar, faça a inscrição. O exame CISSP pode ser agendado pela (ISC)² ou pela Pearson VUE.
+Quando estiver pronto, agende o **exame CISSP** pela ISC2 ou Pearson VUE. Defina a data da prova antes de escolher o programa para a prática final.
 
 Antes de marcar o exame, confirme se você tem toda a documentação e identificação necessárias.
 

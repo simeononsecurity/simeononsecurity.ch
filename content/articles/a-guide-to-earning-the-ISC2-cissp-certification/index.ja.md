@@ -1,7 +1,7 @@
 ---
 title: "CISSP 認定の初心者ガイド：試験準備のヒント"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "情報セキュリティの専門家向け資格として評価の高い CISSP 試験に備え、合格するための手順を学びます。"
@@ -31,13 +31,13 @@ CISSP 試験の準備は大変ですが、合格の可能性を高める方法�
 
 ### ステップ 1：受験資格を満たす
 
-準備を始める前に、[CISSP 認定](https://www.isc2.org/Certifications/CISSP)の受験資格を満たしているか確認してください。CISSP Common Body of Knowledge (CBK) の8つのドメインのうち、2つ以上で合計5年以上の有給フルタイム実務経験が必要です。
+ISC2 の認定には、CISSP 共通知識体系（CBK）の8分野のうち少なくとも2分野で、**通算5年の実務経験**が必要です。対象となる学位や承認された資格で最大1年を補えます。条件を満たすパートタイム勤務やインターンシップも算入できます。[ISC2 の実務経験要件](https://www.isc2.org/certifications/cissp/cissp-experience-requirements)を確認してください。
 
-代わりに、4年間の実務経験と関連する大学の学位、または承認済みの別の資格で要件を満たす方法もあります。
+実務経験の要件を満たす前でも受験できます。合格すると、**Associate of ISC2** の制度を通じて必要な実務経験を6年以内に積めます。認定要件を満たしたら、[ISC2 の推薦手続き](https://www.isc2.org/endorsement)に従います。
 
 ### ステップ 2：試験形式を理解する
 
-CISSP 試験はコンピューターで実施され、250問の選択式問題で構成されます。受験時間は6時間で、合格点は1,000点中700点です。
+ISC2 は CISSP 試験に**コンピューター適応型テスト（CAT）**を採用しています。出題数は**100〜150問**で、制限時間は**3時間**です。合格点は**1,000点満点中700点**です。*ISC2 は2027年4月15日から新しい出題範囲を適用する予定です。*[CISSP 試験の公式出題範囲](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)を確認し、受験日程に合った学習計画を立てます。
 
 試験形式を理解し、出題される可能性がある問題の種類に慣れておきましょう。(ISC)² は準備に役立つ学習教材と模擬試験を提供しています。
 
@@ -51,7 +51,7 @@ CISSP 試験はコンピューターで実施され、250問の選択式問題�
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (おすすめ)](https://www.pluralsight.com/)
-- [公式学習ガイドと模擬試験](https://amzn.to/3LAu3Ly)
+- [ISC2 の CISSP 自習用教材](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([公式学習ガイドと模擬試験, 2021年6月版](https://amzn.to/3LAu3Ly))
 - [その他の学習リソース](https://simeononsecurity.com/recommendations/learning_resources)
 - [SimeonOnSecurity の CISSP 模擬試験](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ CISSP 試験はコンピューターで実施され、250問の選択式問題�
 
 複数の模擬試験を受け、出題形式に慣れ、時間管理の力を身につけましょう。
 
-- [公式学習ガイドと模擬試験](https://amzn.to/3LAu3Ly)
+- [ISC2 の CISSP 自習用教材](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([公式学習ガイドと模擬試験, 2021年6月版](https://amzn.to/3LAu3Ly))
 - [SimeonOnSecurity の CISSP 模擬試験](https://simeononsecurity.com/cissp-practice-test)
 
 ### ステップ 5：試験に登録する
 
-受験資格を満たして準備を終えたら、試験に登録します。CISSP 試験は (ISC)² または Pearson VUE を通じて予約できます。
+準備ができたら、ISC2 または Pearson VUE を通じて **CISSP 試験**を予約します。直前の演習に使う出題範囲を選ぶ前に、受験日を決めてください。
 
 予約する前に、必要な書類と身分証明書がそろっているか確認してください。
 

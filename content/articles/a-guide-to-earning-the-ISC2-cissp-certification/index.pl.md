@@ -1,7 +1,7 @@
 ---
 title: "Przewodnik dla początkujących po certyfikacji CISSP: Wskazówki dotyczące przygotowania do egzaminu"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Dowiedz się, jak przygotować się i zdać egzamin CISSP, prestiżowy certyfikat dla specjalistów ds. bezpieczeństwa informacji."
@@ -31,13 +31,13 @@ Przygotowanie do egzaminu CISSP może być zniechęcającym zadaniem, ale jest k
 
 ### Krok 1: Spełnienie wymagań kwalifikacyjnych
 
-Przed rozpoczęciem przygotowań sprawdź, czy spełniasz wymagania kwalifikacyjne do uzyskania [certyfikacji CISSP](https://www.isc2.org/Certifications/CISSP). Kandydaci muszą mieć co najmniej pięć lat łącznego, płatnego doświadczenia zawodowego w pełnym wymiarze godzin w dwóch lub więcej z ośmiu domen CISSP Common Body of Knowledge (CBK).
+Do certyfikacji ISC2 wymaga **łącznie pięciu lat doświadczenia** w co najmniej dwóch z ośmiu dziedzin wspólnego zasobu wiedzy CISSP (CBK). Uznany dyplom lub zatwierdzone poświadczenie zastępuje najwyżej jeden rok. Kwalifikujące się staże i praca w niepełnym wymiarze również się liczą. Zobacz [wymagania ISC2 dotyczące doświadczenia](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Alternatywnie, kandydaci mogą spełnić wymagania kwalifikacyjne z czteroletnim doświadczeniem zawodowym i odpowiednim dyplomem ukończenia studiów wyższych lub innym zatwierdzonym poświadczeniem.
+Do egzaminu możesz przystąpić przed spełnieniem wymogu doświadczenia. Po zdaniu masz sześć lat na zdobycie wymaganego doświadczenia w ramach ścieżki **Associate of ISC2**. Po spełnieniu wymagań certyfikacji przejdź [procedurę potwierdzenia ISC2](https://www.isc2.org/endorsement).
 
 ### Krok 2: Zapoznanie się z formatem egzaminu
 
-Egzamin CISSP jest egzaminem komputerowym, który składa się z 250 pytań wielokrotnego wyboru. Kandydaci mają sześć godzin na ukończenie egzaminu, a wynik pozytywny wynosi 700 na 1000 punktów.
+ISC2 korzysta z **komputerowego testu adaptacyjnego (CAT)** w egzaminie CISSP. Egzamin obejmuje **od 100 do 150 zadań** i trwa najwyżej **trzy godziny**. Próg zdania to **700 z 1000 punktów**. *ISC2 planuje nowy zakres od 15 kwietnia 2027 r.* Dopasuj plan nauki do terminu egzaminu, korzystając z [oficjalnego zakresu CISSP](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Ważne jest, aby zrozumieć format egzaminu i zapoznać się z rodzajami pytań, które mogą zostać zadane. (ISC)² oferuje materiały do nauki i egzaminy praktyczne, aby pomóc kandydatom w przygotowaniach.
 
@@ -51,7 +51,7 @@ Istnieją różne materiały do nauki dostępne dla kandydatów, takie jak podr�
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (preferowany)](https://www.pluralsight.com/)
-- [Oficjalny podręcznik i testy praktyczne](https://amzn.to/3LAu3Ly)
+- [Materiały ISC2 do samodzielnej nauki CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Oficjalny podręcznik i testy praktyczne, wydanie z czerwca 2021 r.](https://amzn.to/3LAu3Ly))
 - [Więcej materiałów do nauki](https://simeononsecurity.com/recommendations/learning_resources)
 - [Test praktyczny CISSP SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Egzaminy praktyczne to świetny sposób na sprawdzenie swojej wiedzy i zidentyfi
 
 Ważne jest, aby wziąć udział w wielu egzaminach praktycznych, aby zapoznać się z rodzajami pytań, które mogą zostać zadane i rozwinąć umiejętności zarządzania czasem.
 
-- [Oficjalny podręcznik i testy praktyczne](https://amzn.to/3LAu3Ly)
+- [Materiały ISC2 do samodzielnej nauki CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Oficjalny podręcznik i testy praktyczne, wydanie z czerwca 2021 r.](https://amzn.to/3LAu3Ly))
 - [Test praktyczny CISSP SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Krok 5: Zarejestruj się na egzamin
 
-Po spełnieniu wymagań kwalifikacyjnych i przygotowaniu się do egzaminu, nadszedł czas na rejestrację. Egzamin CISSP można zaplanować za pośrednictwem (ISC)² lub Pearson VUE.
+Gdy będziesz gotowy, zarezerwuj **egzamin CISSP** za pośrednictwem ISC2 lub Pearson VUE. Najpierw wybierz datę egzaminu, a potem zakres do końcowej powtórki.
 
 Kandydaci powinni upewnić się, że posiadają wszystkie niezbędne dokumenty i dokumenty tożsamości przed zaplanowaniem egzaminu.
 

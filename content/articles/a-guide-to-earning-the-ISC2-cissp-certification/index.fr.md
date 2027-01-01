@@ -1,7 +1,7 @@
 ---
 title: "Le guide du débutant pour la certification CISSP : Conseils pour la préparation de l'examen"
 date: 2023-05-15
-lastmod: 2026-11-22
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez les étapes de la préparation et de la réussite à l'examen CISSP, une certification prestigieuse pour les professionnels de la sécurité de l'information."
@@ -31,13 +31,13 @@ La préparation à l'examen CISSP peut être une tâche ardue, mais les candidat
 
 ### Étape 1 : Répondre aux critères d'admissibilité
 
-Avant de commencer la préparation, vérifiez que vous remplissez les conditions d’admissibilité à la [certification CISSP](https://www.isc2.org/Certifications/CISSP). Les candidats doivent justifier d’au moins cinq ans d’expérience professionnelle cumulée, rémunérée et à temps plein dans au moins deux des huit domaines du CISSP Common Body of Knowledge (CBK).
+Pour la certification, ISC2 exige **cinq ans d’expérience cumulée** dans au moins deux des huit domaines du corpus de connaissances CISSP (CBK). Un diplôme admissible ou un titre approuvé couvre jusqu’à un an. Le temps partiel et les stages admissibles comptent aussi. Consultez les [règles d’expérience d’ISC2](https://www.isc2.org/certifications/cissp/cissp-experience-requirements).
 
-Les candidats peuvent également remplir les conditions d'admissibilité avec quatre années d'expérience professionnelle et un diplôme d'études supérieures ou un autre titre approuvé.
+Vous pouvez passer l’examen avant de remplir la condition d’expérience. Si vous réussissez, le parcours **Associate of ISC2** vous donne six ans pour acquérir l’expérience requise. Suivez la [procédure de parrainage d’ISC2](https://www.isc2.org/endorsement) une fois les conditions de certification remplies.
 
 ### Étape 2 : Comprendre le format de l'examen
 
-L'examen CISSP est un examen informatisé composé de 250 questions à choix multiples. Les candidats disposent de six heures pour passer l'examen, et la note de passage est de 700 points sur 1 000.
+ISC2 utilise un **test adaptatif informatisé (CAT)** pour le CISSP. L’épreuve comporte **100 à 150 items** et dure au maximum **trois heures**. Il faut **700 points sur 1 000** pour réussir. *ISC2 prévoit un nouveau programme à compter du 15 avril 2027.* Adaptez votre plan d’étude à la date d’examen en consultant le [programme officiel du CISSP](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 Il est important de comprendre le format de l'examen et de se familiariser avec les types de questions qui peuvent être posées. (ISC)² propose des ressources d'étude et des examens blancs pour aider les candidats à se préparer.
 
@@ -51,7 +51,7 @@ Il existe différents supports d'étude à la disposition des candidats, tels qu
 - YouTube
   - {{< youtube id="_nyZhYnCNLA" >}}
 - [PluralSight (recommandé)](https://www.pluralsight.com/)
-- [Guide d’étude officiel et tests pratiques](https://amzn.to/3LAu3Ly)
+- [Ressources ISC2 d’autoformation au CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guide d’étude officiel et tests pratiques, édition de juin 2021](https://amzn.to/3LAu3Ly))
 - [Autres ressources d’apprentissage](https://simeononsecurity.com/recommendations/learning_resources)
 - [Test pratique CISSP de SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
@@ -61,12 +61,12 @@ Les examens pratiques sont un excellent moyen d'évaluer vos connaissances et d'
 
 Il est important de passer plusieurs examens d'entraînement afin de se familiariser avec les types de questions qui peuvent être posées et de développer des compétences en matière de gestion du temps.
 
-- [Guide d’étude officiel et tests pratiques](https://amzn.to/3LAu3Ly)
+- [Ressources ISC2 d’autoformation au CISSP](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) ([Guide d’étude officiel et tests pratiques, édition de juin 2021](https://amzn.to/3LAu3Ly))
 - [Test pratique CISSP de SimeonOnSecurity](https://simeononsecurity.com/cissp-practice-test)
 
 ### Étape 5 : S'inscrire à l'examen
 
-Une fois que vous avez rempli les conditions d'admissibilité et que vous vous êtes préparé à l'examen, il est temps de vous inscrire. L'examen CISSP peut être programmé par l'intermédiaire de (ISC)² ou de Pearson VUE.
+Lorsque vous êtes prêt, réservez l’**examen CISSP** auprès d’ISC2 ou de Pearson VUE. Choisissez la date avant de sélectionner le programme pour vos derniers entraînements.
 
 Les candidats doivent s'assurer qu'ils disposent de tous les documents et pièces d'identité nécessaires avant de s'inscrire à l'examen.
 
