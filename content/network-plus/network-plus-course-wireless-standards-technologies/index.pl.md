@@ -155,9 +155,9 @@ Umieść oba punkty dostępowe na tym samym szerokim kanale. Zapisz ryzyko rywal
 
 ### Dokument do oddania i warunek zaliczenia
 
-Oddaj `09-wireless-channel-plan.md` z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+Oddaj **`09-wireless-channel-plan.md`** z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
 
-Zaliczenie. Powiąż szerokość i nakładanie kanałów, sygnał, szum, antenę, roaming oraz zabezpieczenia z wartościami pomiarowymi.
+**Zaliczenie:** Powiąż szerokość i nakładanie kanałów, sygnał, szum, antenę, roaming oraz zabezpieczenia z wartościami pomiarowymi.
 
 [Poprzedni etap](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Następny etap](/network-plus/network-plus-course-wireless-security-iot-access/)
 

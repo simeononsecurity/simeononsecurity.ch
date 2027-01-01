@@ -155,9 +155,9 @@ Placez les deux points d’accès sur le même canal large. Notez le risque de c
 
 ### Document à remettre et critère de réussite
 
-Remettez `09-wireless-channel-plan.md` avec l’objectif, les nœuds touchés, le risque, la procédure de retour arrière, les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
+Remettez **`09-wireless-channel-plan.md`** avec l’objectif, les nœuds touchés, le risque, la procédure de retour arrière, les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
 
-Réussite. Le plan relie largeur et chevauchement des canaux, signal, bruit, antenne, itinérance et sécurité aux valeurs mesurées.
+**Réussite :** Le plan relie largeur et chevauchement des canaux, signal, bruit, antenne, itinérance et sécurité aux valeurs mesurées.
 
 [Étape précédente](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Étape suivante](/network-plus/network-plus-course-wireless-security-iot-access/)
 

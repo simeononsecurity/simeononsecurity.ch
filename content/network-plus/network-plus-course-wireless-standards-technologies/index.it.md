@@ -155,9 +155,9 @@ Imposta entrambi gli AP sullo stesso canale largo. Registra il rischio di contes
 
 ### Consegna e criterio di superamento
 
-Consegna `09-wireless-channel-plan.md` con scopo, nodi interessati, rischio, procedura per annullare la modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova.
+Consegna **`09-wireless-channel-plan.md`** con scopo, nodi interessati, rischio, procedura per annullare la modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova.
 
-Superato. Il piano collega larghezza dei canali, sovrapposizione, segnale, rumore, antenna, roaming e sicurezza ai dati misurati.
+**Superato:** Il piano collega larghezza dei canali, sovrapposizione, segnale, rumore, antenna, roaming e sicurezza ai dati misurati.
 
 [Tappa precedente](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Tappa successiva](/network-plus/network-plus-course-wireless-security-iot-access/)
 

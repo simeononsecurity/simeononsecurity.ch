@@ -155,9 +155,9 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 ### 提出物と合格条件
 
-`09-wireless-channel-plan.md` を提出します。目的、影響を受けたノード、リスク、元に戻す方法、変更前と障害時と復旧後の証拠、および検証用の変更を片付けた記録を含めます。
+**`09-wireless-channel-plan.md`** を提出します。目的、影響を受けたノード、リスク、元に戻す方法、変更前と障害時と復旧後の証拠、および検証用の変更を片付けた記録を含めます。
 
-合格。測定データをもとにチャネル幅、重なり、信号、ノイズ、アンテナ、ローミング、セキュリティを説明してください。
+**合格：** 測定データをもとにチャネル幅、重なり、信号、ノイズ、アンテナ、ローミング、セキュリティを説明してください。
 
 [前の演習](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [次の演習](/network-plus/network-plus-course-wireless-security-iot-access/)
 

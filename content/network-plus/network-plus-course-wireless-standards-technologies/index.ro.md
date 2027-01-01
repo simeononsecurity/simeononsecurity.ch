@@ -155,9 +155,9 @@ Pune ambele puncte de acces pe același canal lat. Notează riscul de concurenț
 
 ### Documentul de predat și criteriul de promovare
 
-Predă `09-wireless-channel-plan.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+Predă **`09-wireless-channel-plan.md`** cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
 
-Promovat. Planul asociază lățimea canalului, suprapunerea, semnalul, zgomotul, antena, trecerea între punctele de acces și securitatea cu valorile măsurate.
+**Promovat:** Planul asociază lățimea canalului, suprapunerea, semnalul, zgomotul, antena, trecerea între punctele de acces și securitatea cu valorile măsurate.
 
 [Etapa anterioară](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Etapa următoare](/network-plus/network-plus-course-wireless-security-iot-access/)
 

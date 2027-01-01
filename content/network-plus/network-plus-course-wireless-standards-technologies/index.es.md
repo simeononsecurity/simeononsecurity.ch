@@ -155,9 +155,9 @@ Pon los dos AP en el mismo canal ancho. Registra el riesgo de contención, revis
 
 ### Entrega y criterio de aprobación
 
-Entrega `09-wireless-channel-plan.md` con el objetivo, los nodos afectados, el riesgo, la reversión, las pruebas del estado inicial, el fallo, la recuperación y la limpieza.
+Entrega **`09-wireless-channel-plan.md`** con el objetivo, los nodos afectados, el riesgo, la reversión, las pruebas del estado inicial, el fallo, la recuperación y la limpieza.
 
-Aprobado. El plan vincula ancho de canal, solapamiento, señal, ruido, antena, itinerancia y seguridad con los datos medidos.
+**Aprobado:** El plan vincula ancho de canal, solapamiento, señal, ruido, antena, itinerancia y seguridad con los datos medidos.
 
 [Punto de control anterior](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Punto de control siguiente](/network-plus/network-plus-course-wireless-security-iot-access/)
 

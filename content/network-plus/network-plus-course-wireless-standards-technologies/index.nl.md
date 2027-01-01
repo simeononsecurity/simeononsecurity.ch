@@ -155,9 +155,9 @@ Plaats beide toegangspunten op hetzelfde brede kanaal. Leg het risico op concurr
 
 ### Inleveren en beoordelingscriterium
 
-Lever `09-wireless-channel-plan.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+Lever **`09-wireless-channel-plan.md`** in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
 
-Geslaagd. Het plan koppelt kanaalbreedte, overlap, signaal, ruis, antenne, roaming en beveiliging aan meetgegevens.
+**Geslaagd:** Het plan koppelt kanaalbreedte, overlap, signaal, ruis, antenne, roaming en beveiliging aan meetgegevens.
 
 [Vorige stap](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Volgende stap](/network-plus/network-plus-course-wireless-security-iot-access/)
 

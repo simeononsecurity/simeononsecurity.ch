@@ -155,9 +155,9 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 ### 提交内容与通过条件
 
-提交 `09-wireless-channel-plan.md`，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
+提交 **`09-wireless-channel-plan.md`**，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
 
-通过。用测量数据说明信道宽度、重叠、信号、噪声、天线、漫游和安全设置。
+**通过：** 用测量数据说明信道宽度、重叠、信号、噪声、天线、漫游和安全设置。
 
 [上一关](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [下一关](/network-plus/network-plus-course-wireless-security-iot-access/)
 

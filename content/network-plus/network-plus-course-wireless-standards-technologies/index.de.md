@@ -155,9 +155,9 @@ Lege beide APs auf denselben breiten Kanal. Notiere das Risiko, dass sie um Send
 
 ### Abgabe und Bestehensbedingung
 
-Reiche `09-wireless-channel-plan.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme, Nachweise für Ausgangslage, Störung und Wiederherstellung sowie die Entfernung aller Teständerungen.
+Reiche **`09-wireless-channel-plan.md`** ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme, Nachweise für Ausgangslage, Störung und Wiederherstellung sowie die Entfernung aller Teständerungen.
 
-Bestanden. Der Plan verbindet Kanalbreite, Überlappung, Signal, Rauschen, Antenne, Roaming und Sicherheit mit den Messwerten.
+**Bestanden:** Der Plan verbindet Kanalbreite, Überlappung, Signal, Rauschen, Antenne, Roaming und Sicherheit mit den Messwerten.
 
 [Vorherige Aufgabe](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Nächste Aufgabe](/network-plus/network-plus-course-wireless-security-iot-access/)
 
