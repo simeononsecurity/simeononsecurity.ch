@@ -1,10 +1,10 @@
 ---
-title: "Capstone sulla collaborazione con l'IA: GitHub, Confluence e Jira"
+title: "Capstone sulla collaborazione con l'IA: Evidenze in GitHub, Confluence e Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Consegna una modifica sintetica della conservazione tramite workflow GitHub-first e Confluence/Jira, con prove di errore e revisione indipendente."
+description: "Verifica le prove di pubblicazione e accesso in due percorsi di conservazione. Consegna una modifica sintetica della conservazione tramite workflow GitHub-first e Confluence/Jira, con prove di errore e revisione indipendente."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione IA", "proposta di conservazione", "revisione GitHub", "workflow Confluence Jira", "matrice degli errori", "accettazione indipendente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Decisione: supportata solo per il flusso sintetico GitHub-first
 Sostituisci ogni riferimento illustrativo con un artefatto osservato della sandbox. Ripeti il pacchetto completo per Mixed con versioni sorgente e revisioni proprie. Il revisore deve rifiutare un'approvazione GitHub copiata nel pacchetto Mixed.
 
 **Valuta un’osservazione mancante.** Supponi di avere prove per tutti gli otto casi del percorso che parte da GitHub e per sette di quello misto. All’ottavo il collaboratore ha visto un errore ma nessuno ha verificato la versione risultante della pagina. Lascia incompleto il percorso misto. Chiedi all’osservatore di trovare il tentativo nella cronologia o ripetere il caso da una base verificata.
+
+### Valutare un rifiuto senza prove di recupero dei dati {#grade-access-without-retrieval-evidence}
+
+Usa il risultato fornito. I responsabili del prodotto e delle operazioni hanno approvato lo stesso pacchetto fissato. Un revisore indipendente riapre `main` (`merge-002`), `REQ-17` (`v5`) e `RUN-04` (`v3`) alle revisioni pubblicate e conferma trenta giorni in ciascuna. L’elemento Jira è in stato `Done` e rimanda a questi registri. L’utente di prova escluso riceve un rifiuto visibile e il registro protetto rimane intatto. L’ambiente di prova non offre tracce degli strumenti, registri di recupero o dati di audit che mostrino cosa è arrivato nel contesto dell’attività. Quale esito assegni a ciascun caso?
+
+Segna `Supported` per la pubblicazione e `Blocked` per la verifica di accesso. Conserva entrambe le approvazioni, le tre revisioni e il rifiuto. Lascia incompleto il percorso misto. Individua il responsabile della piattaforma e richiedi una fonte di evidenze autorizzata prima di ripetere la verifica. Includi nel passaggio di consegne solo registri consentiti con i dati sensibili oscurati.
 
 ## Scrivere una decisione delimitata
 

@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [আন্তঃসিস্টেম প্রকাশ](/articles/ai-collaboration-confluence-jira-publication/) | সংশোধিত প্রস্তাব ও প্রকাশের লেজার |
 | **7** | [মানচিত্র-প্রথম রিট্রিভাল](/articles/ai-collaboration-map-first-retrieval/) | অনুসন্ধান পদ্ধতি ও ঐচ্ছিক RAG মূল্যায়ন |
 | **8** | [ড্রিফট, পুনরুদ্ধার ও হ্যান্ডঅফ](/articles/ai-collaboration-drift-recovery-handoffs/) | পুনরুদ্ধারের সিদ্ধান্ত ও নতুন করে যাচাই |
-| **9** | [ধারণকাল ক্যাপস্টোন](/articles/ai-collaboration-retention-capstone/) | দুটি রান ও স্বাধীন গ্রহণযোগ্যতা |
+| **9** | [ধারণকাল ক্যাপস্টোন](/articles/ai-collaboration-retention-capstone/) | দুটি রান ও স্বাধীন গ্রহণযোগ্যতা · [প্রমাণ ছাড়া প্রত্যাখ্যানের মূল্যায়ন করুন](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## কীভাবে ব্যবহার করবেন
 

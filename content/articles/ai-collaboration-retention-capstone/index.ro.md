@@ -1,10 +1,10 @@
 ---
-title: "Capstone de colaborare AI: GitHub, Confluence și Jira"
+title: "Capstone de colaborare AI: Dovezi în GitHub, Confluence și Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Livrează o modificare sintetică de retenție prin fluxuri GitHub-first și Confluence/Jira, cu dovezi de eșec și evaluare independentă."
+description: "Verifică dovezile de publicare și acces în două fluxuri de retenție. Livrează o modificare sintetică de retenție prin fluxuri GitHub-first și Confluence/Jira, cu dovezi de eșec și evaluare independentă."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "propunere de retenție", "evaluare GitHub", "flux Confluence Jira", "matrice de eșecuri", "acceptare independentă"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -253,6 +253,12 @@ Decizie: susținută doar pentru fluxul sintetic GitHub-first
 Înlocuiește fiecare referință ilustrativă cu un artefact observat din sandbox. Repetă pachetul complet pentru traseul Mixed cu propriile versiuni de surse și evaluări. Evaluatorul trebuie să respingă o aprobare GitHub copiată în pachetul Mixed.
 
 **Evaluează o observație lipsă.** Presupune că există dovezi pentru toate cele opt cazuri ale traseului care începe cu GitHub și șapte ale celui mixt. La al optulea, colaboratorul a văzut o eroare, dar nimeni nu a verificat versiunea rezultată a paginii. Lasă traseul mixt incomplet. Cere observatorului să găsească încercarea în istoricul paginii sau să repete cazul de la o bază verificată.
+
+### Evaluează un refuz fără dovezi ale regăsirii datelor {#grade-access-without-retrieval-evidence}
+
+Folosește rezultatul furnizat. Responsabilii de produs și de operațiuni au aprobat același pachet cu versiune fixă. Un evaluator independent redeschide reviziile publicate ale `main` (`merge-002`), `REQ-17` (`v5`) și `RUN-04` (`v3`) și confirmă treizeci de zile în fiecare sursă. Elementul Jira are starea `Done` și trimite la aceste înregistrări. Utilizatorul de test exclus vede un refuz, iar înregistrarea protejată rămâne neschimbată. Mediul de test nu oferă urme ale instrumentelor, jurnale de regăsire sau înregistrări de audit care să arate ce a ajuns în contextul sarcinii. Ce verdict atribui fiecărui caz?
+
+Notează `Supported` pentru publicare și `Blocked` pentru verificarea accesului. Păstrează cele două aprobări, cele trei revizii și refuzul. Lasă traseul mixt nefinalizat. Identifică responsabilul platformei și cere o sursă aprobată de dovezi despre context înainte de retestare. Include în predare doar înregistrări permise, cu informațiile sensibile mascate.
 
 ## Scrie o decizie limitată
 

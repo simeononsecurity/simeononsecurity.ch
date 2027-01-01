@@ -1,10 +1,10 @@
 ---
-title: "Capstone de col·laboració amb IA: GitHub, Confluence i Jira"
+title: "Capstone de col·laboració amb IA: Evidència a GitHub, Confluence i Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Executa un canvi de retenció sintètic amb fluxos de treball GitHub-first i Confluence/Jira, evidència de fallades i revisió independent."
+description: "Verifica les proves de publicació i d’accés en dos fluxos de retenció. Executa un canvi de retenció sintètic amb fluxos de treball GitHub-first i Confluence/Jira, evidència de fallades i revisió independent."
 genre: ["Intel·ligència artificial", "Col·laboració d'equips", "Enginyeria de programari"]
 tags: ["curs de col·laboració amb IA", "proposta de retenció", "revisió de GitHub", "flux Confluence Jira", "matriu de fallades", "acceptació independent"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Decisió: justificada només per al flux sintètic GitHub-first
 Substitueix cada referència il·lustrativa per un artefacte observat del sandbox. Repeteix el paquet complet per a Mixed amb les seves versions i revisions. El revisor ha de rebutjar una aprovació GitHub copiada dins del paquet Mixed.
 
 **Avalua una observació absent.** Suposa que hi ha proves dels vuit casos de la via amb GitHub primer i de set de la mixta. Al vuitè, el col·laborador va veure un error però ningú va comprovar la versió resultant de la pàgina. Deixa la via mixta incompleta. Demana a l’observador que localitzi l’intent a l’historial o repeteixi el cas des d’una base revisada.
+
+### Avalua una denegació quan falten proves de recuperació {#grade-access-without-retrieval-evidence}
+
+Fes servir aquest resultat de mostra. Els responsables de producte i operacions han aprovat el mateix paquet tancat. Un revisor independent torna a obrir les revisions publicades de `main` (`merge-002`), `REQ-17` (`v5`) i `RUN-04` (`v3`) i confirma trenta dies a cadascuna. L’element de Jira és a `Done` i enllaça aquests registres. L’usuari de prova exclòs rep una denegació visible i el registre protegit es manté intacte. A l’entorn de proves falten traces d’eines, registres de recuperació i dades d’auditoria que mostrin què va arribar al context de la tasca. Quin veredicte correspon a cada cas?
+
+Registra `Supported` per a la publicació i `Blocked` per a la comprovació d’accés. Conserva les dues aprovacions, les tres revisions i la denegació. Mantén incompleta la pista mixta. Identifica el responsable de la plataforma i demana una font autoritzada de proves del context abans de repetir la comprovació. Inclou només registres permesos amb les dades sensibles ocultes.
 
 ## Escriu una decisió limitada
 

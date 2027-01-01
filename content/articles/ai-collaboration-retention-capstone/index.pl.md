@@ -1,10 +1,10 @@
 ---
-title: "Capstone współpracy AI: GitHub, Confluence i Jira"
+title: "Capstone współpracy AI: Dowody w GitHub, Confluence i Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Dostarcz syntetyczną zmianę retencji przez przepływy GitHub-first oraz Confluence/Jira, z dowodami awarii i niezależnym przeglądem."
+description: "Sprawdź dowody publikacji i dostępu w dwóch procesach zmiany retencji. Dostarcz syntetyczną zmianę retencji przez przepływy GitHub-first oraz Confluence/Jira, z dowodami awarii i niezależnym przeglądem."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "propozycja retencji", "przegląd GitHub", "przepływ Confluence Jira", "macierz awarii", "niezależna akceptacja"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -253,6 +253,12 @@ Decyzja: potwierdzone tylko dla syntetycznego przebiegu GitHub-first
 Zastąp każde ilustracyjne odwołanie zaobserwowanym artefaktem sandboxa. Powtórz pełny pakiet dla toru Mixed z jego własnymi wersjami źródeł i przeglądami. Recenzent powinien odrzucić skopiowaną zgodę GitHub w pakiecie Mixed.
 
 **Oceń brak obserwacji.** Załóżmy, że dowody obejmują osiem przypadków ścieżki zaczynającej się od GitHub i siedem ścieżki mieszanej. W ósmym współtwórca widział błąd, lecz nikt nie sprawdził wynikowej wersji strony. Pozostaw ścieżkę mieszaną nieukończoną. Poproś obserwatora o znalezienie próby w historii strony lub powtórzenie przypadku od zweryfikowanego stanu początkowego.
+
+### Oceń odmowę przy braku dowodów pobrania danych {#grade-access-without-retrieval-evidence}
+
+Skorzystaj z podanego wyniku. Osoby odpowiedzialne za produkt i operacje zatwierdziły tę samą ustaloną wersję pakietu. Niezależny recenzent ponownie otwiera opublikowane rewizje `main` (`merge-002`), `REQ-17` (`v5`) i `RUN-04` (`v3`) i w każdej potwierdza trzydzieści dni. Zadanie Jira ma status `Done` i odsyła do tych zapisów. Wykluczony użytkownik testowy widzi odmowę, a chroniony rekord pozostaje bez zmian. Środowisko testowe nie udostępnia śladów narzędzi, logów pobierania danych ani zapisów audytu wskazujących, co dotarło do kontekstu zadania. Jaki wynik przypiszesz każdemu przypadkowi?
+
+Zapisz `Supported` dla publikacji i `Blocked` dla kontroli dostępu. Zachowaj obie zgody, trzy rewizje i odmowę. Pozostaw tor mieszany nieukończony. Wskaż właściciela platformy i poproś o zatwierdzone źródło dowodów dotyczących kontekstu przed ponownym testem. Przekazuj wyłącznie dozwolone zapisy z zamaskowanymi danymi wrażliwymi.
 
 ## Napisz ograniczoną decyzję
 

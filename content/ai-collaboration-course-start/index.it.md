@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Pubblicazione tra sistemi](/articles/ai-collaboration-confluence-jira-publication/) | Proposta corretta e registro delle pubblicazioni |
 | **7** | [Recupero con la mappa prima](/articles/ai-collaboration-map-first-retrieval/) | Procedura di ricerca e valutazione RAG facoltativa |
 | **8** | [Deriva, ripristino e passaggi di consegne](/articles/ai-collaboration-drift-recovery-handoffs/) | Decisione di ripristino e verifica nuova |
-| **9** | [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/) | Due esecuzioni e accettazione indipendente |
+| **9** | [Progetto finale sulla conservazione](/articles/ai-collaboration-retention-capstone/) | Due esecuzioni e accettazione indipendente · [Valuta un rifiuto con prove mancanti](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Come usarlo
 

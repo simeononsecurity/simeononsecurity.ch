@@ -1,10 +1,10 @@
 ---
-title: "Capstone für KI-Zusammenarbeit: GitHub, Confluence und Jira"
+title: "Capstone für KI-Zusammenarbeit: Nachweise in GitHub, Confluence und Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Liefere eine synthetische Aufbewahrungsänderung über GitHub-first- sowie Confluence/Jira-Abläufe mit Fehlernachweisen und unabhängiger Prüfung."
+description: "Prüfe Veröffentlichungs- und Zugriffsnachweise in zwei Aufbewahrungsabläufen. Liefere eine synthetische Aufbewahrungsänderung über GitHub-first- sowie Confluence/Jira-Abläufe mit Fehlernachweisen und unabhängiger Prüfung."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Aufbewahrungsvorschlag", "GitHub-Prüfung", "Confluence-Jira-Ablauf", "Fehlermatrix", "unabhängige Abnahme"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Entscheidung: nur für den synthetischen GitHub-first-Track belegt
 Ersetze jede Beispielreferenz durch ein beobachtetes Sandbox-Artefakt. Wiederhole das Paket für Mixed mit eigenen Quellversionen und Prüfungen. Die prüfende Person muss eine kopierte GitHub-Freigabe im Mixed-Paket ablehnen.
 
 **Bewerte eine fehlende Beobachtung.** Angenommen, für den GitHub-Schwerpunkt sind alle acht Fälle belegt, für den gemischten Weg sieben. Beim achten sah der Mitwirkende einen Fehler, doch niemand prüfte die resultierende Seitenversion. Lass den gemischten Weg unvollständig. Bitte den Beobachter, den Versuch im Seitenverlauf zu suchen oder den Fall vom geprüften Ausgangsstand aus zu wiederholen.
+
+### Eine Zugriffsverweigerung ohne Abrufnachweis bewerten {#grade-access-without-retrieval-evidence}
+
+Nutze dieses vorgegebene Ergebnis. Produkt und Betrieb haben dasselbe festgeschriebene Paket freigegeben. Eine unabhängige Person öffnet die veröffentlichten Revisionen von `main` (`merge-002`), `REQ-17` (`v5`) und `RUN-04` (`v3`) erneut und bestätigt jeweils dreißig Tage. Der Jira-Vorgang steht auf `Done` und verweist auf diese Aufzeichnungen. Das ausgeschlossene Testkonto erhält eine sichtbare Ablehnung und der geschützte Eintrag bleibt unverändert. Die Testumgebung liefert keine Werkzeugspuren, Abrufprotokolle oder Auditdaten dazu, welche Inhalte den Aufgabenkontext erreicht haben. Welches Urteil passt zu welchem Fall?
+
+Erfasse `Supported` für die Veröffentlichung und `Blocked` für die Zugriffsprüfung. Speichere beide Freigaben, die drei Revisionen und die Ablehnung. Lass den gemischten Track unvollständig. Benenne die zuständige Person für die Plattform und bitte vor dem erneuten Zugriffstest um eine genehmigte Quelle für Kontextnachweise. Übergib nur erlaubte Aufzeichnungen mit geschwärzten sensiblen Details.
 
 ## Eine begrenzte Entscheidung schreiben
 

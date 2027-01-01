@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 |
 | **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 |
-| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 |
+| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## 如何使用
 

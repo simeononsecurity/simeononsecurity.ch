@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [क्रॉस-सिस्टम प्रकाशन](/articles/ai-collaboration-confluence-jira-publication/) | सुधरा प्रस्ताव और प्रकाशन लेजर |
 | **7** | [मैप-फ़र्स्ट रिट्रीवल](/articles/ai-collaboration-map-first-retrieval/) | लुकअप प्रक्रिया और वैकल्पिक RAG मूल्यांकन |
 | **8** | [ड्रिफ़्ट, रिकवरी और हैंडऑफ़](/articles/ai-collaboration-drift-recovery-handoffs/) | रिकवरी निर्णय और नया सत्यापन |
-| **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति |
+| **9** | [रिटेंशन कैपस्टोन](/articles/ai-collaboration-retention-capstone/) | दो रन और स्वतंत्र स्वीकृति · [अधूरे साक्ष्य के साथ अस्वीकृति का मूल्यांकन](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## इसका उपयोग कैसे करें
 

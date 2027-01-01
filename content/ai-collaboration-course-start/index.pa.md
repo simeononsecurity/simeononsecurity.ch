@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [ਕ੍ਰਾਸ-ਸਿਸਟਮ ਪ੍ਰਕਾਸ਼ਨ](/articles/ai-collaboration-confluence-jira-publication/) | ਸੋਧਿਆ ਪ੍ਰਸਤਾਵ ਅਤੇ ਪ੍ਰਕਾਸ਼ਨ ਲੈਜਰ |
 | **7** | [ਨਕਸ਼ਾ-ਪਹਿਲਾਂ ਰਿਟ੍ਰੀਵਲ](/articles/ai-collaboration-map-first-retrieval/) | ਖੋਜ ਕਾਰਜਵਿਧੀ ਅਤੇ ਵਿਕਲਪਿਕ RAG ਮੁਲਾਂਕਣ |
 | **8** | [ਡ੍ਰਿਫਟ, ਰਿਕਵਰੀ ਅਤੇ ਹੈਂਡਆਫ](/articles/ai-collaboration-drift-recovery-handoffs/) | ਰਿਕਵਰੀ ਫੈਸਲਾ ਅਤੇ ਨਵੀਂ ਤਸਦੀਕ |
-| **9** | [ਰੀਟੈਂਸ਼ਨ ਕੈਪਸਟੋਨ](/articles/ai-collaboration-retention-capstone/) | ਦੋ ਦੌਰ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ |
+| **9** | [ਰੀਟੈਂਸ਼ਨ ਕੈਪਸਟੋਨ](/articles/ai-collaboration-retention-capstone/) | ਦੋ ਦੌਰ ਅਤੇ ਸੁਤੰਤਰ ਮਨਜ਼ੂਰੀ · [ਅਧੂਰੇ ਸਬੂਤ ਨਾਲ ਰੱਦ ਹੋਈ ਪਹੁੰਚ ਦਾ ਮੁਲਾਂਕਣ](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## ਇਸ ਨੂੰ ਕਿਵੇਂ ਵਰਤੀਏ
 

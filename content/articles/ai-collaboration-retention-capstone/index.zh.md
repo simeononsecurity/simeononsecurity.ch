@@ -1,10 +1,10 @@
 ---
-title: "AI 协作综合实践：GitHub、Confluence 与 Jira"
+title: "AI 协作综合实践：GitHub、Confluence 与 Jira 证据核验"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "通过以 GitHub 为先的工作流以及 Confluence/Jira 工作流交付合成数据保留期限变更，并记录失败证据和独立审查结果。"
+description: "核验两条留存期变更流程中的发布证据与访问证据。通过以 GitHub 为先的工作流以及 Confluence/Jira 工作流交付合成数据保留期限变更，并记录失败证据和独立审查结果。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "数据保留提案", "GitHub 审查", "Confluence Jira 工作流", "失败矩阵", "独立验收"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -253,6 +253,12 @@ GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天�
 将所有示例引用替换为实际观察到的沙箱产物。Mixed 流程也要用自己的来源版本和审查记录重复完整材料包。审查者应拒绝复制到 Mixed 材料包中的 GitHub 批准。
 
 **评估缺失的观察记录。** 假设以 GitHub 为起点的路线有全部八个案例的证据，混合路线只有七个。第八个案例中，贡献者看到了错误，但没人核实操作后的页面版本。将混合路线保留为未完成。请观察者在页面历史中找到这次尝试，或从已评审的基线重新执行该案例。
+
+### 检索证据缺失时如何评定访问拒绝 {#grade-access-without-retrieval-evidence}
+
+使用以下示例结果。产品负责人和运维负责人批准了同一份已定稿的材料。独立审查者重新打开 `main` (`merge-002`)、`REQ-17` (`v5`) 和 `RUN-04` (`v3`) 的已发布版本，确认三处留存期均为 30 天。Jira 工作项处于 `Done` 状态，并链接到这些记录。被排除的测试用户看到了拒绝提示，受保护记录未发生变化。测试环境没有工具追踪、检索日志或审计记录表明哪些内容进入了任务上下文。两个案例分别应如何评定？
+
+将发布案例标记为 `Supported`，将访问检查标记为 `Blocked`。保存两项批准、三个版本及拒绝记录，混合流程继续保持未完成。注明平台负责人，并在重新测试访问之前申请经过批准的上下文证据来源。交接材料只包含允许分享且已遮盖敏感内容的记录。
 
 ## 写出有界决策
 

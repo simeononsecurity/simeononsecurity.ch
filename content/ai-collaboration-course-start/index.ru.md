@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Публикация между системами](/articles/ai-collaboration-confluence-jira-publication/) | Исправленное предложение и реестр публикации |
 | **7** | [Поиск с приоритетом карты](/articles/ai-collaboration-map-first-retrieval/) | Процедура поиска и необязательная оценка RAG |
 | **8** | [Расхождения, восстановление и передача](/articles/ai-collaboration-drift-recovery-handoffs/) | Решение о восстановлении и новая проверка |
-| **9** | [Итоговый проект по хранению](/articles/ai-collaboration-retention-capstone/) | Два прогона и независимая приёмка |
+| **9** | [Итоговый проект по хранению](/articles/ai-collaboration-retention-capstone/) | Два прогона и независимая приёмка · [Оцените отказ при неполных доказательствах](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Как этим пользоваться
 

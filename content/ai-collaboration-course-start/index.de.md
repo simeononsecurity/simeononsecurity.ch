@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll |
 | **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung |
 | **8** | [Abweichung, Wiederherstellung und Übergaben](/articles/ai-collaboration-drift-recovery-handoffs/) | Entscheidung zur Wiederherstellung und frische Prüfung |
-| **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme |
+| **9** | [Abschlussarbeit zur Aufbewahrung](/articles/ai-collaboration-retention-capstone/) | Zwei Durchläufe und unabhängige Abnahme · [Zugriffsverweigerung bei fehlenden Nachweisen bewerten](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## So nutzt du den Kurs
 

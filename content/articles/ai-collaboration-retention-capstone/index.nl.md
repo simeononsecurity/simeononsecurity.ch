@@ -1,10 +1,10 @@
 ---
-title: "Capstone AI-samenwerking: GitHub, Confluence en Jira"
+title: "Capstone AI-samenwerking: Bewijs in GitHub, Confluence en Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Lever een synthetische bewaartermijnwijziging via GitHub-first- en Confluence/Jira-workflows, met foutbewijs en onafhankelijke beoordeling."
+description: "Controleer publicatie- en toegangsbewijs in twee workflows voor bewaartermijnen. Lever een synthetische bewaartermijnwijziging via GitHub-first- en Confluence/Jira-workflows, met foutbewijs en onafhankelijke beoordeling."
 genre: ["Kunstmatige intelligentie", "Teamsamenwerking", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "bewaarvoorstel", "GitHub-beoordeling", "Confluence-Jira-werkwijze", "foutmatrix", "onafhankelijke acceptatie"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Oordeel: alleen onderbouwd voor synthetische GitHub-first-route
 Vervang iedere illustratieve verwijzing door een waargenomen sandbox-artefact. Herhaal het volledige pakket voor Mixed met eigen bronversies en reviews. De beoordelaar moet een gekopieerde GitHub-goedkeuring in het Mixed-pakket afwijzen.
 
 **Beoordeel een ontbrekende waarneming.** Stel dat alle acht gevallen van de route die met GitHub begint zijn onderbouwd en zeven van de gemengde route. Bij het achtste zag de medewerker een fout, maar niemand controleerde de resulterende paginaversie. Laat de gemengde route onvoltooid. Vraag de waarnemer de poging in de paginageschiedenis te zoeken of de test vanuit een gecontroleerde beginsituatie te herhalen.
+
+### Beoordeel een weigering zonder bewijs uit ophaallogs {#grade-access-without-retrieval-evidence}
+
+Gebruik het aangeleverde resultaat. De verantwoordelijken voor product en beheer hebben hetzelfde vastgelegde pakket goedgekeurd. Een onafhankelijke beoordelaar opent de gepubliceerde revisies van `main` (`merge-002`), `REQ-17` (`v5`) en `RUN-04` (`v3`) opnieuw en bevestigt in alle drie dertig dagen. Het Jira-item staat op `Done` en verwijst naar deze gegevens. De uitgesloten testgebruiker ziet een weigering en het beschermde record blijft ongewijzigd. De testomgeving heeft geen hulpmiddeltracering, ophaallog of auditregistratie die laat zien wat de taakcontext bereikte. Welk oordeel krijgt elk geval?
+
+Noteer `Supported` voor publicatie en `Blocked` voor de toegangscontrole. Bewaar de twee goedkeuringen, de drie revisies en de weigering. Laat het gemengde spoor onvoltooid. Benoem de platformbeheerder en vraag vóór een nieuwe toegangscontrole om een goedgekeurde bron voor contextbewijs. Gebruik bij de overdracht uitsluitend toegestane gegevens en maak gevoelige details onleesbaar.
 
 ## Een begrensd besluit schrijven
 

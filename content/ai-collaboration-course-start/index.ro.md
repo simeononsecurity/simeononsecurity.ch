@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publicare între sisteme](/articles/ai-collaboration-confluence-jira-publication/) | Propunere corectată și registru de publicare |
 | **7** | [Recuperare bazată pe hartă](/articles/ai-collaboration-map-first-retrieval/) | Procedură de căutare și evaluare RAG opțională |
 | **8** | [Derivă, recuperare și predări](/articles/ai-collaboration-drift-recovery-handoffs/) | Decizie de recuperare și verificare nouă |
-| **9** | [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/) | Două rulări și acceptare independentă |
+| **9** | [Proiectul final de retenție](/articles/ai-collaboration-retention-capstone/) | Două rulări și acceptare independentă · [Evaluează un refuz cu dovezi incomplete](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Cum să îl folosești
 

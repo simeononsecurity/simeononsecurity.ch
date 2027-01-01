@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [Publicatie over systemen heen](/articles/ai-collaboration-confluence-jira-publication/) | Vastgesteld voorstel en publicatiegrootboek |
 | **7** | [Zoeken vanaf een kaart](/articles/ai-collaboration-map-first-retrieval/) | Opzoekprocedure en optionele RAG-beoordeling |
 | **8** | [Drift, herstel en overdrachten](/articles/ai-collaboration-drift-recovery-handoffs/) | Herstelbesluit en nieuwe verificatie |
-| **9** | [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/) | Twee runs en onafhankelijke acceptatie |
+| **9** | [Eindopdracht over bewaartermijn](/articles/ai-collaboration-retention-capstone/) | Twee runs en onafhankelijke acceptatie · [Beoordeel een weigering met ontbrekend bewijs](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## Zo gebruik je de cursus
 

@@ -1,10 +1,10 @@
 ---
-title: "Capstone de Colaboração com IA: GitHub, Confluence e Jira"
+title: "Capstone de Colaboração com IA: Evidências no GitHub, Confluence e Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Entregue uma alteração sintética de retenção por fluxos GitHub-first e Confluence/Jira, com evidências de falhas e revisão independente."
+description: "Verifique as evidências de publicação e acesso em dois fluxos de retenção. Entregue uma alteração sintética de retenção por fluxos GitHub-first e Confluence/Jira, com evidências de falhas e revisão independente."
 genre: ["Inteligência Artificial", "Colaboração em Equipe", "Engenharia de Software"]
 tags: ["curso de colaboração com IA", "proposta de retenção", "revisão do GitHub", "fluxo Confluence Jira", "matriz de falhas", "aceitação independente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -253,6 +253,12 @@ Decisão: comprovado apenas para o fluxo sintético GitHub-first
 Substitua cada referência ilustrativa por um artefato observado da sandbox. Repita o pacote completo para a trilha Mixed com suas próprias versões de fontes e revisões. O revisor deve rejeitar uma aprovação GitHub copiada no pacote Mixed.
 
 **Avalie uma observação ausente.** Suponha que haja evidências para os oito casos da trilha que começa pelo GitHub e sete da mista. No oitavo, o colaborador viu um erro, mas ninguém conferiu a versão resultante da página. Deixe a trilha mista incompleta. Peça ao observador para localizar a tentativa no histórico ou repetir o caso a partir de uma base revisada.
+
+### Avalie uma recusa sem evidência de recuperação de dados {#grade-access-without-retrieval-evidence}
+
+Use o resultado fornecido. As pessoas responsáveis por produto e operações aprovaram o mesmo pacote fixo. Uma pessoa revisora independente reabre `main` (`merge-002`), `REQ-17` (`v5`) e `RUN-04` (`v3`) nas revisões publicadas e confirma trinta dias em cada fonte. O item do Jira está em `Done` e referencia esses registros. A conta de teste excluída recebe uma recusa visível e o registro protegido permanece intacto. O ambiente de testes não oferece rastros de ferramentas, logs de recuperação ou dados de auditoria que mostrem o que entrou no contexto da tarefa. Qual é a decisão para cada caso?
+
+Registre `Supported` para a publicação e `Blocked` para a verificação de acesso. Guarde as duas aprovações, as três revisões e a recusa. Mantenha a trilha mista incompleta. Identifique quem responde pela plataforma e solicite uma fonte autorizada de evidência sobre o contexto antes de repetir o teste. Na passagem de trabalho, inclua somente registros permitidos com os dados sensíveis ocultos.
 
 ## Escreva uma decisão limitada
 

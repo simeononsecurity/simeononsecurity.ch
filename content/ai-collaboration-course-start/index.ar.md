@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر |
 | **7** | [الاسترجاع من الخريطة أولاً](/articles/ai-collaboration-map-first-retrieval/) | إجراء بحث وتقييم RAG اختياري |
 | **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد |
-| **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل |
+| **9** | [مشروع الاحتفاظ الختامي](/articles/ai-collaboration-retention-capstone/) | تشغيلان وقبول مستقل · [تقييم رفض الوصول عند غياب الأدلة](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## كيفية استخدامها
 

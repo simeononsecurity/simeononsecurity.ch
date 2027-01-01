@@ -1,10 +1,10 @@
 ---
-title: "AI Collaboration Capstone: GitHub, Confluence, and Jira"
+title: "AI Collaboration Capstone: Evidence in GitHub, Confluence, and Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Deliver a synthetic retention change through GitHub-first and Confluence/Jira workflows with failure evidence and independent review."
+description: "Verify publication and access evidence across two retention workflows. Deliver a synthetic retention change through GitHub-first and Confluence/Jira workflows with failure evidence and independent review."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "retention proposal", "GitHub review", "Confluence Jira workflow", "failure matrix", "independent acceptance"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -264,6 +264,12 @@ Decision: Supported for synthetic GitHub-first track only
 Replace every illustrative reference with an observed sandbox artifact. Repeat the full package for the mixed track with its own source versions and reviews. The reviewer should reject a copied GitHub approval in the mixed package.
 
 **Grade a missing observation.** Suppose all eight GitHub-first cases have support and the mixed track has seven. The contributor saw an error on the eighth case, but nobody checked the resulting page version. Keep the mixed track incomplete. Ask the observer to locate the page history for the attempt or repeat the case from a reviewed baseline.
+
+### Grade a denial with missing retrieval evidence {#grade-access-without-retrieval-evidence}
+
+Use this supplied result. Product and operations approved the same fixed package. An independent reviewer reopens `main` (`merge-002`), `REQ-17` (`v5`), and `RUN-04` (`v3`) at their published revisions and confirms thirty days in each. The Jira item is `Done` and links those records. The excluded test user receives a visible denial, and the protected record is unchanged. The sandbox has no tool trace, retrieval log, or audit record showing what reached the task context. Which verdict applies to each case?
+
+Record `Supported` for publication and `Blocked` for the access check. Save the two approvals, three revisions and denial. Keep the mixed track incomplete. Name the platform owner and request an approved source of context evidence before retesting access. Include only permitted, redacted records in the handoff.
 
 ## Write a Bounded Decision
 

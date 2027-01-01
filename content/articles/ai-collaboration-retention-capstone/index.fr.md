@@ -1,10 +1,10 @@
 ---
-title: "Projet final de collaboration IA : GitHub, Confluence et Jira"
+title: "Projet final de collaboration IA : Les preuves dans GitHub, Confluence et Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Livrez une modification synthétique de rétention avec des workflows GitHub-first et Confluence/Jira, des preuves d'échec et une revue indépendante."
+description: "Vérifiez les preuves de publication et d’accès dans deux parcours de rétention. Livrez une modification synthétique de rétention avec des workflows GitHub-first et Confluence/Jira, des preuves d'échec et une revue indépendante."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration IA", "proposition de rétention", "revue GitHub", "workflow Confluence Jira", "matrice d'échecs", "acceptation indépendante"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Décision : étayée uniquement pour le parcours GitHub-first synthétique
 Remplacez chaque référence illustrative par un artefact observé du bac à sable. Répétez le paquet complet pour la piste Mixed avec ses propres versions sources et revues. Le réviseur doit rejeter une approbation GitHub copiée dans le paquet Mixed.
 
 **Évaluez une observation manquante.** Supposez que les preuves couvrent les huit cas du parcours commençant par GitHub et sept du parcours mixte. Au huitième, le contributeur a vu une erreur mais personne n’a vérifié la version résultante de la page. Laissez le parcours mixte incomplet. Demandez à l’observateur de retrouver la tentative dans l’historique ou de répéter le cas depuis un état initial vérifié.
+
+### Évaluer un refus en l’absence de preuves de récupération {#grade-access-without-retrieval-evidence}
+
+Appuyez-vous sur le résultat fourni. Les responsables du produit et de l’exploitation ont approuvé le même dossier figé. Un réviseur indépendant rouvre `main` (`merge-002`), `REQ-17` (`v5`) et `RUN-04` (`v3`) à leurs révisions publiées et confirme trente jours dans chaque source. Le ticket Jira est à l’état `Done` et contient les liens vers ces enregistrements. Le compte de test exclu reçoit un refus visible et l’enregistrement protégé reste intact. L’environnement d’essai ne fournit ni trace des outils, ni journal de récupération, ni donnée d’audit indiquant ce qui est arrivé dans le contexte de la tâche. Quel verdict attribuez-vous à chaque cas ?
+
+Indiquez `Supported` pour la publication et `Blocked` pour la vérification d’accès. Conservez les deux approbations, les trois révisions et le refus. Laissez le parcours mixte incomplet. Identifiez la personne responsable de la plateforme et demandez une source de preuves autorisée avant de refaire ce test d’accès. Transmettez uniquement les documents autorisés après avoir masqué les données sensibles.
 
 ## Écrire une décision bornée
 

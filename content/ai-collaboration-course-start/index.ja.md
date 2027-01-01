@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [システム横断の公開](/articles/ai-collaboration-confluence-jira-publication/) | 修正済みの提案と公開台帳 |
 | **7** | [マップ優先の検索](/articles/ai-collaboration-map-first-retrieval/) | 検索手順と任意のRAG評価 |
 | **8** | [ずれ、復旧、引き継ぎ](/articles/ai-collaboration-drift-recovery-handoffs/) | 復旧の判断と新しい環境での検証 |
-| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 |
+| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 · [証拠が不足したアクセス拒否を評価する](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) |
 
 ## 使い方
 

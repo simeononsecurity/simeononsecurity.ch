@@ -1,10 +1,10 @@
 ---
-title: "Capstone de colaboración con IA: GitHub, Confluence y Jira"
+title: "Capstone de colaboración con IA: Evidencia en GitHub, Confluence y Jira"
 date: 2026-10-01
-lastmod: 2026-11-13
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Entrega un cambio sintético de retención mediante flujos GitHub-first y Confluence/Jira, con evidencia de fallos y revisión independiente."
+description: "Verifica las pruebas de publicación y de acceso en dos flujos de retención. Entrega un cambio sintético de retención mediante flujos GitHub-first y Confluence/Jira, con evidencia de fallos y revisión independiente."
 genre: ["Inteligencia artificial", "Colaboración de equipos", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "propuesta de retención", "revisión de GitHub", "flujo Confluence Jira", "matriz de fallos", "aceptación independiente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -255,6 +255,12 @@ Decisión: respaldado solo para el flujo GitHub-first sintético
 Sustituye cada referencia ilustrativa por un artefacto observado del sandbox. Repite todo el paquete para Mixed con sus propias versiones y revisiones. El revisor debe rechazar una aprobación de GitHub copiada en el paquete Mixed.
 
 **Evalúa una observación ausente.** Supón que hay pruebas para los ocho casos de la ruta que empieza con GitHub y siete de la mixta. En el octavo, el colaborador vio un error pero nadie comprobó la versión resultante de la página. Deja incompleta la ruta mixta. Pide al observador que localice el intento en el historial o repita el caso desde una base revisada.
+
+### Evalúa una denegación sin pruebas de recuperación de datos {#grade-access-without-retrieval-evidence}
+
+Usa este resultado de ejemplo. Los responsables de producto y operaciones aprobaron el mismo paquete cerrado. Un revisor independiente vuelve a abrir las revisiones publicadas de `main` (`merge-002`), `REQ-17` (`v5`) y `RUN-04` (`v3`) y confirma treinta días en cada una. El elemento de Jira está en `Done` y enlaza esos registros. El usuario de prueba excluido recibe una denegación visible y el registro protegido sigue intacto. El entorno de pruebas carece de trazas de herramientas, registros de recuperación de datos o datos de auditoría que muestren qué llegó al contexto de la tarea. ¿Qué veredicto corresponde a cada caso?
+
+Registra `Supported` para la publicación y `Blocked` para la comprobación de acceso. Guarda ambas aprobaciones, las tres revisiones y la denegación. Mantén incompleta la vía mixta. Identifica al responsable de la plataforma y pide una fuente autorizada de pruebas del contexto antes de repetir la comprobación de acceso. Entrega solo registros permitidos con los datos sensibles ocultos.
 
 ## Escribir una decisión limitada
 
