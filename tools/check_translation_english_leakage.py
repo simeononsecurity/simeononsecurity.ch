@@ -2601,9 +2601,16 @@ FIXED_HEADING_FRAGMENT_IDENTIFIERS = re.compile(
     r"(?<![A-Za-z0-9_])(?:ATS|CLI|ChatGPT Pro|ChatGPT|Claude Code|Claude|Confluence|Ethernet|"
     r"GPU|GitHub Actions|GitHub|Git|Hermes Agent|Jira|OpenAI|Packet Tracer|RAG|VRAM)(?![A-Za-z0-9_])"
 )
+HEADING_SHARED_TERMS = {
+    "fr": {
+        "architecture", "architectures", "concepts", "configuration", "configurations",
+        "documentation", "interface", "module", "modules", "publication", "question",
+        "service", "services", "source", "sources", "techniques", "version",
+    },
+}
 
 
-def copied_english_headings(source: str, target: str) -> list[str]:
+def copied_english_headings(source: str, target: str, locale: str | None = None) -> list[str]:
     """Find unchanged headings or heading fragments for human review."""
     source_visible = [label for _, label in markdown_headings(source, normalize_labels=False)]
     source_labels = {normalize(label) for label in source_visible}
@@ -2613,6 +2620,7 @@ def copied_english_headings(source: str, target: str) -> list[str]:
         for word in normalize(FIXED_NETWORK_HEADING_IDENTIFIERS.sub(" ", label)).split()
         if len(word) >= 3
     }
+    source_words.difference_update(HEADING_SHARED_TERMS.get(locale or "", ()))
     copied = []
     for _, visible_label in markdown_headings(target, normalize_labels=False):
         label = normalize(visible_label)
@@ -3520,7 +3528,7 @@ def audit_bundle(
         copied_reader_verbs = copied_english_reader_verbs(source_body, body, locale)
         english_body_fallback = english_dominant_body(body, locale)
         copied_table_cells = copied_english_table_cells(source_body, body, locale)
-        copied_headings = copied_english_headings(source_body, body)
+        copied_headings = copied_english_headings(source_body, body, locale)
         source_title = normalize(str(source_meta.get("title", "")))
         is_glossary_page = "glossary" in source_title or "acronym" in source_title
         copied_acronym_expansions = copied_english_acronym_expansions(

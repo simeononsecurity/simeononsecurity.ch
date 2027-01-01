@@ -2820,6 +2820,17 @@ class FencedProseTests(unittest.TestCase):
     def test_flags_short_generic_heading_copies(self):
         self.assertEqual(copied_english_headings("## Switches", "## Switches"), ["switches"])
 
+    def test_shared_french_heading_words_keep_exact_and_partial_english_checks(self):
+        source = "## Configure the source\n## Service configuration\n## Module\n## Cloud security"
+        localized = "## Vérifier la source\n## Configuration du service"
+
+        self.assertEqual(copied_english_headings(source, localized, "fr"), [])
+        self.assertIn("source in vérifier la source", copied_english_headings(source, localized, "it"))
+        self.assertEqual(
+            copied_english_headings(source, "## Module\n## Module de cloud security", "fr"),
+            ["cloud in module de cloud security", "module", "security in module de cloud security"],
+        )
+
     def test_retains_case_sensitive_network_identifiers_in_translated_headings(self):
         source = "## DNS\n## Test IPv6 and DHCP for N10-009\n## Routing over a CAN\n## 802.11 Standards"
         localized = "## DNS\n## Vérifier IPv6 et DHCP pour N10-009\n## Routage sur un CAN\n## Normes 802.11"

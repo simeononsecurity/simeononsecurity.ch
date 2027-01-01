@@ -740,6 +740,11 @@ Latin product names, fixed identifiers, literal data and runtime output.
 - The heading-copy screen compares visible labels. It ignores a trailing
   explicit heading ID such as `{#find-code-owner}`. Preserve existing IDs
   and continue verifying incoming fragments in rendered Hugo output.
+- The French heading screen excludes reviewed shared words such as
+  `configuration`, `module`, and `service` from fragment matches. Keep exact
+  heading matches and neighboring English words in review. Check every
+  cleared course finding against its visible heading before accepting a new
+  shared word.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.
