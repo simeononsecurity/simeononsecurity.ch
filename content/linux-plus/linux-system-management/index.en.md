@@ -1,10 +1,10 @@
 ---
-title: "Linux+ XK0-006 System Management and Network Evidence"
+title: "Linux+ XK0-006 System Management and NetworkManager Evidence"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Practice Linux system management for XK0-006. Work with storage, services, packages, and NetworkManager inventory across releases."
+description: "Practice Linux system management for XK0-006. Interpret the nmconnect exam label and distinguish NetworkManager commands, saved profiles, and active connections."
 genre: ["CompTIA Linux+ Course", "Linux System Administration", "System Management", "Storage Management", "Linux Networking", "Process Management", "systemd", "Package Management", "Linux Certification", "DevOps"]
 tags: ["CompTIA Linux+", "XK0-006", "system management", "LVM", "systemd", "file management", "storage", "partitions", "networking", "processes", "cron", "package management", "dnf", "apt", "GRUB2", "kernel modules", "user management", "fstab"]
 cover: "/img/cover/comptia-linux-system-management-illustration.webp"
@@ -363,6 +363,12 @@ A supplied Debian 13 amd64 inventory has a ticket labeled `nmconnect`. Its packa
 Record the graphical connection editor in both inventories and keep each package name with its Debian release and architecture. The package record identifies the installed file. Use the active connection report for evidence of what the device was using. Keep the exam label tied to the CompTIA outline until the issuer identifies it.
 
 [Debian 13 file list](https://packages.debian.org/trixie/amd64/nm-connection-editor/filelist) · [Debian 11 file list](https://packages.debian.org/bullseye/amd64/network-manager-gnome/filelist) · [Graphical editor manual](https://manpages.debian.org/trixie/nm-connection-editor/nm-connection-editor.1.en.html)
+
+#### Interpret `nmconnect` for exam study {#interpret-nmconnect-for-exam-study}
+
+**Most likely meaning.** Treat `nmconnect` as shorthand for selecting or activating a NetworkManager connection. The closest documented command is `nmtui-connect`, also available as `nmtui connect`. CompTIA places the label under NetworkManager in objective 1.4. The upstream manual names the connection selector and its two entry points. This is a study interpretation of the published wording. [XK0-006 objectives, version 5.0](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21) · [NetworkManager connection selector](https://networkmanager.dev/docs/api/latest/nmtui.html)
+
+**Practice.** A question asks which text interface opens the saved connection list for activation. A separate inventory contains `lab-secondary.nmconnection`. Choose `nmtui-connect` for the text interface. Classify the file as a saved profile. Check `nmcli connection show --active` to see which profile is in use.
 
 ### Compare local listeners and remote service records (1.4)
 
