@@ -294,7 +294,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 ### टोपोलॉजी
 
 ```text
-Internet cloud
+इंटरनेट क्लाउड
      |
     R2
      |
@@ -331,7 +331,7 @@ Internet cloud
 ### Packet Tracer वैध रूप से प्राप्त करें
 
 1. Cisco Networking Academy खाता बनाएँ या उपयोग करें।
-2. Cisco के मुफ़्त [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) कोर्स में दाख़िला लें।
+2. Cisco के मुफ़्त [Cisco Packet Tracer का शुरुआती पाठ्यक्रम](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) कोर्स में दाख़िला लें।
 3. कोर्स से नवीनतम स्थिर ग़ैर-बीटा इंस्टॉलर डाउनलोड करें। कोई मिरर, साझा इंस्टॉलर या तृतीय-पक्ष IOS इमेज उपयोग न करें।
 4. अपने ऑपरेटिंग सिस्टम का पैकेज इंस्टॉल करें, Cisco का लाइसेंस स्वीकारें और साइन इन करें।
 5. **Help > About** खोलें। संस्करण `00-environment.md` में दर्ज करें।
@@ -371,7 +371,7 @@ Internet cloud
 
 R1 पर यह कॉन्फ़िगरेशन दर्ज करें:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 R2 पर यह कॉन्फ़िगरेशन दर्ज करें:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 दोनों स्विच पर यह साझा ब्लॉक दर्ज करें:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 SW1 पर दर्ज करें:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 SW2 पर दर्ज करें:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ copy running-config startup-config
 
 चलाएँ:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

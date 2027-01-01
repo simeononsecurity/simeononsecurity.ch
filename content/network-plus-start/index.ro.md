@@ -294,7 +294,7 @@ Folosește **Cisco Packet Tracer**, cea mai recentă versiune stabilă care nu e
 ### Topologie
 
 ```text
-Internet cloud
+Nor internet
      |
     R2
      |
@@ -331,7 +331,7 @@ Configurația de referință verifică legătura IPv4 până la R2. Configureaz�
 ### Obține Packet Tracer în mod legal
 
 1. Creează un cont Cisco Networking Academy sau folosește unul existent.
-2. Înscrie-te la cursul gratuit al Cisco [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
+2. Înscrie-te la cursul gratuit al Cisco [Curs introductiv de Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
 3. Descarcă de la curs cel mai recent instalator stabil care nu este beta. Nu folosi o oglindă, un instalator partajat sau o imagine IOS de la terți.
 4. Instalează pachetul pentru sistemul tău de operare, acceptă licența Cisco și autentifică-te.
 5. Deschide **Help > About**. Notează versiunea în `00-environment.md`.
@@ -371,7 +371,7 @@ Folosește legături de cupru directe pentru toate conexiunile prin cablu. Packe
 
 Introdu această configurație pe R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Introdu această configurație pe R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Introdu acest bloc comun pe ambele switchuri:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 Pe SW1, introdu:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 Pe SW2, introdu:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Deschide fila **Config** a fiecărui punct de acces. Atribuie AP1 SSID-ul `LAB-S
 
 Rulează:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

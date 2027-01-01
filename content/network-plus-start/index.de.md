@@ -294,7 +294,7 @@ Nutze **Cisco Packet Tracer** in der neuesten stabilen Nicht-Beta-Version, die C
 ### Topologie
 
 ```text
-Internet cloud
+Internet-Cloud
      |
     R2
      |
@@ -331,7 +331,7 @@ Die Basiskonfiguration prüft die IPv4-Verbindung zu R2. Richte die für R2 rese
 ### Packet Tracer legal beziehen
 
 1. Erstelle ein Konto bei Cisco Networking Academy oder nutze ein vorhandenes.
-2. Schließe den kostenlosen Kurs [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) von Cisco ab.
+2. Schließe den kostenlosen Kurs [Einführungskurs zu Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) von Cisco ab.
 3. Lade den neuesten stabilen Nicht-Beta-Installer aus dem Kurs herunter. Nutze keinen Mirror, keinen geteilten Installer und kein IOS-Image von Drittanbietern.
 4. Installiere das Paket für dein Betriebssystem, akzeptiere die Lizenz von Cisco und melde dich an.
 5. Öffne **Help > About**. Notiere die Version in `00-environment.md`.
@@ -371,7 +371,7 @@ Nutze für alle kabelgebundenen Verbindungen gerade Kupferkabel (Straight-Throug
 
 Gib diese Konfiguration auf R1 ein:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Gib diese Konfiguration auf R2 ein:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Gib diesen gemeinsamen Block auf beiden Switches ein:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 Gib auf SW1 ein:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 Gib auf SW2 ein:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Nutze **Desktop > IP Configuration** auf jedem Endpunkt:
 
 Führe aus:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

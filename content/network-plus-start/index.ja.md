@@ -294,7 +294,7 @@ Cisco Networking Academyが提供する最新の安定版（ベータ版以外�
 ### トポロジ
 
 ```text
-Internet cloud
+インターネットクラウド
      |
     R2
      |
@@ -331,7 +331,7 @@ Internet cloud
 ### Packet Tracerを合法的に入手する
 
 1. Cisco Networking Academyアカウントを作成するか、既存のアカウントを使用します。
-2. Ciscoの無料コース[Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000)に登録します。
+2. Ciscoの無料コース[Cisco Packet Tracer の入門コース](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000)に登録します。
 3. コースから最新の安定版（ベータ版以外）のインストーラーをダウンロードします。ミラー、共有インストーラー、サードパーティのIOSイメージは使わないでください。
 4. 使用しているオペレーティングシステム用のパッケージをインストールし、Ciscoのライセンスに同意してサインインします。
 5. **Help > About**を開きます。バージョンを`00-environment.md`に記録します。
@@ -371,7 +371,7 @@ Internet cloud
 
 R1で次の設定を入力します:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 R2で次の設定を入力します:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 両方のスイッチで次の共通ブロックを入力します:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 SW1で次を入力します:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 SW2で次を入力します:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ copy running-config startup-config
 
 次を実行します:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

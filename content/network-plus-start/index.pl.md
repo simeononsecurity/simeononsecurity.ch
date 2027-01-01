@@ -331,7 +331,7 @@ Konfiguracja bazowa sprawdza łączność IPv4 z R2. Zarezerwowany adres tranzyt
 ### Legalne pobranie Packet Tracer
 
 1. Utwórz konto Cisco Networking Academy lub użyj istniejącego.
-2. Zapisz się na bezpłatny kurs Cisco [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
+2. Zapisz się na bezpłatny kurs Cisco [Kurs wprowadzający do Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
 3. Pobierz najnowszy stabilny instalator niebędący wersją beta z tego kursu. Nie używaj luster, współdzielonych instalatorów ani obrazów IOS z zewnętrznych źródeł.
 4. Zainstaluj pakiet dla swojego systemu operacyjnego, zaakceptuj licencję Cisco i zaloguj się.
 5. Otwórz **Help > About**. Zapisz wersję w `00-environment.md`.
@@ -371,7 +371,7 @@ Używaj miedzianych kabli prostych do wszystkich połączeń przewodowych. Packe
 
 Wprowadź tę konfigurację na R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Wprowadź tę konfigurację na R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Wprowadź ten wspólny blok na obu przełącznikach:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 Na SW1 wprowadź:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 Na SW2 wprowadź:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Otwórz kartę **Config** każdego punktu dostępu. Nadaj AP1 SSID `LAB-STAFF`, 
 
 Uruchom:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

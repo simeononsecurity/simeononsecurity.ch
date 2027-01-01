@@ -331,7 +331,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 ### احصل على Packet Tracer بشكل قانوني
 
 1. أنشئ حساباً في Cisco Networking Academy أو استخدم حساباً موجوداً.
-2. سجّل في دورة Cisco المجانية [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
+2. سجّل في دورة Cisco المجانية [دورة تمهيدية في Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
 3. نزّل أحدث مثبّت مستقر غير تجريبي من الدورة. لا تستخدم نسخة من مصدر مرآة أو مثبّتاً مشتركاً أو صورة IOS من جهة خارجية.
 4. ثبّت الحزمة لنظام التشغيل لديك، واقبل ترخيص Cisco، وسجّل الدخول.
 5. افتح **Help > About**. سجّل الإصدار في `00-environment.md`.
@@ -371,7 +371,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 أدخل هذه التهيئة على R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 أدخل هذه التهيئة على R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 أدخل هذه الكتلة المشتركة على كلا المبدلين:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 على SW1، أدخل:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 على SW2، أدخل:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ copy running-config startup-config
 
 نفّذ:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

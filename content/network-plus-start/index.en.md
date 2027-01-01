@@ -331,7 +331,7 @@ The baseline verifies IPv4 connectivity to R2. Its reserved IPv6 transit address
 ### Obtain Packet Tracer legally
 
 1. Create or use a Cisco Networking Academy account.
-2. Enroll in Cisco's free [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) course.
+2. Enroll in Cisco's free [Cisco’s introductory Packet Tracer course](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) course.
 3. Download the latest stable non-beta installer from the course. Use no mirror, shared installer, or third-party IOS image.
 4. Install the package for your operating system, accept Cisco's license, and sign in.
 5. Open **Help > About**. Record the version in `00-environment.md`.
@@ -371,7 +371,7 @@ Use copper straight-through links for all wired connections. Packet Tracer handl
 
 Enter this configuration on R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Enter this configuration on R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Enter this shared block on both switches:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 On SW1, enter:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 On SW2, enter:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Open each access point's **Config** tab. Give AP1 the SSID `LAB-STAFF` and AP2 t
 
 Run:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

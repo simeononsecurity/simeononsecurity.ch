@@ -331,7 +331,7 @@ De basisconfiguratie controleert de IPv4-verbinding met R2. Stel het gereserveer
 ### Packet Tracer legaal verkrijgen
 
 1. Maak een account bij Cisco Networking Academy aan of gebruik een bestaand account.
-2. Schrijf je in voor de gratis cursus [Aan de slag met Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) van Cisco.
+2. Schrijf je in voor de gratis cursus [Introductiecursus Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) van Cisco.
 3. Download de nieuwste stabiele niet-bèta-installer uit de cursus. Gebruik geen mirror, gedeelde installer of IOS-image van derden.
 4. Installeer het pakket voor je besturingssysteem, accepteer de licentie van Cisco en meld je aan.
 5. Open **Help > About**. Noteer de versie in `00-environment.md`.
@@ -371,7 +371,7 @@ Gebruik koperen straight-through-verbindingen voor alle bekabelde verbindingen. 
 
 Voer deze configuratie in op R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Voer deze configuratie in op R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Voer dit gedeelde blok in op beide switches:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 Voer op SW1 in:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 Voer op SW2 in:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Open het tabblad **Config** van elk access point. Geef AP1 de SSID `LAB-STAFF` e
 
 Voer uit:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

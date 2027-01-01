@@ -294,7 +294,7 @@ Usa **Cisco Packet Tracer**, la última versión estable que no sea beta y que s
 ### Topología
 
 ```text
-Internet cloud
+Nube de Internet
      |
     R2
      |
@@ -331,7 +331,7 @@ La configuración inicial comprueba la conectividad IPv4 con R2. Configura la di
 ### Obtener Packet Tracer de forma legal
 
 1. Crea una cuenta de Cisco Networking Academy o usa una existente.
-2. Inscríbete en el curso gratuito [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) de Cisco.
+2. Inscríbete en el curso gratuito [Curso de iniciación a Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000) de Cisco.
 3. Descarga el instalador estable más reciente que no sea beta desde el curso. No uses ningún espejo, instalador compartido ni imagen de IOS de terceros.
 4. Instala el paquete para tu sistema operativo, acepta la licencia de Cisco e inicia sesión.
 5. Abre **Help > About**. Registra la versión en `00-environment.md`.
@@ -371,7 +371,7 @@ Usa enlaces de cobre directos para todas las conexiones cableadas. Packet Tracer
 
 Introduce esta configuración en R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Introduce esta configuración en R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Introduce este bloque compartido en ambos conmutadores:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 En SW1, introduce:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 En SW2, introduce:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Abre la pestaña **Config** de cada punto de acceso. Asigna a AP1 el SSID `LAB-S
 
 Ejecuta:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

@@ -294,7 +294,7 @@ Use o **Cisco Packet Tracer**, a versão estável mais recente que não seja bet
 ### Topologia
 
 ```text
-Internet cloud
+Nuvem da Internet
      |
     R2
      |
@@ -331,7 +331,7 @@ A configuração inicial verifica a conectividade IPv4 até R2. Configure o ende
 ### Obtenha o Packet Tracer legalmente
 
 1. Crie ou use uma conta da Cisco Networking Academy.
-2. Inscreva-se no curso gratuito da Cisco [Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
+2. Inscreva-se no curso gratuito da Cisco [Curso introdutório de Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
 3. Baixe o instalador estável mais recente que não seja beta a partir do curso. Não use espelho, instalador compartilhado ou imagem IOS de terceiros.
 4. Instale o pacote para o seu sistema operacional, aceite a licença da Cisco e faça login.
 5. Abra **Help > About**. Registre a versão em `00-environment.md`.
@@ -371,7 +371,7 @@ Use links de cobre diretos para todas as conexões com fio. O Packet Tracer trat
 
 Insira esta configuração no R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Insira esta configuração no R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Insira este bloco compartilhado nos dois switches:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 No SW1, insira:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 No SW2, insira:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ Abra a aba **Config** de cada ponto de acesso. Defina o SSID `LAB-STAFF` para o 
 
 Execute:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

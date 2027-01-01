@@ -294,7 +294,7 @@ coverCaption: "Укрепите свою карьеру в сетях"
 ### Топология
 
 ```text
-Internet cloud
+Облако Интернета
      |
     R2
      |
@@ -331,7 +331,7 @@ Internet cloud
 ### Как законно получить Packet Tracer
 
 1. Создайте или используйте учётную запись Cisco Networking Academy.
-2. Запишитесь на бесплатный курс Cisco [Начало работы с Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
+2. Запишитесь на бесплатный курс Cisco [Вводный курс по Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000).
 3. Загрузите последний стабильный установщик без бета-статуса из курса. Не используйте зеркало, общий установщик или сторонний образ IOS.
 4. Установите пакет для своей операционной системы, примите лицензию Cisco и войдите.
 5. Откройте **Help > About**. Запишите версию в `00-environment.md`.
@@ -371,7 +371,7 @@ Internet cloud
 
 Введите эту конфигурацию на R1:
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 Введите эту конфигурацию на R2:
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 Введите этот общий блок на обоих коммутаторах:
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 На SW1 введите:
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 На SW2 введите:
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ copy running-config startup-config
 
 Выполните:
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief

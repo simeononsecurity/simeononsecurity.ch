@@ -294,7 +294,7 @@ coverCaption: "助力你的网络职业生涯"
 ### 拓扑
 
 ```text
-Internet cloud
+互联网云
      |
     R2
      |
@@ -331,7 +331,7 @@ Internet cloud
 ### 合法获取 Packet Tracer
 
 1. 创建或使用一个 Cisco Networking Academy 账户。
-2. 报名 Cisco 免费的 [Cisco Packet Tracer 入门](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000)课程。
+2. 报名 Cisco 免费的 [Cisco Packet Tracer 入门课程](https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000)课程。
 3. 从该课程下载最新的稳定非测试版安装程序。不要使用镜像站、共享安装包或第三方 IOS 镜像。
 4. 为你的操作系统安装该软件包，接受 Cisco 的许可协议并登录。
 5. 打开 **Help > About**。将版本记录到 `00-environment.md`。
@@ -371,7 +371,7 @@ Internet cloud
 
 在 R1 上输入以下配置：
 
-```text
+```console
 enable
 configure terminal
 hostname R1
@@ -411,7 +411,7 @@ copy running-config startup-config
 
 在 R2 上输入以下配置：
 
-```text
+```console
 enable
 configure terminal
 hostname R2
@@ -431,7 +431,7 @@ copy running-config startup-config
 
 在两台交换机上输入以下公共配置块：
 
-```text
+```console
 enable
 configure terminal
 vlan 10
@@ -449,7 +449,7 @@ end
 
 在 SW1 上输入：
 
-```text
+```console
 configure terminal
 hostname SW1
 interface g0/1
@@ -475,7 +475,7 @@ copy running-config startup-config
 
 在 SW2 上输入：
 
-```text
+```console
 configure terminal
 hostname SW2
 interface g0/1
@@ -526,7 +526,7 @@ copy running-config startup-config
 
 运行：
 
-```text
+```console
 R1# show ip interface brief
 R1# show ip route
 SW1# show vlan brief
