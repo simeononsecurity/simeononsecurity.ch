@@ -794,6 +794,11 @@ Latin product names, fixed identifiers, literal data and runtime output.
   `copied_unlabeled_fence_line`, translate reader wording or document the
   specific fixed output or literal data exception. Preserve paths, commands,
   placeholders and structured values.
+- Preserve the exact pilot validator output and the `--status open|done`
+  interface in the Practical AI Workflow task examples. The mixed-phrase
+  check masks only the registered literals in `text` fences for those lessons.
+  Translate the instructions around each literal, and compare the preserved
+  message or argument values with the distributed lab.
 
 #### Executable fences
 

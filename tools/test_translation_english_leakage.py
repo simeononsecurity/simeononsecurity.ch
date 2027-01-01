@@ -5434,6 +5434,32 @@ print('She said "Continue before saving"')
                         else:
                             self.assertIn(literal, findings)
 
+    def test_pilot_and_task_literals_only_mask_expected_fenced_text(self):
+        examples = {
+            "ai-collaboration-pilot-foundation": (
+                "PASS: consistency only, human approval remains required", "human approval remains"
+            ),
+            "effective-ai-bounded-agent-loops": ("Goal: support --status open|done.", "status open"),
+            "effective-ai-context-window-management": ("Goal: support --status open|done.", "status open"),
+        }
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            for name, (literal, fragment) in examples.items():
+                with self.subTest(bundle=name):
+                    bundle = root / name
+                    bundle.mkdir()
+                    source = bundle / "index.en.md"
+                    target = bundle / "index.bn.md"
+                    fixed = f"```text\n{literal}\nReview the approval policy before publishing.\n```\n"
+                    for outside_fence in (False, True):
+                        body = fixed + (f"\nReader explanation: {literal}\n" if outside_fence else "")
+                        source.write_text("---\ntitle: Lab\n---\n" + body, encoding="utf-8")
+                        target.write_text("---\ntitle: অনুশীলন\n---\n" + body, encoding="utf-8")
+                        row, = audit_bundle(source, ["bn"])
+                        findings = row["copied_english_mixed_phrases"]
+                        self.assertIn("approval policy before", findings)
+                        self.assertEqual(fragment in findings, outside_fence)
+
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "candidate"

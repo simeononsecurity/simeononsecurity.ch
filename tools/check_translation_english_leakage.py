@@ -148,11 +148,18 @@ MIXED_PHRASE_FIXED_TITLES = {
     "under secretary of defense for intelligence and security",
 }
 MIXED_PHRASE_STRICT_BLOCKER_THRESHOLD = 20
+PILOT_VALIDATOR_OUTPUT = r"^PASS: consistency only, human approval remains required$"
 ACTIONS_LAB_TEXT_LITERALS = re.compile(
     r"(?m)\bpython3 -m unittest discover -s \. -v(?=$|[.\s])"
-    r"|\bRetention days: 30\b"
-    r"|^PASS: consistency only, human approval remains required$"
+    r"|\bRetention days: 30\b|" + PILOT_VALIDATOR_OUTPUT
 )
+TASK_STATUS_LITERAL = re.compile(r"(?<![\w-])--status[ \t]+open\|done(?![\w|-])")
+COURSE_TEXT_LITERALS = {
+    "ai-collaboration-github-agents-actions": ACTIONS_LAB_TEXT_LITERALS,
+    "ai-collaboration-pilot-foundation": re.compile(PILOT_VALIDATOR_OUTPUT, re.M),
+    "effective-ai-bounded-agent-loops": TASK_STATUS_LITERAL,
+    "effective-ai-context-window-management": TASK_STATUS_LITERAL,
+}
 ATS_FILTER_EXAMPLE_TERMS = (
     "leverage", "utilize", "dive deep", "delve", "embark", "game-changer",
     "groundbreaking", "cutting-edge", "pivotal", "tapestry", "harness",
@@ -3021,13 +3028,13 @@ def copied_english_prose_spans(source: str, target: str) -> set[str]:
     }
 
 
-def mask_actions_lab_text_literals(text: str) -> str:
-    """Keep runnable commands, input fields, and exact output out of phrase counts."""
+def mask_course_text_literals(text: str, literals: re.Pattern[str]) -> str:
+    """Keep the lesson's specified literals out of fenced text phrase counts."""
     for block in reversed(fenced_blocks(text)):
         if block["language"] != "text":
             continue
         start, end = block["start"], block["end"]
-        excerpt = ACTIONS_LAB_TEXT_LITERALS.sub(" | ", text[start:end])
+        excerpt = literals.sub(" | ", text[start:end])
         text = text[:start] + excerpt + text[end:]
     return text
 
@@ -3472,11 +3479,12 @@ def audit_bundle(
             # Keep equivalent words elsewhere subject to the prose screen.
             mixed_source = ATS_FILTER_EXAMPLES.sub(" | ", source_body)
             mixed_target = ATS_FILTER_EXAMPLES.sub(" | ", body)
-        elif source.parent.name == "ai-collaboration-github-agents-actions":
-            mixed_source = mask_actions_lab_text_literals(source_body)
-            mixed_target = mask_actions_lab_text_literals(body)
         else:
             mixed_source, mixed_target = source_body, body
+            literals = COURSE_TEXT_LITERALS.get(source.parent.name)
+            if literals:
+                mixed_source = mask_course_text_literals(mixed_source, literals)
+                mixed_target = mask_course_text_literals(mixed_target, literals)
         copied_mixed_phrases = copied_english_mixed_phrases(mixed_source, mixed_target, locale)
         copied_generic_terms = copied_english_generic_terms(source_body, body, locale)
         if locale in LOWERCASE_GENERIC_ENGLISH_TERMS:
