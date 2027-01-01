@@ -100,7 +100,7 @@ Path('.github/CODEOWNERS').write_text(''.join(
 PY
 ```
 
-Eigenaren hebben schrijftoegang nodig zodat GitHub hen herkent. Controleer het CODEOWNERS-bestand in de browser op fouten. Bescherm eigendomsbestanden en workflowdefinities samen met gewone inhoud.
+**Bestandseigenaars hebben schrijftoegang tot de repository nodig** voordat GitHub hen als eigenaar herkent. Controleer het CODEOWNERS-bestand in de browser op fouten. Bescherm eigendomsbestanden en workflowdefinities samen met gewone inhoud.
 
 **Meerdere namen op één regel vereisen niet de goedkeuring van alle vermelde eigenaren.** GitHub accepteert één goedkeuring van een bevoegde eigenaar voor het overeenkomende pad. Gebruik afzonderlijke aangewezen eigenaren voor vereiste- en runbookpaden. De pilot vereist ook attestaties van de producteigenaar en operationele eigenaar die aan het uiteindelijke voorstel zijn gekoppeld.
 

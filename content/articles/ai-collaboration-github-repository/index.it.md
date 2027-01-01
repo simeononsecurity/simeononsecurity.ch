@@ -100,7 +100,7 @@ Path('.github/CODEOWNERS').write_text(''.join(
 PY
 ```
 
-I proprietari devono avere accesso in scrittura perché GitHub li riconosca. Controlla nel browser il file CODEOWNERS per verificare gli errori. Proteggi i file di proprietà e le definizioni dei workflow insieme al contenuto ordinario.
+**I proprietari devono avere accesso in scrittura al repository** perché GitHub li riconosca. Controlla nel browser il file CODEOWNERS per verificare gli errori. Proteggi i file di proprietà e le definizioni dei workflow insieme al contenuto ordinario.
 
 **Più nomi sulla stessa riga non richiedono l'approvazione di tutti i proprietari elencati.** GitHub accetta l'approvazione di un proprietario idoneo per il percorso corrispondente. Usa proprietari designati distinti per i percorsi dei requisiti e del runbook. Il pilota richiede anche attestazioni del proprietario prodotto e del proprietario operazioni legate alla proposta finale.
 

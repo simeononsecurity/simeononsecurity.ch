@@ -100,7 +100,7 @@ Path('.github/CODEOWNERS').write_text(''.join(
 PY
 ```
 
-Les propriétaires ont besoin d'un accès en écriture pour que GitHub les reconnaisse. Vérifiez les erreurs du fichier CODEOWNERS dans le navigateur. Protégez les fichiers de propriété et les définitions de workflow avec le contenu ordinaire.
+**Les propriétaires doivent avoir un accès en écriture au dépôt** pour que GitHub les reconnaisse. Vérifiez les erreurs du fichier CODEOWNERS dans le navigateur. Protégez les fichiers de propriété et les définitions de workflow avec le contenu ordinaire.
 
 **Plusieurs noms sur une ligne n'exigent pas l'approbation de tous les propriétaires listés.** GitHub accepte l'approbation d'un seul propriétaire admissible pour le chemin correspondant. Utilisez des propriétaires désignés distincts pour les chemins des exigences et du runbook. Le pilote exige aussi des attestations du propriétaire produit et du propriétaire opérations liées à la proposition finale.
 
