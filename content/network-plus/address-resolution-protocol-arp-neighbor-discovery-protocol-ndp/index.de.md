@@ -66,7 +66,7 @@ lastmod: 2027-01-01
 
 In Computernetzwerken spielen das Address Resolution Protocol (ARP) und das Neighbor Discovery Protocol (NDP) eine entscheidende Rolle bei der Auflösung von IP-Adressen in MAC-Adressen und der Verwaltung der Netzwerkkommunikation. Das Verständnis dieser Protokolle ist für Netzwerkadministratoren und Personen, die die CompTIA Network+ Zertifizierungsprüfung anstreben, unerlässlich. Dieser Artikel bietet einen umfassenden Überblick über ARP und NDP, ihre Funktionen und gängige Fehlerbehebungstechniken.
 
-### Wie ARP funktioniert: Verständnis des Address Resolution Protocol
+### Funktionsweise der Adressauflösung mit ARP {#wie-arp-funktioniert-verständnis-des-address-resolution-protocol}
 
 Das **Address Resolution Protocol (ARP)** spielt eine wichtige Rolle in der lokalen Netzwerkkommunikation, indem es Geräten ermöglicht, die MAC-Adresse zu einer bestimmten IP-Adresse zu ermitteln. Lassen Sie uns erkunden, wie ARP funktioniert und welche Bedeutung es für die Netzwerkverbindung hat.
 
@@ -124,7 +124,7 @@ Um Adresskonflikte zu vermeiden, verwendet NDP die Duplikaterkennung von Adresse
 
 Diese Funktionen tragen gemeinsam zum reibungslosen Betrieb von IPv6-Netzwerken bei, indem sie eine effiziente Kommunikation und ordnungsgemäße Weiterleitung sicherstellen. Das Verständnis der Funktionsweise von NDP und seiner Bedeutung in Netzwerkprotokollen ist für Netzwerkadministratoren und Ingenieure entscheidend.
 
-Für detailliertere Informationen und Beispiele können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) konsultieren.
+Für detailliertere Informationen und Beispiele können Sie die [Spezifikation zur IPv6-Nachbarerkennung](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) konsultieren.
 
 ### NDP-Nachrichten und SLAAC {#wie-arp-funktioniert-verständnis-von-ndp-nachrichten-und-slaac}
 
@@ -142,11 +142,11 @@ NDP nutzt verschiedene Nachrichtentypen, um seine Funktionen zu erfüllen:
 
 - **Router Advertisement (RA):** Router senden periodisch RA-Nachrichten, um ihre Anwesenheit anzukündigen und Netzwerk-Konfigurationsinformationen bereitzustellen. Diese Nachrichten sind entscheidend, damit Geräte notwendige Details über das Netzwerk erhalten, wie Netzwerkpräfixe und andere Konfigurationsparameter.
 
-#### NDP und Stateless Address Autoconfiguration (SLAAC)
+#### NDP und zustandslose Adressautokonfiguration (SLAAC) {#ndp-und-stateless-address-autoconfiguration-slaac}
 
 NDP spielt eine wichtige Rolle im Stateless Address Autoconfiguration (SLAAC)-Prozess in IPv6-Netzwerken. SLAAC ermöglicht es Geräten, ihre eigenen IPv6-Adressen basierend auf Netzwerkpräfixinformationen zu generieren, die aus Router Advertisement-Nachrichten erhalten werden. Durch die Nutzung der Router Advertisement-Nachrichten von NDP können Geräte ihre Netzwerkschnittstellen automatisch mit passenden IPv6-Adressen konfigurieren.
 
-Für ausführlichere Informationen zum Neighbor Discovery Protocol und seiner Rolle in IPv6-Netzwerken können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) einsehen.
+Für ausführlichere Informationen zum Neighbor Discovery Protocol und seiner Rolle in IPv6-Netzwerken können Sie die [Spezifikation zur IPv6-Nachbarerkennung](https://www.rfc-editor.org/rfc/rfc4861) der Internet Engineering Task Force (IETF) einsehen.
 
 Das Verständnis der Mechanismen von NDP und seiner Beziehung zu ARP in IPv4-Netzwerken ist für Netzwerkadministratoren und Ingenieure unerlässlich, um eine effiziente und sichere Netzwerkkommunikation zu gewährleisten.
 
@@ -214,7 +214,7 @@ Für detailliertere Informationen und Beispiele können Sie die vom Internet Eng
 
 - [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
 - [Neighbor Discovery für IP Version 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
-- [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
+- [Zustandslose Autokonfiguration von IPv6-Adressen](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Zertifizierungsprüfung](https://www.comptia.org/certifications/network)

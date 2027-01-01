@@ -66,7 +66,7 @@ lastmod: 2027-01-01
 
 Nelle reti informatiche, l'Address Resolution Protocol (ARP) e il Neighbor Discovery Protocol (NDP) svolgono ruoli fondamentali nella risoluzione degli indirizzi IP in indirizzi MAC e nella gestione della comunicazione di rete. Comprendere questi protocolli è essenziale per gli amministratori di rete e per chi si prepara all'esame di certificazione CompTIA Network+. Questo articolo offre una panoramica completa di ARP e NDP, delle loro funzionalità e delle tecniche comuni di risoluzione dei problemi.
 
-### Come Funziona ARP: Comprendere l'Address Resolution Protocol
+### Come funziona il protocollo di risoluzione degli indirizzi (ARP) {#come-funziona-arp-comprendere-laddress-resolution-protocol}
 
 L'**Address Resolution Protocol (ARP)** svolge un ruolo vitale nella comunicazione di rete locale, permettendo ai dispositivi di determinare l'indirizzo MAC associato a un indirizzo IP specifico. Esploriamo come funziona ARP e la sua importanza nella connettività di rete.
 
@@ -214,7 +214,7 @@ Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione 
 
 - [Protocollo di Risoluzione Indirizzi (ARP)](https://www.rfc-editor.org/rfc/rfc826)
 - [Scoperta del Vicino per IP Versione 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
-- [Autoconfigurazione Stateless degli Indirizzi IPv6](https://www.rfc-editor.org/rfc/rfc4862)
+- [Autoconfigurazione senza stato degli indirizzi IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Esame di Certificazione CompTIA Network+](https://www.comptia.org/certifications/network)

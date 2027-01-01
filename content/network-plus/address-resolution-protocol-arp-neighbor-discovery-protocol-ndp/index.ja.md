@@ -124,7 +124,7 @@ NDPはネットワーク上のルーターを探索する機能を提供し、�
 
 これらの機能は総じてIPv6ネットワークの円滑な運用に寄与し、効率的な通信と適切なルーティングを保証します。NDPの動作とネットワークプロトコルにおける重要性を理解することは、ネットワーク管理者やエンジニアにとって不可欠です。
 
-詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
+詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[IPv6 近隣探索プロトコルの仕様](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
 
 ### NDP メッセージと SLAAC {#arpの仕組みndpメッセージとslaacの理解}
 
@@ -146,7 +146,7 @@ NDPはその機能を達成するために様々なメッセージタイプを�
 
 NDPはIPv6ネットワークにおけるステートレスアドレス自動設定（SLAAC）プロセスで重要な役割を果たします。SLAACはデバイスがRouter Advertisementメッセージから得たネットワークプレフィックス情報に基づいて自身のIPv6アドレスを生成することを可能にします。NDPのRouter Advertisementメッセージを活用することで、デバイスは適切なIPv6アドレスでネットワークインターフェースを自動的に設定できます。
 
-Neighbor Discovery ProtocolとIPv6ネットワークにおけるその役割についてより詳しく知りたい場合は、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
+Neighbor Discovery ProtocolとIPv6ネットワークにおけるその役割についてより詳しく知りたい場合は、Internet Engineering Task Force（IETF）が提供する[IPv6 近隣探索プロトコルの仕様](https://www.rfc-editor.org/rfc/rfc4861)を参照してください。
 
 NDPの仕組みとIPv4ネットワークにおけるARPとの関係を理解することは、ネットワーク管理者やエンジニアにとって効率的かつ安全なネットワーク通信を確保するために不可欠です。
 

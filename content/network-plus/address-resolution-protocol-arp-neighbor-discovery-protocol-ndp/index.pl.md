@@ -213,7 +213,7 @@ Aby uzyskać bardziej szczegółowe informacje i przykłady, możesz odwołać s
 ## Źródła
 
 - [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
-- [Neighbor Discovery for IP Version 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
+- [Wykrywanie sąsiadów w IPv6](https://www.rfc-editor.org/rfc/rfc4861)
 - [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)

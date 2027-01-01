@@ -142,7 +142,7 @@ NDP utilizează diverse tipuri de mesaje pentru a-și îndeplini funcțiile:
 
 - **Router Advertisement (RA):** Routerele trimit periodic mesaje RA pentru a-și anunța prezența și a furniza informații de configurare a rețelei. Aceste mesaje sunt esențiale pentru ca dispozitivele să obțină detalii necesare despre rețea, cum ar fi prefixele de rețea și alți parametri de configurare.
 
-#### NDP și Autoconfigurarea Stateless a Adreselor (SLAAC)
+#### NDP și autoconfigurarea fără stare a adreselor (SLAAC) {#ndp-și-autoconfigurarea-stateless-a-adreselor-slaac}
 
 NDP joacă un rol vital în procesul de Autoconfigurare Stateless a Adreselor (SLAAC) în rețelele IPv6. SLAAC permite dispozitivelor să genereze propriile adrese IPv6 bazate pe informațiile despre prefixul de rețea obținute din mesajele Router Advertisement. Prin utilizarea mesajelor Router Advertisement ale NDP, dispozitivele își pot configura automat interfețele de rețea cu adrese IPv6 adecvate.
 
@@ -214,7 +214,7 @@ Pentru informații și exemple mai detaliate, puteți consulta [documentația Pr
 
 - [Protocolul de Rezolvare a Adreselor (ARP)](https://www.rfc-editor.org/rfc/rfc826)
 - [Descoperirea Vecinilor pentru IP versiunea 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
-- [Autoconfigurarea Stateless a Adresei IPv6](https://www.rfc-editor.org/rfc/rfc4862)
+- [Autoconfigurarea fără stare a adreselor IPv6](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examenul de Certificare CompTIA Network+](https://www.comptia.org/certifications/network)

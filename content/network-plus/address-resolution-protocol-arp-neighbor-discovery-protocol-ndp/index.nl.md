@@ -66,7 +66,7 @@ lastmod: 2027-01-01
 
 In computernetwerken spelen het Address Resolution Protocol (ARP) en het Neighbor Discovery Protocol (NDP) een cruciale rol bij het vertalen van IP-adressen naar MAC-adressen en het beheren van netwerkcommunicatie. Het begrijpen van deze protocollen is essentieel voor netwerkbeheerders en personen die het CompTIA Network+ certificeringsexamen nastreven. Dit artikel biedt een uitgebreid overzicht van ARP en NDP, hun functionaliteiten en veelvoorkomende probleemoplossingstechnieken.
 
-### Hoe ARP Werkt: Begrip van het Address Resolution Protocol
+### Hoe ARP adressen omzet {#hoe-arp-werkt-begrip-van-het-address-resolution-protocol}
 
 Het **Address Resolution Protocol (ARP)** speelt een essentiële rol in lokale netwerkcommunicatie, doordat het apparaten in staat stelt het MAC-adres te bepalen dat hoort bij een specifiek IP-adres. Laten we onderzoeken hoe ARP werkt en waarom het belangrijk is voor netwerkconnectiviteit.
 
@@ -124,7 +124,7 @@ Om adresconflicten te voorkomen, gebruikt NDP Detectie van Dubbele Adressen (DAD
 
 Deze functies dragen gezamenlijk bij aan de soepele werking van IPv6-netwerken, waarbij efficiënte communicatie en correcte routering worden gegarandeerd. Het begrijpen van hoe NDP werkt en het belang ervan in netwerkprotocollen is cruciaal voor netwerkbeheerders en -ingenieurs.
 
-Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
+Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Specificatie voor IPv6-buurdetectie](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
 ### NDP-berichten en SLAAC {#hoe-arp-werkt-begrip-van-ndp-berichten-en-slaac}
 
@@ -142,11 +142,11 @@ NDP maakt gebruik van verschillende berichttypen om zijn functies te vervullen:
 
 - **Router Advertisement (RA):** Routers sturen periodiek RA-berichten om hun aanwezigheid aan te kondigen en netwerkconfiguratie-informatie te verstrekken. Deze berichten zijn cruciaal voor apparaten om noodzakelijke details over het netwerk te verkrijgen, zoals netwerkprefixen en andere configuratieparameters.
 
-#### NDP en Stateless Address Autoconfiguration (SLAAC)
+#### NDP en stateloze adresautoconfiguratie (SLAAC) {#ndp-en-stateless-address-autoconfiguration-slaac}
 
 NDP speelt een essentiële rol in het Stateless Address Autoconfiguration (SLAAC)-proces in IPv6-netwerken. SLAAC stelt apparaten in staat om hun eigen IPv6-adressen te genereren op basis van netwerkprefixinformatie die wordt verkregen uit Router Advertisement-berichten. Door gebruik te maken van NDP's Router Advertisement-berichten kunnen apparaten hun netwerkinterfaces automatisch configureren met geschikte IPv6-adressen.
 
-Voor diepgaandere informatie over het Neighbor Discovery Protocol en de rol ervan in IPv6-netwerken kunt u verwijzen naar de [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
+Voor diepgaandere informatie over het Neighbor Discovery Protocol en de rol ervan in IPv6-netwerken kunt u verwijzen naar de [Specificatie voor IPv6-buurdetectie](https://www.rfc-editor.org/rfc/rfc4861) die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
 Het begrijpen van de mechanismen van NDP en de relatie ervan met ARP in IPv4-netwerken is essentieel voor netwerkbeheerders en -ingenieurs, zodat zij efficiënte en veilige netwerkcommunicatie kunnen waarborgen.
 
@@ -214,7 +214,7 @@ Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Add
 
 - [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
 - [Neighbor Discovery voor IP Versie 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
-- [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
+- [Stateloze automatische configuratie van IPv6-adressen](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certificeringsexamen](https://www.comptia.org/certifications/network)

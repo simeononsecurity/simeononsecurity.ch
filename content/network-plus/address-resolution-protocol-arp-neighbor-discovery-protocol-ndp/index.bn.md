@@ -124,7 +124,7 @@ NDP নেটওয়ার্কে রাউটার আবিষ্কা�
 
 এই ফাংশনগুলি সম্মিলিতভাবে IPv6 নেটওয়ার্কের মসৃণ কার্যক্রমে অবদান রাখে, দক্ষ যোগাযোগ এবং সঠিক রাউটিং নিশ্চিত করে। NDP কীভাবে কাজ করে এবং নেটওয়ার্ক প্রোটোকলে এর গুরুত্ব বোঝা নেটওয়ার্ক প্রশাসক এবং প্রকৌশলীদের জন্য অত্যন্ত গুরুত্বপূর্ণ।
 
-বিস্তারিত তথ্য এবং উদাহরণের জন্য, আপনি ইন্টারনেট ইঞ্জিনিয়ারিং টাস্ক ফোর্স (IETF) দ্বারা প্রদত্ত [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) দেখতে পারেন।
+বিস্তারিত তথ্য এবং উদাহরণের জন্য, আপনি ইন্টারনেট ইঞ্জিনিয়ারিং টাস্ক ফোর্স (IETF) দ্বারা প্রদত্ত [IPv6 প্রতিবেশী আবিষ্কার প্রোটোকলের বিবরণ](https://www.rfc-editor.org/rfc/rfc4861) দেখতে পারেন।
 
 ### NDP বার্তা ও SLAAC {#arp-কভব-কজ-কর-ndp-বরত-এব-slaac-বঝ}
 
@@ -142,11 +142,11 @@ NDP তার ফাংশনগুলি সম্পাদনের জন্�
 
 - **Router Advertisement (RA):** রাউটারগুলি নিয়মিত RA বার্তা পাঠায় তাদের উপস্থিতি ঘোষণা করতে এবং নেটওয়ার্ক কনফিগারেশন তথ্য প্রদান করতে। এই বার্তাগুলি ডিভাইসগুলিকে নেটওয়ার্কের প্রয়োজনীয় বিবরণ যেমন নেটওয়ার্ক প্রিফিক্স এবং অন্যান্য কনফিগারেশন প্যারামিটার পেতে সাহায্য করে।
 
-#### NDP এবং Stateless Address Autoconfiguration (SLAAC)
+#### NDP এবং ঠিকানার অবস্থা সংরক্ষণ ছাড়া স্বয়ংক্রিয় কনফিগারেশন (SLAAC) {#ndp-এব-stateless-address-autoconfiguration-slaac}
 
 NDP IPv6 নেটওয়ার্কে Stateless Address Autoconfiguration (SLAAC) প্রক্রিয়ায় একটি গুরুত্বপূর্ণ ভূমিকা পালন করে। SLAAC ডিভাইসগুলোকে রাউটার অ্যাডভার্টাইজমেন্ট বার্তা থেকে প্রাপ্ত নেটওয়ার্ক প্রিফিক্স তথ্যের ভিত্তিতে তাদের নিজস্ব IPv6 ঠিকানা তৈরি করতে দেয়। NDP এর রাউটার অ্যাডভার্টাইজমেন্ট বার্তা ব্যবহার করে, ডিভাইসগুলো স্বয়ংক্রিয়ভাবে তাদের নেটওয়ার্ক ইন্টারফেস উপযুক্ত IPv6 ঠিকানা দিয়ে কনফিগার করতে পারে।
 
-Neighbor Discovery Protocol এবং IPv6 নেটওয়ার্কে এর ভূমিকা সম্পর্কে আরও গভীর তথ্যের জন্য, আপনি ইন্টারনেট ইঞ্জিনিয়ারিং টাস্ক ফোর্স (IETF) দ্বারা প্রদত্ত [IPv6 Neighbor Discovery Protocol Specification](https://www.rfc-editor.org/rfc/rfc4861) দেখতে পারেন।
+Neighbor Discovery Protocol এবং IPv6 নেটওয়ার্কে এর ভূমিকা সম্পর্কে আরও গভীর তথ্যের জন্য, আপনি ইন্টারনেট ইঞ্জিনিয়ারিং টাস্ক ফোর্স (IETF) দ্বারা প্রদত্ত [IPv6 প্রতিবেশী আবিষ্কার প্রোটোকলের বিবরণ](https://www.rfc-editor.org/rfc/rfc4861) দেখতে পারেন।
 
 NDP এর প্রক্রিয়া এবং IPv4 নেটওয়ার্কে ARP এর সাথে এর সম্পর্ক বোঝা নেটওয়ার্ক প্রশাসক এবং প্রকৌশলীদের জন্য অপরিহার্য, যা তাদের দক্ষ এবং নিরাপদ নেটওয়ার্ক যোগাযোগ নিশ্চিত করতে সক্ষম করে।
 
@@ -213,8 +213,8 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 ## রেফারেন্সসমূহ
 
 - [Address Resolution Protocol (ARP)](https://www.rfc-editor.org/rfc/rfc826)
-- [Neighbor Discovery for IP Version 6 (IPv6)](https://www.rfc-editor.org/rfc/rfc4861)
-- [IPv6 Stateless Address Autoconfiguration](https://www.rfc-editor.org/rfc/rfc4862)
+- [IPv6-এর প্রতিবেশী আবিষ্কার](https://www.rfc-editor.org/rfc/rfc4861)
+- [IPv6 ঠিকানার অবস্থা সংরক্ষণ ছাড়া স্বয়ংক্রিয় কনফিগারেশন](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
