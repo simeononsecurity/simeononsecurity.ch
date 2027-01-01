@@ -368,6 +368,8 @@ Record the graphical connection editor in both inventories and keep each package
 
 **Most likely meaning.** Treat `nmconnect` as shorthand for selecting or activating a NetworkManager connection. The closest documented command is `nmtui-connect`, also available as `nmtui connect`. CompTIA places the label under NetworkManager in objective 1.4. The upstream manual names the connection selector and its two entry points. This is a study interpretation of the published wording. [XK0-006 objectives, version 5.0](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21) · [NetworkManager connection selector](https://networkmanager.dev/docs/api/latest/nmtui.html)
 
+**Check what each source establishes.** CompTIA's command guide distinguishes NetworkManager's graphical, text, and command-line interfaces and uses `nmcli` for inspection. Use the upstream manual for the exact text-mode selector name. The guide predates XK0-006 and gives no definition of the outline label `nmconnect`. [CompTIA Linux network commands](https://www.comptia.org/en/blog/linux-network-commands/)
+
 **Practice.** A question asks which text interface opens the saved connection list for activation. A separate inventory contains `lab-secondary.nmconnection`. Choose `nmtui-connect` for the text interface. Classify the file as a saved profile. Check `nmcli connection show --active` to see which profile is in use.
 
 ### Compare local listeners and remote service records (1.4)
