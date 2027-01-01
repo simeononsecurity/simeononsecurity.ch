@@ -98,6 +98,8 @@ Escolha a fonte B. Ambos os desvios respeitam o limite, mas apenas B atende aos 
 
 No novo teste, registre a fonte selecionada, o desvio observado e o resultado de autenticação da mesma amostra. Se faltar algum registro, deixe a fonte de tempo sem verificação. [Especificação de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
 
+Após uma interrupção do enlace, a última amostra autenticada de B é anterior à falha. A mais recente indica desvio de 4 ms, sem resultado de autenticação verificado. Mantenha B como não verificada até que uma nova amostra autenticada atenda ao limite de 10 ms. Registre o horário, o desvio e o resultado de autenticação da mesma amostra.
+
 ## Arquitetura de redes corporativas e centros de dados
 
 {{< youtube id="23H0nA-_4YE" >}}
@@ -175,6 +177,7 @@ DHCP atribui configuração, DNS resolve nomes e NTP sincroniza relógios. Compa
 - [NTPv4 (RFC 5905)](https://www.rfc-editor.org/rfc/rfc5905)
 - [Segurança de tempo da rede (RFC 8915)](https://www.rfc-editor.org/rfc/rfc8915)
 - [Conceitos de nuvem da AWS](https://aws.amazon.com/what-is-cloud-computing/)
+- [Objetivo 3.4 do N10-009, configuração de serviços de rede (versão 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Objetivos da prova sobre serviços IPv6 e caminhos de administração
 

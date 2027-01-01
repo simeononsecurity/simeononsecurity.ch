@@ -72,7 +72,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 - DHCP, DNS ਅਤੇ NTP ਸੇਵਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਦੀ ਖੋਜ
 - [DHCP ਲੀਜ਼ ਫੇਲ੍ਹ ਹੋਣ ਉੱਤੇ ਕਲਾਇੰਟ, ਰਿਲੇਅ ਅਤੇ ਸਰਵਰ ਦੇ ਸਬੂਤ ਮਿਲਾਓ](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [ਘੜੀ ਦੇ ਫ਼ਰਕ ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਦੇ ਸਬੂਤ ਨਾਲ ਸਮਾਂ ਸਰੋਤ ਚੁਣੋ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [ਸਮੇਂ ਦੇ ਨਮੂਨੇ ਦੀ ਤਾਜ਼ਗੀ, ਫ਼ਰਕ ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਜਾਂਚੋ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [ਇਨਕ੍ਰਿਪਟ ਕੀਤੇ ਕਨੈਕਸ਼ਨ ਉੱਤੇ DNSSEC ਦੀ ਜਾਂਚ ਕਰੋ](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - ਬੁਨਿਆਦੀ ਕਾਰਪੋਰੇਟ ਅਤੇ ਡੇਟਾ ਸੈਂਟਰ ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਚਰ ਨੂੰ ਸਮਝਣਾ
 - ਕਲਾਉਡ ਸੰਕਲਪਾਂ ਅਤੇ ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪਾਂ ਦਾ ਸੰਖੇਪ

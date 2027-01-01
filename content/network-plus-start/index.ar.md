@@ -72,7 +72,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 - استكشاف خدمات DHCP وDNS وNTP ووظائفها
 - [مقارنة أدلة العميل والمرحّل والخادم عند تعذّر الحصول على تأجير DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [اختر مصدر الوقت باستخدام أدلة الانحراف والمصادقة](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [افحص حداثة عيّنة التوقيت وانحرافها ومصادقتها](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [تحقّق من DNSSEC عبر اتصال مشفّر](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - فهم البنية المعمارية الأساسية لشبكات الشركات ومراكز البيانات
 - تلخيص مفاهيم السحابة وخيارات الاتصال

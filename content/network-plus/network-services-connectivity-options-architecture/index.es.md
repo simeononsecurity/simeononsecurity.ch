@@ -86,7 +86,7 @@ El DNS inverso, también conocido como búsqueda inversa, es el proceso de resol
 
 ### Estrato y Fuentes de Tiempo
 
-El estrato NTP indica la posición en la jerarquía de sincronización. Un servidor primario de estrato 1 se conecta a un reloj de referencia, como un receptor GNSS. Un servidor sincronizado por NTP anuncia el estrato siguiente al de su fuente. Comprueba también el desfase, el retardo y el estado de la fuente. [Especificación de NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+El estrato NTP indica la posición en la jerarquía de sincronización. Un servidor primario de estrato 1 se conecta a un reloj de referencia, como un receptor GNSS. Un servidor sincronizado por NTP anuncia el estrato siguiente al de su fuente. Comprueba también el desfase, el retardo y el estado de la fuente. El estrato no mide el error actual del reloj. [Especificación de NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clientes y servidores
 
@@ -99,6 +99,8 @@ Usa los registros proporcionados. La política del sitio exige una muestra auten
 Elige la fuente B. Los dos desfases cumplen el límite, pero solo B satisface ambas condiciones. El intercambio de claves prepara al cliente para NTS. El cliente aún debe verificar la autenticación de la muestra NTP que usa.
 
 Registra la fuente seleccionada, el desfase observado y el resultado de autenticación de la misma muestra. Si falta un registro, deja la fuente horaria sin verificar. [Especificación de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Tras un corte del enlace, la última muestra autenticada de B resulta ser anterior al fallo. La muestra más reciente indica un desfase de 4 ms, pero carece de un resultado de autenticación verificado. Deja B sin verificar hasta que una muestra nueva y autenticada cumpla el límite de 10 ms. Registra la hora, el desfase y el resultado de autenticación de la misma muestra.
 
 ## Arquitectura de redes corporativas y de centros de datos
 
@@ -174,9 +176,10 @@ Los servicios de red, las opciones de conectividad y los marcos arquitectónicos
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Conceptos de nube: [Introducción a la computación en la nube](https://aws.amazon.com/what-is-cloud-computing/)
-- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Objetivo 3.4 del N10-009, configuración de servicios de red (versión 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Objetivos del examen sobre servicios IPv6 y vías de administración
 

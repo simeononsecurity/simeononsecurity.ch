@@ -72,7 +72,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 - Poznanie usług DHCP, DNS i NTP oraz ich działania
 - [Porównanie zapisów klienta, przekaźnika i serwera przy nieudanej dzierżawie DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [Wybierz źródło czasu według odchylenia i wyniku uwierzytelnienia](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Sprawdź aktualność, odchyłkę i uwierzytelnienie próbki czasu](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Sprawdź DNSSEC przez szyfrowane połączenie](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Zrozumienie podstawowej architektury sieci korporacyjnej i centrów danych
 - Podsumowanie koncepcji chmury i opcji łączności

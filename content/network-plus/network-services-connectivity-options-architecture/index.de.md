@@ -86,7 +86,7 @@ Das **Network Time Protocol (NTP)** ist ein Netzwerkprotokoll, das eine genaue Z
 
 ### Stratum und Zeitquellen
 
-Das NTP-Stratum bezeichnet die Stellung in der Synchronisationshierarchie. Ein Primärserver mit Stratum 1 ist an eine Referenzuhr wie einen GNSS-Empfänger angeschlossen. Über NTP synchronisierte Server melden die nächsthöhere Stufe. Prüfen Sie Uhrabweichung, Laufzeit und Zustand der Quelle zusätzlich zum Stratum. [NTPv4-Spezifikation](https://www.rfc-editor.org/rfc/rfc5905)
+Das NTP-Stratum bezeichnet die Stellung in der Synchronisationshierarchie. Ein Primärserver mit Stratum 1 ist an eine Referenzuhr wie einen GNSS-Empfänger angeschlossen. Über NTP synchronisierte Server melden die nächsthöhere Stufe. Prüfen Sie Uhrabweichung, Laufzeit und Zustand der Quelle zusätzlich zum Stratum. Das Stratum misst die aktuelle Abweichung der Uhr nicht. [NTPv4-Spezifikation](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients und Server
 
@@ -99,6 +99,8 @@ Nutze die bereitgestellten Aufzeichnungen. Die Standortvorgabe verlangt eine mit
 Wähle Quelle B. Beide Abweichungen liegen innerhalb des Grenzwerts, aber nur B erfüllt beide Prüfungen. Der erfolgreiche Schlüsselaustausch bereitet den Client auf NTS vor. Der Client muss die Authentifizierung der verwendeten NTP-Zeitprobe zusätzlich prüfen.
 
 Halte die gewählte Quelle, die gemessene Zeitabweichung und das Authentifizierungsergebnis derselben Probe fest. Fehlt ein Nachweis, bleibt die Zeitquelle unverifiziert. [Spezifikation für Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Nach einer Verbindungsunterbrechung stammt die letzte authentifizierte Probe von B aus der Zeit vor dem Ausfall. Die neueste Probe zeigt 4 ms Abweichung, doch die Authentifizierung ist unbestätigt. Lassen Sie B unverifiziert, bis eine aktuelle, authentifizierte Probe den Grenzwert von 10 ms einhält. Protokollieren Sie Zeitpunkt, Abweichung und Authentifizierungsergebnis derselben Probe.
 
 ## Netzwerkarchitektur für Unternehmen und Rechenzentren
 
@@ -174,9 +176,10 @@ Netzwerkdienste, Konnektivitätsoptionen und architektonische Rahmenbedingungen 
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Cloud-Konzepte: [Überblick über Cloud Computing](https://aws.amazon.com/what-is-cloud-computing/)
-- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [N10-009 Prüfungsziel 3.4 zur Konfiguration von Netzwerkdiensten (PDF, Version 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Prüfungsziele zu IPv6-Diensten und Verwaltungswegen
 

@@ -86,7 +86,7 @@ Il **Network Time Protocol (NTP)** è un protocollo di rete che garantisce una s
 
 ### Stratum e fonti di tempo
 
-Lo strato NTP indica la posizione nella gerarchia di sincronizzazione. Un server primario di strato 1 si collega a un orologio di riferimento, per esempio un ricevitore GNSS. Un server sincronizzato tramite NTP annuncia lo strato successivo a quello della sorgente. Controlla anche scostamento, ritardo e stato della sorgente. [Specifica NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+Lo strato NTP indica la posizione nella gerarchia di sincronizzazione. Un server primario di strato 1 si collega a un orologio di riferimento, per esempio un ricevitore GNSS. Un server sincronizzato tramite NTP annuncia lo strato successivo a quello della sorgente. Controlla anche scostamento, ritardo e stato della sorgente. Lo strato non misura l’errore attuale dell’orologio. [Specifica NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clienti e server
 
@@ -99,6 +99,8 @@ Usa i registri forniti. La politica del sito richiede un campione orario autenti
 Scegli la fonte B. Entrambi gli scarti rientrano nel limite, ma solo B soddisfa entrambi i requisiti. Lo scambio di chiavi prepara il client a usare NTS. Il client deve anche verificare l’autenticazione del campione NTP che usa.
 
 Nel registro della nuova prova, annota la fonte scelta, lo scarto osservato e l’esito dell’autenticazione dello stesso campione. Se manca un dato, lascia la fonte oraria come non verificata. [Specifica di Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Dopo un’interruzione del collegamento, l’ultimo campione autenticato di B risulta precedente al guasto. Il campione più recente mostra uno scarto di 4 ms, ma manca un esito di autenticazione verificato. Lascia B in attesa di verifica finché un nuovo campione autenticato rispetta il limite di 10 ms. Registra l’ora, lo scarto e l’esito di autenticazione per lo stesso campione.
 
 ## Architettura di rete aziendale e dei data center
 
@@ -174,9 +176,10 @@ I servizi di rete, le opzioni di connettività e le strutture architettoniche co
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concetti di cloud: [Introduzione al cloud computing](https://aws.amazon.com/what-is-cloud-computing/)
-- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Obiettivo 3.4 di N10-009, configurazione dei servizi di rete (versione 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Obiettivi d’esame sui servizi IPv6 e i percorsi di gestione
 

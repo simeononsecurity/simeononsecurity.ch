@@ -86,7 +86,7 @@ Reverse DNS, znany również jako reverse lookup, to proces rozwiązywania adres
 
 ### Stratum i źródła czasu
 
-Warstwa NTP oznacza pozycję w hierarchii synchronizacji. Serwer warstwy 1 jest połączony z zegarem odniesienia, np. odbiornikiem GNSS. Serwer synchronizowany przez NTP zgłasza warstwę o jeden wyższą od źródła. Sprawdź też odchyłkę, opóźnienie i stan źródła. [Specyfikacja NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+Warstwa NTP oznacza pozycję w hierarchii synchronizacji. Serwer warstwy 1 jest połączony z zegarem odniesienia, np. odbiornikiem GNSS. Serwer synchronizowany przez NTP zgłasza warstwę o jeden wyższą od źródła. Sprawdź też odchyłkę, opóźnienie i stan źródła. Warstwa nie jest miarą bieżącego błędu zegara. [Specyfikacja NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Klienci i serwery
 
@@ -99,6 +99,8 @@ Skorzystaj z dostarczonych zapisów. Zasady dla tej lokalizacji wymagają próbk
 Wybierz źródło B. Oba odchylenia mieszczą się w limicie, lecz tylko B spełnia oba wymagania. Wymiana kluczy przygotowuje klienta do pracy z NTS. Klient musi jeszcze sprawdzić uwierzytelnienie wykorzystywanej próbki NTP.
 
 W zapisie ponownej próby odnotuj wybrane źródło, zmierzone odchylenie i wynik uwierzytelnienia tej samej próbki. Gdy brakuje zapisu, źródło czasu pozostaje niezweryfikowane. [Specyfikacja Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Po przerwie w działaniu łącza okazuje się, że ostatnia uwierzytelniona próbka z B pochodzi sprzed awarii. Najnowsza próbka wskazuje odchyłkę 4 ms, lecz nie ma zweryfikowanego wyniku uwierzytelnienia. Uznaj B za niezweryfikowane, dopóki świeża uwierzytelniona próbka nie spełni limitu 10 ms. Zapisz czas, odchyłkę i wynik uwierzytelnienia tej samej próbki.
 
 ## Architektura sieci korporacyjnych i centrów danych
 
@@ -174,9 +176,10 @@ Usługi sieciowe, opcje łączności i ramy architektoniczne stanowią podstawę
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Koncepcje chmury: [Wprowadzenie do przetwarzania w chmurze](https://aws.amazon.com/what-is-cloud-computing/)
-- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Cel 3.4 egzaminu N10-009, konfiguracja usług sieciowych (wersja 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Cele egzaminu dotyczące usług IPv6 i ścieżek zarządzania
 

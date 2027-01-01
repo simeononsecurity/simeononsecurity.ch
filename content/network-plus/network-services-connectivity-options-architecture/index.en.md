@@ -98,6 +98,8 @@ Choose source B. Both offsets meet the limit, but only B meets both checks. A su
 
 In your retest record, save the selected source, the observed offset, and the authentication result for the same sample. If a record is missing, leave the time source unverified. [Network Time Security specification](https://www.rfc-editor.org/rfc/rfc8915)
 
+After a link interruption, B’s last authenticated sample predates the outage. Its newest sample shows an offset of 4 ms, with no verified authentication result. Leave B unverified until a fresh, authenticated sample meets the 10 ms limit. Record the sample time with its offset and authentication result.
+
 ## Corporate and Datacenter Network Architecture
 
 {{< youtube id="23H0nA-_4YE" >}}
@@ -175,6 +177,7 @@ Network services, connectivity options, and architectural frameworks form the fo
 - NTPv4: [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905)
 - Network Time Security: [RFC 8915](https://www.rfc-editor.org/rfc/rfc8915)
 - Cloud Concepts: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [N10-009 objective 3.4, network service configuration (version 6.0 PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## Exam objective expansion: IPv6 services and management paths

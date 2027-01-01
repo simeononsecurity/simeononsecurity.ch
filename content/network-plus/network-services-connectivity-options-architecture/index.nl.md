@@ -86,7 +86,7 @@ Omgekeerde DNS, ook bekend als omgekeerde opzoeking, is het proces van het omzet
 
 ### Stratum en tijdbronnen
 
-Het NTP-stratum geeft de plaats in de synchronisatiehiërarchie aan. Een primaire server met stratum 1 is verbonden met een referentieklok, zoals een GNSS-ontvanger. Een server die via NTP synchroniseert, meldt een stratum hoger dan zijn bron. Controleer ook tijdsverschil, vertraging en bronstatus. [NTPv4-specificatie](https://www.rfc-editor.org/rfc/rfc5905)
+Het NTP-stratum geeft de plaats in de synchronisatiehiërarchie aan. Een primaire server met stratum 1 is verbonden met een referentieklok, zoals een GNSS-ontvanger. Een server die via NTP synchroniseert, meldt een stratum hoger dan zijn bron. Controleer ook tijdsverschil, vertraging en bronstatus. Het stratum meet de huidige klokafwijking niet. [NTPv4-specificatie](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients en servers
 
@@ -99,6 +99,8 @@ Gebruik de meegeleverde registraties. Het locatiebeleid vereist een met Network 
 Kies bron B. Beide afwijkingen vallen binnen de limiet, maar alleen bron B voldoet aan beide eisen. De sleuteluitwisseling maakt de client klaar voor NTS. De client controleert ook de authenticatie van de NTP-tijdmeting die hij gebruikt.
 
 Noteer de gekozen bron, de gemeten afwijking en het authenticatieresultaat voor dezelfde meting. Ontbreekt een registratie, laat de tijdbron dan ongeverifieerd. [Specificatie van Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Na een verbindingsonderbreking blijkt het laatste geauthenticeerde monster van B van vóór de storing te zijn. Het nieuwste monster toont een afwijking van 4 ms, zonder geverifieerd authenticatieresultaat. Laat B ongeverifieerd totdat een nieuw geauthenticeerd monster aan de grens van 10 ms voldoet. Noteer het tijdstip, de afwijking en het authenticatieresultaat voor hetzelfde monster.
 
 ## Netwerkarchitectuur voor bedrijven en datacenters
 
@@ -174,9 +176,10 @@ Netwerkdiensten, connectiviteitsopties en architecturale raamwerken vormen de ba
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Cloudconcepten: [Overzicht van cloudcomputing](https://aws.amazon.com/what-is-cloud-computing/)
-- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [N10-009-examendoel 3.4, netwerkdiensten configureren (versie 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Examendoelen voor IPv6-diensten en beheerpaden
 

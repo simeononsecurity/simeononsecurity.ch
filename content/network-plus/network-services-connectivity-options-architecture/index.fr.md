@@ -86,7 +86,7 @@ Le DNS inversé, également connu sous le nom de recherche inversée, est le pro
 
 ### Strate et sources de temps
 
-La strate NTP indique la position dans la hiérarchie de synchronisation. Un serveur primaire de strate 1 est relié à une horloge de référence, par exemple un récepteur GNSS. Un serveur synchronisé via NTP annonce une strate de plus que sa source. Contrôlez aussi le décalage, le délai et l’état de la source. [Spécification NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+La strate NTP indique la position dans la hiérarchie de synchronisation. Un serveur primaire de strate 1 est relié à une horloge de référence, par exemple un récepteur GNSS. Un serveur synchronisé via NTP annonce une strate de plus que sa source. Contrôlez aussi le décalage, le délai et l’état de la source. La strate ne mesure pas l’erreur actuelle de l’horloge. [Spécification NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients et serveurs
 
@@ -99,6 +99,8 @@ Utilisez les relevés fournis. La politique du site exige un échantillon de tem
 Choisissez la source B. Les deux décalages respectent la limite, mais seule la source B répond aux deux critères. L’échange de clés prépare le client à utiliser NTS. Le client doit aussi vérifier l’authentification de l’échantillon NTP qu’il utilise.
 
 Consignez la source choisie, le décalage observé et le résultat d’authentification pour le même échantillon. Si un relevé manque, laissez la source horaire à vérifier. [Spécification de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Après une coupure de la liaison, le dernier échantillon authentifié de B date d’avant la panne. Le plus récent présente un décalage de 4 ms et aucun résultat d’authentification vérifié. Laissez B en attente de vérification jusqu’à ce qu’un nouvel échantillon authentifié respecte la limite de 10 ms. Consignez l’heure, le décalage et le résultat d’authentification du même échantillon.
 
 ## Architecture des réseaux d'entreprise et des centres de données
 
@@ -174,9 +176,10 @@ Les services de réseau, les options de connectivité et les cadres architectura
 
 - DHCP : [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS : [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concepts de l'informatique en nuage : [Présentation de l’informatique en nuage](https://aws.amazon.com/what-is-cloud-computing/)
-- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Objectif 3.4 du N10-009, configuration des services réseau (version 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Objectifs de l’examen sur les services IPv6 et les voies d’administration
 

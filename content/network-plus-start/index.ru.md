@@ -72,7 +72,7 @@ coverCaption: "Укрепите свою карьеру в сетях"
 
 - Изучение служб DHCP, DNS и NTP и их возможностей
 - [Сравнение данных клиента, ретранслятора и сервера при сбое выдачи адреса DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [Выберите источник времени по смещению и результату аутентификации](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Проверьте время получения, смещение и аутентификацию выборки](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Проверьте DNSSEC в зашифрованном соединении](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Понимание базовой корпоративной архитектуры сети и архитектуры центра обработки данных
 - Обобщение облачных концепций и вариантов подключения

@@ -72,7 +72,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 - DHCP, DNS ও NTP সেবা এবং তাদের কাজ পর্যালোচনা
 - [DHCP লিজের ত্রুটি খুঁজতে ক্লায়েন্ট, রিলে ও সার্ভারের প্রমাণ তুলনা](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [ঘড়ির পার্থক্য ও প্রমাণীকরণ দেখে সময়ের উৎস বাছুন](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [সময়ের নমুনা কতটা নতুন, তার পার্থক্য ও প্রমাণীকরণ যাচাই করুন](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [এনক্রিপ্ট করা সংযোগে DNSSEC যাচাই করুন](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - মৌলিক কর্পোরেট ও ডেটাসেন্টার নেটওয়ার্ক আর্কিটেকচার বোঝা
 - ক্লাউড ধারণা ও সংযোগের বিকল্প সারসংক্ষেপ

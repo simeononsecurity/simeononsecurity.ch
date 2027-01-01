@@ -86,7 +86,7 @@ DNS 缓存保存回答以减少重复查询。TTL 限制正常运行时复用回
 
 ### 层和时间源
 
-NTP 层级表示服务器在同步体系中的位置。第一层服务器连接到 GNSS 接收机等参考时钟。通过 NTP 同步的服务器会公布比上游高一级的层级值。还应检查时钟偏差、网络延迟和时间源状态。[NTPv4 规范](https://www.rfc-editor.org/rfc/rfc5905)
+NTP 层级表示服务器在同步体系中的位置。第一层服务器连接到 GNSS 接收机等参考时钟。通过 NTP 同步的服务器会公布比上游高一级的层级值。还应检查时钟偏差、网络延迟和时间源状态。NTP 层级值不衡量时钟的当前误差。[NTPv4 规范](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### 客户端和服务器
 
@@ -99,6 +99,8 @@ NTP 层级表示服务器在同步体系中的位置。第一层服务器连接�
 选择时钟源 B。两个时钟源的偏差都在限值内，但只有 B 符合两项要求。密钥交换让客户端具备使用 NTS 的条件。客户端仍需核实所用 NTP 时间样本的认证结果。
 
 复测时记录所选时钟源、测得的偏差以及同一样本的认证结果。如果缺少记录，请将时钟源标记为未核实。[网络时间安全协议规范](https://www.rfc-editor.org/rfc/rfc8915)
+
+链路中断后，发现 B 最后一次通过认证的采样是在故障之前获得的。最新样本显示偏差为 4 ms，但缺少经过核实的认证结果。在新的认证样本满足 10 ms 限值之前，将 B 标记为未验证。记录同一样本的采集时间、偏差和认证结果。
 
 ## 企业和数据中心网络架构
 
@@ -174,9 +176,10 @@ SDN 具有灵活性、集中管理和可编程性，使企业能够根据不断�
 
 - DHCP： [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS： [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - 云概念： [云计算概述](https://aws.amazon.com/what-is-cloud-computing/)
-- [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [N10-009 目标 3.4：配置网络服务（第 6.0 版 PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 考试要点：IPv6 服务与管理路径
 

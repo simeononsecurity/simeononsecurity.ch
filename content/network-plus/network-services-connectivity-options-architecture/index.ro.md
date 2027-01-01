@@ -86,7 +86,7 @@ Reverse DNS, cunoscut și sub numele de reverse lookup, este procesul de rezolva
 
 ### Stratum și surse de timp
 
-Stratul NTP arată poziția în ierarhia de sincronizare. Un server primar de strat 1 se conectează la un ceas de referință, de exemplu un receptor GNSS. Un server sincronizat prin NTP anunță următorul strat față de sursa sa. Verifică și abaterea, întârzierea și starea sursei. [Specificația NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+Stratul NTP arată poziția în ierarhia de sincronizare. Un server primar de strat 1 se conectează la un ceas de referință, de exemplu un receptor GNSS. Un server sincronizat prin NTP anunță următorul strat față de sursa sa. Verifică și abaterea, întârzierea și starea sursei. Stratul nu măsoară eroarea curentă a ceasului. [Specificația NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clienți și servere
 
@@ -99,6 +99,8 @@ Folosește înregistrările furnizate. Politica locală cere un eșantion autent
 Alege sursa B. Ambele abateri se încadrează în limită, însă numai B îndeplinește ambele cerințe. Schimbul de chei pregătește clientul pentru NTS. Clientul mai trebuie să verifice autentificarea eșantionului NTP pe care îl folosește.
 
 În rezultatul retestării, păstrează sursa selectată, abaterea observată și rezultatul autentificării pentru același eșantion. Dacă lipsește o înregistrare, sursa de timp rămâne neverificată. [Specificația Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+După o întrerupere a legăturii, ultima probă autentificată de la B se dovedește a fi anterioară întreruperii. Cea mai nouă probă arată o abatere de 4 ms, fără un rezultat al autentificării verificat. Lasă sursa B neverificată până când o probă nouă și autentificată respectă limita de 10 ms. Notează ora, abaterea și rezultatul autentificării pentru aceeași probă.
 
 ## Arhitectura de rețea corporativă și de centru de date
 
@@ -174,9 +176,10 @@ Serviciile de rețea, opțiunile de conectivitate și cadrele arhitecturale cons
 
 - DHCP: [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - Concepte de cloud: [Prezentare generală a tehnologiei cloud](https://aws.amazon.com/what-is-cloud-computing/)
-- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Obiectivul 3.4 din N10-009, configurarea serviciilor de rețea (versiunea 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Obiective de examen privind serviciile IPv6 și căile de administrare
 

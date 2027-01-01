@@ -72,7 +72,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 - DHCP, DNS और NTP सेवाओं तथा उनके कार्यों की जाँच
 - [DHCP लीज़ विफल होने पर क्लाइंट, रिले और सर्वर के प्रमाणों की तुलना](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [घड़ी का अंतर और प्रमाणीकरण देखकर समय स्रोत चुनें](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [समय के नमूने की ताज़गी, अंतर और प्रमाणीकरण जाँचें](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [एन्क्रिप्टेड कनेक्शन पर DNSSEC की जाँच करें](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - बुनियादी कॉर्पोरेट और डेटासेंटर नेटवर्क आर्किटेक्चर की समझ
 - क्लाउड अवधारणाओं और कनेक्टिविटी विकल्पों का सार

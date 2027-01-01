@@ -72,7 +72,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 - DHCP、DNS、NTPサービスとその機能の検討
 - [DHCP リース取得障害でクライアント、リレー、サーバーの記録を比較する](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [時刻差と認証の記録から時刻源を選ぶ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [時刻サンプルの取得時刻、時刻差、認証結果を確認する](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [暗号化された接続で DNSSEC を確認する](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - 企業ネットワークとデータセンターの基本的なアーキテクチャの理解
 - クラウドの概念と接続オプションの要約

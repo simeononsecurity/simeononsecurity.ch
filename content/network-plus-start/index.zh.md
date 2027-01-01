@@ -72,7 +72,7 @@ coverCaption: "助力你的网络职业生涯"
 
 - 探讨 DHCP、DNS 与 NTP 服务及其功能
 - [对照客户端、中继和服务器的记录，定位 DHCP 租约获取失败的位置](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [根据时钟偏差和认证结果选择时钟源](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [检查时间样本的采集时间、偏差和认证结果](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [通过加密连接检查 DNSSEC](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - 理解基本的企业与数据中心网络架构
 - 概述云概念与连接选项

@@ -72,7 +72,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 - Exploração dos serviços DHCP, DNS e NTP e de suas funcionalidades
 - [Comparar os registros do cliente, do retransmissor e do servidor após uma falha de concessão DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [Escolha uma fonte de tempo pelo desvio e pela autenticação](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Verifique a atualidade, o desvio e a autenticação de uma amostra de tempo](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Verifique DNSSEC em uma conexão criptografada](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Entendimento da arquitetura básica de redes corporativas e de datacenter
 - Resumo dos conceitos de nuvem e das opções de conectividade

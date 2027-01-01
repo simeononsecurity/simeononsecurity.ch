@@ -72,7 +72,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 
 - Exploring DHCP, DNS, and NTP services and their functionalities
 - [Compare client, relay, and server evidence for a failed DHCP lease](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
-- [Choose a time source using offset and authentication evidence](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
+- [Check the freshness, offset, and authentication of a time sample](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Check DNSSEC over an encrypted connection](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
 - Understanding basic corporate and datacenter network architecture
 - Summarizing cloud concepts and connectivity options

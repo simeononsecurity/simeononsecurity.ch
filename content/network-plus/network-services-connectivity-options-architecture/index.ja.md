@@ -86,7 +86,7 @@ DNSキャッシュは回答を保存して同じ問い合わせを減らしま�
 
 ### ストラタムとタイムソース
 
-NTPの階層（stratum）は同期経路での位置を表します。階層1の一次サーバーはGNSS受信機などの基準時計につながります。NTPで同期するサーバーは参照先より一つ大きい階層を通知します。階層に加えて時刻のずれ、遅延、参照先の状態を確認します。[NTPv4仕様](https://www.rfc-editor.org/rfc/rfc5905)
+NTPの階層（stratum）は同期経路での位置を表します。階層1の一次サーバーはGNSS受信機などの基準時計につながります。NTPで同期するサーバーは参照先より一つ大きい階層を通知します。階層に加えて時刻のずれ、遅延、参照先の状態を確認します。階層の値は現在の時計の誤差を測ったものではありません。[NTPv4仕様](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### クライアントとサーバー
 
@@ -99,6 +99,8 @@ NTPインフラストラクチャでは、クライアントはNTPサーバー�
 時刻源 B を選びます。どちらの時刻差も上限以内ですが、両方の条件を満たすのは B だけです。鍵交換に成功すると、クライアントは NTS を使う準備が整います。クライアントは実際に使う NTP 時刻サンプルの認証も確認する必要があります。
 
 再試験の記録には、選択した時刻源、観測した時刻差、同じサンプルの認証結果を残します。記録が不足していれば、時刻源は未確認のままにします。[Network Time Security の仕様](https://www.rfc-editor.org/rfc/rfc8915)
+
+リンクが途切れた後で調べると、B の最後の認証済みサンプルは障害前のものでした。最新のサンプルの時刻差は 4 ms ですが、認証結果は確認済みではありません。新しい認証済みサンプルが 10 ms の上限を満たすまで B を未確認のままにします。同じサンプルの取得時刻、時刻差、認証結果を記録します。
 
 ## 企業およびデータセンターのネットワーク・アーキテクチャ
 
@@ -174,9 +176,10 @@ SANは、ストレージ・リソースへの高速かつ低レイテンシの�
 
 - DHCP： [RFC 2131](https://www.ietf.org/rfc/rfc2131.txt)
 - DNSだ： [RFC 1035](https://www.ietf.org/rfc/rfc1035.txt)
-- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905) · [NTS](https://www.rfc-editor.org/rfc/rfc8915)
+- [NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+- [NTS](https://www.rfc-editor.org/rfc/rfc8915)
 - クラウドの概念： [クラウドコンピューティングの概要](https://aws.amazon.com/what-is-cloud-computing/)
-- [N10-009 最新の試験目標 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [N10-009 目標 3.4 ネットワークサービスの設定（バージョン 6.0、PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## 試験の要点、IPv6 サービスと管理経路
 

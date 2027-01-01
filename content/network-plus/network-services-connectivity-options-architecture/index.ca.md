@@ -84,7 +84,7 @@ El **protocol de temps de xarxa (NTP)** sincronitza els rellotges dels equips. L
 
 ### Estrats i fonts horàries
 
-L’estrat NTP descriu la distància dins la jerarquia de sincronització. Un servidor primari d’estrat 1 es connecta a un rellotge de referència, com un receptor GNSS. Un servidor sincronitzat per NTP anuncia un estrat una unitat més alt que la font anterior. Revisa també el desfasament, el retard i l’estat de la font. [Especificació de NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
+L’estrat NTP descriu la distància dins la jerarquia de sincronització. Un servidor primari d’estrat 1 es connecta a un rellotge de referència, com un receptor GNSS. Un servidor sincronitzat per NTP anuncia un estrat una unitat més alt que la font anterior. Revisa també el desfasament, el retard i l’estat de la font. L’estrat no mesura l’error actual del rellotge. [Especificació de NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
 ### Clients i servidors
 
@@ -97,6 +97,8 @@ Fes servir els registres facilitats. La política del lloc exigeix una mostra au
 Tria la font B. Les dues desviacions són dins del límit, però només B compleix tots dos requisits. L’intercanvi de claus prepara el client per a NTS. El client encara ha de verificar l’autenticació de la mostra NTP que fa servir.
 
 Anota la font triada, la desviació observada i el resultat d’autenticació de la mateixa mostra. Si falta un registre, deixa la font horària sense verificar. [Especificació de Network Time Security](https://www.rfc-editor.org/rfc/rfc8915)
+
+Després d’una interrupció de l’enllaç, l’última mostra autenticada de B és anterior a l’avaria. La mostra més recent té una desviació de 4 ms i li falta un resultat d’autenticació verificat. Deixa B sense verificar fins que una mostra nova i autenticada compleixi el límit de 10 ms. Anota l’hora de la mostra, la desviació i el resultat d’autenticació.
 
 ## Arquitectura de xarxa d’empresa i de centre de dades
 
@@ -175,6 +177,7 @@ DHCP assigna la configuració, DNS resol noms i NTP sincronitza rellotges. Compa
 - [NTPv4 (RFC 5905)](https://www.rfc-editor.org/rfc/rfc5905)
 - [Seguretat de temps de xarxa (RFC 8915)](https://www.rfc-editor.org/rfc/rfc8915)
 - [Conceptes de núvol d’AWS](https://aws.amazon.com/what-is-cloud-computing/)
+- [Objectiu 3.4 de N10-009, configuració de serveis de xarxa (versió 6.0, PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## Objectius de l’examen sobre serveis IPv6 i vies d’administració
 
