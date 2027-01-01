@@ -12,7 +12,9 @@ coverAlt: "互联网络设备的示意图，数据在这些设备之间流动。
 coverCaption: "数字高速公路导航：优化网络路由，实现最高性能"
 ---
 
-#### [返回 Network+ 课程](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[返回 Network+ 课程](/network-plus-start)
 
 ## 简介
 

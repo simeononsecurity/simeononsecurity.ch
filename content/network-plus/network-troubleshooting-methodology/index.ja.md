@@ -12,9 +12,12 @@ coverAlt: "拡大鏡を使ってネットワーク接続を分析し、問題の
 coverCaption: "ネットワーク・トラブルシューティングのスキルを磨く"
 ---
 
-#### [Network+ コースに戻る](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
 
-#はじめに
+[Network+ コースに戻る](/network-plus-start)
+
+
+## はじめに {#はじめに}
 
 ネットワーク・トラブルシューティングは、IT プロフェッショナルにとって、コンピュータ・ネットワークの問題を特定し、解決するための重要なスキルです。遅いインターネット接続、ネットワーク停止、接続性の問題など、**ネットワーク・トラブルシューティング**によって、これらの問題を**診断**し、**効果的に修正**することができます。この記事では、関係する手順や使用するツールなど、ネットワーク・トラブルシューティングの背後にある**方法論**を探ります。
 

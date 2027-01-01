@@ -12,7 +12,9 @@ coverAlt: "Illustrazione a fumetti di un lucchetto che protegge una connessione 
 coverCaption: "Liberare la potenza delle reti wireless sicure e dell'accesso IoT"
 ---
 
-#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Torna al corso Network+](/network-plus-start)
 
 Le reti wireless sono diventate parte integrante della nostra vita, fornendo una comoda connettività e consentendo l'Internet delle cose (IoT). Tuttavia, con la crescente diffusione della tecnologia wireless, garantire la **sicurezza wireless** è diventato fondamentale. In questo articolo analizzeremo le considerazioni chiave per la protezione delle reti wireless e la gestione degli accessi IoT.
 

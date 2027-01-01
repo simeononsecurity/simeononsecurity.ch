@@ -12,9 +12,11 @@ coverAlt: "さまざまなネットワーク・コンポーネントとクラウ
 coverCaption: "ネットワークサービスとクラウド接続のパワーを引き出す"
 ---
 
-#### [Network+ コースに戻る](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
 
-#はじめに
+[Network+ コースに戻る](/network-plus-start)
+
+## はじめに {#はじめに}
 
 ネットワーキングの世界では、さまざまなサービス、接続オプション、アーキテク チャ・フレームワークが、効率的で信頼性の高い通信を確立する上で重要な役割を果た している。この記事では、DHCP（Dynamic Host Configuration Protocol）、DNS（Domain Name System）、NTP（Network Time Protocol）の3つの重要なネットワークサービスについて説明する。これらの機能を掘り下げ、基本的な企業およびデータセンターのネットワーク・アーキテクチャについて説明し、クラウドの概念と接続オプションの概要を説明します。
 

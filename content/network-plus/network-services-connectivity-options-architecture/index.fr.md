@@ -12,7 +12,9 @@ coverAlt: "Illustration de bande dessinée présentant les différents composant
 coverCaption: "Libérer la puissance des services de réseau et de la connectivité en nuage"
 ---
 
-#### [Revenir au cours Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Revenir au cours Network+](/network-plus-start)
 
 ## Introduction
 

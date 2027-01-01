@@ -12,7 +12,9 @@ coverAlt: "Een cartoonillustratie van een slot dat een draadloze netwerkverbindi
 coverCaption: "Ontgrendel de kracht van veilige draadloze netwerken en IoT-toegang"
 ---
 
-#### [Terug naar de Network+-cursus](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Terug naar de Network+-cursus](/network-plus-start)
 
 Draadloze netwerken zijn een integraal onderdeel van ons leven geworden, ze bieden handige connectiviteit en maken het Internet of Things (IoT) mogelijk. Met de toenemende prevalentie van draadloze technologie is het echter van het grootste belang om te zorgen voor **draadloze beveiliging**. In dit artikel bespreken we de belangrijkste overwegingen voor het beveiligen van draadloze netwerken en het beheren van IoT-toegang.
 

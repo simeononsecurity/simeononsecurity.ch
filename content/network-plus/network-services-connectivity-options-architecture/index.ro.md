@@ -12,7 +12,9 @@ coverAlt: "O ilustrație de desen animat care prezintă diferite componente de r
 coverCaption: "Eliberați puterea serviciilor de rețea și a conectivității cloud"
 ---
 
-#### [Înapoi la cursul Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Înapoi la cursul Network+](/network-plus-start)
 
 ## Introducere
 

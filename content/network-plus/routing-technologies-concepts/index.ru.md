@@ -12,7 +12,9 @@ coverAlt: "Иллюстрация взаимосвязанных сетевых 
 coverCaption: "Навигация по цифровой магистрали: Оптимизация сетевой маршрутизации для достижения максимальной производительности"
 ---
 
-#### [Вернуться к курсу Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Вернуться к курсу Network+](/network-plus-start)
 
 ## Введение
 

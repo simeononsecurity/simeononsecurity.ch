@@ -60,7 +60,9 @@ coverCaption: 'Dezvăluie Puterea ARP și NDP: Construirea unei Comunicări de R
 lastmod: 2027-01-01
 ---
 
-#### [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
+{{< section-alias "click-aici-pentru-a-reveni-la-pagina-cursului-network-plus" >}}
+
+[Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
 
 ## Introducere
 

@@ -12,7 +12,9 @@ coverAlt: "Eine Illustration, die einen Netzwerktechniker zeigt, der eine Lupe b
 coverCaption: "Entfesseln Sie Ihre Fähigkeiten zur Fehlersuche im Netzwerk"
 ---
 
-#### [Zurück zum Network+-Kurs](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Zurück zum Network+-Kurs](/network-plus-start)
 
 ## Einleitung
 

@@ -12,7 +12,9 @@ coverAlt: "Een cartoonillustratie die verschillende netwerkcomponenten en cloudc
 coverCaption: "Ontsluit de kracht van netwerkservices en cloudconnectiviteit"
 ---
 
-#### [Terug naar de Network+-cursus](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Terug naar de Network+-cursus](/network-plus-start)
 
 ## Introductie
 

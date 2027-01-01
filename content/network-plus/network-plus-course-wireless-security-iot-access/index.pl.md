@@ -12,7 +12,9 @@ coverAlt: "Rysunkowa ilustracja zamka zabezpieczającego połączenie sieci bezp
 coverCaption: "Odblokuj moc bezpiecznych sieci bezprzewodowych i dostępu do IoT"
 ---
 
-#### [Wróć do kursu Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Wróć do kursu Network+](/network-plus-start)
 
 Sieci bezprzewodowe stały się integralną częścią naszego życia, zapewniając wygodną łączność i umożliwiając korzystanie z Internetu rzeczy (IoT). Jednak wraz z rosnącą popularnością technologii bezprzewodowej, zapewnienie **bezpieczeństwa sieci bezprzewodowych** stało się sprawą najwyższej wagi. W tym artykule omówimy kluczowe kwestie związane z zabezpieczaniem sieci bezprzewodowych i zarządzaniem dostępem do IoT.
 

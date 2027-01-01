@@ -60,7 +60,9 @@ coverCaption: 'Desbloqueja el Poder d''ARP i NDP: Construint una Comunicació de
 lastmod: 2027-01-01
 ---
 
-#### [Feu clic aquí per tornar a la pàgina del curs Network Plus](/network-plus-start)
+{{< section-alias "feu-clic-aquí-per-tornar-a-la-pàgina-del-curs-network-plus" >}}
+
+[Feu clic aquí per tornar a la pàgina del curs Network Plus](/network-plus-start)
 
 ## Introducció
 

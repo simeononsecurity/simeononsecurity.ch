@@ -2263,7 +2263,11 @@ def markdown_structure(text: str) -> dict[str, object]:
         "section_items": section_items,
         "fence_languages": fence_languages,
         "link_targets": [target for _, target in markdown_links(text)],
-        "shortcodes": re.findall(r"\{\{[<%]\s*([\w-]+)", "\n".join(visible_lines)),
+        "shortcodes": [
+            name
+            for name in re.findall(r"\{\{[<%]\s*([\w-]+)", "\n".join(visible_lines))
+            if name != "section-alias"
+        ],
     }
 
 

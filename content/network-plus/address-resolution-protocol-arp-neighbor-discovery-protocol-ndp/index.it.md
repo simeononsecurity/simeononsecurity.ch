@@ -60,7 +60,9 @@ coverCaption: 'Sblocca il Potere di ARP e NDP: Costruire una Comunicazione di Re
 lastmod: 2027-01-01
 ---
 
-#### [Clicca Qui per Tornare alla Pagina del Corso Network Plus](/network-plus-start)
+{{< section-alias "clicca-qui-per-tornare-alla-pagina-del-corso-network-plus" >}}
+
+[Clicca Qui per Tornare alla Pagina del Corso Network Plus](/network-plus-start)
 
 ## Introduzione
 

@@ -12,7 +12,9 @@ coverAlt: "Rysunkowa ilustracja przedstawiająca różne komponenty sieci i opcj
 coverCaption: "Odblokuj moc usług sieciowych i łączności w chmurze"
 ---
 
-#### [Wróć do kursu Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Wróć do kursu Network+](/network-plus-start)
 
 ## Wprowadzenie
 

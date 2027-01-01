@@ -12,7 +12,9 @@ coverAlt: "Een afbeelding van onderling verbonden netwerkapparaten waartussen ge
 coverCaption: "Navigeren op de digitale snelweg: Netwerkroutering optimaliseren voor topprestaties"
 ---
 
-#### [Terug naar de Network+-cursus](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Terug naar de Network+-cursus](/network-plus-start)
 
 ## Introductie
 

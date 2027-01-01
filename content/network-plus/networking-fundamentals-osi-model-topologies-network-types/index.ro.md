@@ -12,7 +12,9 @@ coverAlt: "O ilustrare simbolică a nodurilor interconectate care formează o re
 coverCaption: "Dezlănțuirea puterii noțiunilor de bază ale rețelelor."
 ---
 
-#### [Înapoi la cursul Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Înapoi la cursul Network+](/network-plus-start)
 
 Bazele rețelelor joacă un rol crucial în lumea interconectată de astăzi. Fie că este vorba de navigarea pe internet, de trimiterea de e-mailuri sau de streaming video, toate aceste activități se bazează pe o infrastructură de rețea robustă. În acest articol, vom oferi o prezentare generală a **fundamentelor de rețea**, începând cu conceptele **modeluluiOSI** și **capsulării**. De asemenea, vom explora diferite **topologii de rețea** și caracteristicile acestora.
 

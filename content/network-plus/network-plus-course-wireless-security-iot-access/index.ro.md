@@ -12,7 +12,9 @@ coverAlt: "O ilustrație de desen animat a unei încuietoare care securizează o
 coverCaption: "Eliberați puterea rețelelor wireless securizate și a accesului IoT"
 ---
 
-#### [Înapoi la cursul Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Înapoi la cursul Network+](/network-plus-start)
 
 Rețelele fără fir au devenit o parte integrantă a vieții noastre, oferind o conectivitate convenabilă și permițând Internetul obiectelor (IoT). Cu toate acestea, odată cu prevalența tot mai mare a tehnologiei fără fir, asigurarea **securității fără fir** a devenit extrem de importantă. În acest articol, vom explora considerațiile cheie pentru securizarea rețelelor wireless și gestionarea accesului IoT.
 

@@ -12,7 +12,9 @@ coverAlt: "Eine Cartoon-Illustration, die verschiedene Netzwerkkomponenten und C
 coverCaption: "Erschließen Sie das Potenzial von Netzwerkdiensten und Cloud-Konnektivität"
 ---
 
-#### [Zurück zum Network+-Kurs](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Zurück zum Network+-Kurs](/network-plus-start)
 
 ## Einleitung
 

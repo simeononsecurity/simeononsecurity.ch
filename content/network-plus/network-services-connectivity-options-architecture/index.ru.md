@@ -12,7 +12,9 @@ coverAlt: "Мультипликационная иллюстрация, демо
 coverCaption: "Раскрыть возможности сетевых услуг и облачных вычислений"
 ---
 
-#### [Вернуться к курсу Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Вернуться к курсу Network+](/network-plus-start)
 
 ## Введение
 

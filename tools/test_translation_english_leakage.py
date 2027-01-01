@@ -1989,6 +1989,20 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertEqual(markdown_structure_differences(source, target), {})
 
+    def test_markdown_structure_ignores_navigation_compatibility_aliases(self):
+        source = "[Return to the course](/courses/)\n\n## Review\n"
+        target = (
+            '{{< section-alias "retour-au-cours" >}}\n\n'
+            "[Revenir au cours](/courses/)\n\n## Révision\n"
+        )
+
+        self.assertEqual(markdown_structure_differences(source, target), {})
+        with_figure = target + '\n{{< figure src="diagram.webp" alt="Schéma" >}}\n'
+        self.assertEqual(
+            markdown_structure_differences(source, with_figure),
+            {"shortcodes": ([], ["figure"])},
+        )
+
     def test_markdown_structure_ignores_underlines_outside_headings(self):
         page = (
             "## Setup\n\n---\n\n"

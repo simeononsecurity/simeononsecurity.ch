@@ -12,7 +12,9 @@ coverAlt: "O ilustrație a dispozitivelor de rețea interconectate, cu date care
 coverCaption: "Navigarea pe autostrada digitală: Optimizarea rutelor de rețea pentru performanțe maxime"
 ---
 
-#### [Înapoi la cursul Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Înapoi la cursul Network+](/network-plus-start)
 
 ## Introducere
 

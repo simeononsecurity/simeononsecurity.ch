@@ -12,7 +12,9 @@ coverAlt: "Rysunkowa ilustracja przedstawiająca różne urządzenia i sygnały 
 coverCaption: "Uwolnij moc sieci bezprzewodowych"
 ---
 
-#### [Wróć do kursu Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Wróć do kursu Network+](/network-plus-start)
 
 Sieci bezprzewodowe odgrywają kluczową rolę w naszym połączonym świecie, umożliwiając płynną komunikację i dostęp do Internetu. W ramach **CompTIA Network+ Certification Exam** niezbędne jest zrozumienie różnych standardów i technologii bezprzewodowych. W tym artykule omówimy **standardy 802.11**, częstotliwości, zasięg, łączenie kanałów, typy anten, standardy szyfrowania i konfiguracje SSID powszechnie stosowane w sieciach bezprzewodowych.
 

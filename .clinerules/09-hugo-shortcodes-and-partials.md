@@ -64,6 +64,11 @@ exact historical IDs, including localized spelling. The shortcode adds scroll
 targets without adding headings or table-of-contents entries. Compare the old
 and new renders and check that each preserved ID appears exactly once.
 
+For a standalone navigation link formatted as a heading, keep the link as
+a paragraph and preserve its old ID with `section-alias`. The translation
+structure check ignores this shortcode because readers see no extra text.
+Use rendered HTML to check the alias and the link destination.
+
 ### `figure` — Images with schema and smart link handling
 
 **Required:** `src`, `alt`

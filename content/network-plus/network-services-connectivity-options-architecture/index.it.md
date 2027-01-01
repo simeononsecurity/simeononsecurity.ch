@@ -12,7 +12,9 @@ coverAlt: "Un'illustrazione a fumetti che mostra i vari componenti di rete e le 
 coverCaption: "Sbloccare la potenza dei servizi di rete e della connettività cloud"
 ---
 
-#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Torna al corso Network+](/network-plus-start)
 
 ## Introduzione
 

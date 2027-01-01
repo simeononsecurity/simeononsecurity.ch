@@ -60,7 +60,9 @@ coverCaption: 'Откройте возможности ARP и NDP: создан�
 lastmod: 2027-01-01
 ---
 
-#### [Нажмите здесь, чтобы вернуться на страницу курса Network Plus](/network-plus-start)
+{{< section-alias "нажмите-здесь-чтобы-вернуться-на-страницу-курса-network-plus" >}}
+
+[Нажмите здесь, чтобы вернуться на страницу курса Network Plus](/network-plus-start)
 
 ## Введение
 

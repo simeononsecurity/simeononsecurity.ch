@@ -12,7 +12,9 @@ coverAlt: "Illustration représentant un ingénieur réseau utilisant une loupe 
 coverCaption: "Libérez vos compétences en matière de dépannage de réseaux"
 ---
 
-#### [Revenir au cours Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Revenir au cours Network+](/network-plus-start)
 
 ## Introduction
 

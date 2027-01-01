@@ -12,7 +12,9 @@ coverAlt: "Eine Illustration von miteinander verbundenen Netzwerkgeräten, zwisc
 coverCaption: "Navigieren auf dem digitalen Highway: Optimierung des Netzwerk-Routings für Spitzenleistungen"
 ---
 
-#### [Zurück zum Network+-Kurs](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Zurück zum Network+-Kurs](/network-plus-start)
 
 ## Einleitung
 

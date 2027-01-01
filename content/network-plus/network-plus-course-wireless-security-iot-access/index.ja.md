@@ -12,7 +12,9 @@ coverAlt: "ワイヤレス・ネットワーク接続を保護するロックの
 coverCaption: "セキュアなワイヤレスネットワークとIoTアクセスのパワーを引き出す"
 ---
 
-#### [Network+ コースに戻る](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Network+ コースに戻る](/network-plus-start)
 
 ワイヤレス・ネットワークは、便利な接続性を提供し、モノのインターネット（IoT）を可能にすることで、私たちの生活に欠かせないものとなっています。しかし、ワイヤレス・テクノロジーの普及に伴い、**ワイヤレス・セキュリティ**の確保が最重要課題となっています。この記事では、ワイヤレス・ネットワークのセキュリティ確保とIoTアクセス管理のための主な考慮事項を探ります。
 

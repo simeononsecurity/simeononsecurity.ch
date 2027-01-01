@@ -12,7 +12,9 @@ coverAlt: "Illustration de dispositifs de réseau interconnectés entre lesquels
 coverCaption: "Naviguer sur l'autoroute numérique : Optimiser le routage des réseaux pour des performances maximales"
 ---
 
-#### [Revenir au cours Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Revenir au cours Network+](/network-plus-start)
 
 ## Introduction
 

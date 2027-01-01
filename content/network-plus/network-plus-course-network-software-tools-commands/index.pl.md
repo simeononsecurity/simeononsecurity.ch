@@ -51,7 +51,9 @@ coverCaption: Wzmocnij swoje umiejętności rozwiązywania problemów sieciowych
 lastmod: 2027-01-01
 ---
 
-#### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
+{{< section-alias "kliknij-tutaj-aby-wrócić-do-strony-kursu-network-plus" >}}
+
+[Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
 
 W dziedzinie sieci komputerowych posiadanie odpowiednich **narzędzi programowych sieci** i **narzędzi wiersza poleceń** może znacząco wpłynąć na skuteczne rozwiązywanie problemów i zarządzanie sieciami. Niezależnie od tego, czy przygotowujesz się do egzaminu certyfikacyjnego CompTIA Network+, czy po prostu chcesz rozwinąć swoje umiejętności sieciowe, zrozumienie tych narzędzi i poleceń jest niezbędne. W tym artykule przyjrzymy się kluczowym narzędziom programowym sieci i narzędziom wiersza poleceń, które każdy specjalista sieciowy powinien znać.
 

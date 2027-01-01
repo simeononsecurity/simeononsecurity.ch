@@ -12,7 +12,9 @@ coverAlt: "Een cartoonillustratie met verschillende draadloze netwerkapparaten e
 coverCaption: "Ontketen de kracht van draadloze netwerken"
 ---
 
-#### [Terug naar de Network+-cursus](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Terug naar de Network+-cursus](/network-plus-start)
 
 Draadloze netwerken spelen een cruciale rol in onze onderling verbonden wereld en zorgen voor naadloze communicatie en internettoegang. Als onderdeel van het **CompTIA Network+ certificeringsexamen** is het essentieel om verschillende draadloze standaarden en technologieën te begrijpen. In dit artikel gaan we in op de **802.11 standaarden**, frequenties, bereik, kanaalbinding, antennetypen, encryptiestandaarden en SSID-configuraties die vaak gebruikt worden in draadloze netwerken.
 

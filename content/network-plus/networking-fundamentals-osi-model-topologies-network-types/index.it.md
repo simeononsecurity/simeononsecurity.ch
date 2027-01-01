@@ -12,7 +12,9 @@ coverAlt: "Illustrazione simbolica dei nodi interconnessi che formano una rete."
 coverCaption: "Liberare la potenza dei fondamenti di rete."
 ---
 
-#### [Torna al corso Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Torna al corso Network+](/network-plus-start)
 
 I fondamenti della rete svolgono un ruolo cruciale nel mondo interconnesso di oggi. Che si tratti di navigare in Internet, inviare e-mail o trasmettere video in streaming, tutte queste attività si basano su una solida infrastruttura di rete. In questo articolo forniremo una panoramica dei **fondamenti di rete**, a partire dal **modelloOSI** e dai concetti di **incapsulamento**. Esploreremo inoltre le diverse **topologie di rete** e le loro caratteristiche.
 

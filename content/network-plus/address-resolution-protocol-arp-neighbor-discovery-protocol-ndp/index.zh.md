@@ -60,7 +60,9 @@ coverCaption: 释放 ARP 和 NDP 的力量：构建可靠的网络通信。
 lastmod: 2027-01-01
 ---
 
-#### [点击此处返回 Network Plus 课程页面](/network-plus-start)
+{{< section-alias "点击此处返回-network-plus-课程页面" >}}
+
+[点击此处返回 Network Plus 课程页面](/network-plus-start)
 
 ## 介绍
 

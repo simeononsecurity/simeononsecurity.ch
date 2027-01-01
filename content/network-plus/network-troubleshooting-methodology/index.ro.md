@@ -12,7 +12,9 @@ coverAlt: "O ilustrație care înfățișează un inginer de rețea care folose�
 coverCaption: "Eliberați-vă abilitățile de depanare a rețelei"
 ---
 
-#### [Înapoi la cursul Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
+{{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}
+
+[Înapoi la cursul Network+](/network-plus-start)
 
 ## Introducere
 
