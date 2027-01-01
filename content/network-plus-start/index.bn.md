@@ -121,6 +121,8 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - IPv6 নেটওয়ার্কে নেবার ডিসকভারি প্রোটোকল (NDP/) ব্যাখ্যা
 - ARP ও NDP সংশ্লিষ্ট সাধারণ সমস্যার সমাধান
 
+[DHCP ও স্থির ঠিকানার ARP প্রমাণ তুলনা করুন](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [ওয়্যারলেস স্ট্যান্ডার্ড ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/) {#ওযযরলস-সটযনডরড-ও-পরযকত}
 
 - বিভিন্ন 802.11 স্ট্যান্ডার্ড পর্যালোচনা: a, b, g, n, ac, ax

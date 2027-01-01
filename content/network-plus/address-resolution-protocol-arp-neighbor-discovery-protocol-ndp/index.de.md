@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP und NDP: Adressauflösung und Nachbarprüfung"
+title: "CompTIA Network+ N10-009: ARP, NDP und Adresszuordnungen"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Zeichnen Sie ARP und ICMPv6 auf, prüfen Sie Nachbarstatus und belegen Sie die Wiederherstellung nach einer doppelten IPv6-Adresse."
+description: "Vergleiche DHCP- und statische IPv4-Nachweise für die ARP-Prüfung. Zeichnen Sie ARP und ICMPv6 auf, prüfen Sie Nachbarstatus und belegen Sie die Wiederherstellung nach einer doppelten IPv6-Adresse."
 genre:
 - Technologie
 - Netzwerke
@@ -90,7 +90,7 @@ Allerdings haben Einträge im ARP-Cache eine begrenzte Lebensdauer und können u
 
 Durch die Umleitung des Netzwerkverkehrs auf ihre eigenen Geräte können Angreifer die Kommunikation belauschen oder verändern. Dies kann zu verschiedenen Sicherheitsbedrohungen führen, einschließlich Datendiebstahl und unbefugtem Zugriff.
 
-Um die Risiken von ARP-Spoofing zu mindern, ist die Implementierung von Sicherheitsmaßnahmen wie **ARP-Inspektion** und **MAC-Adressfilterung** entscheidend. Diese Maßnahmen helfen, unautorisierte Änderungen an ARP-Tabellen zu erkennen und zu verhindern und gewährleisten die Integrität und Sicherheit der Netzwerkkommunikation.
+Nutze **Dynamic ARP Inspection (DAI)** zur Prüfung von IPv4-MAC-Zuordnungen an überwachten Switchports. Eine **MAC-Zulassungsliste** lässt bestimmte Adressen zu. Die Zuordnungsprüfung berücksichtigt zusätzlich die angegebene IPv4-Adresse.
 
 Für detailliertere Informationen und Beispiele können Sie die [Address Resolution Protocol (ARP) Dokumentation](https://tools.ietf.org/html/rfc826) der Internet Engineering Task Force (IETF) konsultieren.
 
@@ -233,6 +233,12 @@ Lesen Sie als Nächstes [WLAN-Standards und Funktechnologien](/network-plus/netw
 ### Erwartete Nachweise
 
 Speichere die Ausgabe des Nachbarcaches und den Paketmitschnitt vor dem Fehler und nach der Wiederherstellung. Gleiche die Schnittstelle sowie die IP- und MAC-Adressen des Eintrags mit der aufgezeichneten Antwort ab. Fehlt im Simulator ein Ereignis, dokumentiere das erwartete Verhalten getrennt von deinen Beobachtungen.
+
+### DHCP- und statische ARP-Nachweise prüfen {#compare-dai-binding-evidence}
+
+In einem Catalyst-VLAN mit `DAI` senden zwei Geräte ARP über kontrollierte Access-Ports. Die IPv4- und MAC-Adressen des Laptops stimmen mit der Zuordnung aus DHCP Snooping überein. Für den statisch adressierten Drucker fehlen der DHCP-Eintrag und eine passende ARP-`ACL`. Laut Prüfprotokoll besteht der Laptop die Zuordnungsprüfung, während der Switch das ARP-Paket des Druckers verwirft.
+
+Vergleiche den Drucker mit dem freigegebenen Inventareintrag und der statischen Zuordnung in der angewandten ARP-`ACL`. Prüfe nach einer genehmigten Änderung beide Geräte erneut und bestätige, dass eine falsche Adresse weiterhin abgewiesen wird. Halte Quelle und Entscheidung jeder Zuordnungsprüfung fest. [Cisco-Leitfaden zur dynamischen ARP-Prüfung](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Fehler und Wiederherstellung
 

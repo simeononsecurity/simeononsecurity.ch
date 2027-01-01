@@ -121,6 +121,8 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Explicació del Protocol de descobriment de veïns (NDP) en xarxes IPv6
 - Resolució de problemes habituals relacionats amb ARP i NDP
 
+[Compara proves ARP de DHCP i d’adreces estàtiques](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Estàndards i tecnologies sense fils](/network-plus/network-plus-course-wireless-standards-technologies/) {#estàndards-i-tecnologies-sense-fils}
 
 - Exploració dels diferents estàndards 802.11: a, b, g, n, ac, ax

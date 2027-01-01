@@ -121,6 +121,8 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - شرح بروتوكول اكتشاف الجيران (NDP) في شبكات IPv6
 - استكشاف المشكلات الشائعة المتعلقة بـ ARP وNDP وإصلاحها
 
+[قارن أدلة ARP للعناوين الثابتة وعناوين DHCP](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/) {#معايير-الشبكات-اللاسلكية-وتقنياتها}
 
 - استكشاف معايير 802.11 المختلفة: a وb وg وn وac وax

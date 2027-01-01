@@ -121,6 +121,8 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - IPv6 ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਨੇਬਰ ਡਿਸਕਵਰੀ ਪ੍ਰੋਟੋਕੋਲ (NDP) ਦੀ ਵਿਆਖਿਆ
 - ARP ਅਤੇ NDP ਨਾਲ ਜੁੜੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ
 
+[DHCP ਅਤੇ ਸਥਿਰ ਪਤਿਆਂ ਦੇ ARP ਸਬੂਤ ਮਿਲਾਓ](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [ਵਾਇਰਲੈੱਸ ਮਾਪਦੰਡ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/) {#ਵਇਰਲਸ-ਮਪਦਡ-ਅਤ-ਤਕਨਕ}
 
 - ਵੱਖ-ਵੱਖ 802.11 ਮਾਪਦੰਡਾਂ ਦੀ ਖੋਜ: a, b, g, n, ac, ax

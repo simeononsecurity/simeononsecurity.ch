@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP și NDP, rezoluția adreselor și verificarea vecinilor"
+title: "CompTIA Network+ N10-009: ARP, NDP și verificarea asocierii adreselor"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Capturează ARP și ICMPv6, verifică starea vecinilor și demonstrează remedierea după un duplicat IPv6."
+description: "Compară dovezile IPv4 pentru DHCP și adrese statice în inspecția ARP. Capturează ARP și ICMPv6, verifică starea vecinilor și demonstrează remedierea după un duplicat IPv6."
 genre:
 - Tehnologie
 - Rețelistică
@@ -90,7 +90,7 @@ Totuși, intrările din cache-ul ARP au o durată limitată și pot fi invalidat
 
 Redirecționând traficul de rețea către propriile dispozitive, atacatorii pot intercepta sau modifica comunicarea. Aceasta poate conduce la diverse amenințări de securitate, inclusiv furt de date și acces neautorizat.
 
-Pentru a reduce riscurile asociate falsificării ARP, este crucială implementarea măsurilor de securitate precum **inspectarea ARP** și **filtrarea adreselor MAC**. Aceste măsuri ajută la detectarea și prevenirea modificărilor neautorizate ale tabelelor ARP, asigurând integritatea și securitatea comunicării în rețea.
+Folosește **inspecția dinamică ARP (DAI)** pentru a verifica asocierile IPv4–MAC pe porturile inspectate. O **listă de adrese MAC permise** admite anumite adrese. Verificarea asocierii verifică și adresa IPv4 declarată.
 
 Pentru informații și exemple detaliate, poți consulta [documentația Protocolului de Rezolvare a Adreselor (ARP)](https://tools.ietf.org/html/rfc826) furnizată de Internet Engineering Task Force (IETF).
 
@@ -233,6 +233,12 @@ Deschide [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) �
 ### Dovezi așteptate
 
 Salvează rezultatul citirii memoriei cache a vecinilor și captura de pachete înainte de defecțiune și după remediere. Compară interfața și adresele IP și MAC din intrare cu răspunsul capturat. Dacă simulatorul omite un eveniment, consemnează comportamentul așteptat separat de observații.
+
+### Verifică dovezile ARP pentru adrese DHCP și statice {#compare-dai-binding-evidence}
+
+Într-un VLAN Catalyst cu `DAI`, două dispozitive trimit ARP de pe porturi de acces inspectate. Adresele IPv4 și MAC ale laptopului corespund asocierii înregistrate prin inspecția DHCP. Imprimanta cu adresă statică nu are o asociere DHCP sau o `ACL` ARP aplicabilă. Înregistrarea arată că laptopul trece verificarea, iar comutatorul elimină pachetul ARP al imprimantei.
+
+Compară imprimanta cu inventarul aprobat și cu asocierea statică din `ACL` ARP aplicată. După o schimbare aprobată, verifică ambele dispozitive și confirmă că o adresă necorespunzătoare este în continuare respinsă. Notează sursa asocierii și decizia pentru fiecare verificare. [Ghidul Cisco pentru inspecția dinamică ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Defecțiune și remediere
 

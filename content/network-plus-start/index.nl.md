@@ -121,6 +121,8 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Neighbor Discovery Protocol (NDP) in IPv6-netwerken
 - Veelvoorkomende problemen met ARP en NDP oplossen
 
+[Vergelijk ARP-bewijs voor DHCP en vaste adressen](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Draadloze standaarden en technologieën](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - De 802.11-standaarden a, b, g, n, ac en ax

@@ -121,6 +121,8 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Explicarea Neighbor Discovery Protocol (NDP) în rețelele IPv6
 - Depanarea problemelor frecvente legate de ARP și NDP
 
+[Compară dovezile ARP pentru DHCP și adrese statice](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Standarde și tehnologii wireless](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - Explorarea diferitelor standarde 802.11: a, b, g, n, ac, ax

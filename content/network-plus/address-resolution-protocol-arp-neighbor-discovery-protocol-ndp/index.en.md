@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: ARP and NDP Neighbor Verification"
+title: "CompTIA Network+ N10-009: ARP, NDP, and Binding Checks"
 date: 2023-07-10
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Capture ARP and ICMPv6, check IPv6 neighbor states and prove recovery from a duplicate address in the N10-009 simulator lab."
+description: "Compare DHCP and static IPv4 evidence for ARP inspection. Capture ARP and ICMPv6, check IPv6 neighbor states and prove recovery from a duplicate address in the N10-009 simulator lab."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "ARP and NDP", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_depicting_the_seamless.webp"
@@ -42,7 +42,7 @@ However, entries in the ARP cache have a limited lifetime and can be invalidated
 
 By redirecting network traffic to their own devices, attackers can eavesdrop on or modify the communication. This can lead to various security threats, including data theft and unauthorized access.
 
-To mitigate the risks associated with ARP spoofing, implementing security measures such as **ARP inspection** and **MAC address filtering** is crucial. These measures help detect and prevent unauthorized modifications to ARP tables, ensuring the integrity and security of network communication.
+Use **Dynamic ARP Inspection (DAI)** to check IPv4-to-MAC bindings on inspected switch ports. A **MAC allowlist** controls which addresses are allowed, while a binding check also checks the claimed IPv4 address.
 
 For more detail, read [RFC 826](https://www.rfc-editor.org/rfc/rfc826).
 
@@ -191,6 +191,12 @@ This checkpoint extends the [shared course topology](/network-plus-start/#progre
 Save command output, packet data, counters, diagrams, or records which prove each task result. Compare observed evidence with the topology and address plan. Explain every mismatch before changing state.
 
 Save the neighbor-cache output and packet capture before the fault and after recovery. Match the interface, IP address, and MAC address in the cache entry to the captured reply. When the simulator omits an event, record the expected behavior separately from your observations.
+
+### Verify DHCP and static ARP evidence {#compare-dai-binding-evidence}
+
+On a Catalyst VLAN with `DAI`, two hosts send ARP from inspected access ports. The laptop’s IPv4 and MAC addresses match its DHCP snooping binding. The static printer has no DHCP binding or applicable ARP `ACL`. The supplied record shows the laptop passing the binding check and the switch dropping the printer’s ARP.
+
+Match the printer to its approved inventory record and the static mapping in the applied ARP `ACL`. After an approved change, check the laptop and printer again and verify that an address mismatch still fails. Record the binding source and decision for each check. [Cisco’s Dynamic ARP Inspection guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Fault injection and recovery
 

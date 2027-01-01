@@ -121,6 +121,8 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - IPv6ネットワークにおける近隣探索プロトコル（NDP）の説明
 - ARPとNDPに関連する一般的な問題のトラブルシューティング
 
+[DHCP と固定アドレスの ARP 検査記録を比較する](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [ワイヤレスの標準と技術](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - 802.11の各種標準の検討: a、b、g、n、ac、ax

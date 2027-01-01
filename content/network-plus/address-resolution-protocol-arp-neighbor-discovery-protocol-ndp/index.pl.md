@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP i NDP, rozwiązywanie adresów i sprawdzanie sąsiadów"
+title: "CompTIA Network+ N10-009: ARP, NDP i sprawdzanie powiązań adresów"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Zarejestruj ARP i ICMPv6, sprawdź stan sąsiadów i udokumentuj odzyskanie łączności po wykryciu duplikatu IPv6."
+description: "Porównaj dane DHCP i statycznego IPv4 na potrzeby inspekcji ARP. Zarejestruj ARP i ICMPv6, sprawdź stan sąsiadów i udokumentuj odzyskanie łączności po wykryciu duplikatu IPv6."
 genre:
 - Technologia
 - Sieci komputerowe
@@ -90,7 +90,7 @@ Jednak wpisy w pamięci podręcznej ARP mają ograniczony czas życia i mogą zo
 
 Przekierowując ruch sieciowy na swoje urządzenia, atakujący mogą podsłuchiwać lub modyfikować komunikację. Może to prowadzić do różnych zagrożeń bezpieczeństwa, w tym kradzieży danych i nieautoryzowanego dostępu.
 
-Aby ograniczyć ryzyko związane z podszywaniem się pod ARP, kluczowe jest wdrożenie środków bezpieczeństwa, takich jak **inspekcja ARP** i **filtrowanie adresów MAC**. Środki te pomagają wykrywać i zapobiegać nieautoryzowanym modyfikacjom tabel ARP, zapewniając integralność i bezpieczeństwo komunikacji sieciowej.
+Użyj **dynamicznej inspekcji ARP (DAI)** do sprawdzenia powiązań IPv4–MAC na portach objętych kontrolą. **Lista dozwolonych adresów MAC** dopuszcza określone adresy. Kontrola powiązania sprawdza również deklarowany adres IPv4.
 
 Aby uzyskać bardziej szczegółowe informacje i przykłady, możesz odwołać się do [dokumentacji Protokółu Rozwiązywania Adresów (ARP)](https://tools.ietf.org/html/rfc826) udostępnionej przez Internet Engineering Task Force (IETF).
 
@@ -233,6 +233,12 @@ Otwórz [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-0
 ### Oczekiwane dowody
 
 Zapisz wynik odczytu pamięci podręcznej sąsiadów i przechwycone pakiety przed awarią oraz po przywróceniu działania. Porównaj interfejs oraz adresy IP i MAC z wpisu z przechwyconą odpowiedzią. Gdy symulator pominie zdarzenie, opisz oczekiwane zachowanie oddzielnie od obserwacji.
+
+### Sprawdź dane ARP dla adresów DHCP i statycznych {#compare-dai-binding-evidence}
+
+W sieci VLAN przełącznika Catalyst z `DAI` dwa urządzenia wysyłają pakiety ARP z kontrolowanych portów dostępowych. Adresy IPv4 i MAC laptopa pasują do powiązania z inspekcji DHCP. Drukarka ze statycznym adresem nie ma powiązania DHCP ani pasującej reguły ARP `ACL`. Zapis pokazuje, że laptop przechodzi kontrolę, a przełącznik odrzuca pakiet ARP drukarki.
+
+Porównaj drukarkę z zatwierdzonym wpisem inwentarza i statycznym powiązaniem na stosowanej liście ARP `ACL`. Po zatwierdzonej zmianie sprawdź oba urządzenia i potwierdź, że niezgodny adres nadal jest odrzucany. Dla każdej kontroli zapisz źródło powiązania i decyzję. [Przewodnik Cisco o dynamicznej inspekcji ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Awaria i przywrócenie działania
 

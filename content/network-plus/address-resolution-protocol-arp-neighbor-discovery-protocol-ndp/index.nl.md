@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP en NDP, adresresolutie en bereikbaarheid van buren"
+title: "CompTIA Network+ N10-009: ARP, NDP en controle van adreskoppelingen"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Leg ARP en ICMPv6 vast, controleer buurstatussen en bewijs herstel na een dubbel IPv6-adres."
+description: "Vergelijk DHCP- en statische IPv4-gegevens voor ARP-inspectie. Leg ARP en ICMPv6 vast, controleer buurstatussen en bewijs herstel na een dubbel IPv6-adres."
 genre:
 - Technologie
 - Netwerken
@@ -90,7 +90,7 @@ Echter, vermeldingen in de ARP-cache hebben een beperkte levensduur en kunnen on
 
 Door netwerkverkeer om te leiden naar hun eigen apparaten, kunnen aanvallers meeluisteren of de communicatie wijzigen. Dit kan leiden tot diverse beveiligingsrisico's, waaronder datadiefstal en ongeautoriseerde toegang.
 
-Om de risico's van ARP-spoofing te beperken, is het cruciaal om beveiligingsmaatregelen zoals **ARP-inspectie** en **MAC-adresfiltering** te implementeren. Deze maatregelen helpen ongeautoriseerde wijzigingen aan ARP-tabellen te detecteren en te voorkomen, waardoor de integriteit en beveiliging van netwerkcommunicatie gewaarborgd blijven.
+Gebruik **Dynamic ARP Inspection (DAI)** om IPv4-MAC-koppelingen op gecontroleerde switchpoorten te verifiëren. Een **lijst met toegestane MAC-adressen** bepaalt welke adressen zijn toegestaan. De koppelingscontrole toetst ook het opgegeven IPv4-adres.
 
 Voor meer gedetailleerde informatie en voorbeelden kunt u de [Address Resolution Protocol (ARP) documentatie](https://tools.ietf.org/html/rfc826) raadplegen die wordt aangeboden door de Internet Engineering Task Force (IETF).
 
@@ -233,6 +233,12 @@ Open de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) in een 
 ### Verwacht bewijs
 
 Bewaar de uitvoer van de buurcache en de pakketopname vóór de storing en na het herstel. Vergelijk de interface en de IP- en MAC-adressen uit de cachevermelding met het vastgelegde antwoord. Als de simulator een gebeurtenis overslaat, leg je het verwachte gedrag apart vast van je waarnemingen.
+
+### Controleer ARP-bewijs voor DHCP en vaste adressen {#compare-dai-binding-evidence}
+
+Op een Catalyst-VLAN met `DAI` sturen twee apparaten ARP via geïnspecteerde toegangspoorten. De IPv4- en MAC-adressen van de laptop komen overeen met de registratie uit DHCP-snooping. De printer met een vast adres heeft geen DHCP-koppeling of toepasselijke ARP-`ACL`. Het verslag laat zien dat de laptop de controle doorstaat en de switch het ARP-pakket van de printer verwerpt.
+
+Vergelijk de printer met de goedgekeurde inventaris en de statische koppeling in de toegepaste ARP-`ACL`. Controleer na een goedgekeurde wijziging beide apparaten opnieuw en bevestig dat een afwijkend adres nog steeds wordt geweigerd. Noteer de bron van de koppeling en het oordeel bij elke controle. [Cisco-handleiding voor dynamische ARP-inspectie](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Storing en herstel
 

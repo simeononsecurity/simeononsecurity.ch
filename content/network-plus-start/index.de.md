@@ -121,6 +121,8 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Nachbarerkennungsprotokoll (NDP) in IPv6-Netzen erklären
 - Häufige Probleme mit ARP und NDP beheben
 
+[DHCP- und statische ARP-Nachweise vergleichen](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Funkstandards und Technologien](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - Verschiedene 802.11-Standards erkunden: a, b, g, n, ac, ax

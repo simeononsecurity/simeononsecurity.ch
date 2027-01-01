@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009：使用 ARP 与 NDP 解析地址及验证邻居"
+title: "CompTIA Network+ N10-009：ARP、NDP 与地址绑定校验"
 date: 2023-07-10
 toc: true
 draft: false
-description: "捕获 ARP 和 ICMPv6，检查邻居状态，并记录处理 IPv6 地址冲突后的恢复证据。"
+description: "对照 DHCP 和静态 IPv4 证据，判断 ARP 检查结果。捕获 ARP 和 ICMPv6，检查邻居状态，并记录处理 IPv6 地址冲突后的恢复证据。"
 genre:
 - 技术
 - 网络
@@ -90,7 +90,7 @@ ARP 缓存，也称为 ARP 表，是设备本地存储的数据库。它记录�
 
 通过将网络流量重定向到自己的设备，攻击者可以窃听或篡改通信。这可能导致各种安全威胁，包括数据窃取和未经授权的访问。
 
-为降低 ARP 欺骗的风险，实施诸如 **ARP 检查** 和 **MAC 地址过滤** 等安全措施至关重要。这些措施有助于检测和防止对 ARP 表的未经授权修改，确保网络通信的完整性和安全。
+用 **动态 ARP 检测（DAI）** 在受检交换机端口上核对 IPv4 与 MAC 的绑定。 **MAC 地址允许列表** 只允许指定的 MAC 地址通过。绑定校验还会检查报文宣告的 IPv4 地址。
 
 有关更详细的信息和示例，您可以参考互联网工程任务组（IETF）提供的 [地址解析协议（ARP）文档](https://tools.ietf.org/html/rfc826)。
 
@@ -233,6 +233,12 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 ### 预期证据
 
 保存故障发生前和恢复后的邻居缓存输出及抓包记录。将缓存条目中的接口、IP 地址和 MAC 地址与捕获的应答核对。如果模拟器未显示某个事件，请将预期行为与实际观察结果分开记录。
+
+### 核查 DHCP 与静态地址的 ARP 证据 {#compare-dai-binding-evidence}
+
+在启用 `DAI` 的 Catalyst VLAN 中，两台设备从受检接入端口发送 ARP。笔记本电脑的 IPv4 和 MAC 与 DHCP 侦听记录的绑定相符。使用静态地址的打印机既没有 DHCP 绑定，也没有适用的 ARP `ACL`。记录显示笔记本电脑通过绑定校验，交换机则丢弃了打印机的 ARP 报文。
+
+将打印机与获批的资产清单及已应用的 ARP `ACL` 中的静态绑定核对。完成获批变更后复测两台设备，并确认地址不匹配时仍会被拒绝。记录每项检查的绑定来源和判定结果。 [Cisco 动态 ARP 检测指南](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### 故障与恢复
 

@@ -121,6 +121,8 @@ coverCaption: "Укрепите свою карьеру в сетях"
 - Объяснение протокола обнаружения соседей (NDP/) в сетях IPv6
 - Устранение типичных проблем, связанных с ARP и NDP
 
+[Сравните данные ARP для DHCP и статических адресов](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Стандарты и технологии беспроводной связи](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - Изучение различных стандартов 802.11: a, b, g, n, ac, ax

@@ -121,6 +121,8 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - IPv6 नेटवर्क में नेबर डिस्कवरी प्रोटोकॉल (NDP) की व्याख्या
 - ARP और NDP से जुड़ी सामान्य समस्याओं का निवारण
 
+[DHCP और स्थिर पतों के ARP प्रमाण की तुलना करें](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [वायरलेस मानक और तकनीक](/network-plus/network-plus-course-wireless-standards-technologies/) {#वयरलस-मनक-और-तकनक}
 
 - विभिन्न 802.11 मानकों की जाँच: a, b, g, n, ac, ax

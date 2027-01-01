@@ -121,6 +121,8 @@ coverCaption: "助力你的网络职业生涯"
 - 讲解 IPv6 网络中的邻居发现协议（NDP）
 - 排查与 ARP 和 NDP 相关的常见问题
 
+[对照 DHCP 与静态地址的 ARP 证据](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [无线标准与技术](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - 探讨不同的 802.11 标准：a、b、g、n、ac、ax

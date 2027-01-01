@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: ARP e NDP, risoluzione degli indirizzi e verifica dei vicini"
+title: "CompTIA Network+ N10-009: ARP, NDP e verifica delle associazioni"
 date: 2023-07-10
 toc: true
 draft: false
-description: "Cattura ARP e ICMPv6, verifica gli stati dei vicini e dimostra il ripristino dopo un indirizzo IPv6 duplicato."
+description: "Confronta le evidenze IPv4 DHCP e statiche per l’ispezione ARP. Cattura ARP e ICMPv6, verifica gli stati dei vicini e dimostra il ripristino dopo un indirizzo IPv6 duplicato."
 genre:
 - Tecnologia
 - Reti
@@ -90,7 +90,7 @@ Tuttavia, le voci nella cache ARP hanno una durata limitata e possono essere inv
 
 Reindirizzando il traffico di rete verso i propri dispositivi, gli attaccanti possono intercettare o modificare la comunicazione. Questo può portare a varie minacce alla sicurezza, inclusi furto di dati e accessi non autorizzati.
 
-Per mitigare i rischi associati all'ARP spoofing, è fondamentale implementare misure di sicurezza come **ARP inspection** e **filtraggio degli indirizzi MAC**. Queste misure aiutano a rilevare e prevenire modifiche non autorizzate alle tabelle ARP, garantendo l'integrità e la sicurezza della comunicazione di rete.
+Usa l’**ispezione dinamica ARP (DAI)** per verificare le associazioni IPv4-MAC sulle porte soggette al controllo. Una **lista di indirizzi MAC consentiti** ammette indirizzi specifici. La verifica dell’associazione controlla anche l’IPv4 dichiarato.
 
 Per informazioni più dettagliate ed esempi, puoi consultare la [documentazione dell'Address Resolution Protocol (ARP)](https://tools.ietf.org/html/rfc826) fornita dall'Internet Engineering Task Force (IETF).
 
@@ -233,6 +233,12 @@ Apri la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n10-0
 ### Evidenze attese
 
 Salva l’output della cache dei vicini e la cattura dei pacchetti prima del guasto e dopo il ripristino. Confronta l’interfaccia e gli indirizzi IP e MAC della voce con la risposta catturata. Se il simulatore omette un evento, registra il comportamento atteso separatamente dalle osservazioni.
+
+### Verifica le prove ARP per indirizzi DHCP e statici {#compare-dai-binding-evidence}
+
+Su una VLAN Catalyst con `DAI`, due dispositivi inviano ARP da porte di accesso soggette al controllo. Gli indirizzi IPv4 e MAC del portatile coincidono con l’associazione registrata dal controllo DHCP. La stampante con IP statico non ha un’associazione DHCP né una `ACL` ARP applicabile. Il registro mostra il portatile che supera la verifica e lo switch che scarta l’ARP della stampante.
+
+Confronta la stampante con l’inventario approvato e con l’associazione statica dell’`ACL` ARP applicata. Dopo una modifica approvata, verifica entrambi i dispositivi e conferma che un indirizzo non corrispondente venga ancora respinto. Registra l’origine dell’associazione e l’esito di ogni verifica. [Guida Cisco all’ispezione dinamica ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)
 
 ### Guasto e ripristino
 

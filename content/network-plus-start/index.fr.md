@@ -121,6 +121,8 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Explication du protocole de découverte de voisins (NDP) dans les réseaux IPv6
 - Dépannage des problèmes courants liés à ARP et à NDP
 
+[Comparer les associations ARP en DHCP et en adressage statique](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#compare-dai-binding-evidence)
+
 ### [Normes et technologies sans fil](/network-plus/network-plus-course-wireless-standards-technologies/)
 
 - Exploration des différentes normes 802.11 : a, b, g, n, ac, ax
