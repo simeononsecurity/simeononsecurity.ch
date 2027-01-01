@@ -1,7 +1,7 @@
 ---
 title: "AI 代理委派：分配工作并审查结果"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "判断何时需要第二个 AI 代理，为每位工作代理分配边界明确的任务，避免编辑冲突，并在主会话中整合证据。"
@@ -54,7 +54,7 @@ coverCaption: ""
 **学习路线：**为同一请求打开新聊天。向它提供三个官方链接或来源摘录，并标记为模拟工作代理。第二个聊天属于独立上下文，但不能证明运行了原生子代理。
 
 ```text
-使用当前官方 Codex AGENTS.md、Claude Code memory 和 OpenCode rules 文档。
+使用关于 Codex 的 AGENTS.md、Claude Code 的记忆和 OpenCode 的规则的最新官方文档。
 比较每个产品如何加载仓库指引文件。
 不要编辑文件。
 最多返回三行：产品、指引文件、来源 URL 和一种加载行为。
