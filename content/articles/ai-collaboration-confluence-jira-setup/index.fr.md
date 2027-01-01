@@ -1,10 +1,10 @@
 ---
-title: "Accès hérités et tests de permissions · Confluence, Jira"
+title: "Accès hérités et vérification des rôles · Confluence, Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vérifiez les accès hérités dans Confluence et les rôles Jira avec des comptes de test distincts. Configurez les pages de référence de Confluence et les autorisations Jira gérées par l’entreprise pour une collaboration interéquipes avec revue."
+description: "Vérifiez les accès hérités dans Confluence et les droits cumulés dans Jira. Consignez l’état du ticket après les tests d’autorisation et de refus."
 genre: ["Intelligence artificielle", "Collaboration d’équipe", "Ingénierie logicielle"]
 tags: ["cours de collaboration avec l’IA", "Confluence Cloud", "Jira Cloud", "pages de référence", "schéma d’autorisations Jira", "transition de workflow", "tests d’accès"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Réviseur : administrateur ou réviseur indépendant des autorisations
 Dans cet environnement de test, une personne contributrice accède à l’espace Confluence et figure dans la liste des lecteurs de `REQ-17`. Elle ne parvient pas à ouvrir la page. Une personne propriétaire du laboratoire ouvre la page avec le même identifiant. La page parente limite la lecture au groupe propriétaire du laboratoire. Une sous-page ne peut pas offrir un accès plus large que son conteneur.
 
 Indiquez `Failed` pour la lecture attendue de la personne contributrice. Avant de modifier les permissions, demandez à la personne responsable de l’espace de vérifier le public autorisé de la page parente et des autres sous-pages. Après une correction revue, répétez la lecture autorisée et le refus du compte exclu sur le même identifiant de page. Consignez les résultats observés sans copier le texte protégé. [Documentation Atlassian sur les droits d’accès au contenu](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Vérifier le chevauchement des droits Jira {#check-overlapping-jira-role-grants}
+
+Dans un relevé de test, une personne qui contribue fait passer `PROP-042` de `Review` à `Approved`. La matrice des rôles réserve cette approbation aux personnes désignées. Le relevé montre que la personne appartient encore à un groupe autorisé après avoir changé de rôle.
+
+Inscrivez `Failed` pour le refus attendu. Demandez à l’administration du laboratoire de revoir les droits, de retirer l’appartenance involontaire et de remettre le ticket de test en `Review`. Avec la même révision et les deux décisions consignées des responsables, vérifiez que la demande de la personne qui contribue est refusée sans changement d’état et que la personne autorisée réalise la transition. Vérifiez que la création de brouillons reste accessible.
 
 ## Dépannage et retour arrière
 

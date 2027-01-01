@@ -1,10 +1,10 @@
 ---
-title: "Overgenomen toegang en machtigingstests · Confluence, Jira"
+title: "Geërfde toegang en roltests · Confluence en Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Controleer overgenomen Confluence-toegang en Jira-rollen met afzonderlijke testaccounts. Configureer gezaghebbende Confluence-pagina’s en Jira-machtigingen voor bedrijfsbeheerde samenwerking tussen teams na beoordeling."
+description: "Controleer geërfde toegang in Confluence en overlappende rolrechten in Jira. Noteer de status na toegestane en geweigerde handelingen."
 genre: ["Kunstmatige intelligentie", "Teamwerk", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "Confluence Cloud", "Jira Cloud", "gezaghebbende pagina’s", "Jira-machtigingenschema", "workflowovergang", "toegangstests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Beoordelaar: beheerder of onafhankelijke machtigingsbeoordelaar
 In de aangeleverde testomgeving heeft een bijdrager toegang tot de Confluence-space en staat die op de leeslijst voor `REQ-17`. De bijdrager krijgt de pagina toch niet open. Een eigenaar van de testomgeving opent hetzelfde pagina-ID. De bovenliggende pagina is alleen leesbaar voor de groep eigenaren van de testomgeving. Een onderliggende pagina heeft hooguit de toegang die de container toestaat.
 
 Noteer `Failed` voor de verwachte leestoegang van de bijdrager. Vraag de spacebeheerder om vóór een wijziging de goedgekeurde lezersgroep van de bovenliggende en naastliggende pagina’s te controleren. Herhaal na een beoordeelde correctie de toegestane leestoegang en de weigering voor de uitgesloten gebruiker met hetzelfde pagina-ID. Leg de waarnemingen vast zonder beschermde tekst te kopiëren. [Atlassian-handleiding over machtigingen voor inhoud](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Controleer overlappende rolrechten in Jira {#check-overlapping-jira-role-grants}
+
+In een aangeleverd testverslag zet een bijdrager `PROP-042` van `Review` naar `Approved`. Volgens de rollenmatrix mogen alleen aangewezen beoordelaars goedkeuren. Uit het verslag blijkt dat de bijdrager na een rolwissel nog lid was van een groep die de overgang mocht uitvoeren.
+
+Noteer `Failed` voor de verwachte weigering. Vraag de labbeheerder de rechten te controleren, het onbedoelde groepslidmaatschap te verwijderen en het testitem terug te zetten op `Review`. Gebruik dezelfde revisie en de twee vastgelegde beslissingen van de verantwoordelijken. Controleer dat Jira de bijdrager afwijst zonder statuswijziging en de aangewezen goedkeurder de overgang laat voltooien. Bevestig dat de bijdrager nog een concept mag aanmaken.
 
 ## Problemen oplossen en terugdraaien
 

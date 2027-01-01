@@ -1,10 +1,10 @@
 ---
-title: "继承访问权限与权限测试 · Confluence、Jira"
+title: "Confluence 与 Jira：访问继承与角色测试"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "使用独立的测试账号核验 Confluence 继承访问权限和 Jira 角色权限。配置 Confluence 正式依据页面和公司管理的 Jira 权限，以支持经过审查的跨团队协作。"
+description: "核查 Confluence 的继承访问权限和 Jira 的重叠授权，并记录允许和拒绝测试后的事项状态。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "Confluence Cloud", "Jira Cloud", "正式依据页面", "Jira 权限方案", "工作流转换", "访问测试"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ snapshot_rule: repository requirement copies are not authoritative
 在示例沙盒中，贡献者有权访问 Confluence 空间，也在 `REQ-17` 的阅读名单中，但无法打开页面。实验室所有者可以打开同一个页面 ID。父页面只允许实验室所有者组阅读。子页面的访问权限不能超过其容器授予的范围。
 
 将贡献者应当成功的阅读测试标记为 `Failed`。修改权限前，请空间负责人核对父页面和同级页面已批准的阅读对象。修复经过审核后，使用同一个页面 ID 重新测试允许读取和被排除用户遭拒的情况。记录观察到的结果，无需复制受保护文本。 [Atlassian 内容级权限指南](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### 核查 Jira 中重叠的角色授权 {#check-overlapping-jira-role-grants}
+
+在提供的沙盒记录中，贡献者将 `PROP-042` 从 `Review` 转到 `Approved`。角色矩阵只允许指定审批人完成这一步。记录显示，贡献者在变更角色后仍属于一个获准执行该转换的群组。
+
+将预期的拒绝测试记为 `Failed`。请实验管理员复核授权、移除意外保留的群组成员资格，并将测试事项重置为 `Review`。使用同一份提案修订版和两位负责人的已记录决定，先验证贡献者被拒且状态保持不变，再验证指定审批人可完成转换。确认贡献者仍可创建草稿。
 
 ## 故障排查与回滚
 

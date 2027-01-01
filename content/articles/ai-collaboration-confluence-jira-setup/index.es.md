@@ -1,10 +1,10 @@
 ---
-title: "Acceso heredado y pruebas de permisos · Confluence, Jira"
+title: "Acceso heredado y pruebas de roles · Confluence y Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Comprueba el acceso heredado de Confluence y los permisos de Jira con usuarios de prueba separados. Configura páginas de referencia oficiales en Confluence y permisos de Jira administrados por la empresa para colaborar entre equipos con revisión."
+description: "Verifica el acceso heredado de Confluence y los permisos superpuestos de Jira. Registra el estado tras las pruebas de acceso permitido y denegado."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "Confluence Cloud", "Jira Cloud", "páginas de referencia oficiales", "esquema de permisos de Jira", "transición del flujo de trabajo", "pruebas de acceso"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Revisor: administrador o revisor independiente de permisos
 En el entorno de pruebas de este caso, un colaborador accede al espacio de Confluence y figura en la lista de lectura de `REQ-17`. No puede abrir la página. El propietario del laboratorio abre la página con el mismo ID. La página superior limita la lectura al grupo propietario del laboratorio. Una página secundaria solo admite los permisos que permite su contenedor.
 
 Marca como `Failed` la lectura esperada del colaborador. Pide al responsable del espacio que revise el público autorizado de la página superior y las páginas hermanas antes de cambiar permisos. Tras aprobar la corrección, repite la lectura autorizada y la denegación para el usuario excluido con el mismo ID de página. Registra lo observado sin copiar texto protegido. [Guía de Atlassian sobre permisos del contenido](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Verifica permisos de rol superpuestos en Jira {#check-overlapping-jira-role-grants}
+
+En un registro de pruebas, un colaborador mueve `PROP-042` de `Review` a `Approved`. La matriz de roles reserva la aprobación al personal designado. El registro indica que el colaborador seguía en un grupo autorizado para la transición después de cambiar de rol.
+
+Registra `Failed` en la prueba de denegación. Pide al administrador del laboratorio que revise los permisos, retire la pertenencia imprevista y devuelva el elemento de prueba a `Review`. Con la misma revisión y las dos decisiones registradas de los responsables, verifica que se deniega el intento del colaborador sin cambiar el estado y que el aprobador designado sí completa la transición. Confirma que el colaborador aún puede crear borradores.
 
 ## Solución de problemas y reversión
 

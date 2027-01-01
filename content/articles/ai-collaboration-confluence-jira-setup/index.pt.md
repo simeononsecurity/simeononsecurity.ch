@@ -1,10 +1,10 @@
 ---
-title: "Acesso herdado e testes de permissões · Confluence, Jira"
+title: "Acesso herdado e testes de funções · Confluence e Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Teste o acesso herdado no Confluence e os papéis no Jira com contas de teste separadas. Configure páginas de referência oficiais no Confluence e permissões do Jira gerenciadas pela empresa para uma colaboração entre equipes com revisão."
+description: "Verifique acesso herdado no Confluence e permissões sobrepostas no Jira. Registre o estado após testes de autorização e recusa."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["curso de colaboração com IA", "Confluence Cloud", "Jira Cloud", "páginas de referência oficiais", "esquema de permissões do Jira", "transição de fluxo de trabalho", "testes de acesso"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Revisor: administrador ou revisor independente de permissões
 No ambiente de teste do exemplo, um colaborador tem acesso ao espaço do Confluence e consta na lista de leitura de `REQ-17`. Ele não consegue abrir a página. O responsável pelo laboratório abre a página com o mesmo ID. A página superior permite a leitura apenas ao grupo de responsáveis pelo laboratório. Uma página filha só pode oferecer o acesso permitido pelo contêiner.
 
 Marque `Failed` para a leitura esperada do colaborador. Antes de alterar permissões, peça ao responsável pelo espaço que verifique o público aprovado da página superior e das páginas irmãs. Após uma correção revisada, repita a leitura autorizada e a recusa da conta excluída com o mesmo ID de página. Registre os resultados sem copiar texto protegido. [Guia da Atlassian sobre permissões de conteúdo](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Verifique permissões sobrepostas no Jira {#check-overlapping-jira-role-grants}
+
+Em um registro fornecido do ambiente de testes, um colaborador move `PROP-042` de `Review` para `Approved`. A matriz de papéis reserva a aprovação às pessoas designadas. O registro mostra que, mesmo após mudar de função, o colaborador continuou em um grupo autorizado a fazer a transição.
+
+Registre `Failed` para a recusa esperada. Peça à administração do laboratório que revise as permissões, remova a associação indevida e volte o item de teste para `Review`. Use a mesma revisão e as duas decisões registradas dos responsáveis. Verifique a recusa do colaborador sem mudar o estado, a transição pela pessoa autorizada e a possibilidade de o colaborador ainda criar um rascunho.
 
 ## Solução de problemas e reversão
 

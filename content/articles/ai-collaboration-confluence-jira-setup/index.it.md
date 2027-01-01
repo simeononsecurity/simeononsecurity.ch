@@ -1,10 +1,10 @@
 ---
-title: "Accesso ereditato e prove sui permessi · Confluence, Jira"
+title: "Accesso ereditato e verifica dei ruoli · Confluence e Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifica l’accesso ereditato in Confluence e i ruoli Jira con account di prova separati. Configura le pagine di riferimento ufficiali in Confluence e le autorizzazioni di Jira gestite dall’azienda per una collaborazione tra team soggetta a revisione."
+description: "Verifica accessi ereditati in Confluence e permessi sovrapposti in Jira. Registra lo stato dopo le prove di autorizzazione e rifiuto."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione AI", "Confluence Cloud", "Jira Cloud", "pagine autorevoli", "schema autorizzazioni Jira", "transizione del workflow", "test di accesso"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Revisore: amministratore o revisore indipendente delle autorizzazioni
 Nell’ambiente di prova fornito una persona con ruolo di contributore accede allo spazio Confluence e figura tra i lettori di `REQ-17`. Non riesce ad aprire la pagina. Una persona responsabile del laboratorio apre la pagina con lo stesso ID. La pagina padre limita la lettura al gruppo responsabile del laboratorio. Una pagina figlia non può concedere un accesso più ampio del contenitore.
 
 Segna `Failed` per la lettura attesa del contributore. Prima di cambiare i permessi, chiedi al responsabile dello spazio di verificare il pubblico autorizzato della pagina padre e delle altre pagine allo stesso livello. Dopo una correzione revisionata, ripeti la lettura autorizzata e il rifiuto per l’utente escluso sullo stesso ID di pagina. Registra gli esiti senza copiare il testo protetto. [Guida Atlassian ai permessi sui contenuti](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Controlla i permessi sovrapposti in Jira {#check-overlapping-jira-role-grants}
+
+In un verbale di prova, un collaboratore sposta `PROP-042` da `Review` ad `Approved`. La matrice dei ruoli riserva l’approvazione ai responsabili designati. Il verbale mostra che, dopo un cambio di ruolo, il collaboratore apparteneva ancora a un gruppo autorizzato alla transizione.
+
+Registra `Failed` per il rifiuto previsto. Chiedi all’amministratore del laboratorio di verificare i permessi, rimuovere l’appartenenza involontaria e riportare l’elemento di prova a `Review`. Con la stessa revisione e le due decisioni dei responsabili già registrate, verifica che il collaboratore sia respinto senza cambio di stato e che il responsabile designato completi la transizione. Controlla che il collaboratore possa ancora creare una bozza.
 
 ## Risoluzione dei problemi e rollback
 

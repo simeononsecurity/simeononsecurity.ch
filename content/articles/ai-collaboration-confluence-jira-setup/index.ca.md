@@ -1,10 +1,10 @@
 ---
-title: "Accés heretat i proves de permisos · Confluence, Jira"
+title: "Accés heretat i proves de rols · Confluence i Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Verifica l’accés heretat a Confluence i els permisos de Jira amb usuaris de prova separats. Configureu pàgines de referència de Confluence i permisos de Jira gestionats per l’empresa per a una col·laboració entre equips revisada."
+description: "Comprova l’accés heretat a Confluence i els grups superposats a Jira. Registra l’estat després de les proves d’accés permès i denegat."
 genre: ["Intel·ligència artificial", "Col·laboració en equip", "Enginyeria del programari"]
 tags: ["curs de col·laboració amb IA", "Confluence Cloud", "Jira Cloud", "pàgines de referència", "esquema de permisos de Jira", "transició del flux de treball", "proves d’accés"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Revisor: administrador o revisor independent dels permisos
 En l’entorn de prova de l’exemple, un col·laborador té accés a l’espai de Confluence i figura a la llista de lectura de `REQ-17`. No pot obrir la pàgina. Una persona propietària del laboratori obre la pàgina amb el mateix identificador. La pàgina mare limita la lectura al grup propietari. Una pàgina filla té, com a màxim, l’accés permès pel contenidor.
 
 Registra com a `Failed` la lectura que s’esperava del col·laborador. Demana al responsable de l’espai que revisi el públic aprovat per a la pàgina mare i les pàgines germanes abans de canviar permisos. Després d’una reparació revisada, repeteix la lectura autoritzada i la denegació a l’usuari exclòs amb el mateix identificador de pàgina. Registra el que has observat sense copiar text protegit. [Guia d’Atlassian sobre permisos del contingut](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Comprova la superposició de permisos a Jira {#check-overlapping-jira-role-grants}
+
+En un registre de prova facilitat, un col·laborador canvia `PROP-042` de `Review` a `Approved`. La matriu de rols reserva l’aprovació als responsables designats. El registre mostra que el col·laborador encara pertanyia a un grup autoritzat després de canviar de rol.
+
+Anota `Failed` a la prova de denegació. Demana a l’administrador del laboratori que revisi els permisos, retiri la pertinença no prevista i restableixi la sol·licitud de prova a `Review`. Amb la mateixa revisió i les dues decisions dels responsables registrades, comprova que el col·laborador sigui denegat sense canviar l’estat i que l’aprovador designat pugui canviar-lo. Confirma que el col·laborador encara pugui crear un esborrany.
 
 ## Resolució de problemes i reversió
 

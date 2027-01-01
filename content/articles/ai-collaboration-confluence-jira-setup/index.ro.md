@@ -1,10 +1,10 @@
 ---
-title: "Acces moștenit și teste de permisiuni · Confluence, Jira"
+title: "Acces moștenit și testarea rolurilor · Confluence și Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Testează accesul moștenit în Confluence și rolurile Jira cu identități de test separate. Configurați pagini de referință în Confluence și permisiuni Jira administrate de companie pentru colaborarea între echipe cu revizuire."
+description: "Verifică accesul moștenit în Confluence și permisiunile suprapuse din Jira. Înregistrează starea după testele de acces permis și refuzat."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "Confluence Cloud", "Jira Cloud", "pagini de referință", "schemă de permisiuni Jira", "tranziție de flux de lucru", "teste de acces"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Recenzent: administrator sau revizor independent al permisiunilor
 În mediul de test din exemplu, un contributor are acces la spațiul Confluence și este pe lista de cititori a paginii `REQ-17`. Nu poate deschide pagina. Un proprietar de laborator deschide pagina cu același ID. Pagina părinte permite citirea doar grupului de proprietari ai laboratorului. O pagină copil nu poate acorda acces mai larg decât containerul său.
 
 Consemnează `Failed` pentru citirea așteptată de la contributor. Înainte de a modifica permisiunile, cere responsabilului spațiului să verifice publicul aprobat al paginii părinte și al celorlalte pagini de la același nivel. După o remediere revizuită, repetă citirea autorizată și refuzul pentru utilizatorul exclus pe același ID de pagină. Notează rezultatele observate fără a copia textul protejat. [Ghidul Atlassian privind permisiunile la nivel de conținut](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Verifică permisiunile suprapuse în Jira {#check-overlapping-jira-role-grants}
+
+Într-un jurnal de test furnizat, un contributor mută `PROP-042` din `Review` în `Approved`. Matricea rolurilor rezervă aprobarea persoanelor desemnate. Jurnalul arată că, după schimbarea rolului, contributorul a rămas într-un grup autorizat să facă tranziția.
+
+Înregistrează `Failed` pentru refuzul așteptat. Cere administratorului laboratorului să revizuiască permisiunile, să elimine apartenența neintenționată și să readucă elementul de test în `Review`. Cu aceeași revizie și cele două decizii înregistrate ale responsabililor, verifică refuzul fără schimbare de stare pentru contributor și tranziția efectuată de aprobatorul desemnat. Confirmă că utilizatorul contributorului încă poate crea un proiect de propunere.
 
 ## Depanare și revenire
 

@@ -1,10 +1,10 @@
 ---
-title: "Vererbte Zugriffe und Berechtigungstests · Confluence, Jira"
+title: "Vererbter Zugriff und Rollenprüfung · Confluence und Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Prüfe vererbte Confluence-Zugriffe und Jira-Rollen mit getrennten Testkonten. Richte maßgebliche Confluence-Seiten und Berechtigungen für unternehmensverwaltetes Jira ein, damit Teams nach Prüfung zusammenarbeiten können."
+description: "Prüfen Sie vererbten Zugriff in Confluence und überlappende Jira-Gruppenrechte. Erfassen Sie Status und Ergebnis erlaubter und abgelehnter Prüfungen."
 genre: ["Künstliche Intelligenz", "Teamarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Confluence Cloud", "Jira Cloud", "maßgebliche Seiten", "Jira-Berechtigungsschema", "Workflow-Übergang", "Zugriffstests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Prüfende Person: Administrator oder unabhängige Berechtigungsprüfung
 Im vorgegebenen Testbereich hat ein Mitwirkender Zugriff auf den Confluence-Bereich und steht bei `REQ-17` auf der Liste für Leserechte. Er kann die Seite nicht öffnen. Eine Person aus der Labor-Eigentümergruppe öffnet dieselbe Seiten-ID. Die übergeordnete Seite lässt nur diese Gruppe lesen. Eine untergeordnete Seite kann keine weitergehenden Rechte als ihr Container gewähren.
 
 Erfasse für den erwarteten Lesezugriff des Mitwirkenden `Failed`. Bitte die Bereichsleitung, vor einer Rechteänderung den genehmigten Leserkreis der übergeordneten und der benachbarten Seiten zu prüfen. Wiederhole nach einer freigegebenen Reparatur den erlaubten Lesezugriff und die Ablehnung für das ausgeschlossene Konto mit derselben Seiten-ID. Protokolliere die beobachteten Ergebnisse ohne geschützten Text. [Atlassian-Dokumentation zu Inhaltsberechtigungen](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Überlappende Rollenrechte in Jira prüfen {#check-overlapping-jira-role-grants}
+
+In einem vorgegebenen Testprotokoll verschiebt ein Mitwirkender `PROP-042` von `Review` nach `Approved`. Laut Rollenmatrix dürfen nur die vorgesehenen Genehmigenden diesen Statuswechsel auslösen. Dem Protokoll zufolge war der Mitwirkende nach einem Rollenwechsel weiterhin Mitglied einer berechtigten Gruppe.
+
+Erfassen Sie `Failed` für die erwartete Ablehnung. Lassen Sie die Laboradministration die Rechte prüfen, die unbeabsichtigte Mitgliedschaft entfernen und den Testvorgang auf `Review` zurücksetzen. Prüfen Sie mit derselben Revision und den beiden dokumentierten Entscheidungen der Zuständigen, ob der Mitwirkende ohne Statusänderung abgewiesen wird und die vorgesehene Genehmigung gelingt. Stellen Sie sicher, dass der Mitwirkende weiterhin Entwürfe anlegen darf.
 
 ## Fehlerbehebung und Rollback
 

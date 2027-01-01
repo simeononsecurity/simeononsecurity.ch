@@ -1,10 +1,10 @@
 ---
-title: "Inherited Access and Permission Tests · Confluence, Jira"
+title: "Inherited Access and Role Tests · Confluence, Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Test inherited Confluence access and verify Jira role restrictions with separate sandbox users. Configure Confluence authority pages and company-managed Jira permissions for reviewed mixed-team collaboration."
+description: "Verify inherited Confluence access and overlapping Jira role grants. Record the work item state after allowed and denied permission tests."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "Confluence Cloud", "Jira Cloud", "authority pages", "Jira permission scheme", "workflow transition", "access tests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Reviewer: administrator or independent permission reviewer
 In this supplied sandbox, a contributor has access to the Confluence space and appears on the view list for `REQ-17`. The contributor cannot open the page. A lab owner opens the same page ID. The parent page limits viewing to the lab owner group. A child page cannot grant more access than its container.
 
 Record the contributor’s expected read as `Failed`. Ask the space owner to check the approved audience of the parent and sibling pages before any permission change. After a reviewed repair, repeat the authorized read and the excluded-user denial against the same page ID. Record the observed results without copying protected text. [Atlassian guidance on content-level permissions](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Check overlapping Jira role grants {#check-overlapping-jira-role-grants}
+
+In a supplied sandbox record, a contributor moves `PROP-042` from `Review` to `Approved`. The role matrix reserves approval for designated approvers. The record shows the contributor stayed in an approved transition group after changing roles.
+
+Record `Failed` for the expected denial. Ask the lab administrator to review the grants, remove the unintended membership, and reset the test work item to `Review`. Use the same proposal revision and the two recorded owner decisions. Verify that the contributor is denied with the state unchanged, then verify that the designated approver can complete the transition. Confirm the contributor retains permission to create a draft.
 
 ## Troubleshooting and Rollback
 

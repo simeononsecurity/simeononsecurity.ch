@@ -1,10 +1,10 @@
 ---
-title: "Dostęp dziedziczony i testy uprawnień · Confluence, Jira"
+title: "Dostęp dziedziczony i testy ról · Confluence i Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Sprawdź dziedziczony dostęp w Confluence i uprawnienia ról w Jira na osobnych kontach testowych. Skonfiguruj wiążące strony Confluence i uprawnienia w zarządzanej przez firmę Jira do przeglądanej współpracy między zespołami."
+description: "Sprawdź dostęp dziedziczony w Confluence i nakładające się uprawnienia w Jira. Zapisz stan elementu po testach zgody i odmowy."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "Confluence Cloud", "Jira Cloud", "wiążące strony", "schemat uprawnień Jira", "przejście w workflow", "testy dostępu"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ Recenzent: administrator lub niezależny recenzent uprawnień
 W przykładowym środowisku testowym współpracownik ma dostęp do przestrzeni Confluence i jest na liście czytelników `REQ-17`. Nie może otworzyć strony. Właściciel laboratorium otwiera stronę o tym samym identyfikatorze. Strona nadrzędna ogranicza odczyt do grupy właścicieli laboratorium. Strona podrzędna nie może przyznawać szerszego dostępu niż jej kontener.
 
 Zapisz `Failed` dla oczekiwanej próby odczytu przez współpracownika. Przed zmianą uprawnień poproś właściciela przestrzeni o sprawdzenie uprawnionych czytelników strony nadrzędnej i stron sąsiednich. Po zatwierdzonej naprawie powtórz odczyt przez uprawnioną osobę oraz odmowę dla wykluczonego użytkownika na tym samym identyfikatorze strony. Zapisz wyniki bez kopiowania chronionego tekstu. [Dokumentacja Atlassiana o uprawnieniach do treści](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Sprawdź nakładające się uprawnienia w Jira {#check-overlapping-jira-role-grants}
+
+W dostarczonym zapisie próby współpracownik przenosi `PROP-042` z `Review` do `Approved`. Macierz ról zastrzega zatwierdzanie dla wyznaczonych osób. Zapis pokazuje, że po zmianie roli współpracownik pozostał w grupie uprawnionej do tej zmiany stanu.
+
+Zapisz `Failed` przy oczekiwanej odmowie. Poproś administratora laboratorium o przegląd uprawnień, usunięcie niezamierzonego członkostwa i przywrócenie testowego elementu do `Review`. Zachowaj tę samą wersję i dwie zapisane decyzje właścicieli. Sprawdź odmowę bez zmiany stanu dla współpracownika oraz poprawną zmianę stanu przez wyznaczoną osobę. Potwierdź, że współpracownik nadal może utworzyć szkic.
 
 ## Rozwiązywanie problemów i wycofanie
 

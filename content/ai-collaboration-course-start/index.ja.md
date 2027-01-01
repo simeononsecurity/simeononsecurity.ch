@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [GitHubリポジトリの設定](/articles/ai-collaboration-github-repository/) | 情報源マップ、所有者、保護された境界 · [ベースブランチからコードオーナーを特定する](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [エージェントアダプターとActions](/articles/ai-collaboration-github-agents-actions/) | アダプター、マニフェスト、信頼済みベースの確認 · [CI が検証したリビジョンを確認する](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [ブラウザーからの貢献](/articles/ai-collaboration-github-browser-workflow/) | Issue、レビュー済みPR、コードを書かない人の引き継ぎ |
-| **5** | [ConfluenceとJiraの設定](/articles/ai-collaboration-confluence-jira-setup/) | 権限のページと権限の証拠 · [親ページの制限を特定する](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
+| **5** | [ConfluenceとJiraの設定](/articles/ai-collaboration-confluence-jira-setup/) | 権限のページと権限の証拠 · [親ページの制限を特定する](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) · [Jira で重複する権限を確認する](/articles/ai-collaboration-confluence-jira-setup/#check-overlapping-jira-role-grants) |
 | **6** | [システム横断の公開](/articles/ai-collaboration-confluence-jira-publication/) | 修正済みの提案と公開台帳 · [ページが変わらないタイムアウトを評価する](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [マップ優先の検索](/articles/ai-collaboration-map-first-retrieval/) | 検索手順と任意のRAG評価 · [証拠が不足する拒否を判定する](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ずれ、復旧、引き継ぎ](/articles/ai-collaboration-drift-recovery-handoffs/) | 復旧の判断と新しい環境での検証 · [復旧保留中の引き継ぎを評価する](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |

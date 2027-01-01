@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [GitHub 仓库搭建](/articles/ai-collaboration-github-repository/) | 来源地图、所有者、受保护边界 · [从目标分支确定代码所有者](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [智能体适配器与 Actions](/articles/ai-collaboration-github-agents-actions/) | 适配器、清单、可信基线检查 · [确认 CI 检查的修订版本](/articles/ai-collaboration-github-agents-actions/#match-ci-to-current-pr-revision) |
 | **4** | [浏览器贡献](/articles/ai-collaboration-github-browser-workflow/) | Issue、经审阅的 PR、非编码者交接 |
-| **5** | [Confluence 与 Jira 搭建](/articles/ai-collaboration-confluence-jira-setup/) | 权威页面与权限证据 · [定位父页面上的访问限制](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
+| **5** | [Confluence 与 Jira 搭建](/articles/ai-collaboration-confluence-jira-setup/) | 权威页面与权限证据 · [定位父页面上的访问限制](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) · [核查 Jira 中重叠的角色授权](/articles/ai-collaboration-confluence-jira-setup/#check-overlapping-jira-role-grants) |
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 · [评估缺少证据的拒绝](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 · [评估恢复暂停时的交接](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |

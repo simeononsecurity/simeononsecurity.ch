@@ -1,10 +1,10 @@
 ---
-title: "継承されたアクセス権と権限の検証 · Confluence、Jira"
+title: "継承アクセスとロールの検証 · Confluence、Jira"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "別々のテストアカウントで Confluence の継承されたアクセス権と Jira のロールを検証します。Confluence の正式な根拠ページと、会社管理 Jira の権限を設定し、レビュー済みのチーム横断コラボレーションを実現します。"
+description: "Confluence の継承アクセスと Jira で重複する権限を確認します。許可と拒否のテスト後に作業項目の状態を記録します。"
 genre: ["人工知能", "チームコラボレーション", "ソフトウェアエンジニアリング"]
 tags: ["AI コラボレーションコース", "Confluence Cloud", "Jira Cloud", "正式な根拠ページ", "Jira 権限スキーム", "ワークフロー遷移", "アクセス検証"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -237,6 +237,12 @@ snapshot_rule: repository requirement copies are not authoritative
 提示された検証環境で、コントリビューターは Confluence スペースにアクセスでき、`REQ-17` の閲覧設定にも名前があります。このユーザーはページを開けません。ラボ所有者は同じページ ID を開けます。親ページで閲覧を許可されているのはラボ所有者グループだけです。子ページのアクセス範囲は、格納先のアクセス範囲を超えられません。
 
 コントリビューターの想定された読み取りを `Failed` と記録します。権限を変更する前に、スペース管理者に親ページと同じ階層のページの承認済み閲覧者を確認してもらいます。レビューを経た修正後に、同じページ ID で許可ユーザーの読み取りと除外ユーザーの拒否を再確認します。保護対象の本文をコピーせず、観測結果を記録します。 [コンテンツ単位の権限に関する Atlassian のガイド](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
+
+### Jira で重複する権限を確認する {#check-overlapping-jira-role-grants}
+
+提示されたテスト記録では、コントリビューターが `PROP-042` を `Review` から `Approved` に移しています。ロール表では所定の承認者だけが承認できますが、記録上、このユーザーはロールの変更後も遷移を許可されたグループに残っていました。
+
+想定した拒否の確認を `Failed` と記録します。ラボ管理者に権限の確認、意図しないグループ所属の解除、検証項目を `Review` に戻す作業を依頼します。同じリビジョンと記録済みの二人の担当者の判断を使い、コントリビューターが拒否されて状態が変わらず、所定の承認者が遷移できることを確認します。コントリビューターの下書き作成権限も確認します。
 
 ## トラブルシューティングとロールバック
 
