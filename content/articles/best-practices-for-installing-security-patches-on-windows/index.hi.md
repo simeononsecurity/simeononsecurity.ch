@@ -1,7 +1,7 @@
 ---
 title: "Windows में संचयी सुरक्षा अपडेट इंस्टॉल करना"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Windows में संचयी सुरक्षा अपडेट इंस्टॉल करना सीखें और साइबर हमलों से अपने सिस्टम की सुरक्षा के लिए सुझाए गए तरीके अपनाएँ।"
@@ -109,7 +109,7 @@ ______
 
 **पैच प्रबंधन प्रणाली** एक स्वचालित उपकरण है जो कई सिस्टमों पर **संचयी सुरक्षा अपडेट** प्रबंधित और तैनात करने में मदद करता है। यह पैच तैनाती को स्वचालित करके सिस्टम अपडेट रखने में लगने वाला समय और मेहनत घटाता है।
 
-**Microsoft System Center Configuration Manager (SCCM)** एक लोकप्रिय पैच प्रबंधन प्रणाली है। इससे संगठन के पैच प्रबंधित और तैनात किए जा सकते हैं। केंद्रीय कंसोल कई सिस्टमों पर पैच की निगरानी और तैनाती आसान बनाता है।
+केंद्रीय कंसोल से अपडेट लागू करने के लिए **Microsoft Configuration Manager** (पहले SCCM) इस्तेमाल करें। सॉफ़्टवेयर अपडेट पॉइंट को कॉन्फ़िगर और सिंक करें, फिर क्लाइंट के स्कैन और स्थिति रिपोर्ट का इंतज़ार करें। परिनियोजन का दायरा बढ़ाने से पहले पायलट संग्रह में इंस्टॉल हुए अपडेट और स्कैन की त्रुटियाँ देखें।
 
 पैच प्रबंधन प्रणाली के कई लाभ हैं:
 
@@ -129,7 +129,7 @@ Windows में **संचयी सुरक्षा अपडेट** इ�
 
 [1] Microsoft. (2021, 12 जनवरी). Security Update Guide. 22 मार्च 2023 को प्राप्त: https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 अगस्त). System Center Configuration Manager (SCCM). 22 मार्च 2023 को प्राप्त: https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Configuration Manager में सॉफ़्टवेयर अपडेट का परिचय. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. 22 मार्च 2023 को प्राप्त: https://www.acronis.com/en-us/products/true-image/
 

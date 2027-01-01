@@ -1,7 +1,7 @@
 ---
 title: "Instalar actualizaciones de seguridad acumulativas en Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprende a instalar actualizaciones de seguridad acumulativas en Windows y sigue prácticas recomendadas para proteger tu sistema contra ciberataques."
@@ -109,7 +109,7 @@ Probar en un entorno que no sea de producción ayuda a confirmar que el parche n
 
 Un **sistema de gestión de parches** es una herramienta automatizada que ayuda a gestionar e implementar **actualizaciones de seguridad acumulativas** en varios sistemas. Automatiza la implementación y reduce el tiempo y el esfuerzo necesarios para mantener los sistemas actualizados.
 
-**Microsoft System Center Configuration Manager (SCCM)** es un sistema de gestión de parches popular. Permite gestionar e implementar parches en una organización. Una consola central facilita el seguimiento y la implementación de parches en varios sistemas.
+Use **Microsoft Configuration Manager** (antes SCCM) para implementar actualizaciones desde una consola central. Configure y sincronice un punto de actualización de software y espere a que los clientes analicen y comuniquen su estado. Revise las actualizaciones instaladas y los errores de análisis de la recopilación piloto antes de ampliar la implementación.
 
 Un sistema de gestión de parches ofrece varias ventajas, entre ellas:
 
@@ -129,7 +129,7 @@ Instalar **actualizaciones de seguridad acumulativas** en Windows es esencial pa
 
 [1] Microsoft. (2021, 12 de enero). Security Update Guide. Consultado el 22 de marzo de 2023 en https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 de agosto). System Center Configuration Manager (SCCM). Consultado el 22 de marzo de 2023 en https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introducción a las actualizaciones de software en Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Consultado el 22 de marzo de 2023 en https://www.acronis.com/en-us/products/true-image/
 

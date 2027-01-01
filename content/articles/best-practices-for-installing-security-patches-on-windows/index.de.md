@@ -1,7 +1,7 @@
 ---
 title: "Kumulative Sicherheitsupdates in Windows installieren"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Erfahre, wie du kumulative Sicherheitsupdates in Windows installierst und dein System mit bewährten Verfahren vor Cyberangriffen schützt."
@@ -109,7 +109,7 @@ Tests in einer Nicht-Produktionsumgebung helfen sicherzustellen, dass der Patch 
 
 Ein **Patchverwaltungssystem** ist ein automatisiertes Werkzeug, mit dem sich **kumulative Sicherheitsupdates** auf mehreren Systemen verwalten und bereitstellen lassen. Es automatisiert die Patchbereitstellung und senkt den Zeit- und Arbeitsaufwand, der nötig ist, um Systeme aktuell zu halten.
 
-**Microsoft System Center Configuration Manager (SCCM)** ist ein verbreitetes Patchverwaltungssystem. Es ermöglicht, Patches in einer Organisation zu verwalten und bereitzustellen. Eine zentrale Konsole vereinfacht die Überwachung und Bereitstellung von Patches auf mehreren Systemen.
+Verteilen Sie Updates mit **Microsoft Configuration Manager** (früher SCCM) über eine zentrale Konsole. Richten Sie einen Softwareupdatepunkt ein und synchronisieren Sie ihn. Lassen Sie die Clients nach Updates suchen und ihren Status melden. Prüfen Sie in der Pilotsammlung die installierten Updates und Suchfehler, bevor Sie die Bereitstellung ausweiten.
 
 Ein Patchverwaltungssystem bietet unter anderem folgende Vorteile:
 
@@ -129,7 +129,7 @@ Die Installation **kumulativer Sicherheitsupdates** in Windows ist entscheidend,
 
 [1] Microsoft. (2021, 12. Januar). Security Update Guide. Abgerufen am 22. März 2023 von https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11. August). System Center Configuration Manager (SCCM). Abgerufen am 22. März 2023 von https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Einführung in Softwareupdates in Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Abgerufen am 22. März 2023 von https://www.acronis.com/en-us/products/true-image/
 

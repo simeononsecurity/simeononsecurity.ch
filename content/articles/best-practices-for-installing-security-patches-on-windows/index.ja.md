@@ -1,7 +1,7 @@
 ---
 title: "Windowsで累積セキュリティ更新プログラムをインストールする"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Windowsで累積セキュリティ更新プログラムをインストールし、推奨手順に従ってシステムをサイバー攻撃から保護する方法を説明します。"
@@ -109,7 +109,7 @@ ______
 
 **パッチ管理システム**は、複数のシステムに対する**累積セキュリティ更新プログラム**の管理と展開を支援する自動化ツールです。パッチ展開を自動化し、システムを最新の状態に保つための時間と作業を削減します。
 
-**Microsoft System Center Configuration Manager**（SCCM）は、一般的なパッチ管理システムです。組織内のパッチを管理して展開できます。中央コンソールを使うと、複数のシステムに対するパッチの追跡と展開が容易になります。
+**Microsoft Configuration Manager**（旧 SCCM）を使うと、中央コンソールから更新を配布できます。ソフトウェア更新ポイントを設定して同期し、クライアントのスキャンと状態報告を待ちます。配布対象を広げる前に、パイロット用コレクションでインストール済みの更新とスキャン エラーを確認してください。
 
 パッチ管理システムには次のような利点があります。
 
@@ -129,7 +129,7 @@ Windowsに**累積セキュリティ更新プログラム**をインストール
 
 [1] Microsoft. (2021, 1月12日). Security Update Guide. 2023年3月22日取得: https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 8月11日). System Center Configuration Manager (SCCM). 2023年3月22日取得: https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Configuration Manager のソフトウェア更新プログラムの概要. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. 2023年3月22日取得: https://www.acronis.com/en-us/products/true-image/
 

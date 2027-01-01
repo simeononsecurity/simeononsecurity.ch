@@ -1,7 +1,7 @@
 ---
 title: "Windows ਵਿੱਚ ਇਕੱਠੇ ਸੁਰੱਖਿਆ ਅੱਪਡੇਟ ਸਥਾਪਤ ਕਰਨਾ"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Windows ਵਿੱਚ ਇਕੱਠੇ ਸੁਰੱਖਿਆ ਅੱਪਡੇਟ ਸਥਾਪਤ ਕਰਨ ਅਤੇ ਸਾਈਬਰ ਹਮਲਿਆਂ ਤੋਂ ਸਿਸਟਮ ਦੀ ਰੱਖਿਆ ਲਈ ਸਿਫ਼ਾਰਸ਼ੀ ਤਰੀਕਿਆਂ ਬਾਰੇ ਜਾਣੋ।"
@@ -109,7 +109,7 @@ ______
 
 **ਪੈਚ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ** ਇੱਕ ਸਵੈਚਾਲਿਤ ਸਾਧਨ ਹੈ ਜੋ ਕਈ ਸਿਸਟਮਾਂ ਉੱਤੇ **ਇਕੱਠੇ ਸੁਰੱਖਿਆ ਅੱਪਡੇਟਾਂ** ਦਾ ਪ੍ਰਬੰਧਨ ਅਤੇ ਤਾਇਨਾਤੀ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਇਹ ਪੈਚ ਤਾਇਨਾਤੀ ਨੂੰ ਸਵੈਚਾਲਿਤ ਕਰਦਾ ਹੈ ਅਤੇ ਸਿਸਟਮ ਅੱਪਡੇਟ ਰੱਖਣ ਲਈ ਲੱਗਣ ਵਾਲਾ ਸਮਾਂ ਅਤੇ ਮਿਹਨਤ ਘਟਾਉਂਦਾ ਹੈ।
 
-**Microsoft System Center Configuration Manager (SCCM)** ਇੱਕ ਪ੍ਰਸਿੱਧ ਪੈਚ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ ਹੈ। ਇਸ ਨਾਲ ਸੰਸਥਾ ਦੇ ਪੈਚਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਅਤੇ ਤਾਇਨਾਤੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ। ਕੇਂਦਰੀ ਕੰਸੋਲ ਕਈ ਸਿਸਟਮਾਂ ਦੇ ਪੈਚਾਂ ਦੀ ਨਿਗਰਾਨੀ ਅਤੇ ਤਾਇਨਾਤੀ ਸੌਖੀ ਬਣਾਉਂਦਾ ਹੈ।
+ਕੇਂਦਰੀ ਕੰਸੋਲ ਤੋਂ ਅੱਪਡੇਟ ਲਾਗੂ ਕਰਨ ਲਈ **Microsoft Configuration Manager** (ਪਹਿਲਾਂ SCCM) ਵਰਤੋ। ਸਾਫਟਵੇਅਰ ਅੱਪਡੇਟ ਪੁਆਇੰਟ ਦੀ ਸੰਰਚਨਾ ਅਤੇ ਸਿੰਕ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕਲਾਇੰਟਾਂ ਦੇ ਸਕੈਨ ਅਤੇ ਸਥਿਤੀ ਰਿਪੋਰਟ ਦੀ ਉਡੀਕ ਕਰੋ। ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਪਾਇਲਟ ਕਲੈਕਸ਼ਨ ਵਿੱਚ ਇੰਸਟਾਲ ਹੋਏ ਅੱਪਡੇਟ ਅਤੇ ਸਕੈਨ ਦੀਆਂ ਗਲਤੀਆਂ ਜਾਂਚੋ।
 
 ਪੈਚ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ ਦੇ ਕੁਝ ਫ਼ਾਇਦੇ ਹਨ:
 
@@ -129,7 +129,7 @@ Windows ਵਿੱਚ **ਇਕੱਠੇ ਸੁਰੱਖਿਆ ਅੱਪਡੇਟ*
 
 [1] Microsoft. (2021, 12 ਜਨਵਰੀ). Security Update Guide. 22 ਮਾਰਚ 2023 ਨੂੰ ਪ੍ਰਾਪਤ ਕੀਤਾ: https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 ਅਗਸਤ). System Center Configuration Manager (SCCM). 22 ਮਾਰਚ 2023 ਨੂੰ ਪ੍ਰਾਪਤ ਕੀਤਾ: https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Configuration Manager ਵਿੱਚ ਸਾਫਟਵੇਅਰ ਅੱਪਡੇਟ ਦੀ ਜਾਣ-ਪਛਾਣ. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. 22 ਮਾਰਚ 2023 ਨੂੰ ਪ੍ਰਾਪਤ ਕੀਤਾ: https://www.acronis.com/en-us/products/true-image/
 

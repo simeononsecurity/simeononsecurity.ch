@@ -1,7 +1,7 @@
 ---
 title: "Cumulatieve beveiligingsupdates installeren in Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Leer cumulatieve beveiligingsupdates in Windows installeren en volg praktische stappen om je systeem tegen cyberaanvallen te beschermen."
@@ -109,7 +109,7 @@ Testen in een niet-productieomgeving helpt voorkomen dat een patch de productieo
 
 Een **patchbeheersysteem** is een geautomatiseerd hulpmiddel voor het beheren en implementeren van **cumulatieve beveiligingsupdates** op meerdere systemen. Het automatiseert de patchimplementatie en vermindert de tijd en moeite die nodig zijn om systemen bij te werken.
 
-**Microsoft System Center Configuration Manager (SCCM)** is een populair voorbeeld. Hiermee kun je patches voor je organisatie beheren en implementeren. Een centrale console maakt het eenvoudiger om patches op meerdere systemen te volgen en uit te rollen.
+Gebruik **Microsoft Configuration Manager** (voorheen SCCM) om updates vanuit één console uit te rollen. Stel een software-updatepunt in en synchroniseer het. Laat de clients daarna scannen en hun status melden. Controleer in de pilotverzameling welke updates zijn geïnstalleerd en of scans mislukten voordat je de uitrol uitbreidt.
 
 Een patchbeheersysteem biedt onder andere:
 
@@ -129,7 +129,7 @@ Het installeren van **cumulatieve beveiligingsupdates** in Windows is essentieel
 
 [1] Microsoft. (2021, 12 januari). Security Update Guide. Opgehaald op 22 maart 2023 via https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 augustus). System Center Configuration Manager (SCCM). Opgehaald op 22 maart 2023 via https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introductie tot software-updates in Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Opgehaald op 22 maart 2023 via https://www.acronis.com/en-us/products/true-image/
 

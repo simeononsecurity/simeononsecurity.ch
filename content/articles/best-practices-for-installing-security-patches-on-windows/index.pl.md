@@ -1,7 +1,7 @@
 ---
 title: "Instalowanie zbiorczych aktualizacji zabezpieczeń w systemie Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Dowiedz się, jak instalować zbiorcze aktualizacje zabezpieczeń w systemie Windows i stosować dobre praktyki, które chronią system przed cyberatakami."
@@ -109,7 +109,7 @@ Testowanie w środowisku nieprodukcyjnym pomaga upewnić się, że poprawka nie 
 
 **System zarządzania poprawkami** to zautomatyzowane narzędzie, które pomaga zarządzać **zbiorczymi aktualizacjami zabezpieczeń** i wdrażać je na wielu systemach. Automatyzuje wdrażanie poprawek, ograniczając czas i pracę potrzebne do aktualizowania systemów.
 
-Przykładem popularnego systemu jest **Microsoft System Center Configuration Manager (SCCM)**. Pozwala on zarządzać poprawkami i wdrażać je w całej organizacji. Centralna konsola ułatwia śledzenie oraz instalowanie aktualizacji na wielu systemach.
+Użyj **Microsoft Configuration Manager** (dawniej SCCM), aby wdrażać aktualizacje z centralnej konsoli. Skonfiguruj i zsynchronizuj punkt aktualizacji oprogramowania, a następnie poczekaj na skanowanie i raporty stanu klientów. Przed rozszerzeniem wdrożenia sprawdź zainstalowane aktualizacje i błędy skanowania w kolekcji pilotażowej.
 
 System zarządzania poprawkami zapewnia między innymi:
 
@@ -129,7 +129,7 @@ Instalowanie **zbiorczych aktualizacji zabezpieczeń** w systemie Windows ma klu
 
 [1] Microsoft. (2021, 12 stycznia). Security Update Guide. Pobrano 22 marca 2023 r. z https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 sierpnia). System Center Configuration Manager (SCCM). Pobrano 22 marca 2023 r. z https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Wprowadzenie do aktualizacji oprogramowania w Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Pobrano 22 marca 2023 r. z https://www.acronis.com/en-us/products/true-image/
 

@@ -1,7 +1,7 @@
 ---
 title: "在 Windows 中安装累积安全更新"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "了解如何在 Windows 中安装累积安全更新，并遵循建议的做法来保护系统免受网络攻击。"
@@ -109,7 +109,7 @@ ______
 
 **补丁管理系统**是一种自动化工具，可帮助在多个系统上管理和部署**累积安全更新**。它能自动执行补丁部署，减少保持系统最新状态所需的时间和精力。
 
-**Microsoft System Center Configuration Manager (SCCM)** 是一种常见的补丁管理系统，可用于在组织内管理和部署补丁。集中式控制台让你更容易跟踪并向多个系统部署补丁。
+使用 **Microsoft Configuration Manager**（原 SCCM）从中央控制台部署更新。配置并同步软件更新点，等待客户端扫描并报告状态。扩大部署范围前，检查试点集合中已安装的更新和扫描错误。
 
 补丁管理系统的优点包括：
 
@@ -129,7 +129,7 @@ ______
 
 [1] Microsoft. (2021, 1 月 12 日). Security Update Guide. 2023 年 3 月 22 日查阅：https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 8 月 11 日). System Center Configuration Manager (SCCM). 2023 年 3 月 22 日查阅：https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Configuration Manager 软件更新简介. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. 2023 年 3 月 22 日查阅：https://www.acronis.com/en-us/products/true-image/
 

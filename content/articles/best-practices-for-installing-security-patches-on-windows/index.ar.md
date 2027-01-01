@@ -1,7 +1,7 @@
 ---
 title: "تثبيت تحديثات الأمان التراكمية في Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "تعرّف على كيفية تثبيت تحديثات الأمان التراكمية في Windows واتبع الممارسات الموصى بها لحماية نظامك من الهجمات السيبرانية."
@@ -109,7 +109,7 @@ ______
 
 **نظام إدارة التصحيحات** أداة مؤتمتة تساعد على إدارة **تحديثات الأمان التراكمية** ونشرها على أنظمة متعددة. وتؤتمت عملية النشر، مما يقلل الوقت والجهد اللازمين لإبقاء الأنظمة محدّثة.
 
-يُعد **Microsoft System Center Configuration Manager (SCCM)** نظامًا شائعًا لإدارة التصحيحات. فهو يتيح إدارة التصحيحات ونشرها في المؤسسة. وتسهّل وحدة التحكم المركزية تتبع التصحيحات ونشرها على أنظمة متعددة.
+استخدم **Microsoft Configuration Manager** (المعروف سابقًا باسم SCCM) لنشر التحديثات من وحدة تحكم مركزية. هيّئ نقطة تحديث البرامج وزامنها، ثم انتظر فحص أجهزة العميل وإبلاغها عن حالتها. راجع التحديثات المثبتة وأخطاء الفحص في المجموعة التجريبية قبل توسيع النشر.
 
 يوفر نظام إدارة التصحيحات عدة مزايا، منها:
 
@@ -129,7 +129,7 @@ ______
 
 [1] Microsoft. (2021, 12 يناير). Security Update Guide. تم الاطلاع عليه في 22 مارس 2023 عبر https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 أغسطس). System Center Configuration Manager (SCCM). تم الاطلاع عليه في 22 مارس 2023 عبر https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. مقدمة إلى تحديثات البرامج في Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. تم الاطلاع عليه في 22 مارس 2023 عبر https://www.acronis.com/en-us/products/true-image/
 

@@ -1,7 +1,7 @@
 ---
 title: "Installare gli aggiornamenti cumulativi di sicurezza in Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Scopri come installare gli aggiornamenti cumulativi di sicurezza in Windows e seguire le pratiche consigliate per proteggere il sistema dagli attacchi informatici."
@@ -109,7 +109,7 @@ Provare gli aggiornamenti in un ambiente non di produzione aiuta a evitare effet
 
 Un **sistema di gestione delle patch** è uno strumento automatizzato che aiuta a gestire e distribuire **aggiornamenti cumulativi di sicurezza** su più sistemi. Automatizza la distribuzione delle patch e riduce il tempo e il lavoro necessari per mantenere aggiornati i sistemi.
 
-**Microsoft System Center Configuration Manager (SCCM)** è un sistema di gestione delle patch molto diffuso. Consente di gestire e distribuire le patch nell'organizzazione. Una console centralizzata semplifica il monitoraggio e la distribuzione degli aggiornamenti su più sistemi.
+Usa **Microsoft Configuration Manager** (in precedenza SCCM) per distribuire gli aggiornamenti da una console centrale. Configura e sincronizza un punto di aggiornamento software, poi attendi che i client eseguano l’analisi e segnalino il proprio stato. Prima di ampliare la distribuzione, controlla gli aggiornamenti installati e gli errori di analisi nella raccolta pilota.
 
 Un sistema di gestione delle patch offre diversi vantaggi, tra cui:
 
@@ -129,7 +129,7 @@ Installare gli **aggiornamenti cumulativi di sicurezza** in Windows è essenzial
 
 [1] Microsoft. (2021, 12 gennaio). Security Update Guide. Consultato il 22 marzo 2023 su https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 agosto). System Center Configuration Manager (SCCM). Consultato il 22 marzo 2023 su https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introduzione agli aggiornamenti software in Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Consultato il 22 marzo 2023 su https://www.acronis.com/en-us/products/true-image/
 

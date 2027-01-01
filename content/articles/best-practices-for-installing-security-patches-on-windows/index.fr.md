@@ -1,7 +1,7 @@
 ---
 title: "Installer les mises à jour cumulatives de sécurité dans Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Apprenez à installer les mises à jour cumulatives de sécurité dans Windows et appliquez les bonnes pratiques pour protéger votre système contre les cyberattaques."
@@ -109,7 +109,7 @@ Les tests hors production permettent de vérifier qu'un correctif n'aura pas d'e
 
 Un **système de gestion des correctifs** est un outil automatisé qui aide à gérer et à déployer les **mises à jour cumulatives de sécurité** sur plusieurs systèmes. Il automatise le déploiement et réduit le temps et les efforts nécessaires pour maintenir les systèmes à jour.
 
-**Microsoft System Center Configuration Manager (SCCM)** est un système de gestion des correctifs courant. Il permet de gérer et de déployer des correctifs dans une organisation. Une console centralisée facilite leur suivi et leur déploiement sur plusieurs systèmes.
+Utilisez **Microsoft Configuration Manager** (anciennement SCCM) pour déployer les mises à jour depuis une console centrale. Après avoir configuré et synchronisé un point de mise à jour logicielle, laissez les clients lancer leur analyse et transmettre leur état. Vérifiez les mises à jour installées et les erreurs d’analyse dans le regroupement pilote avant d’étendre le déploiement.
 
 Un système de gestion des correctifs présente plusieurs avantages :
 
@@ -129,7 +129,7 @@ L'installation de **mises à jour cumulatives de sécurité** dans Windows est e
 
 [1] Microsoft. (2021, 12 janvier). Security Update Guide. Consulté le 22 mars 2023 sur https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 août). System Center Configuration Manager (SCCM). Consulté le 22 mars 2023 sur https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Présentation des mises à jour logicielles dans Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Consulté le 22 mars 2023 sur https://www.acronis.com/en-us/products/true-image/
 

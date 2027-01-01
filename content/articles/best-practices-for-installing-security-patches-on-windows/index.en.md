@@ -1,7 +1,7 @@
 ---
 title: "Installing Cumulative Security Patches on Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Learn how to install cumulative security patches on Windows and follow best practices to keep your system secure from cyber attacks."
@@ -109,7 +109,7 @@ To sum up, testing on a non-production environment is a best practice that helps
 
 A **patch management system** is an automated tool that helps manage and deploy **cumulative security patches** across multiple systems. It automates the process of deploying patches, reducing the time and effort required to keep systems up to date.
 
-For example, **Microsoft's System Center Configuration Manager (SCCM)** is a popular patch management system that allows you to manage and deploy patches across your organization. SCCM provides a central console for managing patches, making it easier to track and deploy patches across multiple systems.
+Use **Microsoft Configuration Manager** (formerly SCCM) to deploy updates from a central console. After setting up and synchronizing a software update point, let clients scan and report their status. Check the pilot collection for installed updates or scan errors before widening the deployment.
 
 Using a patch management system provides several benefits, including:
 
@@ -129,7 +129,7 @@ Wrapping up, installing **cumulative security patches** on Windows is essential 
 
 [1] Microsoft. (2021, January 12). Security Update Guide. Retrieved March 22, 2023, from https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, August 11). System Center Configuration Manager (SCCM). Retrieved March 22, 2023, from https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introduction to software updates in Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Retrieved March 22, 2023, from https://www.acronis.com/en-us/products/true-image/
 

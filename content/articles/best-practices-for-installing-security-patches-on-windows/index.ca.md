@@ -1,7 +1,7 @@
 ---
 title: "Instal·lar actualitzacions acumulatives de seguretat a Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprèn a instal·lar actualitzacions acumulatives de seguretat a Windows i segueix les pràctiques recomanades per protegir el sistema dels ciberatacs."
@@ -109,7 +109,7 @@ Provar en un entorn que no sigui de producció ajuda a comprovar que el pedaç n
 
 Un **sistema de gestió de pedaços** és una eina automatitzada que ajuda a gestionar i desplegar **actualitzacions acumulatives de seguretat** en diversos sistemes. Automatitza el desplegament i redueix el temps i la feina necessaris per mantenir els sistemes al dia.
 
-**Microsoft System Center Configuration Manager (SCCM)** és un sistema de gestió de pedaços popular. Permet gestionar i desplegar pedaços a tota una organització. Una consola central facilita el seguiment i el desplegament de pedaços en diversos sistemes.
+Fes servir **Microsoft Configuration Manager** (abans SCCM) per desplegar actualitzacions des d’una consola central. Configura i sincronitza un punt d’actualització de programari i espera que els clients facin l’examen i en comuniquin l’estat. Revisa les actualitzacions instal·lades i els errors d’examen de la col·lecció pilot abans d’ampliar el desplegament.
 
 Un sistema de gestió de pedaços ofereix diversos avantatges:
 
@@ -129,7 +129,7 @@ Instal·lar **actualitzacions acumulatives de seguretat** a Windows és essencia
 
 [1] Microsoft. (2021, 12 de gener). Security Update Guide. Consultat el 22 de març de 2023 a https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 d'agost). System Center Configuration Manager (SCCM). Consultat el 22 de març de 2023 a https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introducció a les actualitzacions de programari de Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Consultat el 22 de març de 2023 a https://www.acronis.com/en-us/products/true-image/
 

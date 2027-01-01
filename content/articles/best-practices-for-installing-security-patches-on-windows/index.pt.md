@@ -1,7 +1,7 @@
 ---
 title: "Instalar atualizações cumulativas de segurança no Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Aprenda a instalar atualizações cumulativas de segurança no Windows e siga boas práticas para proteger o sistema contra ciberataques."
@@ -109,7 +109,7 @@ Testar em um ambiente que não seja de produção ajuda a garantir que o patch n
 
 Um **sistema de gerenciamento de patches** é uma ferramenta automatizada que ajuda a gerenciar e implantar **atualizações cumulativas de segurança** em vários sistemas. Ele automatiza a implantação e reduz o tempo e o esforço necessários para manter os sistemas atualizados.
 
-O **Microsoft System Center Configuration Manager (SCCM)** é um sistema popular de gerenciamento de patches. Ele permite gerenciar e implantar patches em uma organização. Um console centralizado facilita o acompanhamento e a implantação em vários sistemas.
+Use o **Microsoft Configuration Manager** (antigo SCCM) para implantar atualizações pelo console central. Configure e sincronize um ponto de atualização de software e aguarde a verificação e o relatório de status dos clientes. Confira as atualizações instaladas e os erros de verificação na coleção piloto antes de ampliar a implantação.
 
 Um sistema de gerenciamento de patches oferece vários benefícios, como:
 
@@ -129,7 +129,7 @@ Instalar **atualizações cumulativas de segurança** no Windows é essencial pa
 
 [1] Microsoft. (2021, 12 de janeiro). Security Update Guide. Acessado em 22 de março de 2023 em https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 de agosto). System Center Configuration Manager (SCCM). Acessado em 22 de março de 2023 em https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introdução às atualizações de software no Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Acessado em 22 de março de 2023 em https://www.acronis.com/en-us/products/true-image/
 

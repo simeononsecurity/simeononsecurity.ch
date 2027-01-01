@@ -1,7 +1,7 @@
 ---
 title: "Windows-এ ক্রমযোজিত নিরাপত্তা আপডেট ইনস্টল করা"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Windows-এ ক্রমযোজিত নিরাপত্তা আপডেট ইনস্টল করা শিখুন এবং সাইবার আক্রমণ থেকে সিস্টেম সুরক্ষিত রাখতে সুপারিশ করা পদ্ধতি অনুসরণ করুন।"
@@ -109,7 +109,7 @@ ______
 
 **প্যাচ ব্যবস্থাপনা সিস্টেম** এমন একটি স্বয়ংক্রিয় সরঞ্জাম, যা একাধিক সিস্টেমে **ক্রমযোজিত নিরাপত্তা আপডেট** পরিচালনা ও স্থাপন করতে সাহায্য করে। এটি প্যাচ স্থাপন স্বয়ংক্রিয় করে এবং সিস্টেম আপডেট রাখার সময় ও শ্রম কমায়।
 
-**Microsoft System Center Configuration Manager (SCCM)** একটি জনপ্রিয় প্যাচ ব্যবস্থাপনা সিস্টেম। এটি দিয়ে প্রতিষ্ঠানের প্যাচ পরিচালনা ও স্থাপন করা যায়। কেন্দ্রীয় কনসোল একাধিক সিস্টেমে প্যাচ পর্যবেক্ষণ ও স্থাপন সহজ করে।
+কেন্দ্রীয় কনসোল থেকে আপডেট বিতরণে **Microsoft Configuration Manager** (পূর্বনাম SCCM) ব্যবহার করুন। সফটওয়্যার আপডেট পয়েন্ট কনফিগার ও সিঙ্ক করে ক্লায়েন্টগুলোর স্ক্যান ও অবস্থা জানানোর জন্য অপেক্ষা করুন। বিতরণ বাড়ানোর আগে পরীক্ষামূলক সংগ্রহে ইনস্টল হওয়া আপডেট ও স্ক্যানের ত্রুটি দেখুন।
 
 প্যাচ ব্যবস্থাপনা সিস্টেমের কয়েকটি সুবিধা রয়েছে:
 
@@ -129,7 +129,7 @@ Windows-এ **ক্রমযোজিত নিরাপত্তা আপড�
 
 [1] Microsoft. (2021, 12 জানুয়ারি). Security Update Guide. 22 মার্চ 2023-এ দেখা হয়েছে: https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 আগস্ট). System Center Configuration Manager (SCCM). 22 মার্চ 2023-এ দেখা হয়েছে: https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Configuration Manager-এ সফটওয়্যার আপডেটের পরিচিতি. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. 22 মার্চ 2023-এ দেখা হয়েছে: https://www.acronis.com/en-us/products/true-image/
 

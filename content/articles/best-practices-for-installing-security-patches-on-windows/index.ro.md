@@ -1,7 +1,7 @@
 ---
 title: "Instalarea actualizărilor cumulative de securitate în Windows"
 date: 2023-03-22
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
 description: "Află cum să instalezi actualizări cumulative de securitate în Windows și urmează bune practici pentru a-ți proteja sistemul împotriva atacurilor cibernetice."
@@ -109,7 +109,7 @@ Testarea într-un mediu non-producție ajută la verificarea faptului că patch-
 
 Un **sistem de gestionare a patch-urilor** este un instrument automatizat pentru gestionarea și implementarea **actualizărilor cumulative de securitate** pe mai multe sisteme. Automatizează implementarea patch-urilor și reduce timpul și efortul necesare pentru menținerea sistemelor la zi.
 
-**Microsoft System Center Configuration Manager (SCCM)** este un sistem popular de gestionare a patch-urilor. Îți permite să gestionezi și să implementezi patch-uri în organizație. O consolă centralizată ușurează urmărirea și implementarea patch-urilor pe mai multe sisteme.
+Folosește **Microsoft Configuration Manager** (fostul SCCM) pentru a distribui actualizări dintr-o consolă centrală. Configurează și sincronizează un punct de actualizare software, apoi așteaptă ca dispozitivele client să scaneze și să raporteze starea. Verifică actualizările instalate și erorile de scanare în colecția pilot înainte de a extinde implementarea.
 
 Un sistem de gestionare a patch-urilor oferă mai multe avantaje:
 
@@ -129,7 +129,7 @@ Instalarea **actualizărilor cumulative de securitate** în Windows este esenți
 
 [1] Microsoft. (2021, 12 ianuarie). Security Update Guide. Consultat la 22 martie 2023 la https://msrc.microsoft.com/update-guide/
 
-[2] Microsoft. (2021, 11 august). System Center Configuration Manager (SCCM). Consultat la 22 martie 2023 la https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction
+[2] Microsoft. Introducere în actualizările software din Configuration Manager. https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-introduction
 
 [3] Acronis. (2022). Acronis True Image. Consultat la 22 martie 2023 la https://www.acronis.com/en-us/products/true-image/
 
