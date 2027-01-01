@@ -267,11 +267,12 @@ coverCaption: "助力你的网络职业生涯"
 - 排查常见线缆问题：衰减、干扰、引脚接错、端口损坏、开路与短路等
 - 线缆排查的必备工具：压线钳、打线刀、寻线器、线缆测试仪等
 
-### [网络工具与网关恢复](/network-plus/network-plus-course-network-software-tools-commands/) {#网络软件工具与命令}
+### [网络工具、网关恢复与链路邻居](/network-plus/network-plus-course-network-software-tools-commands/) {#网络软件工具与命令}
 - 探讨必备的网络软件工具：WiFi 分析器、协议分析器、带宽测速器等
 - 理解命令行工具：ping、ipconfig/ifconfig/ip、nslookup/dig、traceroute/tracert 等
 - 用于排查的基础网络平台命令：show interface、show config、show route 等
 - 使用网络软件工具与命令时的注意事项：设备配置审查、路由表等
+[核实上行链路接到了哪台交换机](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [排查通用网络问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#排查通用网络问题}
 - 常见网络问题：冲突、广播风暴、MAC 或 IP 地址重复、非对称路由等

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Tools and Gateway Recovery"
+title: "CompTIA Network+ N10-009: Network Tools, Gateway Recovery and Link Neighbors"
 date: 2023-07-29
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Record address, route, DNS, socket and packet evidence. Diagnose an incorrect gateway and prove service recovery for N10-009."
+description: "Test gateways and compare LLDP records from both ends of a switch link before deciding whether a patch is incorrect."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Tools", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp"
@@ -112,7 +112,7 @@ Interpret each result narrowly. A successful ping proves a reply to ICMP from on
 | Question | First tool | Follow-up |
 |---|---|---|
 | **Does the host have valid local settings?** | `ipconfig`, `ip`, or `ifconfig` | Compare address, prefix, gateway, and DNS with the intended network. |
-| **Does a route match the destination?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Check the matching prefix and next hop. Trace the path to see which hops respond. |
+| **Does a route match the destination?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) and Linux `ip route` | Check the matching prefix and next hop. Trace the path to see which hops respond. |
 | **Does DNS answer?** | `nslookup` or `dig` | Query a known resolver and compare an authoritative answer. |
 | **Which service listens locally?** | `netstat` or `ss` | Map the port to a process and confirm the service owner. |
 | **What crossed the interface?** | Wireshark or `tcpdump` | Save a short pcapng capture with a documented filter. |
@@ -151,6 +151,12 @@ Network software tools and command line utilities play a vital role in network t
 ## Compare neighbor-discovery protocols (objective 5.5)
 
 LLDP is the IEEE vendor-neutral Link Layer Discovery Protocol. CDP is Cisco's proprietary Cisco Discovery Protocol. Both advertise adjacent-device information such as device identity, port, and capabilities when enabled. Use the protocol supported by both ends, verify the local and neighbor port mapping, and apply policy before enabling discovery on untrusted segments.
+
+### Verify an uplink from both ends {#verify-uplink-neighbor}
+
+The approved cabling record connects switch A to switch B. A fresh LLDP record on the uplink names switch C. Switch C independently reports switch A on the corresponding port. Compare both local interfaces and the advertised remote port IDs with the cabling record. An old neighbor entry or a single port label gives weaker evidence.
+
+Record a topology mismatch and ask the network owner to trace the approved cable before changing anything. After a corrective change, confirm both switches report the intended neighbor and port. [Cisco reference for LLDP monitoring](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Read power and address-resolution evidence (objective 5.5)
 

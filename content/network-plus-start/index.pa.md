@@ -267,11 +267,12 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਆਮ ਕੇਬਲ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ: ਐਟੈਨਿਊਏਸ਼ਨ, ਰੁਕਾਵਟ, ਗਲਤ ਪਿਨਆਊਟ, ਖਰਾਬ ਪੋਰਟ, ਓਪਨ/ਸ਼ਾਰਟ ਅਤੇ ਹੋਰ
 - ਕੇਬਲ ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਜ਼ਰੂਰੀ ਸੰਦ: ਕੇਬਲ ਕ੍ਰਿੰਪਰ, ਪੰਚਡਾਊਨ ਸੰਦ, ਟੋਨ ਜਨਰੇਟਰ, ਕੇਬਲ ਟੈਸਟਰ ਅਤੇ ਹੋਰ
 
-### [ਨੈੱਟਵਰਕ ਟੂਲ ਅਤੇ ਗੇਟਵੇ ਦੀ ਬਹਾਲੀ](/network-plus/network-plus-course-network-software-tools-commands/) {#ਨਟਵਰਕ-ਸਫਟਵਅਰ-ਸਦ-ਅਤ-ਕਮਡ}
+### [ਨੈੱਟਵਰਕ ਟੂਲ, ਗੇਟਵੇ ਬਹਾਲੀ ਅਤੇ ਲਿੰਕ ਦੇ ਗੁਆਂਢੀ](/network-plus/network-plus-course-network-software-tools-commands/) {#ਨਟਵਰਕ-ਸਫਟਵਅਰ-ਸਦ-ਅਤ-ਕਮਡ}
 - ਜ਼ਰੂਰੀ ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦਾਂ ਦੀ ਖੋਜ: WiFi ਵਿਸ਼ਲੇਸ਼ਕ, ਪ੍ਰੋਟੋਕੋਲ ਵਿਸ਼ਲੇਸ਼ਕ, ਬੈਂਡਵਿਡਥ ਸਪੀਡ ਟੈਸਟਰ ਅਤੇ ਹੋਰ
 - ਕਮਾਂਡ ਲਾਈਨ ਸੰਦ ਸਮਝਣਾ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert ਅਤੇ ਹੋਰ
 - ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਬੁਨਿਆਦੀ ਨੈੱਟਵਰਕ ਪਲੇਟਫਾਰਮ ਕਮਾਂਡ: show interface, show config, show route ਅਤੇ ਹੋਰ
 - ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡ ਵਰਤਦੇ ਸਮੇਂ ਵਿਚਾਰ: ਡਿਵਾਈਸ ਕਨਫਿਗਰੇਸ਼ਨ ਸਮੀਖਿਆ, ਰੂਟਿੰਗ ਟੇਬਲ ਅਤੇ ਹੋਰ
+[ਜਾਂਚੋ ਕਿ ਅੱਪਲਿੰਕ ਨਾਲ ਕਿਹੜਾ ਸਵਿੱਚ ਜੁੜਿਆ ਹੈ](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#ਆਮ-ਨਟਵਰਕਗ-ਸਮਸਆਵ-ਦ-ਨਪਟਰ}
 - ਆਮ ਨੈੱਟਵਰਕਿੰਗ ਸਮੱਸਿਆਵਾਂ: ਟਕਰਾਅ, ਬ੍ਰਾਡਕਾਸਟ ਤੂਫ਼ਾਨ, ਦੁਹਰਾਏ MAC/IP ਐਡਰੈਸ, ਅਸਮਮਿਤ ਰੂਟਿੰਗ ਅਤੇ ਹੋਰ

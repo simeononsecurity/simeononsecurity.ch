@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Ferramentas de rede e recuperação do gateway"
+title: "CompTIA Network+ N10-009: Ferramentas de rede, recuperação do gateway e vizinhos"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Registre endereços, vizinhos, rotas, DNS e testes de caminho. Comprove a recuperação após corrigir o gateway."
+description: "Verifique os gateways e compare os registros LLDP das duas pontas do enlace com o plano de cabeamento."
 genre:
 - Redes
 - Ferramentas de Rede
@@ -145,7 +145,7 @@ Ferramentas de software de rede e utilitários de linha de comando frequentement
 | Pergunta | Primeira ferramenta | Próxima verificação |
 |---|---|---|
 | **As configurações locais do host são válidas?** | `ipconfig`, `ip`, `ifconfig` | Compare endereço, prefixo, gateway e DNS com o plano da rede. |
-| **Existe uma rota até o destino?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Confira o prefixo correspondente e o próximo salto. Trace o caminho para observar quais saltos respondem. |
+| **Existe uma rota até o destino?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Confira o prefixo correspondente e o próximo salto. Trace o caminho para observar quais saltos respondem. |
 | **O DNS responde?** | `nslookup`, `dig` | Consulte um resolvedor conhecido e compare a resposta com a do servidor autoritativo. |
 | **Qual serviço escuta localmente?** | `netstat`, `ss` | Associe a porta ao processo e confirme quem responde pelo serviço. |
 | **O que passou pela interface?** | Wireshark, `tcpdump` | Salve uma captura curta em formato pcapng e registre o filtro. |
@@ -181,6 +181,12 @@ Ferramentas de software de rede e utilitários de linha de comando desempenham u
 ## Comparar protocolos de descoberta de vizinhos (objetivo 5.5)
 
 O LLDP é o protocolo de descoberta da camada de enlace do IEEE, independente de fabricante. O CDP é o protocolo de descoberta proprietário da Cisco. Quando ativos, ambos anunciam aos vizinhos a identidade, a porta e os recursos do dispositivo. Escolha um protocolo compatível com as duas pontas, confira a correspondência entre as portas e siga a política antes de ativar a descoberta em segmentos não confiáveis.
+
+### Verifique um uplink pelas duas pontas {#verify-uplink-neighbor}
+
+O plano de cabeamento aprovado liga o switch A ao switch B. Um registro LLDP recente no uplink indica o switch C. Por sua vez, o switch C indica o switch A na porta correspondente. Compare as interfaces locais e os identificadores anunciados das portas remotas com o plano. Uma entrada antiga de vizinho ou uma única etiqueta de porta fornece evidência mais fraca.
+
+Registre a divergência de topologia e peça à pessoa responsável pela rede que rastreie o cabo previsto antes da alteração. Após a correção, verifique se os dois switches informam o vizinho e a porta esperados. [Referência da Cisco para monitoramento de LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretar dados de alimentação e resolução de endereços (objetivo 5.5)
 

@@ -267,11 +267,12 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Veelvoorkomende kabelproblemen oplossen: demping, interferentie, onjuiste pinout, slechte poorten, open en kortsluiting en meer
 - Essentiële hulpmiddelen voor kabelproblemen: krimptang, punchdown-tool, toongenerator, kabeltester en meer
 
-### [Netwerkhulpmiddelen en herstel van de gateway](/network-plus/network-plus-course-network-software-tools-commands/) {#netwerksoftwaretools-en--commando}
+### [Netwerktools, gatewayherstel en linkburen](/network-plus/network-plus-course-network-software-tools-commands/) {#netwerksoftwaretools-en--commando}
 - Essentiële netwerksoftware: WiFi-analyzer, protocolanalyzer, bandbreedtetester en meer
 - Opdrachtregelprogramma's: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert en meer
 - Basiscommando's voor netwerkplatformen bij probleemoplossing: show interface, show config, show route en meer
 - Aandachtspunten bij netwerksoftware en -commando's: configuratie van apparaten, routeringstabellen en meer
+[Controleer welke switch op de uplink is aangesloten](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Algemene netwerkproblemen oplossen (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#algemene-netwerkproblemen-oplossen}
 - Veelvoorkomende netwerkproblemen: collisies, broadcast storms, dubbele MAC- en IP-adressen, asymmetrische routering en meer

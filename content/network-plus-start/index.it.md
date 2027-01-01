@@ -267,11 +267,12 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Risoluzione dei problemi comuni dei cavi: attenuazione, interferenze, pinout errato, porte guaste, open e short e altro
 - Strumenti essenziali per la risoluzione dei problemi dei cavi: crimpatrice, punchdown tool, tone generator, cable tester e altro
 
-### [Strumenti di rete e ripristino del gateway](/network-plus/network-plus-course-network-software-tools-commands/) {#strumenti-e-comandi-software-di-rete}
+### [Strumenti di rete, ripristino del gateway e vicini](/network-plus/network-plus-course-network-software-tools-commands/) {#strumenti-e-comandi-software-di-rete}
 - Esplorazione degli strumenti software di rete essenziali: analizzatore WiFi, analizzatore di protocollo, tester di velocità della larghezza di banda e altro
 - Comprensione degli strumenti da riga di comando: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert e altro
 - Comandi di base della piattaforma di rete per la risoluzione dei problemi: show interface, show config, show route e altro
 - Considerazioni sull'uso degli strumenti e dei comandi software di rete: revisione della configurazione dei dispositivi, tabelle di routing e altro
+[Verifica quale switch è collegato all’uplink](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Risoluzione dei problemi generali di rete (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#risoluzione-dei-problemi-generali-di-rete}
 - Problemi di rete comuni: collisioni, broadcast storm, indirizzi MAC e IP duplicati, routing asimmetrico e altro

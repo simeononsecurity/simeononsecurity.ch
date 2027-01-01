@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Instrumente de rețea și restabilirea gateway-ului"
+title: "CompTIA Network+ N10-009: Instrumente de rețea, refacerea gateway-ului și vecini"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Înregistrează adrese, vecini, rute, DNS și teste de cale. Dovedește remedierea după o configurare greșită a gateway-ului."
+description: "Verifică gateway-ul și compară înregistrările LLDP de la ambele capete cu planul de cablare."
 genre:
 - Rețelistică
 - Unelte de rețea
@@ -145,7 +145,7 @@ Uneltele software de rețea și utilitarele din linia de comandă dispun adesea 
 | Întrebare | Primul instrument | Verificarea următoare |
 |---|---|---|
 | **Setările locale ale gazdei sunt corecte?** | `ipconfig`, `ip`, `ifconfig` | Compară adresa, prefixul, gateway-ul și DNS-ul cu planul rețelei. |
-| **Există o rută către destinație?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Verifică prefixul care se potrivește și următorul salt. Urmărește traseul pentru a vedea ce salturi răspund. |
+| **Există o rută către destinație?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Verifică prefixul care se potrivește și următorul salt. Urmărește traseul pentru a vedea ce salturi răspund. |
 | **Răspunde DNS-ul?** | `nslookup`, `dig` | Interoghează un rezolvator cunoscut și compară răspunsul cu cel al serverului autoritativ. |
 | **Ce serviciu ascultă local?** | `netstat`, `ss` | Asociază portul cu procesul și confirmă cine răspunde de serviciu. |
 | **Ce a trecut prin interfață?** | Wireshark, `tcpdump` | Salvează o captură scurtă în format pcapng și notează filtrul. |
@@ -181,6 +181,12 @@ Uneltele software de rețea și utilitarele din linia de comandă joacă un rol 
 ## Compararea protocoalelor de descoperire a vecinilor (obiectivul 5.5)
 
 LLDP este protocolul IEEE de descoperire la nivelul legăturii de date, independent de producător. CDP este protocolul de descoperire proprietar al Cisco. Când sunt active, ambele anunță vecinilor identitatea, portul și capabilitățile dispozitivului. Alege un protocol acceptat la ambele capete, verifică corespondența porturilor și aplică politica înainte de a activa descoperirea pe segmente fără încredere.
+
+### Verifică o legătură ascendentă de la ambele capete {#verify-uplink-neighbor}
+
+Planul de cablare aprobat conectează switch-ul A la switch-ul B. O înregistrare LLDP recentă pentru legătura ascendentă indică switch-ul C. La rândul său, C indică switch-ul A pe portul corespunzător. Compară interfețele locale și identificatorii anunțați ai porturilor de la distanță cu planul. O intrare veche de vecin sau o singură etichetă de port oferă dovezi mai slabe.
+
+Notează diferența de topologie și cere responsabilului de rețea să urmărească traseul cablului aprobat înainte de orice modificare. După remediere, verifică dacă ambele switch-uri raportează vecinul și portul prevăzut. [Referința Cisco pentru monitorizarea LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretarea datelor despre alimentare și rezoluția adreselor (obiectivul 5.5)
 

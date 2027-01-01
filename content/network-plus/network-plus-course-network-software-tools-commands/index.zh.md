@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009：网络工具与网关恢复"
+title: "CompTIA Network+ N10-009：网络工具、网关恢复与链路邻居"
 date: 2023-07-29
 toc: true
 draft: false
-description: "记录地址、邻居、路由、DNS 与路径测试，提供纠正错误网关设置后恢复服务的证据。"
+description: "检查网关，并将交换机链路两端的 LLDP 记录与布线方案对照。"
 genre:
 - 网络技术
 - 网络工具
@@ -145,7 +145,7 @@ ______
 | 要回答的问题 | 首选工具 | 后续核对 |
 |---|---|---|
 | **主机的本地设置是否正确？** | `ipconfig`, `ip`, `ifconfig` | 将地址、前缀、网关和 DNS 与网络规划核对。 |
-| **是否有通往目的地的路由？** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | 检查匹配的前缀和下一跳。跟踪路径以观察哪些跳点有响应。 |
+| **是否有通往目的地的路由？** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | 检查匹配的前缀和下一跳。跟踪路径以观察哪些跳点有响应。 |
 | **DNS 是否响应？** | `nslookup`, `dig` | 查询已知的解析器，并与权威服务器的应答比较。 |
 | **哪个服务正在本地监听？** | `netstat`, `ss` | 将端口与进程对应起来，并确认服务负责人。 |
 | **哪些数据包通过了接口？** | Wireshark, `tcpdump` | 将简短的抓包保存为 pcapng 格式，并记录过滤条件。 |
@@ -181,6 +181,12 @@ ______
 ## 比较邻居发现协议（目标 5.5）
 
 LLDP 是 IEEE 制定的、与厂商无关的链路层发现协议。CDP 是 Cisco 专有的发现协议。启用后，两者都会向相邻设备通告设备标识、端口和功能。选择两端均支持的协议，核对本地端口与邻居端口的对应关系。在不可信网段启用发现功能前，先落实相关策略。
+
+### 从链路两端核实上行连接 {#verify-uplink-neighbor}
+
+获批的布线记录显示交换机 A 连接交换机 B。上行链路的最新 LLDP 记录显示交换机 C，而交换机 C 在对应端口上也报告了交换机 A。把两端的本地接口和通告的远端端口标识与布线记录对照。旧的邻居条目或单侧端口标签提供的证据更弱。
+
+记录拓扑不一致，并请网络负责人先追踪获批的线缆，再决定是否改动。修正后，确认两台交换机都报告预期的邻居和端口。[Cisco 的 LLDP 监控参考](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## 解读供电和地址解析信息（目标 5.5）
 

@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Strumenti di rete e ripristino del gateway"
+title: "CompTIA Network+ N10-009: Strumenti di rete, ripristino del gateway e vicini"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Registra indirizzi, vicini, rotte, DNS e prove di percorso. Dimostra il ripristino dopo un errore del gateway."
+description: "Verifica il gateway e confronta i registri LLDP dei due estremi di un collegamento con il piano di cablaggio."
 genre:
 - Reti
 - Strumenti di Rete
@@ -145,7 +145,7 @@ Gli strumenti software di rete e le utility da riga di comando spesso dispongono
 | Domanda | Primo strumento | Verifica successiva |
 |---|---|---|
 | **Le impostazioni locali dell’host sono valide?** | `ipconfig`, `ip`, `ifconfig` | Confronta indirizzo, prefisso, gateway e DNS con il piano di rete. |
-| **Esiste una rotta verso la destinazione?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Verifica il prefisso corrispondente e il salto successivo. Traccia il percorso per osservare quali salti rispondono. |
+| **Esiste una rotta verso la destinazione?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Verifica il prefisso corrispondente e il salto successivo. Traccia il percorso per osservare quali salti rispondono. |
 | **Il DNS risponde?** | `nslookup`, `dig` | Interroga un risolutore noto e confronta la risposta con quella del server autorevole. |
 | **Quale servizio resta in ascolto in locale?** | `netstat`, `ss` | Associa la porta al processo e conferma chi è responsabile del servizio. |
 | **Che cosa è transitato dall’interfaccia?** | Wireshark, `tcpdump` | Salva una breve cattura in formato pcapng e annota il filtro. |
@@ -181,6 +181,12 @@ Gli strumenti software di rete e le utility da riga di comando svolgono un ruolo
 ## Confrontare i protocolli di rilevamento dei vicini (obiettivo 5.5)
 
 LLDP è il protocollo IEEE di rilevamento a livello di collegamento, indipendente dal produttore. CDP è il protocollo di rilevamento proprietario di Cisco. Quando sono attivi, entrambi comunicano ai vicini identità, porta e capacità del dispositivo. Scegli un protocollo supportato alle due estremità, verifica la corrispondenza delle porte e applica le regole aziendali prima di abilitare il rilevamento sui segmenti non fidati.
+
+### Verifica un uplink da entrambi gli estremi {#verify-uplink-neighbor}
+
+Il piano di cablaggio approvato indica un collegamento tra gli switch A e B. Un registro LLDP recente sull’uplink indica lo switch C. A sua volta, C indica lo switch A sulla porta corrispondente. Confronta le interfacce locali e gli identificativi delle porte remote annunciati con il piano. Una voce vecchia o una sola etichetta di porta offre un riscontro più debole.
+
+Registra la discrepanza nella topologia e chiedi al responsabile della rete di seguire il cavo previsto prima di fare modifiche. Dopo la correzione, verifica che i due switch indichino il vicino e la porta previsti. [Riferimento Cisco per il monitoraggio di LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretare i dati di alimentazione e risoluzione degli indirizzi (obiettivo 5.5)
 

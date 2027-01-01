@@ -267,11 +267,12 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Dépannage des problèmes de câbles courants : affaiblissement, interférences, brochage incorrect, ports défectueux, circuit ouvert ou court-circuit, etc.
 - Outils essentiels pour le dépannage des câbles : pince à sertir, outil punchdown, générateur de tonalité, testeur de câble, etc.
 
-### [Outils réseau et rétablissement de la passerelle](/network-plus/network-plus-course-network-software-tools-commands/) {#outils-logiciels-et-commandes-réseau}
+### [Outils réseau, rétablissement et voisins de liaison](/network-plus/network-plus-course-network-software-tools-commands/) {#outils-logiciels-et-commandes-réseau}
 - Exploration des outils logiciels réseau essentiels : analyseur Wi-Fi, analyseur de protocoles, testeur de débit, etc.
 - Compréhension des outils en ligne de commande : ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert, etc.
 - Commandes de base des plateformes réseau pour le dépannage : show interface, show config, show route, etc.
 - Considérations lors de l'utilisation des outils et commandes réseau : revue de la configuration des équipements, tables de routage, etc.
+[Vérifier quel commutateur est connecté à la liaison montante](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Dépannage des problèmes réseau généraux (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#dépannage-des-problèmes-réseau-généraux}
 - Problèmes réseau courants : collisions, tempêtes de diffusion, adresses MAC et IP en double, routage asymétrique, etc.

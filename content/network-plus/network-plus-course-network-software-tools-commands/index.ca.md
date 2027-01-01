@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Eines de xarxa i recuperació de la passarel·la"
+title: "CompTIA Network+ N10-009: Eines de xarxa, recuperació i veïns d’enllaç"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Registra adreces, veïns, rutes, DNS i proves de camí. Demostra la recuperació després d’un error de passarel·la."
+description: "Comprova la passarel·la i compara els registres LLDP dels dos extrems abans de determinar si el cablejat és incorrecte."
 genre:
 - Xarxes
 - Eines de Xarxa
@@ -145,7 +145,7 @@ Les eines de programari de xarxa i les utilitats de línia de comandes sovint di
 | Pregunta | Primera eina | Comprovació posterior |
 |---|---|---|
 | **La configuració local de l’equip és correcta?** | `ipconfig`, `ip`, `ifconfig` | Compara l’adreça, el prefix, la passarel·la i el DNS amb el pla de xarxa. |
-| **Hi ha una ruta cap a la destinació?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Comprova el prefix coincident i el salt següent. Fes una traça per veure quins salts responen. |
+| **Hi ha una ruta cap a la destinació?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Comprova el prefix coincident i el salt següent. Fes una traça per veure quins salts responen. |
 | **El DNS respon?** | `nslookup`, `dig` | Consulta un resolutor conegut i compara la resposta amb la del servidor autoritatiu. |
 | **Quin servei escolta localment?** | `netstat`, `ss` | Associa el port amb el procés i confirma qui és responsable del servei. |
 | **Què ha passat per la interfície?** | Wireshark, `tcpdump` | Desa una captura breu en format pcapng i anota el filtre. |
@@ -181,6 +181,12 @@ Les eines de programari de xarxa i les utilitats de línia de comandes tenen un 
 ## Comparar protocols de descobriment de veïns (objectiu 5.5)
 
 LLDP és el protocol de descobriment de capa d’enllaç de l’IEEE, independent del fabricant. CDP és el protocol de descobriment propietari de Cisco. Un cop actius, tots dos anuncien als veïns la identitat, el port i les capacitats del dispositiu. Tria un protocol compatible amb els dos extrems, comprova la correspondència dels ports i aplica la política abans d’activar el descobriment en segments no fiables.
+
+### Verifica un enllaç ascendent pels dos extrems {#verify-uplink-neighbor}
+
+El registre de cablejat aprovat indica una connexió entre els commutadors A i B. Un registre LLDP recent a l’enllaç ascendent indica el commutador C. El commutador C també indica el commutador A al port corresponent. Compara les interfícies locals i els identificadors de port remot anunciats amb el registre de cablejat. Una entrada de veí antiga o una sola etiqueta de port aporta menys informació.
+
+Registra la discrepància de topologia i demana al responsable de xarxa que segueixi el cable aprovat abans de fer canvis. Després de la correcció, comprova que els dos commutadors indiquen el veí i el port previstos. [Referència de Cisco per supervisar LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretar dades d’alimentació i de resolució d’adreces (objectiu 5.5)
 

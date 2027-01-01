@@ -267,11 +267,12 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Depanarea problemelor comune de cablare: atenuare, interferență, pinout incorect, porturi defecte, circuit deschis sau scurt și altele
 - Instrumente esențiale pentru depanarea cablurilor: clește de sertizat, instrument de impact, generator de ton, tester de cabluri și altele
 
-### [Instrumente de rețea și restabilirea gateway-ului](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
+### [Instrumente de rețea, refacerea gateway-ului și vecini](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
 - Explorarea instrumentelor software esențiale de rețea: analizor WiFi, analizor de protocol, tester de viteză a lățimii de bandă și altele
 - Înțelegerea instrumentelor din linia de comandă: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert și altele
 - Comenzi de bază ale platformelor de rețea pentru depanare: show interface, show config, show route și altele
 - Considerații la folosirea instrumentelor software și a comenzilor de rețea: revizuirea configurației dispozitivului, tabele de rutare și altele
+[Verifică ce switch este conectat la legătura ascendentă](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Depanarea problemelor generale de rețea (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#depanarea-problemelor-generale-de-rețea}
 - Probleme comune de rețea: coliziuni, furtuni de broadcast, adrese MAC/IP duplicate, rutare asimetrică și altele

@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Netzwerkwerkzeuge und Gateway-Wiederherstellung"
+title: "CompTIA Network+ N10-009: Netzwerkwerkzeuge, Gateway-Wiederherstellung und Nachbarn"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Erfassen Sie Adressen, Nachbarn, Routen, DNS und Pfaddaten und belegen Sie die Wiederherstellung eines falschen Gateways."
+description: "Prüfe Gateways und vergleiche LLDP-Daten an beiden Enden einer Switch-Verbindung mit dem Verkabelungsplan."
 genre:
 - Netzwerke
 - Netzwerk-Tools
@@ -145,7 +145,7 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme verfügen oft über um
 | Frage | Erstes Werkzeug | Nächste Prüfung |
 |---|---|---|
 | **Stimmen die lokalen Einstellungen des Hosts?** | `ipconfig`, `ip`, `ifconfig` | Vergleiche Adresse, Präfix, Gateway und DNS mit dem Netzplan. |
-| **Gibt es eine Route zum Ziel?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Prüfe das passende Präfix und den nächsten Hop. Eine Pfadverfolgung zeigt, welche Hops antworten. |
+| **Gibt es eine Route zum Ziel?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Prüfe das passende Präfix und den nächsten Hop. Eine Pfadverfolgung zeigt, welche Hops antworten. |
 | **Antwortet DNS?** | `nslookup`, `dig` | Frage einen bekannten Resolver ab und vergleiche die Antwort mit der des autoritativen Servers. |
 | **Welcher Dienst lauscht lokal?** | `netstat`, `ss` | Ordne den Port einem Prozess zu und bestätige, wer für den Dienst zuständig ist. |
 | **Welche Pakete liefen über die Schnittstelle?** | Wireshark, `tcpdump` | Speichere einen kurzen Mitschnitt im Format pcapng und dokumentiere den Filter. |
@@ -181,6 +181,12 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme spielen eine entscheid
 ## Protokolle zur Nachbarerkennung vergleichen (Prüfungsziel 5.5)
 
 LLDP ist das herstellerunabhängige IEEE-Protokoll zur Geräteerkennung auf der Sicherungsschicht. CDP ist das proprietäre Erkennungsprotokoll von Cisco. Beide melden im aktiven Zustand benachbarten Geräten Kennung, Port und Fähigkeiten. Wählen Sie ein beidseitig unterstütztes Protokoll, prüfen Sie die Zuordnung der lokalen und entfernten Ports und beachten Sie vor der Aktivierung in nicht vertrauenswürdigen Segmenten die Richtlinien.
+
+### Einen Uplink an beiden Enden prüfen {#verify-uplink-neighbor}
+
+Der freigegebene Verkabelungsplan sieht eine Verbindung zwischen Switch A und Switch B vor. Ein aktueller LLDP-Datensatz am Uplink nennt Switch C. Switch C meldet seinerseits Switch A am zugehörigen Port. Vergleiche beide lokalen Schnittstellen und die gemeldeten Gegenstellen-Ports mit dem Verkabelungsplan. Ein alter Nachbareintrag oder ein einzelnes Portetikett liefert weniger belastbare Angaben.
+
+Halte die Abweichung von der geplanten Topologie fest. Bitte die zuständige Person, das freigegebene Kabel vor einer Änderung zu verfolgen. Prüfe nach der Korrektur an beiden Switches, ob sie den vorgesehenen Nachbarn und Port melden. [Cisco-Referenz zur LLDP-Überwachung](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Stromversorgung und Adressauflösung auswerten (Prüfungsziel 5.5)
 

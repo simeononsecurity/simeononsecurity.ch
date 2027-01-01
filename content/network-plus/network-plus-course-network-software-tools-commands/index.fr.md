@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009 : Outils réseau et rétablissement de la passerelle"
+title: "CompTIA Network+ N10-009 : Outils réseau, rétablissement et voisins de liaison"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Relevez adresses, voisins, routes, DNS et essais de chemin. Prouvez le rétablissement après une erreur de passerelle."
+description: "Vérifiez la passerelle et comparez les relevés LLDP aux deux extrémités d’une liaison avec le plan de câblage."
 genre:
 - Réseautage
 - Outils réseau
@@ -145,7 +145,7 @@ Les outils logiciels réseau et les utilitaires en ligne de commande disposent s
 | Question à examiner | Premier outil | Vérification suivante |
 |---|---|---|
 | **Les paramètres locaux du poste sont-ils valides ?** | `ipconfig`, `ip`, `ifconfig` | Comparez l’adresse, le préfixe, la passerelle et le DNS au plan réseau. |
-| **Existe-t-il une route vers la destination ?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Vérifiez le préfixe correspondant et le saut suivant. Tracez le trajet pour relever les sauts qui répondent. |
+| **Existe-t-il une route vers la destination ?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Vérifiez le préfixe correspondant et le saut suivant. Tracez le trajet pour relever les sauts qui répondent. |
 | **Le DNS répond-il ?** | `nslookup`, `dig` | Interrogez un résolveur connu et comparez la réponse à celle du serveur faisant autorité. |
 | **Quel service écoute localement ?** | `netstat`, `ss` | Associez le port au processus et confirmez qui gère le service. |
 | **Qu’est-ce qui a traversé l’interface ?** | Wireshark, `tcpdump` | Enregistrez une courte capture au format pcapng et consignez le filtre. |
@@ -181,6 +181,12 @@ Les outils logiciels réseau et les utilitaires en ligne de commande jouent un r
 ## Comparer les protocoles de découverte des voisins (objectif 5.5)
 
 LLDP est le protocole de découverte de couche liaison de l’IEEE, indépendant du constructeur. CDP est le protocole de découverte propriétaire de Cisco. Une fois activés, les deux annoncent aux voisins l’identité, le port et les capacités de l’équipement. Choisissez un protocole commun aux deux extrémités, vérifiez la correspondance des ports et appliquez la politique avant toute activation sur un segment non fiable.
+
+### Vérifier une liaison montante aux deux extrémités {#verify-uplink-neighbor}
+
+Le plan de câblage approuvé relie le commutateur A au commutateur B. Un relevé LLDP récent sur la liaison montante indique le commutateur C. Le commutateur C signale de son côté le commutateur A sur le port correspondant. Comparez les interfaces locales et les identifiants de ports distants annoncés avec le plan. Une entrée de voisin ancienne ou une seule étiquette de port apporte un élément moins probant.
+
+Consignez l’écart de topologie et demandez au responsable réseau de suivre le câble prévu avant toute modification. Après correction, vérifiez que les deux commutateurs indiquent chacun le voisin et le port prévus. [Référence Cisco pour la supervision de LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpréter les données d’alimentation et de résolution d’adresses (objectif 5.5)
 

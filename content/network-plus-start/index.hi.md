@@ -267,11 +267,12 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - सामान्य केबल समस्याओं का निवारण: क्षय, हस्तक्षेप, ग़लत पिनआउट, ख़राब पोर्ट, ओपन और शॉर्ट आदि
 - केबल निवारण के ज़रूरी टूल: केबल क्रिंपर, पंचडाउन टूल, टोन जनरेटर, केबल टेस्टर आदि
 
-### [नेटवर्क टूल और गेटवे की बहाली](/network-plus/network-plus-course-network-software-tools-commands/) {#नटवरक-सफटवयर-टल-और-कमड}
+### [नेटवर्क उपकरण, गेटवे बहाली और लिंक के पड़ोसी](/network-plus/network-plus-course-network-software-tools-commands/) {#नटवरक-सफटवयर-टल-और-कमड}
 - ज़रूरी नेटवर्क सॉफ़्टवेयर टूल की जाँच: WiFi विश्लेषक, प्रोटोकॉल विश्लेषक, बैंडविड्थ स्पीड टेस्टर आदि
 - कमांड लाइन टूल की समझ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert आदि
 - निवारण के लिए बुनियादी नेटवर्क प्लेटफ़ॉर्म कमांड: show interface, show config, show route आदि
 - नेटवर्क सॉफ़्टवेयर टूल और कमांड उपयोग करते समय विचार: उपकरण कॉन्फ़िगरेशन की समीक्षा, रूटिंग तालिकाएँ आदि
+[जाँचें कि अपलिंक से कौन सा स्विच जुड़ा है](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [सामान्य नेटवर्किंग समस्याओं का निवारण (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#समनय-नटवरकग-समसयओ-क-नवरण}
 - सामान्य नेटवर्किंग समस्याएँ: टकराव, ब्रॉडकास्ट तूफ़ान, डुप्लिकेट MAC और IP एड्रेस, असममित रूटिंग आदि

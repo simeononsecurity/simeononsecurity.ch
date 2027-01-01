@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Netwerkhulpmiddelen en herstel van de gateway"
+title: "CompTIA Network+ N10-009: Netwerktools, gatewayherstel en linkburen"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Leg adressen, buren, routes, DNS en padtests vast. Bewijs het herstel na een verkeerde gatewayinstelling."
+description: "Controleer gateways en vergelijk de LLDP-registraties aan beide kanten van een switchverbinding met het kabelplan."
 genre:
 - Netwerken
 - Netwerktools
@@ -145,7 +145,7 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's hebben vaak uitgebreide 
 | Vraag | Eerste hulpmiddel | Volgende controle |
 |---|---|---|
 | **Kloppen de lokale instellingen van de host?** | `ipconfig`, `ip`, `ifconfig` | Vergelijk adres, prefix, gateway en DNS met het netwerkplan. |
-| **Is er een route naar de bestemming?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Controleer de passende prefix en de volgende hop. Volg het pad om te zien welke hops antwoorden. |
+| **Is er een route naar de bestemming?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Controleer de passende prefix en de volgende hop. Volg het pad om te zien welke hops antwoorden. |
 | **Antwoordt DNS?** | `nslookup`, `dig` | Bevraag een bekende resolver en vergelijk het antwoord met dat van de gezaghebbende server. |
 | **Welke dienst luistert lokaal?** | `netstat`, `ss` | Koppel de poort aan een proces en bevestig wie de dienst beheert. |
 | **Wat passeerde de interface?** | Wireshark, `tcpdump` | Bewaar een korte opname in pcapng-formaat en noteer het filter. |
@@ -181,6 +181,12 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's spelen een essentiële r
 ## Protocollen voor het herkennen van buren vergelijken (examendoel 5.5)
 
 LLDP is het leveranciersonafhankelijke IEEE-protocol voor detectie op de verbindingslaag. CDP is het eigen detectieprotocol van Cisco. Na inschakeling melden beide de identiteit, poort en mogelijkheden van een apparaat aan de buren. Kies een protocol dat beide uiteinden ondersteunen, controleer de koppeling tussen de lokale poort en de poort van de buur en volg het beleid voordat u detectie op niet-vertrouwde segmenten inschakelt.
+
+### Controleer een uplink aan beide uiteinden {#verify-uplink-neighbor}
+
+Volgens het goedgekeurde kabelplan is switch A verbonden met switch B. Een actuele LLDP-registratie op de uplink meldt switch C. Op de bijbehorende poort meldt switch C op zijn beurt switch A. Vergelijk beide lokale interfaces en de gemelde externe poort-ID’s met het kabelplan. Een oude buurinvoer of één poortlabel geeft minder zekerheid.
+
+Noteer de afwijking in de topologie en vraag de netwerkbeheerder de goedgekeurde kabel te volgen voordat er iets verandert. Controleer na herstel of beide switches de bedoelde buur en poort melden. [Cisco-naslag voor LLDP-bewaking](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Gegevens over voeding en adresresolutie interpreteren (examendoel 5.5)
 

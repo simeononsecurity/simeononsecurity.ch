@@ -267,11 +267,12 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Resolució de problemes habituals de cable: atenuació, interferència, pinout incorrecte, ports defectuosos, circuit obert o curt i més
 - Eines essencials per diagnosticar cables: alicates de crimpar, eina de punxar, generador de to, comprovador de cables i més
 
-### [Eines de xarxa i recuperació de la passarel·la](/network-plus/network-plus-course-network-software-tools-commands/) {#eines-i-comandes-de-programari-de-xarxa}
+### [Eines de xarxa, recuperació i veïns d’enllaç](/network-plus/network-plus-course-network-software-tools-commands/) {#eines-i-comandes-de-programari-de-xarxa}
 - Exploració d'eines essencials de programari de xarxa: analitzador de Wi-Fi, analitzador de protocols, provador de velocitat d'amplada de banda i més
 - Comprensió d'eines de línia de comandes: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert i més
 - Comandes bàsiques de plataformes de xarxa per diagnosticar: show interface, show config, show route i més
 - Consideracions en fer servir eines i comandes de programari de xarxa: revisió de la configuració del dispositiu, taules d'encaminament i més
+[Verifica quin commutador hi ha connectat a l’enllaç ascendent](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Resolució de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#resolució-de-problemes-generals-de-xarxa}
 - Problemes habituals de xarxa: col·lisions, tempestes de difusió, adreces MAC i IP duplicades, encaminament asimètric i més

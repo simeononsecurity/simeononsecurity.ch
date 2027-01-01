@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Herramientas de red y recuperación de la puerta de enlace"
+title: "CompTIA Network+ N10-009: Herramientas de red, recuperación y vecinos de enlace"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Registra direcciones, vecinos, rutas, DNS y pruebas del camino. Demuestra la recuperación tras corregir una puerta de enlace."
+description: "Comprueba la puerta de enlace y compara los registros LLDP de ambos extremos con el registro del cableado."
 genre:
 - Redes
 - Herramientas de Red
@@ -145,7 +145,7 @@ Las herramientas de software de red y las utilidades de línea de comandos suele
 | Pregunta | Primera herramienta | Verificación posterior |
 |---|---|---|
 | **¿Es válida la configuración local del equipo?** | `ipconfig`, `ip`, `ifconfig` | Compara la dirección, el prefijo, la puerta de enlace y el DNS con el plan de red. |
-| **¿Hay una ruta al destino?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Comprueba el prefijo coincidente y el siguiente salto. Traza el recorrido para observar qué saltos responden. |
+| **¿Hay una ruta al destino?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Comprueba el prefijo coincidente y el siguiente salto. Traza el recorrido para observar qué saltos responden. |
 | **¿Responde el DNS?** | `nslookup`, `dig` | Consulta un resolvedor conocido y compara la respuesta con la del servidor autoritativo. |
 | **¿Qué servicio escucha localmente?** | `netstat`, `ss` | Asocia el puerto con un proceso y confirma quién se encarga del servicio. |
 | **¿Qué cruzó la interfaz?** | Wireshark, `tcpdump` | Guarda una captura breve en formato pcapng y anota el filtro. |
@@ -181,6 +181,12 @@ Las herramientas de software de red y las utilidades de línea de comandos juega
 ## Comparar protocolos de descubrimiento de vecinos (objetivo 5.5)
 
 LLDP, protocolo de descubrimiento de capa de enlace del IEEE, es independiente del fabricante. CDP es el protocolo de descubrimiento propio de Cisco. Al activarlos, los dispositivos anuncian su identidad, puerto y capacidades a sus vecinos. Elige un protocolo común a ambos extremos, comprueba los puertos de cada lado y aplica la política antes de habilitarlo en segmentos no confiables.
+
+### Verifica un enlace ascendente desde ambos extremos {#verify-uplink-neighbor}
+
+El registro de cableado aprobado conecta el conmutador A con el B. Un registro LLDP reciente del enlace ascendente identifica al conmutador C. El conmutador C también identifica a A en el puerto correspondiente. Compara las interfaces locales y los identificadores de los puertos remotos anunciados con el registro de cableado. Una entrada de vecino antigua o una sola etiqueta de puerto aporta menos evidencia.
+
+Registra la discrepancia de topología y pide a la persona responsable de la red que siga el cable aprobado antes de hacer cambios. Después de corregirlo, comprueba que ambos conmutadores indiquen el vecino y el puerto previstos. [Referencia de Cisco para la supervisión de LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretar datos de alimentación y resolución de direcciones (objetivo 5.5)
 

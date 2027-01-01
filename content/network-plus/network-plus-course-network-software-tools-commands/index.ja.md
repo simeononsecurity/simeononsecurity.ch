@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009：ネットワークツールとゲートウェイの復旧"
+title: "CompTIA Network+ N10-009：ネットワークツール、ゲートウェイ復旧、隣接機器の確認"
 date: 2023-07-29
 toc: true
 draft: false
-description: "アドレス、近隣、経路、DNS、経路試験を記録し、ゲートウェイ設定の修正後に復旧を確認します。"
+description: "ゲートウェイを確認し、スイッチ間リンクの両端で得た LLDP の記録を配線図と照合します。"
 genre:
 - ネットワーキング
 - ネットワークツール
@@ -145,7 +145,7 @@ ______
 | 確認したいこと | 最初に使うツール | 次に確認すること |
 |---|---|---|
 | **端末のローカル設定は正しいか** | `ipconfig`, `ip`, `ifconfig` | アドレス、プレフィックス、ゲートウェイ、DNS をネットワーク設計と照合します。 |
-| **宛先への経路はあるか** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | 一致するプレフィックスと次ホップを確認します。経路をトレースして、どのホップが応答するかを調べます。 |
+| **宛先への経路はあるか** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | 一致するプレフィックスと次ホップを確認します。経路をトレースして、どのホップが応答するかを調べます。 |
 | **DNS は応答するか** | `nslookup`, `dig` | 既知のリゾルバーに問い合わせ、権威 DNS サーバーの応答と比較します。 |
 | **ローカルで待ち受けているサービスは何か** | `netstat`, `ss` | ポートとプロセスを対応付け、サービスの管理者を確認します。 |
 | **インターフェースを通過したパケットは何か** | Wireshark, `tcpdump` | 短いキャプチャを pcapng 形式で保存し、フィルターを記録します。 |
@@ -181,6 +181,12 @@ ______
 ## 隣接機器の検出プロトコルを比較する（目標 5.5）
 
 LLDP はメーカーに依存しない IEEE のリンク層検出プロトコルです。CDP は Cisco 独自の検出プロトコルです。有効にすると、どちらも機器の識別情報、ポート、機能を隣接機器に通知します。両端が対応する方式を選び、自機と隣接機器のポートの対応を確認します。信頼できないセグメントで検出を有効にする前に、運用規定に従ってください。
+
+### アップリンクを両端から確認する {#verify-uplink-neighbor}
+
+承認済みの配線記録では、スイッチ A はスイッチ B に接続されています。アップリンクの新しい LLDP 記録にはスイッチ C が表示されます。スイッチ C でも、対応するポートにスイッチ A が表示されます。両端のローカルインターフェースと通知された相手側ポート ID を配線記録と照合します。古い隣接情報や片側のポートラベルだけでは根拠が弱くなります。
+
+構成の食い違いを記録し、変更前にネットワーク管理者に承認済みのケーブル経路をたどってもらいます。修正後は、両方のスイッチで想定どおりの隣接機器とポートを確認します。[Cisco の LLDP 監視リファレンス](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## 給電とアドレス解決の情報を読み取る（目標 5.5）
 

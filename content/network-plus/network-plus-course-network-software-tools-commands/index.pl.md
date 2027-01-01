@@ -1,9 +1,9 @@
 ---
-title: "CompTIA Network+ N10-009: Narzędzia sieciowe i przywracanie bramy"
+title: "CompTIA Network+ N10-009: Narzędzia sieciowe, przywracanie bramy i sąsiedzi"
 date: 2023-07-29
 toc: true
 draft: false
-description: "Zapisz adresy, sąsiadów, trasy, DNS i próby połączeń. Potwierdź przywrócenie usługi po błędzie ustawienia bramy."
+description: "Sprawdź bramę i porównaj zapisy LLDP z obu końców łącza przełącznika z dokumentacją okablowania."
 genre:
 - Sieci komputerowe
 - Narzędzia sieciowe
@@ -145,7 +145,7 @@ Narzędzia programowe i polecenia wiersza poleceń często mają obszerną dokum
 | Pytanie | Pierwsze narzędzie | Kolejna kontrola |
 |---|---|---|
 | **Czy ustawienia lokalne hosta są poprawne?** | `ipconfig`, `ip`, `ifconfig` | Porównaj adres, prefiks, bramę i ustawienia DNS z planem sieci. |
-| **Czy istnieje trasa do celu?** | [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008), `ip route` | Sprawdź pasujący prefiks i następny skok. Prześledź ścieżkę, aby ustalić, które skoki odpowiadają. |
+| **Czy istnieje trasa do celu?** | Windows [`route print`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008) · Linux `ip route` | Sprawdź pasujący prefiks i następny skok. Prześledź ścieżkę, aby ustalić, które skoki odpowiadają. |
 | **Czy DNS odpowiada?** | `nslookup`, `dig` | Odpytaj znany serwer rozwiązujący nazwy i porównaj odpowiedź z odpowiedzią serwera autorytatywnego. |
 | **Która usługa nasłuchuje lokalnie?** | `netstat`, `ss` | Powiąż port z procesem i potwierdź właściciela usługi. |
 | **Co przeszło przez interfejs?** | Wireshark, `tcpdump` | Zapisz krótki przechwyt w formacie pcapng i zanotuj filtr. |
@@ -181,6 +181,12 @@ Narzędzia programowe i polecenia wiersza poleceń odgrywają kluczową rolę w 
 ## Porównanie protokołów wykrywania sąsiadów (cel 5.5)
 
 LLDP to niezależny od producenta protokół IEEE do wykrywania urządzeń w warstwie łącza danych. CDP to własny protokół wykrywania firmy Cisco. Po włączeniu oba przekazują sąsiadom identyfikator, port i możliwości urządzenia. Wybierz protokół obsługiwany na obu końcach, sprawdź powiązanie portu lokalnego z portem sąsiada i zastosuj zasady bezpieczeństwa przed włączeniem wykrywania w niezaufanych segmentach.
+
+### Sprawdź łącze nadrzędne z obu stron {#verify-uplink-neighbor}
+
+Zatwierdzony plan okablowania przewiduje połączenie przełączników A i B. Aktualny zapis LLDP na łączu nadrzędnym wskazuje przełącznik C. Przełącznik C zgłasza z kolei przełącznik A na odpowiadającym porcie. Porównaj lokalne interfejsy i ogłaszane identyfikatory portów zdalnych z dokumentacją. Stary wpis sąsiada lub jedna etykieta portu stanowi słabszy dowód.
+
+Zapisz rozbieżność topologii i poproś właściciela sieci o prześledzenie przewidzianego kabla przed zmianą. Po naprawie sprawdź, czy oba przełączniki wskazują właściwego sąsiada i port. [Dokumentacja Cisco dotycząca monitorowania LLDP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/configuration_guide/int_hw/b_1718_int_and_hw_9300_cg/configuring_lldp__lldp_med__and_wired_location_service.html)
 
 ## Interpretacja danych o zasilaniu i rozwiązywaniu adresów (cel 5.5)
 

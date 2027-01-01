@@ -267,11 +267,12 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Solución de problemas comunes de cables: atenuación, interferencia, pinout incorrecto, puertos defectuosos, circuito abierto o corto y más
 - Herramientas esenciales para la solución de problemas de cables: engarzadora de cables, herramienta de punción, generador de tonos, probador de cables y más
 
-### [Herramientas de red y recuperación de la puerta de enlace](/network-plus/network-plus-course-network-software-tools-commands/) {#herramientas-y-comandos-de-software-de-red}
+### [Herramientas de red, recuperación y vecinos de enlace](/network-plus/network-plus-course-network-software-tools-commands/) {#herramientas-y-comandos-de-software-de-red}
 - Exploración de herramientas esenciales de software de red: analizador de WiFi, analizador de protocolos, probador de velocidad de ancho de banda y más
 - Comprensión de las herramientas de línea de comandos: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert y más
 - Comandos básicos de las plataformas de red para la solución de problemas: show interface, show config, show route y más
 - Consideraciones al usar herramientas y comandos de software de red: revisión de la configuración de los dispositivos, tablas de enrutamiento y más
+[Verifica qué conmutador está conectado al enlace ascendente](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Solución de problemas generales de red (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#solución-de-problemas-generales-de-red}
 - Problemas comunes de red: colisiones, tormentas de difusión, direcciones MAC e IP duplicadas, enrutamiento asimétrico y más

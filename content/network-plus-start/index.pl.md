@@ -267,11 +267,12 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Rozwiązywanie typowych problemów z kablami: tłumienie, zakłócenia, błędne zarobienie, uszkodzone porty, przerwy i zwarcia
 - Niezbędne narzędzia do kabli: zaciskarka, narzędzie uderzeniowe, generator tonu, tester kabli i inne
 
-### [Narzędzia sieciowe i przywracanie bramy](/network-plus/network-plus-course-network-software-tools-commands/) {#narzędzia-i-polecenia-sieciowe}
+### [Narzędzia sieciowe, przywracanie bramy i sąsiedzi](/network-plus/network-plus-course-network-software-tools-commands/) {#narzędzia-i-polecenia-sieciowe}
 - Poznanie podstawowych narzędzi sieciowych: analizator Wi-Fi, analizator protokołów, tester prędkości łącza i inne
 - Zrozumienie narzędzi wiersza poleceń: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert i inne
 - Podstawowe polecenia platform sieciowych do diagnostyki: show interface, show config, show route i inne
 - Zagadnienia przy korzystaniu z narzędzi i poleceń: przegląd konfiguracji urządzeń, tabele routingu i inne
+[Sprawdź, który przełącznik jest podłączony do łącza nadrzędnego](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
 ### [Rozwiązywanie ogólnych problemów sieciowych (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) {#rozwiązywanie-ogólnych-problemów-sieciowych}
 - Typowe problemy sieciowe: kolizje, burze rozgłoszeniowe, zduplikowane adresy MAC i IP, asymetryczny routing i inne
