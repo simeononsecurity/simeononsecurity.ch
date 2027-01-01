@@ -194,7 +194,7 @@ ip -s neigh show
 
 Compară MAC-ul cu inventarul și tabela comutatorului. Dacă rezoluția eșuează, caută pe legătura afectată o solicitare fără răspuns.
 
-DAI verifică ARP cu legăturile de adrese aplicabile. RA Guard filtrează anunțurile routerului în funcție de rolul portului și suport. Verifică separat fiecare control. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI verifică ARP cu legăturile de adrese aplicabile [Ghidul Cisco pentru inspecția dinamică ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). RA Guard filtrează anunțurile routerului în funcție de rolul portului și suport. Verifică separat fiecare control. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) definește rezoluția adreselor IPv4. Consultă aspectele de securitate în [Descoperirea vecinilor în RFC 4861](https://www.rfc-editor.org/rfc/rfc4861). Trecerea ambelor teste nu dovedește, în sine, că dispozitivul este de încredere.
 
 ## Concluzie: Înțelegerea ARP și NDP în Comunicarea de Rețea
 

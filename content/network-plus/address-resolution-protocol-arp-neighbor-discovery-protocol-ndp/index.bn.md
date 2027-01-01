@@ -194,7 +194,7 @@ ip -s neigh show
 
 MAC ঠিকানা তালিকা ও সুইচের টেবিলের সঙ্গে মেলান। ঠিকানা না মিললে সংশ্লিষ্ট লিংকে উত্তর ছাড়া অনুরোধ খুঁজুন।
 
-DAI প্রযোজ্য ঠিকানা বাঁধন দিয়ে ARP যাচাই করে। RA Guard পোর্টের ভূমিকা ও যন্ত্রের সামর্থ্য অনুযায়ী রাউটারের বিজ্ঞপ্তি ফিল্টার করে। দুটি আলাদা পরীক্ষা করুন। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI প্রযোজ্য ঠিকানা বাঁধন দিয়ে ARP যাচাই করে [ডায়নামিক ARP পরিদর্শন নিয়ে Cisco-এর নির্দেশিকা](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)। RA Guard পোর্টের ভূমিকা ও যন্ত্রের সামর্থ্য অনুযায়ী রাউটারের বিজ্ঞপ্তি ফিল্টার করে। দুটি আলাদা পরীক্ষা করুন। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) IPv4 ঠিকানা নির্ণয়ের নিয়ম নির্ধারণ করে। নিরাপত্তার বিষয়গুলোর জন্য দেখুন [RFC 4861-এ প্রতিবেশী আবিষ্কার](https://www.rfc-editor.org/rfc/rfc4861)। এই নিয়ন্ত্রণগুলোর পরীক্ষা পাস করলেই যন্ত্রটি বিশ্বস্ত বলে প্রমাণ হয় না।
 
 ## উপসংহার: নেটওয়ার্ক যোগাযোগে ARP এবং NDP বোঝা
 
@@ -217,7 +217,7 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 - [IPv6 ঠিকানার অবস্থা সংরক্ষণ ছাড়া স্বয়ংক্রিয় কনফিগারেশন](https://www.rfc-editor.org/rfc/rfc4862)
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
-- [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ সার্টিফিকেশন পরীক্ষা](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ## পরবর্তী ধাপ {#next-steps}

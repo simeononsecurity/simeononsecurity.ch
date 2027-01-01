@@ -150,7 +150,7 @@ Use this troubleshooting order:
 4. Compare the observed MAC address with the switch's forwarding table and the expected device inventory.
 5. Record the stale entry before clearing it, then repeat the test. A cache flush hides evidence when performed first.
 
-ARP inspection and port-security features on managed switches help limit forged IPv4 replies. Cisco's [Dynamic ARP Inspection guidance](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf) describes one vendor implementation. IPv6 needs separate controls, such as [RA Guard](https://www.rfc-editor.org/rfc/rfc6105.html) where supported, because NDP uses ICMPv6 messages. These controls reduce risk but do not prove a device is trusted. The [ARP specification, RFC 826](https://www.rfc-editor.org/rfc/rfc826) defines IPv4 address resolution. [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861) defines IPv6 Neighbor Discovery and its security considerations.
+ARP inspection and port-security features on managed switches help limit forged IPv4 replies. Cisco's [Dynamic ARP Inspection guidance](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf) describes one vendor implementation. IPv6 needs separate controls, such as [RA Guard](https://www.rfc-editor.org/rfc/rfc6105.html) where supported, because NDP uses ICMPv6 messages. These controls reduce risk but do not prove a device is trusted. The [ARP specification, RFC 826](https://www.rfc-editor.org/rfc/rfc826) defines IPv4 address resolution. The [IPv6 Neighbor Discovery specification](https://www.rfc-editor.org/rfc/rfc4861) defines IPv6 Neighbor Discovery and its security considerations.
 
 ## Conclusion: Understanding ARP and NDP in Network Communication
 
@@ -174,6 +174,7 @@ Use [RFC 826](https://www.rfc-editor.org/rfc/rfc826) for ARP and [RFC 4861](http
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Current CompTIA Network+ N10-009 exam objectives, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 ## Next Steps

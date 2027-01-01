@@ -194,7 +194,7 @@ ip -s neigh show
 
 将 MAC 地址与设备清单和交换机转发表比对。解析不成功时，在受影响链路上寻找未获回复的请求。
 
-DAI 根据适用的地址绑定检查 ARP。RA Guard 依据端口角色与交换机功能过滤路由器通告。分别验证两项措施。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI 根据适用的地址绑定检查 ARP [Cisco 动态 ARP 检测指南](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)。RA Guard 依据端口角色与交换机功能过滤路由器通告。分别验证两项措施。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) 定义 IPv4 地址解析。安全注意事项请参阅 [RFC 4861 的邻居发现](https://www.rfc-editor.org/rfc/rfc4861)。通过这两项检查本身不足以证明设备可信。
 
 ## 结论：理解网络通信中的ARP和NDP
 

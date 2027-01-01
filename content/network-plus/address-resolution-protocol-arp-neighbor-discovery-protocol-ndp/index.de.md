@@ -194,7 +194,7 @@ ip -s neigh show
 
 Vergleichen Sie die MAC-Adresse mit Inventar und Weiterleitungstabelle. Suchen Sie bei fehlender Auflösung auf dem betroffenen Link nach Anfragen ohne Antwort.
 
-DAI prüft ARP gegen passende Adressbindungen. RA Guard filtert Routerankündigungen je nach Portrolle und Switch-Unterstützung. Prüfen Sie beide Funktionen getrennt. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI prüft ARP gegen passende Adressbindungen [Cisco-Leitfaden zur dynamischen ARP-Prüfung](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). RA Guard filtert Routerankündigungen je nach Portrolle und Switch-Unterstützung. Prüfen Sie beide Funktionen getrennt. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) beschreibt die IPv4-Adressauflösung. Die Sicherheitsaspekte stehen unter [Nachbarerkennung in RFC 4861](https://www.rfc-editor.org/rfc/rfc4861). Die bestandenen Prüfungen allein belegen nicht, dass dem Gerät vertraut werden darf.
 
 ## Fazit: Verständnis von ARP und NDP in der Netzwerkkommunikation
 

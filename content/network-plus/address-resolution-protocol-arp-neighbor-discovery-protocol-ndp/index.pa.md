@@ -194,7 +194,7 @@ ip -s neigh show
 
 MAC ਨੂੰ ਸੂਚੀ ਅਤੇ ਸਵਿੱਚ ਦੀ ਟੇਬਲ ਨਾਲ ਮਿਲਾਓ। ਪਤਾ ਨਾ ਮਿਲੇ ਤਾਂ ਪ੍ਰਭਾਵਿਤ ਲਿੰਕ ਉੱਤੇ ਜਵਾਬ ਤੋਂ ਬਿਨਾਂ ਬੇਨਤੀ ਲੱਭੋ।
 
-DAI ਲਾਗੂ ਪਤਾ ਬਾਈਂਡਿੰਗ ਨਾਲ ARP ਜਾਂਚਦਾ ਹੈ। RA Guard ਪੋਰਟ ਦੇ ਕੰਮ ਅਤੇ ਸਵਿੱਚ ਦੇ ਸਮਰਥਨ ਮੁਤਾਬਕ ਰਾਊਟਰ ਐਲਾਨ ਫਿਲਟਰ ਕਰਦਾ ਹੈ। ਦੋਵੇਂ ਵੱਖਰੇ ਪਰਖੋ। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI ਲਾਗੂ ਪਤਾ ਬਾਈਂਡਿੰਗ ਨਾਲ ARP ਜਾਂਚਦਾ ਹੈ [ਡਾਇਨਾਮਿਕ ARP ਜਾਂਚ ਬਾਰੇ Cisco ਦੀ ਗਾਈਡ](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)। RA Guard ਪੋਰਟ ਦੇ ਕੰਮ ਅਤੇ ਸਵਿੱਚ ਦੇ ਸਮਰਥਨ ਮੁਤਾਬਕ ਰਾਊਟਰ ਐਲਾਨ ਫਿਲਟਰ ਕਰਦਾ ਹੈ। ਦੋਵੇਂ ਵੱਖਰੇ ਪਰਖੋ। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) IPv4 ਪਤਾ ਲੱਭਣ ਦੇ ਨਿਯਮ ਦੱਸਦਾ ਹੈ। ਸੁਰੱਖਿਆ ਪੱਖਾਂ ਲਈ [RFC 4861 ਵਿੱਚ ਗੁਆਂਢੀ ਖੋਜ](https://www.rfc-editor.org/rfc/rfc4861) ਵੇਖੋ। ਸਿਰਫ਼ ਇਹ ਜਾਂਚਾਂ ਪਾਸ ਹੋਣ ਨਾਲ ਜੰਤਰ ਦਾ ਭਰੋਸੇਯੋਗ ਹੋਣਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ।
 
 ## ਨਤੀਜਾ: ਨੈੱਟਵਰਕ ਸੰਚਾਰ ਵਿੱਚ ARP ਅਤੇ NDP ਨੂੰ ਸਮਝਣਾ
 

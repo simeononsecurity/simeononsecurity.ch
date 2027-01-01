@@ -194,7 +194,7 @@ ip -s neigh show
 
 Vergelijk het MAC-adres met de inventaris en de tabel van de switch. Zoek bij mislukte resolutie op de verbinding naar een verzoek zonder antwoord.
 
-DAI controleert ARP aan de hand van geldige bindingen. RA Guard filtert routeraankondigingen volgens poortrol en ondersteuning. Test de maatregelen afzonderlijk. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI controleert ARP aan de hand van geldige bindingen [Cisco-handleiding voor dynamische ARP-inspectie](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). RA Guard filtert routeraankondigingen volgens poortrol en ondersteuning. Test de maatregelen afzonderlijk. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) definieert IPv4-adresresolutie. Lees de beveiligingsaspecten in [Buurdetectie in RFC 4861](https://www.rfc-editor.org/rfc/rfc4861). Geslaagde controles bewijzen op zichzelf niet dat het apparaat vertrouwd is.
 
 ## Conclusie: Begrip van ARP en NDP in Netwerkcommunicatie
 

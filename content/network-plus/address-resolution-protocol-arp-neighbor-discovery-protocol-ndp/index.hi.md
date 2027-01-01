@@ -194,7 +194,7 @@ ip -s neigh show
 
 MAC पते को इन्वेंटरी और स्विच की तालिका से मिलाएँ। पता समाधान विफल हो तो लिंक पर बिना जवाब वाला अनुरोध खोजें।
 
-DAI लागू पता बाइंडिंग से ARP की जाँच करता है। RA Guard पोर्ट की भूमिका और स्विच के समर्थन के अनुसार राउटर ऐडवर्टिज़मेंट फ़िल्टर करता है। दोनों की अलग जाँच करें। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI लागू पता बाइंडिंग से ARP की जाँच करता है [डायनामिक ARP निरीक्षण पर Cisco की मार्गदर्शिका](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)। RA Guard पोर्ट की भूमिका और स्विच के समर्थन के अनुसार राउटर ऐडवर्टिज़मेंट फ़िल्टर करता है। दोनों की अलग जाँच करें। [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) IPv4 पता समाधान के नियम बताता है। सुरक्षा पहलुओं के लिए [RFC 4861 में पड़ोसी खोज](https://www.rfc-editor.org/rfc/rfc4861) देखें। सिर्फ़ इन जाँचों में सफल होने से डिवाइस की विश्वसनीयता साबित नहीं होती।
 
 ## निष्कर्ष: नेटवर्क संचार में ARP और NDP को समझना
 

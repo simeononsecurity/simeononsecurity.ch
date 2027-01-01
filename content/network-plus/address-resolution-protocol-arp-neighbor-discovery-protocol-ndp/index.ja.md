@@ -194,7 +194,7 @@ ip -s neigh show
 
 MACアドレスを台帳とスイッチの転送テーブルで照合します。アドレス解決に失敗した場合は、該当リンクで応答のない要求を探します。
 
-DAIは適用されるアドレスの対応情報でARPを検査します。RAガードはポートの役割とスイッチの対応状況に従ってルーター広告を絞ります。保護機能を個別に点検します。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAIは適用されるアドレスの対応情報でARPを検査します [動的 ARP 検査に関する Cisco のガイド](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf)。RAガードはポートの役割とスイッチの対応状況に従ってルーター広告を絞ります。保護機能を個別に点検します。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) は IPv4 のアドレス解決を定義します。セキュリティ上の考慮事項は [RFC 4861 の近隣探索](https://www.rfc-editor.org/rfc/rfc4861) を参照してください。両方の検査に合格しただけでは、機器を信頼できるとは限りません。
 
 ## 結論：ネットワーク通信におけるARPとNDPの理解
 

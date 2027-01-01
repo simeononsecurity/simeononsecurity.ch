@@ -194,7 +194,7 @@ ip -s neigh show
 
 قارن عنوان MAC بالجرد وجدول المبدّل. عند تعذّر حل العنوان، ابحث عن طلب بلا رد على الوصلة المتأثرة.
 
-يتحقق DAI من رسائل ARP بحسب ارتباطات العناوين المعتمدة. يرشّح RA Guard إعلانات الموجّه بحسب أدوار المنافذ ودعم المبدّل. اختبر كل ضابط على حدة. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+يتحقق DAI من رسائل ARP بحسب ارتباطات العناوين المعتمدة [دليل Cisco للفحص الديناميكي لبروتوكول ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). يرشّح RA Guard إعلانات الموجّه بحسب أدوار المنافذ ودعم المبدّل. اختبر كل ضابط على حدة. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) تحدّد [RFC 826](https://www.rfc-editor.org/rfc/rfc826) آلية تحليل عناوين IPv4. راجع [اكتشاف الجيران في RFC 4861](https://www.rfc-editor.org/rfc/rfc4861) للاطّلاع على اعتبارات الأمان الخاصة باكتشاف الجيران. نجاح اختبار الضوابط وحده لا يثبت موثوقية الجهاز.
 
 ## الخلاصة: فهم ARP وNDP في اتصال الشبكة
 

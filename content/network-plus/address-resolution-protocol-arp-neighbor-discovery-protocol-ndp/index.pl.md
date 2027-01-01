@@ -194,7 +194,7 @@ ip -s neigh show
 
 Porównaj MAC z ewidencją i tablicą przełącznika. Przy problemach z rozwiązywaniem adresów szukaj na łączu zapytania bez odpowiedzi.
 
-DAI sprawdza ARP na podstawie właściwych powiązań adresów. RA Guard filtruje ogłoszenia routera zależnie od roli portu i obsługi sprzętowej. Sprawdź każdy mechanizm osobno. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI sprawdza ARP na podstawie właściwych powiązań adresów [Przewodnik Cisco o dynamicznej inspekcji ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). RA Guard filtruje ogłoszenia routera zależnie od roli portu i obsługi sprzętowej. Sprawdź każdy mechanizm osobno. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) definiuje rozpoznawanie adresów IPv4. Kwestie bezpieczeństwa opisano w [Wykrywanie sąsiadów w RFC 4861](https://www.rfc-editor.org/rfc/rfc4861). Pozytywny wynik obu kontroli sam w sobie nie potwierdza, że urządzenie jest zaufane.
 
 ## Podsumowanie: Zrozumienie ARP i NDP w komunikacji sieciowej
 

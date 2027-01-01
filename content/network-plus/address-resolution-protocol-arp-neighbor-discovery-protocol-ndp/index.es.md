@@ -194,7 +194,7 @@ ip -s neigh show
 
 Compara la MAC con el inventario y la tabla del conmutador. Si falla la resolución, busca una petición sin respuesta en el enlace afectado.
 
-DAI coteja ARP con las vinculaciones aplicables. RA Guard filtra anuncios de router según el papel de cada puerto y la implementación. Comprueba los controles por separado. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+DAI coteja ARP con las vinculaciones aplicables [Guía de Cisco sobre la inspección dinámica de ARP](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/configuration_guide/sec/b_1718_sec_9400_cg/configuring_dynamic_arp_inspection.pdf). RA Guard filtra anuncios de router según el papel de cada puerto y la implementación. Comprueba los controles por separado. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html) [RFC 826](https://www.rfc-editor.org/rfc/rfc826) define la resolución de direcciones IPv4. Consulta las consideraciones de seguridad en [Descubrimiento de vecinos en RFC 4861](https://www.rfc-editor.org/rfc/rfc4861). Superar ambas pruebas no acredita por sí solo que el dispositivo sea de confianza.
 
 ## Conclusión: Entendiendo ARP y NDP en la Comunicación de Red
 
