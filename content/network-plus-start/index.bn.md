@@ -274,7 +274,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 ### [নেটওয়ার্ক টুল, গেটওয়ে পুনরুদ্ধার ও লিংকের প্রতিবেশী](/network-plus/network-plus-course-network-software-tools-commands/) {#নটওযরক-সফটওযযর-টল-ও-কমনড}
 - প্রয়োজনীয় নেটওয়ার্ক সফটওয়্যার টুল পর্যালোচনা: WiFi অ্যানালাইজার, প্রোটোকল অ্যানালাইজার, ব্যান্ডউইথ স্পিড টেস্টার ইত্যাদি
 - কমান্ড লাইন টুল বোঝা: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert ইত্যাদি
-- সমস্যা সমাধানের মৌলিক নেটওয়ার্ক প্ল্যাটফর্ম কমান্ড: show interface, show config, show route ইত্যাদি
+- সমস্যা সমাধানের মৌলিক নেটওয়ার্ক প্ল্যাটফর্ম কমান্ড: `show interface`, `show config`, `show route` ইত্যাদি। কমান্ড চালানোর আগে ডিভাইসের অপারেটিং সিস্টেমে সঠিক রূপটি যাচাই করুন।
 - নেটওয়ার্ক সফটওয়্যার টুল ও কমান্ড ব্যবহারে বিবেচনা: ডিভাইস কনফিগারেশন পর্যালোচনা, রাউটিং টেবিল ইত্যাদি
 [আপলিংকে কোন সুইচ যুক্ত তা যাচাই করুন](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

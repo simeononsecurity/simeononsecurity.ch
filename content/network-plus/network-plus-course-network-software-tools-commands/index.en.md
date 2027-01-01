@@ -67,9 +67,9 @@ In addition to the command line tools mentioned earlier, network administrators 
 
 | Tool/Command | Description |
 |--------------|-------------|
-| **show interface** | The show interface command displays detailed information about network interfaces on a device. It provides statistics, configuration parameters, and operational status of each interface. This command is helpful for diagnosing interface-related issues and monitoring interface performance. |
-| **show config** | The show config command is used to view the configuration of a network device. It displays the running configuration, including interface settings, routing protocols, access control lists (ACLs), and other device-specific configurations. Network administrators often use this command to verify device configurations and troubleshoot configuration-related issues. |
-| **show route** | The show route command shows the routing table of a network device. It displays the routes learned by the device and the associated next-hop routers. Network administrators rely on this command to verify routing information, troubleshoot routing issues, and ensure proper packet forwarding. |
+| **`show interface`** | The `show interface` command displays detailed information about network interfaces on a device. It provides statistics, configuration parameters, and operational status of each interface. This command is helpful for diagnosing interface-related issues and monitoring interface performance. |
+| **`show config`** | The `show config` command is used to view the configuration of a network device. It displays the running configuration, including interface settings, routing protocols, access control lists (ACLs), and other device-specific configurations. Network administrators often use this command to verify device configurations and troubleshoot configuration-related issues. |
+| **`show route`** | The `show route` command shows the routing table of a network device. It displays the routes learned by the device and the associated next-hop routers. Network administrators rely on this command to verify routing information, troubleshoot routing issues, and ensure proper packet forwarding. |
 
 **Configuration check (5.5).** Treat `show config` in the table as a platform-dependent label. On Cisco IOS, use `show running-config` for the active configuration and `show startup-config` for the saved startup configuration. A difference explains why an active change might disappear after a restart.
 

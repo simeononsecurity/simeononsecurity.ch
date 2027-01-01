@@ -274,7 +274,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 ### [Herramientas de red, recuperación y vecinos de enlace](/network-plus/network-plus-course-network-software-tools-commands/) {#herramientas-y-comandos-de-software-de-red}
 - Exploración de herramientas esenciales de software de red: analizador de WiFi, analizador de protocolos, probador de velocidad de ancho de banda y más
 - Comprensión de las herramientas de línea de comandos: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert y más
-- Comandos básicos de las plataformas de red para la solución de problemas: show interface, show config, show route y más
+- Comandos básicos de las plataformas de red para la solución de problemas: `show interface`, `show config`, `show route` y más. Comprueba la sintaxis del sistema operativo del dispositivo antes de ejecutar el comando.
 - Consideraciones al usar herramientas y comandos de software de red: revisión de la configuración de los dispositivos, tablas de enrutamiento y más
 [Verifica qué conmutador está conectado al enlace ascendente](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

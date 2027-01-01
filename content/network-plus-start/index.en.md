@@ -274,7 +274,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 ### [Network Tools, Gateway Recovery and Link Neighbors](/network-plus/network-plus-course-network-software-tools-commands/) {#network-software-tools-and-commands}
 - Exploring essential network software tools: WiFi analyzer, protocol analyzer, bandwidth speed tester, and more
 - Understanding command line tools: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert, and more
-- Basic network platform commands for troubleshooting: show interface, show config, show route, and more
+- Basic network platform commands for troubleshooting: `show interface`, `show config`, `show route`, and more. Check the syntax for the device operating system before running a command.
 - Considerations when using network software tools and commands: Device configuration review, routing tables, and more
 [Verify which switch is connected to an uplink](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

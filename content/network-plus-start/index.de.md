@@ -274,7 +274,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 ### [Netzwerkwerkzeuge, Gateway-Wiederherstellung und Nachbarn](/network-plus/network-plus-course-network-software-tools-commands/) {#netzwerk-softwarewerkzeuge-und-befehle}
 - Wichtige Netzwerk-Softwarewerkzeuge erkunden: WLAN-Analysator, Protokollanalysator, Bandbreitentester und mehr
 - Kommandozeilenwerkzeuge verstehen: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert und mehr
-- Grundlegende Plattformbefehle zur Fehlerbehebung: show interface, show config, show route und mehr
+- Grundlegende Plattformbefehle zur Fehlerbehebung: `show interface`, `show config`, `show route` und mehr. Prüfe vor der Ausführung die Syntax für das Betriebssystem des Geräts.
 - Aspekte bei Netzwerk-Softwarewerkzeugen und Befehlen: Prüfung der Gerätekonfiguration, Routingtabellen und mehr
 [Prüfe, welcher Switch am Uplink angeschlossen ist](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

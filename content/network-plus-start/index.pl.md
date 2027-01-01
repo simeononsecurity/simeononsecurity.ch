@@ -274,7 +274,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 ### [Narzędzia sieciowe, przywracanie bramy i sąsiedzi](/network-plus/network-plus-course-network-software-tools-commands/) {#narzędzia-i-polecenia-sieciowe}
 - Poznanie podstawowych narzędzi sieciowych: analizator Wi-Fi, analizator protokołów, tester prędkości łącza i inne
 - Zrozumienie narzędzi wiersza poleceń: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert i inne
-- Podstawowe polecenia platform sieciowych do diagnostyki: show interface, show config, show route i inne
+- Podstawowe polecenia platform sieciowych do diagnostyki: `show interface`, `show config`, `show route` i inne. Przed wykonaniem polecenia sprawdź jego składnię w systemie operacyjnym urządzenia.
 - Zagadnienia przy korzystaniu z narzędzi i poleceń: przegląd konfiguracji urządzeń, tabele routingu i inne
 [Sprawdź, który przełącznik jest podłączony do łącza nadrzędnego](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

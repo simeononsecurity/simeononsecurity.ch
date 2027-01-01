@@ -274,7 +274,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 ### [Ferramentas de rede, recuperação do gateway e vizinhos](/network-plus/network-plus-course-network-software-tools-commands/) {#ferramentas-e-comandos-de-software-de-rede}
 - Exploração de ferramentas essenciais de software de rede: analisador de WiFi, analisador de protocolo, testador de velocidade de largura de banda e outros
 - Entendimento das ferramentas de linha de comando: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert e outras
-- Comandos básicos de plataforma de rede para solução de problemas: show interface, show config, show route e outros
+- Comandos básicos de plataforma de rede para solução de problemas: `show interface`, `show config`, `show route` e outros. Verifique a sintaxe do sistema operacional do dispositivo antes de executar o comando.
 - Considerações ao usar ferramentas e comandos de software de rede: revisão da configuração do dispositivo, tabelas de roteamento e outros
 [Verifique qual switch está conectado ao uplink](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

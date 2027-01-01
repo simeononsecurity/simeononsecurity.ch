@@ -108,9 +108,9 @@ Oprócz wcześniej wymienionych narzędzi wiersza poleceń, administratorzy siec
 
 | Narzędzie/Polecenie | Opis |
 |--------------|-------------|
-| **show interface** | Polecenie show interface wyświetla szczegółowe informacje o interfejsach sieciowych na urządzeniu. Dostarcza statystyki, parametry konfiguracji oraz status operacyjny każdego interfejsu. To polecenie jest pomocne przy diagnozowaniu problemów związanych z interfejsami oraz monitorowaniu ich wydajności. |
-| **show config** | Polecenie show config służy do przeglądania konfiguracji urządzenia sieciowego. Wyświetla bieżącą konfigurację, w tym ustawienia interfejsów, protokoły routingu, listy kontroli dostępu (ACL) oraz inne konfiguracje specyficzne dla urządzenia. Administratorzy sieci często używają tego polecenia do weryfikacji konfiguracji i rozwiązywania problemów z konfiguracją. |
-| **show route** | Polecenie show route pokazuje tablicę routingu urządzenia sieciowego. Wyświetla trasy poznane przez urządzenie oraz powiązane routery następnego skoku. Administratorzy sieci polegają na tym poleceniu, aby weryfikować informacje o routingu, diagnozować problemy z trasowaniem i zapewniać prawidłowe przekazywanie pakietów. |
+| **`show interface`** | Polecenie `show interface` wyświetla szczegółowe informacje o interfejsach sieciowych na urządzeniu. Dostarcza statystyki, parametry konfiguracji oraz status operacyjny każdego interfejsu. To polecenie jest pomocne przy diagnozowaniu problemów związanych z interfejsami oraz monitorowaniu ich wydajności. |
+| **`show config`** | Polecenie `show config` służy do przeglądania konfiguracji urządzenia sieciowego. Wyświetla bieżącą konfigurację, w tym ustawienia interfejsów, protokoły routingu, listy kontroli dostępu (ACL) oraz inne konfiguracje specyficzne dla urządzenia. Administratorzy sieci często używają tego polecenia do weryfikacji konfiguracji i rozwiązywania problemów z konfiguracją. |
+| **`show route`** | Polecenie `show route` pokazuje tablicę routingu urządzenia sieciowego. Wyświetla trasy poznane przez urządzenie oraz powiązane routery następnego skoku. Administratorzy sieci polegają na tym poleceniu, aby weryfikować informacje o routingu, diagnozować problemy z trasowaniem i zapewniać prawidłowe przekazywanie pakietów. |
 
 **Konfiguracja (5.5).** Znaczenie `show config` w tabeli zależy od platformy. W Cisco IOS polecenie `show running-config` wyświetla aktywną konfigurację, a `show startup-config` zapisaną konfigurację startową. Różnica wyjaśnia, dlaczego po restarcie zmiana może zniknąć.
 

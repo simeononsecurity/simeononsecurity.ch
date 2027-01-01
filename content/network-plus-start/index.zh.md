@@ -274,7 +274,7 @@ coverCaption: "助力你的网络职业生涯"
 ### [网络工具、网关恢复与链路邻居](/network-plus/network-plus-course-network-software-tools-commands/) {#网络软件工具与命令}
 - 探讨必备的网络软件工具：WiFi 分析器、协议分析器、带宽测速器等
 - 理解命令行工具：ping、ipconfig/ifconfig/ip、nslookup/dig、traceroute/tracert 等
-- 用于排查的基础网络平台命令：show interface、show config、show route 等
+- 用于排查的基础网络平台命令：`show interface`、`show config`、`show route` 等。执行前请核对设备操作系统支持的命令语法。
 - 使用网络软件工具与命令时的注意事项：设备配置审查、路由表等
 [核实上行链路接到了哪台交换机](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

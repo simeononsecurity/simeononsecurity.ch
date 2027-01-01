@@ -274,7 +274,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 ### [Strumenti di rete, ripristino del gateway e vicini](/network-plus/network-plus-course-network-software-tools-commands/) {#strumenti-e-comandi-software-di-rete}
 - Esplorazione degli strumenti software di rete essenziali: analizzatore WiFi, analizzatore di protocollo, tester di velocità della larghezza di banda e altro
 - Comprensione degli strumenti da riga di comando: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert e altro
-- Comandi di base della piattaforma di rete per la risoluzione dei problemi: show interface, show config, show route e altro
+- Comandi di base della piattaforma di rete per la risoluzione dei problemi: `show interface`, `show config`, `show route` e altro. Verifica la sintassi del sistema operativo del dispositivo prima di eseguire il comando.
 - Considerazioni sull'uso degli strumenti e dei comandi software di rete: revisione della configurazione dei dispositivi, tabelle di routing e altro
 [Verifica quale switch è collegato all’uplink](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

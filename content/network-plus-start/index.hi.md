@@ -274,7 +274,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 ### [नेटवर्क उपकरण, गेटवे बहाली और लिंक के पड़ोसी](/network-plus/network-plus-course-network-software-tools-commands/) {#नटवरक-सफटवयर-टल-और-कमड}
 - ज़रूरी नेटवर्क सॉफ़्टवेयर टूल की जाँच: WiFi विश्लेषक, प्रोटोकॉल विश्लेषक, बैंडविड्थ स्पीड टेस्टर आदि
 - कमांड लाइन टूल की समझ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert आदि
-- निवारण के लिए बुनियादी नेटवर्क प्लेटफ़ॉर्म कमांड: show interface, show config, show route आदि
+- निवारण के लिए बुनियादी नेटवर्क प्लेटफ़ॉर्म कमांड: `show interface`, `show config`, `show route` आदि। कमांड चलाने से पहले डिवाइस के ऑपरेटिंग सिस्टम के लिए उसका सही सिंटैक्स जाँचें।
 - नेटवर्क सॉफ़्टवेयर टूल और कमांड उपयोग करते समय विचार: उपकरण कॉन्फ़िगरेशन की समीक्षा, रूटिंग तालिकाएँ आदि
 [जाँचें कि अपलिंक से कौन सा स्विच जुड़ा है](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

@@ -274,7 +274,7 @@ Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.fi
 ### [Outils réseau, rétablissement et voisins de liaison](/network-plus/network-plus-course-network-software-tools-commands/) {#outils-logiciels-et-commandes-réseau}
 - Exploration des outils logiciels réseau essentiels : analyseur Wi-Fi, analyseur de protocoles, testeur de débit, etc.
 - Compréhension des outils en ligne de commande : ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert, etc.
-- Commandes de base des plateformes réseau pour le dépannage : show interface, show config, show route, etc.
+- Commandes de base des plateformes réseau pour le dépannage : `show interface`, `show config`, `show route`, etc. Vérifiez la syntaxe du système d’exploitation de l’équipement avant d’exécuter la commande.
 - Considérations lors de l'utilisation des outils et commandes réseau : revue de la configuration des équipements, tables de routage, etc.
 [Vérifier quel commutateur est connecté à la liaison montante](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

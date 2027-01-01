@@ -274,7 +274,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 ### [ਨੈੱਟਵਰਕ ਟੂਲ, ਗੇਟਵੇ ਬਹਾਲੀ ਅਤੇ ਲਿੰਕ ਦੇ ਗੁਆਂਢੀ](/network-plus/network-plus-course-network-software-tools-commands/) {#ਨਟਵਰਕ-ਸਫਟਵਅਰ-ਸਦ-ਅਤ-ਕਮਡ}
 - ਜ਼ਰੂਰੀ ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦਾਂ ਦੀ ਖੋਜ: WiFi ਵਿਸ਼ਲੇਸ਼ਕ, ਪ੍ਰੋਟੋਕੋਲ ਵਿਸ਼ਲੇਸ਼ਕ, ਬੈਂਡਵਿਡਥ ਸਪੀਡ ਟੈਸਟਰ ਅਤੇ ਹੋਰ
 - ਕਮਾਂਡ ਲਾਈਨ ਸੰਦ ਸਮਝਣਾ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert ਅਤੇ ਹੋਰ
-- ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਬੁਨਿਆਦੀ ਨੈੱਟਵਰਕ ਪਲੇਟਫਾਰਮ ਕਮਾਂਡ: show interface, show config, show route ਅਤੇ ਹੋਰ
+- ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਬੁਨਿਆਦੀ ਨੈੱਟਵਰਕ ਪਲੇਟਫਾਰਮ ਕਮਾਂਡ: `show interface`, `show config`, `show route` ਅਤੇ ਹੋਰ। ਕਮਾਂਡ ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਡਿਵਾਈਸ ਦੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਲਈ ਸਹੀ ਸੰਟੈਕਸ ਦੀ ਜਾਂਚ ਕਰੋ।
 - ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡ ਵਰਤਦੇ ਸਮੇਂ ਵਿਚਾਰ: ਡਿਵਾਈਸ ਕਨਫਿਗਰੇਸ਼ਨ ਸਮੀਖਿਆ, ਰੂਟਿੰਗ ਟੇਬਲ ਅਤੇ ਹੋਰ
 [ਜਾਂਚੋ ਕਿ ਅੱਪਲਿੰਕ ਨਾਲ ਕਿਹੜਾ ਸਵਿੱਚ ਜੁੜਿਆ ਹੈ](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

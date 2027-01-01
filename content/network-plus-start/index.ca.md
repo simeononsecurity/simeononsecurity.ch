@@ -274,7 +274,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 ### [Eines de xarxa, recuperació i veïns d’enllaç](/network-plus/network-plus-course-network-software-tools-commands/) {#eines-i-comandes-de-programari-de-xarxa}
 - Exploració d'eines essencials de programari de xarxa: analitzador de Wi-Fi, analitzador de protocols, provador de velocitat d'amplada de banda i més
 - Comprensió d'eines de línia de comandes: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert i més
-- Comandes bàsiques de plataformes de xarxa per diagnosticar: show interface, show config, show route i més
+- Comandes bàsiques de plataformes de xarxa per diagnosticar: `show interface`, `show config`, `show route` i més. Comprova la sintaxi del sistema operatiu del dispositiu abans d’executar l’ordre.
 - Consideracions en fer servir eines i comandes de programari de xarxa: revisió de la configuració del dispositiu, taules d'encaminament i més
 [Verifica quin commutador hi ha connectat a l’enllaç ascendent](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

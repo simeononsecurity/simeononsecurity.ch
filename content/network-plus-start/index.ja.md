@@ -274,7 +274,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 ### [ネットワークツール、ゲートウェイ復旧、隣接機器の確認](/network-plus/network-plus-course-network-software-tools-commands/) {#ネットワークソフトウェアツールとコマンド}
 - 必須のネットワークソフトウェアツールの検討: WiFiアナライザー、プロトコルアナライザー、帯域速度テスターなど
 - コマンドラインツールの理解: ping、ipconfig/ifconfig/ip、nslookup/dig、traceroute/tracertなど
-- トラブルシューティング向けの基本的なネットワークプラットフォームコマンド: show interface、show config、show routeなど
+- トラブルシューティング向けの基本的なネットワークプラットフォームコマンド: `show interface`、`show config`、`show route`など。実行前に、機器の OS に対応するコマンド構文を確認してください。
 - ネットワークソフトウェアツールとコマンドを使う際の考慮事項: デバイス設定の確認、ルーティングテーブルなど
 [アップリンクに接続されたスイッチを確認する](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

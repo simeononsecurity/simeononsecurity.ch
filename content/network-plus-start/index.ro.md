@@ -274,7 +274,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 ### [Instrumente de rețea, refacerea gateway-ului și vecini](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
 - Explorarea instrumentelor software esențiale de rețea: analizor WiFi, analizor de protocol, tester de viteză a lățimii de bandă și altele
 - Înțelegerea instrumentelor din linia de comandă: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert și altele
-- Comenzi de bază ale platformelor de rețea pentru depanare: show interface, show config, show route și altele
+- Comenzi de bază ale platformelor de rețea pentru depanare: `show interface`, `show config`, `show route` și altele. Verifică sintaxa pentru sistemul de operare al dispozitivului înainte de a executa comanda.
 - Considerații la folosirea instrumentelor software și a comenzilor de rețea: revizuirea configurației dispozitivului, tabele de rutare și altele
 [Verifică ce switch este conectat la legătura ascendentă](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 

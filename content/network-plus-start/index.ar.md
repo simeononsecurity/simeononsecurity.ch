@@ -274,7 +274,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 ### [أدوات الشبكة واستعادة البوابة والجيران على الوصلة](/network-plus/network-plus-course-network-software-tools-commands/) {#أدوات-الشبكة-البرمجية-وأوامرها}
 - استكشاف أدوات الشبكة البرمجية الأساسية: محلل WiFi ومحلل البروتوكولات واختبار سرعة النطاق وغيرها
 - فهم أدوات سطر الأوامر: ping وipconfig/ifconfig/ip وnslookup/dig وtraceroute/tracert وغيرها
-- أوامر منصة الشبكة الأساسية لاستكشاف الأعطال: show interface وshow config وshow route وغيرها
+- أوامر منصة الشبكة الأساسية لاستكشاف الأعطال: `show interface` و`show config` و`show route` وغيرها. تحقق من الصيغة التي يعتمدها نظام تشغيل الجهاز قبل التنفيذ.
 - اعتبارات عند استخدام أدوات الشبكة البرمجية والأوامر: مراجعة تهيئة الجهاز وجداول التوجيه وغيرها
 [تحقّق من المبدّل المتصل بوصلة الربط الصاعدة](/network-plus/network-plus-course-network-software-tools-commands/#verify-uplink-neighbor)
 
