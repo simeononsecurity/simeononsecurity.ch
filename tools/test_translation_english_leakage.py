@@ -2698,6 +2698,23 @@ class FencedProseTests(unittest.TestCase):
     def test_flags_short_generic_heading_copies(self):
         self.assertEqual(copied_english_headings("## Switches", "## Switches"), ["switches"])
 
+    def test_retains_case_sensitive_network_identifiers_in_translated_headings(self):
+        source = "## DNS\n## Test IPv6 and DHCP for N10-009\n## Routing over a CAN\n## 802.11 Standards"
+        localized = "## DNS\n## Vérifier IPv6 et DHCP pour N10-009\n## Routage sur un CAN\n## Normes 802.11"
+
+        self.assertEqual(copied_english_headings(source, localized), [])
+
+    def test_checks_english_heading_words_next_to_fixed_network_identifiers(self):
+        source = "## Test DNS\n## What can users verify"
+        unchanged = "## Test DNS"
+        partial = "## DNS: Test de resolución\n## CAN : vérifier ce que le client can faire"
+
+        self.assertEqual(copied_english_headings(source, unchanged), ["test dns"])
+        self.assertEqual(
+            copied_english_headings(source, partial),
+            ["can in can vérifier ce que le client can faire", "test in dns test de resolución"],
+        )
+
     def test_explicit_heading_ids_do_not_count_as_visible_english(self):
         source = "## Find the code owner {#find-code-owner}"
         localized = "## Trouver le responsable {#find-code-owner}"

@@ -342,6 +342,10 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
 - Inspect every finding manually. Copied headings, labels, code examples and
   citation titles require a decision between valid exception and untranslated
   text. Record unresolved findings in the external batch report.
+- Preserve standard network identifiers such as `DNS`, `IPv6`, and `N10-009`
+  in translated headings. The heading check excludes the listed identifiers
+  with their original case. Translate the surrounding words and check
+  the changes against the rendered heading IDs.
 - Missing segments or untranslated reader-facing English block creation and
   approval. Report incomplete work. Keep locales with placeholders or
   untranslated sections marked missing until a complete candidate passes.

@@ -1844,15 +1844,15 @@ def normalize_underlined_headings(text: str, *, final_line_only: bool = False) -
 EXPLICIT_HEADING_ID = re.compile(r"\s*\{#([^}\s]+)\}\s*$")
 
 
-def markdown_headings(text: str) -> list[tuple[int, str]]:
-    """Return Markdown heading levels and normalized visible labels."""
+def markdown_headings(text: str, *, normalize_labels: bool = True) -> list[tuple[int, str]]:
+    """Return heading levels and visible labels, normalized by default."""
     text = normalize_underlined_headings(text)
     text = re.sub(r"(?s)(`{3,}|~{3,}).*?\1", " ", text)
     headings = []
     for match in re.finditer(r"(?m)^\s{0,3}(#{1,6})[ \t]+(.+?)\s*#*\s*$", text):
         heading = EXPLICIT_HEADING_ID.sub("", match.group(2))
         label = re.sub(r"!?(?:\[([^\]]*)\]\([^)]*\))", r"\1", heading)
-        headings.append((len(match.group(1)), normalize(label)))
+        headings.append((len(match.group(1)), normalize(label) if normalize_labels else label))
     return headings
 
 
@@ -2474,21 +2474,32 @@ def copied_english_table_cells(
     return copied
 
 
+FIXED_NETWORK_HEADING_IDENTIFIERS = re.compile(
+    r"\b(?:802\.11|ARP|BGP|CAN|DAD|DHCP|DNS|DNSSEC|DSL|EAP|EIGRP|"
+    r"IPsec|IPv4|IPv6|IoT|LAN|MAC|MAN|MPLS|mGRE|N10-009|NDP|NFV|NTP|"
+    r"NUD|OSI|OSPF|P2P|PAN|QoS|RIP|SAN|SLAAC|SSID|TCP|TTL|UDP|"
+    r"VLAN|vNIC|vSwitch|WAN|WLAN)\b"
+)
+
+
 def copied_english_headings(source: str, target: str) -> list[str]:
     """Find unchanged headings or heading fragments for human review."""
-    source_labels = {label for _, label in markdown_headings(source)}
+    source_visible = [label for _, label in markdown_headings(source, normalize_labels=False)]
+    source_labels = {normalize(label) for label in source_visible}
     source_words = {
         word
-        for label in source_labels
-        for word in label.split()
+        for label in source_visible
+        for word in normalize(FIXED_NETWORK_HEADING_IDENTIFIERS.sub(" ", label)).split()
         if len(word) >= 3
     }
     copied = []
-    for _, label in markdown_headings(target):
-        if label in source_labels and any(char.isalpha() for char in label):
+    for _, visible_label in markdown_headings(target, normalize_labels=False):
+        label = normalize(visible_label)
+        prose = normalize(FIXED_NETWORK_HEADING_IDENTIFIERS.sub(" ", visible_label))
+        if label in source_labels and any(char.isalpha() for char in prose):
             copied.append(label)
             continue
-        target_words = set(label.split())
+        target_words = set(prose.split())
         copied.extend(
             f"{word} in {label}"
             for word in sorted(source_words & target_words)
