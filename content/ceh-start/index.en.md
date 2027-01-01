@@ -268,6 +268,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - Understand **TLS/SSL handshake processes** and how weak cipher suites expose encrypted traffic
 - Apply cryptographic best practices including **key management, forward secrecy**, and algorithm selection
 - [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
+- [Choose the evidence required to close a cryptographic finding](/ceh/cryptography-and-pki/#choose-cryptographic-closure-evidence) for a retired signing profile, an implementation fix, or a compromised key
 - [Reconcile a revised advisory with local policy](/ceh/cryptography-and-pki/#reconcile-advisory-and-local-policy) by recording distinct dispositions for the affected build range and the deployed policy
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify a backported cryptographic fix](/ceh/cryptography-and-pki/#verify-a-backported-cryptographic-fix) by checking the distributor advisory, package origin, and deployed build

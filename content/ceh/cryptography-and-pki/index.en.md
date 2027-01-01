@@ -127,6 +127,18 @@ A certificate inspection tool such as OpenSSL shows the subject identities, issu
 
 Cryptanalysis examines whether cryptographic protection holds under stated assumptions. As a defender, read the resulting advisory for the **affected use, configuration, and cutoff date**. Match those facts to your inventory. Record whether the advisory addresses an algorithm, an implementation, or a specific key. Each calls for different remediation. [NIST key management guidance](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) describes key inventories, compromise, and lifecycle responsibilities.
 
+### Choose the evidence required to close a cryptographic finding {#choose-cryptographic-closure-evidence}
+
+A remediation ticket says **updated**. Ask which protection changed and which evidence supports closing the finding. Match that evidence to the scope in the published advisory or confirmed incident record.
+
+| Reported condition | Record to verify before closure |
+|---|---|
+| A profile is retired for new signatures | The effective signing policy and a fresh verification result for a new artifact from every approved signing path. Track any archival exception separately. |
+| A cryptographic implementation needs a vendor fix | The running build, package origin, and the result of the vendor’s approved verification check on each affected service path. |
+| A specific signing key is confirmed compromised | The affected key identifier, removal of its authorization for new releases, and a passing release under the replacement key. Use separate evidence to assess historical releases. |
+
+**Practice.** An advisory names a fixed library build. The ticket shows a new signing certificate, and the service inventory lists the fixed package. The running process version is unknown. Keep the finding open and ask for the running build and the approved verification result. A certificate renewal establishes a different change.
+
 ### Reconcile a revised advisory with local policy {#reconcile-advisory-and-local-policy}
 
 A fictional advisory initially lists every `R7` verifier. Revision 2 restricts the affected builds to `R7.0` and `R7.1`. Your organization separately prohibits its legacy verification profile on every build. The primary service reports a running `R7.2` build from the approved vendor package and an effective policy with the legacy profile still enabled. The recovery image lists only `R7`, with no running build or policy record.
