@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: ਇੱਕ ਪ੍ਰਤੀਕਾਤਮਕ ਚਿੱਤਰ ਜੋ ARP ਅਤੇ NDP ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੇ ਬਿਨਾਂ ਰੁਕਾਵਟ ਕਨੈਕਸ਼ਨ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।
 coverCaption: 'ARP ਅਤੇ NDP ਦੀ ਤਾਕਤ ਖੋਲ੍ਹੋ: ਭਰੋਸੇਮੰਦ ਨੈੱਟਵਰਕ ਸੰਚਾਰ ਬਣਾਉਣਾ।'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [ਨੈੱਟਵਰਕ ਪਲੱਸ ਕੋਰਸ ਪੇਜ਼ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ](/network-plus-start)
@@ -219,6 +219,10 @@ ARP ਇੰਸਪੈਕਸ਼ਨ ਅਤੇ MAC ਐਡਰੈੱਸ ਫਿਲਟਰ
 - [ਵਾਇਰਸ਼ਾਰਕ](https://www.wireshark.org/)
 - [CompTIA ਨੈੱਟਵਰਕ+ ਸਰਟੀਫਿਕੇਸ਼ਨ ਇਮਤਿਹਾਨ](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## ਅਗਲੇ ਕਦਮ {#next-steps}
+
+ਅੱਗੇ [ਵਾਇਰਲੈੱਸ ਮਿਆਰ ਅਤੇ ਤਕਨੀਕਾਂ](/network-plus/network-plus-course-wireless-standards-technologies/) ਪੜ੍ਹੋ ਅਤੇ [Network+ ਕੋਰਸ](/network-plus-start/) ਵੱਲ ਮੁੜੋ।
 
 ## ਲੜੀਵਾਰ ਲੈਬ, ਪੜਾਅ 08: ARP ਅਤੇ NDP
 

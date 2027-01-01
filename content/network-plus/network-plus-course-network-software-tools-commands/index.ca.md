@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Una il·lustració atractiva en estil dibuixos animats que mostra un professional de xarxa utilitzant amb confiança diverses eines i comandes per resoldre problemes en una xarxa.
 coverCaption: Potencia les teves habilitats per resoldre problemes de xarxa!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Fes Clic Aquí per Tornar a la Pàgina del Curs Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ El gràfic mostra peticions sense respostes. El responsable del servei confirma 
 
 **Decisió.** A l’exemple, el monitor només ha registrat el sentit de les peticions. Documenta el buit de monitoratge i compara una mostra bidireccional autoritzada amb la mateixa transacció al registre de l’aplicació. Desa només les dades autoritzades.
 
+## Passos següents {#next-steps}
+
+Continueu amb [Diagnòstic de problemes generals de xarxa (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) i torneu al [curs Network+](/network-plus-start/).
+
 ## Laboratori progressiu, etapa 26: eines de xarxa
 
 Obre la [topologia compartida](/network-plus-start/#laboratori-progressiu-n10-009) en una còpia aïllada del simulador. Desa `26-before`.
 
 **Objectiu i tasques.** Crea una carpeta de proves amb marques de temps UTC. Anota adreces, memòria cau de veïns, rutes, DNS, sòcols i proves de camí. Inclou un flux autoritzat i el resultat donat per a SRV1. Inclou plataforma, ordre, resultat esperat, resultat observat i interpretació.
+
+### Evidència esperada {#expected-evidence}
+
+Deseu les sortides de les ordres, les dades dels paquets, els comptadors o els diagrames que acreditin cada resultat. Compareu les observacions amb la topologia i el pla d’adreçament. Expliqueu les discrepàncies abans de modificar l’estat del laboratori.
 
 ### Avaria i recuperació
 

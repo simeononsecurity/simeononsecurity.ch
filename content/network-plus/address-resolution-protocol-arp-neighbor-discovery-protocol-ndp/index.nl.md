@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Een symbolische illustratie die de naadloze verbinding tussen ARP- en NDP-protocollen weergeeft.
 coverCaption: 'Ontgrendel de Kracht van ARP en NDP: Betrouwbare Netwerkcommunicatie Bouwen.'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Klik hier om terug te keren naar de Network Plus cursuspagina](/network-plus-start)
@@ -219,6 +219,10 @@ Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Add
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certificeringsexamen](https://www.comptia.org/certifications/network)
 - [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Volgende stappen {#next-steps}
+
+Lees vervolgens [Draadloze standaarden en technieken](/network-plus/network-plus-course-wireless-standards-technologies/) en keer terug naar de [Network+-cursus](/network-plus-start/).
 
 ## Doorlopend practicum, stap 08: ARP en NDP
 

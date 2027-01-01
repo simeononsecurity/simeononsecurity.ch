@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: 一幅象征性插图，描绘了 ARP 和 NDP 协议之间的无缝连接。
 coverCaption: 释放 ARP 和 NDP 的力量：构建可靠的网络通信。
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [点击此处返回 Network Plus 课程页面](/network-plus-start)
@@ -219,6 +219,10 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 后续学习 {#next-steps}
+
+接着阅读《[无线标准与技术](/network-plus/network-plus-course-wireless-standards-technologies/)》，然后返回[Network+ 课程](/network-plus-start/)。
 
 ## 递进实验第 08 站：ARP 与 NDP
 

@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Eine ansprechende Illustration im Cartoon-Stil zeigt einen Netzwerkprofi, der selbstbewusst verschiedene Tools und Befehle verwendet, um ein Netzwerk zu beheben.
 coverCaption: Stärken Sie Ihre Fähigkeiten zur Netzwerk-Fehlerbehebung!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Hier klicken, um zur Network Plus Kursseite zurückzukehren](/network-plus-start)
@@ -203,11 +203,19 @@ Die Überwachungsgrafik zeigt Anfragen ohne Antworten. Der Dienstverantwortliche
 
 **Entscheidung.** Im Beispiel erfasste die Überwachung nur die Anfragerichtung. Dokumentieren Sie die Messlücke und vergleichen Sie eine genehmigte bidirektionale Stichprobe mit derselben Transaktion im Anwendungsprotokoll. Speichern Sie nur genehmigte Daten.
 
+## Nächste Schritte {#next-steps}
+
+Lesen Sie als Nächstes [Allgemeine Netzwerkprobleme beheben (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) und kehren Sie zum [Network+-Kurs](/network-plus-start/) zurück.
+
 ## Aufbauendes Labor, Station 26: Netzwerkwerkzeuge
 
 Öffnen Sie die [gemeinsame Topologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichern Sie `26-before`.
 
 **Ziel und Aufgaben.** Legen Sie einen Nachweisordner mit UTC-Zeitangaben an. Erfassen Sie Adressen, Nachbarcache, Routen, DNS, Sockets und Pfadtests. Ergänzen Sie einen genehmigten Datenfluss und den vorgegebenen Befund zu SRV1. Notieren Sie Plattform, Befehl, Soll, Ist und Interpretation.
+
+### Erwartete Nachweise {#expected-evidence}
+
+Speichern Sie Befehlsausgaben, Paketdaten, Zähler oder Diagramme als Nachweis für jedes Prüfergebnis. Vergleichen Sie die Beobachtungen mit der Topologie und dem Adressplan. Erklären Sie jede Abweichung, bevor Sie den Laborzustand ändern.
 
 ### Fehler und Wiederherstellung
 

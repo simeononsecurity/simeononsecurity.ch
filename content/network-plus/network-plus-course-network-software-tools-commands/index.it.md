@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Un'illustrazione in stile cartone animato che mostra un professionista di rete che utilizza con sicurezza vari strumenti e comandi per risolvere problemi di rete.
 coverCaption: Potenzia le Tue Competenze di Risoluzione dei Problemi di Rete!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Clicca Qui per Tornare alla Pagina del Corso Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ Il grafico mostra richieste senza risposte. Il responsabile del servizio conferm
 
 **Decisione.** Nell’esempio il monitor ha registrato solo la direzione delle richieste. Documenta la lacuna nel monitoraggio, poi confronta un campione bidirezionale autorizzato con la stessa transazione nel registro applicativo. Conserva solo i dati autorizzati.
 
+## Passi successivi {#next-steps}
+
+Prosegui con [Risoluzione dei problemi di rete comuni (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) e torna al [corso Network+](/network-plus-start/).
+
 ## Laboratorio progressivo, tappa 26: strumenti di rete
 
 Apri la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva `26-before`.
 
 **Scopo e attività.** Crea una cartella per le prove con orari UTC. Registra indirizzi, cache dei vicini, rotte, DNS, socket e prove del percorso. Aggiungi un flusso autorizzato e il dato fornito per SRV1. Indica piattaforma, comando, risultato previsto, osservazione e interpretazione.
+
+### Evidenze attese {#expected-evidence}
+
+Salva gli output dei comandi, i dati dei pacchetti, i contatori o i diagrammi che attestano ogni risultato. Confronta le osservazioni con la topologia e il piano di indirizzamento. Spiega ogni discrepanza prima di modificare lo stato del laboratorio.
 
 ### Guasto e ripristino
 

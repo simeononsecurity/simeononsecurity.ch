@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Een boeiende illustratie in cartoonstijl die een netwerkprofessional toont die vol vertrouwen verschillende tools en commando's gebruikt om een netwerk te troubleshooten.
 coverCaption: Versterk je vaardigheden in netwerktroubleshooting!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Klik hier om terug te keren naar de Network Plus cursuspagina](/network-plus-start)
@@ -203,11 +203,19 @@ De grafiek toont verzoeken zonder antwoorden. De dienstbeheerder meldt geslaagde
 
 **Besluit.** In dit voorbeeld registreerde de monitor alleen de richting van de verzoeken. Noteer de meetlacune en vergelijk een goedgekeurde steekproef van beide richtingen met dezelfde transactie in het toepassingslogboek. Bewaar alleen toegestane gegevens.
 
+## Volgende stappen {#next-steps}
+
+Lees vervolgens [Algemene netwerkproblemen oplossen (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) en keer terug naar de [Network+-cursus](/network-plus-start/).
+
 ## Doorlopend practicum, stap 26: netwerkhulpmiddelen
 
 Open de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) in een geïsoleerde kopie van de simulator. Sla `26-before` op.
 
 **Doel en taken.** Maak een bewijsmap met UTC-tijden. Leg adressen, buurcache, routes, DNS, sockets en padtests vast. Voeg een goedgekeurde gegevensstroom en de aangeleverde meting voor SRV1 toe. Noteer platform, opdracht, verwachting, waarneming en interpretatie.
+
+### Verwacht bewijs {#expected-evidence}
+
+Bewaar opdrachtuitvoer, pakketgegevens, tellers of diagrammen die elk resultaat onderbouwen. Vergelijk je waarnemingen met de topologie en het adresplan. Verklaar afwijkingen voordat je de toestand van de oefenomgeving wijzigt.
 
 ### Storing en herstel
 

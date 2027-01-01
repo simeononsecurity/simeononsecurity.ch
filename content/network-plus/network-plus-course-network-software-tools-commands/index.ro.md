@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: O ilustrație captivantă în stil desen animat care arată un profesionist în rețea folosind cu încredere diverse unelte și comenzi pentru a depana o rețea.
 coverCaption: Îmbunătățește-ți abilitățile de depanare a rețelei!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ Graficul arată cereri fără răspunsuri. Responsabilul serviciului confirmă t
 
 **Decizie.** În exemplu, monitorul a înregistrat doar sensul cererilor. Notează lacuna de monitorizare și compară un eșantion bidirecțional autorizat cu aceeași tranzacție din jurnalul aplicației. Păstrează numai datele autorizate.
 
+## Pașii următori {#next-steps}
+
+Continuă cu [Depanarea problemelor obișnuite de rețea (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/), apoi revino la [cursul Network+](/network-plus-start/).
+
 ## Laborator progresiv, etapa 26: instrumente de rețea
 
 Deschide [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează `26-before`.
 
 **Scop și sarcini.** Creează un dosar de dovezi cu ore în UTC. Notează adrese, vecini, rute, rezultate DNS, socketuri și teste de cale. Adaugă un flux autorizat și rezultatul dat pentru SRV1. Notează platforma, comanda, rezultatul așteptat, observația și interpretarea.
+
+### Dovezi așteptate {#expected-evidence}
+
+Salvează rezultatele comenzilor, datele pachetelor, contoarele sau diagramele care confirmă fiecare rezultat. Compară observațiile cu topologia și planul de adresare. Explică fiecare diferență înainte de a schimba starea laboratorului.
 
 ### Defecțiune și remediere
 

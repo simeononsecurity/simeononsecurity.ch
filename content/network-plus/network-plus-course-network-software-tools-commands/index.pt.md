@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Uma ilustração envolvente em estilo cartoon mostrando um profissional de rede usando com confiança várias ferramentas e comandos para solucionar problemas em uma rede.
 coverCaption: Potencialize Suas Habilidades de Solução de Problemas em Redes!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Clique Aqui para Retornar à Página do Curso Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ O gráfico mostra solicitações sem respostas. O responsável pelo serviço rel
 
 **Decisão.** No exemplo, o monitor registrou apenas o sentido das solicitações. Documente a lacuna no monitoramento e compare uma amostra bidirecional autorizada com a mesma transação no registro da aplicação. Guarde apenas os dados autorizados.
 
+## Próximos passos {#next-steps}
+
+Continue com [Solução de problemas comuns de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) e volte ao [curso Network+](/network-plus-start/).
+
 ## Laboratório progressivo, etapa 26: ferramentas de rede
 
 Abra a [topologia compartilhada](/network-plus-start/#laboratório-progressivo-n10-009) em uma cópia isolada do simulador. Salve `26-before`.
 
 **Objetivo e tarefas.** Crie uma pasta de evidências com horários UTC. Registre endereços, cache de vizinhos, rotas, DNS, sockets e testes de caminho. Inclua um fluxo autorizado e o resultado fornecido para SRV1. Anote plataforma, comando, resultado esperado, observação e interpretação.
+
+### Evidências esperadas {#expected-evidence}
+
+Salve as saídas dos comandos, os dados dos pacotes, os contadores ou os diagramas que comprovam cada resultado. Compare as observações com a topologia e o plano de endereçamento. Explique cada divergência antes de alterar o estado do laboratório.
 
 ### Falha e recuperação
 

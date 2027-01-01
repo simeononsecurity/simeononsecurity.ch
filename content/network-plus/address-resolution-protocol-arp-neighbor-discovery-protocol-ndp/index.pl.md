@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Symboliczna ilustracja przedstawiająca płynne połączenie między protokołami ARP i NDP.
 coverCaption: 'Odkryj Potencjał ARP i NDP: Budowanie Niezawodnej Komunikacji Sieciowej.'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
@@ -219,6 +219,10 @@ Aby uzyskać bardziej szczegółowe informacje i przykłady, możesz odwołać s
 - [Wireshark](https://www.wireshark.org/)
 - [Egzamin certyfikacyjny CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Następne kroki {#next-steps}
+
+Przeczytaj [Standardy i technologie bezprzewodowe](/network-plus/network-plus-course-wireless-standards-technologies/), a następnie wróć do [kursu Network+](/network-plus-start/).
 
 ## Laboratorium etapowe, etap 08: ARP i NDP
 

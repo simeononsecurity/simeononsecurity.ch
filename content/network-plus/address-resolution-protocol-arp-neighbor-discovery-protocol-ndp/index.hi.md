@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: एक प्रतीकात्मक चित्र जो ARP और NDP प्रोटोकॉल के बीच निर्बाध कनेक्शन को दर्शाता है।
 coverCaption: 'ARP और NDP की शक्ति को अनलॉक करें: विश्वसनीय नेटवर्क संचार का निर्माण।'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [नेटवर्क प्लस कोर्स पेज पर वापस जाने के लिए यहां क्लिक करें](/network-plus-start)
@@ -219,6 +219,10 @@ ARP निरीक्षण और MAC पता फ़िल्टरिंग
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA नेटवर्क+ प्रमाणन परीक्षा](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 परीक्षा के वर्तमान उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## अगले कदम {#next-steps}
+
+इसके बाद [वायरलेस मानक और तकनीकें](/network-plus/network-plus-course-wireless-standards-technologies/) पढ़ें और [Network+ पाठ्यक्रम](/network-plus-start/) पर लौटें।
 
 ## क्रमिक लैब, पड़ाव 08: ARP और NDP
 

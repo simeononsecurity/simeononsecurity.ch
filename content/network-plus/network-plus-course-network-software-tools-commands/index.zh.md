@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: 一幅生动的卡通风格插图，展示一位网络专业人员自信地使用各种工具和命令来排查网络故障。
 coverCaption: 提升您的网络故障排除技能！
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [点击这里返回网络+课程页面](/network-plus-start)
@@ -203,11 +203,19 @@ LLDP 是 IEEE 制定的、与厂商无关的链路层发现协议。CDP 是 Cisc
 
 **判断。** 本例中的监控设备只记录了请求方向。记下监控缺口，再将获准的双向样本与应用日志中的同一笔事务对照。只保留授权范围内的样本数据。
 
+## 后续学习 {#next-steps}
+
+接着阅读《[常见网络问题排查 (英文)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/)》，然后返回[Network+ 课程](/network-plus-start/)。
+
 ## 递进实验第 26 站：网络工具
 
 在隔离的模拟器副本中打开[共享拓扑](/network-plus-start/#渐进式-n10-009-实验)。保存 `26-before`。
 
 **目标与任务。** 建立使用 UTC 时间的证据文件夹。记录地址、邻居缓存、路由、DNS、套接字和路径测试。加入一个获准的流量样本与给定的 SRV1 结果。写明平台、命令、预期结果、观察结果与解释。
+
+### 预期证据 {#expected-evidence}
+
+保存能够支持各项检查结果的命令输出、数据包、计数器或图表。将观测结果与拓扑及地址规划对照。更改实验环境之前，先解释每处差异。
 
 ### 故障与恢复
 

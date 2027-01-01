@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: O ilustrație simbolică care prezintă conexiunea fără întreruperi între protocoalele ARP și NDP.
 coverCaption: 'Dezvăluie Puterea ARP și NDP: Construirea unei Comunicări de Rețea Fiabile.'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
@@ -219,6 +219,10 @@ Pentru informații și exemple mai detaliate, puteți consulta [documentația Pr
 - [Wireshark](https://www.wireshark.org/)
 - [Examenul de Certificare CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pașii următori {#next-steps}
+
+Continuă cu [Standarde și tehnologii wireless](/network-plus/network-plus-course-wireless-standards-technologies/), apoi revino la [cursul Network+](/network-plus-start/).
 
 ## Laborator progresiv, etapa 08: ARP și NDP
 

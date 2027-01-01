@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Символическое изображение, демонстрирующее бесшовное взаимодействие протоколов ARP и NDP.
 coverCaption: 'Откройте возможности ARP и NDP: создание надёжной сетевой связи.'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Нажмите здесь, чтобы вернуться на страницу курса Network Plus](/network-plus-start)
@@ -219,6 +219,10 @@ ARP отвечает за разрешение IP-адресов в MAC-адре
 - [Wireshark](https://www.wireshark.org/)
 - [Экзамен по сертификации CompTIA Network+](https://www.comptia.org/certifications/network)
 - [Действующие цели экзамена CompTIA Network+ N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Следующие шаги {#next-steps}
+
+Изучите раздел «[Стандарты и технологии беспроводных сетей](/network-plus/network-plus-course-wireless-standards-technologies/)», затем вернитесь к [курсу Network+](/network-plus-start/).
 
 ## Последовательная лаборатория, этап 08: ARP и NDP
 

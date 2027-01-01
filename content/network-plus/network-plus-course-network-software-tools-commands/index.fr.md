@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Une illustration engageante de style dessin animé montrant un professionnel réseau utilisant avec confiance divers outils et commandes pour dépanner un réseau.
 coverCaption: Renforcez vos compétences en dépannage réseau !
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Cliquez ici pour revenir à la page du cours Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ Le graphique montre des requêtes sans réponse. Le responsable du service confi
 
 **Décision.** Dans cet exemple, la sonde a enregistré uniquement le sens des requêtes. Signalez la lacune de supervision, puis comparez un échantillon bidirectionnel autorisé à la même transaction dans le journal applicatif. Ne conservez que les données autorisées.
 
+## Étapes suivantes {#next-steps}
+
+Poursuivez avec [Résoudre les problèmes réseau courants (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/), puis revenez au [cours Network+](/network-plus-start/).
+
 ## Atelier progressif, étape 26 : outils réseau
 
 Ouvrez la [topologie commune](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez `26-before`.
 
 **Objectif et tâches.** Créez un dossier de preuves horodatées en UTC. Relevez les adresses, le cache des voisins, les routes, les réponses DNS, les sockets et les tests de chemin. Ajoutez un flux autorisé et le résultat fourni pour SRV1. Notez la plateforme, la commande, le résultat attendu, celui observé et votre interprétation.
+
+### Preuves attendues {#expected-evidence}
+
+Conservez les sorties de commandes, les données de paquets, les compteurs ou les schémas qui étayent chaque résultat. Comparez les observations à la topologie et au plan d’adressage. Expliquez chaque écart avant de modifier l’état du laboratoire.
 
 ### Panne et rétablissement
 

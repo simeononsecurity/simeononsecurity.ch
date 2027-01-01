@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: رسم توضيحي رمزي يُظهر الاتصال السلس بين بروتوكولات ARP وNDP.
 coverCaption: 'افتح قوة ARP وNDP: بناء اتصال شبكي موثوق.'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [انقر هنا للعودة إلى صفحة دورة Network Plus](/network-plus-start)
@@ -219,6 +219,10 @@ ip -s neigh show
 - [Wireshark](https://www.wireshark.org/)
 - [امتحان شهادة CompTIA Network+](https://www.comptia.org/certifications/network)
 - [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## الخطوات التالية {#next-steps}
+
+اقرأ [معايير الشبكات اللاسلكية وتقنياتها](/network-plus/network-plus-course-wireless-standards-technologies/)، ثم ارجع إلى [دورة Network+](/network-plus-start/).
 
 ## المختبر التدريجي، المرحلة 08: ARP وNDP
 

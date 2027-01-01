@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Una ilustración atractiva en estilo caricatura que muestra a un profesional de redes usando con confianza varias herramientas y comandos para solucionar problemas de una red.
 coverCaption: ¡Potencia tus habilidades para solucionar problemas de red!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Haz Clic Aquí para Volver a la Página del Curso Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ El gráfico muestra solicitudes sin respuestas, aunque el responsable del servic
 
 **Decisión.** En este ejemplo solo se registró el sentido de las solicitudes. Documenta la laguna de supervisión y compara una muestra bidireccional autorizada con la misma transacción del registro de la aplicación. Conserva solo los datos autorizados.
 
+## Próximos pasos {#next-steps}
+
+Continúa con [Resolución de problemas generales de red (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) y regresa al [curso de Network+](/network-plus-start/).
+
 ## Laboratorio progresivo, etapa 26: herramientas de red
 
 Abre la [topología compartida](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda `26-before`.
 
 **Objetivo y tareas.** Crea una carpeta de evidencias con hora UTC. Registra direcciones, caché de vecinos, rutas, DNS, sockets y pruebas del camino. Añade un flujo autorizado y el resultado facilitado sobre SRV1. Anota plataforma, comando, resultado esperado, resultado observado e interpretación.
+
+### Evidencia esperada {#expected-evidence}
+
+Guarda las salidas de los comandos, los datos de paquetes, los contadores o los diagramas que respalden cada resultado. Compara tus observaciones con la topología y el plan de direccionamiento. Explica las discrepancias antes de cambiar el estado del laboratorio.
 
 ### Fallo y recuperación
 

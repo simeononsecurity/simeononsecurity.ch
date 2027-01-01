@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Atrakcyjna ilustracja w stylu kreskówkowym przedstawiająca specjalistę sieciowego pewnie korzystającego z różnych narzędzi i poleceń do diagnozowania sieci.
 coverCaption: Wzmocnij swoje umiejętności rozwiązywania problemów sieciowych!
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
@@ -203,11 +203,19 @@ Wykres pokazuje żądania bez odpowiedzi. Opiekun usługi potwierdza udane trans
 
 **Decyzja.** W przykładzie monitor rejestrował tylko kierunek żądań. Odnotuj lukę w monitoringu i porównaj zatwierdzoną próbkę z obu kierunków z tą samą transakcją w dzienniku aplikacji. Zachowaj wyłącznie dozwolone dane.
 
+## Następne kroki {#next-steps}
+
+Przeczytaj [Rozwiązywanie typowych problemów sieciowych (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/), a następnie wróć do [kursu Network+](/network-plus-start/).
+
 ## Laboratorium etapowe, etap 26: narzędzia sieciowe
 
 Otwórz [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz `26-before`.
 
 **Cel i zadania.** Utwórz folder dowodów ze znacznikami UTC. Zapisz adresy, wpisy sąsiadów, trasy, wyniki DNS, gniazda i próby połączeń. Dodaj dozwolony przepływ i przykładowy wynik dla SRV1. Zapisz platformę, polecenie, oczekiwany i zaobserwowany wynik oraz interpretację.
+
+### Oczekiwane dowody {#expected-evidence}
+
+Zapisz wyniki poleceń, dane pakietów, liczniki lub schematy potwierdzające wynik każdej próby. Porównaj obserwacje z topologią i planem adresacji. Wyjaśnij każdą rozbieżność przed zmianą stanu laboratorium.
 
 ### Awaria i przywrócenie działania
 

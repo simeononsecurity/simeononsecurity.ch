@@ -57,7 +57,7 @@ tags:
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: ARP এবং NDP প্রোটোকলগুলির মধ্যে নির্বিঘ্ন সংযোগের প্রতীকী চিত্র।
 coverCaption: 'ARP এবং NDP এর শক্তি উন্মোচন করুন: নির্ভরযোগ্য নেটওয়ার্ক যোগাযোগ গড়ে তোলা।'
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 #### [নেটওয়ার্ক প্লাস কোর্স পৃষ্ঠায় ফিরে যেতে এখানে ক্লিক করুন](/network-plus-start)
@@ -219,6 +219,10 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
 - [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## পরবর্তী ধাপ {#next-steps}
+
+এরপর [ওয়্যারলেস নেটওয়ার্কের মান ও প্রযুক্তি](/network-plus/network-plus-course-wireless-standards-technologies/) পড়ুন এবং [Network+ কোর্স](/network-plus-start/)-এ ফিরে যান।
 
 ## ধাপে ধাপে ল্যাব, ধাপ ০৮: ARP ও NDP
 
