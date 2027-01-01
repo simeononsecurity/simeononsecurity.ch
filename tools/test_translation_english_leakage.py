@@ -1137,6 +1137,27 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 2: mean prefix reuse per trial"],
         )
 
+    def test_table_code_exception_requires_a_complete_source_matched_cell(self):
+        sample = (
+            "| Record | Purpose |\n| --- | --- |\n"
+            "| **`MEMORY.md`** | Read the project map |\n"
+            "| `docs/project-map.md` | Look up the current source |\n"
+            "| **`check.py validate`** | Record the validation output |\n"
+            "| Run `check.py capture` | Review the source hashes |\n"
+        )
+        findings = copied_english_table_cells(sample, sample, "fr")
+        self.assertNotIn("table 1, row 2, cell 1: memory md", findings)
+        self.assertNotIn("table 1, row 3, cell 1: docs project map md", findings)
+        self.assertNotIn("table 1, row 4, cell 1: check py validate", findings)
+        self.assertIn("table 1, row 5, cell 1: run check py capture", findings)
+        self.assertIn("table 1, row 2, cell 2: read the project map", findings)
+
+        changed_markup = sample.replace("**`MEMORY.md`**", "MEMORY.md")
+        self.assertIn(
+            "table 1, row 2, cell 1: memory md",
+            copied_english_table_cells(changed_markup, sample, "fr"),
+        )
+
     def test_skips_windows_path_only_table_cells(self):
         source = (
             "| Directory | Notes |\n| --- | --- |\n"

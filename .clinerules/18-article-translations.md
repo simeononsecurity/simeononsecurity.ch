@@ -1044,9 +1044,11 @@ test blocking identical English bodies despite localized filenames and front mat
   headings, sentences, cells, metadata and link labels. Document necessary
   source-language publication titles and product or organization names.
   Localize descriptive labels such as `Best Practice Framework`.
-- Exempt only entire source-matched Windows path cells, e.g.
+- Exempt entire Windows path cells, e.g.
   `AppData\\Local\\` and `C:\\Users\\username\\AppData\\Local\\Temp\\`.
-  Review adjacent wording. Accept identical words only as valid full local
+  Preserve source-matched cells containing only an inline-code file path or
+  a fixed lab command such as `check.py validate`. Review adjacent wording.
+  Accept identical words only as valid full local
   cells such as French `Action`. Review longer `Action required`.
 - Allow Italian and Dutch first-party `privacy` in localized labels.
   Keep exact-copy and other descriptor checks such as `guide`.

@@ -2230,6 +2230,17 @@ def windows_path_only_table_cell(cell: str) -> bool:
     ) and (bool(segments) or drive_rooted)
 
 
+def fixed_code_table_cell(cell: str) -> bool:
+    """Recognize a filename, path, or course command occupying the whole cell."""
+    match = re.fullmatch(r"(?P<strong>\*\*)?`([^`]+)`(?(strong)\*\*)", cell)
+    if not match:
+        return False
+    literal = match.group(2)
+    return literal in {"check.py capture", "check.py validate"} or bool(
+        re.fullmatch(r"(?:[A-Za-z0-9._-]+/)*[A-Za-z0-9._-]+\.(?:md|py|json|ya?ml|toml|txt)", literal)
+    )
+
+
 def copied_english_table_cells(
     source: str, target: str, locale: str | None = None
 ) -> list[str]:
@@ -2299,15 +2310,17 @@ def copied_english_table_cells(
     target_tables = tables(target)
     copied = []
     source_cells = {
-        normalize(cell)
+        cell
         for source_table in source_tables
         for row in source_table
         for cell in row
     }
+    source_labels = {normalize(cell) for cell in source_cells}
+    source_code_cells = {cell for cell in source_cells if fixed_code_table_cell(cell)}
     for table_index, target_table in enumerate(target_tables, start=1):
         for row_index, target_row in enumerate(target_table, start=1):
             for cell_index, target_cell in enumerate(target_row, start=1):
-                if windows_path_only_table_cell(target_cell):
+                if target_cell in source_code_cells or windows_path_only_table_cell(target_cell):
                     continue
                 normalized = normalize(target_cell)
                 words = normalized.split()
@@ -2327,7 +2340,7 @@ def copied_english_table_cells(
                 if (
                     normalized
                     and (
-                        normalized in source_cells
+                        normalized in source_labels
                         or normalized in TABLE_UNTRANSLATED_GENERIC_LABELS
                     )
                     and words
