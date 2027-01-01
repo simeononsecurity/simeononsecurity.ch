@@ -154,11 +154,17 @@ ACTIONS_LAB_TEXT_LITERALS = re.compile(
     r"|\bRetention days: 30\b|" + PILOT_VALIDATOR_OUTPUT
 )
 TASK_STATUS_LITERAL = re.compile(r"(?<![\w-])--status[ \t]+open\|done(?![\w|-])")
+TASK_REPORT_OUTPUT_LITERAL = r"(?<![\w-])Total tasks: (?:[0-9]+|N)(?!\w)"
 COURSE_TEXT_LITERALS = {
     "ai-collaboration-github-agents-actions": ACTIONS_LAB_TEXT_LITERALS,
     "ai-collaboration-pilot-foundation": re.compile(PILOT_VALIDATOR_OUTPUT, re.M),
     "effective-ai-bounded-agent-loops": TASK_STATUS_LITERAL,
+    "effective-ai-capstone": re.compile(
+        TASK_REPORT_OUTPUT_LITERAL + r"|(?<![\w-])--format[ \t]+text\|json(?![\w|-])"
+    ),
+    "effective-ai-coding-agent-first-task": re.compile(TASK_REPORT_OUTPUT_LITERAL),
     "effective-ai-context-window-management": TASK_STATUS_LITERAL,
+    "effective-ai-task-packets": re.compile(TASK_REPORT_OUTPUT_LITERAL),
 }
 ATS_FILTER_EXAMPLE_TERMS = (
     "leverage", "utilize", "dive deep", "delve", "embark", "game-changer",

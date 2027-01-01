@@ -5452,14 +5452,17 @@ print('She said "Continue before saving"')
     def test_pilot_and_task_literals_only_mask_expected_fenced_text(self):
         examples = {
             "ai-collaboration-pilot-foundation": (
-                "PASS: consistency only, human approval remains required", "human approval remains"
+                "PASS: consistency only, human approval remains required", ("human approval remains",)
             ),
-            "effective-ai-bounded-agent-loops": ("Goal: support --status open|done.", "status open"),
-            "effective-ai-context-window-management": ("Goal: support --status open|done.", "status open"),
+            "effective-ai-bounded-agent-loops": ("Goal: support --status open|done.", ("status open",)),
+            "effective-ai-capstone": ("Use --format text|json. Keep Total tasks: 4.", ("format text", "Total tasks")),
+            "effective-ai-coding-agent-first-task": ("Display Total tasks: N.", ("Total tasks",)),
+            "effective-ai-context-window-management": ("Goal: support --status open|done.", ("status open",)),
+            "effective-ai-task-packets": ("Expected output: Total tasks: 2.", ("Total tasks",)),
         }
         with TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
-            for name, (literal, fragment) in examples.items():
+            for name, (literal, fragments) in examples.items():
                 with self.subTest(bundle=name):
                     bundle = root / name
                     bundle.mkdir()
@@ -5473,7 +5476,8 @@ print('She said "Continue before saving"')
                         row, = audit_bundle(source, ["bn"])
                         findings = row["copied_english_mixed_phrases"]
                         self.assertIn("approval policy before", findings)
-                        self.assertEqual(fragment in findings, outside_fence)
+                        for fragment in fragments:
+                            self.assertEqual(fragment in findings, outside_fence)
 
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:

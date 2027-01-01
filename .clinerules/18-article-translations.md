@@ -218,6 +218,11 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
   entirely source-identical tag arrays containing at least two distinct
   reviewed English descriptors. Localize generic tags and rerun strict checks
   on the exact candidate before review.
+- When aligning inherited taxonomies, compare term membership across the
+  full affected locale before removing a term. An isolated lesson render
+  shows its own memberships. Other pages can keep a term route available.
+  Preserve the existing route or follow the route verification procedure in
+  [rule 28](28-website-release-verification.md#preserve-public-routes).
 
 ### Terms, acronyms and meaning
 
@@ -795,9 +800,10 @@ Latin product names, fixed identifiers, literal data and runtime output.
   `copied_unlabeled_fence_line`, translate reader wording or document the
   specific fixed output or literal data exception. Preserve paths, commands,
   placeholders and structured values.
-- Preserve the exact pilot validator output and the `--status open|done`
-  interface in the Practical AI Workflow task examples. The mixed-phrase
-  check masks only the registered literals in `text` fences for those lessons.
+- Preserve the exact pilot validator output, the `Total tasks:` count format,
+  and option examples such as `--status open|done` and `--format text|json`.
+  The mixed-phrase check masks only the registered literals in `text` fences
+  for those lessons.
   Translate the instructions around each literal, and compare the preserved
   message or argument values with the distributed lab.
 
