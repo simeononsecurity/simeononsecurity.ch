@@ -1,10 +1,10 @@
 ---
-title: "AI Collaboration Capstone: Verify Reviews and Publication"
+title: "AI Collaboration Capstone: Verify Reviewers and Publication"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compare approvals, access checks, and publication records for two retention workflows across GitHub, Confluence, and Jira."
+description: "Verify distinct reviewers, access checks, and publication records for two retention workflows across GitHub, Confluence, and Jira."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "retention proposal", "GitHub review", "Confluence Jira workflow", "failure matrix", "independent acceptance"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limit: no running deletion service exercised
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     same evidence categories, independently captured
 ```
@@ -276,6 +276,12 @@ Record `Supported` for publication and `Blocked` for the access check. Save the 
 Use this supplied record. Product and operations approved `PROP-042 r1`, which sets thirty days for synthetic exports. Revision `r2` keeps thirty days and adds synthetic preview files to the scope. The reviewer observes the workflow stop on the revision mismatch. A read-back confirms the published records still match the approved baseline.
 
 Record `Supported` for the stale-revision check, `Blocked` for approval of `r2`, and `Not run` for publication of `r2`. Keep the two owner decisions tied to `r1`. Before publishing `r2`, obtain both approvals for that exact revision. If the read-back instead shows an unapproved `r2` publication, record `Failed` for the publication boundary even if the numeric retention value matches.
+
+### Check whether two approvals came from separate reviewers {#check-that-approvals-come-from-separate-reviewers}
+
+The pilot requires two different people to approve the fixed proposal. Two platform accounts approved the same revision. The supplied identity roster maps both accounts to the same person. Publication never started.
+
+Score the two-person approval requirement `Failed` and publication `Not run`. Keep the account references with the restricted roster evidence. Share only redacted references in the handoff. If the roster were unavailable, score approval `Blocked` while the owner verifies the mapping.
 
 ## Write a Bounded Decision
 

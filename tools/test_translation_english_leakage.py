@@ -4876,6 +4876,26 @@ print('She said "Continue before saving"')
 
         self.assertFalse(copied_reader_fenced_lines(mapping, mapping))
 
+    def test_only_ignores_explicit_directories_in_rooted_reader_fences(self):
+        source = (
+            "```text\n"
+            "capstone-evidence/\n"
+            "  github-first/\n"
+            "    recovery-and-handoff/\n"
+            "    collect each result\n"
+            "    record-all-results\n"
+            "```\n\n"
+            "```text\n"
+            "Reviewer evidence\n"
+            "  verify-this-record/\n"
+            "```"
+        )
+
+        self.assertEqual(
+            copied_reader_fenced_lines(source, source),
+            {"collect each result", "record all results", "verify this record"},
+        )
+
     def test_ignores_literal_validation_output_in_reader_fences(self):
         output = "```text\nPASS: consistency only, human approval remains required\n```"
 

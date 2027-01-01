@@ -742,6 +742,10 @@ Latin product names, fixed identifiers, literal data and runtime output.
   MAC/OUI records, hashes and literal data intact even in `text`. Preserve
   runtime diagnostics and expected validation output exactly, including
   permission errors and required `PASS:` results. Localize surrounding labels.
+- Mark literal directory names with a trailing slash in a rooted text tree.
+  Keep the root at the first line and indent its child directories. Translate
+  reader instructions in the same fence. Check that copied prose still fails
+  when the directory tree renders correctly.
 - In unlabeled fences inspect `copied_unlabeled_fence_line`. Translate
   explanatory placeholders and labels alongside addresses, model identifiers
   and literal values. Preserve those fixed values.

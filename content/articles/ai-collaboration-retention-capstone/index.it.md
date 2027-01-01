@@ -1,10 +1,10 @@
 ---
-title: "Progetto finale di collaborazione con IA: revisioni e pubblicazione"
+title: "Progetto finale di collaborazione con IA: revisori e pubblicazione"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Confronta approvazioni, accessi e pubblicazioni in due flussi di conservazione con GitHub, Confluence e Jira."
+description: "Verifica revisori distinti, controlli di accesso e registri di pubblicazione in due flussi di conservazione con GitHub, Confluence e Jira."
 genre: ["Intelligenza artificiale", "Collaborazione di gruppo", "Ingegneria del software"]
 tags: ["corso di collaborazione IA", "proposta di conservazione", "revisione GitHub", "workflow Confluence Jira", "matrice degli errori", "accettazione indipendente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limite: nessun servizio di eliminazione in esecuzione è stato testato
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     stesse categorie di prove, raccolte in modo indipendente
 ```
@@ -267,6 +267,12 @@ Segna `Supported` per la pubblicazione e `Blocked` per la verifica di accesso. C
 Usa il registro fornito. I responsabili di prodotto e delle operazioni hanno approvato `PROP-042 r1`, con trenta giorni di conservazione per le esportazioni sintetiche. La revisione `r2` mantiene i trenta giorni e include anche file di anteprima sintetici. Il revisore osserva l’arresto del flusso per la mancata corrispondenza tra le revisioni. Una rilettura conferma che i dati pubblicati coincidono ancora con la base approvata.
 
 Registra `Supported` per il controllo della revisione obsoleta, `Blocked` per l’approvazione di `r2` e `Not run` per la pubblicazione di `r2`. Mantieni entrambe le decisioni associate a `r1`. Prima di pubblicare `r2`, ottieni entrambe le approvazioni per quella revisione esatta. Se la rilettura mostra che `r2` è stata pubblicata senza approvazione, registra `Failed` per il controllo di pubblicazione, anche se il periodo di conservazione coincide.
+
+### Verifica se le due approvazioni provengono da revisori diversi {#check-that-approvals-come-from-separate-reviewers}
+
+Il pilota richiede che due persone diverse approvino la proposta fissata. Due account approvano la stessa revisione. Il registro delle identità fornito associa i due account alla stessa persona. La pubblicazione non è iniziata.
+
+Assegna `Failed` al requisito delle due approvazioni e `Not run` alla pubblicazione. Conserva i riferimenti agli account con le prove del registro riservato. Nel passaggio di consegne condividi solo riferimenti depurati. Se il registro non fosse disponibile, assegna `Blocked` all’approvazione finché il responsabile non verifica l’associazione.
 
 ## Scrivere una decisione delimitata
 

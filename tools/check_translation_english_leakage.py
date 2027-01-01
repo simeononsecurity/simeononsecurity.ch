@@ -1204,10 +1204,17 @@ def copied_reader_fenced_lines(source: str, target: str) -> set[str]:
     def eligible_lines(text: str) -> set[str]:
         lines = set()
         for block in reader_fenced_prose(text):
-            for line in block.splitlines():
+            block_lines = block.splitlines()
+            if not block_lines:
+                continue
+            directory_tree = re.fullmatch(r"[A-Za-z0-9._-]+/", block_lines[0])
+            for line in block_lines:
                 stripped = line.strip().strip("`*_ ")
                 if re.match(r"^(?:PASS|FAIL|ERROR|WARN|INFO):\s", stripped, re.I):
                     # Literal validation output is evidence, not reader prose.
+                    continue
+                if directory_tree and re.fullmatch(r"[ \t]+[A-Za-z0-9._-]+/", line):
+                    # Indented directory names in a rooted tree are literal paths.
                     continue
                 mapping = re.split(r"\s*(?:->|→)\s*", stripped)
                 if len(mapping) > 1 and all(

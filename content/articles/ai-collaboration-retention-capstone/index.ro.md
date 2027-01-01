@@ -1,10 +1,10 @@
 ---
-title: "Proiect final de colaborare cu IA: revizuire și publicare"
+title: "Proiect final de colaborare cu IA: verificarea evaluatorilor și publicării"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compară aprobările, accesul și publicarea în două fluxuri de păstrare cu GitHub, Confluence și Jira."
+description: "Verifică evaluatorii distincți, controalele de acces și dovezile publicării pentru două fluxuri de retenție în GitHub, Confluence și Jira."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "propunere de retenție", "evaluare GitHub", "flux Confluence Jira", "matrice de eșecuri", "acceptare independentă"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limită: nu a fost testat niciun serviciu de ștergere în execuție
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     aceleași categorii de dovezi, colectate independent
 ```
@@ -265,6 +265,12 @@ Notează `Supported` pentru publicare și `Blocked` pentru verificarea accesului
 Folosește înregistrarea furnizată. Responsabilii de produs și operațiuni au aprobat `PROP-042 r1`, cu treizeci de zile de păstrare pentru exporturile sintetice. Revizia `r2` păstrează cele treizeci de zile și include și fișiere sintetice de previzualizare. Evaluatorul observă că fluxul se oprește din cauza reviziei diferite. Recitirea confirmă că înregistrările publicate corespund în continuare stării inițiale aprobate.
 
 Consemnează `Supported` pentru identificarea reviziei vechi, `Blocked` pentru aprobarea `r2` și `Not run` pentru publicarea `r2`. Păstrează cele două decizii asociate cu `r1`. Înainte de publicarea `r2`, obține ambele aprobări pentru această revizie exactă. Dacă recitirea arată că `r2` a fost publicată fără aprobare, consemnează `Failed` pentru controlul de publicare, chiar dacă perioada de păstrare coincide.
+
+### Verifică dacă cele două aprobări provin de la evaluatori diferiți {#check-that-approvals-come-from-separate-reviewers}
+
+Pilotul cere ca două persoane diferite să aprobe propunerea fixată. Două conturi de platformă au aprobat aceeași revizie. Registrul de identități furnizat asociază ambele conturi aceleiași persoane. Publicarea nu a început.
+
+Notează `Failed` pentru cerința de aprobare de către două persoane și `Not run` pentru publicare. Păstrează referințele conturilor cu dovezile din registrul cu acces restricționat. La predare, distribuie doar referințe fără date sensibile. Dacă registrul lipsește, notează `Blocked` la aprobare până când responsabilul verifică asocierea.
 
 ## Scrie o decizie limitată
 

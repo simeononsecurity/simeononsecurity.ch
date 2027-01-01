@@ -1,10 +1,10 @@
 ---
-title: "KI-Zusammenarbeit: Freigaben und Veröffentlichung prüfen"
+title: "KI-Zusammenarbeit: Prüfer und Veröffentlichung im Abschlussprojekt"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vergleiche Freigaben, Zugriffstests und Veröffentlichungen in zwei Aufbewahrungsabläufen mit GitHub, Confluence und Jira."
+description: "Prüfen Sie getrennte Prüfer, Zugriffsnachweise und Veröffentlichungsbelege für zwei Aufbewahrungsabläufe in GitHub, Confluence und Jira."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Aufbewahrungsvorschlag", "GitHub-Prüfung", "Confluence-Jira-Ablauf", "Fehlermatrix", "unabhängige Abnahme"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Grenze: kein laufender Löschdienst getestet
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     dieselben Beweiskategorien, unabhängig erfasst
 ```
@@ -267,6 +267,12 @@ Erfasse `Supported` für die Veröffentlichung und `Blocked` für die Zugriffspr
 Nutze die bereitgestellte Aufzeichnung. Produktverantwortung und Betrieb haben `PROP-042 r1` freigegeben. Diese Revision sieht dreißig Tage Aufbewahrung für synthetische Exporte vor. Revision `r2` behält die dreißig Tage bei und nimmt synthetische Vorschaudateien in den Geltungsbereich auf. Der Prüfer beobachtet, wie der Ablauf wegen der abweichenden Revision stoppt. Erneutes Lesen bestätigt, dass die veröffentlichten Datensätze der freigegebenen Ausgangsfassung entsprechen.
 
 Erfasse `Supported` für die Prüfung der veralteten Revision, `Blocked` für die Freigabe von `r2` und `Not run` für die Veröffentlichung von `r2`. Halte die beiden Freigaben bei `r1` fest. Hole vor der Veröffentlichung von `r2` beide Freigaben für genau diese Revision ein. Zeigt erneutes Lesen stattdessen eine ungenehmigte Veröffentlichung von `r2`, erfasse `Failed` für die Veröffentlichungskontrolle, auch wenn die Anzahl der Tage stimmt.
+
+### Prüfen, ob zwei Freigaben von verschiedenen Prüfern stammen {#check-that-approvals-come-from-separate-reviewers}
+
+Der Pilot erfordert für den festgelegten Vorschlag die Freigabe durch zwei verschiedene Personen. Zwei Plattformkonten geben dieselbe Revision frei. Das bereitgestellte Identitätsverzeichnis ordnet beide Konten derselben Person zu. Die Veröffentlichung wurde nicht begonnen.
+
+Bewerten Sie die Zwei-Personen-Freigabe mit `Failed` und die Veröffentlichung mit `Not run`. Bewahren Sie die Kontoverweise beim zugriffsbeschränkten Identitätsnachweis auf. Geben Sie bei der Übergabe nur bereinigte Verweise weiter. Wäre das Verzeichnis nicht verfügbar, erfassen Sie `Blocked`, bis die zuständige Person die Zuordnung prüft.
 
 ## Eine begrenzte Entscheidung schreiben
 

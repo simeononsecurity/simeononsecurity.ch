@@ -1,10 +1,10 @@
 ---
-title: "Projet final de collaboration IA : révision et publication"
+title: "Projet final de collaboration IA : vérifier les réviseurs et la publication"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Comparez les validations, les contrôles d’accès et les publications de deux flux de rétention avec GitHub, Confluence et Jira."
+description: "Vérifiez les personnes qui approuvent, les contrôles d’accès et les publications de deux flux de rétention avec GitHub, Confluence et Jira."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
 tags: ["cours de collaboration IA", "proposition de rétention", "revue GitHub", "workflow Confluence Jira", "matrice d'échecs", "acceptation indépendante"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limite: aucun service de suppression en cours d’exécution testé
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     mêmes catégories de preuves, collectées indépendamment
 ```
@@ -267,6 +267,12 @@ Indiquez `Supported` pour la publication et `Blocked` pour la vérification d’
 Utilisez le relevé fourni. Les responsables produit et exploitation ont approuvé `PROP-042 r1`, avec trente jours de conservation pour les exports synthétiques. La révision `r2` conserve cette durée et ajoute des fichiers d’aperçu synthétiques au périmètre. La personne chargée de la revue constate l’arrêt du flux à cause de la révision différente. Une relecture confirme que les enregistrements publiés correspondent toujours à la version de référence approuvée.
 
 Notez `Supported` pour le contrôle de révision obsolète, `Blocked` pour l’approbation de `r2` et `Not run` pour sa publication. Conservez les deux décisions liées à `r1`. Avant de publier `r2`, obtenez les deux approbations pour cette révision précise. Si la relecture montre une publication de `r2` sans approbation, notez `Failed` pour le contrôle de publication, même si la durée de conservation correspond.
+
+### Vérifier que les deux validations viennent de personnes distinctes {#check-that-approvals-come-from-separate-reviewers}
+
+Le pilote exige que deux personnes distinctes valident la proposition figée. Deux comptes approuvent la même révision. Le registre d’identités fourni relie les deux comptes à une seule personne. La publication n’a pas commencé.
+
+Attribuez `Failed` à la validation à deux personnes et `Not run` à la publication. Conservez les références des comptes avec la preuve du registre à accès restreint. Transmettez uniquement des références expurgées. Si le registre est indisponible, attribuez `Blocked` à la validation en attendant que le responsable vérifie les identités.
 
 ## Écrire une décision bornée
 

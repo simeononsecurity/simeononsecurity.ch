@@ -1,10 +1,10 @@
 ---
-title: "Proyecto final de colaboración con IA: revisión y publicación"
+title: "Proyecto final de colaboración con IA: revisores y publicación"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compara aprobaciones, acceso y publicaciones en dos flujos de retención con GitHub, Confluence y Jira."
+description: "Verifica revisores distintos, controles de acceso y registros de publicación en dos flujos de retención con GitHub, Confluence y Jira."
 genre: ["Inteligencia artificial", "Colaboración de equipos", "Ingeniería de software"]
 tags: ["curso de colaboración con IA", "propuesta de retención", "revisión de GitHub", "flujo Confluence Jira", "matriz de fallos", "aceptación independiente"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Límite: no se probó ningún servicio de eliminación en ejecución
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     las mismas categorías de evidencia, recopiladas de forma independiente
 ```
@@ -267,6 +267,12 @@ Registra `Supported` para la publicación y `Blocked` para la comprobación de a
 Usa el registro proporcionado. Producto y operaciones aprobaron `PROP-042 r1`, con treinta días de retención para las exportaciones sintéticas. La revisión `r2` conserva los treinta días y añade archivos de vista previa sintéticos al alcance. La persona revisora observa que el flujo se detiene por la discrepancia de revisión. Una nueva lectura confirma que los registros publicados siguen coincidiendo con la base aprobada.
 
 Registra `Supported` para la comprobación de la revisión obsoleta, `Blocked` para la aprobación de `r2` y `Not run` para la publicación de `r2`. Mantén ambas decisiones vinculadas a `r1`. Antes de publicar `r2`, obtén las dos aprobaciones para esa revisión exacta. Si la nueva lectura muestra una publicación de `r2` sin aprobar, registra `Failed` en el control de publicación aunque coincida la duración de la retención.
+
+### Comprueba si las dos aprobaciones proceden de revisores distintos {#check-that-approvals-come-from-separate-reviewers}
+
+El piloto exige que dos personas distintas aprueben la propuesta fijada. Dos cuentas de plataforma aprueban la misma revisión. El registro de identidades facilitado atribuye ambas cuentas a la misma persona. La publicación no se inicia.
+
+Registra `Failed` para el requisito de aprobación por dos personas y `Not run` para la publicación. Guarda las referencias de las cuentas con las pruebas del registro restringido. Comparte solo referencias depuradas en el traspaso. Si el registro no estuviera disponible, marca la aprobación como `Blocked` mientras el responsable verifica la correspondencia.
 
 ## Escribir una decisión limitada
 

@@ -1,10 +1,10 @@
 ---
-title: "AI コラボレーションの総合演習：レビューと公開の確認"
+title: "AI コラボレーション総合演習：レビュー担当者と公開を検証する"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "GitHub、Confluence、Jira を使う二つの保持期間変更の流れで、承認、アクセス、公開の証跡を照合します。"
+description: "GitHub、Confluence、Jira の 2 つの保存方針ワークフローで、異なるレビュー担当者の承認、アクセス、公開の記録を確認します。"
 genre: ["人工知能", "チームコラボレーション", "ソフトウェア工学"]
 tags: ["AIコラボレーションコース", "保持期間の提案", "GitHubレビュー", "Confluence Jiraワークフロー", "失敗マトリクス", "独立受け入れ"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ coverCaption: ""
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     同じ証拠カテゴリを個別に取得
 ```
@@ -267,6 +267,12 @@ GitHub config.json の retention_days を7から30に変更。RUN-04 v3 は30日
 用意された記録を確認します。製品担当と運用担当は、合成エクスポートの保持期間を 30 日とする `PROP-042 r1` を承認しました。`r2` は 30 日を維持したまま、合成プレビューファイルを対象に加えています。レビュー担当は、版の不一致でワークフローが停止したことを確認しました。公開済みの記録を読み直すと、承認済みの基準状態と一致しています。
 
 古い版を検出するチェックは `Supported`、`r2` の承認は `Blocked`、`r2` の公開は `Not run` と記録します。二つの承認は `r1` にひも付けたままにします。`r2` を公開する前に、その版について両者の承認を取得します。読み直した記録で未承認の `r2` の公開が判明した場合は、保持日数が同じでも公開制御を `Failed` とします。
+
+### 承認した 2 つのアカウントが別人か確認する {#check-that-approvals-come-from-separate-reviewers}
+
+パイロットでは、確定した提案に別々の 2 人の承認が必要です。プラットフォーム上の 2 つのアカウントが同じリビジョンを承認しました。提示された本人確認台帳では、両アカウントが同じ人物に紐づいています。公開は始まっていません。
+
+2 人承認の要件は `Failed`、公開は `Not run` と記録します。アカウントの参照情報はアクセス制限付きの台帳証跡とともに保管します。引き継ぎでは秘匿情報を除いた参照先だけを共有します。台帳がなければ、担当者が紐づけを確認するまで承認を `Blocked` とします。
 
 ## 範囲を限定した判断を書く
 

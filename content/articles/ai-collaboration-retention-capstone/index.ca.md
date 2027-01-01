@@ -1,10 +1,10 @@
 ---
-title: "Projecte final de col·laboració amb IA: revisions i publicació"
+title: "Projecte final de col·laboració amb IA: revisors i publicació"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Compara aprovacions, controls d’accés i publicacions en dues proves de retenció amb GitHub, Confluence i Jira."
+description: "Verifica que els revisors siguin diferents i examina les proves d’accés i de publicació de dos fluxos a GitHub, Confluence i Jira."
 genre: ["Intel·ligència artificial", "Col·laboració d'equips", "Enginyeria de programari"]
 tags: ["curs de col·laboració amb IA", "proposta de retenció", "revisió de GitHub", "flux Confluence Jira", "matriu de fallades", "acceptació independent"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Límit: no s’ha provat cap servei d’eliminació en execució
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     les mateixes categories d’evidència, recollides de manera independent
 ```
@@ -267,6 +267,12 @@ Registra `Supported` per a la publicació i `Blocked` per a la comprovació d’
 Fes servir el registre facilitat. Producte i operacions han aprovat `PROP-042 r1`, amb una retenció de trenta dies per a les exportacions sintètiques. La revisió `r2` manté els trenta dies i afegeix fitxers sintètics de previsualització a l’abast. El revisor observa que el flux s’atura per la discrepància de revisió. Una nova lectura confirma que els registres publicats coincideixen amb la base aprovada.
 
 Anota `Supported` per a la comprovació de revisions obsoletes, `Blocked` per a l’aprovació de `r2` i `Not run` per a la publicació de `r2`. Mantén les dues decisions vinculades a `r1`. Abans de publicar `r2`, obtén les dues aprovacions per a aquesta revisió exacta. Si la nova lectura mostra que s’ha publicat `r2` sense aprovació, anota `Failed` per al control de publicació encara que el nombre de dies coincideixi.
+
+### Comprova si les dues aprovacions són de revisors diferents {#check-that-approvals-come-from-separate-reviewers}
+
+El pilot exigeix que dues persones diferents aprovin la proposta fixada. Dos comptes de plataforma aproven la mateixa revisió. El registre d’identitats facilitat associa tots dos comptes a la mateixa persona. La publicació no comença.
+
+Marca el requisit d’aprovació de dues persones com a `Failed` i la publicació com a `Not run`. Desa les referències dels comptes amb les proves del registre restringit. Comparteix només referències anonimitzades al traspàs. Si el registre no estigués disponible, marca l’aprovació com a `Blocked` mentre el responsable comprova l’associació.
 
 ## Escriu una decisió limitada
 

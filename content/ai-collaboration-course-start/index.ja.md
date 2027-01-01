@@ -42,7 +42,7 @@ coverCaption: ""
 
 **準備確認:** GitHubリポジトリを開き、既定のブランチを特定し、PRが何を変えるかを説明し、`{"retention_days": 7}`のような小さなJSONレコードを読めるようにしてください。ローカル確認では、ターミナルでPythonとGitが動くことを確認します。ブラウザーだけの作業では、メンテナーと一緒に基礎、リポジトリ、ブラウザーのレッスンを完了します。Issueを提出するために、エージェントとActionsのレッスンを実行する必要はありません。
 
-**初回セットアップの橋渡し:** 組織のポリシーに従ってGitHubアカウントを作成し、メンテナーに使い捨てリポジトリの作成を依頼します。Gitは[git-scm.com](https://git-scm.com/downloads)から、Python 3.10以降は[python.org](https://www.python.org/downloads/)からインストールします。macOSまたはLinuxではターミナルを、WindowsではPowerShellを開きます。macOSまたはLinuxでは`git --version`と`python3 --version`を、Windowsでは`git --version`と`py -3 --version`を実行してください。各コマンドはバージョンを表示するはずです。コマンドが見つからない場合は、ローカルトラックの前にツールをインストールします。GitHubの[認証ガイド](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github)に、利用できるサインイン方法が説明されています。パスワードやトークンをリポジトリに置かないでください。
+**初回セットアップの橋渡し:** 組織のポリシーに従ってGitHubアカウントを作成し、メンテナーに使い捨てリポジトリの作成を依頼します。Gitは[Git のインストーラー](https://git-scm.com/downloads)から、Python 3.10以降は[Python のインストーラー](https://www.python.org/downloads/)からインストールします。macOSまたはLinuxではターミナルを、WindowsではPowerShellを開きます。macOSまたはLinuxでは`git --version`と`python3 --version`を、Windowsでは`git --version`と`py -3 --version`を実行してください。各コマンドはバージョンを表示するはずです。コマンドが見つからない場合は、ローカルトラックの前にツールをインストールします。GitHubの[認証ガイド](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github)に、利用できるサインイン方法が説明されています。パスワードやトークンをリポジトリに置かないでください。
 
 **初心者向けの環境確認:** 本番サーバーではなく、使い捨ての個人用パソコンか、コースが用意したラボ用ワークステーションを使います。ZIPを自分の管理下のフォルダーに保存し、ファイルマネージャーで新しい空のフォルダーに展開します。展開したフォルダーを開き、`check.py`、`test_check.py`、`baseline/`が一緒に表示されることを確認します。macOSまたはLinuxのターミナルでは`cd`でそのフォルダーに移動し、`pwd`と`python3 --version`を確認します。Windows PowerShellでは`Set-Location`でフォルダーに入り、`Get-Location`と`py -3 --version`を確認します。入力ミスが起きやすいので、フォルダーのパスはファイルマネージャーからコピーしてください。Pythonがない場合は、リンク先の公式インストーラーからインストールし、ターミナルを開き直します。Gitがない場合も、リンク先の公式ダウンロードからインストールし、ターミナルを開き直します。展開したファイルが想定より1階層深い場合は、レッスンのコマンドを実行する前に`check.py`のあるフォルダーへ移動します。ZIPのプレビューや保護されたシステムディレクトリからラボを実行しないでください。ツールのインストール権限がない学習者は、メンテナーと一緒にブラウザーのIssueルートを使い、ローカル確認はブロックと記録します。
 
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [システム横断の公開](/articles/ai-collaboration-confluence-jira-publication/) | 修正済みの提案と公開台帳 · [ページが変わらないタイムアウトを評価する](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [マップ優先の検索](/articles/ai-collaboration-map-first-retrieval/) | 検索手順と任意のRAG評価 · [証拠が不足する拒否を判定する](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [ずれ、復旧、引き継ぎ](/articles/ai-collaboration-drift-recovery-handoffs/) | 復旧の判断と新しい環境での検証 · [復旧保留中の引き継ぎを評価する](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 · [証拠が不足したアクセス拒否を評価する](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [担当者が承認した版を確認する](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
+| **9** | [保存期間の最終課題](/articles/ai-collaboration-retention-capstone/) | 2回の実行と独立した受け入れ確認 · [証拠が不足したアクセス拒否を評価する](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [担当者が承認した版を確認する](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) · [レビュー担当者が別人か確認する](/articles/ai-collaboration-retention-capstone/#check-that-approvals-come-from-separate-reviewers) |
 
 ## 使い方
 

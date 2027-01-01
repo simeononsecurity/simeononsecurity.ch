@@ -1,10 +1,10 @@
 ---
-title: "Projekt końcowy współpracy z AI: przeglądy i publikacja"
+title: "Projekt końcowy współpracy z AI: weryfikacja recenzentów i publikacji"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Porównaj akceptację, dostęp i publikację w dwóch procesach retencji z GitHub, Confluence i Jira."
+description: "Sprawdź odrębność recenzentów, kontrolę dostępu i zapisy publikacji w dwóch procesach retencji w GitHub, Confluence i Jira."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "propozycja retencji", "przegląd GitHub", "przepływ Confluence Jira", "macierz awarii", "niezależna akceptacja"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limit: nie testowano działającej usługi usuwania
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     te same kategorie dowodów, zebrane niezależnie
 ```
@@ -265,6 +265,12 @@ Zapisz `Supported` dla publikacji i `Blocked` dla kontroli dostępu. Zachowaj ob
 Skorzystaj z dostarczonego zapisu. Właściciele po stronie produktu i operacji zatwierdzili `PROP-042 r1`, przewidujący trzydzieści dni przechowywania syntetycznych eksportów. Wersja `r2` zachowuje trzydzieści dni i dodaje do zakresu syntetyczne pliki podglądu. Osoba sprawdzająca obserwuje zatrzymanie procesu z powodu rozbieżności wersji. Ponowny odczyt potwierdza, że opublikowane rekordy nadal odpowiadają zatwierdzonemu stanowi początkowemu.
 
 Zapisz `Supported` dla sprawdzenia nieaktualnej wersji, `Blocked` dla akceptacji `r2` i `Not run` dla publikacji `r2`. Zachowaj powiązanie obu decyzji z `r1`. Przed publikacją `r2` uzyskaj obie akceptacje dla tej konkretnej wersji. Jeśli ponowny odczyt pokaże publikację `r2` bez zgody, wpisz `Failed` dla kontroli publikacji, nawet gdy okres przechowywania jest zgodny.
+
+### Sprawdź, czy dwie akceptacje pochodzą od różnych recenzentów {#check-that-approvals-come-from-separate-reviewers}
+
+Pilotaż wymaga, aby ustaloną propozycję zaakceptowały dwie różne osoby. Dwa konta platformy zaakceptowały tę samą rewizję. Dostarczony rejestr tożsamości przypisuje oba konta jednej osobie. Publikacja się nie rozpoczęła.
+
+Oceń wymóg akceptacji dwóch osób jako `Failed`, a publikację jako `Not run`. Przechowuj odwołania do kont razem z dowodem w rejestrze o ograniczonym dostępie. Przy przekazaniu udostępnij tylko zanonimizowane odwołania. Bez dostępu do rejestru wpisz `Blocked`, dopóki osoba odpowiedzialna nie sprawdzi powiązania.
 
 ## Napisz ograniczoną decyzję
 

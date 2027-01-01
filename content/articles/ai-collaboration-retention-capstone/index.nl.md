@@ -1,10 +1,10 @@
 ---
-title: "AI-samenwerking als eindopdracht: reviews en publicatie"
+title: "Eindopdracht AI-samenwerking: reviewers en publicatie verifiëren"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Vergelijk goedkeuring, toegang en publicatie bij twee bewaarprocessen met GitHub, Confluence en Jira."
+description: "Controleer afzonderlijke reviewers, toegangscontroles en publicatierecords voor twee bewaartermijnprocessen in GitHub, Confluence en Jira."
 genre: ["Kunstmatige intelligentie", "Teamsamenwerking", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "bewaarvoorstel", "GitHub-beoordeling", "Confluence-Jira-werkwijze", "foutmatrix", "onafhankelijke acceptatie"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ Limiet: geen actieve verwijderingsservice getest
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     dezelfde bewijscategorieën, onafhankelijk verzameld
 ```
@@ -267,6 +267,12 @@ Noteer `Supported` voor publicatie en `Blocked` voor de toegangscontrole. Bewaar
 Gebruik de meegeleverde registratie. Product en beheer keurden `PROP-042 r1` goed, met dertig dagen bewaring voor synthetische exports. Revisie `r2` behoudt de dertig dagen en neemt synthetische voorbeeldbestanden op in de reikwijdte. De reviewer ziet de workflow stoppen vanwege het revisieverschil. Opnieuw lezen bevestigt dat de gepubliceerde records nog overeenkomen met de goedgekeurde uitgangssituatie.
 
 Noteer `Supported` voor de controle op een verouderde revisie, `Blocked` voor de goedkeuring van `r2` en `Not run` voor de publicatie van `r2`. Koppel beide beslissingen aan `r1`. Vraag vóór publicatie van `r2` beide goedkeuringen voor precies die revisie. Blijkt bij het opnieuw lezen dat `r2` zonder goedkeuring is gepubliceerd, noteer dan `Failed` voor de publicatiecontrole, ook als het aantal bewaartermijndagen klopt.
+
+### Controleer of twee goedkeuringen van verschillende reviewers komen {#check-that-approvals-come-from-separate-reviewers}
+
+De pilot vereist goedkeuring van het vastgelegde voorstel door twee verschillende personen. Twee platformaccounts keuren dezelfde revisie goed. Het aangeleverde identiteitsregister koppelt beide accounts aan dezelfde persoon. De publicatie is nog niet gestart.
+
+Noteer `Failed` voor de goedkeuring door twee personen en `Not run` voor de publicatie. Bewaar de accountverwijzingen bij het bewijs uit het afgeschermde register. Deel bij de overdracht alleen geanonimiseerde verwijzingen. Is het register niet beschikbaar, noteer dan `Blocked` totdat de verantwoordelijke de koppeling heeft gecontroleerd.
 
 ## Een begrensd besluit schrijven
 

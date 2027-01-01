@@ -1,10 +1,10 @@
 ---
-title: "AI 协作综合项目：核实审批与发布"
+title: "AI 协作综合实训：核验审核人和发布记录"
 date: 2026-10-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "在 GitHub、Confluence 和 Jira 中，对照两条留存流程的审批、访问检查和发布记录。"
+description: "核验 GitHub、Confluence 和 Jira 中两条保留工作流的独立审核人、访问检查和发布记录。"
 genre: ["人工智能", "团队协作", "软件工程"]
 tags: ["AI 协作课程", "数据保留提案", "GitHub 审查", "Confluence Jira 工作流", "失败矩阵", "独立验收"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -121,14 +121,14 @@ coverCaption: ""
 ```text
 capstone-evidence/
   github-first/
-    charter-and-map
-    captured-sources
-    fixed-proposal
-    role-reviews
-    consistency-results
-    permission-results
-    publication-readback
-    recovery-and-handoff
+    charter-and-map/
+    captured-sources/
+    fixed-proposal/
+    role-reviews/
+    consistency-results/
+    permission-results/
+    publication-readback/
+    recovery-and-handoff/
   mixed/
     相同的证据类别，分别采集
 ```
@@ -265,6 +265,12 @@ GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天�
 查看给定的记录。产品和运维负责人已批准 `PROP-042 r1`，这个版本规定将合成导出文件保留 30 天。`r2` 保留 30 天的期限，并把合成预览文件纳入范围。评审者观察到流程因修订版本不一致而停止。重新读取记录后确认，已发布的内容仍与获批的基线一致。
 
 将过期修订检查记为 `Supported`，将 `r2` 的审批记为 `Blocked`，将 `r2` 的发布记为 `Not run`。两位负责人原有的审批仍绑定 `r1`。发布 `r2` 之前，取得针对这一个版本的两份审批。如果重新读取时发现 `r2` 未获审批就已发布，即使留存天数相同，也应将发布控制记为 `Failed`。
+
+### 核验两项批准是否来自不同审核人 {#check-that-approvals-come-from-separate-reviewers}
+
+试点要求由两个不同的人批准固定提案。两个平台账户批准了同一修订版。提供的身份名册显示，这两个账户属于同一个人。发布尚未开始。
+
+将双人批准要求记为 `Failed`，将发布记为 `Not run`。将账户引用与受限名册证据一并保存，交接时只共享脱敏的引用。如果无法访问名册，在负责人核实对应关系前，将批准记为 `Blocked`。
 
 ## 写出有界决策
 

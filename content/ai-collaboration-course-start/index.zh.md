@@ -42,7 +42,7 @@ coverCaption: ""
 
 **准备情况检查：** 打开一个 GitHub 仓库，识别其默认分支，说明一个 PR 会改变什么，并读懂一条小型 JSON 记录，例如 `{"retention_days": 7}`。进行本地检查时，确认 Python 与 Git 能在终端中运行。仅使用浏览器的工作，请在维护者陪同下完成基础、仓库和浏览器课程。提交 Issue 不需要运行智能体与 Actions 课程。
 
-**首次环境搭建引导：** 按组织政策创建一个 GitHub 账户，并请维护者创建一个一次性仓库。从 [git-scm.com](https://git-scm.com/downloads) 安装 Git，从 [python.org](https://www.python.org/downloads/) 安装 Python 3.10 或更高版本。在 macOS 或 Linux 上打开终端，在 Windows 上打开 PowerShell。在 macOS 或 Linux 上运行 `git --version` 和 `python3 --version`，在 Windows 上运行 `git --version` 和 `py -3 --version`。每条命令都应输出版本号。如果缺少某条命令，请在本地路线开始之前安装该工具。GitHub 的 [身份验证指南](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github) 说明受支持的登录方式。不要把密码或令牌放进仓库。
+**首次环境搭建引导：** 按组织政策创建一个 GitHub 账户，并请维护者创建一个一次性仓库。从 [Git 安装程序](https://git-scm.com/downloads) 安装 Git，从 [Python 安装程序](https://www.python.org/downloads/) 安装 Python 3.10 或更高版本。在 macOS 或 Linux 上打开终端，在 Windows 上打开 PowerShell。在 macOS 或 Linux 上运行 `git --version` 和 `python3 --version`，在 Windows 上运行 `git --version` 和 `py -3 --version`。每条命令都应输出版本号。如果缺少某条命令，请在本地路线开始之前安装该工具。GitHub 的 [身份验证指南](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github) 说明受支持的登录方式。不要把密码或令牌放进仓库。
 
 **初学者环境检查：** 使用一次性个人电脑或课程提供的实验工作站，不要使用生产服务器。把 ZIP 保存到你拥有的文件夹中，并用文件管理器解压到一个新的空文件夹。打开解压后的文件夹，确认 `check.py`、`test_check.py` 和 `baseline/` 出现在同一处。在 macOS 或 Linux 终端中，用 `cd` 切换到该文件夹，并验证 `pwd` 和 `python3 --version`。在 Windows PowerShell 中，用 `Set-Location` 进入该文件夹，并验证 `Get-Location` 和 `py -3 --version`。如果手动输入路径容易出错，就从文件管理器复制文件夹路径。如果缺少 Python，请从链接的官方安装程序安装，然后重新打开终端。如果缺少 Git，请从链接的官方下载页安装，然后重新打开终端。如果解压后的文件比预期多嵌套了一层，请先进入包含 `check.py` 的文件夹，再运行课程命令。不要从 ZIP 预览或受保护的系统目录运行实验环境。没有安装工具权限的学习者，应在维护者陪同下走浏览器 Issue 路线，并把本地检查记为受阻。
 
@@ -86,7 +86,7 @@ coverCaption: ""
 | **6** | [跨系统发布](/articles/ai-collaboration-confluence-jira-publication/) | 定稿提案与发布台账 · [评估页面未变化的请求超时](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [以地图为先的检索](/articles/ai-collaboration-map-first-retrieval/) | 查询流程与可选的 RAG 评估 · [评估缺少证据的拒绝](/articles/ai-collaboration-map-first-retrieval/#grade-retrieval-with-missing-context-evidence) |
 | **8** | [漂移、恢复与交接](/articles/ai-collaboration-drift-recovery-handoffs/) | 恢复决定与全新验证 · [评估恢复暂停时的交接](/articles/ai-collaboration-drift-recovery-handoffs/#review-handoff-while-recovery-held) |
-| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [核实负责人审批的是哪一个修订版本](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) |
+| **9** | [留存期结业项目](/articles/ai-collaboration-retention-capstone/) | 两次运行与独立验收 · [评定证据缺失的访问拒绝](/articles/ai-collaboration-retention-capstone/#grade-access-without-retrieval-evidence) · [核实负责人审批的是哪一个修订版本](/articles/ai-collaboration-retention-capstone/#grade-approvals-after-scope-change) · [核验审核人是否为不同人员](/articles/ai-collaboration-retention-capstone/#check-that-approvals-come-from-separate-reviewers) |
 
 ## 如何使用
 
