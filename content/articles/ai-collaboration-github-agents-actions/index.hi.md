@@ -174,12 +174,12 @@ PR में **Checks** खोलकर `pilot-consistency` job खोजें 
 
 | प्रमाण | क्या स्थापित करता है |
 |---|---|
-| **मिलते hashes** | स्रोत bytes दिए गए बेस से मेल खाते हैं |
-| **हरा check** | candidate records सहमत हैं |
-| **Owner review** | जिम्मेदार व्यक्ति निश्चित revision स्वीकार करता है |
-| **Protected merge** | platform की configured rules लागू हुई हैं |
+| **मेल खाते हैश** | स्रोत फ़ाइलों के बाइट दिए गए आधार से मेल खाते हैं |
+| **सफल जाँच** | प्रस्तावित रिकॉर्ड आपस में मेल खाते हैं |
+| **स्वामी की समीक्षा** | ज़िम्मेदार व्यक्ति निश्चित संशोधन स्वीकार करता है |
+| **सुरक्षित मर्ज** | प्लेटफ़ॉर्म में तय नियम लागू हुए |
 
-**Checks और review साथ इस्तेमाल करें।** केवल consistency अनधिकृत intent स्वीकार कर सकती है। केवल review implementation mismatch छोड़ सकती है।
+**स्वचालित जाँच और मानवीय समीक्षा साथ करें।** रिकॉर्ड आपस में मेल खाने पर भी प्रस्तावित निर्णय की मंज़ूरी बाकी हो सकती है। केवल मानवीय समीक्षा में क्रियान्वयन का अंतर छूट सकता है।
 
 ## स्थानीय परिवर्तन देखें
 
@@ -224,12 +224,12 @@ PASS: consistency only, human approval remains required
 
 | इनपुट | तुलना | विफलता का अर्थ |
 |---|---|---|
-| **Manifest sources** | base policy और requirement के hashes | captured base bytes अलग हैं |
-| **Policy version** | supplied base policy | manifest दूसरी policy बताता है |
-| **Requirement/configuration** | बराबर retention values | proposed intent और configuration अलग हैं |
-| **Runbook first line** | exact retention line | operational record अलग है |
-| **Proposal base** | base requirement revision और value | proposal दूसरी baseline को target करता है |
-| **Requirement revision** | changed base के बाद अगली revision | candidate revision inconsistent है |
+| **मैनिफ़ेस्ट के स्रोत** | आधार नीति और आवश्यकता के हैश | दर्ज आधार के बाइट मेल नहीं खाते |
+| **नीति का संस्करण** | दी गई आधार नीति का संस्करण | मैनिफ़ेस्ट दूसरी नीति का नाम देता है |
+| **आवश्यकता और कॉन्फ़िगरेशन** | रिकॉर्ड रखने की अवधि दोनों में समान है | प्रस्तावित नियम और कॉन्फ़िगरेशन में टकराव है |
+| **संचालन पुस्तिका की पहली पंक्ति** | रिकॉर्ड रखने की अवधि वाली पंक्ति हूबहू मेल खाती है | प्रयोगशाला का संचालन रिकॉर्ड मेल नहीं खाता |
+| **प्रस्ताव का आधार** | आधार आवश्यकता का संशोधन और मान | प्रस्ताव किसी दूसरे आधार के लिए है |
+| **आवश्यकता का संशोधन** | बदले हुए आधार के बाद का अगला संशोधन | प्रस्तावित संशोधन क्रम से मेल नहीं खाता |
 
 **Checker का scope जानबूझकर छोटा है।** यह दो source files hash करता है और कुछ fields की तुलना करता है। यह हर policy clause review नहीं करता, manifest author ने sources पढ़े यह प्रमाणित नहीं करता और runbook की हर sentence नहीं जांचता। इसलिए human diff review जरूरी है।
 
@@ -274,13 +274,13 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **CI run की तुलना reviewed commit से करें।** पुरानी सफल run अपनी original revision से जुड़ी है। वर्तमान PR commit, workflow diff, trusted checkout reference और चुनी गई required job जांचें। Validation छोड़ने के बाद success बताने वाला workflow intended consistency test नहीं है।
 
-**Completion check:** consistent candidate, reproduced conflict और stale-base rejection सुरक्षित रखें। बताएं कि इनमें से कोई owner approval क्यों स्थापित नहीं करता। Browser lesson इसी सीमा का उपयोग करता है और contributors को local commands चलाने की आवश्यकता नहीं रखता।
+**काम पूरा होने की जाँच।** आपस में मेल खाते प्रस्तावित रिकॉर्ड, दोबारा उत्पन्न किए गए टकराव और पुराने आधार की अस्वीकृति का प्रमाण रखें। बताएँ कि इनमें से किसी से भी स्वामी की मंज़ूरी क्यों सिद्ध नहीं होती। ब्राउज़र वाले पाठ में यही मानदंड हैं। वहाँ योगदानकर्ताओं को स्थानीय कमांड नहीं चलानी पड़ती।
 
 ## समस्या निवारण और बदलाव वापस लेना
 
 **Required check pending:** एक बार चलाएं और exact job name चुनें। **Stale evidence:** नया base fetch करके reconcile करें। **Adapter ignored:** working directory, overrides और rule toggles जांचें।
 
-**Rollback:** agent रोकें और उसकी unmerged proposal बंद करें। Reviewed adapters को protected PR से restore करें। Evidence **`git worktree remove ../export-trusted`** से सुरक्षित करने के बाद ही detached worktree हटाएं। Credentials को committed files और logs से बाहर रखें।
+**बदलाव वापस लें।** एजेंट रोकें और उसका मर्ज न हुआ प्रस्ताव बंद करें। सुरक्षित PR से समीक्षा किए गए एडैप्टर बहाल करें। पहले साक्ष्य सुरक्षित रखें। फिर **`git worktree remove ../export-trusted`** से अलग की गई वर्कट्री हटाएँ। पहुँच की गोपनीय जानकारी कमिट की गई फ़ाइलों या लॉग में न रखें।
 
 ## अभ्यास और स्वयं-जाँच
 
@@ -288,7 +288,7 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **अपेक्षित reasoning:** checker **`IMPLEMENTATION_CONFLICT`** report करेगा। Failure bypass करने के बजाय requirement owner से proposal review करने को कहें।
 
-**Agent task:** **उदाहरण परिवर्तन तैयार करें** section में दी गई bounded PROP-042 request approved local agent को दें। उत्तर को चार gates पर जांचें: वह REQ-17 और RUN-04 source revisions बताता है, सात दिन की approved baseline रखता है, चारों candidate records को consistent बदलता है और owner approval का दावा किए बिना diff और checker output report करता है। छोड़े गए gate को Failed करें। अंतिम revision की human review तक proposal branch पर रखें।
+**एजेंट का काम।** स्वीकृत स्थानीय एजेंट को **उदाहरण परिवर्तन तैयार करें** में दिया गया सीमित PROP-042 अनुरोध दें। उत्तर में चार शर्तें जाँचें। एजेंट REQ-17 और RUN-04 के स्रोत संशोधन बताता है, सात दिन का स्वीकृत आधार बनाए रखता है, चारों प्रस्तावित रिकॉर्ड एक ही नियम के अनुसार बदलता है और स्वामी की मंज़ूरी का दावा किए बिना फ़ाइलों का अंतर और जाँच का परिणाम बताता है। शर्त पूरी न हो तो `Failed` लिखें। किसी व्यक्ति के अंतिम संशोधन की समीक्षा करने तक प्रस्ताव उसकी शाखा में रखें।
 
 ## मुख्य संदर्भ
 
