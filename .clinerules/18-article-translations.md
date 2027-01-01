@@ -1166,16 +1166,18 @@ test blocking identical English bodies despite localized filenames and front mat
 - An active request or saved task authorizing a solo refresh of existing
   published articles and local commits supplies standing approval for routine
   edits and integration. Complete the refresh without asking the owner to
-  approve article selection, individual edits, or each local commit.
+  approve article selection, edits, verification, in-scope fixes from review
+  or validation, or each local commit.
 - For this scope, the solo editor may complete the source-aligned review and
   local integration after all required checks pass. Record the frozen English
   and locale hashes, primary sources, preservation checks, strict checker
   result, and targeted renders of every changed locale. Report the verdict as
   self-review. An explicitly required independent review, assigned reviewer,
   or separate review gate still applies.
-- A failed check blocks integration. Fix the issue within scope or move to
-  another eligible bundle. Apply the same exclusions for reserved or dirty
-  bundles, preserve unrelated work, and keep publication authorization separate.
+- A failed check blocks integration. Fix the issue within scope and rerun the
+  failed check and any other checks affected by the fix. Move to another
+  eligible bundle if the issue persists. Exclude reserved or dirty bundles,
+  preserve unrelated work, and keep publication authorization separate.
 
 ### Validate scope and whitespace
 
