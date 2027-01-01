@@ -283,6 +283,9 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
 - Comment markers protect syntax only. Translate natural-language comments
   and instructions, including `# Build and flash for Atom Lite`. Compare each
   comment to its source and inspect code-prose findings before freezing.
+- Preserve a standalone release label such as `# v4.2.2` on a GitHub Actions
+  `uses:` entry pinned to a full commit SHA. Translate any prose alongside the
+  label. Recheck that the action reference and release label match the source.
 - Translate displayed and returned strings, even `Hello,`. Check `return`,
   `print` and log calls. Strict checks block unchanged short greetings from English.
 - Translate reader-facing sample input such as YAML

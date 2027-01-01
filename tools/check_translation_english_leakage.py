@@ -1105,6 +1105,13 @@ def reader_fenced_code_prose(text: str) -> set[str]:
                             quote = char
                     if quote:
                         continue
+                    if (
+                        language in {"yaml", "yml"}
+                        and marker == "#"
+                        and re.fullmatch(r"\s*-\s+uses:\s+[\w.-]+/[\w./-]+@[0-9a-f]{40}\s+", prefix)
+                        and re.fullmatch(r"v\d+\.\d+\.\d+", inline_comment.group(1).strip())
+                    ):
+                        continue
                     normalized = normalize(inline_comment.group(1))
                     if normalized:
                         findings.add(normalized)

@@ -68,6 +68,23 @@ from check_translation_english_leakage import (
 
 
 class FencedProseTests(unittest.TestCase):
+    def test_pinned_actions_release_label_is_preserved_but_comment_prose_is_screened(self):
+        commit = "1" * 40
+        sample = (
+            "```yaml\n"
+            f"- uses: org/action@{commit} # v4.2.2\n"
+            f"- uses: org/action@{commit} # v4.2.2 fixes checkout for this example\n"
+            "- uses: org/action@v4 # v4.2.2\n"
+            "```\n"
+        )
+        pinned_label = f"```yaml\n- uses: org/action@{commit} # v4.2.2\n```\n"
+
+        self.assertEqual(copied_reader_code_prose(pinned_label, pinned_label), set())
+        self.assertEqual(
+            copied_reader_code_prose(sample, sample),
+            {"v4 2 2", "v4 2 2 fixes checkout for this example"},
+        )
+
     def test_strict_gate_blocks_short_unchanged_yaml_description(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "candidate"
