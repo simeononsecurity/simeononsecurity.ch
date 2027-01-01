@@ -1,10 +1,10 @@
 ---
-title: "Konfiguracja AI w Confluence i Jira: uprawnienia i źródła obowiązujących zasad"
+title: "Dostęp dziedziczony i testy uprawnień · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Skonfiguruj wiążące strony Confluence i uprawnienia w zarządzanej przez firmę Jira do przeglądanej współpracy między zespołami."
+description: "Sprawdź dziedziczony dostęp w Confluence i uprawnienia ról w Jira na osobnych kontach testowych. Skonfiguruj wiążące strony Confluence i uprawnienia w zarządzanej przez firmę Jira do przeglądanej współpracy między zespołami."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
 tags: ["kurs współpracy AI", "Confluence Cloud", "Jira Cloud", "wiążące strony", "schemat uprawnień Jira", "przejście w workflow", "testy dostępu"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Recenzent: administrator lub niezależny recenzent uprawnień
 **Końcowa lista dowodów:** zapisz drzewo stron Confluence i powiązane identyfikatory stron, przypisanie schematu laboratoryjnego Jira, przypisanie workflow laboratoryjnego, członkostwo każdej roli testowej w grupach, dozwolony odczyt wymagania, odmowę edycji wymagania z niezmienioną wersją, dozwolone utworzenie szkicu, odmowę przejścia do stanu Zatwierdzone bez zmiany stanu, odmowę odczytu dla użytkownika wykluczonego i osobę odpowiedzialną za czyszczenie. Dla każdego wiersza zapisz rolę wykonawcy, początkową i końcową wersję lub stan, wynik natywny i niezależnego recenzenta. Zapisz zaobserwowaną ścieżkę nawigacji w dzierżawie, ponieważ etykiety i funkcje różnią się zależnie od planu.
 
 **Kontrola ukończenia:** dostarcz powiązane strony źródłowe, workflow laboratoryjny, zamierzoną macierz ról i zaobserwowane rekordy uprawnień. Jeśli plan nie udostępnia wymaganej kontroli, oznacz odpowiedni wiersz jako Zablokowany. Wniosek dotyczący publikacji zakłada, że testy zakończyły się powodzeniem, a nie tylko że istnieją zrzuty ekranu ustawień.
+
+### Znajdź ograniczenie na stronie nadrzędnej {#locate-parent-page-restriction}
+
+W przykładowym środowisku testowym współpracownik ma dostęp do przestrzeni Confluence i jest na liście czytelników `REQ-17`. Nie może otworzyć strony. Właściciel laboratorium otwiera stronę o tym samym identyfikatorze. Strona nadrzędna ogranicza odczyt do grupy właścicieli laboratorium. Strona podrzędna nie może przyznawać szerszego dostępu niż jej kontener.
+
+Zapisz `Failed` dla oczekiwanej próby odczytu przez współpracownika. Przed zmianą uprawnień poproś właściciela przestrzeni o sprawdzenie uprawnionych czytelników strony nadrzędnej i stron sąsiednich. Po zatwierdzonej naprawie powtórz odczyt przez uprawnioną osobę oraz odmowę dla wykluczonego użytkownika na tym samym identyfikatorze strony. Zapisz wyniki bez kopiowania chronionego tekstu. [Dokumentacja Atlassiana o uprawnieniach do treści](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Rozwiązywanie problemów i wycofanie
 

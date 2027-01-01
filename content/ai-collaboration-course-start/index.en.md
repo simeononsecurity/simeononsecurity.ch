@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [GitHub Repository Setup](/articles/ai-collaboration-github-repository/) | Source map, owners, protected boundary · [Find the owner from the base branch](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Agent Adapters and Actions](/articles/ai-collaboration-github-agents-actions/) | Adapters, manifest, trusted-base check |
 | **4** | [Browser Contributions](/articles/ai-collaboration-github-browser-workflow/) | Issue, reviewed PR, non-coder handoff |
-| **5** | [Confluence and Jira Setup](/articles/ai-collaboration-confluence-jira-setup/) | Authority pages and permission evidence |
+| **5** | [Confluence and Jira Setup](/articles/ai-collaboration-confluence-jira-setup/) | Authority pages and permission evidence · [Find the restriction on a parent page](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Cross-System Publication](/articles/ai-collaboration-confluence-jira-publication/) | Fixed proposal and publication ledger · [Grade a timeout with an unchanged page](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Map-First Retrieval](/articles/ai-collaboration-map-first-retrieval/) | Lookup procedure and optional RAG evaluation |
 | **8** | [Drift, Recovery, and Handoffs](/articles/ai-collaboration-drift-recovery-handoffs/) | Recovery decision and fresh verification |

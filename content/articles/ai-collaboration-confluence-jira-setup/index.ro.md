@@ -1,10 +1,10 @@
 ---
-title: "Configurarea AI în Confluence și Jira: permisiuni și autoritate"
+title: "Acces moștenit și teste de permisiuni · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configurați pagini de referință în Confluence și permisiuni Jira administrate de companie pentru colaborarea între echipe cu revizuire."
+description: "Testează accesul moștenit în Confluence și rolurile Jira cu identități de test separate. Configurați pagini de referință în Confluence și permisiuni Jira administrate de companie pentru colaborarea între echipe cu revizuire."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
 tags: ["curs de colaborare AI", "Confluence Cloud", "Jira Cloud", "pagini de referință", "schemă de permisiuni Jira", "tranziție de flux de lucru", "teste de acces"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Recenzent: administrator sau revizor independent al permisiunilor
 **Lista finală de dovezi:** înregistrați arborele paginilor Confluence și ID-urile asociate, asocierea schemei Jira de laborator, asocierea fluxului de laborator, apartenența fiecărui rol de testare la grupuri, citirea permisă a cerinței, editarea refuzată cu versiunea neschimbată, crearea permisă a unei schițe, tranziția la Aprobat refuzată fără schimbarea stării, citirea refuzată pentru utilizatorul exclus și responsabilul curățării. Pentru fiecare rând, păstrați rolul actorului, versiunea sau starea inițială și finală, rezultatul nativ și evaluatorul independent. Notați calea de navigare observată în instanță, deoarece etichetele și controalele disponibile variază în funcție de plan.
 
 **Verificarea finalizării:** livrați paginile de referință din hartă, fluxul rezervat laboratorului, matricea de roluri dorită și înregistrările de permisiuni observate. Dacă planul nu oferă un control necesar, lăsați rândul relevant Blocat. Lecția despre publicare presupune că testele au reușit, nu doar că există capturi ale setărilor.
+
+### Identifică restricția de pe pagina părinte {#locate-parent-page-restriction}
+
+În mediul de test din exemplu, un contributor are acces la spațiul Confluence și este pe lista de cititori a paginii `REQ-17`. Nu poate deschide pagina. Un proprietar de laborator deschide pagina cu același ID. Pagina părinte permite citirea doar grupului de proprietari ai laboratorului. O pagină copil nu poate acorda acces mai larg decât containerul său.
+
+Consemnează `Failed` pentru citirea așteptată de la contributor. Înainte de a modifica permisiunile, cere responsabilului spațiului să verifice publicul aprobat al paginii părinte și al celorlalte pagini de la același nivel. După o remediere revizuită, repetă citirea autorizată și refuzul pentru utilizatorul exclus pe același ID de pagină. Notează rezultatele observate fără a copia textul protejat. [Ghidul Atlassian privind permisiunile la nivel de conținut](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Depanare și revenire
 

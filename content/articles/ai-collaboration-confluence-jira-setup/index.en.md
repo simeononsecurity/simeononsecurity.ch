@@ -1,10 +1,10 @@
 ---
-title: "Confluence and Jira AI Setup: Permissions and Authority"
+title: "Inherited Access and Permission Tests · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configure Confluence authority pages and company-managed Jira permissions for reviewed mixed-team collaboration."
+description: "Test inherited Confluence access and verify Jira role restrictions with separate sandbox users. Configure Confluence authority pages and company-managed Jira permissions for reviewed mixed-team collaboration."
 genre: ["Artificial Intelligence", "Team Collaboration", "Software Engineering"]
 tags: ["AI collaboration course", "Confluence Cloud", "Jira Cloud", "authority pages", "Jira permission scheme", "workflow transition", "access tests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Reviewer: administrator or independent permission reviewer
 **Final evidence checklist:** record the Confluence page tree and mapped page IDs, the Jira lab scheme association, the lab workflow association, each test role's group membership, an allowed requirement read, a denied requirement edit with unchanged version, an allowed draft creation, a denied approval transition with unchanged state, an excluded-user denied read, and the cleanup owner. For each row, keep the actor role, initial and final revision or state, native result, and independent reviewer. Record the tenant navigation path you observed because labels and available controls vary by plan.
 
 **Completion check:** deliver the mapped authority pages, lab-only workflow, intended role matrix, and observed permission records. If the plan lacks a required control, leave the relevant row Blocked. The publication lesson assumes these tests succeeded, not merely the existence of settings screenshots.
+
+### Find the restriction on a parent page {#locate-parent-page-restriction}
+
+In this supplied sandbox, a contributor has access to the Confluence space and appears on the view list for `REQ-17`. The contributor cannot open the page. A lab owner opens the same page ID. The parent page limits viewing to the lab owner group. A child page cannot grant more access than its container.
+
+Record the contributor’s expected read as `Failed`. Ask the space owner to check the approved audience of the parent and sibling pages before any permission change. After a reviewed repair, repeat the authorized read and the excluded-user denial against the same page ID. Record the observed results without copying protected text. [Atlassian guidance on content-level permissions](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Troubleshooting and Rollback
 

@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [إعداد مستودع GitHub](/articles/ai-collaboration-github-repository/) | خريطة مصادر، وملّاك، وحدود محمية · [تحديد المالك من الفرع الأساسي](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [محولات الوكيل وActions](/articles/ai-collaboration-github-agents-actions/) | محولات، وبيان، وفحص قاعدة موثوقة |
 | **4** | [المساهمات من المتصفح](/articles/ai-collaboration-github-browser-workflow/) | مشكلة، وطلب سحب مراجَع، وتسليم لغير المبرمجين |
-| **5** | [إعداد Confluence وJira](/articles/ai-collaboration-confluence-jira-setup/) | صفحات سلطة وأدلة أذونات |
+| **5** | [إعداد Confluence وJira](/articles/ai-collaboration-confluence-jira-setup/) | صفحات سلطة وأدلة أذونات · [تحديد قيد الوصول في الصفحة الأصل](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [النشر عبر الأنظمة](/articles/ai-collaboration-confluence-jira-publication/) | عرض مصحح وسجل نشر · [تقييم انتهاء المهلة مع بقاء الصفحة كما هي](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [الاسترجاع من الخريطة أولاً](/articles/ai-collaboration-map-first-retrieval/) | إجراء بحث وتقييم RAG اختياري |
 | **8** | [الانحراف والاستعادة والتسليم](/articles/ai-collaboration-drift-recovery-handoffs/) | قرار استعادة وتحقق جديد |

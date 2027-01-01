@@ -1,10 +1,10 @@
 ---
-title: "Configuração de IA no Confluence e Jira: permissões e autoridade"
+title: "Acesso herdado e testes de permissões · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configure páginas de referência oficiais no Confluence e permissões do Jira gerenciadas pela empresa para uma colaboração entre equipes com revisão."
+description: "Teste o acesso herdado no Confluence e os papéis no Jira com contas de teste separadas. Configure páginas de referência oficiais no Confluence e permissões do Jira gerenciadas pela empresa para uma colaboração entre equipes com revisão."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
 tags: ["curso de colaboração com IA", "Confluence Cloud", "Jira Cloud", "páginas de referência oficiais", "esquema de permissões do Jira", "transição de fluxo de trabalho", "testes de acesso"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Revisor: administrador ou revisor independente de permissões
 **Lista final de evidências:** registre a árvore de páginas do Confluence e os IDs mapeados, a associação do esquema Jira do laboratório, a associação do fluxo do laboratório, a associação de cada papel de teste aos grupos, a leitura permitida do requisito, a edição negada com a versão inalterada, a criação permitida do rascunho, a transição para Aprovado negada com estado inalterado, a leitura negada do usuário excluído e o responsável pela limpeza. Para cada linha, mantenha o papel do usuário, a versão ou o estado inicial e final, o resultado nativo e o revisor independente. Registre o caminho de navegação observado no tenant, pois os rótulos e controles disponíveis variam conforme o plano.
 
 **Verificação de conclusão:** entregue as páginas de referência oficiais mapeadas, o fluxo exclusivo do laboratório, a matriz de papéis prevista e os registros de permissões observados. Se o plano não tiver um controle necessário, deixe a linha correspondente como Bloqueada. A lição de publicação pressupõe que os testes foram aprovados, não apenas que existem capturas de tela das configurações.
+
+### Localize a restrição na página superior {#locate-parent-page-restriction}
+
+No ambiente de teste do exemplo, um colaborador tem acesso ao espaço do Confluence e consta na lista de leitura de `REQ-17`. Ele não consegue abrir a página. O responsável pelo laboratório abre a página com o mesmo ID. A página superior permite a leitura apenas ao grupo de responsáveis pelo laboratório. Uma página filha só pode oferecer o acesso permitido pelo contêiner.
+
+Marque `Failed` para a leitura esperada do colaborador. Antes de alterar permissões, peça ao responsável pelo espaço que verifique o público aprovado da página superior e das páginas irmãs. Após uma correção revisada, repita a leitura autorizada e a recusa da conta excluída com o mesmo ID de página. Registre os resultados sem copiar texto protegido. [Guia da Atlassian sobre permissões de conteúdo](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Solução de problemas e reversão
 

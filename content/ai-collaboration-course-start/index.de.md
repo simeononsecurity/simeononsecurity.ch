@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [GitHub-Repository einrichten](/articles/ai-collaboration-github-repository/) | Quellenübersicht, Eigentümer, geschützte Grenze · [Code-Owner im Zielbranch ermitteln](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Agent-Adapter und Actions](/articles/ai-collaboration-github-agents-actions/) | Adapter, Manifest, Prüfung der vertrauenswürdigen Basis |
 | **4** | [Beiträge im Browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, geprüfter PR, Übergabe an Nicht-Programmierer |
-| **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise |
+| **5** | [Confluence und Jira einrichten](/articles/ai-collaboration-confluence-jira-setup/) | Zuständigkeitsseiten und Berechtigungsnachweise · [Die Einschränkung auf der übergeordneten Seite finden](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Veröffentlichung über Systeme hinweg](/articles/ai-collaboration-confluence-jira-publication/) | Festgelegter Vorschlag und Veröffentlichungsprotokoll · [Timeout bei unveränderter Seite einordnen](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Abruf mit Projektübersicht zuerst](/articles/ai-collaboration-map-first-retrieval/) | Suchverfahren und optionale RAG-Bewertung |
 | **8** | [Abweichung, Wiederherstellung und Übergaben](/articles/ai-collaboration-drift-recovery-handoffs/) | Entscheidung zur Wiederherstellung und frische Prüfung |

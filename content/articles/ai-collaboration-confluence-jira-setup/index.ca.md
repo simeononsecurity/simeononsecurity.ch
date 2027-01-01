@@ -1,10 +1,10 @@
 ---
-title: "Configuració d’IA a Confluence i Jira: permisos i autoritat"
+title: "Accés heretat i proves de permisos · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configureu pàgines de referència de Confluence i permisos de Jira gestionats per l’empresa per a una col·laboració entre equips revisada."
+description: "Verifica l’accés heretat a Confluence i els permisos de Jira amb usuaris de prova separats. Configureu pàgines de referència de Confluence i permisos de Jira gestionats per l’empresa per a una col·laboració entre equips revisada."
 genre: ["Intel·ligència artificial", "Col·laboració en equip", "Enginyeria del programari"]
 tags: ["curs de col·laboració amb IA", "Confluence Cloud", "Jira Cloud", "pàgines de referència", "esquema de permisos de Jira", "transició del flux de treball", "proves d’accés"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Revisor: administrador o revisor independent dels permisos
 **Llista final de proves:** registreu l’arbre de pàgines Confluence i els ID associats, l’associació de l’esquema Jira del laboratori, l’associació del flux, les pertinences de cada rol de prova als grups, una lectura permesa del requisit, una edició denegada amb la versió sense canvis, la creació permesa d’un esborrany, una transició cap a Aprovat denegada amb l’estat sense canvis, la lectura denegada de l’usuari exclòs i la persona responsable de la neteja. Per a cada fila, conserveu el rol de l’actor, la versió o estat inicial i final, el resultat natiu i la persona revisora independent. Registreu la ruta de navegació observada al tenant, perquè les etiquetes i els controls disponibles varien segons el pla.
 
 **Comprovació final:** lliureu les pàgines de referència mapejades, el flux només per al laboratori, la matriu de rols prevista i els registres de permisos observats. Si el pla no té un control necessari, deixeu la fila corresponent Bloquejada. La lliçó de publicació pressuposa que les proves han tingut èxit, no només que hi ha captures de configuració.
+
+### Localitza la restricció a la pàgina mare {#locate-parent-page-restriction}
+
+En l’entorn de prova de l’exemple, un col·laborador té accés a l’espai de Confluence i figura a la llista de lectura de `REQ-17`. No pot obrir la pàgina. Una persona propietària del laboratori obre la pàgina amb el mateix identificador. La pàgina mare limita la lectura al grup propietari. Una pàgina filla té, com a màxim, l’accés permès pel contenidor.
+
+Registra com a `Failed` la lectura que s’esperava del col·laborador. Demana al responsable de l’espai que revisi el públic aprovat per a la pàgina mare i les pàgines germanes abans de canviar permisos. Després d’una reparació revisada, repeteix la lectura autoritzada i la denegació a l’usuari exclòs amb el mateix identificador de pàgina. Registra el que has observat sense copiar text protegit. [Guia d’Atlassian sobre permisos del contingut](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Resolució de problemes i reversió
 

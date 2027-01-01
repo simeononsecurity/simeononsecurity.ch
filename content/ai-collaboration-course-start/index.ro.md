@@ -82,7 +82,7 @@ coverCaption: ""
 | **2** | [Configurarea depozitului GitHub](/articles/ai-collaboration-github-repository/) | Harta surselor, proprietari, graniță protejată · [Identifică proprietarul din ramura de bază](/articles/ai-collaboration-github-repository/#find-code-owner-from-base-branch) |
 | **3** | [Adaptoare de agent și Actions](/articles/ai-collaboration-github-agents-actions/) | Adaptoare, manifest, verificare a bazei de încredere |
 | **4** | [Contribuții din browser](/articles/ai-collaboration-github-browser-workflow/) | Issue, PR revizuit, predare pentru neprogramatori |
-| **5** | [Configurarea Confluence și Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagini de autoritate și dovezi de permisiuni |
+| **5** | [Configurarea Confluence și Jira](/articles/ai-collaboration-confluence-jira-setup/) | Pagini de autoritate și dovezi de permisiuni · [Identifică restricția de pe pagina părinte](/articles/ai-collaboration-confluence-jira-setup/#locate-parent-page-restriction) |
 | **6** | [Publicare între sisteme](/articles/ai-collaboration-confluence-jira-publication/) | Propunere corectată și registru de publicare · [Evaluează expirarea timpului de răspuns când pagina rămâne neschimbată](/articles/ai-collaboration-confluence-jira-publication/#hold-an-unresolved-write) |
 | **7** | [Recuperare bazată pe hartă](/articles/ai-collaboration-map-first-retrieval/) | Procedură de căutare și evaluare RAG opțională |
 | **8** | [Derivă, recuperare și predări](/articles/ai-collaboration-drift-recovery-handoffs/) | Decizie de recuperare și verificare nouă |

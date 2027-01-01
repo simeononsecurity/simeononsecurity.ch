@@ -1,10 +1,10 @@
 ---
-title: "Confluence en Jira AI instellen: machtigingen en bevoegdheden"
+title: "Overgenomen toegang en machtigingstests · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configureer gezaghebbende Confluence-pagina’s en Jira-machtigingen voor bedrijfsbeheerde samenwerking tussen teams na beoordeling."
+description: "Controleer overgenomen Confluence-toegang en Jira-rollen met afzonderlijke testaccounts. Configureer gezaghebbende Confluence-pagina’s en Jira-machtigingen voor bedrijfsbeheerde samenwerking tussen teams na beoordeling."
 genre: ["Kunstmatige intelligentie", "Teamwerk", "Softwareontwikkeling"]
 tags: ["AI-samenwerkingscursus", "Confluence Cloud", "Jira Cloud", "gezaghebbende pagina’s", "Jira-machtigingenschema", "workflowovergang", "toegangstests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Beoordelaar: beheerder of onafhankelijke machtigingsbeoordelaar
 **Controlelijst voor bewijs:** noteer de Confluence-paginaboom en gekoppelde pagina-ID’s, het Jira-labschema, de labworkflow, de groepslidmaatschappen van iedere testrol, een toegestane lezing van de eis, een geweigerde bewerking met ongewijzigde versie, een toegestane conceptaanmaak, een geweigerde overgang naar Goedgekeurd met ongewijzigde status, een geweigerde lezing door de uitgesloten gebruiker en de eigenaar van de opschoning. Noteer per rij de actorrol, begin- en eindversie of -status, het native resultaat en de onafhankelijke beoordelaar. Noteer het navigatiepad dat je in de tenant hebt gezien, want labels en beschikbare instellingen verschillen per abonnement.
 
 **Voltooiingscontrole:** lever de gekoppelde gezaghebbende pagina’s, de labworkflow, de bedoelde rollenmatrix en de waargenomen machtigingsrecords op. Ontbreekt een vereiste functie in het abonnement, markeer de betreffende rij dan als Geblokkeerd. De publicatieles veronderstelt dat deze tests zijn geslaagd, niet alleen dat er schermafbeeldingen van instellingen bestaan.
+
+### Vind de beperking op de bovenliggende pagina {#locate-parent-page-restriction}
+
+In de aangeleverde testomgeving heeft een bijdrager toegang tot de Confluence-space en staat die op de leeslijst voor `REQ-17`. De bijdrager krijgt de pagina toch niet open. Een eigenaar van de testomgeving opent hetzelfde pagina-ID. De bovenliggende pagina is alleen leesbaar voor de groep eigenaren van de testomgeving. Een onderliggende pagina heeft hooguit de toegang die de container toestaat.
+
+Noteer `Failed` voor de verwachte leestoegang van de bijdrager. Vraag de spacebeheerder om vóór een wijziging de goedgekeurde lezersgroep van de bovenliggende en naastliggende pagina’s te controleren. Herhaal na een beoordeelde correctie de toegestane leestoegang en de weigering voor de uitgesloten gebruiker met hetzelfde pagina-ID. Leg de waarnemingen vast zonder beschermde tekst te kopiëren. [Atlassian-handleiding over machtigingen voor inhoud](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Problemen oplossen en terugdraaien
 

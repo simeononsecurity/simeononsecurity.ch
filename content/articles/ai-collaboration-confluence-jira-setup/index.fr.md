@@ -1,10 +1,10 @@
 ---
-title: "Configurer l’IA dans Confluence et Jira : autorisations et responsabilités"
+title: "Accès hérités et tests de permissions · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Configurez les pages de référence de Confluence et les autorisations Jira gérées par l’entreprise pour une collaboration interéquipes avec revue."
+description: "Vérifiez les accès hérités dans Confluence et les rôles Jira avec des comptes de test distincts. Configurez les pages de référence de Confluence et les autorisations Jira gérées par l’entreprise pour une collaboration interéquipes avec revue."
 genre: ["Intelligence artificielle", "Collaboration d’équipe", "Ingénierie logicielle"]
 tags: ["cours de collaboration avec l’IA", "Confluence Cloud", "Jira Cloud", "pages de référence", "schéma d’autorisations Jira", "transition de workflow", "tests d’accès"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Réviseur : administrateur ou réviseur indépendant des autorisations
 **Liste finale des preuves :** consignez l’arborescence Confluence et les ID des pages associées, l’association du schéma Jira de laboratoire, celle du workflow, les appartenances de chaque rôle testé aux groupes, une lecture autorisée de l’exigence, une modification refusée avec version inchangée, la création autorisée d’un brouillon, une transition vers Approuvé refusée sans changement d’état, une lecture refusée pour l’utilisateur exclu et le responsable du nettoyage. Pour chaque ligne, gardez le rôle de l’acteur, la version ou l’état initial et final, le résultat natif et le réviseur indépendant. Notez le chemin de navigation observé dans le tenant, car les libellés et contrôles disponibles varient selon l’offre.
 
 **Vérification finale :** fournissez les pages de référence associées, le workflow réservé au laboratoire, la matrice des rôles prévue et les enregistrements d’autorisations observés. Si l’offre ne dispose pas d’un contrôle requis, marquez la ligne correspondante Bloqué. La leçon de publication suppose la réussite des tests, et pas seulement l’existence de captures d’écran des paramètres.
+
+### Repérer une restriction sur la page parente {#locate-parent-page-restriction}
+
+Dans cet environnement de test, une personne contributrice accède à l’espace Confluence et figure dans la liste des lecteurs de `REQ-17`. Elle ne parvient pas à ouvrir la page. Une personne propriétaire du laboratoire ouvre la page avec le même identifiant. La page parente limite la lecture au groupe propriétaire du laboratoire. Une sous-page ne peut pas offrir un accès plus large que son conteneur.
+
+Indiquez `Failed` pour la lecture attendue de la personne contributrice. Avant de modifier les permissions, demandez à la personne responsable de l’espace de vérifier le public autorisé de la page parente et des autres sous-pages. Après une correction revue, répétez la lecture autorisée et le refus du compte exclu sur le même identifiant de page. Consignez les résultats observés sans copier le texte protégé. [Documentation Atlassian sur les droits d’accès au contenu](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Dépannage et retour arrière
 

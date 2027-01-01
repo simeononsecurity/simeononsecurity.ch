@@ -1,10 +1,10 @@
 ---
-title: "Confluence und Jira für KI einrichten: Berechtigungen und Zuständigkeit"
+title: "Vererbte Zugriffe und Berechtigungstests · Confluence, Jira"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Richte maßgebliche Confluence-Seiten und Berechtigungen für unternehmensverwaltetes Jira ein, damit Teams nach Prüfung zusammenarbeiten können."
+description: "Prüfe vererbte Confluence-Zugriffe und Jira-Rollen mit getrennten Testkonten. Richte maßgebliche Confluence-Seiten und Berechtigungen für unternehmensverwaltetes Jira ein, damit Teams nach Prüfung zusammenarbeiten können."
 genre: ["Künstliche Intelligenz", "Teamarbeit", "Softwareentwicklung"]
 tags: ["KI-Zusammenarbeitskurs", "Confluence Cloud", "Jira Cloud", "maßgebliche Seiten", "Jira-Berechtigungsschema", "Workflow-Übergang", "Zugriffstests"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
@@ -231,6 +231,12 @@ Prüfende Person: Administrator oder unabhängige Berechtigungsprüfung
 **Abschließende Nachweisliste:** Erfasse den Confluence-Seitenbaum und zugeordnete Seiten-IDs, die Zuordnung des Jira-Labschemas, die Lab-Workflow-Zuordnung, Gruppenmitgliedschaften aller Testrollen, einen erlaubten Lesezugriff auf die Anforderung, eine verweigerte Bearbeitung mit unveränderter Version, eine erlaubte Erstellung des Entwurfs, einen verweigerten Übergang zu Genehmigt bei unverändertem Status, verweigerten Lesezugriff für den ausgeschlossenen Benutzer und die verantwortliche Person für die Bereinigung. Halte für jede Zeile die Akteursrolle, Anfangs- und Endversion beziehungsweise den Status, das native Ergebnis und einen unabhängigen Reviewer fest. Dokumentiere den beobachteten Navigationspfad im Tenant, denn Bezeichnungen und verfügbare Funktionen unterscheiden sich nach Tarif.
 
 **Abschlussprüfung:** Liefere die zugeordneten maßgeblichen Seiten, den Workflow nur für das Lab, die vorgesehene Rollenmatrix und beobachtete Berechtigungsnachweise. Fehlt im Tarif eine notwendige Steuerung, bleibt die betreffende Zeile Blockiert. Die Lektion zur Veröffentlichung setzt erfolgreiche Tests voraus, nicht bloß Screenshots der Einstellungen.
+
+### Die Einschränkung auf der übergeordneten Seite finden {#locate-parent-page-restriction}
+
+Im vorgegebenen Testbereich hat ein Mitwirkender Zugriff auf den Confluence-Bereich und steht bei `REQ-17` auf der Liste für Leserechte. Er kann die Seite nicht öffnen. Eine Person aus der Labor-Eigentümergruppe öffnet dieselbe Seiten-ID. Die übergeordnete Seite lässt nur diese Gruppe lesen. Eine untergeordnete Seite kann keine weitergehenden Rechte als ihr Container gewähren.
+
+Erfasse für den erwarteten Lesezugriff des Mitwirkenden `Failed`. Bitte die Bereichsleitung, vor einer Rechteänderung den genehmigten Leserkreis der übergeordneten und der benachbarten Seiten zu prüfen. Wiederhole nach einer freigegebenen Reparatur den erlaubten Lesezugriff und die Ablehnung für das ausgeschlossene Konto mit derselben Seiten-ID. Protokolliere die beobachteten Ergebnisse ohne geschützten Text. [Atlassian-Dokumentation zu Inhaltsberechtigungen](https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level/)
 
 ## Fehlerbehebung und Rollback
 
