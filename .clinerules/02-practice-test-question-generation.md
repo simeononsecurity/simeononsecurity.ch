@@ -102,10 +102,10 @@ Use the outline's numbering in feedback. A domain-only blueprint uses domain
 numbers. Keep questions to decisions based on supplied records, authorization,
 control review and remediation. Check the rendered scope text and compare an
 ordinary review with its earlier output after edits to the shared layout.
-The CEH review includes a second cryptography scenario for defensive advisory
-response. Keep its nine-domain count separate from the question total. The
-shared layout displays the total from the loaded bank. Check the CEH hub and
-practice listing whenever the total changes.
+The CEH review includes additional cryptography scenarios for defensive advisory
+response and client trust-anchor retirement. Keep its nine-domain count
+separate from the question total. The shared layout displays the total from the
+loaded bank. Check the CEH hub and practice listing whenever the total changes.
 
 ## Writing the Concept Definitions
 

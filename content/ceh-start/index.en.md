@@ -36,7 +36,7 @@ The CEH learning path has twenty curriculum modules. The current CEH exam bluepr
 
 Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
 
-The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) provides 10 scenarios across all nine blueprint domains. Use supplied records to check authorization, evidence and control decisions. The cryptography questions cover attachment protection and cryptographic advisory response. Each domain links to a related lesson.
+The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) provides 11 scenarios across all nine blueprint domains. Use supplied records to check authorization, evidence and control decisions. The cryptography questions cover attachment protection, cryptographic advisory response, and client trust-anchor retirement. Each domain links to a related lesson.
 
 The module lists summarize **vendor curriculum topics**. For worked practice in this guide, use the linked lesson decisions and the defensive review. In Domain 5, [compare origin and cache records](/ceh/hacking-web-applications/#check-whether-a-shared-cache-preserves-account-boundaries) before closing a report about exposure across accounts.
 
@@ -274,6 +274,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify approved cryptographic mode after an update](/ceh/cryptography-and-pki/#verify-approved-cryptographic-mode) by matching the deployed module, effective mode, and observed operation
 - [Verify the cryptographic fix after a worker replacement](/ceh/cryptography-and-pki/#verify-cryptographic-fix-after-a-worker-replacement) by matching current signing workers to their own runtime verification records
+- [Verify retirement of a client trust anchor](/ceh/cryptography-and-pki/#verify-retirement-of-a-client-trust-anchor) by checking the approved and retired certificate chains on each client path
 - [Verify a backported cryptographic fix](/ceh/cryptography-and-pki/#verify-a-backported-cryptographic-fix) by checking the distributor advisory, package origin, and deployed build
 - [Verify archive recovery after an encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration) by reconciling retained records and restoring a standby snapshot
 - [Verify releases after a signing key compromise](/ceh/cryptography-and-pki/#verify-release-after-signing-key-compromise) by checking the replacement key and current policy on each install path

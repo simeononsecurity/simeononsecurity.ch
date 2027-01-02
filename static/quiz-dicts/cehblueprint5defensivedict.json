@@ -108,5 +108,16 @@
     },
     "correctanswer": "B",
     "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography), defensive response to a cryptanalytic finding. The advisory requires both V4 and the legacy import profile, so the verified production configuration falls outside scope. The standby needs an effective policy record before its disposition."
+  },
+  {
+    "question": "A policy retires a trust anchor for live service connections. A managed desktop passes both certificate-chain checks. The host inventory lists only the approved root, yet a fresh connection from its import worker still accepts the retired chain. Which action fits the evidence?",
+    "answers": {
+      "A": "Close the finding using the host inventory and desktop results",
+      "B": "Repeat the approved-chain check on the desktop and apply the result to the worker",
+      "C": "Check the worker's loaded trust store and retest both chains on the worker",
+      "D": "Renew the service certificate and close when the worker accepts the approved chain"
+    },
+    "correctanswer": "C",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). The worker still accepts the retired chain despite the host inventory. Check the trust store loaded by the worker, then verify acceptance of the approved chain and rejection of the retired chain after correction."
   }
 ]

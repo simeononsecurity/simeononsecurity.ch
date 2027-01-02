@@ -3,7 +3,7 @@ title: "CEH v13: Encryption, PKI, Advisory Verification, and Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Verify fixes across signing workers and recover keys and archives."
+description: "Study CEH v13 encryption and PKI. Verify signing workers and client trust, recover keys, and restore archives."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -211,6 +211,18 @@ A fictional advisory requires build `C-24` and the effective mitigation policy `
 **Worked decision.** The ticket verifies `A17` for the supplied check. Leave `B12` and `C03` unverified. A worker name, a launch template, and an aggregate health status do not establish which instance ran a verification request. Ask the service owner for each current instance's running build, effective policy, and verification result tied to that instance. Apply the approved containment policy while those records are missing.
 
 **Check the next replacement.** Run the same verification on a replacement before the owner admits it to the signing pool. Reconcile the pool's current instance list with the verification records. Keep the instance ID, policy revision, tested operation, result, and time with the advisory ticket.
+
+### Verify retirement of a client trust anchor {#verify-retirement-of-a-client-trust-anchor}
+
+A fictional enterprise advisory retires `ROOT-OLD` for live service connections. The service now presents a certificate that chains only to the approved `ROOT-NEW`. The client policy requires accepting the approved chain and rejecting one that chains only to the retired root. The approved test records hold the service name, validity dates, and other validation conditions constant. A trust anchor is an input to path validation. An application might use a different trust store from the host. [RFC 5280, section 6.1.1](https://www.rfc-editor.org/rfc/rfc5280.html#section-6.1.1)
+
+| Client path | Supplied record | Decision |
+|---|---|---|
+| Managed desktop | A fresh connection accepts the new chain and rejects the old chain with a trust error. | Verify this client path against the retirement policy. |
+| Scheduled import worker | The host inventory lists only the new root. Fresh connections from the running worker accept both chains. | Keep the worker finding open. Ask the owner for the trust store the worker actually loaded. |
+| Recovery client | A deployment receipt lists the revised trust bundle. No connection has been tested from the recovered client. | Leave this path unverified until the recovery rehearsal produces both results. |
+
+**Close by client path.** Save the application build, loaded trust bundle version, validated service name, and outcomes for both fresh connections. After the approved change, check the worker and recovery client under their own operating identities. A service certificate refresh and a client trust-store correction require separate evidence.
 
 ### Verify an advisory fix backported by a distributor {#verify-a-backported-cryptographic-fix}
 
