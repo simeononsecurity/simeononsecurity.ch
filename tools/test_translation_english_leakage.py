@@ -2942,6 +2942,24 @@ class FencedProseTests(unittest.TestCase):
             ["checks in vérifier les checks du tunnel gre"],
         )
 
+    def test_retains_local_network_and_operations_words_in_headings(self):
+        examples = (
+            ("ca", "Campus network with a bus", "Topologia de bus en una xarxa de campus", "Topologia de bus en una network de campus", "network"),
+            ("de", "Client server and firmware checks", "Client-Server-Netzwerk und Firmware prüfen", "Client-Server-Netzwerk und firmware checks", "checks"),
+            ("es", "Radio placement and cable routing", "Ubicación de la radio y del cable", "Ubicación de la radio y cable routing", "routing"),
+            ("fr", "Document the impact before closing the ticket", "Document de clôture sur l’impact du ticket", "Document sur l’impact before closing le ticket", "before"),
+            ("nl", "Uplink and software changes", "Wijzigingen aan de uplink en software", "Changes aan de uplink en software", "changes"),
+            ("ro", "Client server and campus network", "Rețea client-server pe campus", "Rețea client-server pe o network de campus", "network"),
+        )
+        for locale, source, localized, mixed, leaked in examples:
+            with self.subTest(locale=locale):
+                old = f"## {source}"
+                self.assertEqual(copied_english_headings(old, f"## {localized}", locale), [])
+                self.assertTrue(copied_english_headings(old, old, locale))
+                self.assertTrue(
+                    any(hit.startswith(f"{leaked} in ") for hit in copied_english_headings(old, f"## {mixed}", locale)),
+                )
+
     def test_retains_course_plan_names_and_acronyms_in_localized_headings(self):
         source = (
             "## Observed in ChatGPT Pro\n## Ethernet Switching\n## Multi-GPU Control\n"

@@ -761,6 +761,9 @@ Latin product names, fixed identifiers, literal data and runtime output.
 - Keep uppercase `GRE` in tunnel headings. In German, French, Italian and Dutch,
   `tunnel` also appears in local usage. Keep exact English headings and
   descriptors such as `checks` in review.
+- Treat shared words such as Catalan `campus`, German `Firmware`, French
+  `impact`, and Dutch `uplink` as local words in mixed headings. Review the
+  surrounding wording and continue reporting exact copied English headings.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.
