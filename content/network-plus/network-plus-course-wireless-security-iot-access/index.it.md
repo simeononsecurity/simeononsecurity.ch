@@ -24,13 +24,13 @@ Le reti wireless sono diventate parte integrante della nostra vita, fornendo una
 
 Pianifica la posizione delle antenne in base agli ostacoli e all’area da coprire. Misura il segnale ai confini dell’area e verifica l’autenticazione separatamente.
 
-## Impostazione di livelli di potenza adeguati per le reti wireless
+## Impostazione della potenza di trasmissione per le reti senza fili {#impostazione-di-livelli-di-potenza-adeguati-per-le-reti-wireless}
 
 L'impostazione di livelli di potenza adeguati per le reti wireless è fondamentale per mantenere la sicurezza. Se il livello di potenza è troppo alto, il segnale può estendersi oltre l'area di copertura desiderata, aumentando il rischio di accesso non autorizzato. Al contrario, se il livello di potenza è troppo basso, le prestazioni della rete possono essere scarse e la copertura limitata.
 
 È importante eseguire un **sondaggio del sito** e analizzare i requisiti di copertura prima di configurare i livelli di potenza. Eseguendo un'indagine approfondita, è possibile determinare le impostazioni di potenza ottimali per la rete wireless, bilanciando efficacemente copertura e sicurezza.
 
-## Configurazione dell'isolamento dei client wireless e della rete guest
+## Configurazione dell’isolamento dei client Wi-Fi e della rete per gli ospiti {#configurazione-dellisolamento-dei-client-wireless-e-della-rete-guest}
 
 **L’isolamento dei client** limita la comunicazione diretta tra i dispositivi dello stesso punto di accesso o segmento. Riduce alcuni rischi tra client. Verifica quali connessioni copre l’isolamento e quali gateway condivisi o segmenti restano raggiungibili.
 
@@ -72,7 +72,7 @@ Ricordate che la sicurezza delle reti wireless e dei dispositivi IoT è un proce
 - [NIST SP 800-48 Rev. 1 (ritirata, riferimento storico)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Esame di certificazione CompTIA Network+](https://www.comptia.org/certifications/network)
 
-## Obiettivi d’esame sulle minacce wireless e i casi di accesso
+## Obiettivi d’esame sulle minacce alle reti senza fili e sui casi di accesso {#obiettivi-desame-sulle-minacce-wireless-e-i-casi-di-accesso}
 
 Un gemello malevolo imita una rete fidata per attirare client. Un punto di accesso (AP) abusivo è collegato all’ambiente gestito o opera nelle vicinanze senza autorizzazione. Una rete ospiti separa i visitatori dalle risorse del personale. Un portale di accesso guida l’utente senza sostituire cifratura e controlli d’identità. Definisci registrazione, accesso e dismissione dei dispositivi personali (BYOD). Limita i dispositivi IoT a rotte e servizi indispensabili.
 
@@ -102,7 +102,7 @@ Con l’**inondazione di MAC**, uno switch con tabella piena rischia di non appr
 
 Prosegui con [Metodi di rilevamento e prevenzione (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) oppure torna al [corso Network+](/network-plus-start/).
 
-## Laboratorio progressivo, tappa 10: sicurezza wireless
+## Laboratorio progressivo, tappa 10: sicurezza delle reti senza fili {#laboratorio-progressivo-tappa-10-sicurezza-wireless}
 
 Estendi la [topologia condivisa del corso](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `10-before`.
 

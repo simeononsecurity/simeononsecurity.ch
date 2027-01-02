@@ -72,7 +72,7 @@ Nu uitați că securizarea rețelelor wireless și a dispozitivelor IoT este un 
 - [NIST SP 800-48 Rev. 1 (retrasă, referință istorică)](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [Examenul de certificare CompTIA Network+](https://www.comptia.org/certifications/network)
 
-## Obiective de examen privind amenințările wireless și accesul
+## Obiective de examen privind amenințările și accesul în rețelele fără fir {#obiective-de-examen-privind-amenințările-wireless-și-accesul}
 
 O copie malițioasă imită o rețea wireless de încredere pentru a atrage clienți. Un punct de acces (AP) neautorizat se conectează la mediul administrat sau funcționează în apropiere fără aprobare. Rețeaua pentru oaspeți separă vizitatorii de resursele personalului. Un portal captiv ghidează accesul fără a înlocui criptarea sau controlul identității. Definește înscrierea, accesul și retragerea dispozitivelor personale (BYOD). Limitează dispozitivele IoT la rutele și serviciile necesare.
 
