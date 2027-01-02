@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Verifica il gateway e confronta i registri LLDP dei due estremi di un collegamento con il piano di cablaggio."
-genre:
-- Reti
-- Strumenti di Rete
-- Utility da Riga di Comando
-- Risoluzione dei Problemi di Rete
-- Certificazione CompTIA Network+
-- Gestione della Rete
-- Configurazione della Rete
-- Analisi WiFi
-- Cattura Pacchetti
-- Test della Banda
-tags:
-- Certificazione Network Plus
-- Strumenti Software di Rete
-- Strumenti da Riga di Comando
-- Analizzatore WiFi
-- Analizzatore di Protocollo
-- Tester di Velocità della Banda
-- Scanner di Porte
-- iperf
-- Analizzatore NetFlow
-- Server TFTP
-- Emulatore di Terminale
-- Scanner IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Configurazione del Dispositivo
-- Tabelle di Routing
-- Documentazione e Formazione
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Strumenti di rete", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Un'illustrazione in stile cartone animato che mostra un professionista di rete che utilizza con sicurezza vari strumenti e comandi per risolvere problemi di rete.
 coverCaption: Potenzia le Tue Competenze di Risoluzione dei Problemi di Rete!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Analisi WiFi", "Cattura Pacchetti", "Certificazione CompTIA Network+", "Configurazione della Rete", "Strumenti di Rete", "Test della Banda", "Utility da Riga di Comando"]
+archive-tags: ["Analizzatore di Protocollo", "Analizzatore NetFlow", "Analizzatore WiFi", "arp", "Certificazione Network Plus", "Documentazione e Formazione", "Emulatore di Terminale", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "ping", "route", "Scanner IP", "Server TFTP", "show config", "show interface", "show route", "Strumenti da Riga di Comando", "Strumenti Software di Rete", "Tabelle di Routing", "Tester di Velocità della Banda", "traceroute"]
 ---
 
 {{< section-alias "clicca-qui-per-tornare-alla-pagina-del-corso-network-plus" >}}

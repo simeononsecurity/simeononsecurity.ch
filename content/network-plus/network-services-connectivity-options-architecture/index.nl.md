@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Onderzoek mislukte DHCP-leases en negatieve DNS-cacheantwoorden. Controleer DNSSEC en tijdbronnen met NTS."
-genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
-tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Netwerkdiensten", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "Een cartoonillustratie die verschillende netwerkcomponenten en cloudconnectiviteitsopties laat zien"
 coverCaption: "Ontsluit de kracht van netwerkservices en cloudconnectiviteit"
+archive-genres: ["Cloud computing", "DHCP", "Netwerkdiensten", "NTP", "Uitwisseling van gegevens"]
+archive-tags: ["architectuur", "bedrijfsnetwerk", "bedrijfsnetwerkarchitectuur", "cloudconcepten", "cloudconnectiviteit voor bijkantoren", "colocatie", "connectiviteitsopties", "datacenternetwerk", "DHCP verkennen", "drielaagse architectuur", "drieledige netwerkarchitectuur", "Fibre Channel over Ethernet", "iSCSI", "netwerk tijdsynchronisatie", "NTP", "on-premises datacenter", "opslagnetwerken", "opties voor cloudconnectiviteit", "ruggengraat- en bladnetwerkarchitectuur", "softwaregedefinieerde netwerken", "soorten netwerken voor opslagruimte", "understanding DNS", "verkeersstromen", "vestiging", "voordelen van softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

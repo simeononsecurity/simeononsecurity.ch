@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Volg pakketten door VLAN’s en virtuele netwerken. Controleer GRE-doorsturing en IPsec-beveiliging voor N10-009."
-genre: ["Technologie", "Netwerken", "IT-infrastructuur", "Netwerkarchitectuur", "Informatica", "Datacommunicatie", "Informatie Technologie", "Netwerkbeveiliging", "Netwerkbeheer", "Internet"]
-tags: ["netwerkbeginselen", "OSI-model", "netwerktopologieën", "netwerktypes", "gegevensinkapseling", "netwerklagen", "netwerktopologie", "stertopologie", "bustopologie", "ringtopologie", "hybride topologie", "peer-to-peer netwerk", "client-server-netwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "KAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellietverbindingen", "DSL", "kabelinternet", "huurlijn", "metro-optisch"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "OSI-model en moderne netwerken", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Een symbolische illustratie van onderling verbonden knooppunten die een netwerk vormen."
 coverCaption: "De kracht van netwerkgrondbeginselen ontketenen."
+archive-genres: ["Informatie Technologie"]
+archive-tags: ["client-server-netwerk", "DSL", "gegevensinkapseling", "huurlijn", "hybride topologie", "hypervisor", "kabelinternet", "KAN", "MAN", "metro-optisch", "mGRE", "MPLS", "netwerklagen", "netwerktypes", "NFV", "OSI-model", "ringtopologie", "SAN", "satellietverbindingen", "SDWAN", "vNIC", "vSwitch", "WAN", "WLAN"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

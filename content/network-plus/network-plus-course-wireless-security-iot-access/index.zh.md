@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009：无线网络安全与物联网设备接入"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "为 Network+ N10-009 练习 WPA2、WPA3、PSK、802.1X 和物联网分段。记录实验中的故障并验证服务恢复。"
-genre: ["CompTIA Network Plus 认证考试", "无线安全", "物联网接入", "MAC 过滤", "天线位置", "功率等级", "客户保温", "访客网络隔离", "预共享密钥", "EAP", "地理围栏", "自带门户网站", "物联网安全", "无线网络", "网络安全", "IT 认证", "网络基础知识", "信息技术", "在线学习", "专业发展"]
-tags: ["CompTIA Network Plus", "网络强化课程", "无线安全", "物联网接入", "MAC 过滤", "天线位置", "功率等级", "客户保温", "访客网络隔离", "预共享密钥", "EAP", "地理围栏", "自带门户网站", "物联网安全", "无线网络", "网络安全", "IT 认证", "网络基础知识", "在线学习", "专业发展", "无线网络安全", "无线技术", "网络安全最佳做法", "物联网设备安全", "FCC 指南", "网络安全措施", "无线网络优化", "无线网络性能", "物联网网络划分", "无线网络验证"]
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "无线网络安全", "网络实验", "网络故障排除", "备考"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "一幅卡通插图，展示了一把确保无线网络连接安全的锁。"
 coverCaption: "释放安全无线网络和物联网接入的力量"
+archive-genres: ["CompTIA Network Plus 认证考试", "EAP", "MAC 过滤", "功率等级", "地理围栏", "天线位置", "客户保温", "物联网接入", "自带门户网站", "访客网络隔离", "预共享密钥"]
+archive-tags: ["EAP", "FCC 指南", "MAC 过滤", "功率等级", "地理围栏", "天线位置", "客户保温", "无线网络优化", "无线网络性能", "无线网络验证", "物联网接入", "物联网网络划分", "网络强化课程", "自带门户网站", "访客网络隔离", "预共享密钥"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: standard Wi-Fi e pianificazione dei canali"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Confronta standard Wi-Fi, velocità PHY e traffico effettivo. Pianifica i canali e valuta il roaming con misurazioni per N10-009."
-genre: ["Tecnologia", "Collegamento in rete", "Rete wireless", "Esame di certificazione", "CompTIA Network+", "Formazione IT", "Certificazione IT", "Standard wireless", "Tecnologie wireless", "Tecnologia dell'informazione"]
-tags: ["Rete CompTIA Plus", "Esame di certificazione Network+", "Standard wireless", "Tecnologie wireless", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenze", "Gamma", "Legame dei canali", "Tipi di antenna", "Standard di crittografia", "Configurazioni SSID", "Rete wireless", "Esame di rete wireless", "Formazione sulle reti wireless", "Certificazione di rete wireless", "Tecnologia di rete wireless", "Sicurezza delle reti wireless", "Prestazioni della rete wireless", "Protocolli di rete wireless", "Configurazione della rete wireless", "Risoluzione dei problemi della rete wireless", "Migliori pratiche per le reti wireless"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Standard Wi-Fi", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Un'illustrazione a fumetti che mostra diversi dispositivi e segnali di rete wireless."
 coverCaption: "Liberate la potenza delle reti wireless"
+archive-genres: ["Collegamento in rete", "Esame di certificazione", "Rete wireless", "Standard wireless", "Tecnologie wireless"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Certificazione di rete wireless", "Configurazione della rete wireless", "Configurazioni SSID", "Esame di certificazione Network+", "Esame di rete wireless", "Formazione sulle reti wireless", "Frequenze", "Gamma", "Legame dei canali", "Migliori pratiche per le reti wireless", "Prestazioni della rete wireless", "Protocolli di rete wireless", "Rete CompTIA Plus", "Risoluzione dei problemi della rete wireless", "Standard wireless", "Tecnologia di rete wireless", "Tecnologie wireless", "Tipi di antenna", "Wi-Fi 4", "Wi-Fi 5"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

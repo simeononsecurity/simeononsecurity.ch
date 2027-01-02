@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Rastrea paquetes en VLAN y redes virtuales. Comprueba el reenvío GRE y la protección IPsec para N10-009."
-genre: ["Tecnología", "Red", "Infraestructura informática", "Arquitectura de red", "Informática", "Comunicación de datos", "Tecnologías de la información", "Seguridad de las redes", "Gestión de redes", "Internet"]
-tags: ["fundamentos de redes", "Modelo OSI", "topologías de red", "tipos de red", "data encapsulation", "capas de red", "topología de malla", "topología en estrella", "topología de bus", "topología de anillo", "topología híbrida", "red de pares", "red cliente-servidor", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervisor", "enlaces por satélite", "DSL", "internet por cable", "línea arrendada", "metro-óptico"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Modelo OSI y redes modernas", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Ilustración simbólica de nodos interconectados que forman una red."
 coverCaption: "Liberar el poder de los fundamentos de las redes."
+archive-genres: ["Red"]
+archive-tags: ["CAN", "capas de red", "data encapsulation", "DSL", "enlaces por satélite", "hipervisor", "internet por cable", "línea arrendada", "MAN", "metro-óptico", "mGRE", "Modelo OSI", "MPLS", "NFV", "red cliente-servidor", "SAN", "SDWAN", "tipos de red", "topología de anillo", "topología de bus", "topología híbrida", "vNIC", "vSwitch", "WAN", "WLAN"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

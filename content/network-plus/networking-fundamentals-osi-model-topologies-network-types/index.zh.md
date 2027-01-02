@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "跟踪 VLAN 和虚拟网络中的数据包。验证 GRE 转发和 IPsec 保护，为 N10-009 备考。"
-genre: ["技术", "联网", "信息技术基础设施", "网络架构", "计算机科学", "数据通信", "信息技术", "网络安全", "网络管理", "互联网"]
-tags: ["网络基础知识", "OSI 模型", "网络拓扑结构", "网络类型", "数据封装", "网络层", "网状拓扑", "星型拓扑结构", "总线拓扑结构", "环形拓扑结构", "混合拓扑", "点对点网络", "客户机服务器网络", "局域网", "MAN", "广域网", "无线局域网", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "虚拟机管理程序", "卫星链接", "数字订购线路", "有线网络", "租赁线路", "城域光"]
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "OSI 模型与现代网络", "网络实验", "网络故障排除", "备考"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "相互连接的节点组成网络的符号图示。"
 coverCaption: "释放网络基础知识的力量。"
+archive-genres: ["联网"]
+archive-tags: ["CAN", "MAN", "mGRE", "MPLS", "NFV", "OSI 模型", "PAN", "SAN", "SDWAN", "vNIC", "vSwitch", "卫星链接", "城域光", "客户机服务器网络", "广域网", "总线拓扑结构", "数字订购线路", "数据封装", "无线局域网", "星型拓扑结构", "有线网络", "混合拓扑", "环形拓扑结构", "租赁线路", "网络类型", "虚拟机管理程序"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

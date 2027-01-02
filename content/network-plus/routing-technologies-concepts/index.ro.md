@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009. Verifică cozile QoS."
-genre: ["Tehnologie", "Rețea", "Rutarea", "Protocoale de rețea", "Managementul rețelei", "Rutarea dinamică", "Rutarea statică", "Managementul lățimii de bandă", "Calitatea serviciilor", "Dispozitive de rețea"]
-tags: ["tehnologii de rutare", "protocoale de rutare dinamice", "RIP", "OSPF", "EIGRP", "BGP", "starea legăturii", "vector de distanță", "protocoale de rutare hibride", "rutare statică", "rute implicite", "distanța administrativă", "rutare exterioară", "rutare interioară", "timp pentru a trăi", "gestionarea lățimii de bandă", "modelarea traficului", "calitatea serviciului", "dispozitive de rețea", "routere", "comutatoare", "firewall-uri", "echilibratoare de sarcină", "puncte de acces", "optimizarea rețelei", "performanța rețelei", "securitatea rețelei", "arhitectura rețelei", "traficul de rețea"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Rutare", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "O ilustrație a dispozitivelor de rețea interconectate, cu date care circulă între ele."
 coverCaption: "Navigarea pe autostrada digitală: Optimizarea rutelor de rețea pentru performanțe maxime"
+archive-genres: ["Calitatea serviciilor", "Managementul lățimii de bandă", "Rețea", "Rutarea dinamică", "Rutarea statică", "Rutarea"]
+archive-tags: ["BGP", "comutatoare", "distanța administrativă", "echilibratoare de sarcină", "EIGRP", "gestionarea lățimii de bandă", "modelarea traficului", "OSPF", "protocoale de rutare dinamice", "protocoale de rutare hibride", "RIP", "rutare exterioară", "rutare interioară", "rutare statică", "rute implicite", "starea legăturii", "tehnologii de rutare", "timp pentru a trăi", "vector de distanță"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "检查网关，并将交换机链路两端的 LLDP 记录与布线方案对照。"
-genre:
-- 网络技术
-- 网络工具
-- 命令行实用程序
-- 网络故障排除
-- CompTIA Network+认证
-- 网络管理
-- 网络配置
-- WiFi分析
-- 数据包捕获
-- 带宽测试
-tags:
-- 网络+认证
-- 网络软件工具
-- 命令行工具
-- WiFi分析器
-- 协议分析器
-- 带宽速度测试器
-- 端口扫描器
-- iperf
-- NetFlow分析器
-- TFTP服务器
-- 终端仿真器
-- IP扫描器
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- 设备配置
-- 路由表
-- 文档与培训
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "网络工具", "网络实验", "网络故障排除", "备考"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: 一幅生动的卡通风格插图，展示一位网络专业人员自信地使用各种工具和命令来排查网络故障。
 coverCaption: 提升您的网络故障排除技能！
 lastmod: 2027-01-02
+archive-genres: ["CompTIA Network+认证", "WiFi分析", "命令行实用程序", "带宽测试", "数据包捕获", "网络工具", "网络技术", "网络配置"]
+archive-tags: ["arp", "hostname", "ipconfig", "iperf", "IP扫描器", "NetFlow分析器", "netstat", "nslookup", "ping", "route", "show config", "show interface", "show route", "telnet", "TFTP服务器", "traceroute", "WiFi分析器", "协议分析器", "带宽速度测试器", "文档与培训", "终端仿真器", "网络+认证", "网络软件工具", "设备配置", "路由表"]
 ---
 
 {{< section-alias "点击这里返回网络课程页面" >}}

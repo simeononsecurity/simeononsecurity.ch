@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009 : Diagnostic réseau et périmètre du changement"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Testez une hypothèse, limitez la correction et vérifiez le service pour les utilisateurs concernés et non concernés."
-genre: ["Enseignement des technologies de l'information", "Dépannage du réseau", "Certification de réseau", "Formation informatique", "Réseaux informatiques", "Compétences informatiques", "Connaissances techniques", "Professionnels de l'informatique", "Concepts de mise en réseau", "Soutien au réseau"]
-tags: ["méthodologie de dépannage des réseaux", "problèmes de réseau", "Professionnels de l'informatique", "Modèle OSI", "outils de réseau", "étapes de dépannage", "performance du réseau", "Compétences informatiques", "résolution de problèmes", "diagnostic du réseau", "documenter le dépannage", "configuration du réseau", "collaboration des utilisateurs", "les réglementations gouvernementales", "normes industrielles", "PCI DSS", "HIPAA", "GDPR", "documentation du réseau", "l'amélioration continue", "base de connaissances du réseau", "fonctionnalité du système", "mesures préventives", "optimisation des performances du réseau", "outils de dépannage du réseau", "connectivité du réseau", "Cours de formation en informatique", "processus de dépannage du réseau", "techniques de dépannage des réseaux", "meilleures pratiques en matière de soutien au réseau", "guide de dépannage du réseau"]
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "Méthode de dépannage", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Illustration représentant un ingénieur réseau utilisant une loupe pour analyser les connexions réseau et résoudre les problèmes."
 coverCaption: "Libérez vos compétences en matière de dépannage de réseaux"
+archive-genres: ["Connaissances techniques", "Enseignement des technologies de l'information", "Soutien au réseau"]
+archive-tags: ["base de connaissances du réseau", "collaboration des utilisateurs", "connectivité du réseau", "Cours de formation en informatique", "documentation du réseau", "documenter le dépannage", "fonctionnalité du système", "guide de dépannage du réseau", "meilleures pratiques en matière de soutien au réseau", "Modèle OSI", "méthodologie de dépannage des réseaux", "outils de dépannage du réseau", "outils de réseau", "problèmes de réseau", "processus de dépannage du réseau", "techniques de dépannage des réseaux", "étapes de dépannage"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "比较 DHCP 与静态 ARP 绑定，再用抓包记录和接口状态核实 IPv6 地址冲突后的恢复。"
-genre:
-- 技术
-- 网络
-- 协议
-- Network+ 认证
-- 故障排除
-- 网络安全
-- IPv4
-- IPv6
-- 网络通信
-- 地址解析
-tags:
-- ARP
-- 地址解析协议
-- 邻居发现协议
-- NDP
-- IP 地址
-- MAC 地址
-- 网络通信
-- 故障排除
-- 网络优化
-- 网络安全
-- IPv4
-- IPv6
-- 网络协议
-- 地址解析
-- 网络管理员
-- CompTIA Network+ 认证
-- 网络设备
-- ARP 缓存
-- ARP 欺骗
-- NDP 消息
-- 路由器通告
-- 邻居请求
-- 邻居通告
-- 路由器请求
-- 网络流量分析
-- 固件更新
-- 网络性能
-- 网络连接
-- 将 IP 地址解析为 MAC 地址
-- 解释邻居发现协议
-- 排查 ARP 和 NDP 问题
-- 网络通信协议
-- 优化网络性能
-- 增强网络安全
-- IPv6 网络配置
-- 清除 ARP 缓存
-- 检测 ARP 欺骗
-- 分析网络流量
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "ARP 与 NDP", "网络实验", "网络故障排除", "备考"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: 一幅象征性插图，描绘了 ARP 和 NDP 协议之间的无缝连接。
 coverCaption: 释放 ARP 和 NDP 的力量：构建可靠的网络通信。
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Network+ 认证", "地址解析"]
+archive-tags: ["ARP 欺骗", "ARP 缓存", "ARP", "CompTIA Network+ 认证", "IPv6 网络配置", "NDP 消息", "NDP", "优化网络性能", "分析网络流量", "地址解析", "地址解析协议", "增强网络安全", "将 IP 地址解析为 MAC 地址", "排查 ARP 和 NDP 问题", "检测 ARP 欺骗", "清除 ARP 缓存", "网络管理员", "网络通信协议", "解释邻居发现协议", "路由器请求", "路由器通告", "邻居发现协议", "邻居请求", "邻居通告"]
 ---
 
 {{< section-alias "点击此处返回-network-plus-课程页面" >}}

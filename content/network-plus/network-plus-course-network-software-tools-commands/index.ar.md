@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "اختبر البوابات وقارن سجلّات LLDP من طرفَي وصلة المبدّل قبل الحكم على مسار الكابل."
-genre:
-- الشبكات
-- أدوات الشبكة
-- أدوات سطر الأوامر
-- استكشاف أخطاء الشبكة
-- شهادة CompTIA Network+
-- إدارة الشبكة
-- تكوين الشبكة
-- تحليل الواي فاي
-- التقاط الحزم
-- اختبار عرض النطاق الترددي
-tags:
-- شهادة Network Plus
-- أدوات برمجيات الشبكة
-- أدوات سطر الأوامر
-- محلل الواي فاي
-- محلل البروتوكولات
-- مختبر سرعة عرض النطاق
-- ماسح المنافذ
-- iperf
-- محلل NetFlow
-- خادم TFTP
-- محاكي الطرفية
-- ماسح IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- تكوين الجهاز
-- جداول التوجيه
-- التوثيق والتدريب
+genre: ["CompTIA Network+", "N10-009", "شبكات الحاسوب", "دورة للحصول على الشهادة"]
+tags: ["CompTIA Network+", "N10-009", "أدوات الشبكة", "مختبر الشبكات", "تشخيص أعطال الشبكات", "التحضير للاختبار"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: رسم توضيحي بأسلوب كرتوني يظهر محترف شبكات يستخدم بثقة أدوات وأوامر مختلفة لاستكشاف أخطاء الشبكة وإصلاحها.
 coverCaption: عزز مهاراتك في استكشاف أخطاء الشبكة وإصلاحها!
 lastmod: 2027-01-02
+archive-genres: ["أدوات الشبكة", "أدوات سطر الأوامر", "اختبار عرض النطاق الترددي", "استكشاف أخطاء الشبكة", "التقاط الحزم", "تحليل الواي فاي", "تكوين الشبكة", "شهادة CompTIA Network+"]
+archive-tags: ["arp", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "ping", "route", "show config", "show interface", "show route", "traceroute", "أدوات برمجيات الشبكة", "التوثيق والتدريب", "تكوين الجهاز", "جداول التوجيه", "خادم TFTP", "شهادة Network Plus", "ماسح IP", "محاكي الطرفية", "محلل NetFlow", "محلل البروتوكولات", "محلل الواي فاي", "مختبر سرعة عرض النطاق"]
 ---
 
 {{< section-alias "انقر-هنا-للعودة-إلى-صفحة-دورة-network-plus" >}}

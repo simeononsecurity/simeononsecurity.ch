@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009. Prüfen Sie QoS-Warteschlangen."
-genre: ["Technologie", "Vernetzung", "Weiterleitung", "Netzwerk-Protokolle", "Netzwerk-Management", "Dynamisches Routing", "Statisches Routing", "Bandbreitenmanagement", "Qualität der Dienstleistung", "Netzwerkgeräte"]
-tags: ["Routing-Technologien", "dynamische Routing-Protokolle", "RIP", "OSPF", "EIGRP", "BGP", "Linkstatus", "Abstandsvektor", "hybride Routing-Protokolle", "statisches Routing", "Standard-Routen", "administrative Entfernung", "Außenverlegung", "inneres Routing", "Zeit zu leben", "Bandbreitenmanagement", "Verkehrsgestaltung", "Qualität der Dienstleistung", "Netzwerkgeräte", "Router", "schaltet", "Firewalls", "Lastverteiler", "Zugangspunkte", "Netzoptimierung", "Netzleistung", "Netzwerksicherheit", "Netzarchitektur", "Netzverkehr"]
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "Routenwahl und Weiterleitung", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Eine Illustration von miteinander verbundenen Netzwerkgeräten, zwischen denen Daten fließen."
 coverCaption: "Navigieren auf dem digitalen Highway: Optimierung des Netzwerk-Routings für Spitzenleistungen"
+archive-genres: ["Bandbreitenmanagement", "Dynamisches Routing", "Netzwerk-Management", "Qualität der Dienstleistung", "Statisches Routing", "Vernetzung", "Weiterleitung"]
+archive-tags: ["Abstandsvektor", "administrative Entfernung", "Außenverlegung", "Bandbreitenmanagement", "BGP", "dynamische Routing-Protokolle", "EIGRP", "hybride Routing-Protokolle", "inneres Routing", "Lastverteiler", "Linkstatus", "Netzoptimierung", "Netzverkehr", "OSPF", "Qualität der Dienstleistung", "RIP", "Routing-Technologien", "schaltet", "Standard-Routen", "statisches Routing", "Verkehrsgestaltung", "Zeit zu leben"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

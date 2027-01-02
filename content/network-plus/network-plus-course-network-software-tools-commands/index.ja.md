@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "ゲートウェイを確認し、スイッチ間リンクの両端で得た LLDP の記録を配線図と照合します。"
-genre:
-- ネットワーキング
-- ネットワークツール
-- コマンドラインユーティリティ
-- ネットワークトラブルシューティング
-- CompTIA Network+認定
-- ネットワーク管理
-- ネットワーク構成
-- WiFi解析
-- パケットキャプチャ
-- 帯域幅テスト
-tags:
-- ネットワークプラス認定
-- ネットワークソフトウェアツール
-- コマンドラインツール
-- WiFiアナライザー
-- プロトコルアナライザー
-- 帯域幅速度テスター
-- ポートスキャナー
-- iperf
-- NetFlowアナライザー
-- TFTPサーバー
-- ターミナルエミュレーター
-- IPスキャナー
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- デバイス構成
-- ルーティングテーブル
-- ドキュメントとトレーニング
+genre: ["CompTIA Network+", "N10-009", "コンピュータネットワーク", "認定試験対策コース"]
+tags: ["CompTIA Network+", "N10-009", "ネットワークツール", "ネットワーク演習", "ネットワーク障害対応", "試験対策"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: ネットワークの専門家が自信を持ってさまざまなツールやコマンドを使い、ネットワークのトラブルシューティングを行っている様子を描いた魅力的な漫画風イラスト。
 coverCaption: ネットワークトラブルシューティングスキルを強化しよう！
 lastmod: 2027-01-02
+archive-genres: ["CompTIA Network+認定", "WiFi解析", "コマンドラインユーティリティ", "ネットワークツール", "ネットワークトラブルシューティング", "ネットワーク構成", "パケットキャプチャ", "帯域幅テスト"]
+archive-tags: ["arp", "hostname", "ipconfig", "iperf", "IPスキャナー", "NetFlowアナライザー", "netstat", "nslookup", "ping", "route", "show config", "show interface", "show route", "tcpdump", "telnet", "TFTPサーバー", "traceroute", "WiFiアナライザー", "ターミナルエミュレーター", "デバイス構成", "ドキュメントとトレーニング", "ネットワークソフトウェアツール", "ネットワークプラス認定", "プロトコルアナライザー", "ルーティングテーブル", "帯域幅速度テスター"]
 ---
 
 {{< section-alias "ネットワークプラスコースページに戻るにはこちらをクリック" >}}

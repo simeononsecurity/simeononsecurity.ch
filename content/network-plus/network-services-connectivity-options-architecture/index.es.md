@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Diagnostica fallos DHCP y respuestas DNS negativas en caché. Comprueba DNSSEC y las fuentes de hora con NTS."
-genre: ["Tecnología", "Red", "Conectividad", "Intercambio de datos", "Arquitectura de red", "Computación en nube", "Servicios de red", "DNS", "DHCP", "NTP"]
-tags: ["servicios de red", "opciones de conectividad", "arquitectura", "DHCP", "DNS", "NTP", "red corporativa", "red de centros de datos", "conceptos de nube", "conectividad", "arquitectura de tres niveles", "redes definidas por software", "arquitectura de la columna vertebral y de las hojas", "flujos de tráfico", "sucursal", "centro de datos local", "colocación", "redes de área de almacenamiento", "Canal de fibra sobre Ethernet", "iSCSI", "explorando DHCP", "Comprender el DNS", "sincronización horaria en red", "arquitectura de redes corporativas", "opciones de conectividad en la nube", "arquitectura de red de tres niveles", "ventajas de las redes definidas por software", "arquitectura de la red troncal y de la red de hojas", "conectividad en la nube para sucursales", "tipos de redes de área de almacenamiento"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Servicios de red", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "Una ilustración de dibujos animados que muestra varios componentes de red y opciones de conectividad en la nube"
 coverCaption: "Libere el poder de los servicios de red y la conectividad en la nube"
+archive-genres: ["DHCP", "Intercambio de datos", "NTP", "Red", "Servicios de red"]
+archive-tags: ["arquitectura de la columna vertebral y de las hojas", "arquitectura de la red troncal y de la red de hojas", "arquitectura de red de tres niveles", "arquitectura de redes corporativas", "arquitectura de tres niveles", "arquitectura", "Canal de fibra sobre Ethernet", "centro de datos local", "colocación", "Comprender el DNS", "conceptos de nube", "conectividad en la nube para sucursales", "explorando DHCP", "flujos de tráfico", "iSCSI", "NTP", "opciones de conectividad en la nube", "opciones de conectividad", "red corporativa", "red de centros de datos", "redes de área de almacenamiento", "redes definidas por software", "sincronización horaria en red", "sucursal", "tipos de redes de área de almacenamiento", "ventajas de las redes definidas por software"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

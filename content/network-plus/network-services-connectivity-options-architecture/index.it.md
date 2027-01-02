@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Diagnostica lease DHCP falliti e risposte DNS negative in cache. Verifica DNSSEC e sorgenti orarie con NTS."
-genre: ["Tecnologia", "Collegamento in rete", "Connettività", "Scambio di dati", "Architettura di rete", "Cloud Computing", "Servizi di rete", "DNS", "DHCP", "NTP"]
-tags: ["servizi di rete", "Opzioni di connettività", "architettura", "DHCP", "DNS", "NTP", "rete aziendale", "rete di data center", "concetti di cloud", "connettività", "architettura a tre livelli", "rete definita dal software", "architettura della colonna vertebrale e delle foglie", "flussi di traffico", "filiale", "centro dati on-premises", "colocazione", "reti di archiviazione", "Fibre Channel su Ethernet", "iSCSI", "esplorare il DHCP", "capire il DNS", "sincronizzazione dell'ora di rete", "architettura di rete aziendale", "opzioni di connettività cloud", "architettura di rete a tre livelli", "vantaggi della rete definita dal software", "architettura di rete spine e foglie", "connettività cloud per le filiali", "tipi di reti di storage area"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Servizi di rete", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "Un'illustrazione a fumetti che mostra i vari componenti di rete e le opzioni di connettività cloud"
 coverCaption: "Sbloccare la potenza dei servizi di rete e della connettività cloud"
+archive-genres: ["Collegamento in rete", "DHCP", "NTP", "Scambio di dati", "Servizi di rete"]
+archive-tags: ["architettura a tre livelli", "architettura della colonna vertebrale e delle foglie", "architettura di rete a tre livelli", "architettura di rete aziendale", "architettura di rete spine e foglie", "architettura", "capire il DNS", "centro dati on-premises", "colocazione", "concetti di cloud", "connettività cloud per le filiali", "esplorare il DHCP", "Fibre Channel su Ethernet", "filiale", "flussi di traffico", "iSCSI", "NTP", "opzioni di connettività cloud", "Opzioni di connettività", "rete aziendale", "rete definita dal software", "rete di data center", "reti di archiviazione", "sincronizzazione dell'ora di rete", "tipi di reti di storage area", "vantaggi della rete definita dal software"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

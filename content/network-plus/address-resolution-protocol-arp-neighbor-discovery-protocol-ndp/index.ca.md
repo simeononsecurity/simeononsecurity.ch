@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Compara les associacions ARP de DHCP i estàtiques. Comprova la recuperació IPv6 amb la captura i l’estat de la interfície."
-genre:
-- Tecnologia
-- Xarxes
-- Protocols
-- Certificació Network+
-- Resolució de Problemes
-- Seguretat de Xarxa
-- IPv4
-- IPv6
-- Comunicació de Xarxa
-- Resolució d'Adreces
-tags:
-- ARP
-- Protocol de Resolució d'Adreces
-- Protocol de Descobriment de Veïns
-- NDP
-- adreça IP
-- adreça MAC
-- comunicació de xarxa
-- resolució de problemes
-- optimització de xarxa
-- seguretat de xarxa
-- IPv4
-- IPv6
-- protocols de xarxa
-- resolució d'adreces
-- administradors de xarxa
-- certificació CompTIA Network+
-- dispositius de xarxa
-- caché ARP
-- suplantació ARP
-- missatges NDP
-- Anunci de Router
-- Soliticud de Veí
-- Anunci de Veí
-- Soliticud de Router
-- anàlisi de trànsit de xarxa
-- actualitzacions de firmware
-- rendiment de xarxa
-- connectivitat de xarxa
-- Resolució d'adreces IP a adreces MAC
-- Explicació del Protocol de Descobriment de Veïns
-- Resolució de problemes d'ARP i NDP
-- Protocols de comunicació de xarxa
-- Optimització del rendiment de xarxa
-- Millora de la seguretat de xarxa
-- Configuració de xarxa IPv6
-- Neteja del caché ARP
-- Detecció de suplantació ARP
-- Anàlisi del trànsit de xarxa
+genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
+tags: ["CompTIA Network+", "N10-009", "ARP i NDP", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Una il·lustració simbòlica que mostra la connexió fluida entre els protocols ARP i NDP.
 coverCaption: 'Desbloqueja el Poder d''ARP i NDP: Construint una Comunicació de Xarxa Fiable.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Certificació Network+", "Resolució d'Adreces"]
+archive-tags: ["administradors de xarxa", "Anunci de Router", "Anunci de Veí", "anàlisi de trànsit de xarxa", "ARP", "caché ARP", "certificació CompTIA Network+", "Configuració de xarxa IPv6", "Detecció de suplantació ARP", "Explicació del Protocol de Descobriment de Veïns", "Millora de la seguretat de xarxa", "missatges NDP", "NDP", "Neteja del caché ARP", "Optimització del rendiment de xarxa", "Protocol de Descobriment de Veïns", "Protocol de Resolució d'Adreces", "Protocols de comunicació de xarxa", "Resolució d'adreces IP a adreces MAC", "resolució d'adreces", "Resolució de problemes d'ARP i NDP", "Soliticud de Router", "Soliticud de Veí", "suplantació ARP"]
 ---
 
 {{< section-alias "feu-clic-aquí-per-tornar-a-la-pàgina-del-curs-network-plus" >}}

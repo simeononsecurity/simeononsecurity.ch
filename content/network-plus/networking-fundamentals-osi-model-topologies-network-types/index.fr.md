@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Suivez les paquets dans les VLAN et réseaux virtuels. Vérifiez le transfert GRE et la protection IPsec pour le N10-009."
-genre: ["Technologie", "Mise en réseau", "Infrastructure informatique", "Architecture du réseau", "Informatique", "Communication de données", "Technologie de l'information", "Sécurité des réseaux", "Gestion du réseau", "Internet"]
-tags: ["principes fondamentaux de la mise en réseau", "Modèle OSI", "topologies de réseaux", "types de réseaux", "encapsulation des données", "couches du réseau", "topologie du maillage", "topologie en étoile", "topologie du bus", "topologie en anneau", "topologie hybride", "réseau peer-to-peer", "réseau client-serveur", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hyperviseur", "liens satellites", "DSL", "internet par câble", "ligne louée", "métro-optique"]
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "Modèle OSI et réseaux modernes", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Illustration symbolique de nœuds interconnectés formant un réseau."
 coverCaption: "Libérer la puissance des fondamentaux de la mise en réseau."
+archive-genres: ["Gestion du réseau", "Mise en réseau", "Technologie de l'information"]
+archive-tags: ["CAN", "couches du réseau", "DSL", "encapsulation des données", "hyperviseur", "internet par câble", "liens satellites", "ligne louée", "MAN", "mGRE", "Modèle OSI", "MPLS", "métro-optique", "NFV", "PAN", "réseau client-serveur", "SAN", "SDWAN", "topologie du bus", "topologie du maillage", "topologie en anneau", "topologie hybride", "topologies de réseaux", "types de réseaux", "vNIC", "vSwitch", "WAN", "WLAN"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

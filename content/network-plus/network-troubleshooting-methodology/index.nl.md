@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Probleemoplossing en bereik van netwerkwijzigingen"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Toets een hypothese, beperk de reparatie en controleer de dienst voor getroffen én niet-getroffen gebruikers."
-genre: ["IT-onderwijs", "Problemen met netwerken oplossen", "Netwerkcertificering", "IT-opleiding", "Computernetwerken", "IT-vaardigheden", "Technische kennis", "IT-professionals", "Netwerkconcepten", "Netwerkondersteuning"]
-tags: ["methodologie voor het oplossen van netwerkproblemen", "netwerkproblemen", "IT-professionals", "OSI-model", "netwerkgereedschappen", "stappen voor probleemoplossing", "netwerkprestaties", "IT-vaardigheden", "probleemoplossend", "netwerkdiagnostiek", "probleemoplossing documenteren", "netwerkconfiguratie", "samenwerking tussen gebruikers", "overheidsvoorschriften", "industrienormen", "PCI DSS", "HIPAA", "GDPR", "netwerkdocumentatie", "voortdurende verbetering", "kennisbank netwerk", "systeemfunctionaliteit", "preventieve maatregelen", "optimalisatie van netwerkprestaties", "tools voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "IT-opleiding", "Proces voor probleemoplossing bij netwerken", "technieken voor probleemoplossing in netwerken", "aanbevolen werkwijzen voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Diagnosemethode", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Een illustratie van een netwerktechnicus die een vergrootglas gebruikt om netwerkverbindingen te analyseren en problemen op te lossen."
 coverCaption: "Laat uw vaardigheden in het oplossen van netwerkproblemen de vrije loop"
+archive-genres: ["IT-opleiding", "IT-professionals", "IT-vaardigheden", "Netwerkondersteuning", "Technische kennis"]
+archive-tags: ["aanbevolen werkwijzen voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken", "kennisbank netwerk", "methodologie voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "netwerkdocumentatie", "netwerkgereedschappen", "netwerkproblemen", "OSI-model", "probleemoplossing documenteren", "Proces voor probleemoplossing bij netwerken", "samenwerking tussen gebruikers", "stappen voor probleemoplossing", "systeemfunctionaliteit", "technieken voor probleemoplossing in netwerken", "tools voor het oplossen van netwerkproblemen"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

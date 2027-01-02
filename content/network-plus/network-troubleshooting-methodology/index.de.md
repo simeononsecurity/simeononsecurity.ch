@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Netzwerkfehler und Änderungsumfang"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Prüfe eine Hypothese, begrenze die Reparatur und verifiziere den Dienst für betroffene und unbetroffene Nutzer."
-genre: ["IT-Ausbildung", "Netzwerk-Fehlerbehebung", "Netzwerk-Zertifizierung", "IT-Ausbildung", "Computer-Netzwerke", "IT-Kenntnisse", "Technische Kenntnisse", "IT-Fachleute", "Vernetzungskonzepte", "Netzwerk-Unterstützung"]
-tags: ["Methodik der Fehlersuche im Netzwerk", "Netzwerkfragen", "IT-Fachleute", "OSI-Modell", "Netzwerk-Tools", "Schritte zur Fehlerbehebung", "Netzleistung", "IT-Kenntnisse", "Problemlösung", "Netzwerkdiagnose", "Dokumentation der Fehlersuche", "Netzwerkkonfiguration", "Benutzerkollaboration", "staatliche Vorschriften", "Industriestandards", "PCI DSS", "HIPAA", "GDPR", "Netzdokumentation", "ständige Verbesserung", "Netzwerk-Wissensbasis", "Systemfunktionalität", "Vorbeugende Maßnahmen", "Optimierung der Netzleistung", "Tools zur Fehlersuche im Netzwerk", "Netzwerkkonnektivität", "IT-Schulung", "Prozess der Fehlersuche im Netzwerk", "Techniken zur Fehlersuche im Netzwerk", "Bewährte Praktiken der Netzwerkunterstützung", "Leitfaden zur Fehlersuche im Netzwerk"]
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "Methodik der Fehlerbehebung", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Eine Illustration, die einen Netzwerktechniker zeigt, der eine Lupe benutzt, um Netzwerkverbindungen zu analysieren und Probleme zu beheben."
 coverCaption: "Entfesseln Sie Ihre Fähigkeiten zur Fehlersuche im Netzwerk"
+archive-genres: ["Computer-Netzwerke", "IT-Kenntnisse", "Netzwerk-Unterstützung", "Technische Kenntnisse"]
+archive-tags: ["Benutzerkollaboration", "Bewährte Praktiken der Netzwerkunterstützung", "Dokumentation der Fehlersuche", "Leitfaden zur Fehlersuche im Netzwerk", "Methodik der Fehlersuche im Netzwerk", "Netzdokumentation", "Netzwerk-Tools", "Netzwerk-Wissensbasis", "Netzwerkfragen", "Optimierung der Netzleistung", "OSI-Modell", "Prozess der Fehlersuche im Netzwerk", "Schritte zur Fehlerbehebung", "Systemfunktionalität", "Techniken zur Fehlersuche im Netzwerk", "Tools zur Fehlersuche im Netzwerk"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

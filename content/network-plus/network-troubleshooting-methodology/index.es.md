@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Diagnóstico de red y alcance del cambio"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comprueba una hipótesis, limita la reparación y verifica el servicio para usuarios afectados y no afectados."
-genre: ["Educación en TI", "Solución de problemas de red", "Certificación de redes", "Formación en TI", "Redes informáticas", "Competencias informáticas", "Conocimientos técnicos", "Profesionales de TI", "Conceptos de red", "Soporte de red"]
-tags: ["metodología de resolución de problemas de red", "problemas de red", "Profesionales informáticos", "Modelo OSI", "herramientas de red", "pasos para solucionar problemas", "rendimiento de la red", "Conocimientos informáticos", "resolución de problemas", "diagnóstico de redes", "documentar la resolución de problemas", "configuración de red", "colaboración entre usuarios", "normativa gubernamental", "normas del sector", "PCI DSS", "HIPAA", "GDPR", "documentación de la red", "mejora continua", "base de conocimientos de la red", "funcionalidad del sistema", "medidas preventivas", "optimización del rendimiento de la red", "herramientas de solución de problemas de red", "conectividad de red", "Curso de formación en TI", "proceso de solución de problemas de red", "técnicas de solución de problemas de red", "mejores prácticas de soporte de red", "guía de solución de problemas de red"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Método de diagnóstico", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Ilustración de un ingeniero de redes utilizando una lupa para analizar las conexiones de red y solucionar problemas."
 coverCaption: "Dé rienda suelta a su destreza en la resolución de problemas de red"
+archive-genres: ["Competencias informáticas", "Conocimientos técnicos", "Soporte de red"]
+archive-tags: ["base de conocimientos de la red", "colaboración entre usuarios", "Curso de formación en TI", "documentación de la red", "documentar la resolución de problemas", "funcionalidad del sistema", "guía de solución de problemas de red", "herramientas de solución de problemas de red", "mejores prácticas de soporte de red", "metodología de resolución de problemas de red", "Modelo OSI", "pasos para solucionar problemas", "problemas de red", "proceso de solución de problemas de red", "técnicas de solución de problemas de red"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

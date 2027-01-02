@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Śledź pakiety w sieciach VLAN i wirtualnych. Sprawdź przekazywanie GRE i ochronę IPsec na potrzeby N10-009."
-genre: ["Technologia", "Tworzenie sieci", "Infrastruktura IT", "Architektura sieci", "Informatyka", "Transmisja danych", "Technologia informacyjna", "Bezpieczeństwo sieci", "Zarządzanie siecią", "Internet"]
-tags: ["podstawy sieci", "Model OSI", "topologie sieci", "typy sieci", "enkapsulacja danych", "warstwy sieci", "Topologia siatki", "topologia gwiazdy", "topologia magistrali", "topologia pierścienia", "topologia hybrydowa", "sieć peer-to-peer", "sieć klient-serwer", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hiperwizor", "łącza satelitarne", "DSL", "internet kablowy", "linia dzierżawiona", "metro-optyczny"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Model OSI i nowoczesne sieci", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Symboliczna ilustracja połączonych węzłów tworzących sieć."
 coverCaption: "Uwolnienie mocy podstaw sieci."
+archive-genres: ["Tworzenie sieci"]
+archive-tags: ["CAN", "DSL", "enkapsulacja danych", "hiperwizor", "internet kablowy", "linia dzierżawiona", "MAN", "metro-optyczny", "mGRE", "Model OSI", "MPLS", "NFV", "SAN", "SDWAN", "sieć klient-serwer", "topologia hybrydowa", "topologia pierścienia", "Topologia siatki", "typy sieci", "vNIC", "vSwitch", "WAN", "warstwy sieci", "WLAN", "łącza satelitarne"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

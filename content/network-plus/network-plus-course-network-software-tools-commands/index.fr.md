@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Vérifiez la passerelle et comparez les relevés LLDP aux deux extrémités d’une liaison avec le plan de câblage."
-genre:
-- Réseautage
-- Outils réseau
-- Utilitaires en ligne de commande
-- Dépannage réseau
-- Certification CompTIA Network+
-- Gestion réseau
-- Configuration réseau
-- Analyse WiFi
-- Capture de paquets
-- Test de bande passante
-tags:
-- Certification Network Plus
-- Outils logiciels réseau
-- Outils en ligne de commande
-- Analyseur WiFi
-- Analyseur de protocoles
-- Testeur de vitesse de bande passante
-- Scanner de ports
-- iperf
-- Analyseur NetFlow
-- Serveur TFTP
-- Émulateur de terminal
-- Scanner IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Configuration des appareils
-- Tables de routage
-- Documentation et formation
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "Outils réseau", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Une illustration engageante de style dessin animé montrant un professionnel réseau utilisant avec confiance divers outils et commandes pour dépanner un réseau.
 coverCaption: Renforcez vos compétences en dépannage réseau !
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Analyse WiFi", "Capture de paquets", "Certification CompTIA Network+", "Configuration réseau", "Dépannage réseau", "Outils réseau", "Réseautage", "Test de bande passante", "Utilitaires en ligne de commande"]
+archive-tags: ["Analyseur de protocoles", "Analyseur NetFlow", "Analyseur WiFi", "arp", "Certification Network Plus", "Configuration des appareils", "Documentation et formation", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "Outils logiciels réseau", "ping", "route", "Scanner IP", "Serveur TFTP", "show config", "show interface", "show route", "Tables de routage", "Testeur de vitesse de bande passante", "traceroute", "Émulateur de terminal"]
 ---
 
 {{< section-alias "cliquez-ici-pour-revenir-à-la-page-du-cours-network-plus" >}}

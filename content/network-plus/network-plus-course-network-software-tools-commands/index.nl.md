@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Controleer gateways en vergelijk de LLDP-registraties aan beide kanten van een switchverbinding met het kabelplan."
-genre:
-- Netwerken
-- Netwerktools
-- Commandoregelhulpmiddelen
-- Netwerktroubleshooting
-- CompTIA Network+ Certificering
-- Netwerkbeheer
-- Netwerkconfiguratie
-- WiFi-analyse
-- Pakketcaptatie
-- Bandbreedtetest
-tags:
-- Network Plus Certificering
-- Netwerksoftwaretools
-- Commandoregeltools
-- WiFi-analyzer
-- Protocolanalyzer
-- Bandbreedtesnelheidstester
-- Poortscanner
-- iperf
-- NetFlow-analyzer
-- TFTP-server
-- Terminalemulator
-- IP-scanner
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Apparaatconfiguratie
-- Routeringstabellen
-- Documentatie en Training
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Netwerkhulpmiddelen", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Een boeiende illustratie in cartoonstijl die een netwerkprofessional toont die vol vertrouwen verschillende tools en commando's gebruikt om een netwerk te troubleshooten.
 coverCaption: Versterk je vaardigheden in netwerktroubleshooting!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Bandbreedtetest", "Commandoregelhulpmiddelen", "CompTIA Network+ Certificering", "Netwerkconfiguratie", "Netwerktools", "Netwerktroubleshooting", "Pakketcaptatie", "WiFi-analyse"]
+archive-tags: ["Apparaatconfiguratie", "arp", "Bandbreedtesnelheidstester", "Documentatie en Training", "hostname", "IP-scanner", "ipconfig", "iperf", "NetFlow-analyzer", "netstat", "Netwerksoftwaretools", "Network Plus Certificering", "nslookup", "ping", "Protocolanalyzer", "route", "Routeringstabellen", "show config", "show interface", "show route", "Terminalemulator", "TFTP-server", "traceroute"]
 ---
 
 {{< section-alias "klik-hier-om-terug-te-keren-naar-de-network-plus-cursuspagina" >}}

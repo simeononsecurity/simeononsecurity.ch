@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: bezpieczeństwo sieci bezprzewodowej i dostęp urządzeń IoT"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Przećwicz WPA2, WPA3, PSK, 802.1X i segmentację IoT przed egzaminem Network+ N10-009. Udokumentuj usterkę w laboratorium i sprawdź przywrócenie usługi."
-genre: ["Egzamin certyfikacyjny CompTIA Network Plus", "Bezpieczeństwo bezprzewodowe", "Dostęp do IoT", "Filtrowanie adresów MAC", "Rozmieszczenie anteny", "Poziomy mocy", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "EAP", "Geofencing", "Captive Portal", "Bezpieczeństwo IoT", "Sieci bezprzewodowe", "Cyberbezpieczeństwo", "Certyfikacja IT", "Podstawy pracy w sieci", "Technologia informacyjna", "Nauka online", "Rozwój zawodowy"]
-tags: ["CompTIA Network Plus", "Kurs Network Plus", "Bezpieczeństwo bezprzewodowe", "Dostęp do IoT", "Filtrowanie adresów MAC", "Rozmieszczenie anteny", "Poziomy mocy", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "EAP", "Geofencing", "Captive Portal", "Bezpieczeństwo IoT", "Sieci bezprzewodowe", "Cyberbezpieczeństwo", "Certyfikacja IT", "Podstawy pracy w sieci", "Nauka online", "Rozwój zawodowy", "Bezpieczeństwo sieci bezprzewodowej", "Technologia bezprzewodowa", "Najlepsze praktyki w zakresie bezpieczeństwa sieci", "Bezpieczeństwo urządzeń IoT", "Wytyczne FCC", "Środki bezpieczeństwa sieci", "Optymalizacja sieci bezprzewodowej", "Wydajność sieci bezprzewodowej", "Segmentacja sieci IoT", "Uwierzytelnianie sieci bezprzewodowej"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Bezpieczeństwo sieci bezprzewodowych", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "Rysunkowa ilustracja zamka zabezpieczającego połączenie sieci bezprzewodowej."
 coverCaption: "Odblokuj moc bezpiecznych sieci bezprzewodowych i dostępu do IoT"
+archive-genres: ["Captive Portal", "Dostęp do IoT", "EAP", "Egzamin certyfikacyjny CompTIA Network Plus", "Filtrowanie adresów MAC", "Geofencing", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "Poziomy mocy", "Rozmieszczenie anteny"]
+archive-tags: ["Captive Portal", "Dostęp do IoT", "EAP", "Geofencing", "Izolacja klienta", "Izolacja sieci gości", "Klucze współdzielone", "Kurs Network Plus", "Najlepsze praktyki w zakresie bezpieczeństwa sieci", "Optymalizacja sieci bezprzewodowej", "Podstawy pracy w sieci", "Poziomy mocy", "Rozmieszczenie anteny", "Segmentacja sieci IoT", "Uwierzytelnianie sieci bezprzewodowej", "Wydajność sieci bezprzewodowej", "Wytyczne FCC"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

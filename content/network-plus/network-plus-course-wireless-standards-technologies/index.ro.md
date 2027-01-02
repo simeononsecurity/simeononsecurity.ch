@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: standarde Wi-Fi și planificarea canalelor"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compară standardele Wi-Fi, ratele PHY și debitul măsurat. Planifică frecvențele și evaluează trecerea între punctele de acces cu măsurători pentru N10-009."
-genre: ["Tehnologie", "Rețea", "Rețele fără fir", "Examen de certificare", "CompTIA Network+", "Formare IT", "Certificare IT", "Standardele wireless", "Tehnologii fără fir", "Tehnologia informației"]
-tags: ["CompTIA Network Plus", "Network+ Examen de certificare", "Standardele wireless", "Tehnologii fără fir", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frecvențe", "Gama", "Lipirea canalelor", "Tipuri de antene", "Standarde de criptare", "Configurații SSID", "Rețele fără fir", "Examen de rețea fără fir", "Formare în domeniul rețelelor fără fir", "Certificare pentru rețele wireless", "Tehnologia rețelelor fără fir", "Securitatea rețelelor fără fir", "Performanța rețelei wireless", "Protocoale de rețea fără fir", "Configurarea rețelei fără fir", "Depanarea rețelei wireless", "Cele mai bune practici de rețea wireless"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Standarde Wi-Fi", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "O ilustrație de desen animat care prezintă diferite dispozitive și semnale de rețea fără fir."
 coverCaption: "Eliberați puterea rețelelor fără fir"
+archive-genres: ["Examen de certificare", "Rețea", "Rețele fără fir", "Standardele wireless", "Tehnologii fără fir"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Cele mai bune practici de rețea wireless", "Certificare pentru rețele wireless", "Configurarea rețelei fără fir", "Configurații SSID", "Depanarea rețelei wireless", "Examen de rețea fără fir", "Formare în domeniul rețelelor fără fir", "Frecvențe", "Gama", "Lipirea canalelor", "Network+ Examen de certificare", "Performanța rețelei wireless", "Protocoale de rețea fără fir", "Standardele wireless", "Tehnologia rețelelor fără fir", "Tehnologii fără fir", "Tipuri de antene", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

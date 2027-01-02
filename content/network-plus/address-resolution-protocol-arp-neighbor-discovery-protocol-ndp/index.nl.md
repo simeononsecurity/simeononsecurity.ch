@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Vergelijk DHCP- en statische ARP-koppelingen. Controleer IPv6-herstel via de pakketopname en interfacestatus."
-genre:
-- Technologie
-- Netwerken
-- Protocollen
-- Network+ Certificering
-- Probleemoplossing
-- Netwerkbeveiliging
-- IPv4
-- IPv6
-- Netwerkcommunicatie
-- Adresresolutie
-tags:
-- ARP
-- Address Resolution Protocol
-- Neighbor Discovery Protocol
-- NDP
-- IP-adres
-- MAC-adres
-- netwerkcommunicatie
-- probleemoplossing
-- netwerkoptimalisatie
-- netwerkbeveiliging
-- IPv4
-- IPv6
-- netwerkprotocollen
-- adresresolutie
-- netwerkbeheerders
-- CompTIA Network+ certificering
-- netwerkapparaten
-- ARP-cache
-- ARP-spoofing
-- NDP-berichten
-- Router Advertisement
-- Neighbor Solicitation
-- Neighbor Advertisement
-- Router Solicitation
-- netwerkverkeersanalyse
-- firmware-updates
-- netwerkprestaties
-- netwerkconnectiviteit
-- IP-adressen naar MAC-adressen vertalen
-- Uitleg van het Neighbor Discovery Protocol
-- Probleemoplossing van ARP- en NDP-problemen
-- Netwerkcommunicatieprotocollen
-- Netwerkprestaties optimaliseren
-- Netwerkbeveiliging verbeteren
-- IPv6-netwerkconfiguratie
-- ARP-cache wissen
-- ARP-spoofing detecteren
-- Netwerkverkeer analyseren
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "ARP en NDP", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Een symbolische illustratie die de naadloze verbinding tussen ARP- en NDP-protocollen weergeeft.
 coverCaption: 'Ontgrendel de Kracht van ARP en NDP: Betrouwbare Netwerkcommunicatie Bouwen.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Adresresolutie", "Network+ Certificering"]
+archive-tags: ["Address Resolution Protocol", "adresresolutie", "ARP-cache wissen", "ARP-cache", "ARP-spoofing detecteren", "ARP-spoofing", "ARP", "CompTIA Network+ certificering", "IP-adressen naar MAC-adressen vertalen", "IPv6-netwerkconfiguratie", "NDP-berichten", "NDP", "Neighbor Advertisement", "Neighbor Discovery Protocol", "Neighbor Solicitation", "netwerkbeheerders", "Netwerkcommunicatieprotocollen", "netwerkconnectiviteit", "Netwerkprestaties optimaliseren", "Netwerkverkeer analyseren", "Probleemoplossing van ARP- en NDP-problemen", "Router Advertisement", "Router Solicitation", "Uitleg van het Neighbor Discovery Protocol"]
 ---
 
 {{< section-alias "klik-hier-om-terug-te-keren-naar-de-network-plus-cursuspagina" >}}

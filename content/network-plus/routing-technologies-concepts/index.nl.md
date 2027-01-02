@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab. Controleer de QoS-wachtrijen."
-genre: ["Technologie", "Netwerken", "Routing", "Netwerkprotocollen", "Netwerkbeheer", "Dynamisch routeren", "Statisch routeren", "Beheer bandbreedte", "Kwaliteit van service", "Netwerkapparaten"]
-tags: ["routeringstechnologieën", "dynamische routeringsprotocollen", "RIP", "OSPF", "EIGRP", "BGP", "verbindingsstatus", "afstandsvector", "hybride routeringsprotocollen", "statische routing", "standaard routes", "administratieve afstand", "buitenrouting", "interne routering", "tijd om te leven", "bandbreedtebeheer", "vormgeving van verkeer", "kwaliteit van dienstverlening", "netwerkapparaten", "routers", "schakelaars", "firewalls", "loadbalancers", "toegangspunten", "netwerkoptimalisatie", "netwerkprestaties", "netwerkbeveiliging", "netwerkarchitectuur", "netwerkverkeer"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Routering", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Een afbeelding van onderling verbonden netwerkapparaten waartussen gegevens stromen."
 coverCaption: "Navigeren op de digitale snelweg: Netwerkroutering optimaliseren voor topprestaties"
+archive-genres: ["Beheer bandbreedte", "Dynamisch routeren", "Kwaliteit van service", "Routing", "Statisch routeren"]
+archive-tags: ["administratieve afstand", "afstandsvector", "bandbreedtebeheer", "BGP", "buitenrouting", "dynamische routeringsprotocollen", "EIGRP", "hybride routeringsprotocollen", "interne routering", "kwaliteit van dienstverlening", "loadbalancers", "OSPF", "RIP", "routeringstechnologieën", "routers", "schakelaars", "standaard routes", "statische routing", "tijd om te leven", "verbindingsstatus", "vormgeving van verkeer"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

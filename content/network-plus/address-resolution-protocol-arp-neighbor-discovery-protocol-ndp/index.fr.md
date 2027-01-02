@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Comparez les associations ARP statiques et issues de DHCP. Vérifiez le rétablissement IPv6 par capture et état d’interface."
-genre:
-- Technologie
-- Réseautage
-- Protocoles
-- Certification Network+
-- Dépannage
-- Sécurité réseau
-- IPv4
-- IPv6
-- Communication réseau
-- Résolution d'adresses
-tags:
-- ARP
-- Protocole de résolution d'adresses
-- Protocole de découverte des voisins
-- NDP
-- Adresse IP
-- Adresse MAC
-- communication réseau
-- dépannage
-- optimisation réseau
-- sécurité réseau
-- IPv4
-- IPv6
-- protocoles réseau
-- résolution d'adresses
-- administrateurs réseau
-- certification CompTIA Network+
-- appareils réseau
-- cache ARP
-- usurpation ARP
-- messages NDP
-- Annonce de routeur
-- Sollicitation de voisin
-- Annonce de voisin
-- Sollicitation de routeur
-- analyse du trafic réseau
-- mises à jour du firmware
-- performance réseau
-- connectivité réseau
-- Résolution des adresses IP en adresses MAC
-- Explication du protocole de découverte des voisins
-- Dépannage des problèmes ARP et NDP
-- Protocoles de communication réseau
-- Optimisation des performances réseau
-- Renforcement de la sécurité réseau
-- Configuration réseau IPv6
-- Vidage du cache ARP
-- Détection de l'usurpation ARP
-- Analyse du trafic réseau
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "ARP et NDP", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Une illustration symbolique représentant la connexion fluide entre les protocoles ARP et NDP.
 coverCaption: 'Déverrouillez la puissance d''ARP et NDP : Construire une communication réseau fiable.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Certification Network+", "Réseautage", "Résolution d'adresses"]
+archive-tags: ["administrateurs réseau", "Annonce de routeur", "Annonce de voisin", "appareils réseau", "ARP", "cache ARP", "certification CompTIA Network+", "Configuration réseau IPv6", "Dépannage des problèmes ARP et NDP", "Détection de l'usurpation ARP", "Explication du protocole de découverte des voisins", "messages NDP", "mises à jour du firmware", "NDP", "Optimisation des performances réseau", "performance réseau", "Protocole de découverte des voisins", "Protocole de résolution d'adresses", "Protocoles de communication réseau", "Renforcement de la sécurité réseau", "résolution d'adresses", "Résolution des adresses IP en adresses MAC", "Sollicitation de routeur", "Sollicitation de voisin", "usurpation ARP", "Vidage du cache ARP"]
 ---
 
 {{< section-alias "cliquez-ici-pour-revenir-à-la-page-du-cours-network-plus" >}}

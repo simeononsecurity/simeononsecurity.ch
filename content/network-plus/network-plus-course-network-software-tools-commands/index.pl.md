@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Sprawdź bramę i porównaj zapisy LLDP z obu końców łącza przełącznika z dokumentacją okablowania."
-genre:
-- Sieci komputerowe
-- Narzędzia sieciowe
-- Narzędzia wiersza poleceń
-- Rozwiązywanie problemów sieciowych
-- Certyfikat CompTIA Network+
-- Zarządzanie siecią
-- Konfiguracja sieci
-- Analiza WiFi
-- Przechwytywanie pakietów
-- Testowanie przepustowości
-tags:
-- Certyfikat Network Plus
-- Narzędzia programowe sieci
-- Narzędzia wiersza poleceń
-- Analizator WiFi
-- Analizator protokołów
-- Tester prędkości przepustowości
-- Skaner portów
-- iperf
-- Analizator NetFlow
-- Serwer TFTP
-- Emulator terminala
-- Skaner IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Konfiguracja urządzenia
-- Tablice routingu
-- Dokumentacja i szkolenia
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Narzędzia sieciowe", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Atrakcyjna ilustracja w stylu kreskówkowym przedstawiająca specjalistę sieciowego pewnie korzystającego z różnych narzędzi i poleceń do diagnozowania sieci.
 coverCaption: Wzmocnij swoje umiejętności rozwiązywania problemów sieciowych!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Analiza WiFi", "Certyfikat CompTIA Network+", "Konfiguracja sieci", "Narzędzia sieciowe", "Narzędzia wiersza poleceń", "Przechwytywanie pakietów", "Rozwiązywanie problemów sieciowych", "Testowanie przepustowości"]
+archive-tags: ["Analizator NetFlow", "Analizator protokołów", "Analizator WiFi", "arp", "Certyfikat Network Plus", "Dokumentacja i szkolenia", "Emulator terminala", "hostname", "ipconfig", "iperf", "Narzędzia programowe sieci", "netstat", "nslookup", "ping", "route", "Serwer TFTP", "show config", "show interface", "show route", "Skaner IP", "Tablice routingu", "Tester prędkości przepustowości", "traceroute"]
 ---
 
 {{< section-alias "kliknij-tutaj-aby-wrócić-do-strony-kursu-network-plus" >}}

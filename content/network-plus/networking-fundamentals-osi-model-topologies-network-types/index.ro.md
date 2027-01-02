@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Urmărește pachete prin VLAN-uri și rețele virtuale. Verifică retransmiterea GRE și protecția IPsec pentru N10-009."
-genre: ["Tehnologie", "Rețea", "Infrastructura IT", "Arhitectura de rețea", "Informatică", "Comunicarea datelor", "Tehnologia informației", "Securitatea rețelelor", "Managementul rețelei", "Internet"]
-tags: ["fundamentele rețelelor", "Modelul OSI", "topologii de rețea", "tipuri de rețele", "încapsularea datelor", "straturi de rețea", "topologie de plasă", "topologie în stea", "topologie bus", "topologie în inel", "topologie hibridă", "rețea peer-to-peer", "rețea client-server", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervizor", "legături prin satelit", "DSL", "internet prin cablu", "linie închiriată", "metro-optic"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Modelul OSI și rețele moderne", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "O ilustrare simbolică a nodurilor interconectate care formează o rețea."
 coverCaption: "Dezlănțuirea puterii noțiunilor de bază ale rețelelor."
+archive-genres: ["Comunicarea datelor", "Rețea"]
+archive-tags: ["CAN", "DSL", "hipervizor", "internet prin cablu", "legături prin satelit", "linie închiriată", "MAN", "metro-optic", "mGRE", "Modelul OSI", "MPLS", "NFV", "rețea client-server", "SAN", "SDWAN", "straturi de rețea", "tipuri de rețele", "topologie bus", "topologie de plasă", "topologie hibridă", "topologie în inel", "topologie în stea", "vNIC", "vSwitch", "WAN", "WLAN", "încapsularea datelor"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

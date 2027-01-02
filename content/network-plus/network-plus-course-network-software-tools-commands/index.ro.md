@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Verifică gateway-ul și compară înregistrările LLDP de la ambele capete cu planul de cablare."
-genre:
-- Rețelistică
-- Unelte de rețea
-- Utilitare din linia de comandă
-- Depanarea rețelei
-- Certificare CompTIA Network+
-- Managementul rețelei
-- Configurarea rețelei
-- Analiza WiFi
-- Captură de pachete
-- Testarea lățimii de bandă
-tags:
-- Certificare Network Plus
-- Unelte software de rețea
-- Unelte din linia de comandă
-- Analizator WiFi
-- Analizator de protocoale
-- Tester de viteză a lățimii de bandă
-- Scanner de porturi
-- iperf
-- Analizator NetFlow
-- Server TFTP
-- Emulator de terminal
-- Scanner IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Configurarea dispozitivului
-- Tabele de rutare
-- Documentație și instruire
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Instrumente de rețea", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: O ilustrație captivantă în stil desen animat care arată un profesionist în rețea folosind cu încredere diverse unelte și comenzi pentru a depana o rețea.
 coverCaption: Îmbunătățește-ți abilitățile de depanare a rețelei!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Analiza WiFi", "Captură de pachete", "Certificare CompTIA Network+", "Configurarea rețelei", "Testarea lățimii de bandă", "Unelte de rețea", "Utilitare din linia de comandă"]
+archive-tags: ["Analizator de protocoale", "Analizator NetFlow", "Analizator WiFi", "arp", "Certificare Network Plus", "Documentație și instruire", "Emulator de terminal", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "ping", "route", "Scanner de porturi", "Scanner IP", "Server TFTP", "show config", "show interface", "show route", "Tabele de rutare", "Tester de viteză a lățimii de bandă", "traceroute", "Unelte din linia de comandă", "Unelte software de rețea"]
 ---
 
 {{< section-alias "click-aici-pentru-a-reveni-la-pagina-cursului-network-plus" >}}

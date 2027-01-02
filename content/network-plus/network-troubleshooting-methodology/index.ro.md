@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Depanarea rețelei și domeniul schimbării"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Testează o ipoteză, limitează remedierea și verifică serviciul pentru utilizatorii afectați și cei neafectați."
-genre: ["Educație IT", "Depanarea rețelei", "Certificare de rețea", "Formare IT", "Rețele de calculatoare", "Competențe IT", "Cunoștințe tehnice", "Profesioniști IT", "Concepte de rețea", "Suport de rețea"]
-tags: ["metodologia de depanării rețelelor", "probleme de rețea", "Profesioniști IT", "Modelul OSI", "instrumente de rețea", "măsuri de depanare", "performanța rețelei", "Competențe IT", "rezolvarea problemelor", "diagnosticarea rețelei", "documentarea depanării", "configurația rețelei", "colaborarea între utilizatori", "reglementări guvernamentale", "standarde industriale", "PCI DSS", "HIPAA", "GDPR", "documentația rețelei", "îmbunătățire continuă", "baza de cunoștințe a rețelei", "funcționalitatea sistemului", "măsuri preventive", "optimizarea performanței rețelei", "instrumente de depanare a rețelei", "conectivitatea rețelei", "Curs de formare IT", "procesul de depanării rețelei", "tehnici de depanare a rețelei", "cele mai bune practici de asistență în rețea", "ghid de depanare a rețelei"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Metoda de depanare", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "O ilustrație care înfățișează un inginer de rețea care folosește o lupă pentru a analiza conexiunile de rețea și pentru a remedia problemele."
 coverCaption: "Eliberați-vă abilitățile de depanare a rețelei"
+archive-genres: ["Competențe IT", "Cunoștințe tehnice", "Suport de rețea"]
+archive-tags: ["baza de cunoștințe a rețelei", "cele mai bune practici de asistență în rețea", "colaborarea între utilizatori", "conectivitatea rețelei", "configurația rețelei", "Curs de formare IT", "documentarea depanării", "documentația rețelei", "funcționalitatea sistemului", "ghid de depanare a rețelei", "instrumente de depanare a rețelei", "metodologia de depanării rețelelor", "Modelul OSI", "măsuri de depanare", "probleme de rețea", "procesul de depanării rețelei", "tehnici de depanare a rețelei"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

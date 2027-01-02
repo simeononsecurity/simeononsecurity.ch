@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Diagnostichează eșecurile DHCP și răspunsurile DNS negative din cache. Verifică DNSSEC și sursele de timp cu NTS."
-genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
-tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Servicii de rețea", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "O ilustrație de desen animat care prezintă diferite componente de rețea și opțiuni de conectivitate în cloud"
 coverCaption: "Eliberați puterea serviciilor de rețea și a conectivității cloud"
+archive-genres: ["DHCP", "NTP", "Rețea", "Schimbul de date", "Servicii de rețea"]
+archive-tags: ["arhitectura coloanei vertebrale și a frunzelor", "arhitectura rețelei corporative", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "arhitectură de rețea pe trei niveluri", "arhitectură pe trei niveluri", "arhitectură", "beneficiile rețelelor definite de software", "centru de date local", "colocare", "concepte de cloud", "conectivitate cloud pentru sucursale", "explorarea DHCP", "Fibre Channel peste Ethernet", "fluxuri de trafic", "iSCSI", "NTP", "opțiuni de conectivitate în cloud", "opțiuni de conectivitate", "rețea corporativă", "rețeaua centrului de date", "rețele de stocare", "rețele definite de software", "sincronizarea timpului în rețea", "sucursală", "tipuri de rețele de stocare", "înțelegerea DNS"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

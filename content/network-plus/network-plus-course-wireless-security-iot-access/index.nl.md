@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: draadloze beveiliging en toegang voor IoT-apparaten"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Oefen WPA2, WPA3, PSK, 802.1X en IoT-segmentatie voor Network+ N10-009. Leg een labstoring vast en controleer het herstel."
-genre: ["CompTIA Netwerk Plus Certificatie Examen", "Draadloze beveiliging", "IoT-toegang", "MAC-filtering", "Plaatsing van antenne", "Vermogensniveaus", "Klant Isolatie", "Isolatie gastnetwerk", "Vooraf gedeelde sleutels", "EAP", "Geofencing", "Captive portaal", "IoT-beveiliging", "Draadloze netwerken", "Cyberbeveiliging", "IT-certificering", "Basiskennis netwerken", "Informatie Technologie", "Online leren", "Professionele ontwikkeling"]
-tags: ["CompTIA Netwerk Plus", "Netwerk Plus Cursus", "Draadloze beveiliging", "IoT-toegang", "MAC-filtering", "Plaatsing van antenne", "Vermogensniveaus", "Klant Isolatie", "Isolatie gastnetwerk", "Vooraf gedeelde sleutels", "EAP", "Geofencing", "Captive portaal", "IoT-beveiliging", "Draadloze netwerken", "Cyberbeveiliging", "IT-certificering", "Basiskennis netwerken", "Online leren", "Professionele ontwikkeling", "Draadloze netwerkbeveiliging", "Draadloze technologie", "Beste praktijken voor netwerkbeveiliging", "Beveiliging van IoT-apparaten", "FCC Guidelines", "Netwerkbeveiligingsmaatregelen", "Optimalisatie van draadloze netwerken", "Draadloze netwerkprestaties", "IoT-netwerk segmentatie", "Draadloze netwerkverificatie"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Draadloze beveiliging", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "Een cartoonillustratie van een slot dat een draadloze netwerkverbinding beveiligt."
 coverCaption: "Ontgrendel de kracht van veilige draadloze netwerken en IoT-toegang"
+archive-genres: ["Captive portaal", "CompTIA Netwerk Plus Certificatie Examen", "EAP", "Geofencing", "Informatie Technologie", "IoT-toegang", "Isolatie gastnetwerk", "Klant Isolatie", "MAC-filtering", "Plaatsing van antenne", "Vermogensniveaus", "Vooraf gedeelde sleutels"]
+archive-tags: ["Basiskennis netwerken", "Beste praktijken voor netwerkbeveiliging", "Captive portaal", "Draadloze netwerkprestaties", "Draadloze netwerkverificatie", "EAP", "FCC Guidelines", "Geofencing", "IoT-netwerk segmentatie", "IoT-toegang", "Isolatie gastnetwerk", "Klant Isolatie", "MAC-filtering", "Netwerk Plus Cursus", "Optimalisatie van draadloze netwerken", "Plaatsing van antenne", "Vermogensniveaus", "Vooraf gedeelde sleutels"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: sicurezza wireless e accesso dei dispositivi IoT"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Esercitati con WPA2, WPA3, PSK, 802.1X e la segmentazione IoT per Network+ N10-009. Documenta un guasto di laboratorio e verifica il ripristino."
-genre: ["Esame di certificazione CompTIA Network Plus", "Sicurezza wireless", "Accesso IoT", "Filtraggio MAC", "Antenna Placement", "Livelli di potenza", "Isolamento del cliente", "Isolamento della rete ospite", "Chiavi preshared", "EAP", "Geofencing", "Portale vincolato", "Sicurezza IoT", "Reti wireless", "Sicurezza informatica", "Certificazione IT", "Fondamenti di rete", "Tecnologia dell'informazione", "Apprendimento online", "Sviluppo professionale"]
-tags: ["Rete CompTIA Plus", "Corso Rete Plus", "Sicurezza wireless", "Accesso IoT", "Filtraggio MAC", "Antenna Placement", "Livelli di potenza", "Isolamento del cliente", "Isolamento della rete ospite", "Chiavi preshared", "EAP", "Geofencing", "Portale vincolato", "Sicurezza IoT", "Reti wireless", "Sicurezza informatica", "Certificazione IT", "Fondamenti di rete", "Apprendimento online", "Sviluppo professionale", "Sicurezza delle reti wireless", "Tecnologia wireless", "Migliori pratiche di sicurezza della rete", "Sicurezza dei dispositivi IoT", "Linee guida FCC", "Misure di sicurezza della rete", "Ottimizzazione della rete wireless", "Prestazioni della rete wireless", "Segmentazione della rete IoT", "Autenticazione della rete wireless"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Sicurezza wireless", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "Illustrazione a fumetti di un lucchetto che protegge una connessione di rete wireless."
 coverCaption: "Liberare la potenza delle reti wireless sicure e dell'accesso IoT"
+archive-genres: ["Accesso IoT", "Antenna Placement", "Chiavi preshared", "EAP", "Esame di certificazione CompTIA Network Plus", "Filtraggio MAC", "Geofencing", "Isolamento del cliente", "Isolamento della rete ospite", "Livelli di potenza", "Portale vincolato"]
+archive-tags: ["Accesso IoT", "Antenna Placement", "Autenticazione della rete wireless", "Chiavi preshared", "Corso Rete Plus", "EAP", "Filtraggio MAC", "Geofencing", "Isolamento del cliente", "Isolamento della rete ospite", "Linee guida FCC", "Livelli di potenza", "Migliori pratiche di sicurezza della rete", "Ottimizzazione della rete wireless", "Portale vincolato", "Prestazioni della rete wireless", "Rete CompTIA Plus", "Segmentazione della rete IoT"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

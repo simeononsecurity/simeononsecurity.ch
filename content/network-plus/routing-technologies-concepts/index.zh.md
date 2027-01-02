@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009：路由选择与网关故障切换 · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "比较 N10-009 的路由来源优先级、最长前缀匹配及网关故障切换，并在实验中验证 OSPF 和转发结果。 核实 QoS 队列。"
-genre: ["技术", "联网", "路由", "网络协议", "网络管理", "动态路由", "静态路由", "带宽管理", "服务质量", "网络设备"]
-tags: ["路由技术", "动态路由协议", "RIP", "OSPF", "EIGRP", "BGP", "链接状态", "距离向量", "混合路由协议", "静态路由", "默认路由", "行政距离", "外部路由", "内部路由", "生活时间", "带宽管理", "流量整形", "服务质量", "网络设备", "路由器", "开关", "防火墙", "负载平衡器", "接入点", "网络优化", "网络性能", "网络安全", "网络架构", "网络流量"]
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "路由", "网络实验", "网络故障排除", "备考"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "互联网络设备的示意图，数据在这些设备之间流动。"
 coverCaption: "数字高速公路导航：优化网络路由，实现最高性能"
+archive-genres: ["动态路由", "带宽管理", "服务质量", "联网", "路由", "静态路由"]
+archive-tags: ["BGP", "EIGRP", "OSPF", "RIP", "内部路由", "动态路由协议", "外部路由", "带宽管理", "开关", "流量整形", "混合路由协议", "生活时间", "行政距离", "负载平衡器", "距离向量", "路由技术", "链接状态", "静态路由", "默认路由"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

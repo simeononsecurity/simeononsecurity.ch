@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Segui i pacchetti tra VLAN e reti virtuali. Verifica l’inoltro GRE e la protezione IPsec per N10-009."
-genre: ["Tecnologia", "Collegamento in rete", "Infrastruttura IT", "Architettura di rete", "Informatica", "Comunicazione dati", "Tecnologia dell'informazione", "Sicurezza di rete", "Gestione della rete", "Internet"]
-tags: ["fondamenti di rete", "OSI model", "topologie di rete", "Tipi di rete", "incapsulamento dei dati", "Livelli di rete", "topologia di rete", "topologia a stella", "topologia bus", "topologia ad anello", "topologia ibrida", "rete peer-to-peer", "rete client-server", "LAN", "UOMO", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellite link", "DSL", "Internet via cavo", "linea affittata", "metro-ottico"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Modello OSI e reti moderne", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Illustrazione simbolica dei nodi interconnessi che formano una rete."
 coverCaption: "Liberare la potenza dei fondamenti di rete."
+archive-genres: ["Collegamento in rete", "Comunicazione dati"]
+archive-tags: ["CAN", "DSL", "hypervisor", "incapsulamento dei dati", "Internet via cavo", "linea affittata", "Livelli di rete", "metro-ottico", "mGRE", "MPLS", "NFV", "OSI model", "rete client-server", "SAN", "satellite link", "SDWAN", "Tipi di rete", "topologia ad anello", "topologia bus", "topologia ibrida", "UOMO", "vNIC", "vSwitch", "WAN", "WLAN"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

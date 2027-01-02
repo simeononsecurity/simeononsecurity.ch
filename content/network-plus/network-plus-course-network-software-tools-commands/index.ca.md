@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Comprova la passarel·la i compara els registres LLDP dels dos extrems abans de determinar si el cablejat és incorrecte."
-genre:
-- Xarxes
-- Eines de Xarxa
-- Utilitats de Línia de Comandes
-- Resolució de Problemes de Xarxa
-- Certificació CompTIA Network+
-- Gestió de Xarxa
-- Configuració de Xarxa
-- Anàlisi WiFi
-- Captura de Paquets
-- Prova d'Amplada de Banda
-tags:
-- Certificació Network Plus
-- Eines de Programari de Xarxa
-- Eines de Línia de Comandes
-- Analitzador WiFi
-- Analitzador de Protocols
-- Prova de Velocitat d'Amplada de Banda
-- Escàner de Ports
-- iperf
-- Analitzador NetFlow
-- Servidor TFTP
-- Emulador de Terminal
-- Escàner IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Configuració del Dispositiu
-- Taules de Ruteig
-- Documentació i Formació
+genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
+tags: ["CompTIA Network+", "N10-009", "Eines de xarxa", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Una il·lustració atractiva en estil dibuixos animats que mostra un professional de xarxa utilitzant amb confiança diverses eines i comandes per resoldre problemes en una xarxa.
 coverCaption: Potencia les teves habilitats per resoldre problemes de xarxa!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Anàlisi WiFi", "Captura de Paquets", "Certificació CompTIA Network+", "Configuració de Xarxa", "Eines de Xarxa", "Prova d'Amplada de Banda", "Utilitats de Línia de Comandes"]
+archive-tags: ["Analitzador de Protocols", "Analitzador NetFlow", "arp", "Certificació Network Plus", "Documentació i Formació", "Eines de Línia de Comandes", "Eines de Programari de Xarxa", "Emulador de Terminal", "Escàner IP", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "ping", "Prova de Velocitat d'Amplada de Banda", "route", "Servidor TFTP", "show config", "show interface", "show route", "Taules de Ruteig", "traceroute"]
 ---
 
 {{< section-alias "fes-clic-aquí-per-tornar-a-la-pàgina-del-curs-network-plus" >}}

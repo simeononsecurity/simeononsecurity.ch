@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Diagnozowanie sieci i zakres zmian"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Sprawdź hipotezę, ogranicz naprawę i przetestuj usługę dla użytkowników objętych awarią i grupy kontrolnej."
-genre: ["Edukacja informatyczna", "Rozwiązywanie problemów z siecią", "Certyfikacja sieci", "Szkolenie IT", "Sieci komputerowe", "Umiejętności informatyczne", "Wiedza techniczna", "Specjaliści IT", "Koncepcje sieciowe", "Wsparcie sieciowe"]
-tags: ["metodologia rozwiązywania problemów z siecią", "problemy z siecią", "Specjaliści IT", "Model OSI", "narzędzia sieciowe", "kroki rozwiązywania problemów", "wydajność sieci", "Umiejętności informatyczne", "rozwiązywanie problemów", "diagnostyka sieci", "dokumentowanie rozwiązywania problemów", "konfiguracja sieci", "współpraca użytkowników", "regulacje rządowe", "standardy branżowe", "PCI DSS", "HIPAA", "RODO", "dokumentacja sieciowa", "ciągłe doskonalenie", "sieciowa baza wiedzy", "funkcjonalność systemu", "środki zapobiegawcze", "optymalizacja wydajności sieci", "narzędzia do rozwiązywania problemów z siecią", "łączność sieciowa", "Szkolenie IT", "proces rozwiązywania problemów z siecią", "techniki rozwiązywania problemów z siecią", "najlepsze praktyki wsparcia sieciowego", "przewodnik rozwiązywania problemów z siecią"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Metoda diagnozowania", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Ilustracja przedstawiająca inżyniera sieciowego używającego szkła powiększającego do analizy połączeń sieciowych i rozwiązywania problemów."
 coverCaption: "Uwolnij swoje umiejętności rozwiązywania problemów z siecią"
+archive-genres: ["Edukacja informatyczna", "Szkolenie IT", "Umiejętności informatyczne", "Wiedza techniczna", "Wsparcie sieciowe"]
+archive-tags: ["dokumentacja sieciowa", "dokumentowanie rozwiązywania problemów", "funkcjonalność systemu", "kroki rozwiązywania problemów", "metodologia rozwiązywania problemów z siecią", "Model OSI", "najlepsze praktyki wsparcia sieciowego", "narzędzia do rozwiązywania problemów z siecią", "problemy z siecią", "proces rozwiązywania problemów z siecią", "przewodnik rozwiązywania problemów z siecią", "sieciowa baza wiedzy", "techniki rozwiązywania problemów z siecią", "współpraca użytkowników"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

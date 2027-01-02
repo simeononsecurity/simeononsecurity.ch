@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: Diagnosi di rete e ambito della modifica"
 date: 2023-07-27
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verifica un’ipotesi, limita la correzione e controlla il servizio per gli utenti coinvolti e per quelli non coinvolti."
-genre: ["Formazione IT", "Risoluzione dei problemi di rete", "Certificazione di rete", "Formazione IT", "Reti di computer", "Competenze informatiche", "Conoscenze tecniche", "Professionisti IT", "Concetti di rete", "Supporto di rete"]
-tags: ["metodologia di risoluzione dei problemi di rete", "problemi di rete", "Professionisti IT", "OSI model", "strumenti di rete", "Fasi di risoluzione dei problemi", "prestazioni della rete", "Competenze informatiche", "risoluzione dei problemi", "diagnostica di rete", "documentare la risoluzione dei problemi", "configurazione di rete", "collaborazione con gli utenti", "regolamenti governativi", "standard di settore", "PCI DSS", "HIPAA", "GDPR", "Documentazione di rete", "miglioramento continuo", "base di conoscenza della rete", "funzionalità del sistema", "misure preventive", "ottimizzazione delle prestazioni di rete", "Strumenti per la risoluzione dei problemi di rete", "connettività di rete", "Corso di formazione IT", "processo di risoluzione dei problemi di rete", "tecniche di risoluzione dei problemi di rete", "Le migliori pratiche di supporto alla rete", "Guida alla risoluzione dei problemi di rete"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Metodo di diagnosi", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
 coverAlt: "Un'illustrazione che raffigura un ingegnere di rete che utilizza una lente di ingrandimento per analizzare le connessioni di rete e risolvere i problemi."
 coverCaption: "Liberate le vostre capacità di risoluzione dei problemi di rete"
+archive-genres: ["Conoscenze tecniche", "Reti di computer", "Supporto di rete"]
+archive-tags: ["base di conoscenza della rete", "collaborazione con gli utenti", "Corso di formazione IT", "documentare la risoluzione dei problemi", "Documentazione di rete", "Fasi di risoluzione dei problemi", "funzionalità del sistema", "Guida alla risoluzione dei problemi di rete", "Le migliori pratiche di supporto alla rete", "metodologia di risoluzione dei problemi di rete", "OSI model", "ottimizzazione delle prestazioni di rete", "problemi di rete", "processo di risoluzione dei problemi di rete", "Strumenti per la risoluzione dei problemi di rete", "tecniche di risoluzione dei problemi di rete"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

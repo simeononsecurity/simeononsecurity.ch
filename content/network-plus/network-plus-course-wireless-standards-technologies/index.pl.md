@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: standardy Wi-Fi i planowanie kanałów"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009."
-genre: ["Technologia", "Tworzenie sieci", "Sieć bezprzewodowa", "Egzamin certyfikacyjny", "CompTIA Network+", "Szkolenie IT", "Certyfikacja IT", "Standardy bezprzewodowe", "Technologie bezprzewodowe", "Technologia informacyjna"]
-tags: ["CompTIA Network Plus", "Egzamin certyfikacyjny Network+", "Standardy bezprzewodowe", "Technologie bezprzewodowe", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Częstotliwości", "Zasięg", "Łączenie kanałów", "Typy anten", "Standardy szyfrowania", "Konfiguracje SSID", "Sieć bezprzewodowa", "Egzamin z sieci bezprzewodowej", "Szkolenie w zakresie sieci bezprzewodowych", "Certyfikacja sieci bezprzewodowej", "Technologia sieci bezprzewodowej", "Bezpieczeństwo sieci bezprzewodowej", "Wydajność sieci bezprzewodowej", "Protokoły sieci bezprzewodowych", "Konfiguracja sieci bezprzewodowej", "Rozwiązywanie problemów z siecią bezprzewodową", "Najlepsze praktyki dotyczące sieci bezprzewodowych"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Standardy Wi-Fi", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Rysunkowa ilustracja przedstawiająca różne urządzenia i sygnały sieci bezprzewodowej."
 coverCaption: "Uwolnij moc sieci bezprzewodowych"
+archive-genres: ["Egzamin certyfikacyjny", "Sieć bezprzewodowa", "Standardy bezprzewodowe", "Szkolenie IT", "Tworzenie sieci"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Certyfikacja sieci bezprzewodowej", "Częstotliwości", "Egzamin certyfikacyjny Network+", "Egzamin z sieci bezprzewodowej", "Konfiguracja sieci bezprzewodowej", "Konfiguracje SSID", "Najlepsze praktyki dotyczące sieci bezprzewodowych", "Protokoły sieci bezprzewodowych", "Rozwiązywanie problemów z siecią bezprzewodową", "Standardy bezprzewodowe", "Szkolenie w zakresie sieci bezprzewodowych", "Technologia sieci bezprzewodowej", "Technologie bezprzewodowe", "Typy anten", "Wi-Fi 4", "Wi-Fi 5", "Wydajność sieci bezprzewodowej", "Łączenie kanałów"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

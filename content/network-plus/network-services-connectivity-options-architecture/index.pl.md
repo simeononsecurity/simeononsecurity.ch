@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Diagnozuj awarie dzierżaw DHCP i negatywne odpowiedzi DNS w pamięci podręcznej. Sprawdzaj DNSSEC i źródła czasu z NTS."
-genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
-tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Usługi sieciowe", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "Rysunkowa ilustracja przedstawiająca różne komponenty sieci i opcje łączności w chmurze"
 coverCaption: "Odblokuj moc usług sieciowych i łączności w chmurze"
+archive-genres: ["DHCP", "NTP", "Tworzenie sieci", "Usługi sieciowe", "Wymiana danych"]
+archive-tags: ["Architektura kręgosłupa i liści", "Architektura sieci korporacyjnej", "Architektura sieci typu spine i leaf", "Architektura trójwarstwowa", "architektura", "Fibre Channel over Ethernet", "iSCSI", "kolokacja", "koncepcje chmury", "Lokalne centrum danych", "NTP", "oddział", "odkrywanie DHCP", "Opcje łączności w chmurze", "opcje łączności", "przepływy ruchu", "rodzaje sieci pamięci masowej", "sieci definiowane programowo", "sieci pamięci masowej", "sieć centrum danych", "sieć korporacyjna", "synchronizacja czasu w sieci", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Zrozumienie DNS", "łączność w chmurze dla oddziałów"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: selección de rutas y conmutación de la puerta de enlace · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compara la preferencia de rutas, el prefijo más largo y la conmutación de la puerta de enlace. Verifica OSPF para N10-009. Verifica las colas de QoS."
-genre: ["Tecnología", "Red", "Enrutamiento", "Protocolos de red", "Gestión de redes", "Enrutamiento dinámico", "Enrutamiento estático", "Gestión del ancho de banda", "Calidad del servicio", "Dispositivos de red"]
-tags: ["tecnologías de enrutamiento", "protocolos de enrutamiento dinámico", "RIP", "OSPF", "EIGRP", "BGP", "estado del enlace", "vector distancia", "protocolos de encaminamiento híbridos", "enrutamiento estático", "rutas por defecto", "distancia administrativa", "ruta exterior", "enrutamiento interior", "tiempo de vivir", "gestión del ancho de banda", "moldeado del tráfico", "calidad del servicio", "dispositivos de red", "routers", "interruptores", "cortafuegos", "balanceadores de carga", "puntos de acceso", "optimización de la red", "rendimiento de la red", "seguridad de la red", "arquitectura de red", "tráfico de red"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Enrutamiento", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Ilustración de dispositivos de red interconectados con flujo de datos entre ellos."
 coverCaption: "Navegando por la autopista digital: Optimizar el enrutamiento de red para obtener el máximo rendimiento"
+archive-genres: ["Calidad del servicio", "Enrutamiento dinámico", "Enrutamiento estático", "Enrutamiento", "Gestión del ancho de banda", "Red"]
+archive-tags: ["balanceadores de carga", "BGP", "distancia administrativa", "EIGRP", "enrutamiento estático", "enrutamiento interior", "estado del enlace", "gestión del ancho de banda", "interruptores", "moldeado del tráfico", "optimización de la red", "OSPF", "protocolos de encaminamiento híbridos", "protocolos de enrutamiento dinámico", "RIP", "routers", "ruta exterior", "rutas por defecto", "tecnologías de enrutamiento", "tiempo de vivir", "vector distancia"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

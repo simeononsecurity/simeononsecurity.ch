@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: seguridad inalámbrica y acceso de dispositivos IoT"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Practica WPA2, WPA3, PSK, 802.1X y la segmentación de IoT para el Network+ N10-009. Documenta un fallo de laboratorio y verifica la recuperación."
-genre: ["Examen de certificación CompTIA Network Plus", "Seguridad inalámbrica", "Acceso IoT", "Filtrado MAC", "Colocación de la antena", "Niveles de potencia", "Aislamiento de clientes", "Aislamiento de la red de invitados", "Claves compartidas", "EAP", "Geofencing", "Portal cautivo", "Seguridad IoT", "Redes inalámbricas", "Ciberseguridad", "Certificación informática", "Fundamentos de las redes", "Tecnologías de la información", "Aprendizaje en línea", "Desarrollo profesional"]
-tags: ["CompTIA Network Plus", "Curso Red Plus", "Seguridad inalámbrica", "Acceso IoT", "Filtrado MAC", "Colocación de la antena", "Niveles de potencia", "Aislamiento de clientes", "Aislamiento de la red de invitados", "Claves compartidas", "EAP", "Geofencing", "Portal cautivo", "Seguridad IoT", "Redes inalámbricas", "Ciberseguridad", "Certificación informática", "Fundamentos de las redes", "Aprendizaje en línea", "Desarrollo profesional", "Seguridad de redes inalámbricas", "Tecnología inalámbrica", "Buenas prácticas de seguridad de redes", "Seguridad de los dispositivos IoT", "Directrices de la FCC", "Medidas de seguridad de la red", "Optimización de redes inalámbricas", "Rendimiento de la red inalámbrica", "Segmentación de redes IoT", "Autenticación de redes inalámbricas"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Seguridad inalámbrica", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "Ilustración animada de un candado que asegura una conexión de red inalámbrica."
 coverCaption: "Libere el poder de las redes inalámbricas seguras y el acceso IoT"
+archive-genres: ["Acceso IoT", "Aislamiento de clientes", "Aislamiento de la red de invitados", "Certificación informática", "Claves compartidas", "Colocación de la antena", "EAP", "Examen de certificación CompTIA Network Plus", "Filtrado MAC", "Geofencing", "Niveles de potencia", "Portal cautivo"]
+archive-tags: ["Acceso IoT", "Aislamiento de la red de invitados", "Autenticación de redes inalámbricas", "Buenas prácticas de seguridad de redes", "Claves compartidas", "Colocación de la antena", "Curso Red Plus", "Directrices de la FCC", "EAP", "Filtrado MAC", "Fundamentos de las redes", "Geofencing", "Niveles de potencia", "Optimización de redes inalámbricas", "Rendimiento de la red inalámbrica", "Segmentación de redes IoT", "Seguridad de los dispositivos IoT"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

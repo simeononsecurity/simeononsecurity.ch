@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: estándares inalámbricos y planificación de canales"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compara los estándares Wi-Fi, las tasas PHY y el rendimiento. Planifica canales y evalúa la itinerancia con mediciones para N10-009."
-genre: ["Tecnología", "Red", "Redes inalámbricas", "Examen de certificación", "CompTIA Network+", "Formación en TI", "Certificación informática", "Normas inalámbricas", "Tecnologías inalámbricas", "Tecnologías de la información"]
-tags: ["CompTIA Network Plus", "Examen de certificación Network", "Normas inalámbricas", "Tecnologías inalámbricas", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frecuencias", "Gama", "Vinculación de canales", "Tipos de antena", "Normas de cifrado", "Configuraciones SSID", "Redes inalámbricas", "Examen de redes inalámbricas", "Formación sobre redes inalámbricas", "Certificación de redes inalámbricas", "Tecnología de redes inalámbricas", "Seguridad de redes inalámbricas", "Rendimiento de la red inalámbrica", "Protocolos de redes inalámbricas", "Configuración de la red inalámbrica", "Resolución de problemas de redes inalámbricas", "Buenas prácticas para redes inalámbricas"]
+genre: ["CompTIA Network+", "N10-009", "Redes informáticas", "Curso de certificación"]
+tags: ["CompTIA Network+", "N10-009", "Estándares inalámbricos", "Laboratorio de redes", "Diagnóstico de problemas de red", "Preparación para el examen"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Ilustración de dibujos animados que muestra diferentes dispositivos y señales de redes inalámbricas."
 coverCaption: "Libere el poder de las redes inalámbricas"
+archive-genres: ["Certificación informática", "Examen de certificación", "Normas inalámbricas", "Red", "Tecnologías inalámbricas"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Buenas prácticas para redes inalámbricas", "Certificación de redes inalámbricas", "Configuraciones SSID", "Configuración de la red inalámbrica", "Examen de certificación Network", "Examen de redes inalámbricas", "Formación sobre redes inalámbricas", "Frecuencias", "Gama", "Normas de cifrado", "Normas inalámbricas", "Protocolos de redes inalámbricas", "Rendimiento de la red inalámbrica", "Resolución de problemas de redes inalámbricas", "Tecnología de redes inalámbricas", "Tecnologías inalámbricas", "Tipos de antena", "Vinculación de canales", "Wi-Fi 4", "Wi-Fi 5"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

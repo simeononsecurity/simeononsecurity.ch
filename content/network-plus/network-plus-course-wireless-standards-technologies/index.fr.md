@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009 : normes Wi-Fi et planification des canaux"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comparez les normes Wi-Fi, les débits PHY et le débit mesuré. Planifiez les canaux et évaluez l’itinérance à partir de mesures pour N10-009."
-genre: ["Technologie", "Mise en réseau", "Réseau sans fil", "Examen de certification", "CompTIA Network+", "Formation informatique", "Certification informatique", "Normes sans fil", "Technologies sans fil", "Technologie de l'information"]
-tags: ["CompTIA Network Plus", "Examen de certification Network+", "Normes sans fil", "Technologies sans fil", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Fréquences", "Range", "Collage des canaux", "Types d'antennes", "Normes de cryptage", "Configurations SSID", "Réseau sans fil", "Examen sur les réseaux sans fil", "Formation sur les réseaux sans fil", "Certification des réseaux sans fil", "Technologie des réseaux sans fil", "Sécurité des réseaux sans fil", "Performance des réseaux sans fil", "Protocoles de réseaux sans fil", "Configuration du réseau sans fil", "Dépannage des réseaux sans fil", "Meilleures pratiques pour les réseaux sans fil"]
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "Normes Wi-Fi", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Illustration de bande dessinée présentant différents dispositifs et signaux de réseaux sans fil."
 coverCaption: "Libérer la puissance des réseaux sans fil"
+archive-genres: ["Examen de certification", "Mise en réseau", "Normes sans fil", "Réseau sans fil", "Technologie de l'information", "Technologies sans fil"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Certification des réseaux sans fil", "Collage des canaux", "Configuration du réseau sans fil", "Configurations SSID", "Dépannage des réseaux sans fil", "Examen de certification Network+", "Examen sur les réseaux sans fil", "Formation sur les réseaux sans fil", "Fréquences", "Meilleures pratiques pour les réseaux sans fil", "Normes sans fil", "Performance des réseaux sans fil", "Protocoles de réseaux sans fil", "Range", "Technologie des réseaux sans fil", "Technologies sans fil", "Types d'antennes", "Wi-Fi 4", "Wi-Fi 5"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

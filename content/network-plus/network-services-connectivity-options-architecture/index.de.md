@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Prüfe DHCP-Leasefehler, negative DNS-Cacheantworten, DNSSEC über verschlüsseltes DNS und Zeitquellen mit NTS."
-genre: ["Technologie", "Vernetzung", "Konnektivität", "Datenaustausch", "Netzarchitektur", "Cloud Computing", "Netzdienste", "DNS", "DHCP", "NTP"]
-tags: ["Netzdienste", "Konnektivitätsoptionen", "Architektur", "DHCP", "DNS", "NTP", "Unternehmensnetzwerk", "Netzwerk des Rechenzentrums", "Cloud-Konzepte", "Konnektivität", "dreistufige Architektur", "Software-definiertes Netzwerk", "Wirbelsäule und Blattarchitektur", "Verkehrsströme", "Zweigstelle", "On-Premises Datacenter", "Kolokation", "Storage Area Networks", "Fibre Channel über Ethernet", "iSCSI", "DHCP erforschen", "DNS verstehen", "Netzwerk-Zeitsynchronisation", "Unternehmensnetzarchitektur", "Cloud-Konnektivitätsoptionen", "dreistufige Netzarchitektur", "Vorteile von Software-definierten Netzwerken", "Architektur des Wirbelsäulen- und Blattnetzes", "Cloud-Konnektivität für Zweigstellen", "Arten von Speichernetzwerken"]
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "Netzwerkdienste", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
 coverAlt: "Eine Cartoon-Illustration, die verschiedene Netzwerkkomponenten und Cloud-Konnektivitätsoptionen zeigt"
 coverCaption: "Erschließen Sie das Potenzial von Netzwerkdiensten und Cloud-Konnektivität"
+archive-genres: ["Datenaustausch", "DHCP", "Netzdienste", "NTP", "Vernetzung"]
+archive-tags: ["Architektur des Wirbelsäulen- und Blattnetzes", "Architektur", "Arten von Speichernetzwerken", "Cloud-Konnektivität für Zweigstellen", "Cloud-Konnektivitätsoptionen", "Cloud-Konzepte", "DHCP erforschen", "DNS verstehen", "dreistufige Architektur", "dreistufige Netzarchitektur", "Fibre Channel über Ethernet", "iSCSI", "Kolokation", "Konnektivitätsoptionen", "Netzdienste", "Netzwerk des Rechenzentrums", "Netzwerk-Zeitsynchronisation", "NTP", "On-Premises Datacenter", "Software-definiertes Netzwerk", "Storage Area Networks", "Unternehmensnetzarchitektur", "Unternehmensnetzwerk", "Verkehrsströme", "Vorteile von Software-definierten Netzwerken", "Wirbelsäule und Blattarchitektur", "Zweigstelle"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

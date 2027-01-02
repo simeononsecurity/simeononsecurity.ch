@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: securitatea rețelelor fără fir și accesul dispozitivelor IoT"
 date: 2023-07-24
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Exersează WPA2, WPA3, PSK, 802.1X și segmentarea IoT pentru Network+ N10-009. Documentează o defecțiune în laborator și verifică restabilirea serviciului."
-genre: ["CompTIA Network Plus Examen de certificare", "Securitate fără fir", "Acces IoT", "Filtrarea MAC", "Amplasarea antenei", "Niveluri de putere", "Izolație pentru clienți", "Izolarea rețelei de oaspeți", "Chei preîmpărțite", "EAP", "Geofencing", "Portal captiv", "Securitatea IoT", "Rețele fără fir", "Securitatea cibernetică", "Certificare IT", "Fundamentele rețelelor", "Tehnologia informației", "Învățare online", "Dezvoltare profesională"]
-tags: ["CompTIA Network Plus", "Rețea Plus Curs", "Securitate fără fir", "Acces IoT", "Filtrarea MAC", "Amplasarea antenei", "Niveluri de putere", "Izolație pentru clienți", "Izolarea rețelei de oaspeți", "Chei preîmpărțite", "EAP", "Geofencing", "Portal captiv", "Securitatea IoT", "Rețele fără fir", "Securitatea cibernetică", "Certificare IT", "Fundamentele rețelelor", "Învățare online", "Dezvoltare profesională", "Securitatea rețelelor fără fir", "Tehnologie fără fir", "Cele mai bune practici de securitate a rețelei", "Securitatea dispozitivelor IoT", "Orientări FCC", "Măsuri de securitate a rețelei", "Optimizarea rețelelor fără fir", "Performanța rețelei wireless", "Segmentarea rețelei IoT", "Autentificarea rețelei fără fir"]
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "Securitate Wi-Fi", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: "/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp"
 coverAlt: "O ilustrație de desen animat a unei încuietoare care securizează o conexiune de rețea fără fir."
 coverCaption: "Eliberați puterea rețelelor wireless securizate și a accesului IoT"
+archive-genres: ["Acces IoT", "Amplasarea antenei", "Chei preîmpărțite", "CompTIA Network Plus Examen de certificare", "EAP", "Filtrarea MAC", "Geofencing", "Izolarea rețelei de oaspeți", "Izolație pentru clienți", "Niveluri de putere", "Portal captiv", "Rețele fără fir", "Securitate fără fir"]
+archive-tags: ["Acces IoT", "Amplasarea antenei", "Autentificarea rețelei fără fir", "Cele mai bune practici de securitate a rețelei", "Chei preîmpărțite", "EAP", "Filtrarea MAC", "Geofencing", "Izolarea rețelei de oaspeți", "Izolație pentru clienți", "Niveluri de putere", "Optimizarea rețelelor fără fir", "Orientări FCC", "Performanța rețelei wireless", "Rețea Plus Curs", "Securitate fără fir", "Segmentarea rețelei IoT", "Tehnologie fără fir"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

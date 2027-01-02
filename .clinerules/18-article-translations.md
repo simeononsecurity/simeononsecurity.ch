@@ -232,6 +232,19 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
   the natural term URL when templates construct links from the term name.
   Check the redirect match, tag index link, archive members, pagination and
   RSS. Compare the full native taxonomy graph for collisions.
+- For a course taxonomy alignment that would otherwise remove a public term,
+  retain each historical value as `archive-tags` or `archive-genres` on its
+  original members. Keep the localized `tags` and `genre` arrays aligned with
+  English. Preserve the native archive URL, ordered members, pagination and RSS
+  in the pinned production render. Add a row in `data/course_archive_terms.yaml`
+  only when Hugo generates a different URL or a title needs exact casing.
+  Compare both native term sets for duplicate public routes before integration.
+  Keep each coupled migration together when different articles share the same
+  retiring term.
+- When a shared archive loses enough members to retire a numbered page, check
+  the configured page size and URL pattern. Add an exact non-forced locale-host
+  redirect from each retired page to the last surviving page. Verify the
+  destination renders and the rule leaves any real file at the old URL eligible.
 
 ### Terms, acronyms and meaning
 

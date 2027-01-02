@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009：Wi-Fi 标准与信道规划"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "比较 Wi-Fi 标准、PHY 速率和实测吞吐量。根据测量数据规划信道并核查漫游，准备 N10-009 考试。"
-genre: ["技术", "联网", "无线网络", "认证考试", "CompTIA Network+", "IT 培训", "IT 认证", "无线标准", "无线技术", "信息技术"]
-tags: ["CompTIA Network Plus", "Network+ 认证考试", "无线标准", "无线技术", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "频率", "范围", "通道粘接", "天线类型", "加密标准", "SSID 配置", "无线网络", "无线网络考试", "无线网络培训", "无线网络认证", "无线网络技术", "无线网络安全", "无线网络性能", "无线网络协议", "无线网络配置", "无线网络故障排除", "无线网络最佳实践"]
+genre: ["CompTIA Network+", "N10-009", "计算机网络", "认证课程"]
+tags: ["CompTIA Network+", "N10-009", "无线网络标准", "网络实验", "网络故障排除", "备考"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "一幅卡通插图展示了不同的无线网络设备和信号。"
 coverCaption: "释放无线网络的力量"
+archive-genres: ["无线标准", "联网", "认证考试"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Network+ 认证考试", "SSID 配置", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "天线类型", "无线标准", "无线网络协议", "无线网络培训", "无线网络性能", "无线网络技术", "无线网络故障排除", "无线网络最佳实践", "无线网络考试", "无线网络认证", "无线网络配置", "范围", "通道粘接"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

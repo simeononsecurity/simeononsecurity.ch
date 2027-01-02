@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Prüfe Gateways und vergleiche LLDP-Daten an beiden Enden einer Switch-Verbindung mit dem Verkabelungsplan."
-genre:
-- Netzwerke
-- Netzwerk-Tools
-- Kommandozeilen-Dienstprogramme
-- Netzwerk-Fehlerbehebung
-- CompTIA Network+ Zertifizierung
-- Netzwerkmanagement
-- Netzwerkkonfiguration
-- WiFi-Analyse
-- Paket-Erfassung
-- Bandbreitentest
-tags:
-- Network Plus Zertifizierung
-- Netzwerk-Software-Tools
-- Kommandozeilen-Tools
-- WiFi-Analyzer
-- Protokoll-Analyzer
-- Bandbreiten-Geschwindigkeitstester
-- Portscanner
-- iperf
-- NetFlow-Analyzer
-- TFTP-Server
-- Terminal-Emulator
-- IP-Scanner
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Gerätekonfiguration
-- Routing-Tabellen
-- Dokumentation und Schulung
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "Netzwerkwerkzeuge", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Eine ansprechende Illustration im Cartoon-Stil zeigt einen Netzwerkprofi, der selbstbewusst verschiedene Tools und Befehle verwendet, um ein Netzwerk zu beheben.
 coverCaption: Stärken Sie Ihre Fähigkeiten zur Netzwerk-Fehlerbehebung!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Bandbreitentest", "CompTIA Network+ Zertifizierung", "Kommandozeilen-Dienstprogramme", "Netzwerk-Tools", "Netzwerkkonfiguration", "Paket-Erfassung", "WiFi-Analyse"]
+archive-tags: ["arp", "Bandbreiten-Geschwindigkeitstester", "Dokumentation und Schulung", "Gerätekonfiguration", "hostname", "IP-Scanner", "ipconfig", "iperf", "Kommandozeilen-Tools", "NetFlow-Analyzer", "netstat", "Network Plus Zertifizierung", "Netzwerk-Software-Tools", "nslookup", "ping", "Protokoll-Analyzer", "route", "Routing-Tabellen", "show config", "show interface", "show route", "Terminal-Emulator", "TFTP-Server", "traceroute", "WiFi-Analyzer"]
 ---
 
 {{< section-alias "hier-klicken-um-zur-network-plus-kursseite-zurückzukehren" >}}

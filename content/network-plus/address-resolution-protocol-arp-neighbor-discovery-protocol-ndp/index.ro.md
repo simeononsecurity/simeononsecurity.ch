@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Compară asocierile ARP statice și din DHCP. Verifică revenirea IPv6 cu captura de pachete și starea interfeței."
-genre:
-- Tehnologie
-- Rețelistică
-- Protocoale
-- Certificare Network+
-- Depanare
-- Securitatea Rețelei
-- IPv4
-- IPv6
-- Comunicare în Rețea
-- Rezolvarea Adreselor
-tags:
-- ARP
-- Protocolul de Rezolvare a Adreselor
-- Protocolul de Descoperire a Vecinilor
-- NDP
-- Adresă IP
-- Adresă MAC
-- comunicare în rețea
-- depanare
-- optimizarea rețelei
-- securitatea rețelei
-- IPv4
-- IPv6
-- protocoale de rețea
-- rezolvarea adreselor
-- administratorii de rețea
-- certificarea CompTIA Network+
-- dispozitive de rețea
-- cache ARP
-- falsificare ARP
-- mesaje NDP
-- Anunț Router
-- Solicitare Vecin
-- Anunț Vecin
-- Solicitare Router
-- analiza traficului de rețea
-- actualizări firmware
-- performanța rețelei
-- conectivitatea rețelei
-- Rezolvarea adreselor IP în adrese MAC
-- Explicarea Protocolului de Descoperire a Vecinilor
-- Depanarea problemelor ARP și NDP
-- Protocoale de comunicare în rețea
-- Optimizarea performanței rețelei
-- Îmbunătățirea securității rețelei
-- Configurarea rețelei IPv6
-- Golirea cache-ului ARP
-- Detectarea falsificării ARP
-- Analiza traficului de rețea
+genre: ["CompTIA Network+", "N10-009", "Rețele de calculatoare", "Curs de certificare"]
+tags: ["CompTIA Network+", "N10-009", "ARP și NDP", "Laborator de rețele", "Depanare de rețea", "Pregătire pentru examen"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: O ilustrație simbolică care prezintă conexiunea fără întreruperi între protocoalele ARP și NDP.
 coverCaption: 'Dezvăluie Puterea ARP și NDP: Construirea unei Comunicări de Rețea Fiabile.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Certificare Network+", "Rezolvarea Adreselor"]
+archive-tags: ["actualizări firmware", "administratorii de rețea", "Anunț Router", "Anunț Vecin", "ARP", "cache ARP", "certificarea CompTIA Network+", "conectivitatea rețelei", "Configurarea rețelei IPv6", "Depanarea problemelor ARP și NDP", "Detectarea falsificării ARP", "Explicarea Protocolului de Descoperire a Vecinilor", "falsificare ARP", "Golirea cache-ului ARP", "mesaje NDP", "NDP", "Protocoale de comunicare în rețea", "Protocolul de Descoperire a Vecinilor", "Protocolul de Rezolvare a Adreselor", "Rezolvarea adreselor IP în adrese MAC", "rezolvarea adreselor", "Solicitare Router", "Solicitare Vecin"]
 ---
 
 {{< section-alias "click-aici-pentru-a-reveni-la-pagina-cursului-network-plus" >}}

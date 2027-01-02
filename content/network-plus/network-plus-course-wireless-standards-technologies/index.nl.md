@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: wifi-standaarden en kanaalplanning"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergelijk wifi-standaarden, PHY-snelheden en gemeten doorvoer. Plan kanalen en beoordeel roaming met meetgegevens voor N10-009."
-genre: ["Technologie", "Netwerken", "Draadloze netwerken", "Certificeringsexamen", "CompTIA Netwerk+", "IT-opleiding", "IT-certificering", "Draadloze standaarden", "Draadloze technologieën", "Informatie Technologie"]
-tags: ["CompTIA Netwerk Plus", "Netwerk+ Certificeringsexamen", "Draadloze standaarden", "Draadloze technologieën", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenties", "Bereik", "Kanaalverbinding", "Typen antennes", "Encryptienormen", "SSID-configuraties", "Draadloze netwerken", "Examen draadloos netwerk", "Draadloze netwerk training", "Certificering draadloos netwerk", "Draadloze netwerktechnologie", "Draadloze netwerkbeveiliging", "Draadloze netwerkprestaties", "Protocollen voor draadloze netwerken", "Configuratie draadloos netwerk", "Problemen met draadloze netwerken oplossen", "Beste praktijken voor draadloze netwerken"]
+genre: ["CompTIA Network+", "N10-009", "Computernetwerken", "Certificeringscursus"]
+tags: ["CompTIA Network+", "N10-009", "Wifi-standaarden", "Netwerkpracticum", "Netwerkproblemen oplossen", "Examenvoorbereiding"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Een cartoonillustratie met verschillende draadloze netwerkapparaten en -signalen."
 coverCaption: "Ontketen de kracht van draadloze netwerken"
+archive-genres: ["Certificeringsexamen", "CompTIA Netwerk+", "Draadloze standaarden", "Draadloze technologieën", "Informatie Technologie", "IT-opleiding"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Bereik", "Beste praktijken voor draadloze netwerken", "Certificering draadloos netwerk", "Configuratie draadloos netwerk", "Draadloze netwerk training", "Draadloze netwerkprestaties", "Draadloze netwerktechnologie", "Draadloze standaarden", "Draadloze technologieën", "Encryptienormen", "Examen draadloos netwerk", "Frequenties", "Kanaalverbinding", "Netwerk+ Certificeringsexamen", "Problemen met draadloze netwerken oplossen", "Protocollen voor draadloze netwerken", "SSID-configuraties", "Typen antennes", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

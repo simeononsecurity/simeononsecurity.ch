@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009 : choix des routes et basculement de passerelle · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comparez la préférence des routes, le préfixe le plus long et le basculement de passerelle. Vérifiez OSPF pour N10-009. Vérifiez les files QoS."
-genre: ["Technologie", "Mise en réseau", "Routage", "Protocoles de réseau", "Gestion du réseau", "Routage dynamique", "Routage statique", "Gestion de la bande passante", "Qualité du service", "Dispositifs de réseau"]
-tags: ["technologies de routage", "les protocoles de routage dynamique", "RIP", "OSPF", "EIGRP", "BGP", "état du lien", "vecteur de distance", "protocoles de routage hybrides", "routage statique", "routes par défaut", "distance administrative", "routage extérieur", "routage intérieur", "le temps de vivre", "gestion de la bande passante", "mise en forme du trafic", "la qualité du service", "dispositifs de réseau", "routeurs", "interrupteurs", "pare-feu", "équilibreurs de charge", "points d'accès", "optimisation du réseau", "performance du réseau", "sécurité des réseaux", "architecture du réseau", "le trafic sur le réseau"]
+genre: ["CompTIA Network+", "N10-009", "Réseaux informatiques", "Cours de certification"]
+tags: ["CompTIA Network+", "N10-009", "Routage", "laboratoire réseau", "dépannage réseau", "préparation à l’examen"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Illustration de dispositifs de réseau interconnectés entre lesquels circulent des données."
 coverCaption: "Naviguer sur l'autoroute numérique : Optimiser le routage des réseaux pour des performances maximales"
+archive-genres: ["Dispositifs de réseau", "Gestion de la bande passante", "Gestion du réseau", "Mise en réseau", "Qualité du service", "Routage dynamique", "Routage statique", "Routage"]
+archive-tags: ["BGP", "distance administrative", "EIGRP", "gestion de la bande passante", "interrupteurs", "la qualité du service", "le temps de vivre", "le trafic sur le réseau", "les protocoles de routage dynamique", "mise en forme du trafic", "OSPF", "protocoles de routage hybrides", "RIP", "routage extérieur", "routage intérieur", "routage statique", "routes par défaut", "technologies de routage", "vecteur de distance", "équilibreurs de charge", "état du lien"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

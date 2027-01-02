@@ -1,0 +1,96 @@
+# Terms whose generated archive title or URL differs from the original.
+ar:
+  - {"path": "archive-genres/شهادة-comptia-network+", "title": "شهادة CompTIA Network+", "url": "/genre/شهادة-comptia-network+/"}
+  - {"path": "archive-genres/شهادة-network+", "title": "شهادة Network+", "url": "/genre/شهادة-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/شهادة-comptia-network+", "title": "شهادة CompTIA Network+", "url": "/tags/شهادة-comptia-network+/"}
+bn:
+  - {"path": "archive-genres/comptia-network+-সার্টিফিকেশন", "title": "CompTIA Network+ সার্টিফিকেশন", "url": "/genre/comptia-network+-সার্টিফিকেশন/"}
+  - {"path": "archive-genres/নেটওয়ার্ক+-সার্টিফিকেশন", "title": "নেটওয়ার্ক+ সার্টিফিকেশন", "url": "/genre/নেটওয়ার্ক+-সার্টিফিকেশন/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-নেটওয়ার্ক+-সার্টিফিকেশন", "title": "CompTIA নেটওয়ার্ক+ সার্টিফিকেশন", "url": "/tags/comptia-নেটওয়ার্ক+-সার্টিফিকেশন/"}
+ca:
+  - {"path": "archive-genres/certificació-comptia-network+", "title": "Certificació CompTIA Network+", "url": "/genre/certificació-comptia-network+/"}
+  - {"path": "archive-genres/certificació-network+", "title": "Certificació Network+", "url": "/genre/certificació-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certificació-comptia-network+", "title": "Certificació CompTIA Network+", "url": "/tags/certificació-comptia-network+/"}
+de:
+  - {"path": "archive-genres/comptia-network+-zertifizierung", "title": "CompTIA Network+ Zertifizierung", "url": "/genre/comptia-network+-zertifizierung/"}
+  - {"path": "archive-genres/network+-zertifizierung", "title": "Network+ Zertifizierung", "url": "/genre/network+-zertifizierung/"}
+  - {"path": "archive-tags/architektur-des-wirbelsäulen--und-blattnetzes", "title": "Architektur Des Wirbelsäulen- Und Blattnetzes", "url": "/tags/architektur-des-wirbelsäulen--und-blattnetzes/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-network+-zertifizierung", "title": "CompTIA Network+ Zertifizierung", "url": "/tags/comptia-network+-zertifizierung/"}
+  - {"path": "archive-tags/fehlerbehebung-bei-arp--und-ndp-problemen", "title": "Fehlerbehebung Bei ARP- Und NDP-Problemen", "url": "/tags/fehlerbehebung-bei-arp--und-ndp-problemen/"}
+  - {"path": "archive-tags/network+-zertifizierungsprüfung", "title": "Network+ Zertifizierungsprüfung", "url": "/tags/network+-zertifizierungsprüfung/"}
+es:
+  - {"path": "archive-genres/certificación-comptia-network+", "title": "Certificación CompTIA Network+", "url": "/genre/certificación-comptia-network+/"}
+  - {"path": "archive-genres/certificación-network+", "title": "Certificación Network+", "url": "/genre/certificación-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certificación-comptia-network+", "title": "Certificación CompTIA Network+", "url": "/tags/certificación-comptia-network+/"}
+fr:
+  - {"path": "archive-genres/certification-comptia-network+", "title": "Certification CompTIA Network+", "url": "/genre/certification-comptia-network+/"}
+  - {"path": "archive-genres/certification-network+", "title": "Certification Network+", "url": "/genre/certification-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certification-comptia-network+", "title": "Certification CompTIA Network+", "url": "/tags/certification-comptia-network+/"}
+  - {"path": "archive-tags/examen-de-certification-network+", "title": "Examen De Certification Network+", "url": "/tags/examen-de-certification-network+/"}
+hi:
+  - {"path": "archive-genres/comptia-network+-सर्टिफिकेशन", "title": "CompTIA Network+ सर्टिफिकेशन", "url": "/genre/comptia-network+-सर्टिफिकेशन/"}
+  - {"path": "archive-genres/network+-प्रमाणन", "title": "Network+ प्रमाणन", "url": "/genre/network+-प्रमाणन/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-network+-प्रमाणन", "title": "CompTIA Network+ प्रमाणन", "url": "/tags/comptia-network+-प्रमाणन/"}
+it:
+  - {"path": "archive-genres/certificazione-comptia-network+", "title": "Certificazione CompTIA Network+", "url": "/genre/certificazione-comptia-network+/"}
+  - {"path": "archive-genres/certificazione-network+", "title": "Certificazione Network+", "url": "/genre/certificazione-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certificazione-comptia-network+", "title": "Certificazione CompTIA Network+", "url": "/tags/certificazione-comptia-network+/"}
+  - {"path": "archive-tags/esame-di-certificazione-network+", "title": "Esame Di Certificazione Network+", "url": "/tags/esame-di-certificazione-network+/"}
+ja:
+  - {"path": "archive-genres/comptia-network+認定", "title": "CompTIA Network+認定", "url": "/genre/comptia-network+認定/"}
+  - {"path": "archive-genres/network+-認定", "title": "Network+ 認定", "url": "/genre/network+-認定/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-network+-認定", "title": "CompTIA Network+ 認定", "url": "/tags/comptia-network+-認定/"}
+  - {"path": "archive-tags/network+認定試験", "title": "Network+認定試験", "url": "/tags/network+認定試験/"}
+nl:
+  - {"path": "archive-genres/comptia-netwerk+", "title": "CompTIA Netwerk+", "url": "/genre/comptia-netwerk+/"}
+  - {"path": "archive-genres/comptia-network+-certificering", "title": "CompTIA Network+ Certificering", "url": "/genre/comptia-network+-certificering/"}
+  - {"path": "archive-genres/network+-certificering", "title": "Network+ Certificering", "url": "/genre/network+-certificering/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-network+-certificering", "title": "CompTIA Network+ Certificering", "url": "/tags/comptia-network+-certificering/"}
+  - {"path": "archive-tags/netwerk+-certificeringsexamen", "title": "Netwerk+ Certificeringsexamen", "url": "/tags/netwerk+-certificeringsexamen/"}
+  - {"path": "archive-tags/probleemoplossing-van-arp--en-ndp-problemen", "title": "Probleemoplossing Van ARP- En NDP-Problemen", "url": "/tags/probleemoplossing-van-arp--en-ndp-problemen/"}
+  - {"path": "archive-tags/ruggengraat--en-bladnetwerkarchitectuur", "title": "Ruggengraat- En Bladnetwerkarchitectuur", "url": "/tags/ruggengraat--en-bladnetwerkarchitectuur/"}
+pa:
+  - {"path": "archive-genres/comptia-network+-ਸਰਟੀਫਿਕੇਸ਼ਨ", "title": "CompTIA Network+ ਸਰਟੀਫਿਕੇਸ਼ਨ", "url": "/genre/comptia-network+-ਸਰਟੀਫਿਕੇਸ਼ਨ/"}
+  - {"path": "archive-genres/ਨੈੱਟਵਰਕ+-ਸਰਟੀਫਿਕੇਸ਼ਨ", "title": "ਨੈੱਟਵਰਕ+ ਸਰਟੀਫਿਕੇਸ਼ਨ", "url": "/genre/ਨੈੱਟਵਰਕ+-ਸਰਟੀਫਿਕੇਸ਼ਨ/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-ਨੈੱਟਵਰਕ+-ਸਰਟੀਫਿਕੇਸ਼ਨ", "title": "CompTIA ਨੈੱਟਵਰਕ+ ਸਰਟੀਫਿਕੇਸ਼ਨ", "url": "/tags/comptia-ਨੈੱਟਵਰਕ+-ਸਰਟੀਫਿਕੇਸ਼ਨ/"}
+pl:
+  - {"path": "archive-genres/certyfikacja-network+", "title": "Certyfikacja Network+", "url": "/genre/certyfikacja-network+/"}
+  - {"path": "archive-genres/certyfikat-comptia-network+", "title": "Certyfikat CompTIA Network+", "url": "/genre/certyfikat-comptia-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certyfikacja-comptia-network+", "title": "Certyfikacja CompTIA Network+", "url": "/tags/certyfikacja-comptia-network+/"}
+  - {"path": "archive-tags/egzamin-certyfikacyjny-network+", "title": "Egzamin Certyfikacyjny Network+", "url": "/tags/egzamin-certyfikacyjny-network+/"}
+pt:
+  - {"path": "archive-genres/certificação-comptia-network+", "title": "Certificação CompTIA Network+", "url": "/genre/certificação-comptia-network+/"}
+  - {"path": "archive-genres/certificação-network+", "title": "Certificação Network+", "url": "/genre/certificação-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certificação-comptia-network+", "title": "Certificação CompTIA Network+", "url": "/tags/certificação-comptia-network+/"}
+ro:
+  - {"path": "archive-genres/certificare-comptia-network+", "title": "Certificare CompTIA Network+", "url": "/genre/certificare-comptia-network+/"}
+  - {"path": "archive-genres/certificare-network+", "title": "Certificare Network+", "url": "/genre/certificare-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/certificarea-comptia-network+", "title": "Certificarea CompTIA Network+", "url": "/tags/certificarea-comptia-network+/"}
+  - {"path": "archive-tags/network+-examen-de-certificare", "title": "Network+ Examen De Certificare", "url": "/tags/network+-examen-de-certificare/"}
+ru:
+  - {"path": "archive-genres/сертификация-comptia-network+", "title": "Сертификация CompTIA Network+", "url": "/genre/сертификация-comptia-network+/"}
+  - {"path": "archive-genres/сертификация-network+", "title": "Сертификация Network+", "url": "/genre/сертификация-network+/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/сертификационный-экзамен-network+", "title": "Сертификационный Экзамен Network+", "url": "/tags/сертификационный-экзамен-network+/"}
+  - {"path": "archive-tags/сертификация-comptia-network+", "title": "Сертификация CompTIA Network+", "url": "/tags/сертификация-comptia-network+/"}
+zh:
+  - {"path": "archive-genres/comptia-network+认证", "title": "CompTIA Network+认证", "url": "/genre/comptia-network+认证/"}
+  - {"path": "archive-genres/network+-认证", "title": "Network+ 认证", "url": "/genre/network+-认证/"}
+  - {"path": "archive-tags/arp", "title": "ARP", "url": "/tags/arp/"}
+  - {"path": "archive-tags/comptia-network+-认证", "title": "CompTIA Network+ 认证", "url": "/tags/comptia-network+-认证/"}
+  - {"path": "archive-tags/network+-认证考试", "title": "Network+ 认证考试", "url": "/tags/network+-认证考试/"}
+  - {"path": "archive-tags/网络+认证", "title": "网络+认证", "url": "/tags/网络+认证/"}

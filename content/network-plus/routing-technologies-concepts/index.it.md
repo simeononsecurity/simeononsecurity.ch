@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: selezione delle rotte e commutazione del gateway · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Confronta preferenza, prefisso più lungo e commutazione del gateway per N10-009. Verifica OSPF e l’inoltro in laboratorio. Verifica le code QoS."
-genre: ["Tecnologia", "Collegamento in rete", "Instradamento", "Protocolli di rete", "Gestione della rete", "Instradamento dinamico", "Instradamento statico", "Gestione della larghezza di banda", "Qualità del servizio", "Dispositivi di rete"]
-tags: ["tecnologie di routing", "protocolli di routing dinamico", "RIP", "OSPF", "EIGRP", "BGP", "stato del collegamento", "vettore distanza", "protocolli di routing ibridi", "instradamento statico", "percorsi predefiniti", "distanza amministrativa", "percorso esterno", "instradamento interno", "tempo di vivere", "Gestione della larghezza di banda", "Modellamento del traffico", "qualità del servizio", "dispositivi di rete", "router", "interruttori", "firewall", "bilanciatori di carico", "punti di accesso", "ottimizzazione della rete", "prestazioni della rete", "sicurezza della rete", "architettura di rete", "traffico di rete"]
+genre: ["CompTIA Network+", "N10-009", "Reti informatiche", "Corso di certificazione"]
+tags: ["CompTIA Network+", "N10-009", "Instradamento", "Laboratorio di reti", "Risoluzione dei problemi di rete", "Preparazione all'esame"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Un'illustrazione di dispositivi di rete interconnessi con dati che scorrono tra loro."
 coverCaption: "Navigare sull'autostrada digitale: Ottimizzare l'instradamento della rete per ottenere le massime prestazioni"
+archive-genres: ["Collegamento in rete", "Gestione della larghezza di banda", "Instradamento dinamico", "Instradamento statico", "Instradamento", "Qualità del servizio"]
+archive-tags: ["BGP", "bilanciatori di carico", "distanza amministrativa", "EIGRP", "Gestione della larghezza di banda", "instradamento interno", "instradamento statico", "interruttori", "Modellamento del traffico", "OSPF", "percorsi predefiniti", "percorso esterno", "protocolli di routing dinamico", "protocolli di routing ibridi", "RIP", "stato del collegamento", "tecnologie di routing", "tempo di vivere", "vettore distanza"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

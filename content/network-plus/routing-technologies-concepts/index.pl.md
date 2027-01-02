@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: wybór tras i przełączanie bramy · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009. Sprawdź kolejki QoS."
-genre: ["Technologia", "Tworzenie sieci", "Routing", "Protokoły sieciowe", "Zarządzanie siecią", "Routing dynamiczny", "Routing statyczny", "Zarządzanie przepustowością", "Jakość usług", "Urządzenia sieciowe"]
-tags: ["technologie routingu", "protokoły routingu dynamicznego", "RIP", "OSPF", "EIGRP", "BGP", "stan łącza", "wektor odległości", "hybrydowe protokoły routingu", "routing statyczny", "trasy domyślne", "odległość administracyjna", "Routing zewnętrzny", "routing wewnętrzny", "czas na życie", "Zarządzanie przepustowością", "kształtowanie ruchu", "jakość usług", "urządzenia sieciowe", "routery", "przełączniki", "firewalle", "load balancery", "punkty dostępu", "optymalizacja sieci", "wydajność sieci", "bezpieczeństwo sieci", "architektura sieci", "ruch sieciowy"]
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "Trasowanie", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
 coverAlt: "Ilustracja połączonych urządzeń sieciowych z danymi przepływającymi między nimi."
 coverCaption: "Nawigacja po cyfrowej autostradzie: Optymalizacja routingu sieci w celu uzyskania najwyższej wydajności"
+archive-genres: ["Jakość usług", "Routing dynamiczny", "Routing statyczny", "Routing", "Tworzenie sieci", "Zarządzanie przepustowością"]
+archive-tags: ["BGP", "czas na życie", "EIGRP", "hybrydowe protokoły routingu", "kształtowanie ruchu", "load balancery", "odległość administracyjna", "OSPF", "protokoły routingu dynamicznego", "punkty dostępu", "RIP", "routing statyczny", "routing wewnętrzny", "Routing zewnętrzny", "stan łącza", "technologie routingu", "trasy domyślne", "wektor odległości", "Zarządzanie przepustowością"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

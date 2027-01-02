@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Porównaj powiązania ARP z DHCP i statyczne. Sprawdź przywrócenie IPv6 na podstawie przechwyconych pakietów i stanu interfejsu."
-genre:
-- Technologia
-- Sieci komputerowe
-- Protokoły
-- Certyfikacja Network+
-- Rozwiązywanie problemów
-- Bezpieczeństwo sieci
-- IPv4
-- IPv6
-- Komunikacja sieciowa
-- Rozwiązywanie adresów
-tags:
-- ARP
-- Protokół Rozwiązywania Adresów
-- Protokół Odkrywania Sąsiadów
-- NDP
-- adres IP
-- adres MAC
-- komunikacja sieciowa
-- rozwiązywanie problemów
-- optymalizacja sieci
-- bezpieczeństwo sieci
-- IPv4
-- IPv6
-- protokoły sieciowe
-- rozwiązywanie adresów
-- administratorzy sieci
-- certyfikacja CompTIA Network+
-- urządzenia sieciowe
-- pamięć podręczna ARP
-- podszywanie się pod ARP
-- wiadomości NDP
-- Reklama Routera
-- Zapytanie Sąsiada
-- Reklama Sąsiada
-- Zapytanie Routera
-- analiza ruchu sieciowego
-- aktualizacje oprogramowania układowego
-- wydajność sieci
-- łączność sieciowa
-- Rozwiązywanie adresów IP na adresy MAC
-- Wyjaśnienie protokołu NDP
-- Rozwiązywanie problemów z ARP i NDP
-- Protokoły komunikacji sieciowej
-- Optymalizacja wydajności sieci
-- Zwiększanie bezpieczeństwa sieci
-- Konfiguracja sieci IPv6
-- Czyszczenie pamięci podręcznej ARP
-- Wykrywanie podszywania się pod ARP
-- Analiza ruchu sieciowego
+genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
+tags: ["CompTIA Network+", "N10-009", "ARP i NDP", "Laboratorium sieciowe", "Diagnostyka sieci", "Przygotowanie do egzaminu"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Symboliczna ilustracja przedstawiająca płynne połączenie między protokołami ARP i NDP.
 coverCaption: 'Odkryj Potencjał ARP i NDP: Budowanie Niezawodnej Komunikacji Sieciowej.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Certyfikacja Network+", "Rozwiązywanie adresów"]
+archive-tags: ["administratorzy sieci", "aktualizacje oprogramowania układowego", "ARP", "certyfikacja CompTIA Network+", "Czyszczenie pamięci podręcznej ARP", "Konfiguracja sieci IPv6", "NDP", "pamięć podręczna ARP", "podszywanie się pod ARP", "Protokoły komunikacji sieciowej", "Protokół Odkrywania Sąsiadów", "Protokół Rozwiązywania Adresów", "Reklama Routera", "Reklama Sąsiada", "Rozwiązywanie adresów IP na adresy MAC", "rozwiązywanie adresów", "Rozwiązywanie problemów z ARP i NDP", "wiadomości NDP", "Wyjaśnienie protokołu NDP", "Wykrywanie podszywania się pod ARP", "Zapytanie Routera", "Zapytanie Sąsiada", "Zwiększanie bezpieczeństwa sieci"]
 ---
 
 {{< section-alias "kliknij-tutaj-aby-wrócić-do-strony-kursu-network-plus" >}}

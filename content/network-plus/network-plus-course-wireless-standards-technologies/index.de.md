@@ -1,15 +1,17 @@
 ---
 title: "CompTIA Network+ N10-009: WLAN-Standards und Kanalplanung"
 date: 2023-07-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergleiche WLAN-Standards, PHY-Datenraten und Durchsatz. Plane Funkkanäle und beurteile Roaming anhand von Messwerten für N10-009."
-genre: ["Technologie", "Vernetzung", "Drahtlose Vernetzung", "Zertifizierungsprüfung", "CompTIA Network+", "IT-Ausbildung", "IT-Zertifizierung", "Drahtlose Normen", "Drahtlose Technologien", "Informationstechnologie"]
-tags: ["CompTIA Netzwerk Plus", "Network+ Zertifizierungsprüfung", "Drahtlose Normen", "Drahtlose Technologien", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenzen", "Range", "Channel Bonding", "Antennenarten", "Verschlüsselungsstandards", "SSID-Konfigurationen", "Drahtlose Vernetzung", "Prüfung zum drahtlosen Netzwerk", "Schulung zum drahtlosen Netzwerk", "Zertifizierung für drahtlose Netzwerke", "Drahtlose Netzwerktechnologie", "Sicherheit drahtloser Netzwerke", "Leistung des drahtlosen Netzwerks", "Drahtlose Netzwerkprotokolle", "Konfiguration des drahtlosen Netzwerks", "Fehlerbehebung bei drahtlosen Netzwerken", "Bewährte Praktiken für drahtlose Netzwerke"]
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "WLAN-Standards", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
 coverAlt: "Eine Cartoon-Illustration, die verschiedene drahtlose Netzwerkgeräte und Signale zeigt."
 coverCaption: "Entfesseln Sie die Leistung von drahtlosen Netzwerken"
+archive-genres: ["Drahtlose Normen", "Drahtlose Technologien", "Drahtlose Vernetzung", "Vernetzung", "Zertifizierungsprüfung"]
+archive-tags: ["802.11a", "802.11ac", "802.11ax", "802.11b", "802.11g", "802.11n", "Antennenarten", "Bewährte Praktiken für drahtlose Netzwerke", "Channel Bonding", "CompTIA Netzwerk Plus", "Drahtlose Netzwerkprotokolle", "Drahtlose Netzwerktechnologie", "Drahtlose Normen", "Drahtlose Technologien", "Drahtlose Vernetzung", "Fehlerbehebung bei drahtlosen Netzwerken", "Frequenzen", "Konfiguration des drahtlosen Netzwerks", "Leistung des drahtlosen Netzwerks", "Network+ Zertifizierungsprüfung", "Prüfung zum drahtlosen Netzwerk", "Range", "Schulung zum drahtlosen Netzwerk", "Sicherheit drahtloser Netzwerke", "SSID-Konfigurationen", "Wi-Fi 4", "Wi-Fi 5", "Zertifizierung für drahtlose Netzwerke"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

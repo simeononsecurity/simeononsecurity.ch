@@ -4,51 +4,14 @@ date: 2023-07-29
 toc: true
 draft: false
 description: "Verifique os gateways e compare os registros LLDP das duas pontas do enlace com o plano de cabeamento."
-genre:
-- Redes
-- Ferramentas de Rede
-- Utilitários de Linha de Comando
-- Solução de Problemas em Redes
-- Certificação CompTIA Network+
-- Gerenciamento de Rede
-- Configuração de Rede
-- Análise WiFi
-- Captura de Pacotes
-- Teste de Largura de Banda
-tags:
-- Certificação Network Plus
-- Ferramentas de Software de Rede
-- Ferramentas de Linha de Comando
-- Analisador WiFi
-- Analisador de Protocolos
-- Testador de Velocidade de Banda
-- Scanner de Portas
-- iperf
-- Analisador NetFlow
-- Servidor TFTP
-- Emulador de Terminal
-- Scanner de IP
-- ping
-- ipconfig
-- nslookup
-- traceroute
-- arp
-- netstat
-- hostname
-- route
-- telnet
-- tcpdump
-- nmap
-- show interface
-- show config
-- show route
-- Configuração de Dispositivo
-- Tabelas de Roteamento
-- Documentação e Treinamento
+genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
+tags: ["CompTIA Network+", "N10-009", "Ferramentas de rede", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Uma ilustração envolvente em estilo cartoon mostrando um profissional de rede usando com confiança várias ferramentas e comandos para solucionar problemas em uma rede.
 coverCaption: Potencialize Suas Habilidades de Solução de Problemas em Redes!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Análise WiFi", "Captura de Pacotes", "Certificação CompTIA Network+", "Configuração de Rede", "Ferramentas de Rede", "Solução de Problemas em Redes", "Teste de Largura de Banda", "Utilitários de Linha de Comando"]
+archive-tags: ["Analisador de Protocolos", "Analisador NetFlow", "arp", "Certificação Network Plus", "Configuração de Dispositivo", "Documentação e Treinamento", "Emulador de Terminal", "Ferramentas de Software de Rede", "hostname", "ipconfig", "iperf", "netstat", "nslookup", "ping", "route", "Scanner de IP", "Servidor TFTP", "show config", "show interface", "show route", "Tabelas de Roteamento", "Testador de Velocidade de Banda", "traceroute"]
 ---
 
 {{< section-alias "clique-aqui-para-retornar-à-página-do-curso-network-plus" >}}

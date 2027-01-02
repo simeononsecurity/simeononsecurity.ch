@@ -5,11 +5,13 @@ lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verfolge Pakete in VLANs und virtuellen Netzen. Prüfe GRE-Weiterleitung und IPsec-Schutz für N10-009."
-genre: ["Technologie", "Vernetzung", "IT-Infrastruktur", "Netzarchitektur", "Informatik", "Datenkommunikation", "Informationstechnologie", "Netzwerksicherheit", "Netzwerk-Management", "Internet"]
-tags: ["Netzwerk-Grundlagen", "OSI-Modell", "Netzwerktopologien", "Netzwerktypen", "Datenkapselung", "Netzwerkschichten", "Maschentopologie", "Sterntopologie", "Bus-Topologie", "Ringtopologie", "Hybridtopologie", "Peer-to-Peer-Netzwerk", "Client-Server-Netzwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "Hypervisor", "Satellitenverbindungen", "DSL", "Kabelinternet", "Mietleitung", "metro-optisch"]
+genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
+tags: ["CompTIA Network+", "N10-009", "OSI-Modell und moderne Netze", "Netzwerklabor", "Netzwerkfehlerbehebung", "Prüfungsvorbereitung"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
 coverAlt: "Eine symbolische Darstellung von miteinander verbundenen Knoten, die ein Netz bilden."
 coverCaption: "Entfesseln Sie die Kraft der Netzwerkgrundlagen."
+archive-genres: ["Netzwerk-Management", "Vernetzung"]
+archive-tags: ["Bus-Topologie", "CAN", "Client-Server-Netzwerk", "Datenkapselung", "DSL", "Hybridtopologie", "Hypervisor", "Kabelinternet", "MAN", "Maschentopologie", "metro-optisch", "mGRE", "Mietleitung", "MPLS", "Netzwerkschichten", "Netzwerktypen", "NFV", "OSI-Modell", "Ringtopologie", "SAN", "Satellitenverbindungen", "SDWAN", "Sterntopologie", "vNIC", "vSwitch", "WAN"]
 ---
 
 {{< section-alias "click-here-to-return-to-the-network-plus-course-page" >}}

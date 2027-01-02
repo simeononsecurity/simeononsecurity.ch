@@ -4,60 +4,14 @@ date: 2023-07-10
 toc: true
 draft: false
 description: "Compare associações ARP estáticas e de DHCP. Verifique a recuperação do IPv6 pela captura e pelo estado da interface."
-genre:
-- Tecnologia
-- Redes
-- Protocolos
-- Certificação Network+
-- Solução de Problemas
-- Segurança de Rede
-- IPv4
-- IPv6
-- Comunicação de Rede
-- Resolução de Endereços
-tags:
-- ARP
-- Protocolo de Resolução de Endereços
-- Protocolo de Descoberta de Vizinhos
-- NDP
-- endereço IP
-- endereço MAC
-- comunicação de rede
-- solução de problemas
-- otimização de rede
-- segurança de rede
-- IPv4
-- IPv6
-- protocolos de rede
-- resolução de endereços
-- administradores de rede
-- certificação CompTIA Network+
-- dispositivos de rede
-- cache ARP
-- falsificação ARP
-- mensagens NDP
-- Anúncio de Roteador
-- Solicitação de Vizinho
-- Anúncio de Vizinho
-- Solicitação de Roteador
-- análise de tráfego de rede
-- atualizações de firmware
-- desempenho da rede
-- conectividade de rede
-- Resolvendo endereços IP em endereços MAC
-- Explicando o Protocolo de Descoberta de Vizinhos
-- Solução de problemas com ARP e NDP
-- Protocolos de comunicação de rede
-- Otimização do desempenho da rede
-- Aprimoramento da segurança da rede
-- Configuração de rede IPv6
-- Limpando o cache ARP
-- Detectando falsificação ARP
-- Analisando o tráfego de rede
+genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
+tags: ["CompTIA Network+", "N10-009", "ARP e NDP", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: /img/cover/A_symbolic_illustration_depicting_the_seamless.webp
 coverAlt: Uma ilustração simbólica que representa a conexão perfeita entre os protocolos ARP e NDP.
 coverCaption: 'Desbloqueie o Poder do ARP e NDP: Construindo Comunicação de Rede Confiável.'
-lastmod: 2027-01-01
+lastmod: 2027-01-02
+archive-genres: ["Certificação Network+", "Resolução de Endereços"]
+archive-tags: ["administradores de rede", "Analisando o tráfego de rede", "Anúncio de Roteador", "Anúncio de Vizinho", "Aprimoramento da segurança da rede", "ARP", "cache ARP", "certificação CompTIA Network+", "Configuração de rede IPv6", "Detectando falsificação ARP", "Explicando o Protocolo de Descoberta de Vizinhos", "falsificação ARP", "Limpando o cache ARP", "mensagens NDP", "NDP", "Otimização do desempenho da rede", "Protocolo de Descoberta de Vizinhos", "Protocolo de Resolução de Endereços", "Protocolos de comunicação de rede", "resolução de endereços", "Resolvendo endereços IP em endereços MAC", "Solicitação de Roteador", "Solicitação de Vizinho", "Solução de problemas com ARP e NDP"]
 ---
 
 {{< section-alias "clique-aqui-para-retornar-à-página-do-curso-network-plus" >}}
