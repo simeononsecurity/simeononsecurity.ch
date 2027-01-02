@@ -463,6 +463,9 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
   `FIXED_COURSE_TAXONOMY_LABELS` when both editions retain the same name or
   identifier. Translate any attached descriptive words and retain punctuation
   in exam codes such as `N10-009`.
+- Preserve the existing `api ps ollama` and `16gb vram` taxonomy labels for the
+  Ollama endpoint and the cited memory capacity. Keep descriptive tags such as
+  `api ps ollama tutorial` in the copy review.
 - `LOCALIZED_TAXONOMY_LABELS` recognizes reviewed complete terms such as French
   `compensation`, Dutch `Software-engineering`, and German `GitHub-Repository`.
   Match the full label and locale before normalizing punctuation. Keep copied
@@ -764,6 +767,9 @@ Latin product names, fixed identifiers, literal data and runtime output.
 - Treat shared words such as Catalan `campus`, German `Firmware`, French
   `impact`, and Dutch `uplink` as local words in mixed headings. Review the
   surrounding wording and continue reporting exact copied English headings.
+- Apply the same heading check to `deepfakes` in German, Dutch and Portuguese,
+  `firmware` in Dutch, and `cloud` in Romanian. Verify local wording around
+  the term and retain exact English heading matches in review.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.

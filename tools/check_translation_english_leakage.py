@@ -559,7 +559,7 @@ def parse_page(text: str) -> tuple[dict, str]:
 
 
 FIXED_COURSE_TAXONOMY_LABELS = {
-    "agentskills.io", "agents.md", "ats resume improver", "awq gptq fp8",
+    "16gb vram", "agentskills.io", "agents.md", "api ps ollama", "ats resume improver", "awq gptq fp8",
     "claude code", "claude code cli", "codeowners", "codex cli", "comptia network+",
     "comptia secai+", "confluence cloud", "cy0-001", "github", "github actions",
     "github issues", "hermes agent", "jira cloud", "keep_alive ollama",
@@ -2624,7 +2624,7 @@ HEADING_SHARED_TERMS = {
         "text", "topologies", "vector", "virtual",
     },
     "de": {
-        "administrative", "bus", "chat", "client", "cloud", "firmware", "gateway", "hypervisor",
+        "administrative", "bus", "chat", "client", "cloud", "deepfakes", "firmware", "gateway", "hypervisor",
         "index", "mesh", "negative", "ports", "private", "problem", "repository", "ring",
         "route", "routing", "server", "software", "standards", "switch", "test", "text",
         "timeout", "tools", "tunnel", "version",
@@ -2657,7 +2657,7 @@ HEADING_SHARED_TERMS = {
     },
     "nl": {
         "adapters", "agent", "bus", "cache", "chat", "client", "clients", "concrete",
-        "conflict", "context", "diagnose", "direct", "hypervisor", "index", "interface", "lab",
+        "conflict", "context", "deepfakes", "diagnose", "direct", "firmware", "hypervisor", "index", "interface", "lab",
         "link", "mesh", "model", "modern", "module", "modules", "monitors", "open", "per",
         "pilot", "plan", "procedures", "project", "radio", "record", "repository", "route",
         "router", "server", "servers", "software", "start", "switch", "test", "tools",
@@ -2668,12 +2668,12 @@ HEADING_SHARED_TERMS = {
         "transfer",
     },
     "pt": {
-        "backup", "base", "cache", "campus", "chat", "compare", "continue", "design", "digital",
+        "backup", "base", "cache", "campus", "chat", "compare", "continue", "deepfakes", "design", "digital",
         "exterior", "final", "firmware", "gateway", "interface", "interior", "local", "prepare",
         "preserve", "prompt", "software", "switch", "uplink", "use", "virtual",
     },
     "ro": {
-        "agent", "browser", "bus", "cache", "campus", "captive", "chat", "client", "conflict",
+        "agent", "browser", "bus", "cache", "campus", "captive", "chat", "client", "cloud", "conflict",
         "context", "control", "decide", "direct", "exterior", "feedback", "final", "firmware",
         "gateway", "impact", "independent", "index", "interior", "local", "model",
         "multiprotocol", "negative", "per", "plan", "private", "radio", "reproduce", "server",

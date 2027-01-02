@@ -2617,6 +2617,13 @@ class FencedProseTests(unittest.TestCase):
             {"genre": ["N10-009"], "tags": ["GitHub Actions tutorial"]},
         )
 
+    def test_preserves_fixed_backend_labels_and_flags_descriptive_suffixes(self):
+        labels = {"tags": ["16gb vram", "api ps ollama", "16gb vram requirements", "api ps ollama tutorial"]}
+        self.assertEqual(
+            copied_english_taxonomy(labels, labels, "pl"),
+            {"tags": ["16gb vram requirements", "api ps ollama tutorial"]},
+        )
+
     def test_recognizes_verified_taxonomy_compounds_and_loanwords(self):
         source = {
             "genre": ["Privacy", "Software Engineering"],
@@ -2959,6 +2966,22 @@ class FencedProseTests(unittest.TestCase):
                 self.assertTrue(
                     any(hit.startswith(f"{leaked} in ") for hit in copied_english_headings(old, f"## {mixed}", locale)),
                 )
+
+    def test_recognizes_local_loanwords_without_ignoring_english_headings(self):
+        examples = (
+            ("de", "Deepfakes and structured data", "Deepfakes und strukturierte Daten", "Deepfakes und structured data", "structured"),
+            ("nl", "Deepfakes and structured data", "Deepfakes en gestructureerde gegevens", "Deepfakes en structured data", "structured"),
+            ("pt", "Deepfakes and structured data", "Deepfakes e dados estruturados", "Deepfakes e structured data", "structured"),
+            ("nl", "Firmware update checks", "Firmware bijwerken en controleren", "Firmware bijwerken en checks", "checks"),
+            ("ro", "Cloud computing and connectivity", "Servicii de calcul în cloud și conectivitate", "Servicii de cloud și connectivity", "connectivity"),
+        )
+        for locale, source, localized, mixed, leaked in examples:
+            with self.subTest(locale=locale, source=source):
+                old = f"## {source}"
+                self.assertEqual(copied_english_headings(old, f"## {localized}", locale), [])
+                self.assertTrue(copied_english_headings(old, old, locale))
+                findings = copied_english_headings(old, f"## {mixed}", locale)
+                self.assertTrue(any(hit.startswith(f"{leaked} in ") for hit in findings))
 
     def test_retains_course_plan_names_and_acronyms_in_localized_headings(self):
         source = (
