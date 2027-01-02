@@ -70,7 +70,7 @@ Rôle suivant: maintainer supplies verified main commit and runs checks
 
 **Le paquet constitue une demande complète sous forme de brouillon.** La ligne sur les preuves manquantes est intentionnelle. Remplacez la base de laboratoire fournie par les révisions du bac à sable en direct avant de demander la publication.
 
-## Ouvrir une issue
+## Créer un ticket dans GitHub Issues {#ouvrir-une-issue}
 
 **Sélectionnez Issues (problèmes), `New issue` (nouvelle issue)** et utilisez le titre **`PROP-042: propose thirty-day synthetic retention`**. Collez cette description et joignez le paquet source.
 
@@ -105,7 +105,7 @@ Retour arrière: reviewed restoration of the approved baseline
 
 **GitHub documente les itinéraires de contribution par branche et par fork.** Un contributeur sans accès en écriture au dépôt utilise un fork approuvé ou l'itinéraire de l'issue. Un fork n'accorde pas l'accès de publication au dépôt d'origine.
 
-## Examiner le diff traité
+## Examiner les modifications préparées {#examiner-le-diff-traité}
 
 | Fichier | Base | Candidat |
 |---|---|---|

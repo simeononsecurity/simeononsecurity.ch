@@ -2604,13 +2604,14 @@ def copied_english_table_cells(
 FIXED_NETWORK_HEADING_IDENTIFIERS = re.compile(
     r"\b(?:802\.11|ARP|BGP|CAN|DAD|DHCP|DNS|DNSSEC|DSL|EAP|EIGRP|"
     r"IPsec|IPv4|IPv6|IoT|LAN|MAC|MAN|MPLS|mGRE|N10-009|NDP|NFV|NTP|"
-    r"NUD|OSI|OSPF|P2P|PAN|QoS|RIP|SAN|SLAAC|SSID|TCP|TTL|UDP|"
+    r"NUD|OSI|OSPF|P2P|PAN|QoS|RIP|SAN|SD-?WAN|SLAAC|SSID|TCP|TTL|UDP|"
     r"VLAN|vNIC|vSwitch|WAN|WLAN)\b"
 )
 
 FIXED_HEADING_FRAGMENT_IDENTIFIERS = re.compile(
     r"(?<![A-Za-z0-9_])(?:ATS|CLI|ChatGPT Pro|ChatGPT|Claude Code|Claude|Confluence|Ethernet|"
-    r"GPU|GitHub Actions|GitHub|Git|Hermes Agent|Jira|JSON|OpenAI|Packet Tracer|RAG|VRAM)(?![A-Za-z0-9_])"
+    r"GPU|GitHub Actions|GitHub Issues|GitHub|Git|Hermes Agent|Jira|JSON|Kanban|OpenAI|"
+    r"Packet Tracer|RAG|Strata|VRAM)(?![A-Za-z0-9_])"
 )
 # Ignore isolated shared words. Keep exact heading matches in review.
 HEADING_SHARED_TERMS = {

@@ -746,6 +746,9 @@ Latin product names, fixed identifiers, literal data and runtime output.
   and continue verifying incoming fragments in rendered Hugo output.
 - Keep uppercase `JSON` in headings for data-format exercises. Screen the
   surrounding wording and keep unchanged English headings in review.
+- Preserve `GitHub Issues`, `Strata`, and `Kanban` when they identify the
+  product, project, or method in a localized heading. Recognize `SD-WAN` and
+  `SDWAN` as acronym spellings. Keep descriptive wording in scope for review.
 - The French heading screen excludes reviewed shared words such as
   `configuration`, `module`, and `service` from fragment matches. Keep exact
   heading matches and neighboring English words in review. Check every

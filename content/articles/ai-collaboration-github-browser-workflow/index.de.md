@@ -70,7 +70,7 @@ Nächste Rolle: maintainer supplies verified main commit and runs checks
 
 **Das Paket ist eine vollständige Anfrage als Entwurf.** Die Zeile mit den fehlenden Nachweisen ist absichtlich enthalten. Ersetze die bereitgestellte Laborbasis durch Live-Sandbox-Revisionen, bevor du um Veröffentlichung bittest.
 
-## Ein Issue öffnen
+## Einen Vorgang in GitHub Issues anlegen {#ein-issue-öffnen}
 
 **Wähle Issues (Probleme), `New issue` (neues Problem)** und verwende den Titel **`PROP-042: propose thirty-day synthetic retention`**. Füge diese Beschreibung ein und hänge das Quellpaket an.
 
@@ -223,7 +223,7 @@ Nicht veröffentlicht. Es wurde kein Löschdienst zur Laufzeit getestet.
 
 **Jeder fehlgeschlagene Prüfschritt hält die Veröffentlichung an.** Issue-Mitwirkende übergeben das Ergebnis an den Maintainer. PR-Mitwirkende fordern nach Reparaturen eine weitere Prüfung an.
 
-## Fehlerbehebung und Rollback
+## Fehler beheben und Änderungen rückgängig machen {#fehlerbehebung-und-rollback}
 
 **Keine Bearbeitungsberechtigung:** Nutze Issue oder genehmigten Fork. **Erfundene Commit-Referenz:** Ersetze sie durch geprüfte Evidenz und lasse erneut prüfen. **Genehmigung liegt vor den Änderungen:** Fordere frische Genehmigung an.
 

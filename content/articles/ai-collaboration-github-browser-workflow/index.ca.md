@@ -70,7 +70,7 @@ Rol següent: maintainer supplies verified main commit and runs checks
 
 **El paquet és una sol·licitud d'esborrany completa.** La línia d'evidència que falta és intencionada. Substitueix la base de laboratori proporcionada per revisions actuals del sandbox abans de demanar la publicació.
 
-## Obre un Issue
+## Obre un tiquet a GitHub Issues {#obre-un-issue}
 
 **Selecciona Issues (problemes), `New issue` (nou problema)** i utilitza el títol **`PROP-042: propose thirty-day synthetic retention`**. Enganxa aquesta descripció i adjunta el paquet de fonts.
 
@@ -105,7 +105,7 @@ Reversió: reviewed restoration of the approved baseline
 
 **GitHub documenta les rutes de contribució amb branques i forks.** Qui no té accés d'escriptura utilitza un fork aprovat o la ruta d'Issue. Un fork no concedeix permís de publicació al repositori original.
 
-## Revisa el diff de treball
+## Revisa les modificacions preparades {#revisa-el-diff-de-treball}
 
 | Fitxer | Base | Candidat |
 |---|---|---|

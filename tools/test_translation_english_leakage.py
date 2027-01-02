@@ -2915,6 +2915,17 @@ class FencedProseTests(unittest.TestCase):
             ],
         )
 
+    def test_retains_reviewed_product_names_and_sdwan_without_hiding_prose(self):
+        source = "## Review GitHub Issues\n## Strata case\n## SDWAN and branch links\n## Kanban board"
+        localized = "## Consulter GitHub Issues\n## Un modèle avec Strata\n## Relier les agences par SDWAN\n## Tableau Kanban"
+        mixed = "## Review GitHub Issues\n## Examinar el Strata case\n## Enlaces branch por SD-WAN"
+
+        self.assertEqual(copied_english_headings(source, localized), [])
+        self.assertEqual(
+            copied_english_headings(source, mixed),
+            ["branch in enlaces branch por sd wan", "case in examinar el strata case", "review github issues"],
+        )
+
     def test_retains_course_plan_names_and_acronyms_in_localized_headings(self):
         source = (
             "## Observed in ChatGPT Pro\n## Ethernet Switching\n## Multi-GPU Control\n"

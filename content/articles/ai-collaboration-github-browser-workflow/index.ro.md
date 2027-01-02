@@ -70,7 +70,7 @@ Rolul următor: maintainer supplies verified main commit and runs checks
 
 **Pachetul este complet ca solicitare de redactare.** Linia despre dovezile lipsă este intenționată. Înlocuiește baza furnizată de laborator cu revizii actuale ale mediului de test înainte să ceri publicarea.
 
-## Deschide un Issue
+## Deschide un tichet în GitHub Issues {#deschide-un-issue}
 
 **Selectează Issues (probleme), `New issue` (problemă nouă)** și folosește titlul **`PROP-042: propose thirty-day synthetic retention`**. Lipește această descriere și atașează pachetul de surse.
 
@@ -105,7 +105,7 @@ Revenire: reviewed restoration of the approved baseline
 
 **Documentația GitHub descrie căile de contribuție prin ramuri și fork-uri.** Un contribuitor fără acces de scriere la depozit folosește un fork aprobat sau calea Issue. Un fork nu oferă drepturi de publicare în depozitul original.
 
-## Inspectează diff-ul rezultat
+## Verifică modificările pregătite {#inspectează-diff-ul-rezultat}
 
 | Fișier | Bază | Variantă propusă |
 |---|---|---|

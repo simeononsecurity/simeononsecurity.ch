@@ -70,7 +70,7 @@ Próxima função: maintainer supplies verified main commit and runs checks
 
 **O pacote está completo como rascunho de solicitação.** A linha de evidência ausente é intencional. Antes de pedir a publicação, substitua a base fornecida do laboratório pelas revisões atuais do ambiente de teste.
 
-## Abra um Issue
+## Abra um chamado no GitHub Issues {#abra-um-issue}
 
 **Selecione Issues (problemas), `New issue` (novo problema)** e use o título **`PROP-042: propose thirty-day synthetic retention`**. Cole esta descrição e anexe o pacote de fontes.
 
@@ -105,7 +105,7 @@ Reversão: reviewed restoration of the approved baseline
 
 **A documentação do GitHub descreve contribuições por branch e fork.** Um colaborador sem acesso de gravação ao repositório usa um fork aprovado ou o caminho pelo Issue. Um fork não concede permissão para publicar no repositório original.
 
-## Inspecione o diff concluído
+## Revise as alterações preparadas {#inspecione-o-diff-concluído}
 
 | Arquivo | Base | Candidato |
 |---|---|---|

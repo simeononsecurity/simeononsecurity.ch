@@ -70,7 +70,7 @@ Volgende rol: maintainer supplies verified main commit and runs checks
 
 **Het pakket is een volledige conceptaanvraag.** De regel over ontbrekend bewijs is bewust opgenomen. Vervang de aangeleverde labbasis door actuele sandboxrevisies voordat je publicatie vraagt.
 
-## Een Issue openen
+## Een taak aanmaken in GitHub Issues {#een-issue-openen}
 
 **Selecteer Issues (problemen), `New issue` (nieuw probleem)** en gebruik de titel **`PROP-042: propose thirty-day synthetic retention`**. Plak deze beschrijving en voeg het bronpakket toe.
 
@@ -105,7 +105,7 @@ Terugdraaien: reviewed restoration of the approved baseline
 
 **GitHub documenteert bijdrage-routes via branches en forks.** Een bijdrager zonder schrijfrechten gebruikt een goedgekeurde fork of de Issue-route. Een fork geeft geen publicatierechten op de oorspronkelijke repository.
 
-## De uitgewerkte diff controleren
+## De voorbereide wijzigingen controleren {#de-uitgewerkte-diff-controleren}
 
 | Bestand | Basis | Kandidaat |
 |---|---|---|

@@ -70,7 +70,7 @@ Następna rola: maintainer supplies verified main commit and runs checks
 
 **Pakiet jest kompletnym szkicem zgłoszenia.** Brakujące dowody wskazano celowo. Przed prośbą o publikację zastąp bazę z laboratorium rewizjami z aktywnej piaskownicy.
 
-## Otwórz Issue
+## Utwórz zgłoszenie w GitHub Issues {#otwórz-issue}
 
 **Wybierz Issues (zgłoszenia), `New issue` (nowe zgłoszenie)** i nadaj tytuł **`PROP-042: propose thirty-day synthetic retention`**. Wklej ten opis i dołącz pakiet źródłowy.
 
@@ -105,7 +105,7 @@ Wycofanie: reviewed restoration of the approved baseline
 
 **Dokumentacja GitHub opisuje ścieżki współtworzenia przez gałęzie i forki.** Osoba bez prawa zapisu w repozytorium używa zatwierdzonego forka albo ścieżki Issue. Fork nie daje prawa publikacji w oryginalnym repozytorium.
 
-## Sprawdź gotowy diff
+## Sprawdź przygotowane zmiany {#sprawdź-gotowy-diff}
 
 | Plik | Baza | Kandydat |
 |---|---|---|

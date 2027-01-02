@@ -70,7 +70,7 @@ Siguiente rol: maintainer supplies verified main commit and runs checks
 
 **El paquete es una solicitud de borrador completa.** La línea de evidencia ausente es intencional. Sustituye la base de laboratorio proporcionada por revisiones actuales del sandbox antes de pedir la publicación.
 
-## Abrir un Issue
+## Crear un ticket en GitHub Issues {#abrir-un-issue}
 
 **Selecciona Issues (incidencias), `New issue` (nueva incidencia)** y usa el título **`PROP-042: propose thirty-day synthetic retention`**. Pega esta descripción y adjunta el paquete de fuentes.
 
@@ -105,7 +105,7 @@ Reversión: reviewed restoration of the approved baseline
 
 **GitHub documenta las rutas de contribución mediante ramas y forks.** Quien no tiene permisos de escritura usa un fork aprobado o la ruta de Issue. Un fork no concede permiso de publicación en el repositorio original.
 
-## Revisar el diff de trabajo
+## Revisar los cambios preparados {#revisar-el-diff-de-trabajo}
 
 | Archivo | Base | Candidato |
 |---|---|---|

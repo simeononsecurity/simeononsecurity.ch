@@ -70,7 +70,7 @@ Ruolo successivo: maintainer supplies verified main commit and runs checks
 
 **Il pacchetto è una richiesta completa in forma di bozza.** La riga sulle prove mancanti è intenzionale. Sostituisci la base del laboratorio fornita con le revisioni correnti della sandbox prima di chiedere la pubblicazione.
 
-## Aprire un'issue
+## Aprire una segnalazione in GitHub Issues {#aprire-unissue}
 
 **Seleziona Issues (problemi), `New issue` (nuovo problema)** e usa il titolo **`PROP-042: propose thirty-day synthetic retention`**. Incolla questa descrizione e allega il pacchetto delle fonti.
 
@@ -105,7 +105,7 @@ Ripristino: reviewed restoration of the approved baseline
 
 **GitHub documenta i percorsi di contribuzione tramite branch e fork.** Un collaboratore senza accesso in scrittura al repository usa un fork approvato o il percorso dell'issue. Un fork non concede accesso alla pubblicazione nel repository originale.
 
-## Esaminare il diff lavorato
+## Esaminare le modifiche preparate {#esaminare-il-diff-lavorato}
 
 | File | Base | Candidato |
 |---|---|---|
@@ -223,7 +223,7 @@ Non pubblicato. Non è stato testato alcun servizio di eliminazione in esecuzion
 
 **Ogni gate fallito mantiene la pubblicazione in sospeso.** I collaboratori del percorso issue consegnano il risultato al maintainer. I collaboratori del percorso PR chiedono una nuova revisione dopo le correzioni.
 
-## Risoluzione dei problemi e rollback
+## Risolvere i problemi e annullare le modifiche {#risoluzione-dei-problemi-e-rollback}
 
 **Nessun permesso di modifica:** usa un'issue o un fork approvato. **Riferimento a un commit inventato:** sostituiscilo con una prova verificata e sottoponi la bozza a nuova revisione. **Approvazione precedente alle modifiche:** chiedi una nuova approvazione.
 
