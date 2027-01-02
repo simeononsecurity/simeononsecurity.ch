@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Study 29 Linux+ XK0-006 objectives with Ubuntu labs, Python automation, NetworkManager terminology, and audit cases on patches, exposure, and media sanitization."
+description: "Study 29 Linux+ XK0-006 objectives with Ubuntu labs, Python automation, NetworkManager package evidence, and audit cases on patches, exposure, and media sanitization."
 genre: ["CompTIA Linux+ Course", "Linux Certification", "System Administration", "Linux Security", "Shell Scripting", "CompTIA Certification", "DevOps", "Container Technologies", "Linux Troubleshooting", "Open Source"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux", "system administration", "shell scripting", "bash", "security", "containers", "Docker", "Kubernetes", "automation", "troubleshooting", "file systems", "permissions", "networking", "CompTIA certification", "open source"]
 course_landing: true
@@ -99,6 +99,8 @@ Use the [security audit case](/linux-plus/linux-security/#reconcile-three-securi
 Review [NetworkManager objective 1.4 terminology](/linux-plus/linux-system-management/#identify-the-networkmanager-selector-and-profile) before comparing a saved profile with an active connection. [Match the connection editor to the installed release](/linux-plus/linux-system-management/#check-networkmanager-package-ownership) when recording package ownership.
 
 [Interpret `nmconnect` for exam study](/linux-plus/linux-system-management/#interpret-nmconnect-for-exam-study) and choose the documented command for a connection activation question.
+
+[Identify the installed NetworkManager selector](/linux-plus/linux-system-management/#identify-the-installed-networkmanager-selector) using the Debian package and launch records.
 
 ## Check Your Work
 

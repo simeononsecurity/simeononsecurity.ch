@@ -1,10 +1,10 @@
 ---
-title: "Linux+ XK0-006 System Management and NetworkManager Evidence"
+title: "Linux+ XK0-006 System Management and NetworkManager Package Evidence"
 date: 2025-01-01
 lastmod: 2027-01-01
 toc: true
 draft: false
-description: "Practice Linux system management for XK0-006. Interpret the nmconnect exam label and distinguish NetworkManager commands, saved profiles, and active connections."
+description: "Practice Linux system management for XK0-006. Interpret nmconnect for XK0-006. Match NetworkManager commands to their packages, saved profiles, and active connections."
 genre: ["CompTIA Linux+ Course", "Linux System Administration", "System Management", "Storage Management", "Linux Networking", "Process Management", "systemd", "Package Management", "Linux Certification", "DevOps"]
 tags: ["CompTIA Linux+", "XK0-006", "system management", "LVM", "systemd", "file management", "storage", "partitions", "networking", "processes", "cron", "package management", "dnf", "apt", "GRUB2", "kernel modules", "user management", "fstab"]
 cover: "/img/cover/comptia-linux-system-management-illustration.webp"
@@ -371,6 +371,12 @@ Record the graphical connection editor in both inventories and keep each package
 **Check what each source establishes.** CompTIA's command guide distinguishes NetworkManager's graphical, text, and command-line interfaces and uses `nmcli` for inspection. Use the upstream manual for the exact text-mode selector name. The guide predates XK0-006 and gives no definition of the outline label `nmconnect`. [CompTIA Linux network commands](https://www.comptia.org/en/blog/linux-network-commands/)
 
 **Practice.** A question asks which text interface opens the saved connection list for activation. A separate inventory contains `lab-secondary.nmconnection`. Choose `nmtui-connect` for the text interface. Classify the file as a saved profile. Check `nmcli connection show --active` to see which profile is in use.
+
+#### Identify the installed NetworkManager selector {#identify-the-installed-networkmanager-selector}
+
+A Debian 13 amd64 change ticket says **`nmconnect`**. The attached launch record identifies **`/usr/bin/nmtui-connect`** from the **`network-manager`** package. The Debian file list includes this command and **`/usr/bin/nmtui`**. The upstream manual documents **`nmtui connect`** as a second way to open the same selector. [Debian 13 NetworkManager file list](https://packages.debian.org/trixie/amd64/network-manager/filelist) · [NetworkManager manual](https://networkmanager.pages.freedesktop.org/NetworkManager/NetworkManager/nmtui.html)
+
+**Worked decision.** Record the text-mode selector as the command launched on this host. A launch record establishes which interface opened. Compare the connection ID and device before and after the change to decide whether the expected profile became active. Keep the ticket label in the source notes. A Debian package file list establishes what Debian ships. The published objective leaves the intended command unspecified.
 
 ### Compare local listeners and remote service records (1.4)
 
