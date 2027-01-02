@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ECC মেমরি on simeononsecurity</title><image><url>https://bn.simeononsecurity.com/img/banner.webp</url><title>ECC মেমরি on simeononsecurity</title><link>https://bn.simeononsecurity.com/tags/ecc-%E0%A6%AE%E0%A7%87%E0%A6%AE%E0%A6%B0%E0%A6%BF/</link></image><link>https://bn.simeononsecurity.com/tags/ecc-%E0%A6%AE%E0%A7%87%E0%A6%AE%E0%A6%B0%E0%A6%BF/</link><description>Recent content in ECC মেমরি on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>bn</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://bn.simeononsecurity.com/tags/ecc-%E0%A6%AE%E0%A7%87%E0%A6%AE%E0%A6%B0%E0%A6%BF/index.xml" rel="self" type="application/rss+xml"/><item><title>Linux-এ ECC মেমরি যাচাই করার উপায়</title><link>https://bn.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><category>
+"হার্ডওয়্যার নির্দেশিকা"
+, "সিস্টেমের নির্ভরযোগ্যতা"</category><guid>https://bn.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+হার্ডওয়্যার সমর্থন, ফার্মওয়্যার সেটিং ও Linux-এর মেমরি ত্রুটি গণনা মিলিয়ে দেখুন ECC চালু কি না।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp" length="112762" type="image/webp"/></item><item><title>ECC মেমরি: ডেটা দূষণ ও মেমরি ত্রুটি প্রতিরোধ</title><link>https://bn.simeononsecurity.com/articles/the-role-of-ecc-memory-in-mitigating-data-corruption/</link><pubDate>Wed, 06 Mar 2024 00:00:00 +0000</pubDate><category>
+"প্রযুক্তি শিক্ষা"
+, "ডেটা নিরাপত্তা"
+, "হার্ডওয়্যার নির্দেশিকা"
+, "সিস্টেম নির্ভরযোগ্যতা"
+, "আইটি রক্ষণাবেক্ষণ"
+, "প্রযুক্তি সমাধান"
+, "এন্টারপ্রাইজ কম্পিউটিং"
+, "সার্ভার প্রযুক্তি"
+, "কম্পোনেন্ট বিশ্লেষণ"
+, "প্রযুক্তি গবেষণা"</category><guid>https://bn.simeononsecurity.com/articles/the-role-of-ecc-memory-in-mitigating-data-corruption/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+ECC মেমরি কীভাবে ত্রুটি শনাক্ত ও সংশোধন করে এবং সার্ভার, ওয়ার্কস্টেশন ও এমবেডেড সিস্টেমে ডেটা ও নির্ভরযোগ্যতা রক্ষা করে তা জানুন।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/the-role-of-ecc-memory-in-mitigating-data-corruption.webp" length="137916" type="image/webp"/></item></channel></rss>
