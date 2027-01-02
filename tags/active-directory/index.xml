@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Active Directory on simeononsecurity</title><image><url>https://ar.simeononsecurity.com/img/banner.webp</url><title>Active Directory on simeononsecurity</title><link>https://ar.simeononsecurity.com/tags/active-directory/</link></image><link>https://ar.simeononsecurity.com/tags/active-directory/</link><description>Recent content in Active Directory on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ar</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ar.simeononsecurity.com/tags/active-directory/index.xml" rel="self" type="application/rss+xml"/><item><title>هل لا يُطبَّق نهج المجموعة؟ شخّص السبب باستخدام GPResult</title><link>https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><category>
+"إدارة Windows"
+, "استكشاف أخطاء الأنظمة وإصلاحها"</category><guid>https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+استخدم GPResult لمعرفة سبب عدم تطبيق نهج المجموعة: رابط مفقود أو رفض أمني أو إعداد يتجاوزه كائن GPO آخر.</description><enclosure url="https://ar.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp" length="43976" type="image/webp"/></item><item><title>تأمين Active Directory</title><link>https://ar.simeononsecurity.com/articles/active-directory-security-best-practices/</link><pubDate>Sat, 14 Oct 2023 00:00:00 +0000</pubDate><category>
+"الأمن السيبراني"
+, "إدارة الشبكات"
+, "تقنية المعلومات"
+, "حماية البيانات"
+, "أمن المؤسسات"
+, "البنية التحتية الرقمية"
+, "التحكم في الوصول"
+, "مصادقة المستخدمين"
+, "أفضل ممارسات تقنية المعلومات"
+, "التوعية الأمنية"</category><guid>https://ar.simeononsecurity.com/articles/active-directory-security-best-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+تعرّف على كيفية تأمين Active Directory وحماية البيانات ومنع الاختراقات في البنية التحتية للشبكة.</description><enclosure url="https://ar.simeononsecurity.com/img/cover/active-directory-security-best-practices.webp" length="211496" type="image/webp"/></item></channel></rss>

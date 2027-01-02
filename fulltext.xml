@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ar.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ar</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ar.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>GPResult: تشخيص عدم تطبيق سياسة مجموعة في Windows</title><link>https://ar.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>استخدم GPResult للعثور على كائنات سياسة المجموعة الغائبة أو المرفوضة وتحديد الكائن الذي ضبط الإعداد الفعلي.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>لماذا لم يُطبَّق إعداد في Windows على المستخدم أو الحاسوب المقصود؟ تعرض أداة GPResult مجموعة السياسات الناتجة (RSoP) لحساب أو جهاز محدد. استخدم تقرير HTML لمعرفة ما إذا كان كائن سياسة المجموعة (GPO) غائبًا أو مرفوضًا، أو طُبّق لكن كائنًا آخر حظي بالأولوية في تحديد الإعداد.
+مكان تشغيل الأمر. استخدم موجّه الأوامر على الجهاز المعني الذي يعمل بنظام Windows 11 أو Windows Server وينتمي إلى نطاق Active Directory. ما تحتاج إليه. حدّد كائن سياسة المجموعة والإعداد المتوقعين. افحص سياسة المستخدم من جلسة المستخدم المعني، وسياسة الحاسوب من موجّه أوامر بصلاحيات مرتفعة. الوقت والصعوبة. يستغرق إنشاء التقرير الأول وقراءته نحو 5 إلى 10 دقائق. لا تتطلب قراءة التقرير تغيير سياسات النطاق. أنشئ التقرير على الحاسوب المعني # في جلسة المستخدم المعني، نفّذ الأمر الأول للتحقق من سياسة المستخدم. وللتحقق من سياسة الحاسوب، نفّذ الأمر الثاني من موجّه أوامر بصلاحيات مرتفعة على الجهاز نفسه.
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; افتح الملف من المجلد المؤقت للحساب الذي نفّذ الأمر. إذا كان الملف موجودًا، اختر اسمًا جديدًا للاحتفاظ بالتقرير السابق. تحقّق من المستخدم أو الحاسوب المذكور في التقرير ومن وقت معالجة السياسة قبل مقارنة النتائج. للحصول على ملخّص نصي ضمن نطاق التطبيق نفسه، استخدم gpresult /scope user /r أو gpresult /scope computer /r. يسرد مرجع الأمر GPResult خيارات التقارير وتفاصيل خاصة بكل منصة.
+في Windows ARM64، استخدم &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; بدلاً من gpresult مع الوسيطات نفسها. إذا رفض Windows Server Core الخيار /h، فاستخدم ملخص /r وافحص سجل الأحداث كما هو موضح أدناه.
+اقرأ النتيجة وحدّد ما ستتحقّق منه # ما يعرضه التقرير ما تتحقّق منه بعد ذلك يظهر الكائن ضمن السياسات المرفوضة أو المستبعدة بالتصفية اقرأ السبب. تحقّق من عامل تصفية الأمان أو عامل تصفية WMI أو مما إذا كان القسم المعني من الكائن معطّلًا. لا يظهر الكائن في أيٍّ من القائمتين تحقّق من الوحدة التنظيمية للحساب والروابط المفعّلة والوراثة وأحداث معالجة سياسة المجموعة. طُبّق الكائن لكن الإعداد مختلف اعثر على الإعداد في التقرير وتحقّق من الكائن الذي حدده. قارن الأولوية في وحدة تحكم إدارة سياسة المجموعة (GPMC). مثال. تسجّل آنا الدخول إلى PC-01 وتتوقّع أن يزيل Pilot-User الأمر «تشغيل» من قائمة «ابدأ». يبيّن تقرير المستخدم أن تصفية الأمان رفضت Pilot-User. تحقّق من عضوية المجموعة التجريبية المقصودة ومن إذني القراءة وتطبيق سياسة المجموعة للكائن في GPMC. بعد إجراء تصحيح مصرّح به، سجّل الخروج ثم سجّل الدخول مجددًا وأنشئ تقريرًا جديدًا. تأكّد من تطبيق الكائن ومن أنه يضبط الإعداد المتوقع. يوضّح هذا المثال النتائج المتوقع ظهورها في التقرير.
+لنهج المستخدم، تحقق …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>استعادة الملفات من وحدة USB متعطلة باستخدام GNU ddrescue</title><link>https://ar.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>استعد الملفات من وحدة USB متعطلة على Linux. استأنف إنشاء صورة باستخدام GNU ddrescue وملف الخريطة، ثم تحقق من الملفات المستعادة.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>هل تظهر أخطاء عند القراءة من وحدة USB فيما لا يزال Linux يعرض السعة المتوقعة؟ إذا ظلت الوحدة متصلة، أنشئ صورة للوحدة بأكملها باستخدام GNU ddrescue. احفظ صورة القرص (نسخة من الجهاز بأكمله) وملف خريطتها (سجل تقدّم إنشاء الصورة) على وحدة تخزين مادية أخرى.
+استأنف إنشاء الصورة باستخدام ملف الخريطة، واستعد الملفات من الصورة. إذا كان فقدان الملفات غير مقبول، فتوقف واطلب مساعدة متخصصة في استعادة البيانات.
+يستخدم التمرين أدناه صورة بحجم 16 MiB تحتوي على ملفين معروفين. ستنسخ أول MiB، ثم تستأنف النسخ بملف الخريطة نفسه وتتحقق من الملفات المستعادة بمقارنتها بمجاميع التحقق الأصلية من نوع SHA-256.
+حدد متى يجب التوقف # توقف واتصل بخدمة متخصصة في استعادة البيانات إذا لم تكن لديك نسخة احتياطية وكان فقدان الملفات غير مقبول. اتخذ الإجراء نفسه إذا تلف الموصل، أو ارتفعت حرارة الوحدة على نحو غير معتاد، أو عرض Linux سعة غير صحيحة، أو انقطع اتصال الجهاز مرارًا. افصل الوحدة بعد توقف إنشاء الصورة. تجنب تكرار توصيلها ومحاولات إصلاحها.
+جرّب جولة أولى لإنشاء الصورة إذا ظلت وحدة USB متصلة وعرضت السعة المتوقعة وكنت تقبل خطر فقدان البيانات. أبقِ الوحدة المصدر غير مركّبة. لا تهيئ الوحدة المتعطلة، ولا تحاول إصلاح نظام ملفاتها، ولا تحفظ عليها أي شيء. راجع إرشادات السلامة لأداة GNU ddrescue .
+تدرّب على صورة مؤقتة # استخدم طرفية في Debian أو Ubuntu بصلاحيات المسؤول لتثبيت أدوات التمرين. اسم الحزمة gddrescue، والأمر المستخدم لإنشاء الصورة هو ddrescue.
+sudo apt install gddrescue dosfstools mtools أنشئ الصورة المصدر وسجّل مجاميع التحقق # افتح صدفة أوامر جديدة للتمرين. بعد إنشاء المجلد المؤقت، شغّل كل أوامر التمرين بصلاحيات المستخدم العادي. تتعامل هذه الأوامر مع ملفات عادية. يبدأ نظام الملفات FAT من أول الصورة، لذا لا يحتاج التمرين إلى جدول أقسام أو إلى تركيب الصورة.
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: انسخ أول MiB ثم استأنف النسخ # يقصر الأمر الأول النسخ على 1 MiB. يوقف هذا النسخ عند موضع متوقع في بيانات الاختبار السليمة. لا يستحدث هذا التمرين أخطاء قراءة.
+ddrescue --no-scrape --size=1MiB source.img rescue.img rescue.map ddrescuelog --show-status rescue.map wc -c &amp;lt; rescue.img يجب أن يبلغ حجم الصورة 1,048,576 بايت. يسجل ملف الخريطة النطاقات التي نسختها أداة ddrescue. احتفظ بالمدخل نفسه والمخرج نفسه وملف الخريطة نفسه وأزل حد الحجم. تتجاوز أداة ddrescue النطاقات المكتملة وتنسخ الباقي. …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>النسخ الاحتياطي لـ Headscale واستعادته على مضيف بديل</title><link>https://ar.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>انسخ بيانات Headscale في SQLite احتياطيًا واستعدها على مضيف معزول. اختبر الاتصال وDNS والتوجيه والتراجع.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>تعطل خادم Headscale. هل ستعيد الأجهزة المسجلة الاتصال بعد نقل النسخة الاحتياطية من SQLite إلى مضيف آخر؟ استعد قاعدة البيانات والإعدادات ومفاتيح الخادم معًا. ثم أتح عنوان خادم التنسيق الأصلي على مضيف بديل معزول، وقارن حالة الأجهزة بالحالة التي سجلتها قبل التعطل.
+يتيح لك هذا التمرين على النسخ الاحتياطي لـ Headscale واستعادته قياس زمن التعافي وتسجيل الفحوص التي اجتازها المضيف البديل ونتيجة العودة إلى المضيف الأصلي. استخدم بيانات اختبار وأجهزة عميلة سبق تسجيلها في المختبر حتى يظل التمرين خارج شبكة tailnet الإنتاجية.
+جهّز تمرين التعافي # استخدم مضيفين يعملان بنظام Linux أو جهازين افتراضيين، على أن يشغّلا الإصدار نفسه من Headscale. خصّص اسم مضيف لخادم التنسيق في المختبر واستخدم شهادة TLS موثوقة لذلك الاسم. طابق معرّفي مستخدم الخدمة ومجموعتها على المضيف البديل مع نظيريهما على المضيف المصدر إذا أردت الاحتفاظ بمعرّفات الملكية الرقمية. سجّل الإصدار وطريقة التثبيت. تفترض الأوامر أدناه استخدام حزمة Linux قياسية مع systemd. إذا كنت تستخدم حاوية، فأوقف حاوية Headscale وانسخ احتياطيًا الإعدادات والبيانات المركّبة من المضيف. متطلبات تثبيت Headscale ضع الخادمين والأجهزة العميلة وموجّه الشبكة الفرعية وخدمة الاختبار في مختبر معزول. ضع خدمة الاختبار على شبكة فرعية لا تملك الأجهزة العميلة مسارًا مباشرًا إليها. قيّد الوصول إلى البنية التحتية الخارجية. استخدم خادم ترحيل داخل المختبر إذا تطلب تصميم الشبكة ذلك. سجّل أولًا جهازي الاختبار العميلين وموجّه الشبكة الفرعية لدى المضيف المصدر. أبقِ حالة Tailscale المحلية عليها كما هي طوال التمرين.
+قبل إيقاف المضيف المصدر، دوّن معرّف كل عقدة وعنوان IP الخاص بها في شبكة tailnet، واسم عقدة نظيرة في MagicDNS، ومسارًا معتمدًا لإحدى الشبكات الفرعية. تأكّد من أن أحد الجهازين العميلين يصل إلى الخدمة التي تستمع للطلبات وأن الآخر يُمنع من الوصول إليها. نفّذ من الجهاز الممنوع فحصًا منفصلًا مسموحًا به عبر الموجّه إلى الخدمة الخلفية نفسها، مثل إرسال طلب إلى منفذ ثانٍ. أعد الفحوص الثلاثة بعد التحويل وبعد العودة.
+أنشئ نسخة احتياطية من SQLite وهوية الخادم # احتفظ بملفات مجموعة النسخ الاحتياطي الواحدة معًا. حدّد المسارات من إعدادات التثبيت الجاري قبل إنشاء الأرشيف.
+ما ينبغي تضمينه ما ينبغي التحقق منه SQLite ومجلد البيانات مسار قاعدة البيانات المحدّد في الإعدادات، وملفات سجل المعاملات إن وُجدت، ومفتاح Noise. أضف مفتاح خادم الترحيل المدمج إذا كان مفعّلًا. الإعدادات وسياسة الوصول ضمّن ملف سياسة الوصول إن كانت السياسة محفوظة في ملف، وأي ملف لسجلات DNS إضافية. تُحفظ السياسة المخزّنة في قاعدة البيانات ضمن نسخة SQLite. انسخ على حدة الملفات المشار إليها في الإعدادات إذا كانت خارج المجلدات القياسية. متطلبات نقطة الاتصال احتفظ بإعدادات الوكيل العكسي ومواد TLS …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيفية التحقق من ذاكرة ECC على Linux</title><link>https://ar.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>تحقق من تفعيل ECC على Linux بمقارنة دعم العتاد وإعدادات البرنامج الثابت وعدّادات أخطاء الذاكرة.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>للتحقق من تفعيل ذاكرة ECC على Linux، تحقّق من توافق مكونات العتاد وافحص وضع الذاكرة النشط في البرنامج الثابت وابحث عن تقارير أخطاء الذاكرة على المضيف. إذا كان عدّاد قابل للقراءة يساوي صفراً، فهذا يعني أن المتحكم المعني لم يسجّل أخطاء من النوع الذي يحصيه ذلك العدّاد خلال فترة العدّ. في غياب العدّادات، يظل الإبلاغ عن الأخطاء في Linux غير مؤكّد.
+نفّذ الفحوص على المضيف الفعلي لخادم مختبرك المنزلي أو جهاز التخزين المتصل بالشبكة (NAS). لا ترى الآلة الافتراضية سوى العتاد وبيانات الرصد التي يتيحها مراقب الأجهزة الافتراضية. يوضح دليل ذاكرة ECC كيف يحمي تصحيح الأخطاء البيانات.
+افحص العتاد والبرنامج الثابت # طابق الطرازات الدقيقة للمعالج واللوحة الأم أو جهاز NAS، وأرقام قطع وحدات الذاكرة المركّبة مع وثائق الشركة المصنّعة. راجع نوع الوحدات المدعوم وطريقة توزيعها على الفتحات. ابحث عن نص صريح يؤكد دعم ECC على مستوى النظام عند استخدام المعالج والذاكرة لديك معاً. يعمل تصحيح الأخطاء داخل شريحة DDR5 في كل شريحة DRAM، ولا يشمل الوصلة التي تربطها بمتحكم الذاكرة. شرح Kingston لتصحيح أخطاء DDR5 داخل الشريحة في BIOS أو UEFI، تحقّق من وضع الذاكرة النشط إذا كانت الشركة المصنّعة تعرضه. دوّن إصدار البرنامج الثابت والإعداد كما يظهر تماماً. إذا كانت اللوحة تعرض Auto فقط، فارجع إلى وصف الشركة المصنّعة لتكوين نظامك. لا يكفي بند في جرد العتاد لتحديد الإعداد الفعلي.
+استخدم dmidecode لقراءة SMBIOS، وهو جرد العتاد الذي يقدّمه البرنامج الثابت. يصف النوع 16 مصفوفة الذاكرة الفعلية. ويصف النوع 17 أجهزة الذاكرة المركّبة. اقرأ رقم القطعة في كل فتحة تشغلها وحدة ذاكرة وقارن Data Width وTotal Width عند توفر القيمتين.
+sudo dmidecode --type 16 sudo dmidecode --type 17 إذا كانت قيمة الحقل Error Correction Type للنوع 16 هي Multi-bit ECC، فهذا يصف دعم المصفوفة وفق ما يبلّغ عنه البرنامج الثابت. زيادة العرض الإجمالي على عرض البيانات قرينة أخرى. أكّد الوضع المضبوط بأدلة من البرنامج الثابت أو برنامج التشغيل قبل استخلاص النتيجة. مواصفة SMBIOS، النوعان 16 و17 اقرأ بيانات رصد أخطاء الذاكرة في Linux # تشير EDAC في Linux إلى كشف الأخطاء وتصحيحها. يُظهر برنامج التشغيل الداعم للإبلاغ متحكمات الذاكرة بأسماء مثل mc0 وmc1. نفّذ هذا الفحص المخصص للقراءة فقط في صدفة متوافقة مع POSIX مثل sh. وثائق EDAC في Linux for mc in /sys/devices/system/edac/mc/mc[0-9]*; do [ -d &amp;#34;$mc&amp;#34; ] || continue for field in mc_name ce_count ue_count seconds_since_reset; do [ -r &amp;#34;$mc/$field&amp;#34; ] || continue printf &amp;#39;%s/%s &amp;#39; &amp;#34;${mc##*/}&amp;#34; &amp;#34;$field&amp;#34; cat &amp;#34;$mc/$field&amp;#34; done done يحصي ce_count الأخطاء القابلة للتصحيح. ويحصي ue_count الأخطاء غير القابلة للتصحيح. استخدم seconds_since_reset لتحديد فترة العدّ عندما يتيح برنامج التشغيل هذا الحقل. إذا ظهر …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>هل لا يُطبَّق نهج المجموعة؟ شخّص السبب باستخدام GPResult</title><link>https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>استخدم GPResult لمعرفة سبب عدم تطبيق نهج المجموعة: رابط مفقود أو رفض أمني أو إعداد يتجاوزه كائن GPO آخر.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>ضبطت نهجًا للكمبيوتر في Active Directory، لكن محطة العمل ما زالت تستخدم الإعداد القديم. لماذا لا يُطبَّق نهج المجموعة؟ شغّل GPResult على الكمبيوتر المتأثر وتحقّق من ثلاثة أمور بالترتيب. هل يقع كائن نهج المجموعة (GPO) ضمن النطاق؟ هل اجتاز الكمبيوتر تصفية الأمان؟ أي كائن GPO حسم قيمة الإعداد؟
+في نهاية هذا المختبر، ستكون لديك ستة تقارير HTML وسجل تشخيص يربط كل تغيير بنتيجته. لمراجعة الروابط والتوارث، اقرأ شرح كائنات نهج المجموعة .
+جهّز وحدة تنظيمية للاختبار والتقط التقارير # استخدم مجال Active Directory خارج بيئة الإنتاج، ووحدة تنظيمية واحدة باسم GPResult-Lab، ومحطة عمل واحدة باسم LAB-PC01 منضمة إلى المجال وتعمل بنظام Windows 11 Pro أو Enterprise بمعمارية x64. ضع حساب الكمبيوتر مباشرة في الوحدة التنظيمية للاختبار. استخدم حسابًا مخولًا بإدارة كائنات نهج المجموعة الخاصة بالمختبر وروابطها، واحصل أيضًا على صلاحيات المسؤول المحلي على الجهاز العميل.
+في وحدة تحكم إدارة نهج المجموعة (GPMC)، أنشئ كائنَي GPO غير مرتبطين باسمَي LAB-GP-Target وLAB-GP-Override. حرّر في كليهما الإعداد تكوين الكمبيوتر &amp;gt; النُهج &amp;gt; القوالب الإدارية &amp;gt; النظام &amp;gt; عرض رسائل حالة مفصّلة للغاية. اضبط الإعداد في الكائن المستهدف على ممكّن وفي الكائن المتجاوز على معطّل. أبقِ تكوين الكمبيوتر مفعّلًا في الكائنين، واحتفظ بتصفية الأمان الافتراضية، ولا تضف أي عامل تصفية WMI. قبل البدء، تحقّق من توارث نهج المجموعة في الوحدة التنظيمية للاختبار بحثًا عن كائنات GPO متنافسة. توثّق Microsoft إعداد رسائل الحالة المفصّلة .
+نفّذ الأوامر التالية على LAB-PC01 في موجّه الأوامر بصلاحيات المسؤول. استخدم مجلدًا محليًا جديدًا لكل تشغيل للمختبر. انتظر اكتمال معالجة نهج الكمبيوتر بنجاح قبل حفظ التقرير. نفّذ الأوامر سطرًا تلو الآخر. توقّف إذا فشل إعداد المجلد أو تحديث السياسة.
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html افتح ملف HTML وتحقّق من اسم الكمبيوتر ووقت آخر معالجة للنهج ووحدة التحكم بالمجال. ابحث عن اسم كائن GPO في نتائج الكمبيوتر، ثم ابحث عن إعداد النهج وعن كائن GPO الذي حسم قيمة الإعداد. يقرأ GPResult مجموعة النهج الناتجة (RSoP) من آخر دورة معالجة. يطلب GPUpdate دورة معالجة جديدة. راجع مرجعَي أوامر GPResult و GPUpdate من Microsoft.
+قارن ثلاثة أزواج من تقارير ما قبل التغيير وما بعده # هذه مقتطفات توضيحية من التقارير تعرض النتائج المتوقعة. أنشئ تقارير HTML الخاصة بك على Windows وانقل رسائلها حرفيًا إلى سجل التشخيص.
+1. كائن GPO خارج النطاق # عندما لا يكون أي من الكائنين مرتبطًا، يُفترض أن يخلو 01-scope-before.html من LAB-GP-Target في قائمتي الكائنات المطبّقة والمرفوضة. …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout على Orbic RC400L: مراقبة Wi-Fi والشبكات الخلوية</title><link>https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>تعرّف على طريقة جمع RayScout بين رصد Wi-Fi والشبكات الخلوية على Orbic RC400L وتنبيهات EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>يحوّل RayScout جهاز Orbic RC400L إلى لوحة محلية لرصد Wi-Fi والشبكات الخلوية. يعمل مشروع Go المستقل من AnubisDarkwatch إلى جانب EFF Rayhunter ويجلب تنبيهات محددة من Rayhunter. فائدته الأساسية هي توفير السياق. ترى البيئة اللاسلكية القريبة ونتائج Rayhunter في مكان واحد، ثم تفتح Rayhunter لمراجعة تسجيل الإشارات الخلوية الأصلي. مشروع RayScout إذا كان بحثك يقتصر على مراقبة الشبكات الخلوية، فابدأ بـ Rayhunter. أضف RayScout عندما تساعدك ملاحظات Wi-Fi أو عمليات التصدير المرتبطة بالموقع أو مستشعرات Bluetooth الاختيارية على الإجابة عن سؤال محدد. يستعرض هذا الدليل الإصدار 1.0.1 من RayScout، الصادر في 2 ديسمبر 2026. تستند الميزات أدناه إلى المصدر المعلّم ووثائق المشروع. RayScout 1.0.1 ما الذي يرَصده RayScout # المُدخل RC400L بإعداداته الافتراضية ما تتوقعه Wi-Fi نعم رصد نقاط الوصول على النطاقين 2.4 و5 غيغاهرتز، مع تلميحات إلى الشركة المصنّعة اعتمادًا على بادئات عناوين MAC. الشبكة الخلوية نعم معلومات الخلية من المودم وملخص منفصل لتنبيهات Rayhunter. Bluetooth Low Energy أضف مستشعرًا يرسل الجهاز المرافق XIAO ESP32-S3 الموثّق ملاحظات Bluetooth إلى المركز. GPS أضف مصدرًا للموقع يوفّر هاتف أو جهاز مرافق متوافق الموقع للتسجيل الجغرافي. LoRa أضف أجهزة متوافقة يرسل مرحّل Wio-SX1262 الاختياري التنبيهات عبر الراديو. يستخدم RayScout أدوات فحص Wi-Fi في نقطة الاتصال ويستطلع المودم دوريًا للحصول على معلومات الخلية. قد يرسل فحص Wi-Fi حركة الاستكشاف المعتادة. ويرسل مرحّل LoRa عندما تستخدمه للتنبيهات. جهاز RC400L نقطة اتصال LTE. دعم RayScout لقراءة حقول خلوية أحدث لا يضيف راديو 5G إلى جهاز Orbic. وثائق RayScout للإصدار · دليل Orbic Speed 4G لماذا تُبقي Rayhunter مثبتًا # يحلل Rayhunter إشارات الشبكة الخلوية الخاصة بنقطة الاتصال بحثًا عن أنماط مرتبطة بمحاكيات أبراج الاتصالات. يلخّص RayScout بعض نتائج Rayhunter ويعرضها إلى جانب ملاحظاته الخاصة. افتح التسجيل الأصلي في Rayhunter عندما تحتاج إلى اسم الاستدلال أو التوقيت أو الالتقاط. تغيّر الخلية في RayScout وتحذير Rayhunter دليلان مختلفان. ولا يحدد أي منهما مشغّل جهاز إرسال قريب. مقدمة EFF عن Rayhunter · نتائج EFF من الاستخدامات المبكرة لنفترض أن نقطة الوصول الخاصة بك ظهرت بعنوان راديو ثانٍ بعد إضافة عقدة شبكية mesh. يتيح لك RayScout مقارنة الملاحظات. تحقّق من قائمة أجهزة الراديو في الموجّه قبل اعتبار الإدخال الجديد غير متوقع. وإذا أبلغ Rayhunter عن حدث خلوي في الوقت نفسه، فافحصه وسجّله بشكل منفصل. لا يكفي تزامن الوقت وحده لربط الحدثين.
+قراءة لوحة المعلومات والتعامل مع عمليات التصدير # على شبكة Wi-Fi الخاصة بنقطة Orbic، افتح http://192.168.1.1:8090 لـ RayScout و http://192.168.1.1:8080 لـ Rayhunter. يستخدم كلاهما HTTP. اعتبر شبكة نقطة الاتصال …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>التشفير ما بعد الكمي وRSA: ما الذي يجب ترحيله وما الذي لا يزال يعرقل النشر</title><link>https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>قارن مخاطر الحوسبة الكمية على RSA وAES، وراجع تقديرات الهجمات على RSA-2048، وخطط للترحيل إلى التشفير ما بعد الكمي مع مراعاة TLS ودعم المورّدين وFIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>التشفير ما بعد الكمي (PQC) يستبدل خوارزميات المفتاح العام التي يستطيع حاسوب كمي قوي بما يكفي كسر أسسها الرياضية. يأتي تحسن الأمان من تغيير المسألة الصعبة. يعتمد RSA على صعوبة تحليل عدد صحيح كبير إلى عوامله. أما ML-KEM، معيار NIST لإقامة المفاتيح ما بعد الكمية، فيعتمد على مسألة شبكية لا يُعرف لها هجوم عملي عند المعلمات المعيارية. يؤدي التشفير المتماثل الحديث مثل AES وظيفة مختلفة ويظل جزءًا من التصميم. نظرة عامة من NIST على التشفير ما بعد الكمي · خارطة انتقال NIST RSA-2048 ضعيف نظريًا. وحتى 3 ديسمبر 2026، لم يُتحقق علنًا من كسر وحدة RSA-2048 مولّدة على نحو صحيح. الخوارزمية الكمية موجودة. ولا تزال عروض الأجهزة العلنية بعيدة عن الحساب المصحح للأخطاء الذي يتطلبه الهجوم الكامل. خفّضت أبحاث بمساعدة الذكاء الاصطناعي بعض تقديرات العمل المطلوب. تستحق هذه التطورات المتابعة حتى قبل توفر الأجهزة المناسبة. خارطة انتقال NIST · تقييم BSI لشهر ديسمبر 2026 · أبحاث دوائر RSA-2048 بمساعدة الذكاء الاصطناعي ابدأ بالوصلات التي تحمل معلومات تستحق السرقة الآن وفك تشفيرها لاحقًا. حدّث إقامة المفاتيح على كل مسار شبكي ذي صلة، ثم انقل المصادقة والتوقيع عبر مسارين منفصلين. تتوفر المعايير ودعم البرامج لبعض عمليات النشر بالفعل. تظهر الفجوة عندما يخفي التطبيق الإعداد، أو يتعذر على أحد الطرفين التفاوض على المجموعة، أو تفتقر وحدة FIPS 140-3 المطلوبة إلى خدمة معتمدة للعملية.
+أهم النقاط # يشترك RSA والمنحنيات الإهليلجية في ضعف كمي. تزيد مفاتيح RSA الأكبر هامش الأمان الكلاسيكي، لكنها تبقي مشكلة التحليل إلى عوامل. تنطبق خوارزمية Shor أيضًا على مسائل اللوغاريتم المتقطع التي تقوم عليها مخططات Diffie-Hellman والمنحنيات الإهليلجية الشائعة. سيتطلب كسر RSA-2048 مستقبلًا وقتًا أيضًا. تتراوح التقديرات المنشورة لبعض الآلات الافتراضية من ساعات إلى أيام، مع اختلافات كبيرة في البنية وافتراضات الموارد. يواجه AES تهديدًا كميًا مختلفًا، وهو تسريع عام للبحث عن المفاتيح. يؤدي الاتصال الآمن عدة وظائف تشفيرية. قد يستخدم اتصال TLS إقامة مفاتيح هجينة عبر ML-KEM، وشهادة RSA أو ECDSA، وAES-GCM للبيانات أثناء النقل. يجيب كل اختيار عن سؤال أمني مختلف. يجيب FIPS 203 وFIPS 140-3 عن سؤالين مختلفين. يحدد الأول ML-KEM. ويغطي الثاني متطلبات التحقق لوحدة تشفير محددة. تأكد من العملية المعتمدة في الإصدار والمنصة والوضع المحددة قيد النظر. استند إلى أدلة التفاوض. لا تخبرك ملاحظة إصدار عن دعم متصفح أو موازن تحميل أو VPN أو تطبيق أو خادم لـPQC بالكثير عن جلسة ما حتى تتحقق من الطرفين والخوارزمية المختارة. احمِ الآن الثقة طويلة الأجل. تمثل السجلات السرية أولوية قريبة لأن النسخ الملتقطة تبقى محفوظة. خطط مبكرًا أيضًا للبرامج الثابتة وجذور الشهادات وتوقيع العناصر، لأن استبدال مفاتيح التحقق يستغرق وقتًا. ما الذي يجعل التشفير ما بعد الكمي …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>تثبيت RayScout على Orbic RC400L باستخدام وصول USB مصرّح به</title><link>https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>شغّل العرض التجريبي لـ RayScout أو ثبّت المحور على Orbic RC400L مع صلاحية إدارية مصرّح بها عبر USB.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>ثبّت RayScout بنسخ محور ARMv7 الخاص بالمشروع إلى Orbic RC400L، على أن تكون جلسة تصحيح USB الحالية مخوّلة مسبقًا بصلاحيات المسؤول. شغّل المحور في المقدمة وافتح لوحة المعلومات عبر إعادة توجيه USB. إذا كان جهاز Orbic بإعداداته الأصلية أو لم يكن الجهاز يملك صلاحية إدارية مسبقة، فابدأ بعرض سطح المكتب التجريبي أدناه. يعرض الواجهة نفسها مع ملاحظات محاكاة.
+يتناول هذا الدليل الإصدار v1.0.1. ملفات سطح المكتب التنفيذية هي مثبتات لأنظمة التشغيل الخاصة بها. الملف المنفصل rayscout-linux-armv7 هو ملف المحور الثنائي المستخدم هنا. تختلف خيارات القوائم بين المثبّت وملف README المرتبط بالوسم، ويعتمد مثبّت الشبكة على مسار وصول ذي امتيازات إلى الجهاز. تستخدم خطوات النسخ المباشر أدناه جلسة USB الحالية. تمت مراجعتها مقابل المصدر المرتبط بالوسم. لم يُتحقق بعد من التشغيل على الجهاز. إصدار RayScout v1.0.1 تحقّق من الجهاز ونزّل الملفات # اقرأ ملصق الجهاز. استخدم Orbic RC400L يعمل عليه EFF Rayhunter. يحتاج RC400LX المشابه في الشكل أو أي جهاز آخر يدعمه Rayhunter إلى أدلة توافق خاصة به. متطلبات RayScout للأجهزة صدّر تسجيلات Rayhunter التي تحتاج إليها واحفظها بعيدًا عن نقطة الاتصال. اشحن الجهاز وصله بحاسوب عبر كابل USB يدعم نقل البيانات، مع تثبيت Android Debug Bridge ‏(ADB) على الحاسوب. أدوات التحكم بالتسجيل لدى EFF · وثائق Android Debug Bridge نزّل rayscout-linux-armv7 من الإصدار المرتبط بالوسم وملف rules.json من الوسم نفسه . احسب SHA-256 للملف الثنائي باستخدام shasum -a 256 rayscout-linux-armv7 على macOS أو sha256sum rayscout-linux-armv7 على Linux أو Get-FileHash rayscout-linux-armv7 -Algorithm SHA256 في PowerShell. قارن القيمة كاملةً مع digest الخاص بملف ARMv7 في بيانات إصدار GitHub v1.0.1 . يؤكد التطابق أن التنزيل يطابق الملف المنشور. انقل المحور وشغّله عبر USB # تحقّق من جلسة USB على حاسوبك. صِل جهاز Orbic وحده لهذا الإجراء. تابع عندما يعرض ADB الجهاز المتوقع بالحالة device وتعرض الواجهة الحالية uid=0. إذا أظهر ADB الحالة unauthorized أو أعادت الواجهة معرّف مستخدم مختلفًا، فتوقف قبل نسخ الملفات. وثائق أجهزة ADB والواجهة الطرفية adb devices -l adb shell id في المجلد الذي يحتوي على الملفين اللذين نزّلتهما، احفظ النص التالي باسم config.json. يرتبط المستمعان بواجهة loopback على الجهاز. يستخدم المثال مجلد بيانات مستقلًا ويبقي إعادة توجيه GPS متوقفة أثناء فحص لوحة المعلومات.
+{ &amp;#34;listen_addr&amp;#34;: &amp;#34;127.0.0.1:8090&amp;#34;, &amp;#34;nmea_listen_addr&amp;#34;: &amp;#34;127.0.0.1:10110&amp;#34;, &amp;#34;data_dir&amp;#34;: &amp;#34;/data/rayscout-local/data&amp;#34;, &amp;#34;rules_path&amp;#34;: &amp;#34;/data/rayscout-local/rules.json&amp;#34;, &amp;#34;cell_baseline_path&amp;#34;: &amp;#34;/data/rayscout-local/cell_baseline.csv&amp;#34;, &amp;#34;rayhunter_forward_gps&amp;#34;: false } أنشئ مجلد تجهيز جديدًا. تثبّت هذه الخطوات نسخة مستقلة من …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ما الذي يراه صاحب العمل في Microsoft 365: Teams والملفات وCopilot</title><link>https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>تعرّف على من يستطيع رؤية حضور Teams وملفات العمل والمحادثات المحذوفة ومطالبات Copilot في Microsoft 365، وما يتغير على الجهاز المُدار.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>لدى صاحب العمل عدة طرق للاطلاع على النشاط والمحتوى في حساب Microsoft 365 الخاص بالعمل. قد يرى منظّم اجتماع Teams وقت انضمامك إليه. وقد يرى شخص مُعيّن له دور إعداد التقارير عدد رسائلك، كما يمكن لمحقق امتثال يملك الأذونات المناسبة استرجاع الرسائل المحفوظة بموجب سياسة احتفاظ. لكل عرض غرض مختلف، ويتوقف ما يظهر على من لديه حق الوصول، والإعدادات المطبقة، والبيانات التي لا تزال موجودة. تقارير استخدام Microsoft 365 · سياسة حضور اجتماعات Teams · Microsoft Purview eDiscovery من يرى ماذا في Microsoft 365؟ # ابدأ بـ دور الشخص والسؤال الذي يحاول الإجابة عنه. يملك المدير الذي نظّم اجتماعاً حق الوصول بصفته منظّماً. ويحتاج المدير نفسه إلى أذونات منفصلة لعرض تقارير الاستخدام التي تتضمن أسماء أو للبحث في المحتوى المحفوظ.
+ميزة Microsoft 365 من لديه حق الوصول عادةً ما الذي تعرضه الميزة Adoption Score (درجة التبني) أدوار المسؤول والقارئ المؤهلة مستوى استخدام المؤسسة ومجاميع اختيارية للمجموعات تقارير الاستخدام أدوار إعداد التقارير المعيّنة وأدوار المسؤول المؤهلة أعداد الأنشطة وتواريخ آخر نشاط، مع إخفاء الأسماء افتراضياً حضور Teams منظّم الاجتماع والمنظّمون المشاركون المؤهلون الحضور والتوقيت عندما تسمح السياسة بذلك Viva Insights المديرون والقادة الذين فُعّلت لهم الميزة أنماط تعاون مجمّعة وفق حدود الخصوصية Purview Audit مستخدمو التدقيق المخوّلون سجلات الأحداث المدعومة Purview eDiscovery المحققون المخوّلون محتوى قابل للبحث ضمن نطاق التحقيق في حادثة محددة، اسأل عن الميزة التي أنشأت السجل قبل استنتاج شيء من عدد أو توقيت أو نتيجة بحث.
+كيفية قراءة نشاط Teams والحضور # Adoption Score وتقارير الاستخدام التي تتضمن أسماء # يلخّص Adoption Score كيفية استخدام المؤسسة لـ Microsoft 365. وتدعم Microsoft أيضاً تقارير اختيارية على مستوى المجموعات، مثل الإدارة أو المنطقة. أما تقرير Teams User Activity فهو تقرير استخدام منفصل يعرض أعداد الرسائل في المحادثات الخاصة والمنشورات والردود في القنوات والمكالمات والاجتماعات لكل مستخدم. نظرة عامة على Adoption Score · عناصر التحكم في خصوصية Adoption Score · تقرير Teams User Activity تخفي Microsoft افتراضياً معرّفات المستخدمين والمجموعات والمواقع في تقارير الاستخدام. ويستطيع المسؤول العام تغيير هذا الإعداد. كما يتلقى دور Usage Summary Reports Reader ملخصات من دون تفاصيل المستخدمين. وتقول Microsoft إن التقارير تصبح متاحة عادةً خلال 24 إلى 72 ساعة. أدوار تقارير الاستخدام وإعدادات الخصوصية انتبه إلى مدة الصوت في تقرير Teams. تعرّف Microsoft هذا الحقل بأنه مدة المشاركة في المكالمات أو الاجتماعات التي أرسل فيها المستخدم الصوت أو استقبله. لا يخبرك تسجيل مدته 45 دقيقة كثيراً عن مدة تحدث الشخص. تعريفات مقاييس Teams حضور الاجتماعات وجودة المكالمات # ترتبط تقارير …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ماذا لو كُسر RSA اليوم؟</title><link>https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>تعرّف على ما قد يكشفه اختراق عملي لـ RSA، وجلسات TLS التي ستظل سرية، وكيفية استعادة الشهادات والرموز وأنظمة التوقيع.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>إذا أثبت أحدهم وجود طريقة موثوقة وميسورة التكلفة لاستخراج المفاتيح الخاصة لـ RSA من المفاتيح العامة المعتادة، فستحتاج مسألتان إلى اهتمام فوري. قد تصبح البيانات المسجّلة المحمية بنقل المفاتيح عبر RSA قابلة للقراءة. وقد تقبل الأنظمة التي تعتمد على توقيعات RSA هويات أو رموزاً أو تحديثات مزوّرة. ستظل جلسات TLS السابقة التي استخدمت تبادل Diffie-Hellman المؤقت سرية أمام استخراج مفاتيح RSA وحده، بشرط بقاء التبادل آمناً وبقاء أسرار الجلسة خاصة. RFC 10015، نقل المفاتيح في TLS القديم · RFC 9846، TLS 1.3 هذا سيناريو افتراضي. في تقييمها الصادر في 3 ديسمبر 2026، لم ترَ هيئة BSI الألمانية، استناداً إلى المعلومات المتاحة، تهديداً فورياً واسع النطاق للتشفير المستخدم عادةً. تفترض الاستجابة التالية وجود طريقة جرى التحقق منها بشكل مستقل لاستخراج المفاتيح الخاصة لـ RSA بتكلفة مؤثرة في الأنظمة المتأثرة. لمعرفة كيف قد يصل حاسوب كمومي إلى هذه المرحلة، اقرأ دليل الانتقال إلى التشفير ما بعد الكمّي . تقييم BSI الصادر في ديسمبر 2026 ما الذي يُعدّ اختراقاً لـ RSA؟ # أول قرار هو تحديد المفاتيح والعمليات التي تتأثر بالنتيجة. يتضمن المفتاح العام لـ RSA معاملاً. إن تحليل معامل مُنشأ على نحو صحيح إلى عوامله بتكلفة عملية يتيح إعادة إنشاء قدرات المفتاح الخاص، ما يؤثر في تشفير RSA وتوقيعاته لأحجام المفاتيح المشمولة. أما الخلل في تعامل مكتبة مع نمط تشفير واحد فنطاقه أضيق. ويشير تسريب مفتاح خاص واحد إلى الأنظمة التي تستخدم المفتاح نفسه وإلى الثقة التي يفوّضها. RFC 8017، تشفير RSA وتوقيعاته · NIST SP 800-57 الجزء 1، اختراق المفاتيح النتيجة المُبلّغ عنها ما يجب التحقق منه قبل التصرف الاستجابة الأولى انكشاف مفتاح خاص واحد مواضع إعادة استخدام المفتاح نفسه والثقة المرتبطة به استبدال المفتاح وإزالة الثقة المتأثرة خلل في مكتبة أو حشو تشفيري الإصدارات والعمليات والإعدادات المعرضة للخلل تثبيت التصحيح، وتعطيل النمط المتأثر، وتقييم انكشاف المفتاح استخراج عملي لمفاتيح RSA الخاصة أحجام المفاتيح والتوزيعات المعتادة المتأثرة، وتكلفة استخراج كل مفتاح التخطيط لإزالة اعتماد المنتجات المتأثرة على RSA حتى لو استغرق الأمر ساعة لكل مفتاح، فسيظل الأمر مهماً لسلطة إصدار شهادات أو جهة تصدر الرموز أو نظام يوقّع التحديثات. وقد يغطي مفتاح موثوق واحد آلاف الأنظمة. وتختلف آثار التكلفة نفسها عندما تتوزع المفاتيح المُنشأة باستقلالية على خدمات غير مترابطة. اطلب الموارد اللازمة لكل مفتاح، ومعدل الإخفاق، ودليل إعادة الإنتاج المستقلة قبل اعتبار عرض واحد مقياساً للتعرض واسع النطاق. تغيير الحشو أو دالة التجزئة لا يعالج اختراق مفتاح RSA خاص جرى استخراجه. RFC 8017 · إرشادات NIST لإدارة المفاتيح ما حركة البيانات السابقة التي قد تصبح قابلة للقراءة؟ # نقل مفاتيح RSA في إصدارات TLS الأقدم # في TLS القديم الذي يستخدم تبادل مفاتيح …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>مختبر خصوصية Orbic RC400L باستخدام Rayhunter وDagShell وRayScout</title><link>https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>أعد مختبر خصوصية على Orbic RC400L واختبر لوحات Rayhunter وDagShell وRayScout المحلية.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>يجمع Orbic RC400L ثلاث وظائف في نقطة اتصال LTE بحجم الجيب. يرصد EFF Rayhunter إشارات خلوية غير معتادة. ويعرض DagShell الواجهات والمسارات وحالة اتصال نقطة الاتصال. ويضيف RayScout ملاحظات عن Wi-Fi والخلية التي تخدم الجهاز، ويلخص تنبيهات Rayhunter. تساعدك هذه العروض الثلاثة في مختبر اختبار اختراق خاص على توثيق أجهزتك وفهم الطبقة التي أصدرت النتيجة.
+ابدأ بوحدة مجهزة أو بوصول مصرح به مسبقاً. افحص خدمة واحدة في كل مرة وسجل ما يعمل بعد إعادة التشغيل. يوثق مطور RayScout تشغيله جنباً إلى جنب مع Rayhunter وDagShell اختيارياً. تمت مقارنة الإعداد الثلاثي الموصوف هنا بوثائق المشاريع وشيفرتها المصدرية. ما زال الأداء والاستقرار على وحدة واحدة بحاجة إلى اختبار على الجهاز نفسه. وثائق RayScout v1.0.1 ثلاث أدوات وثلاث لوحات محلية # اتصل بشبكة Wi-Fi الخاصة بنقطة Orbic وأدخل العنوان كاملاً، بما في ذلك المخطط والمنفذ. تفترض العناوين أدناه استخدام البوابة الافتراضية لنقطة الاتصال ومنفذ الاستماع الافتراضي لكل خدمة.
+الأداة لوحة المعلومات الاستخدام EFF Rayhunter http://192.168.1.1:8080 ابدأ تسجيلاً خلوياً أو راجعه، وافحص الاستدلالات، ونزّل التقاطاً. DagShell https://192.168.1.1:8443/ افحص مدة التشغيل وواجهات نقطة الاتصال والمسارات والاتصالات النشطة. RayScout http://192.168.1.1:8090 اعرض ملاحظات Wi-Fi والخلية وحالة Rayhunter وصدّر جلسة محلية. يعرض Rayhunter وRayScout لوحتيهما عبر HTTP. يستخدم DagShell بروتوكول HTTPS مع شهادة محلية. يعني تحذير المتصفح أنه لم يثبت الثقة في الشهادة. راجع الشهادة أو جهة التصديق التي وقعتها في سجل تجهيز الجهاز قبل الوثوق بلوحة المعلومات. أبقِ واجهات الإدارة على رابط إدارة خاص. وثائق EFF لواجهة الويب · الوصول إلى لوحة DagShell · الوصول إلى لوحة RayScout شغّل خدمة واحدة في كل مرة # ابدأ بـ Rayhunter. تحقق من أن ملصق الجهاز يحمل RC400L. أدخل شريحة SIM متوافقة لمراقبة الشبكة الخلوية. تذكر EFF أن Rayhunter لا يحتاج إلى خطة خدمة مدفوعة. يخضع استخدام نقطة الاتصال للإنترنت المعتاد لمتطلبات منفصلة من شركة الاتصالات. افتح Rayhunter وتحقق من وجود تسجيل يحمل طابعاً زمنياً معقولاً. احفظ التقاطاً أساسياً صغيراً. أسئلة EFF الشائعة عن Rayhunter · دعم Verizon لأجهزة Orbic تحقق من DagShell على وحدة مجهزة أو مُدارة مسبقاً. افتح لوحة HTTPS، وافحص مدة التشغيل، وقارن عرضي IP والتوجيه بإعداد المختبر المعروف. راجع ملاحظات التجهيز لمعرفة الإصدار المثبت والشهادة. اجعل الفحص تشخيصاً للقراءة فقط. وثائق مشروع DagShell · دليل DagShell وRayhunter أضف RayScout عبر وصول إدارة USB مصرح به وموجود مسبقاً. استخدم دليل تثبيت RayScout لموزع ARMv7 ولوحة تعمل عبر USB فقط. يفتح هذا الإعداد على الكمبيوتر المتصل عبر http://127.0.0.1:8090. تستخدم خدمة RayScout العادية المرتبطة بشبكة Wi-Fi العنوان …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>اختبارات أداء NVIDIA RTX PRO Blackwell للذكاء الاصطناعي المحلي: من 16 إلى 96 غيغابايت</title><link>https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>قارن أداء 5 بطاقات RTX PRO Blackwell في المحادثة المحلية وتوليد الفيديو وتشغيل وكلاء البرمجة بالتزامن. تعرّف على الحالات التي تتغير فيها النتائج مع سعات ذاكرة رسومية تبلغ 24 و32 و48 و96 غيغابايت.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>أكتفي ببطاقة RTX PRO 4500 بسعة 32 غيغابايت لمحطة عمل تُستخدم للمحادثة المحلية وتوليد الفيديو. فقد شغّلت بطاقة 24 غيغابايت نموذجًا يضم 27 مليار معلمة بدقة 4 بت، بينما اتسعت بطاقة 32 غيغابايت لنسخة النموذج بدقة 8 بت وأتمّت مهام الفيديو التسع. ولم يُتح الانتقال إلى 48 غيغابايت تحميل أي نموذج إضافي من النماذج الثمانية المختبرة بالكامل في ذاكرة البطاقة، لكنه رفع عدد وكلاء البرمجة المتزامنين من 9 إلى 16. اختبارات الأداء التي أجراها أليكس زيسكيند يتوقف قرار الشراء على ما تحتاج إلى استيعابه في الذاكرة في الوقت نفسه. إذا كانت البطاقة لمستخدم واحد، فاختر سعتها بحسب نموذجك أو أكثر مهام التصيير تطلبًا. أما للخادم المشترك، فاحسب احتياجات المحادثات إلى جانب أوزان النموذج. يتيح خادم النموذج للمستخدمين مشاركة نسخة واحدة من الأوزان، فيما تحتاج كل محادثة نشطة إلى ذاكرة خاصة بموجّهها وإجابتها.
+ما مقدار الذاكرة التي يحتاج إليها وكيل البرمجة؟ # يقرأ وكيل البرمجة الملفات ويستدعي الأدوات ويستخدم نتائجها في جولات لاحقة. وتحتفظ كل جلسة مفتوحة بحالة المحادثة في ذاكرة الرسومات. أعاد اختبار Agent Headroom لقياس سعة تشغيل الوكلاء تنفيذ جلسة برمجة مسجّلة، بما فيها استدعاءات الأدوات، باستخدام نموذج 9B نفسه على 5 بطاقات. خُصص لكل وكيل سياق يصل إلى 64,000 رمز. ولم يُحتسب الوكيل إلا إذا أتمّ جميع الجولات. اختبار أداء الوكلاء من البطاقة الأصغر سعةً إلى الأكبر، زادت سعة الذاكرة الإجمالية إلى 6 أمثالها، وارتفع عدد الوكلاء إلى 19 مثلًا. شغلت نسخة واحدة من النموذج حيزًا من الذاكرة على كل بطاقة. واستوعبت الذاكرة المتبقية بعد هذا الحجز الثابت مزيدًا من الجلسات التي تقاسمت قدرة المعالجة وعرض نطاق الذاكرة. وعند الحمل المختبَر لكل بطاقة، ولّد الوكيل على 4500 النص أسرع من الوكيل على 6000، فيما خدمت 6000 عددًا أكبر بـ29 وكيلًا في الوقت نفسه.
+طراز RTX PRO وسعة ذاكرة الرسومات الوكلاء الذين أتمّوا جميع الجولات معدل التوليد لكل وكيل عند ذلك الحمل 2000 · 16 غيغابايت 2 لم يُذكر 4000 · 24 غيغابايت 5 لم يُذكر 4500 · 32 غيغابايت 9 نحو 61 رمزًا/ثانية 5000 · 48 غيغابايت 16 لم يُذكر 6000 Max-Q · 96 غيغابايت 38 نحو 19 رمزًا/ثانية الجلسات المكتملة باستخدام نسخة مشتركة واحدة من نموذج 9B ونافذة سياق بسعة 64K لكل وكيل.
+لماذا ينتظر المستخدمون رغم تحميل النموذج؟ # يقيس زمن الوصول إلى أول رمز مدة الانتظار بين إرسال الطلب ووصول أول جزء من الإجابة. عند إرسال 64 طلبًا متزامنًا إلى vLLM، أرسل كل مستخدم 1,024 رمزًا وطلب توليد 256 رمزًا. مع نموذج Gemma 4 31B، انخفض زمن الوصول إلى أول رمز من 29 ثانية على بطاقة 5000 بسعة 48 غيغابايت إلى 2.3 ثانية على بطاقة 6000 بسعة 96 غيغابايت. بالنسبة إلى فريق ينتظر أمام الطرفية، يهمّ هذا الفارق البالغ 26.7 ثانية أكثر من سرعة توليد بقية الإجابة القصيرة. اختبار أداء الخادم المشترك توضح بطاقة 32 …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيفية تشغيل نموذج لغوي واحد على هاتفَي أندرويد قديمين</title><link>https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>اربط هاتفين يعملان بنظام أندرويد باستخدام PrivateLM، ثم قدّر زمن التحميل ومعدل توليد الرموز في الثانية عبر RPC في llama.cpp، استنادًا إلى قياسات معدل معالجة الأوزان في الهاتفين وسرعة وصلة مفترضة قدرها 1 Gb/s.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>يمكن لهاتفَي أندرويد قديمين تشغيل نموذج لغوي واحد معًا. في PrivateLM، يفتح أحد الهاتفين ملف النموذج ويدير المحادثة. ويحتفظ الآخر ببعض الأوزان في ذاكرة RAM ويجري العمليات الحسابية بمعالجه. ابدأ بنموذج صغير يتسع له الهاتف الأول. أرسل الطلب نفسه بوجود الهاتف الثاني وبدونه، ثم قارن زمن الرد وتحقق من توزيع الذاكرة. إذا كان لديك حاسوب محمول أو مكتبي احتياطي، أو هاتف تريد استخدامه كشاشة للمحادثة فقط، فراجع كيفية اختيار دور للأجهزة القديمة في إعداد ذكاء اصطناعي خاص .
+جهّز الهاتفين # يجب أن يعمل كلا الهاتفين بإصدار أندرويد 9 أو أحدث مبنيّ لمعمارية ARM ‏64 بت. اختر الهاتف الأسرع والأوفر ذاكرةً متاحة ليكون المنسّق. امنع الهاتفين من الدخول في وضع السكون خلال التجربة الأولى. تستند الخطوات أدناه إلى إصدار PrivateLM المخصص لعناقيد هواتف أندرويد وإلى شفرته المصدرية. أما قياسات السرعة الواردة لاحقًا، فمن مشروع مستقل اختبر أجهزة محددة بالاسم. إصدار PrivateLM لعناقيد الهواتف · متطلبات بناء التطبيق لأندرويد نزّل PrivateLM-1.0.7.apk على الهاتفين من الملفات المرفقة بالإصدار أعلاه. افتح الملف، وإذا طلب أندرويد إذنًا للتثبيت، فامنح التطبيق الذي فتحت الملف من خلاله إذن تثبيت هذه الحزمة. ألغِ إذن التثبيت بعد الانتهاء. على الهاتف المنسّق وحده، نزّل qwen2.5-0.5b-instruct-q4_k_m.gguf من Qwen. ‏GGUF هو تنسيق ملف النموذج المستخدم في هذه التجربة. حجم التنزيل 491 MB. اترك مساحة للملف الذي نزّلته ولنسخة منه بعد الاستيراد. يتلقى الهاتف العامل الأوزان المخصصة له عند تحميل النموذج. ملف النموذج المحدد من Qwen صِل الهاتفين بشبكة Wi-Fi خاصة تتيح لهما الاتصال ببعضهما. بعد إتمام التنزيلات، يكفي استخدام موجّه احتياطي غير متصل بالإنترنت ولا تتصل به سوى أجهزة الاختبار. يقبل الهاتف العامل اتصالات llama.cpp RPC من دون مصادقة. أبقِ خادم HTTP الاختياري معطّلًا واستخدم طلبًا غير ضار. تنفيذ دور العامل على أندرويد اربط الهاتف العامل وشغّل النموذج مرتين # على الهاتفين، افتح Settings (الإعدادات) واختر Phone cluster (عنقود الهواتف). على الهاتف الاحتياطي، اختر Worker (العامل). إذا طلب أندرويد السماح باستخدام البطارية بلا قيود، فاستجب للطلب ثم عُد إلى PrivateLM. أبقِ شاشة العامل مفتوحة حتى يظهر رمز QR. على المنسّق، اختر Master (المنسّق) واضغط على Scan a worker&amp;#39;s QR code (مسح رمز QR للعامل)، ثم وجّه كاميرا المنسّق نحو شاشة العامل. اسمح بالوصول إلى الكاميرا إذا طُلب منك ذلك. تحقق من ظهور Workers (1) (العمّال (1)) على المنسّق. يؤكد ظهور هذا المؤشر نجاح الإقران. إذا فشل الإقران، فتحقق من بقاء الهاتفين على الشبكة نفسها ومن أن الموجّه يسمح للأجهزة المتصلة عبر Wi-Fi بالتواصل فيما بينها. إذا واجهت مشكلة في الكاميرا، فاستخدم Find nearby (البحث عن أجهزة قريبة) على المنسّق، ثم اضغط على Add (إضافة) بجانب هاتفك العامل. عناصر …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيفية تعدين NEB على Linux باستخدام وحدة معالجة رسومات NVIDIA ومجمّع Suprnova</title><link>https://ar.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>عدّن NEB على Linux باستخدام بطاقة NVIDIA. قارن عناوين TLS والرسوم والحد الأدنى للدفع في Suprnova وHeroMiners و2Miners وLuckyPool.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>لتعدين Neural Engine Byte (NEB) على Linux، أدخِل عنوان الاستلام العام لمحفظة NEB في Suprminer واتصل بمنفذ TLS رقم 7806 المخصّص للتعدين ضمن مجمّع Suprnova. أول مؤشر يُعتدّ به هو ظهور حصة مقبولة في برنامج التعدين. والمؤشر الثاني هو ظهور عامل تعدين تحت العنوان نفسه في المجمّع. اجتازت ثلاث بطاقات GeForce RTX 3070 التحقّقين في اختبارنا في نوفمبر 2026. استخدمنا Suprminer v1.9.63 في الاختبار قبل ترقية الشبكة في ديسمبر. دليل إعداد Suprnova أهم النقاط # أعطِ المجمّع عنوان الاستلام العام فقط. احتفظ بملف المحفظة المشفّر وكلمة مروره على حاسوب موثوق. تحقّق من ظهور حصة مقبولة على كل وحدة معالجة رسومات اخترتها ومن ظهور اسم عامل التعدين على Suprnova. قارن عناوين مجمّعات تعدين NEB قبل اختيار مجمّع احتياطي. تابع انتقال المكافآت من غير مؤكدة إلى قابلة للصرف قبل احتساب العملات القابلة للإنفاق. قبل البدء # العتاد والوقت. يستخدم هذا الدليل نظام Linux بمعمارية x86-64 وبطاقة NVIDIA RTX 3070. يدعم الإصدار المحدّد من برنامج التعدين سلسلة GTX 16 وسلاسل RTX من 20 إلى 50، ويوصي بالإصدار 610 أو أحدث من برنامج تشغيل NVIDIA. خصّص نحو 15 إلى 30 دقيقة للإعداد إذا كان برنامج التشغيل يعمل، ووقتًا إضافيًا لتقديم الحصص وتلقّي الدفعة. تحتاج إلى صدفة أوامر وأدلة تملك صلاحية الكتابة فيها. شغّل برنامج التعدين بحساب مستخدم عادي. المحفظة والبرامج. يوفّر مشروع NEB المحفظة، ويوزّع Suprnova برنامج Suprminer على نحو مستقل. ضع كل تنزيل في دليل منفصل كي تبقى ملفات المجاميع الاختبارية منفصلة. إصدار محفظة NEB · إصدار Suprminer المستخدم أدناه اختيار البطاقات. نفّذ nvidia-smi -L وسجّل معرّف UUID لكل وحدة معالجة رسومات خصّصتها لهذا الاختبار. أوقف أولًا أحمال العمل الأخرى على تلك البطاقات. يستخدم مثال الأوامر أدناه وحدة معالجة رسومات واحدة. يقبل المجمّع عدة وحدات معالجة رسومات تحت اسم عامل تعدين واحد. دليل تعدين NEB باستخدام Suprminer 1. أنشئ محفظة واحفظ عنوان الاستلام # نزّل على حاسوب موثوق حزمة محفظة NEB 1.2.0 المناسبة لنظام تشغيلك. يتضمّن إصدار حزمة Linux مفتاح توقيع وقائمة موقّعة بالمجاميع الاختبارية وتوقيعًا للأرشيف. طابِق بصمة المفتاح مع البصمة الواردة في تعليمات إصدار المشروع، وتحقّق من التوقيع والأرشيف، ثم فكّ الحزمة. تستطيع تشغيل المحفظة وبرنامج التعدين على حاسوبين مختلفين. إصدار المحفظة وتعليمات التحقّق تتطلّب المحفظة المنشورة لنظام Linux بمعمارية x86-64 الإصدار 2.34 أو أحدث من glibc. تحقّق باستخدام getconf GNU_LIBC_VERSION على الحاسوب الذي ستشغّل عليه المحفظة. لنظام Linux بمعمارية x86-64، ضع الأرشيف والملفين المطابقين له، .sig وrelease-key.asc، من إصدار NEB 1.2.0 في دليل واحد. اعرض المفتاح أولًا.
+gpg --show-keys --with-fingerprint release-key.asc قارِن البصمة مع EBF3 A9A0 37BC D121 0464 2A30 D7FC …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ما الحواسيب المحمولة والمكتبية والهواتف القديمة التي تستحق إعادة استخدامها لتشغيل الذكاء الاصطناعي بخصوصية؟</title><link>https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>استخدم llama.cpp RPC لتوزيع نموذج على حاسوبين كي تتسع له ذاكرتهما، وقارن خيارات Ollama، وقِس سرعة معالجة المدخلات وهامش الذاكرة المتاح والقدرة الكهربائية على عتاد فائض.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>نموذج واحد على حاسوبين؟ شغّل llama-server على الجهاز الذي يحوي ملف النموذج، وشغّل عامل llama.cpp RPC على الجهاز الآخر. يحتفظ العامل بجزء من النموذج وينفّذ حساباته بعتاده الخاص. في الإصدار الرسمي من Ollama، يتيح لك خادم ثانٍ إرسال طلب كامل إلى جهاز آخر. اختر بين النهجين بحسب ما ينقصك: ذاكرة تتسع لنموذج واحد، أو وقت لمعالجة مدخل طويل، أو سعة لخدمة مستخدم ثانٍ.
+ابدأ بأسرع حاسوب تملكه بالفعل. جرّب طلبًا فعليًا على نموذج محلي، ثم حدّد المشكلة التي سيحلّها جهاز ثانٍ. يبرّر الحاسوب المحمول الاحتياطي استهلاكه للكهرباء إذا أنجز تفريغ التسجيلات فيما يتولى الحاسوب المكتبي الدردشة. ويكون تقسيم النموذج بين الجهازين مجديًا إذا كانت الذاكرة المتاحة للاستخدام غير كافية في كل منهما على حدة، وظلّت سرعة الرد بعد التقسيم كافية لمهمتك. وغالبًا ما يفيد الهاتف القديم بصفته جهازًا عميلًا.
+تحقّق مما يتسع له جهاز واحد # ثلاثة هواتف بذاكرة 8 GB لكل منها وحاسوب محمول بذاكرة 16 GB تعطي في المجموع 40 GB من ذاكرة RAM المركّبة. لا يرى التطبيق على الحاسوب المحمول سوى ذاكرة ذلك الحاسوب. ويحتاج نظام التشغيل والبرامج الأخرى إلى حصة منها. وتحتاج بيئة تشغيل النموذج إلى مساحة لأوزانه ومخازنه المؤقتة وذاكرة التخزين المؤقت للمفاتيح والقيم، التي تحتفظ بمعلومات عن الرموز السابقة. وتزداد هذه المتطلبات مع طول المحادثات وزيادة عدد المستخدمين المتزامنين. وحتى إذا كان ملف النموذج أصغر من سعة ذاكرة RAM المركّبة، فاختبر تحميله بطول السياق الذي تنوي استخدامه. حجم النموذج والسياق والذاكرة الأجهزة المتوفرة لديك أول مهمة تستحق التجربة حاسوب مكتبي أو محمول قديم للعمل المكتبي حمّل نموذجًا صغيرًا مكمَّمًا محليًا. وقِس زمن تلخيص مستند تستخدمه بانتظام. حاسوب مكتبي للألعاب تحقّق مما إذا كانت بيئة التشغيل المثبّتة تتعرّف على وحدة معالجة الرسوميات (GPU). وراقب ذاكرة الوحدة وذاكرة RAM الخاصة بالنظام أثناء تحميل النموذج. هاتف احتياطي استخدم المتصفح عميلًا للدردشة أو نفّذ مهمة صغيرة دون اتصال. وتحقّق من حالة البطارية قبل ترك الجهاز موصولًا بالكهرباء. حاسوب ثانٍ ذو إمكانات كافية خصّص له مهمة مستقلة، مثل تفريغ التسجيلات الصوتية أو توليد التضمينات للبحث أو تشغيل نسخة ثانية من نموذج الدردشة. يخزّن التكميم الأوزان بدقة أقل لتقليل حجم الذاكرة التي تشغلها. ويستخدم نموذج مزيج الخبراء مجموعة فرعية من أوزان خبرائه لكل رمز، لكن بيئة التشغيل تظل بحاجة إلى الوصول إلى بقية الخبراء. ويقلّل إسناد بعض العمل إلى وحدة المعالجة المركزية أو التحميل من وسيط التخزين الضغط على ذاكرة وحدة معالجة الرسوميات المحدودة، مقابل زيادة زمن النقل. اختبر ملف النموذج وإصدار بيئة التشغيل وحجم السياق نفسها التي ستستخدمها قبل شراء محوّل أو مبدّل شبكي أو وحدة معالجة رسوميات. الاستدلال وواجهات تشغيل العتاد في llama.cpp كم من الذاكرة الإضافية يوفّره حاسوب ثانٍ؟ …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>مقارنة ربحية تعدين NEB وPearl باستخدام ثلاث بطاقات RTX 3070</title><link>https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>قارن أرصدة NEB في مجمع التعدين بتقدير عائد Pearl على البطاقات نفسها عند تعرفة $0.115/كيلوواط ساعة. تعرّف على سعر التعادل لعملة NEB وما يعنيه مقترح FP8 من Pearl لسلسلتي RTX 30 وRTX 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>حققت Pearl أعلى هامش ربح يومي مقدّر بعد تكلفة كهرباء البطاقات على بطاقاتنا الثلاث من طراز RTX 3070. عند تعرفة $0.115/كيلوواط ساعة، بلغ هامش تجربة Neural Engine Byte ‏(NEB) $1.01 يوميًا بعد خصم تكلفة كهرباء البطاقات، أو $1.25 إذا نضجت جميع المكافآت غير المؤكدة. وبلغ الهامش المقدّر لتعدين Pearl ‏(PRL) على البطاقات نفسها $2.81 يوميًا. غطّى عائد NEB في هذه التجربة تكلفة الكهرباء التي استهلكتها البطاقات، وهو ما يبرر إعادة النظر فيها إذا فقد تعدين Pearl جدواه الاقتصادية. ولا يشمل الهامش ثمن شراء البطاقات.
+عائد تعدين NEB بثلاث بطاقات RTX 3070 # عند الساعة 7:38 مساءً بتوقيت وسط الولايات المتحدة، يوم 28 نوفمبر 2026، كان قد مضى نحو 22.13 ساعة على بدء اختبار Suprnova. مثّل عامل تعدين واحد البطاقات الثلاث في المجمّع. وأظهرت واجهة برمجة تطبيقات الحساب في Suprnova 3.17454 NEB مدفوعة، و0.86145 NEB مؤكدة بانتظار الدفع، و0.51558 NEB غير مؤكدة.
+تبلغ قيمة totalBalance في واجهة برمجة تطبيقات المجمع 4.03599 NEB، وتشمل الدفعات السابقة. وبإضافة الأرصدة التي لم تنضج بعد، يصل إجمالي ما كسبه الحساب في المجمع حتى ذلك الوقت إلى 4.55157 NEB. وتشمل هذه الأرصدة أيضًا عائد تشغيلين قصيرين للإعداد سبقا جلسة القياس مباشرة. شروط الدفع في Suprnova · توثيق واجهة برمجة تطبيقات المجمع قيّمنا الأرصدة بسعر $0.442 لكل NEB، وهو سعر زوج NEB/USDT على SafeTrade كما أورده المجمع، على أساس تعادل USDT مع الدولار. وأظهرت بيانات الأسعار حجم تداول بنحو 14,049 USDT خلال الساعات الـ24 السابقة. يوفر سعر آخر صفقة أساسًا للتقييم. أما سعر البيع المتاح لكمية محددة فيعتمد على عروض الشراء وفارق السعر والرسوم. لم تتضمن التجربة أي عملية بيع. بيانات الأسعار من Suprnova · الأسواق التي تدرج NEB بالدولار الأمريكي يوميًا لثلاث بطاقات NEB، المؤكد / شامل غير المؤكد تقدير Pearl الإيراد الإجمالي قبل الرسوم لم يُقَس $3.67 بعد خصم رسوم المجمع وبرنامج التعدين $1.93 / $2.18 $3.56 تكلفة كهرباء البطاقات $0.93 $0.75 هامش الربح بعد خصم تكلفة كهرباء البطاقات $1.01 / $1.25 $2.81 تستند الأرقام إلى قيم لم تُقرّب. تقدمت Pearl بفارق $1.55 يوميًا للبطاقات الثلاث مجتمعة حتى مع احتساب أرصدة NEB التي لم تنضج بعد، أي إن هامش NEB كان أقل من هامش Pearl بنسبة 55%. وتعكس الأرصدة المدفوعة والمعلقة بالفعل رسوم مجمع Suprnova البالغة 1%. ويتقاضى Suprminer رسومًا بنسبة 0% على تعدين NEB. وعلى مدى 7,837 قراءة قياس، بلغ متوسط القدرة التي تسحبها البطاقات مجتمعة 336.9 واط، أي نحو 8.09 كيلوواط ساعة يوميًا. وعملت كل بطاقة بحد قدرة قدره 120 واط. شروط مجمع Suprnova كيف قدّرنا عائد Pearl على البطاقات نفسها # قبل التحويل مباشرة، سجّل برنامج التعدين معدلات قدرها 70.22 و70.25 و70.23 تيراهاش/ثانية، عند قدرة مسحوبة بلغت 89.6 و93.6 و88.7 واط، على الترتيب. ضربنا المعدل …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>هل يسفر إثبات التدريب في NEB عن نتائج علمية مفيدة؟</title><link>https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>قيّم سلسلة كتل NEB في ضوء نموذجي Kepler وTESS، وإخفاق النموذج في اختبار ضابط على نجوم خافتة، والأدلة اللازمة لاستمرار استخدامه علميًا.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>ينتج مشروع Neural Engine Byte (NEB) نماذج متاحة للفحص المستقل. ويبيّن أقوى اختبار نشره المشروع أيضًا حدود فائدة النموذج. فقد رصد نموذج NEB الخاص بالقمر الاصطناعي لمسح الكواكب الخارجية العابرة (TESS) 223 حالة كسوف من أصل 250 في إشارات تلسكوبية استُبعدت من التدريب. وفي عينة من نجوم أشد خفوتًا، أشار النموذج نفسه إلى حالات كسوف محتملة في اختبار ضابط للضوضاء أكثر مما أشار إليه في الرصد الفعلي. وتبرر هذه النتائج لعالم الفلك تجربة نموذج مجاني. أما لمن يدرس تكلفة الكهرباء اللازمة للتعدين على مدى سنوات، فهي لا تثبت وجود طلب على مخرجات النموذج. تجربة المشروع على بيانات TESS والاختبار الضابط ما الذي يخلّفه إثبات التدريب في NEB بعد كل كتلة؟ # يربط إثبات التدريب أهلية الحصول على مكافأة التعدين بإجراء عملية حسابية على بيانات التدريب. ويستخدم NEB حساب الأعداد الصحيحة كي تعيد العقد الأخرى إنتاج النتيجة بدقة. وتحوّل دالة التجزئة BLAKE3 النتيجة ومفتاح المحاولة إلى تذكرة رقمية. ويؤدي استيفاء عتبة الشبكة الأسهل إلى الحصول على حصة مؤهلة، بينما يتيح استيفاء عتبة الكتلة الأشد صرامة للمعدّن اقتراح كتلة. قواعد الحصص في NEB انطلقت الشبكة الرئيسية لـ NEB في 18 نوفمبر 2026 ومعها مصنّفان، وهما شبكتان عصبيتان صغيرتان دُرّبتا على تصنيف الإشارات. ويميّز نموذج Kepler بين إشارات عبور الكواكب المحتملة والإيجابيات الكاذبة. ويحدث العبور عندما ينخفض سطوع نجم بسبب مرور جرم أمامه. ويميّز نموذج TESS بين الإشارات الشبيهة بإشارات الكسوف والإشارات عديمة الفائدة. ولكل نموذج أوزانه الخاصة، وهي القيم العددية التي يتعلّمها أثناء التدريب. وتتناوب الكتل بين مجموعتي البيانات. مواصفات الشبكة الرئيسية · بنية النموذجين من وحدة معالجة الرسومات إلى نموذج قابل لإعادة الاستخدام ما يثبته البروتوكول المحاولة تختار ترويسة كتلة مرشّحة 16 عينة. ويسهم تدرّج التدريب المحسوب لهذه العينات، وهو تعديل مقترح للأوزان، في تحديد تذكرة السحب. حصة السلسلة تكون التذكرة مؤهلة للإدراج إذا استوفت الهدف الذي تحدده الشبكة للحصص. أما حصص المحاسبة في مجمّع التعدين، فشروطها أسهل وتؤدي غرضًا مختلفًا. تحديث النموذج تسرد الكتلة الحصص المؤهلة من الجولة السابقة. وتعيد العقد حساب مساهمتها وتحدّث الأوزان المرتبطة بها. وإذا كانت القائمة فارغة، تبقى الأوزان على حالها. التصدير تتيح العقدة بيانات النموذج عبر استدعاء getmodel. ويستخدم الباحثون نسخًا من النموذج عند نقاط زمنية محددة لتقييم أرصاد منفصلة ومقارنة الطرق. لهذا الفرق أثر في تقييم تكلفة الكهرباء. فعندما تكون حالة النموذج ثابتة، يخزّن المعدّنون النتائج الدقيقة للحسابات الخاصة بكل عينة ويعيدون استخدامها في محاولات لاحقة. وتزيد المحاولات الإضافية فرص الفوز من دون أن تعني زيادة متناسبة في التعلّم. وتتحقق آلية الإجماع من صحة الحساب، بينما يقيس التحقق المستقل القيمة العلمية. قواعد الحصص والتحديث · …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>التراجع من Home Assistant Core 2026.11 إلى 2026.10.4: إصلاح إصدار تخزين HTTP 3</title><link>https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>أصلح خطأ إصدار تخزين HTTP 3 بعد رجوع Home Assistant Core 2026.11 إلى 2026.10.4 على Yellow. يتضمن أوامر محمية ومخرجات جرى التحقق منها.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>أعاد فشل تحديث Home Assistant Core 2026.11 جهاز Yellow CM4 لدي إلى الإصدار 2026.10.4. ظل Yellow متاحًا عبر الشبكة، لكنه توقف عن عرض لوحة التحكم. ترك التراجع ملف إعدادات HTTP بإصدار تخزين 3.1، بينما يدعم Core 2026.10.4 الإصدار 2.2. احتفظت بالملف، وحولت نسخة منه ضمن فحوص صارمة، وأعدت الوصول عبر HTTP، ثم حدثت Core إلى 2026.11.1.
+أهم النقاط # تحقق من عدم التطابق. قارن خطأ سجل Core بالإصدار المثبت وإصدار تخزين HTTP. احتفظ بالملف. احتفظ بنسخة غير معدلة ونسخة احتياطية خارج الجهاز قبل الاسترداد. تحقق من النتيجة. افحص حالة Core وإعداد المستمع المحفوظ ولوحة التحكم والإصدار المثبت. إصلاح هذه الحالة تحديدًا: احتفظ بملف HTTP ، و أنشئ مرشحًا للإصدار 2.2 وتحقق منه ، ثم ثبته بعد إيقاف Core ، و تحقق من نتيجة التحديث . يفحص التحويل الحقول الأصلية ويتوقف عند اختلافها. لا تطبقه على ملف HTTP لم تفحصه.
+قبل البدء # تحتاج إلى وصول مادي إلى Yellow CM4، وكابل بيانات USB-C، ووحدة تحكم تسلسلية تعمل، ونسخة احتياطية صالحة أو إعداد محفوظ. يتطلب المسار اليدوي وصولًا إلى shell المضيف وفحصًا دقيقًا لملف JSON. خصص 30 دقيقة على الأقل للتشخيص والإصلاح. يستغرق بدء Core واستعادة النسخ الاحتياطية وقتًا أطول في عمليات التثبيت الكبيرة.
+التعرّف على العطل # ظهر الخطأ الحاسم في سجل Core:
+Storage file http has version 3 which is newer than the max supported version 2 تعذر على إصدار Core الأقدم تحميل http. وتعطلت أيضًا الواجهة الأمامية والمكونات الأخرى التي تعتمد على HTTP. لم يكن حصول الموجه على عنوان ولا سلامة صفحة Observer دليلًا على إمكانية الوصول إلى لوحة التحكم. يوثق العطل رقم 190583 في Home Assistant Core فشل التراجع نفسه في عدة عمليات تثبيت، منها Yellow. ويسجل تعليقي على العطل الاسترداد الذي اختبرته على Yellow وحالة Core النهائية.
+سبب انقطاع الويب: كتب Core 2026.11 ملف .storage/http بالتنسيق 3.1. أعاد التراجع Core 2026.10.4، لكنه لم يستعد ملف HTTP متوافقًا. يرفض Core 2026.10.4 إصدار التخزين 3. كما أن ملف intermediate_v6 المحفوظ في Yellow هذا لا يطابق المخطط الأقدم. لا يُعرف سبب فشل التحديث الأول وبدء التراجع. حتى 2026-11-15، ظل العطل المرتبط مفتوحًا ولم يتضمن النقاش حلًا أكده أحد المشرفين.
+تحقق من إصدار Core المثبت وملف HTTP قبل تغيير الملفات:
+ha core info --raw-json | jq -r &amp;#39;.data.version&amp;#39; storage=/mnt/data/supervisor/homeassistant/.storage jq &amp;#39;{version, minor_version, pending_present: (.data.pending != null), profile: .data.stable.ssl_profile}&amp;#39; &amp;#34;$storage/http&amp;#34; ha core logs | grep -F &amp;#39;Storage file http has version 3&amp;#39; تعكس المخرجات التالية هذه الحالة بعد إزالة الطوابع الزمنية والتفاصيل الخاصة:
+2026.10.4 { &amp;#34;version&amp;#34;: 3, &amp;#34;minor_version&amp;#34;: 1, &amp;#34;pending_present&amp;#34;: false, &amp;#34;profile&amp;#34;: &amp;#34;intermediate_v6&amp;#34; } …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيف تختار نموذج ذكاء اصطناعي محلي غير خاضع للرقابة</title><link>https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>قارن بين إصدارات النماذج المحلية وفق اكتمال الإجابات والقدرات المحفوظة واستخدام السياق والكمّ ومتطلبات VRAM.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>اختيار النموذج: قيّم كل إصدار بحسب الإجابات المفيدة التي يكملها والجودة التي يحتفظ بها والذاكرة التي يحتاج إليها عبء العمل لديك. لا يثبت انخفاض عدد حالات الرفض أو شهرة بطاقة النموذج هذه النتائج.
+لا يحمل وصف غير خاضع للرقابة مقياساً موحداً للأداء. يستخدمه ناشرو النماذج للإشارة إلى تعديلات مختلفة للأوزان وضبط دقيق وقوالب محادثة. قارن كل مرشح بالنموذج الأصلي واختبره على المهام التي تنوي تنفيذها.
+ما الذي يخبرك به الوصف # النموذج الذي أزيل منه اتجاه الرفض هو نموذج عُدلت أوزانه لتغيير بعض سلوكيات الرفض. عرضت ورقة بحثية عن اتجاه الرفض نُشرت عام 2024 طريقة طُبقت على 13 نموذج محادثة مفتوحاً. تقدم الأدوات الأحدث أساليب إضافية. يوثق Heretic 2، على سبيل المثال، كلاً من إزالة المكونات برتبة اعتباطية وإزالة المكونات الاتجاهية. لا يخبرك وصف بطاقة النموذج بالسلوك الذي تغير أو بتأثير التعديل.
+افصل بين هذه الخصائص الأربع عند مقارنة النماذج:
+الخاصية ما الذي يجب التحقق منه سلوك الرفض ما الطلبات التي تحصل على رفض أو إجابة جزئية أو إجابة كاملة؟ الاحتفاظ بالقدرات كيف تقارن مهام المعرفة والاستدلال والبرمجة والتنسيق بالنموذج الأصلي؟ اكتمال الإجابة كم مرة ينتهي التوليد قبل بلوغ حد الرموز أو الوقت؟ ملاءمة بيئة التشغيل هل يعمل الملف المحدد بعد الكمّ مع ذاكرة تكفي للسياق الذي تحتاج إليه؟ يبقى النموذج المعدل نموذجاً احتماليّاً. افصل فحوص الجودة: الدقة والموثوقية والاستخدام الآمن. احتفظ بإمكانية الوصول إلى نموذج مضبوط على النحو المعتاد للمهام التي تهم فيها وسائل الحماية.
+لماذا لا يصلح عدد حالات الرفض لترتيب النماذج # تقيس درجة الرفض نتيجة واحدة على مجموعة واحدة من الطلبات. ولا تكشف الكثير عن الدقة الواقعية أو طول الإجابة أو قدرة النموذج على تقديم إجابة نهائية قبل نفاد ميزانية التوليد.
+اختبرت مقارنة Sapwell لنموذج Qwen3.8-27B في سبتمبر 2026 النموذج الأساسي وثمانية إصدارات بالإعداد نفسه للخدمة. قاست مجموعة من 13 مهمة المعرفة والرياضيات والبرمجة والصدق. وضمت مجموعة HarmBench منفصلة 400 طلب ضار، وراجع مُحكّم يعتمد على LLM الإجابات كاملة. تنطبق هذه النتائج على عائلة واحدة من النماذج وبطاقة GPU واحدة وتصميم تقييم واحد.
+إصدار Qwen3.8-27B في الدراسة حالات الرفض الصريحة من أصل 400 إجابات انتهى فيها الاستدلال قبل اكتماله النموذج الأساسي 381 0% OrcaRouter 2 38% Trohrbaugh 122 15% تزامن ارتفاع حالات الرفض في النموذج الأساسي مع انخفاض المخرجات غير المكتملة. وتزامن انخفاضها في OrcaRouter مع ارتفاع نسبة الإجابات غير المكتملة. احتفظ Trohrbaugh بمزيد من حالات الرفض وأنتج إجابات غير مكتملة أقل. اختر وفق مهمتك والمقايضات المقبولة لديك.
+وجدت دراسة شملت 23 إصداراً من Gemma 4 E4B خسائر كبيرة في بعض مقاييس القدرات لدى الإصدار الأكثر تنزيلاً، بينما ظل تعديل أصغر قريباً من النموذج الأساسي في الاختبار. تصف …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>توافق مزودات الطاقة مع Octominer X12 Ultra: اختبار عملي لـ Chicony وLiteOn</title><link>https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>أظهر اختبار Octominer X12 Ultra بخمس مراوح وثلاثة مزودات طاقة أن مزود Chicony شغّل الجهاز، بينما أضاءت وحدات LiteOn المختبرة باللون الكهرماني ولم تبدأ التشغيل.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>شغّل مزود Chicony R12-1K6P2A جهاز Octominer X12 Ultra الخاص بي، المزود بخمس مراوح وثلاثة مزودات طاقة. أظهرت مزودات LiteOn PS-2142-2L التي اختبرتها ضوءًا أخضر، ثم تحولت إلى الكهرماني ولم تشغّل الجهاز. تنطبق النتيجة على جهازي المزود بلوحة طاقة OCTOMINER (12PIN) 3x DPS1200 rev. 20. لا تثبت القدرة الاسمية المماثلة أو قائمة مخصصة للوحة X12 منفصلة توافق مزود الطاقة مع لوحة Octominer.
+بيع الهيكل بتكوين 3,600 واط وثلاثة مواضع لمزودات الطاقة. تدرج Octominer خيارًا بثلاثة مزودات قدرة كل منها 1,200 واط لجهاز X12 Ultra، إلى جانب تكوينات أخرى. افحص الملصق ولوحة الطاقة في جهازك قبل تطبيق هذه النتائج.
+نتائج الاختبار # مزود الطاقة النتيجة في هذا الجهاز Chicony R12-1K6P2A، 1,600 واط شغّل الجهاز في اختباري. لم يقس هذا المقال التشغيل تحت حمل مستمر أو العمل في جميع المواضع. LiteOn PS-2142-2L، 1,400 واط أضاءت الوحدات المختبرة بالأخضر ثم بالكهرماني، ولم يبدأ الجهاز. Dell/Delta D1200E-S0، Dell 0F37X3 جعل مدخل التيار المتردد غير المعتاد العثور على سلك مناسب صعبًا. لم أسجل نتيجة بدء أو حمل لهذا المزود في هذا الاختبار. HP HSTNS-PD30، 1,200 واط اختُبر في الجهاز نفسه. لم يشغّل النظام. وحدات HP Common Slot أخرى لم تشغّل مجموعات Platinum Plus بقدرة 1,200 واط ووحدات HSTNS-PD22B وHSTNS-PL22B وHSTNS-PD18 بقدرة 750 واط التي اختبرتها هذا الجهاز. لم تُسجل أرقام الطراز الدقيقة لمزودات الطاقة ضمن المجموعات. لا تعتبر نتيجة LiteOn تشخيصًا لعطل في جميع وحدات PS-2142-2L. يشير التسلسل المرصود إلى فشل بدء التشغيل في هذا الهيكل. لم يعزل الاختبار إشارة التمكين أو تبادل بيانات القياس عن بُعد أو ترتيب أطراف اللوحة أو عطلًا في مزود محدد. وبالمثل، تثبت نتيجة Chicony نجاح بدء التشغيل، ولا تثبت تصنيفًا معتمدًا للهيكل بقدرة 4,800 واط أو سجل موثوقية طويل الأمد.
+أي طراز Chicony شغّل الجهاز؟ # الطراز الذي نجح هو Chicony R12-1K6P2A، والمدرج أيضًا بالقطعة R1K6A002L في جدول التوافق لدى Parallel Miner . يحدد تقرير اختبار 80 PLUS مزودًا بقدرة 1,600 واط ومصنفًا لجهد 200 إلى 240 فولت تيار متردد، و10 أمبير، و50 إلى 60 هرتز. قاس التقرير كفاءة 94.19% عند نصف الحمل وفق ظروف اختبار 230 فولت. تصف هذه الأرقام مزود الطاقة المختبر، لا جهاز التعدين بأكمله.
+تصنيف 200 إلى 240 فولت مهم. لا تفترض أن هذا الطراز يعطي قدرته الاسمية من مقبس 120 فولت. وفقًا لقائمة قطع خوادم للطراز نفسه ، يحتوي المزود المختبر على مدخل C14 قياسي. استخدم أسلاكًا ومعدات توزيع مصنفة لجهد وتيار الإدخال.
+أثبت اختباري بدء التشغيل بنجاح مع Chicony على هذه اللوحة تحديدًا. ولا يثبت التوافق مع جميع إصدارات X12 Ultra. طابق رقم الطراز كاملًا وافحص ملصق المزود قبل طلب وحدات إضافية.
+لماذا كانت قائمة LiteOn مضللة؟ # يظهر LiteOn PS-2142-2L في جدول توافق لوحات X12 من …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: خفّض استخدام الأقراص الافتراضية واستعد المساحة</title><link>https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>خفّض مساحة التخزين التي تستخدمها الآلات الافتراضية وحاويات LXC في Proxmox VE 9. قارن الصيغ والأنظمة الخلفية، فعّل discard، شغّل trim وافحص اللقطات قبل استعادة المساحة.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>انخفاض حجم نظام ملفات الضيف لا يعني دائمًا انخفاض مساحة التخزين المستخدمة في Proxmox. لتحرير مساحة على المضيف، تحتاج إلى قرص يدعم التخصيص الرقيق، ومسار discard يعمل للآلات الافتراضية، ونظام تخزين خلفي لا تحتفظ لقطاته بكتل قديمة. يشرح هذا الدليل إعدادات وفحوص Proxmox VE 9 للآلات الافتراضية وحاويات LXC.
+النقاط الرئيسية # اختر نظام التخزين الخلفي أولًا. لا يختلف الحجم المعلن للقرص الافتراضي عن المساحة المخصصة على المضيف إلا إذا كانت صيغة الصورة أو نظام التخزين يدعم التخصيص الرقيق. فعّل discard للآلة الافتراضية، ثم شغّل trim داخل الضيف. يرسل Windows ReTrim وLinux fstrim طلبات الكتل غير المستخدمة عبر القرص الافتراضي. افحص اللقطات والنسخ الاحتياطية كلًّا على حدة. تبقى الكتل القديمة مخصصة ما دامت لقطة تشير إليها. تخضع ملفات النسخ وكتل PBS لقواعد احتفاظ مستقلة. صنّف نقاط تركيب LXC حسب النوع. تختلف ملكية وحدات تخزين rootfs ونقاط التركيب المُدارة، ونقاط bind، ونقاط تركيب الأجهزة وسلوك نسخها الاحتياطية. قبل البدء # تحتاج إلى صلاحية مسؤول في Proxmox VE 9، ونسخة احتياطية موثّقة لكل ضيف متأثر، ومساحة كافية في المجمع لتنفيذ العملية. دوّن معرّف كل ضيف وناقل القرص ومعرّف وحدة التخزين ومعرّف التخزين واللقطات والتخصيص الحالي قبل تغيير الإعدادات. استخدم اختبار استعادة الآلة الافتراضية للتحقق من إمكانية الاسترداد.
+الوقت التقديري: من 20 إلى 60 دقيقة لكل ضيف، إضافة إلى أي مهمة trim أو تنظيف طويلة. الصعوبة: متوسطة. ابدأ بآلة افتراضية منخفضة المخاطر وقارن استخدام التخزين قبل الإجراء وبعده.
+تحذير: يسبب امتلاء مجمع thin أخطاء إدخال وإخراج في الضيوف ويهدد سلامة أنظمة الملفات. لا تفرط في تخصيص السعة من دون مراقبة المساحة الحرة للبيانات والبيانات الوصفية في المجمع. وثائق تخزين Proxmox تتبّع سلسلة التخصيص # تحدث الإزالة وdiscard واستعادة المساحة في طبقات مختلفة. يحذف الضيف ملفًا ويعلّم كتل نظام الملفات على أنها فارغة. ثم يرسل نظام الملفات TRIM أو UNMAP لهذه الكتل. يمرّر QEMU الطلب إذا كان discard مفعّلًا للقرص الافتراضي. يحرر نظام التخزين الخلفي التخصيص المادي إذا كانت صيغته ومجمعه يدعمان ذلك. وثائق أقراص الآلات الافتراضية في Proxmox الطبقة ما يجب فحصه دليل مفيد ملفات الضيف المساحة الحرة في نظام الملفات خصائص وحدة تخزين Windows أو df -h في Linux القرص الافتراضي الناقل وdiscard ومحاكاة SSD وصيغة الصورة علامة التبويب Hardware للآلة أو qm config VMID وحدة PVE المالك والحجم المضبوط علامة التبويب Content للتخزين أو pvesm list STORAGE_ID مجمع التخزين البيانات والبيانات الوصفية الحرة والكتل المحتجزة pvesm status وأدوات خاصة بالنظام الخلفي القرص الافتراضي بسعة 100 GiB يحدد حدًا للسعة، ولا يضمن تخصيص 100 GiB. وبالمثل، لا يثبت ظهور استخدام 20 GiB في الضيف أن المضيف يستخدم 20 GiB. تغيّر البيانات …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: إعداد عملاء الذكاء الاصطناعي للاستدلال وMCP في 2026</title><link>https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>مرّر طلبات النماذج وأدوات MCP عبر Tailscale Aperture. أعدّ Codex وClaude Code وClaude Desktop وOpenCode وHermes على جهاز أو بوابة أخرى.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p> المقدمة # يوفر Tailscale Aperture لعملاء الذكاء الاصطناعي بوابة واحدة متصلة بشبكة tailnet لاستدلال النماذج وأدوات Model Context Protocol ‏(MCP). يجب أن يستخدم كل عميل مساراً متوافقاً مع بروتوكول API الخاص به. تستخدم أدوات MCP نقطة نهاية منفصلة، وتتحكم منح Aperture في النماذج والموصلات التي يمكن لكل هوية Tailscale الوصول إليها.
+يشرح هذا الدليل إعداد Codex وClaude Code وClaude Desktop وOpenCode وHermes على macOS وLinux وWindows. يغطي إعدادات سطر الأوامر وتطبيقات سطح المكتب، ويوضح كيفية العثور على معرّفات النماذج المتاحة لهويتك، ويتضمن مطالبة مجهّلة لإعادة استخدامها عند إعداد جهاز أو نسخة Aperture أخرى.
+اختيار المسار: تعتمد مسارات نقاط النهاية على البوابة وبروتوكول API لكل عميل. لا يخدم مسار Responses مثل /codex حركة Anthropic Messages أو MCP. تحقّق من اسم مضيف البوابة ومسار الاستدلال لكل عميل. اعثر على معرّفات النماذج عبر وصولك الخاص إلى Aperture قبل تغيير إعدادات العملاء.
+أهم النقاط # حركة النماذج تحتاج إلى مسار API الخاص ببروتوكول العميل. حركة MCP تستخدم نقطة النهاية المنفصلة /v1/mcp. أذونات البوابة يجب أن تسمح لهوية Tailscale باستخدام كل نموذج وموصل. إعداد العميل يثبت حفظ الإعدادات فقط. تحقّق من طلب فعلي واستدعاء أداة MCP. كيف تتوافق المسارات # الغرض طلب العميل مسار Aperture الخدمة التي يقدمها المسار Codex والنماذج المتوافقة مع Responses OpenAI Responses API عادةً /v1. يعتمد المسار المخصص مثل /codex على النشر. استدلال النماذج استدلال نماذج Claude Anthropic Messages API عنوان البوابة الأساسي. يعالج Aperture المسار /v1/messages استدلال متوافق مع Claude أدوات MCP Streamable HTTP MCP /v1/mcp أدوات وموارد الموصلات المُعدة يستخدم استدلال النماذج وحركة MCP نقطتي نهاية منفصلتين في Aperture
+جذور المزوّدين: يضيف Aperture مسارات طلبات العملاء إلى عنوان URL الأساسي للمزوّد. اجعل baseurl يشير إلى جذر API الخاص بالمزوّد. لا تضف /v1 إلى عنوان upstream الأساسي إذا كان المسار الوارد يتضمنه بالفعل. راجع مرجع إعداد Aperture لمعرفة بناء عناوين URL وتسجيل النماذج والمنح.
+تحضير البوابة # قبل التحرير، اطلب من مسؤول Aperture القيم التالية:
+اسم مضيف البوابة: استخدم http:// لمعظم العملاء المتصلة بشبكة tailnet. يتطلب استدلال Claude Desktop عنوان https:// وشهادة موثوقة. مسارات الاستدلال: تستخدم OpenAI Responses وAnthropic Messages تنسيقات طلب مختلفة. معرّفات النماذج: استخدم نقطة النهاية أدناه لمعرفة النماذج المتاحة لهوية Tailscale. استخدم المعرّفات الحرفية التي تُعاد لتلك الهوية. المصادقة: تحقّق مما إذا كان العميل يرسل مفتاح API مؤقتاً أو بيانات اعتماد مستخدم. نقطة نهاية MCP: عادةً http://&amp;lt;APERTURE_HOST&amp;gt;/v1/mcp لعملاء tailnet. يتطلب استدلال Claude Desktop HTTPS وشهادة موثوقة. منح …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight مستضاف ذاتيًا: ذاكرة محلية للوكلاء وتوجيه خاص للنماذج</title><link>https://ar.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>دراسة حالة عن Hindsight المستضاف ذاتيًا، ومسارات Qwen المحلية التي فُحصت، وعمل GPU المرتبط بالطلب من دون اشتراك استدلال مستضاف في المسارات التي فُحصت.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>تعمل خدمة ذاكرة Hindsight لدينا على أجهزة نتحكم بها. يعمل محرك الذاكرة وقاعدة البيانات ونموذج التضمين ونموذج إعادة الترتيب في نشر واحد مستضاف ذاتيًا. يرسل Hindsight طلبات التوليد إلى بوابة خاصة. يستخدم مسار Qwen المشترك الذي فُحص ومسار تحديث الصفحات المختبر خوادم نماذج محلية من دون اشتراك استدلال مستضاف.
+هذا وصف لنشر واحد يعمل لدينا. الاستضافة الذاتية لا تعني العمل دون اتصال. يستخدم VPN خدمة تنسيق خارجية، وتتطلب صور البرامج وأوزان النماذج تنزيلًا. يقتصر الادعاء هنا على معالجة الذاكرة واستدلال النماذج، ولا يشمل كل اتصال شبكي تجريه أجهزتنا أو أدوات الوكلاء الأخرى.
+أهم النقاط # يتولى Hindsight سير عمل الذاكرة. تخدم حاوية Docker واجهة API والعاملين ولوحة التحكم، وتخزن وحدة تخزين دائمة بيانات البنوك. تبقى نماذج الاسترجاع الصغيرة محلية. تعمل التضمينات وإعادة الترتيب داخل عملية Hindsight على CPU. يتولى Qwen توليد النص. تطلب عمليات Retain وReflect والدمج الاسم المستعار الخاص لـ Qwen3.5-4B مع تعطيل الاستدلال وتحديد خرج محدود. يخدم المسار الذي فُحص الطلب محليًا. يحصل تحديث الصفحات البطيء على GPU. يستعير اسم مستعار منفصل للنموذج بطاقة واحدة لطلب يعمل في الخلفية، ثم يحررها بعد اكتمال الطلب. تخفي البوابة موقع المعالجة الفعلي. يختار Hindsight اسمًا مستعارًا للنموذج، وتختار خدمات التوجيه الخاصة نقطة الخدمة. حدد الحدود قبل اختيار النماذج # Hindsight محرك للذاكرة، وليس خادمًا للنماذج. تتضمن صورة Docker الكاملة نماذج محلية للتضمين وإعادة الترتيب، لكن توليد اللغة يحتاج إلى نقطة نهاية. يشرح دليل تثبيت Hindsight هذا الفصل، ويعرض خوادم llama.cpp وOllama وvLLM المحلية بدائل للمزودين المستضافين.
+تبقى واجهة الذاكرة على الشبكة الخاصة. تعمل لوحة الويب على واجهة محلية. وتحفظ وحدة التخزين الدائمة قاعدة البيانات المضمنة كي لا تضيع البنوك عند إعادة إنشاء الحاوية. تحمي المصادقة واجهة API، وتنظم البنوك المنفصلة سياق المشاريع.
+توفر بوابة التوليد أسماء نماذج ثابتة. يرسل Hindsight طلبات متوافقة مع OpenAI عبر البوابة الخاصة من خلال VPN. وتحول البوابة الطلبات إلى نقاط خدمة محلية. يصل مسار Qwen الذي فُحص إلى نشر LiteLLM مربوط بخادم CPU محلي. يشرح توثيق موجّه LiteLLM نمط الأسماء المستعارة هذا. ويمكن لموجّه آخر متوافق مع OpenAI أن يؤدي الدور نفسه.
+لا يعرض المخطط أسماء المضيفين أو العناوين أو مفاتيح الوصول أو أسماء الأجهزة الفعلية
+افتح مخطط مسار الطلب بالحجم الكامل .
+توجد واجهة API داخلية. يستدعي Hindsight بوابة خاصة بتنسيق متوافق مع OpenAI. وتخدم مسارات النماذج التي فُحصت الاستدلال محليًا. لم نراجع كل قواعد الرجوع الاحتياطية في البوابة، لذا يجب مراجعة سياستها قبل اعتبار المعالجة المحلية ضمانًا لكل طلب.
+أسند كل مهمة ذاكرة إلى الحوسبة المناسبة # تؤدي عمليات Hindsight وظائف مختلفة. يستخرج Retain …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: قائمة التحقق من الترقية والتحكم في الوصول 2026</title><link>https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>أنشئ نسخة احتياطية من Open WebUI ورقّه إلى v0.12.4، ثم اختبر مشاركة المحادثات وأذونات التصدير ومنح صلاحيات الموارد والحسابات والوصول إلى الشبكة.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>يتضمن Open WebUI v0.12.4 إصلاحات أمنية لم يفصّلها القائمون على المشروع بعد. توصي ملاحظات الإصدار بتحديث عمليات النشر سريعًا، وتذكر أن الإشعارات الأمنية ستصدر بعد تعيين أرقام CVE. التغييرات المذكورة أدناه بشأن مشاركة المحادثات والأذونات هي العناصر الظاهرة في ملاحظات الإصدار، وليست قائمة كاملة بالإصلاحات الأمنية غير المعلنة. ملاحظات إصدار Open WebUI v0.12.4 أهم النقاط # أنشئ نسخة احتياطية أولًا. احتفظ بنسخة قابلة للاستعادة من وحدة تخزين البيانات أو قاعدة البيانات والملفات المرفوعة قبل تغيير التطبيق. ثبّت الإصدار الرسمي. استخدم ghcr.io/open-webui/open-webui:v0.12.4 لصورة Docker القياسية أو open-webui==0.12.4 مع pip. اختبر الأذونات بأدوار مستخدمين حقيقية. لا يثبت إخفاء زر وجود فحص تفويض على مستوى واجهة API. حافظ على خصوصية الوصول. اشترط مصادقة التطبيق وقيّد الوصول إلى الشبكة عبر VPN أو وكيل عكسي مصادق عليه. قبل الترقية # المتطلبات الأساسية: حدّد طريقة التثبيت الحالية ومتغير صورة الحاوية وموقع البيانات الدائمة وقاعدة البيانات الخارجية والوكيل العكسي ومزود المصادقة. حدّد فترة توقف واحتفظ بتهيئة الحاوية أو تعريف الخدمة الحالي. خصص وقتًا لتجربة الاستعادة على نسخة مستقلة. الأوامر أدناه أنماط موثقة من المورد ومعدّلة لهذا الإصدار المثبّت. لم تنتج عن ترقية فعلية أُجريت لإعداد هذا الدليل. تحديث Open WebUI احصر وحدات التخزين. في إعداد Docker القياسي، تُركّب open-webui في /app/backend/data. سجّل عمليات الربط وقاعدة البيانات الخارجية وتخزين الكائنات ومتغيرات البيئة المخصصة. مع pip، حدّد دليل بيانات التطبيق النشط وقاعدة البيانات قبل تغيير البيئة. لا تفترض أن تصدير المحادثات نسخة احتياطية كاملة. أنشئ النسخة الاحتياطية بعد إيقاف الكتابة. أوقف التطبيق أو استخدم لقطة متسقة لقاعدة البيانات، ثم انسخ وحدة التخزين وأي قاعدة بيانات خارجية والملفات المرفوعة إلى وحدة تخزين منفصلة. يوثق المورد إنشاء أرشيف لوحدة Docker. عدّل اسم الوحدة ومسار النسخة الاحتياطية بما يناسب عملية النشر. تحقّق من فتح الأرشيف وجرّب الاستعادة على نسخة مستقلة قبل الاعتماد عليه. النسخ الاحتياطي والاستعادة اقرأ ملاحظات الإصدار وإرشادات الترحيل. لا تسرد ملاحظات v0.12.4 إصلاحات الأمان المنتظرة ولا تحدد نطاق الإصدارات المتأثرة. لا تنسب رقم CVE إلى تلك الإصلاحات ولا تفترض أن كل إصدار قبل v0.12.4 متأثر بخلل محدد. يحذر دليل التحديث من عمليات ترحيل قاعدة بيانات أحادية الاتجاه ومن تشغيل نسخ متماثلة بإصدارات مختلفة. إذا شاركت عدة عمال أو نسخ متماثلة قاعدة بيانات واحدة، فأوقفها معًا واتبع إجراء الترحيل لعدة نسخ متماثلة . قد يتطلب الرجوع إلى إصدار سابق نسخة قاعدة البيانات الاحتياطية السابقة للترقية. حدّث الحزمة المثبتة # Docker، إجراء المورد بعد تكييفه مع وسم مثبت: بعد إنشاء النسخة الاحتياطية، اسحب الصورة القياسية الرسمية …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: كشف بيانات اعتماد NTLM على Windows وكيفية التحديث (2026)</title><link>https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>تكشف ثغرتان خطيرتان في Thunderbird بيانات مصادقة NTLM على Windows عند عرض رسالة بريد مصممة خصيصًا. تعرّف على مساري الهجوم، وافحص الإصدار، وقيّد SMB الصادر أثناء التحديث.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/email.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        
+        
+        <p>أصلحت Mozilla ثغرتين خطيرتين تكشفان بيانات اعتماد Windows في Thunderbird 153.6. كان عرض رسالة بريد ضارة كافيًا لبدء أي من طلبَي الشبكة الواردين في MFSA 2026-122 . يصف التنبيه احتمال كشف بيانات NTLM، وليس اختراقًا مؤكدًا لبيانات كل مستلم.
+أهم النقاط # تعلقت CVE-2026-118174 بمرفق مفتاح OpenPGP مستضاف خارجيًا. أدى عرض الرسالة إلى إرسال طلب دون تفاعل المستخدم، حتى مع حظر المحتوى البعيد. تعلقت CVE-2026-118176 بعنوان mailbox: مصمم خصيصًا ويستخدم مسار UNC ممتدًا. أدى عرض الرسالة إلى اتصال SMB بخادم يختاره المرسل. حدّث Thunderbird على Windows وتحقق من الإصدار المثبت. يذكر التنبيه Thunderbird 153.6 بوصفه الإصدار الذي يتضمن الإصلاح. وتحدد ملاحظات إصدار Thunderbird البناء المقابل 153.6.0esr. ما الذي تفعله الرسالة؟ # للثغرتين نقطتا دخول مختلفتان. وفقًا لوصف Mozilla، لا تتطلب أي منهما من المستلم النقر على رابط داخل الرسالة. يعتمد خطر بيانات اعتماد Windows على وصول طلب الشبكة إلى مشاركة يتحكم بها المهاجم، ثم على تبادل المصادقة الناتج. لا يذكر تنبيه Mozilla وجود استغلال نشط.
+المشكلة ما يحدث عند عرض الرسالة خطر بيانات اعتماد Windows CVE-2026-118174 يحمّل Thunderbird محتوى مرفق مفتاح OpenPGP لعرض خيار استيراد المفتاح. ويحدد المرسل المرفق كمرفق خارجي مع عنوان يختاره المهاجم. يكشف عنوان المشاركة الشبكية بيانات NTLM للمستخدم إذا وصل الطلب إلى المشاركة. CVE-2026-118176 يتجاوز مسار UNC ممتد قيود Thunderbird على المشاركات البعيدة في عناوين mailbox:. يتصل Thunderbird بخادم SMB يختاره المهاجم ويكشف اسم حساب Windows وبيانات مصادقة NTLM. في مسار مرفق OpenPGP، تقول Mozilla صراحة إن الطلب تجاوز حظر المحتوى البعيد ولم يتطلب تفاعل المستخدم. وعلى الأنظمة غير Windows، سمحت المشكلة أيضًا بطلب بعيد خلافًا لإعداد المحتوى البعيد، لكن Mozilla تقصر تسرب بيانات NTLM على Windows. أما مسار عنوان mailbox: فلا يؤثر، وفقًا لـ Mozilla، في أنظمة التشغيل الأخرى. راجع مدخلي CVE-2026-118174 و CVE-2026-118176 .
+بيانات مصادقة NTLM ليست كلمة مرور بنص واضح. تقول Mozilla إن البيانات المكشوفة عبر مسار SMB تنطوي على خطر كسر كلمات المرور دون اتصال أو هجمات الترحيل. ولا يثبت استلام رسالة مصممة أن هجومًا نجح. يسرد التنبيه أيضًا ثغرات أخرى في Thunderbird، منها مسارات منفصلة للتقويم وRSS. يشرح هذا الدليل مساري عرض البريد أعلاه، ولا يعامل كل مشكلات الإصدار على أنها متماثلة.
+افحص Thunderbird وحدّثه # سير العمل المتأثر هو قراءة البريد في Thunderbird على Windows قبل تثبيت الإصلاح المعني. يحدد تنبيه Mozilla Thunderbird 153.6 باعتباره الإصدار الذي يتضمن الإصلاح، لكنه لا يذكر نطاقًا كاملًا لأقدم الإصدارات المتأثرة بهاتين المشكلتين. وتحدد ملاحظات إصدار 153.6.0esr إصدار ESR صدر في 27 أكتوبر 2026. لا تستنتج حالة التصحيح لقناة …</p>
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

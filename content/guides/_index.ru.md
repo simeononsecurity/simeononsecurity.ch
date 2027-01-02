@@ -1,3 +1,0 @@
----
-title: "Руководства SimeonOnSecurity"
----
