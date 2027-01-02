@@ -69,7 +69,7 @@ researcher chat
 
 **Waarom een lezer op het gebied van beveiliging of automatisering dit belangrijk vindt:** afzonderlijke profielen geven afzonderlijke inloggegevens en afzonderlijke auditsporen. Een onderzoeksagent met alleen-lezen-sleutels en een implementatieagent met schrijfsleutels delen nooit een `.env`, dus een fout in de ene bereikt de andere niet.
 
-## Skills: kennis op aanvraag
+## Procedures laden wanneer ze nodig zijn {#skills-kennis-op-aanvraag}
 
 **Skills zijn kennisdocumenten op aanvraag die met progressieve ontsluiting worden geladen.** De agent somt eerst skills op, opent er een wanneer een taak past, en leest een gekoppeld bestand alleen wanneer hij de details nodig heeft. Volledige inhoud komt pas in de laatste stap in de prompt, wat het tokengebruik laag houdt.
 
@@ -83,7 +83,7 @@ Skills staan in **`~/.hermes/skills/`**, de bron van waarheid. Meegeleverde skil
 
 > **Belangrijkste punt:** skills schalen kennis zonder elke prompt op te blazen. De agent betaalt de tokenkosten van een procedure alleen wanneer hij de procedure uitvoert.
 
-## Geheugen versus skills
+## Geheugen en procedures die je op aanvraag laadt {#geheugen-versus-skills}
 
 **Geheugen is een kleine, altijd aanwezige feitenopslag. Skills zijn procedures op aanvraag.** De twee mengen is een veelgemaakte fout, dus de onderstaande scheiding is belangrijk. Geheugen rijdt bij elke beurt mee in de systeemprompt en blijft daarom klein. Skills laden alleen wanneer ze relevant zijn en bevatten dus het lange materiaal.
 
@@ -96,7 +96,7 @@ Skills staan in **`~/.hermes/skills/`**, de bron van waarheid. Meegeleverde skil
 
 Beide geheugenbestanden staan in **`~/.hermes/memories/`** en worden bij sessiestart als bevroren momentopname geïnjecteerd. **Geheugen wordt niet automatisch gecomprimeerd.** Een schrijfactie boven de tekenlimiet geeft een fout terug in plaats van items stil te laten vallen, dus consolideert of verwijdert de agent items in dezelfde beurt en probeert opnieuw. Sessiezoekopdracht, ondersteund door zoeken in volledige tekst over de statusdatabase, is het aparte instrument voor onbeperkt terugzoeken. De [documentatie over persistent geheugen](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) beschrijft beide gedragingen.
 
-## Bots en messaging-bots
+## Hermes-profielen en accounts voor berichtendiensten {#bots-en-messaging-bots}
 
 **Een Bot is een profiel, zonder nieuw primitief om te leren.** Bot Mode is een desktopinterface boven het profiel, dus een Bot heeft zijn eigen rol, model, geheugen, skills en avatar, allemaal opgeslagen onder `~/.hermes/profiles/<name>/`. De CLI bereikt dezelfde agent met `hermes -p <bot> chat`, en de routines van een Bot verschijnen in `hermes cron list`.
 
@@ -107,7 +107,7 @@ Het woord "bot" heeft twee betekenissen, dus houd ze uit elkaar:
 
 Een **subagent** is geen van beide. Het is een `delegate_task`-kind met een verse conversatie, gestart voor een redeneersubtaak en verdwenen wanneer de subtaak eindigt. De [documentatie over Bot Mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) bevestigt de gelijkwaardigheid tussen een Bot en het profiel erachter.
 
-## De gateway en de dispatcher
+## Berichten doorgeven en taken toewijzen {#de-gateway-en-de-dispatcher}
 
 **De gateway is het langlevende hostproces.** Het bezorgt platformberichten, voert cron en routines uit en host standaard de kanban-**dispatcher**. Slechts één gateway bezit de dispatcher, dus gateways racen nooit om hetzelfde werk te starten. Andere gateways per profiel zetten de dispatcher uit en houden berichtbezorging in handen van het profiel.
 

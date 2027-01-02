@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Tempo e dificuldade:** intermediário. Ler e escolher um backend leva cerca de quinze minutos. Instalar e ajustar o runtime escolhido leva mais tempo e depende do tamanho do modelo.
 
-## Onde o backend se posiciona
+## Onde a inferência é executada {#onde-o-backend-se-posiciona}
 
 Este artigo faz parte da série **Hermes Agent mais IA local: um fluxo de trabalho agêntico com broker**. O empilhamento segue uma direção:
 
@@ -42,7 +42,7 @@ O broker expõe um endpoint e um namespace de modelo. Atrás dele, cada backend 
 
 ______
 
-## Os quatro backends em resumo
+## Os quatro motores de inferência {#os-quatro-backends-em-resumo}
 
 **Escolha o backend pelo formato do modelo e pelas necessidades de ciclo de vida, não por lealdade à marca.** Cada um é compatível com OpenAI no caminho do broker, então o agente vê a mesma API independentemente do que roda por baixo.
 
@@ -55,7 +55,7 @@ ______
 
 *Para a maioria das configurações de agente de usuário único em uma GPU de consumo, o Ollama ou o llama.cpp é o ponto de partida. Recorra ao vLLM quando a simultaneidade importa e ao Strata quando o modelo é muito maior que a placa.*
 
-## Como o broker conduz cada backend
+## Como o intermediário gerencia os motores {#como-o-broker-conduz-cada-backend}
 
 **O ciclo de vida de carga é a primeira diferença real.** O Ollama gerencia sua própria residência de modelo. Os outros três carregam um modelo no início do processo, então um broker os inicia na primeira requisição e os encerra quando ociosos.
 
@@ -175,7 +175,7 @@ Uma execução publicada por terceiros ilustra a divisão de memória. Em uma RT
 
 ______
 
-## Qual backend atrás do seu broker
+## Qual motor de inferência escolher {#qual-backend-atrás-do-seu-broker}
 
 **Combine o backend com o formato do modelo, a GPU e a simultaneidade esperada.** As regras abaixo mapeiam diretamente para as diferenças acima.
 
@@ -191,7 +191,7 @@ ______
 | **Offload refinado em uma GPU pequena ou mista** | llama.cpp |
 | **Um modelo MoE com mais de 100B em uma placa de consumo** | Strata |
 
-## Coloque qualquer um deles atrás de um pool
+## Agrupe os motores atrás do intermediário {#coloque-qualquer-um-deles-atrás-de-um-pool}
 
 **Quando um nome de modelo público precisa de capacidade ou failover, agrupe vários backends em um pool do broker.** O roteamento fixo mantém uma conversa quente em um membro do pool para localidade de KV, e o failover tenta outro membro em caso de erro antes do primeiro byte de um stream. O failover nunca muda silenciosamente para um modelo diferente. Um membro que desaparece é marcado como falho pela verificação de saúde sem carga em vez de ser criado para responder.
 

@@ -119,7 +119,7 @@ Dyspozytor to pętla, domyślnie co 60 sekund, ze stałym zestawem obowiązków:
 
 **Nieznany przypisany oznacza ciche odrzucenie.** Karta, której przypisany nie jest prawdziwą nazwą profilu, nigdy nie jest wysyłana i czeka bez błędu. Spraw, aby każda karta była oparta na profilu z `hermes profile list`, zanim ją utworzysz. Ten pojedynczy tryb awarii powoduje więcej zablokowanych tablic niż jakikolwiek inny.
 
-## Tablica kanban: skoordynowana praca
+## Koordynuj zadania na tablicy Kanban {#tablica-kanban-skoordynowana-praca}
 
 **Tablica zamienia kilka profili w potok pracy.** Każda jednostka pracy to **karta**, z przypisanym, statusem, rodzicami, dziećmi, komentarzami i przekazaniem. Dyspozytor dopasowuje przypisanego karty do profilu i uruchamia dopasowany profil w przypiętym obszarze roboczym karty, z tożsamością zadania ustawioną w środowisku i blokiem wskazówek dodanym do promptu systemowego.
 

@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Temps et difficulté :** intermédiaire. Lire et choisir un backend prend environ quinze minutes. Installer et régler le runtime choisi prend plus longtemps et dépend de la taille du modèle.
 
-## Où se situe le backend
+## Où se fait l’inférence {#où-se-situe-le-backend}
 
 Cet article fait partie de la série **Hermes Agent et IA locale : un flux de travail agentique intermédié**. L'empilement va dans un seul sens :
 
@@ -42,7 +42,7 @@ Le courtier expose un point de terminaison et un espace de noms de modèles. Der
 
 ______
 
-## Les quatre backends en un coup d'œil
+## Les quatre moteurs d’inférence {#les-quatre-backends-en-un-coup-dœil}
 
 **Choisissez le backend selon le format du modèle et les besoins du cycle de vie, pas par fidélité à une marque.** Chacun est compatible OpenAI sur le chemin du courtier, donc l'agent voit la même API quel que soit celui qui tourne en dessous.
 
@@ -55,7 +55,7 @@ ______
 
 *Pour la plupart des configurations d'agent à un seul utilisateur sur un GPU grand public, Ollama ou llama.cpp est le point de départ. Pensez à vLLM quand la concurrence compte et à Strata quand le modèle dépasse largement la carte.*
 
-## Comment le courtier pilote chaque backend
+## Comment le courtier pilote les moteurs d’inférence {#comment-le-courtier-pilote-chaque-backend}
 
 **Le cycle de chargement est la première vraie différence.** Ollama gère sa propre résidence de modèle. Les trois autres chargent un modèle au démarrage du processus, donc un courtier les démarre à la première requête et les arrête quand ils sont inactifs.
 
@@ -104,7 +104,7 @@ Chargement : HTTP 503, le corps indique "Loading model"
 Prêt :        HTTP 200, le corps indique {"status":"ok"}
 ```
 
-## Contrôle multi-GPU
+## Pilotage de plusieurs GPU {#contrôle-multi-gpu}
 
 **Chaque backend répartit un modèle sur plusieurs cartes avec un levier différent.** llama.cpp utilise des répartitions fractionnaires, vLLM un degré de parallélisme entier, Ollama règle le placement sur le démon et Strata garde la répartition propre au déploiement.
 
@@ -119,7 +119,7 @@ La répartition pratique est celle-ci. vLLM veut des GPU entiers et un degré de
 
 ______
 
-## Surface compatible OpenAI
+## Interface selon le protocole OpenAI {#surface-compatible-openai}
 
 **Les quatre servent `POST /v1/chat/completions` via le courtier**, en flux et hors flux, avec le modèle amont épinglé à l'identifiant de modèle du runtime. Au-delà de ce socle commun, les surfaces divergent.
 
@@ -175,7 +175,7 @@ Une exécution tierce publiée illustre la répartition de mémoire. Sur une RTX
 
 ______
 
-## Quel backend derrière votre courtier
+## Quel moteur d’inférence choisir {#quel-backend-derrière-votre-courtier}
 
 **Faites correspondre le backend au format du modèle, au GPU et à la concurrence attendue.** Les règles ci-dessous se rapportent directement aux différences ci-dessus.
 
@@ -191,7 +191,7 @@ ______
 | **Un déport fin sur un GPU petit ou mixte** | llama.cpp |
 | **Un modèle MoE de plus de 100B sur une carte grand public** | Strata |
 
-## Placez n'importe lequel derrière un pool
+## Regrouper les moteurs derrière le courtier {#placez-nimporte-lequel-derrière-un-pool}
 
 **Quand un nom de modèle public a besoin de capacité ou de bascule, regroupez plusieurs backends dans un pool de courtier.** Le routage persistant garde une conversation au chaud sur un membre du pool pour la localité KV, et la bascule réessaie un autre membre en cas d'erreur avant le premier octet d'un flux. La bascule ne passe jamais silencieusement à un autre modèle. Un membre disparu est marqué en échec par le contrôle de santé sans chargement plutôt que lancé pour répondre.
 

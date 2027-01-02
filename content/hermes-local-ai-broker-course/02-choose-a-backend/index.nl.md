@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Tijd en moeilijkheid:** gevorderd. Lezen en een backend kiezen kost ongeveer vijftien minuten. Het installeren en afstemmen van de gekozen runtime duurt langer en hangt af van de modelgrootte.
 
-## Waar de backend zit
+## Waar de inferentie plaatsvindt {#waar-de-backend-zit}
 
 Dit artikel maakt deel uit van de reeks **Hermes Agent plus lokale AI: een gebrokerde agentic workflow**. De gelaagdheid loopt in één richting:
 
@@ -42,7 +42,7 @@ De broker stelt één eindpunt en één modelnaamruimte beschikbaar. Daarachter 
 
 ______
 
-## De vier backends in één oogopslag
+## Vier inferentieservers op een rij {#de-vier-backends-in-één-oogopslag}
 
 **Kies de backend op modelformaat en levenscyclusbehoeften, niet op merktrouw.** Elk is OpenAI-compatibel op het brokerpad, dus de agent ziet dezelfde API ongeacht wat eronder draait.
 
@@ -55,7 +55,7 @@ ______
 
 *Voor de meeste opstellingen met één gebruiker op één consumenten-GPU is Ollama of llama.cpp het startpunt. Pak vLLM erbij wanneer gelijktijdigheid telt en Strata wanneer het model veel groter is dan de kaart.*
 
-## Hoe de broker elke backend aanstuurt
+## Hoe de bemiddelingsdienst de inferentieservers aanstuurt {#hoe-de-broker-elke-backend-aanstuurt}
 
 **De laadlevenscyclus is het eerste echte verschil.** Ollama beheert zijn eigen modelresidentie. De andere drie laden één model bij processtart, dus een broker start ze bij het eerste verzoek en stopt ze bij inactiviteit.
 
@@ -104,7 +104,7 @@ Bezig met laden: HTTP 503, antwoordtekst "Loading model"
 Gereed: HTTP 200, antwoordtekst {"status":"ok"}
 ```
 
-## Multi-GPU-besturing
+## Meerdere GPU’s aansturen {#multi-gpu-besturing}
 
 **Elke backend splitst een model over kaarten met een andere knop.** llama.cpp gebruikt fractionele splitsingen, vLLM gebruikt een geheel paralleliteitsniveau, Ollama stelt plaatsing in op de daemon, en Strata houdt de splitsing implementatiespecifiek.
 
@@ -165,7 +165,7 @@ Deel in het voorbeeld met **11,8 GB** 11,8 miljard bytes door 1.073.741.824. Dat
 
 Vergelijk het piekgebruik tijdens je langste geplande verzoek met de beschikbare capaciteit. Met een kort chatantwoord weet je nog niet of het lange verzoek in het geheugen past.
 
-## Strata en het geval van het oversized model
+## Strata voor een model dat te groot is voor de GPU {#strata-en-het-geval-van-het-oversized-model}
 
 **Strata bestaat voor één taak: een model draaien dat veel groter is dan de GPU.** Het [programma Strata](https://github.com/Niko1221/Strata) draait Qwen3.8-Flash-Next, een mixture-of-experts-model met 125 miljard parameters, op een gaming-pc door vaak gebruikte experts op de kaart te houden en de volledige expertset in systeem-RAM. Het project heeft een MIT-licentie en is gebouwd op llama.cpp en ggml.
 
@@ -175,7 +175,7 @@ Een gepubliceerde run door een derde illustreert de geheugensplitsing. Op een RT
 
 ______
 
-## Welke backend achter uw broker
+## Welke inferentieserver past bij je opstelling {#welke-backend-achter-uw-broker}
 
 **Stem de backend af op het modelformaat, de GPU en de gelijktijdigheid die u verwacht.** De onderstaande regels komen rechtstreeks overeen met de verschillen hierboven.
 
@@ -191,7 +191,7 @@ ______
 | **Fijnmazige offload op een kleine of gemengde GPU** | llama.cpp |
 | **Een MoE-model van 100B-plus op één consumentenkaart** | Strata |
 
-## Zet elk van hen achter een pool
+## Inferentieservers als groep inzetten {#zet-elk-van-hen-achter-een-pool}
 
 **Wanneer één openbare modelnaam capaciteit of failover nodig heeft, groepeert u meerdere backends in een brokerpool.** Sticky-routering houdt een gesprek warm op één poollid voor KV-lokaliteit, en failover probeert een ander lid opnieuw bij een fout voordat de eerste byte van een stream is verzonden. Failover schakelt nooit stil over naar een ander model. Een verdwenen lid wordt als mislukt gemarkeerd door de gezondheidscontrole zonder laden in plaats van gestart om te antwoorden.
 

@@ -96,7 +96,7 @@ Les compétences vivent dans **`~/.hermes/skills/`**, la source de vérité. Les
 
 Les deux fichiers de mémoire se trouvent dans **`~/.hermes/memories/`** et sont injectés comme un instantané figé au démarrage de la session. **La mémoire ne se compacte pas automatiquement.** Une écriture au-delà de la limite de caractères renvoie une erreur au lieu de supprimer des entrées en silence, donc l'agent consolide ou retire des entrées au même tour et réessaie. La recherche de sessions, appuyée sur une recherche plein texte dans la base de données d'état, est l'outil distinct pour un rappel illimité. La [documentation sur la mémoire persistante](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) décrit ces deux comportements.
 
-## Bots et bots de messagerie
+## Profils Hermes et comptes de messagerie {#bots-et-bots-de-messagerie}
 
 **Un Bot est un profil, sans nouvelle primitive à apprendre.** Le mode Bot est une interface de bureau posée sur le profil, donc un Bot a son propre rôle, modèle, mémoire, compétences et avatar, tous stockés sous `~/.hermes/profiles/<name>/`. La CLI atteint le même agent avec `hermes -p <bot> chat`, et les routines d'un Bot apparaissent dans `hermes cron list`.
 
@@ -119,7 +119,7 @@ Le répartiteur est une boucle, par défaut toutes les 60 secondes, avec un ense
 
 **Un assigné inconnu équivaut à une suppression silencieuse.** Une carte dont l'assigné n'est pas un nom de profil réel n'est jamais répartie et attend sans aucune erreur. Ancrez chaque carte dans un profil issu de `hermes profile list` avant de la créer. Ce seul mode de défaillance cause plus de tableaux bloqués que tout autre.
 
-## Le tableau kanban : un travail coordonné
+## Coordonner les tâches avec un tableau Kanban {#le-tableau-kanban--un-travail-coordonné}
 
 **Le tableau transforme plusieurs profils en une chaîne de travail.** Chaque unité de travail est une **carte**, avec un assigné, un statut, des parents, des enfants, des commentaires et une passation. Le répartiteur fait correspondre l'assigné d'une carte à un profil et exécute le profil correspondant dans l'espace de travail épinglé de la carte, avec l'identité de la tâche définie dans son environnement et un bloc d'orientation ajouté à son invite système.
 

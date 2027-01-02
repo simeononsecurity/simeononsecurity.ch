@@ -83,7 +83,7 @@ Skillurile se află în **`~/.hermes/skills/`**, sursa de adevăr. Skillurile in
 
 > **Concluzie cheie:** skillurile scalează cunoștințele fără a umfla fiecare prompt. Agentul plătește costul în tokeni al unei proceduri doar când rulează procedura.
 
-## Memorie versus skilluri
+## Memoria și procedurile încărcate la nevoie {#memorie-versus-skilluri}
 
 **Memoria este un depozit mic de fapte, mereu prezent. Skillurile sunt proceduri la cerere.** Amestecarea celor două este o greșeală frecventă, așa că separarea de mai jos contează. Memoria călătorește în promptul de sistem la fiecare tură, așa că rămâne minusculă. Skillurile se încarcă doar când sunt relevante, așa că găzduiesc materialul lung.
 
@@ -107,7 +107,7 @@ Cuvântul „bot” are două sensuri, așa că țineți-le separate:
 
 Un **subagent** nu este niciuna dintre acestea. Este un copil `delegate_task` cu o conversație nouă, generat pentru o subsarcină de raționament și dispărut când subsarcina se termină. [Documentația Bot Mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) confirmă echivalența dintre un Bot și profilul din spatele lui.
 
-## Gateway-ul și dispatcher-ul
+## Livrarea mesajelor și repartizarea sarcinilor {#gateway-ul-și-dispatcher-ul}
 
 **Gateway-ul este procesul gazdă de lungă durată.** Livrează mesajele platformei, rulează cron și rutine și găzduiește implicit **dispatcher-ul** kanban. Un singur gateway deține dispatcher-ul, așa că gateway-urile nu concurează niciodată pentru a genera aceeași lucrare. Alte gateway-uri per profil dezactivează dispatcher-ul și păstrează livrarea mesajelor în proprietatea profilului.
 
@@ -119,7 +119,7 @@ Dispatcher-ul este o buclă, implicit la fiecare 60 de secunde, cu un set consta
 
 **Responsabil necunoscut înseamnă abandon silențios.** Un card al cărui responsabil nu este un nume real de profil nu este niciodată dispecerizat și rămâne în așteptare fără eroare. Fundamentați fiecare card pe un profil din `hermes profile list` înainte de a-l crea. Acest singur mod de eșec cauzează mai multe board-uri blocate decât oricare altul.
 
-## Tabloul kanban: coordonarea sarcinilor {#board-ul-kanban-lucru-coordonat}
+## Coordonează sarcinile pe un tablou Kanban {#board-ul-kanban-lucru-coordonat}
 
 **Tabloul permite coordonarea mai multor profiluri.** Fiecare unitate de lucru este un **card**, cu un responsabil, o stare, părinți, copii, comentarii și o predare. Dispatcher-ul potrivește responsabilul unui card cu un profil și rulează profilul potrivit în spațiul de lucru fixat al cardului, cu identitatea sarcinii setată în mediul său și un bloc de îndrumare adăugat în promptul de sistem.
 

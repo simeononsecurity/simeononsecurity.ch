@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Temps i dificultat:** intermedi. Llegir i triar un backend porta uns quinze minuts. Instal·lar i ajustar l'entorn triat porta més temps i depèn de la mida del model.
 
-## On se situa el backend
+## On encaixa el motor d’inferència {#on-se-situa-el-backend}
 
 Aquest article forma part de la sèrie **Hermes Agent i IA local: un flux de treball agentic amb broker**. Les capes van en una sola direcció:
 
@@ -42,7 +42,7 @@ El broker exposa un punt final i un espai de noms de models. Darrere seu, cada b
 
 ______
 
-## Els quatre backends d'un cop d'ull
+## Els quatre motors d’inferència {#els-quatre-backends-dun-cop-dull}
 
 **Trieu el backend pel format del model i les necessitats del cicle de vida, no per fidelitat a una marca.** Cadascun és compatible amb OpenAI al camí del broker, així que l'agent veu la mateixa API independentment de quin s'executi a sota.
 
@@ -55,7 +55,7 @@ ______
 
 *Per a la majoria de configuracions d'agent d'un sol usuari en una GPU de consum, Ollama o llama.cpp són el punt de partida. Trieu vLLM quan importi la concurrència i Strata quan el model sigui molt més gran que la targeta.*
 
-## Com el broker impulsa cada backend
+## Com gestiona els motors el servei intermediari {#com-el-broker-impulsa-cada-backend}
 
 **El cicle de vida de càrrega és la primera diferència real.** Ollama gestiona la seva pròpia residència de models. Els altres tres carreguen un model a l'inici del procés, així que un broker els aixeca a la primera sol·licitud i els atura quan estan inactius.
 
@@ -119,7 +119,7 @@ La divisió pràctica és aquesta. vLLM vol GPU senceres i un grau de paral·lel
 
 ______
 
-## Superfície compatible amb OpenAI
+## Interfície segons el protocol d’OpenAI {#superfície-compatible-amb-openai}
 
 **Els quatre serveixen `POST /v1/chat/completions` a través del broker**, amb streaming i sense, amb el model d'origen fixat a l'identificador de model de l'entorn d'execució. Més enllà d'aquest terra comú, les superfícies divergeixen.
 
@@ -175,7 +175,7 @@ Una execució de tercers publicada il·lustra la divisió de memòria. En una RT
 
 ______
 
-## Quin backend darrere del vostre broker
+## Quin motor d’inferència convé al teu sistema {#quin-backend-darrere-del-vostre-broker}
 
 **Aparelleu el backend amb el format del model, la GPU i la concurrència que espereu.** Les regles següents es mapen directament amb les diferències anteriors.
 
@@ -191,7 +191,7 @@ ______
 | **Descàrrega de gra fi en una GPU petita o mixta** | llama.cpp |
 | **Un model MoE de més de 100B en una targeta de consum** | Strata |
 
-## Posa qualsevol d'ells darrere d'un pool
+## Agrupa els motors darrere del servei intermediari {#posa-qualsevol-dells-darrere-dun-pool}
 
 **Quan un sol nom de model públic necessita capacitat o tolerància a fallades, agrupeu diversos backends en un pool de broker.** L'encaminament persistent manté una conversa calenta en un membre del pool per a la localitat de la KV, i la tolerància a fallades reintenta un altre membre en cas d'error abans del primer byte d'un flux. La tolerància a fallades no canvia mai silenciosament a un model diferent. Un membre desaparegut es marca com a fallit per la comprovació de salut sense càrrega en lloc de ser generat per respondre.
 

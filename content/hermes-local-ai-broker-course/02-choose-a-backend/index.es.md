@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Tiempo y dificultad:** intermedio. Leer y elegir un backend lleva unos quince minutos. Instalar y ajustar el entorno de ejecución elegido lleva más tiempo y depende del tamaño del modelo.
 
-## Dónde se sitúa el backend
+## Dónde se ejecuta la inferencia {#dónde-se-sitúa-el-backend}
 
 Este artículo forma parte de la serie **Hermes Agent e IA local: un flujo de trabajo agéntico con broker**. El apilamiento va en una sola dirección:
 
@@ -42,7 +42,7 @@ El broker expone un endpoint y un espacio de nombres de modelos. Detrás, cada b
 
 ______
 
-## Los cuatro backends de un vistazo
+## Los cuatro motores de inferencia {#los-cuatro-backends-de-un-vistazo}
 
 **Elige el backend por el formato del modelo y las necesidades del ciclo de vida, no por lealtad a una marca.** Cada uno es compatible con OpenAI en la ruta del broker, así que el agente ve la misma API sin importar cuál se ejecute debajo.
 
@@ -55,7 +55,7 @@ ______
 
 *Para la mayoría de configuraciones de agente de un solo usuario en una GPU de consumo, Ollama o llama.cpp son el punto de partida. Recurre a vLLM cuando importe la concurrencia y a Strata cuando el modelo sea mucho más grande que la tarjeta.*
 
-## Cómo el broker maneja cada backend
+## Cómo gestiona los motores el servicio intermediario {#cómo-el-broker-maneja-cada-backend}
 
 **El ciclo de vida de carga es la primera diferencia real.** Ollama gestiona su propia residencia de modelos. Los otros tres cargan un modelo al iniciar el proceso, así que un broker los levanta en la primera solicitud y los baja cuando están inactivos.
 
@@ -104,7 +104,7 @@ Cargando: HTTP 503, el cuerpo informa "Loading model"
 Listo:    HTTP 200, el cuerpo informa {"status":"ok"}
 ```
 
-## Control multi-GPU
+## Control de varias GPU {#control-multi-gpu}
 
 **Cada backend reparte un modelo entre tarjetas con un control diferente.** llama.cpp usa divisiones fraccionarias, vLLM usa un grado de paralelismo entero, Ollama define la colocación en el demonio y Strata mantiene la división específica del despliegue.
 
@@ -119,7 +119,7 @@ La división práctica es esta. vLLM quiere GPU enteras y un grado de paralelism
 
 ______
 
-## Superficie compatible con OpenAI
+## Interfaz según el protocolo de OpenAI {#superficie-compatible-con-openai}
 
 **Los cuatro sirven `POST /v1/chat/completions` a través del broker**, con streaming y sin streaming, con el modelo ascendente fijado al id de modelo del entorno de ejecución. Más allá de este piso compartido, las superficies divergen.
 
@@ -175,7 +175,7 @@ Una ejecución publicada de terceros ilustra la división de memoria. En una RTX
 
 ______
 
-## Qué backend detrás de tu broker
+## Qué motor conviene para tu despliegue {#qué-backend-detrás-de-tu-broker}
 
 **Ajusta el backend al formato del modelo, a la GPU y a la concurrencia que esperas.** Las reglas de abajo se corresponden directamente con las diferencias anteriores.
 

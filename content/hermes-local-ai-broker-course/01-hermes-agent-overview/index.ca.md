@@ -69,7 +69,7 @@ researcher chat
 
 **Per què un lector de seguretat o automatització se'n preocupa:** perfils separats donen credencials separades i rastres d'auditoria separats. Un agent de recerca amb claus de només lectura i un agent de desplegament amb claus d'escriptura no comparteixen mai un `.env`, així que un error en un no arriba a l'altre.
 
-## Skills: coneixement a demanda
+## Procediments que es carreguen quan calen {#skills-coneixement-a-demanda}
 
 **Les skills són documents de coneixement sota demanda que es carreguen amb divulgació progressiva.** L'agent llista primer les skills, n'obre una quan una tasca coincideix i llegeix un fitxer enllaçat només quan necessita el detall. El contingut complet entra al prompt només a l'últim pas, cosa que manté baix el consum de tokens.
 
@@ -83,7 +83,7 @@ Les skills viuen a **`~/.hermes/skills/`**, la font de veritat. Les skills inclo
 
 > **Punt clau:** les skills escalen el coneixement sense inflar cada prompt. L'agent paga el cost en tokens d'un procediment només quan executa el procediment.
 
-## Memòria versus skills
+## Què es desa a la memòria i què es carrega a demanda {#memòria-versus-skills}
 
 **La memòria és un magatzem de fets petit i sempre present. Les skills són procediments sota demanda.** Barrejar les dues és un error habitual, així que la separació següent importa. La memòria viatja al prompt de sistema a cada torn, així que es manté minúscula. Les skills es carreguen només quan són rellevants, així que contenen el material llarg.
 
@@ -96,7 +96,7 @@ Les skills viuen a **`~/.hermes/skills/`**, la font de veritat. Les skills inclo
 
 Els dos fitxers de memòria són a **`~/.hermes/memories/`** i s'injecten com una instantània congelada a l'inici de la sessió. **La memòria no es compacta automàticament.** Una escriptura per sobre del límit de caràcters retorna un error en lloc d'eliminar entrades en silenci, així que l'agent consolida o elimina entrades al mateix torn i torna a provar. La cerca de sessions, basada en cerca de text complet sobre la base de dades d'estat, és l'eina separada per a un record sense límits. La [documentació de memòria persistent](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) descriu tots dos comportaments.
 
-## Bots i bots de missatgeria
+## Perfils de Hermes i comptes de missatgeria {#bots-i-bots-de-missatgeria}
 
 **Un Bot és un perfil, sense cap primitiva nova per aprendre.** El mode bot és una interfície d'escriptori sobre el perfil, així que un Bot té el seu propi rol, model, memòria, skills i avatar, tots emmagatzemats a `~/.hermes/profiles/<name>/`. La CLI arriba al mateix agent amb `hermes -p <bot> chat`, i les rutines d'un Bot apareixen a `hermes cron list`.
 
@@ -119,7 +119,7 @@ El despatxador és un bucle, per defecte cada 60 segons, amb un conjunt estable 
 
 **Un assignat desconegut equival a una caiguda silenciosa.** Una targeta amb un assignat que no és un nom de perfil real no es despatxa mai i queda esperant sense cap error. Baseu cada targeta en un perfil de `hermes profile list` abans de crear-la. Aquest sol mode de fallada causa més taulers encallats que cap altre.
 
-## El tauler kanban: treball coordinat
+## Coordina les tasques amb un tauler Kanban {#el-tauler-kanban-treball-coordinat}
 
 **El tauler converteix diversos perfils en una canonada de treball.** Cada unitat de treball és una **targeta**, amb un assignat, un estat, pares, fills, comentaris i un traspàs. El despatxador aparella l'assignat d'una targeta amb un perfil i executa el perfil aparellat a l'espai de treball fixat de la targeta, amb la identitat de la tasca definida al seu entorn i un bloc d'orientació afegit al seu prompt de sistema.
 

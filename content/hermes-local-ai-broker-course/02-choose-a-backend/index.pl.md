@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Czas i trudność:** średni poziom. Przeczytanie i wybór backendu zajmuje około piętnastu minut. Instalacja i dostrojenie wybranego środowiska zajmuje więcej i zależy od rozmiaru modelu.
 
-## Gdzie znajduje się backend
+## Gdzie zachodzi wnioskowanie {#gdzie-znajduje-się-backend}
 
 Ten artykuł jest częścią serii **Hermes Agent plus lokalna AI: workflow agentowy z brokerem**. Warstwy biegną w jednym kierunku:
 
@@ -42,7 +42,7 @@ Broker wystawia jeden punkt końcowy i jedną przestrzeń nazw modeli. Za nim ka
 
 ______
 
-## Cztery backendy w skrócie
+## Cztery silniki wnioskowania {#cztery-backendy-w-skrócie}
 
 **Wybieraj backend według formatu modelu i potrzeb cyklu życia, nie według lojalności wobec marki.** Każdy z nich jest zgodny z OpenAI na ścieżce brokera, więc agent widzi to samo API niezależnie od tego, który działa pod spodem.
 
@@ -55,7 +55,7 @@ ______
 
 *Dla większości konfiguracji jednoosobowych z jednym GPU konsumenckim punktem startowym jest Ollama lub llama.cpp. Sięgaj po vLLM, gdy liczy się współbieżność, a po Strata, gdy model jest znacznie większy niż karta.*
 
-## Jak broker steruje każdym backendem
+## Jak usługa pośrednicząca steruje silnikami {#jak-broker-steruje-każdym-backendem}
 
 **Cykl ładowania to pierwsza prawdziwa różnica.** Ollama sam zarządza rezydencją modelu. Pozostałe trzy ładują jeden model przy starcie procesu, więc broker uruchamia je przy pierwszym żądaniu i zatrzymuje przy bezczynności.
 
@@ -175,7 +175,7 @@ Opublikowany przebieg innej firmy ilustruje podział pamięci. Na RTX 4060 Ti z 
 
 ______
 
-## Który backend za Twoim brokerem
+## Który silnik wnioskowania wybrać {#który-backend-za-twoim-brokerem}
 
 **Dopasuj backend do formatu modelu, GPU i oczekiwanej współbieżności.** Poniższe zasady odnoszą się bezpośrednio do różnic opisanych wyżej.
 

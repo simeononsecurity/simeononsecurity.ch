@@ -96,7 +96,7 @@ Las habilidades viven en **`~/.hermes/skills/`**, la fuente de verdad. Las habil
 
 Ambos archivos de memoria están en **`~/.hermes/memories/`** y se inyectan como una instantánea congelada al iniciar la sesión. **La memoria no se compacta automáticamente.** Una escritura que supera el límite de caracteres devuelve un error en lugar de descartar entradas en silencio, así que el agente consolida o elimina entradas en el mismo turno y reintenta. La búsqueda de sesiones, respaldada por una búsqueda de texto completo sobre la base de datos de estado, es la herramienta separada para el recuerdo sin límites. La [documentación de memoria persistente](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) describe ambos comportamientos.
 
-## Bots y bots de mensajería
+## Perfiles de Hermes y cuentas de mensajería {#bots-y-bots-de-mensajería}
 
 **Un Bot es un perfil, sin ninguna primitiva nueva que aprender.** El modo Bot es una interfaz de escritorio sobre el perfil, así que un Bot tiene su propio rol, modelo, memoria, habilidades y avatar, todos almacenados en `~/.hermes/profiles/<name>/`. La CLI alcanza al mismo agente con `hermes -p <bot> chat`, y las rutinas de un Bot aparecen en `hermes cron list`.
 
@@ -119,7 +119,7 @@ El despachador es un bucle, de 60 segundos por defecto, con un conjunto constant
 
 **Un asignado desconocido equivale a un descarte silencioso.** Una tarjeta cuyo asignado no es un nombre de perfil real nunca se despacha y espera sin ningún error. Basa cada tarjeta en un perfil de `hermes profile list` antes de crearla. Este único modo de fallo causa más tableros atascados que cualquier otro.
 
-## El tablero kanban: trabajo coordinado
+## Coordinar tareas con un tablero Kanban {#el-tablero-kanban-trabajo-coordinado}
 
 **El tablero convierte varios perfiles en una canalización de trabajo.** Cada unidad de trabajo es una **tarjeta**, con un asignado, un estado, padres, hijos, comentarios y un traspaso. El despachador hace coincidir el asignado de una tarjeta con un perfil y ejecuta el perfil correspondiente en el espacio de trabajo fijado de la tarjeta, con la identidad de la tarea definida en su entorno y un bloque de orientación añadido a su prompt de sistema.
 

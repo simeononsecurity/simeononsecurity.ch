@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Zeit und Schwierigkeit:** Fortgeschritten. Lesen und Auswählen eines Backends dauert etwa fünfzehn Minuten. Installation und Abstimmung der gewählten Laufzeit dauern länger und hängen von der Modellgröße ab.
 
-## Wo das Backend sitzt
+## Wo die Inferenz läuft {#wo-das-backend-sitzt}
 
 Dieser Artikel gehört zur Reihe **Hermes Agent plus lokale KI: ein brokerisierter Agenten-Workflow**. Die Schichtung läuft in eine Richtung:
 
@@ -42,7 +42,7 @@ Der Broker stellt einen Endpunkt und einen Modellnamensraum bereit. Dahinter ver
 
 ______
 
-## Die vier Backends im Überblick
+## Vier Inferenzdienste im Überblick {#die-vier-backends-im-überblick}
 
 **Wähle das Backend nach Modellformat und Zyklusanforderungen, nicht nach Markentreue.** Jedes ist auf dem Broker-Pfad OpenAI-kompatibel, der Agent sieht also dieselbe API, unabhängig davon, welches darunter läuft.
 
@@ -55,7 +55,7 @@ ______
 
 *Für die meisten Single-User-Agenten-Setups auf einer Consumer-GPU ist Ollama oder llama.cpp der Ausgangspunkt. Greife zu vLLM, wenn Parallelität zählt, und zu Strata, wenn das Modell weit größer als die Karte ist.*
 
-## Wie der Broker die Backends steuert
+## Wie der Vermittlungsdienst die Inferenzprozesse steuert {#wie-der-broker-die-backends-steuert}
 
 **Der Ladezyklus ist der erste echte Unterschied.** Ollama verwaltet die Belegung seiner Modelle selbst. Die anderen drei laden ein Modell beim Prozessstart, ein Broker fährt sie also mit der ersten Anfrage hoch und fährt sie im Leerlauf herunter.
 
@@ -175,7 +175,7 @@ Ein veröffentlichter Drittanbieter-Lauf zeigt die Speicheraufteilung. Auf einer
 
 ______
 
-## Welches Backend hinter deinem Broker
+## Welcher Inferenzdienst passt zur Bereitstellung {#welches-backend-hinter-deinem-broker}
 
 **Ordne das Backend dem Modellformat, der GPU und der erwarteten Parallelität zu.** Die Regeln unten bilden die Unterschiede oben direkt ab.
 
@@ -191,7 +191,7 @@ ______
 | **Feinkörnige Auslagerung auf einer kleinen oder gemischten GPU** | llama.cpp |
 | **Ein MoE-Modell mit über 100B Parametern auf einer Consumer-Karte** | Strata |
 
-## Jedes davon hinter einen Pool stellen
+## Inferenzdienste zu einer Gruppe zusammenfassen {#jedes-davon-hinter-einen-pool-stellen}
 
 **Wenn ein öffentlicher Modellname Kapazität oder Failover braucht, gruppiere mehrere Backends in einem Broker-Pool.** Sticky-Routing hält eine Konversation für KV-Lokalität auf einem Pool-Mitglied warm, und Failover versucht bei einem Fehler ein anderes Mitglied, bevor das erste Byte eines Streams fließt. Failover wechselt nie still auf ein anderes Modell. Ein verschwundenes Mitglied wird durch die Gesundheitsprüfung ohne Laden als fehlerhaft markiert, statt zum Antworten gestartet zu werden.
 

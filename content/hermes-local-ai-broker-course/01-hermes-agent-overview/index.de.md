@@ -53,7 +53,7 @@ Die Begriffe rund um Profile haben präzise Bedeutungen. Nutze die Tabelle unten
 
 *Jeder Bot ist ein Profil. Nicht jedes Profil ist ein Bot.* Die [offizielle Dokumentation zu Profilen](https://hermes-agent.nousresearch.com/docs/user-guide/profiles) nennt jede dieser Definitionen direkt.
 
-## Profile: Ein Zuhause pro Agent
+## Ein eigenes Profilverzeichnis für jeden Assistenten {#profile-ein-zuhause-pro-agent}
 
 **Erstelle ein Profil, und es wird zu einem eigenen Befehlsalias.** Ein Profil namens `coder` liefert dir sofort `coder chat`, `coder setup` und `coder gateway start`. Der Alias hält getrennte Agenten aus dem Zustand der jeweils anderen heraus.
 
@@ -69,7 +69,7 @@ researcher chat
 
 **Warum das für Sicherheit und Automatisierung zählt:** getrennte Profile geben getrennte Anmeldedaten und getrennte Audit-Spuren. Ein Recherche-Agent mit Leseschlüsseln und ein Deploy-Agent mit Schreibschlüsseln teilen nie eine `.env`, ein Fehler im einen erreicht also nicht den anderen.
 
-## Skills: Wissen auf Abruf
+## Verfahrenswissen bei Bedarf laden {#skills-wissen-auf-abruf}
 
 **Skills sind Wissensdokumente auf Abruf, geladen mit progressiver Offenlegung.** Der Agent listet Skills zuerst auf, öffnet einen, wenn eine Aufgabe passt, und liest eine verlinkte Datei nur, wenn er das Detail braucht. Voller Inhalt gelangt erst im letzten Schritt in den Prompt, was den Tokenverbrauch niedrig hält.
 
@@ -83,7 +83,7 @@ Skills liegen in **`~/.hermes/skills/`**, der maßgeblichen Quelle. Mitgeliefert
 
 > **Wichtigster Punkt:** Skills skalieren Wissen, ohne jeden Prompt aufzublähen. Der Agent zahlt die Tokenkosten eines Verfahrens erst, wenn er das Verfahren ausführt.
 
-## Speicher versus Skills
+## Speicher und bedarfsgeladene Anleitungen {#speicher-versus-skills}
 
 **Speicher ist ein kleiner, immer vorhandener Faktenspeicher. Skills sind Verfahren auf Abruf.** Diese beiden zu vermischen ist ein häufiger Fehler, deshalb ist die Trennung unten wichtig. Der Speicher reist in jedem Durchlauf im System-Prompt mit und bleibt winzig. Skills laden nur bei Bedarf und halten so den langen Stoff.
 
@@ -96,7 +96,7 @@ Skills liegen in **`~/.hermes/skills/`**, der maßgeblichen Quelle. Mitgeliefert
 
 Beide Speicherdateien liegen in **`~/.hermes/memories/`** und werden beim Sitzungsstart als eingefrorene Momentaufnahme eingespeist. **Der Speicher verdichtet sich nicht automatisch.** Ein Schreibvorgang über dem Zeichenlimit gibt einen Fehler zurück, statt Einträge still zu verwerfen. Der Agent konsolidiert oder entfernt Einträge also im selben Durchlauf und versucht es erneut. Die Sitzungssuche, gestützt auf Volltextsuche in der Zustandsdatenbank, ist das separate Werkzeug für unbegrenzten Rückgriff. Die [Dokumentation zum persistenten Speicher](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) beschreibt beide Verhaltensweisen.
 
-## Bots und Messaging-Bots
+## Hermes-Profile und Konten für Nachrichtendienste {#bots-und-messaging-bots}
 
 **Ein Bot ist ein Profil, ohne neues Primitiv zum Lernen.** Der Bot-Modus ist eine Desktop-Oberfläche über dem Profil, ein Bot hat also eigene Rolle, eigenes Modell, eigenen Speicher, eigene Skills und eigenen Avatar, alles unter `~/.hermes/profiles/<name>/` gespeichert. Die CLI erreicht denselben Agenten mit `hermes -p <bot> chat`, und die Routinen eines Bots erscheinen in `hermes cron list`.
 
@@ -107,7 +107,7 @@ Das Wort "Bot" hat zwei Bedeutungen, halte sie also auseinander:
 
 Ein **Subagent** ist keines von beiden. Er ist ein `delegate_task`-Kind mit neuer Konversation, gestartet für eine Denk-Teilaufgabe und verschwunden, wenn die Teilaufgabe endet. Die [Dokumentation zum Bot-Modus](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) bestätigt die Gleichsetzung von Bot und dem dahinterliegenden Profil.
 
-## Das Gateway und der Dispatcher
+## Nachrichtenvermittlung und Aufgabenverteilung {#das-gateway-und-der-dispatcher}
 
 **Das Gateway ist der langlebige Hostprozess.** Es liefert Plattformnachrichten, führt Cron und Routinen aus und hostet standardmäßig den Kanban-**Dispatcher**. Nur ein Gateway besitzt den Dispatcher, Gateways laufen also nie um die Wette, um dieselbe Arbeit zu starten. Andere Gateway-Instanzen pro Profil schalten den Dispatcher ab und behalten die Nachrichtenzustellung beim Profil.
 
@@ -119,7 +119,7 @@ Der Dispatcher ist eine Schleife, standardmäßig alle 60 Sekunden, mit festen A
 
 **Unbekannter Zuständiger bedeutet stilles Verwerfen.** Eine Karte, deren Zuständiger kein echter Profilname ist, wird nie ausgeliefert und wartet ohne Fehler. Verankere jede Karte in einem Profil aus `hermes profile list`, bevor du sie erstellst. Dieser einzelne Fehlermodus verursacht mehr hängende Boards als jeder andere.
 
-## Das Kanban-Board: koordinierte Arbeit
+## Aufgaben mit einer Kanban-Tafel koordinieren {#das-kanban-board-koordinierte-arbeit}
 
 **Das Board macht aus mehreren Profilen eine Arbeitspipeline.** Jede Arbeitseinheit ist eine **Karte**, mit Zuständigem, Status, Eltern, Kindern, Kommentaren und Übergabe. Der Dispatcher ordnet den Zuständigen einer Karte einem Profil zu und führt das passende Profil im angehefteten Arbeitsbereich der Karte aus, mit der Aufgabenidentität in seiner Umgebung und einem Leitfadenblock im System-Prompt.
 

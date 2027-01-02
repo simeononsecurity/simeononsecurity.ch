@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Timp și dificultate:** Intermediar. Citirea și alegerea unui backend durează aproximativ cincisprezece minute. Instalarea și reglarea runtime-ului ales durează mai mult și depinde de dimensiunea modelului.
 
-## Unde se află backendul
+## Unde se execută inferența {#unde-se-află-backendul}
 
 Acest articol face parte din seria **Hermes Agent plus IA locală: un flux de lucru agentic brokerizat**. Stratificarea merge într-o singură direcție:
 
@@ -42,7 +42,7 @@ Brokerul expune un endpoint și un spațiu de nume de modele. În spatele lui, f
 
 ______
 
-## Cele patru backenduri dintr-o privire
+## Cele patru motoare de inferență {#cele-patru-backenduri-dintr-o-privire}
 
 **Alegeți backendul după formatul modelului și nevoile de ciclu de viață, nu după loialitatea față de marcă.** Fiecare este compatibil OpenAI pe calea brokerului, așa că agentul vede același API indiferent de ce rulează dedesubt.
 
@@ -55,7 +55,7 @@ ______
 
 *Pentru majoritatea configurațiilor de agent cu un singur utilizator pe un GPU de consum, Ollama sau llama.cpp este punctul de plecare. Apelați la vLLM când concurența contează și la Strata când modelul este mult mai mare decât placa.*
 
-## Cum conduce brokerul fiecare backend
+## Cum gestionează serviciul intermediar motoarele {#cum-conduce-brokerul-fiecare-backend}
 
 **Ciclul de viață al încărcării este prima diferență reală.** Ollama își gestionează propria rezidență a modelului. Celelalte trei încarcă un model la pornirea procesului, așa că un broker le pornește la prima cerere și le oprește când sunt inactive.
 
@@ -104,7 +104,7 @@ Comportamentul documentat al `/health` la llama.cpp, din README-ul serverului ve
 Gata:       HTTP 200, corpul raportează {"status":"ok"}
 ```
 
-## Control multi-GPU
+## Gestionarea mai multor GPU-uri {#control-multi-gpu}
 
 **Fiecare backend împarte un model între plăci cu un alt buton.** llama.cpp folosește divizări fracționare, vLLM folosește un grad paralel întreg, Ollama setează plasarea pe daemon, iar Strata păstrează divizarea specifică implementării.
 
@@ -175,7 +175,7 @@ O rulare terță publicată ilustrează împărțirea memoriei. Pe un RTX 4060 T
 
 ______
 
-## Ce backend în spatele brokerului
+## Ce motor de inferență să alegi {#ce-backend-în-spatele-brokerului}
 
 **Potriviți backendul cu formatul modelului, GPU-ul și concurența așteptată.** Regulile de mai jos se mapează direct pe diferențele de mai sus.
 
@@ -191,7 +191,7 @@ ______
 | **Descărcare fină pe un GPU mic sau mixt** | llama.cpp |
 | **Un model MoE de peste 100B pe o singură placă de consum** | Strata |
 
-## Puneți oricare dintre ele într-un pool
+## Grupează motoarele în spatele serviciului intermediar {#puneți-oricare-dintre-ele-într-un-pool}
 
 **Când un singur nume public de model are nevoie de capacitate sau failover, grupați mai multe backenduri într-un pool de broker.** Rutarea sticky menține o conversație caldă pe un membru al pool-ului pentru localitatea KV, iar failover-ul reîncearcă alt membru la eroare înainte de primul octet al unui stream. Failover-ul nu comută niciodată în tăcere la un model diferit. Un membru dispărut este marcat eșuat de verificarea de sănătate fără încărcare, în loc să fie generat pentru a răspunde.
 

@@ -69,7 +69,7 @@ researcher chat
 
 **Por que um leitor de segurança ou automação se importa:** perfis separados oferecem credenciais separadas e trilhas de auditoria separadas. Um agente de pesquisa com chaves somente leitura e um agente de implantação com chaves de escrita nunca compartilham um `.env`, então um erro em um não alcança o outro.
 
-## Skills: conhecimento sob demanda
+## Procedimentos carregados quando necessário {#skills-conhecimento-sob-demanda}
 
 **Skills são documentos de conhecimento sob demanda carregados com divulgação progressiva.** O agente lista as skills primeiro, abre uma quando uma tarefa corresponde e lê um arquivo vinculado apenas quando precisa do detalhe. O conteúdo completo entra no prompt somente na última etapa, o que mantém o uso de tokens baixo.
 
@@ -83,7 +83,7 @@ Skills ficam em **`~/.hermes/skills/`**, a fonte da verdade. Skills incluídas s
 
 > **Conclusão principal:** skills escalam conhecimento sem inflar cada prompt. O agente paga o custo de tokens de um procedimento apenas quando executa o procedimento.
 
-## Memória versus skills
+## Memória e procedimentos sob demanda {#memória-versus-skills}
 
 **Memória é um armazenamento pequeno de fatos sempre presentes. Skills são procedimentos sob demanda.** Misturar os dois é um erro comum, então a divisão abaixo importa. A memória viaja no prompt de sistema a cada turno, por isso permanece minúscula. Skills carregam apenas quando relevantes, por isso guardam o material longo.
 
@@ -96,7 +96,7 @@ Skills ficam em **`~/.hermes/skills/`**, a fonte da verdade. Skills incluídas s
 
 Os dois arquivos de memória ficam em **`~/.hermes/memories/`** e são injetados como um instantâneo congelado no início da sessão. **A memória não se compacta automaticamente.** Uma escrita acima do limite de caracteres retorna um erro em vez de descartar entradas em silêncio, então o agente consolida ou remove entradas no mesmo turno e tenta de novo. A busca de sessões, apoiada por busca de texto completo no banco de dados de estado, é a ferramenta separada para recuperação ilimitada. A [documentação de memória persistente](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) descreve os dois comportamentos.
 
-## Bots e bots de mensagens
+## Perfis do Hermes e contas de mensagens {#bots-e-bots-de-mensagens}
 
 **Um Bot é um perfil, sem nenhum primitivo novo para aprender.** O Modo Bot é uma interface de desktop sobre o perfil, então um Bot tem seu próprio papel, modelo, memória, skills e avatar, todos armazenados em `~/.hermes/profiles/<name>/`. A CLI alcança o mesmo agente com `hermes -p <bot> chat`, e as rotinas de um Bot aparecem em `hermes cron list`.
 
@@ -107,7 +107,7 @@ A palavra "bot" tem dois significados, então mantenha-os separados:
 
 Um **subagente** não é nenhum dos dois. É um filho de `delegate_task` com uma conversa nova, criado para uma subtarefa de raciocínio e encerrado quando a subtarefa termina. A [documentação do Modo Bot](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) confirma a equivalência entre um Bot e o perfil por trás dele.
 
-## O gateway e o dispatcher
+## Entrega de mensagens e distribuição de tarefas {#o-gateway-e-o-dispatcher}
 
 **O gateway é o processo host de longa duração.** Ele entrega mensagens de plataformas, executa cron e rotinas e hospeda o **dispatcher** do kanban por padrão. Apenas um gateway possui o dispatcher, então gateways nunca disputam para criar o mesmo trabalho. Outros gateways por perfil desligam o dispatcher e mantêm a entrega de mensagens sob responsabilidade do perfil.
 
@@ -119,7 +119,7 @@ O dispatcher é um loop, padrão a cada 60 segundos, com um conjunto estável de
 
 **Responsável desconhecido significa descarte silencioso.** Um cartão cujo responsável não é um nome de perfil real nunca é despachado e fica esperando sem erro. Baseie cada cartão em um perfil de `hermes profile list` antes de criá-lo. Esse único modo de falha causa mais quadros travados do que qualquer outro.
 
-## O quadro kanban: trabalho coordenado
+## Coordene as tarefas com um quadro Kanban {#o-quadro-kanban-trabalho-coordenado}
 
 **O quadro transforma vários perfis em um pipeline de trabalho.** Cada unidade de trabalho é um **cartão**, com um responsável, um status, pais, filhos, comentários e uma passagem de bastão. O dispatcher compara o responsável do cartão com um perfil e executa o perfil correspondente no workspace fixado do cartão, com a identidade da tarefa definida no ambiente e um bloco de orientação adicionado ao prompt de sistema.
 

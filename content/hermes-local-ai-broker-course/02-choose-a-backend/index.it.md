@@ -29,7 +29,7 @@ coverCaption: ""
 
 **Tempo e difficoltà:** intermedio. Leggere e scegliere un backend richiede circa quindici minuti. Installare e ottimizzare il runtime scelto richiede più tempo e dipende dalla dimensione del modello.
 
-## Dove si colloca il backend
+## Dove viene eseguita l’inferenza {#dove-si-colloca-il-backend}
 
 Questo articolo fa parte della serie **Hermes Agent e IA locale: un flusso di lavoro agentico con broker**. La stratificazione va in una sola direzione:
 
@@ -42,7 +42,7 @@ Il broker espone un endpoint e uno spazio dei nomi dei modelli. Dietro di esso, 
 
 ______
 
-## I quattro backend in sintesi
+## I quattro motori di inferenza {#i-quattro-backend-in-sintesi}
 
 **Scegli il backend in base al formato del modello e alle esigenze del ciclo di vita, non alla fedeltà a un marchio.** Ognuno è compatibile OpenAI sul percorso del broker, quindi l'agente vede la stessa API indipendentemente da quale giri sotto.
 
@@ -55,7 +55,7 @@ ______
 
 *Per la maggior parte delle configurazioni con un solo utente e una GPU consumer, Ollama o llama.cpp sono il punto di partenza. Ricorri a vLLM quando conta la concorrenza e a Strata quando il modello è molto più grande della scheda.*
 
-## Come il broker guida ogni backend
+## Come il servizio intermediario gestisce i motori {#come-il-broker-guida-ogni-backend}
 
 **Il ciclo di vita del caricamento è la prima vera differenza.** Ollama gestisce da solo la residenza dei modelli. Gli altri tre caricano un modello all'avvio del processo, quindi un broker li avvia alla prima richiesta e li ferma quando sono inattivi.
 
@@ -104,7 +104,7 @@ Caricamento:  HTTP 503, il corpo riporta "Loading model"
 Pronto:       HTTP 200, il corpo riporta {"status":"ok"}
 ```
 
-## Controllo multi-GPU
+## Gestione di più GPU {#controllo-multi-gpu}
 
 **Ogni backend divide un modello tra le schede con una manopola diversa.** llama.cpp usa split frazionari, vLLM usa un grado di parallelismo intero, Ollama imposta il posizionamento sul daemon e Strata mantiene lo split specifico della distribuzione.
 
@@ -175,7 +175,7 @@ Un'esecuzione di terze parti pubblicata illustra la divisione della memoria. Su 
 
 ______
 
-## Quale backend dietro il tuo broker
+## Quale motore di inferenza scegliere {#quale-backend-dietro-il-tuo-broker}
 
 **Abbina il backend al formato del modello, alla GPU e alla concorrenza che prevedi.** Le regole sotto corrispondono direttamente alle differenze sopra.
 
@@ -191,7 +191,7 @@ ______
 | **Offload a grana fine su una GPU piccola o mista** | llama.cpp |
 | **Un modello MoE da oltre 100B su una singola scheda consumer** | Strata |
 
-## Metti uno qualsiasi di essi dietro un pool
+## Raggruppare più motori dietro il servizio intermediario {#metti-uno-qualsiasi-di-essi-dietro-un-pool}
 
 **Quando un singolo nome pubblico di modello richiede capacità o failover, raggruppa diversi backend in un pool del broker.** Il routing sticky mantiene una conversazione calda su un membro del pool per la località della cache KV, e il failover riprova con un altro membro in caso di errore prima del primo byte di uno stream. Il failover non passa mai silenziosamente a un modello diverso. Un membro scomparso viene contrassegnato come fallito dal controllo di salute senza caricamento invece di essere generato per rispondere.
 

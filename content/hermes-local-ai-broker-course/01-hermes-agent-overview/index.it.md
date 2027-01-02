@@ -69,7 +69,7 @@ researcher chat
 
 **Perché a chi si occupa di sicurezza o automazione importa:** profili separati danno credenziali separate e audit trail separati. Un agente di ricerca con chiavi in sola lettura e un agente di deploy con chiavi in scrittura non condividono mai un `.env`, quindi un errore in uno non raggiunge l'altro.
 
-## Skill: conoscenza on demand
+## Procedure caricate quando servono {#skill-conoscenza-on-demand}
 
 **Le skill sono documenti di conoscenza on demand caricati con divulgazione progressiva.** L'agente elenca prima le skill, ne apre una quando un compito corrisponde e legge un file collegato solo quando gli serve il dettaglio. Il contenuto completo entra nel prompt solo all'ultimo passaggio, il che mantiene basso il consumo di token.
 
@@ -107,7 +107,7 @@ La parola "bot" ha due significati, quindi tienili separati:
 
 Un **sottoagente** non è nessuno dei due. È un figlio di `delegate_task` con una conversazione nuova, generato per un sotto-compito di ragionamento e sparito quando il sotto-compito termina. La [documentazione sulla modalità Bot](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) conferma l'equivalenza tra un Bot e il profilo che lo sottende.
 
-## Il gateway e il dispatcher
+## Recapito dei messaggi e assegnazione delle attività {#il-gateway-e-il-dispatcher}
 
 **Il gateway è il processo host di lunga durata.** Consegna i messaggi delle piattaforme, esegue cron e routine e ospita il **dispatcher** kanban per impostazione predefinita. Un solo gateway possiede il dispatcher, quindi i gateway non corrono mai per generare lo stesso lavoro. Gli altri gateway per profilo disattivano il dispatcher e mantengono la consegna dei messaggi di proprietà del profilo.
 
@@ -119,7 +119,7 @@ Il dispatcher è un ciclo, predefinito ogni 60 secondi, con una serie costante d
 
 **Un assegnatario sconosciuto equivale a un abbandono silenzioso.** Una card il cui assegnatario non è un nome di profilo reale non viene mai dispatchata e resta in attesa senza errore. Ancora ogni card a un profilo tratto da `hermes profile list` prima di crearla. Questa singola modalità di errore causa più board bloccate di qualsiasi altra.
 
-## La board kanban: lavoro coordinato
+## Coordinare le attività con una bacheca Kanban {#la-board-kanban-lavoro-coordinato}
 
 **La board trasforma diversi profili in una pipeline di lavoro.** Ogni unità di lavoro è una **card**, con un assegnatario, uno stato, genitori, figli, commenti e un passaggio di consegne. Il dispatcher abbina l'assegnatario di una card a un profilo e esegue il profilo abbinato nel workspace fissato della card, con l'identità del task impostata nel suo ambiente e un blocco di guida aggiunto al suo prompt di sistema.
 
