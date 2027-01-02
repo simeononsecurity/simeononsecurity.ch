@@ -244,7 +244,7 @@ In un verbale di prova, un collaboratore sposta `PROP-042` da `Review` ad `Appro
 
 Registra `Failed` per il rifiuto previsto. Chiedi all’amministratore del laboratorio di verificare i permessi, rimuovere l’appartenenza involontaria e riportare l’elemento di prova a `Review`. Con la stessa revisione e le due decisioni dei responsabili già registrate, verifica che il collaboratore sia respinto senza cambio di stato e che il responsabile designato completi la transizione. Controlla che il collaboratore possa ancora creare una bozza.
 
-## Risoluzione dei problemi e rollback
+## Risolvere i problemi e annullare le modifiche {#risoluzione-dei-problemi-e-rollback}
 
 **Il collaboratore riesce ancora a modificare:** controlla accesso alla pagina, autorizzazioni dello spazio e appartenenze. **La transizione riesce ancora:** controlla l’associazione del workflow e i percorsi di bypass. **Mancano impostazioni:** verifica la configurazione gestita dall’azienda, l’edizione e i privilegi amministrativi.
 

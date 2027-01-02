@@ -244,7 +244,7 @@ In einem vorgegebenen Testprotokoll verschiebt ein Mitwirkender `PROP-042` von `
 
 Erfassen Sie `Failed` für die erwartete Ablehnung. Lassen Sie die Laboradministration die Rechte prüfen, die unbeabsichtigte Mitgliedschaft entfernen und den Testvorgang auf `Review` zurücksetzen. Prüfen Sie mit derselben Revision und den beiden dokumentierten Entscheidungen der Zuständigen, ob der Mitwirkende ohne Statusänderung abgewiesen wird und die vorgesehene Genehmigung gelingt. Stellen Sie sicher, dass der Mitwirkende weiterhin Entwürfe anlegen darf.
 
-## Fehlerbehebung und Rollback
+## Fehler beheben und Änderungen rückgängig machen {#fehlerbehebung-und-rollback}
 
 **Mitwirkender kann weiterhin bearbeiten:** Seitenzugriff, Bereichsberechtigungen und Mitgliedschaften prüfen. **Übergang gelingt weiterhin:** Workflow-Zuordnung und Umgehungswege prüfen. **Einstellungen fehlen:** Unternehmensverwaltung, Edition und Administratorberechtigung prüfen.
 
