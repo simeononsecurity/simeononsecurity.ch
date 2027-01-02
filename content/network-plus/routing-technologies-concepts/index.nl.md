@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab. Controleer de QoS-wachtrijen."
@@ -88,7 +88,7 @@ Efficiënt bandbreedtebeheer is cruciaal voor het optimaliseren van netwerkprest
 
 Traffic shaping is een techniek die gebruikt wordt om de snelheid van gegevensoverdracht op een netwerk te regelen. Als verkeer de ingestelde verzendsnelheid overschrijdt, zet de shaper pakketten in een wachtrij en stuurt ze wanneer er capaciteit beschikbaar is. Het planningsbeleid bepaalt welke verkeersklasse eerst aan de beurt is. De wachtrij voegt vertraging toe en verwerpt pakketten als de rij vol raakt. [Rekenvoorbeeld voor een wachtrij (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
-### Quality of Service (QoS)
+### Dienstkwaliteit (QoS) {#quality-of-service-qos}
 
 Quality of Service (QoS) verwijst naar de mogelijkheid van een netwerk om voorrang te geven en middelen toe te wijzen aan verschillende soorten verkeer op basis van hun belang en vereisten. QoS-mechanismen, zoals verkeersprioritering, bandbreedtetoewijzing en congestiebeheer, helpen optimale prestaties te garanderen voor realtime toepassingen zoals spraak en video.
 

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Routenwahl und Gateway-Umschaltung · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009. Prüfen Sie QoS-Warteschlangen."
@@ -84,11 +84,11 @@ Die Lebensdauer (TTL) begrenzt, wie lange ein IPv4-Paket unterwegs bleibt. Jeder
 
 Ein effizientes Bandbreitenmanagement ist entscheidend für die Optimierung der Netzwerkleistung und die Gewährleistung eines reibungslosen Verkehrsflusses. Zwei wichtige Aspekte der Bandbreitenverwaltung sind Traffic Shaping und Quality of Service (QoS).
 
-### Traffic Shaping
+### Datenverkehr dosieren {#traffic-shaping}
 
 Traffic Shaping ist eine Technik zur Steuerung der Datenübertragungsrate in einem Netzwerk. Bei Überschreitung der eingestellten Senderate hält der Shaper Pakete in einer Warteschlange zurück und sendet sie bei freier Kapazität. Die Scheduling-Regel legt die Bedienreihenfolge der Verkehrsklassen fest. Eine Warteschlange erhöht die Verzögerung und verwirft Pakete, wenn sie voll ist. [Rechenbeispiel zur Warteschlange (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
-### Quality of Service (QoS)
+### Dienstgüte (QoS) {#quality-of-service-qos}
 
 Quality of Service (QoS) bezieht sich auf die Fähigkeit eines Netzwerks, Prioritäten zu setzen und Ressourcen für verschiedene Arten von Datenverkehr auf der Grundlage ihrer Bedeutung und Anforderungen zuzuweisen. QoS-Mechanismen wie Verkehrspriorisierung, Bandbreitenzuweisung und Staumanagement tragen dazu bei, eine optimale Leistung für Echtzeitanwendungen wie Sprache und Video zu gewährleisten.
 

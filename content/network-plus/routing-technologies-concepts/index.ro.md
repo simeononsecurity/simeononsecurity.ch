@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: alegerea rutelor și trecerea la poarta de acces de rezervă · QoS"
 date: 2023-07-07
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009. Verifică cozile QoS."
@@ -84,7 +84,7 @@ Timpul de viață (TTL) limitează cât timp rămâne un pachet IPv4 în tranzit
 
 Gestionarea eficientă a lățimii de bandă este crucială pentru optimizarea performanțelor rețelei și pentru asigurarea unui flux de trafic fluid. Două aspecte importante ale gestionării lățimii de bandă sunt modelarea traficului și calitatea serviciului (QoS).
 
-### Traffic Shaping
+### Modelarea traficului {#traffic-shaping}
 
 Traffic shaping este o tehnică utilizată pentru a controla rata de transmisie a datelor într-o rețea. Când traficul depășește rata de trimitere configurată, mecanismul de modelare pune pachetele în coadă și le trimite când există capacitate. Politica de planificare stabilește ordinea de servire a claselor de trafic. Coada adaugă întârziere și abandonează pachetele când se umple. [Exemplu de calcul pentru o coadă (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
