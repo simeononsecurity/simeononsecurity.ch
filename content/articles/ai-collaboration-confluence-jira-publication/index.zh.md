@@ -1,7 +1,7 @@
 ---
 title: "发布证据与安全重试 · GitHub、Confluence、Jira"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "解读回读证据，判断应该暂停、核验还是重试发布步骤。通过版本检查和部分发布恢复，在 Confluence、GitHub 与 Jira 中发布固定的保留期限提案。"
@@ -35,7 +35,7 @@ coverCaption: ""
 
 1. **读取 MAP-01**，然后通过映射的页面 ID 打开 REQ-17 和 RUN-04。
 2. **打开页面菜单和 Page History**，记录数字版本、状态、措辞、负责人和例外。
-3. **读取 Jira 项目**，并附上固定的提案导出文件或 GitHub commit。项目键本身无法冻结评审证据。
+3. **读取 Jira 项目**，并附上固定的提案导出文件或 GitHub 提交。项目键本身无法冻结评审证据。
 4. **读取已批准的 POL-01** 和受保护的配置基线。
 5. **只向聊天提供必要的合成摘录**，标记为快照，并禁用所有可写操作。
 
