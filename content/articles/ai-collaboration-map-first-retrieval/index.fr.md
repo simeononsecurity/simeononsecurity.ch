@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Associez chaque refus d’accès à sa trace de récupération. Utilisez d'abord une carte des sources, la recherche native, la vérification des sources en direct et l'évaluation facultative du RAG sans modifier l'autorité."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
-tags: ["cours de collaboration avec l'IA", "carte des sources", "recherche native", "génération augmentée par récupération", "évaluation du RAG", "embeddings", "base de données vectorielle"]
+tags: ["cours de collaboration avec l'IA", "carte des sources", "recherche native", "génération augmentée par récupération", "évaluation du RAG", "représentations vectorielles", "base de données vectorielle"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustration de professionnels examinant le travail partagé d'un projet dans un espace de travail de cybersécurité"
 coverCaption: ""

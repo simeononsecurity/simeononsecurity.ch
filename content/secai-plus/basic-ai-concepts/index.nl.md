@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Controleer opgehaalde bronrevisies en beoordeel welke beweringen door ondertekende herkomstgegevens worden ondersteund."
 genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machine learning", "Deep learning", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
-tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "embeddings", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
+tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "vectorrepresentaties", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Een futuristisch datacenter gevuld met rijen gloeiende serverracks en holografische displays, tegen een donkere achtergrond met levendige blauwe en groene accenten."
 coverCaption: "Beheers de AI-grondbeginselen achter het CY0-001-examen"

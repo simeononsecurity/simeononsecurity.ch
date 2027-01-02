@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Prüfe abgerufene Quellrevisionen und bewerte, welche Aussagen ein signierter Herkunftsnachweis für Medien stützt."
 genre: ["CompTIA SecAI+ Kurs", "KI-Konzepte", "Maschinelles Lernen", "Deep Learning", "Große Sprachmodelle", "Generative KI", "Datenverwaltung", "KI-Sicherheit", "CY0-001", "Künstliche Intelligenz"]
-tags: ["CompTIA SecAI+", "CY0-001", "maschinelles Lernen", "Deep Learning", "Transformer", "generative KI", "große Sprachmodelle", "kleine Sprachmodelle", "Prompt-Engineering", "System-Prompts", "Fine-Tuning", "Quantisierung", "Pruning", "retrieval-augmentierte Generierung", "Embeddings", "Vektorspeicher", "Daten-Lineage", "Daten-Provenienz", "Datenintegrität", "KI-Lebenszyklus", "Human-in-the-Loop", "KI-Grundlagen"]
+tags: ["CompTIA SecAI+", "CY0-001", "maschinelles Lernen", "Deep Learning", "Transformer", "generative KI", "große Sprachmodelle", "kleine Sprachmodelle", "Prompt-Engineering", "System-Prompts", "Fine-Tuning", "Quantisierung", "Pruning", "retrieval-augmentierte Generierung", "Vektoreinbettungen", "Vektorspeicher", "Daten-Lineage", "Daten-Provenienz", "Datenintegrität", "KI-Lebenszyklus", "Human-in-the-Loop", "KI-Grundlagen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Ein futuristisches Rechenzentrum mit Reihen leuchtender Serverracks und holografischen Displays vor dunklem Hintergrund mit kräftigen blauen und grünen Akzenten."
 coverCaption: "Meistere die KI-Grundlagen hinter der Prüfung CY0-001"

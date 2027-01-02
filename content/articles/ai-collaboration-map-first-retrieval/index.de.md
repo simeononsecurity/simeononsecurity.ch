@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Ordnen Sie einer Zugriffsverweigerung das zugehörige Abrufprotokoll zu. Nutze kartenbasierte Quellensuche, native Suche, Live-Quellenprüfung und optionale RAG-Bewertung, ohne die Autorität zu ändern."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
-tags: ["KI-Zusammenarbeitskurs", "Quellenkarte", "native Suche", "Retrieval-gestützte Generierung", "RAG-Bewertung", "Embeddings", "Vektordatenbank"]
+tags: ["KI-Zusammenarbeitskurs", "Quellenkarte", "native Suche", "Retrieval-gestützte Generierung", "RAG-Bewertung", "Vektoreinbettungen", "Vektordatenbank"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cybersicherheits-Arbeitsbereich prüfen"
 coverCaption: ""

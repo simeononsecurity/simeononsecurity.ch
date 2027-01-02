@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Koppel een geweigerde aanvraag aan het bijbehorende opvraaglog. Gebruik eerst een bronkaart, native zoeken, verificatie van live bronnen en optionele RAG-evaluatie zonder de autoriteit te wijzigen."
 genre: ["Kunstmatige intelligentie", "Teamwork", "Software-engineering"]
-tags: ["AI-samenwerkingscursus", "bronkaart", "native zoeken", "generatie met opgehaalde informatie", "RAG-evaluatie", "embeddings", "vectordatabase"]
+tags: ["AI-samenwerkingscursus", "bronkaart", "native zoeken", "generatie met opgehaalde informatie", "RAG-evaluatie", "vectorrepresentaties", "vectordatabase"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustratie van professionals die gedeeld projectwerk in een cybersecuritywerkruimte beoordelen"
 coverCaption: ""

@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Associe cada recusa de acesso ao registro de recuperação correspondente. Use primeiro o mapa de fontes, a pesquisa nativa e a verificação de fontes atuais. Avalie o RAG opcional sem alterar a autoridade das fontes."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
-tags: ["curso de colaboração com IA", "mapa de fontes", "pesquisa nativa", "geração aumentada por recuperação", "avaliação de RAG", "embeddings", "banco de dados vetorial"]
+tags: ["curso de colaboração com IA", "mapa de fontes", "pesquisa nativa", "geração aumentada por recuperação", "avaliação de RAG", "representações vetoriais", "banco de dados vetorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Ilustração de profissionais revisando juntos o trabalho de um projeto em um espaço de cibersegurança"
 coverCaption: ""
