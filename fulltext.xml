@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ca.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ca</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Com comprovar la memòria ECC a Linux</title><link>https://ca.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>Comprova si l’ECC és actiu a Linux amb les dades del maquinari, el microprogramari i els comptadors d’errors.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per comprovar si la memòria ECC és activa a Linux, verifica la combinació de components, comprova el mode de memòria actiu al microprogramari i busca notificacions d’errors de memòria a l’equip. Un comptador llegible a zero indica que no s’han registrat errors d’aquell tipus per a aquell controlador durant l’interval de recompte. Sense comptadors, la notificació d’errors a Linux queda sense verificar.
+Fes les comprovacions a l’equip físic del servidor del teu laboratori domèstic o al dispositiu d’emmagatzematge connectat a la xarxa (NAS). Una màquina virtual veu el maquinari i les dades de monitoratge que posa a disposició l’hipervisor. La guia sobre memòria ECC explica com la correcció d’errors protegeix les dades.
+Comprova el maquinari i el microprogramari # Contrasta amb la documentació del fabricant els models exactes del processador i de la placa base o el NAS, i les referències dels mòduls de memòria instal·lats. Comprova el tipus de mòdul admès i quines ranures cal ocupar. Busca una confirmació explícita que la teva combinació de processador i memòria admet l’ECC a escala de sistema. L’ECC integrat de la DDR5 funciona dins de cada xip DRAM i deixa fora de cobertura la connexió amb el controlador de memòria. Explicació de Kingston sobre l’ECC integrat als xips DDR5 A la BIOS o la UEFI, comprova el mode de memòria actiu si el fabricant el mostra. Anota la versió del microprogramari i el valor exacte que hi apareix. Si la placa només mostra Auto, consulta la descripció del fabricant per a la teva configuració. Una entrada de l’inventari no determina quin mode és actiu.
+Fes servir dmidecode per llegir SMBIOS, l’inventari de maquinari que proporciona el microprogramari. El tipus 16 descriu el conjunt físic de memòria. El tipus 17 descriu els dispositius de memòria instal·lats. Llegeix la referència del mòdul de cada ranura ocupada i compara l’amplada de dades (Data Width) amb l’amplada total (Total Width) quan hi hagi tots dos valors.
+sudo dmidecode --type 16 sudo dmidecode --type 17 Al tipus 16, un tipus de correcció d’errors (Error Correction Type) amb valor Multi-bit ECC indica que, segons el microprogramari, el conjunt admet l’ECC de més d’un bit. Una amplada total superior a l’amplada de dades n’és un altre indici. Abans de treure’n una conclusió, confirma el mode configurat amb dades del microprogramari o del controlador. Especificació SMBIOS, tipus 16 i 17 Consulta les dades d’errors de memòria a Linux # A Linux, EDAC vol dir detecció i correcció …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com recuperar fitxers d’una unitat USB que falla amb GNU ddrescue</title><link>https://ca.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>Recupera fitxers d’una unitat USB que falla al Linux. Reprèn la creació d’una imatge amb GNU ddrescue mitjançant un fitxer de mapa i verifica els fitxers recuperats.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Quan la teva unitat USB dona errors de lectura, el Linux encara en mostra la capacitat esperada? Si la unitat continua connectada, crea una imatge de tota la unitat amb GNU ddrescue. Desa la imatge de disc (una còpia de tot el dispositiu) i el fitxer de mapa (un registre del progrés de la còpia) en una altra unitat física.
+Reprèn la còpia amb el fitxer de mapa i recupera els fitxers des de la imatge. Si perdre els fitxers seria inacceptable, atura’t i recorre a un servei professional de recuperació.
+L’exercici fa servir una imatge de 16 MiB amb dos fitxers coneguts. Copiaràs el primer MiB, reprendràs la còpia amb el mateix fitxer de mapa i verificaràs els fitxers recuperats amb les sumes de verificació SHA-256 originals.
+Decideix si t’has d’aturar # Atura’t i contacta amb un servei professional de recuperació si no tens cap còpia de seguretat i perdre els fitxers seria inacceptable. Fes el mateix si el connector està malmès, la unitat s’escalfa més del normal, el Linux mostra una capacitat incorrecta o el dispositiu es desconnecta repetidament. Desconnecta la unitat quan s’hagi aturat la creació de la imatge. Evita tornar-la a connectar o intentar reparar-la repetidament.
+Prova de fer una primera passada per crear la imatge si la unitat USB continua connectada, mostra la capacitat esperada i acceptes el risc de perdre dades. Mantén l’origen desmuntat. No formatïs la unitat que falla, no en reparis el sistema de fitxers ni hi desis res. Consulta les recomanacions de seguretat de GNU ddrescue .
+Practica amb una imatge de prova # Obre un terminal al Debian o a l’Ubuntu amb accés d’administrador per instal·lar les eines de l’exercici. El paquet s’anomena gddrescue i l’ordre per crear la imatge és ddrescue.
+sudo apt install gddrescue dosfstools mtools Crea l’origen i desa les sumes de verificació # Obre una sessió nova de terminal per fer l’exercici. Un cop creat el directori temporal, executa totes les ordres amb el teu usuari habitual i amb fitxers normals. El sistema de fitxers FAT comença al principi de la imatge, de manera que l’exercici no necessita una taula de particions ni muntar la imatge.
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: Copia el …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Còpia de seguretat i restauració de Headscale en un servidor de substitució</title><link>https://ca.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>Fes una còpia de Headscale amb SQLite, restaura-la en un host aïllat i prova la reconnexió, el DNS i les rutes.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>El servidor Headscale falla. Es tornaran a connectar els dispositius registrats després de traslladar la còpia de SQLite a un altre servidor? Restaura la base de dades, la configuració i les claus del servidor com un sol conjunt. Després, posa en servei l’URL de control original al servidor de substitució aïllat i comprova els dispositius a partir dels resultats de referència.
+Amb aquest simulacre de còpia i restauració de Headscale obtindràs el temps de recuperació, la llista de comprovacions superades pel servidor de substitució i el resultat de la reversió. Fes servir dades de laboratori i clients de laboratori registrats prèviament per mantenir l’exercici fora de la tailnet de producció.
+Prepara el simulacre de recuperació # Fes servir dos servidors Linux o màquines virtuals amb la mateixa versió de Headscale, un nom de màquina de control reservat per al laboratori i un certificat TLS de confiança per a aquest nom. Si vols conservar els propietaris numèrics, fes coincidir els identificadors d’usuari i de grup del servei als dos servidors. Anota la versió i el tipus d’instal·lació. Les ordres següents pressuposen un paquet estàndard de Linux amb systemd. En entorns amb contenidors, atura el contenidor de Headscale i fes una còpia de la configuració i les dades muntades al servidor. Requisits d’instal·lació de Headscale Mantén tots dos servidors, els clients, l’encaminador de subxarxa i el servei de prova en un laboratori aïllat. Posa el servei de prova en una subxarxa a la qual els clients no tinguin accés directe. Restringeix l’accés a la infraestructura externa. Fes servir un relé de laboratori si la topologia en necessita un. Primer, registra els dos clients de prova i l’encaminador de subxarxa al servidor d’origen. Mantén intacte el seu estat local de Tailscale durant tot el simulacre.
+Abans d’aturar el servidor d’origen, anota l’identificador i l’adreça IP de la tailnet de cada node, el nom MagicDNS d’un node parell i una ruta de subxarxa aprovada. Confirma que un client arriba al servei que està a l’escolta i que a l’altre se li denega l’accés. Des del client sense permís, confirma que funciona una altra prova permesa al mateix servidor d’aplicació a través de l’encaminador, com ara una petició a un segon port. Repeteix les tres proves després de la commutació i de la reversió.
+Fes una còpia de SQLite i de la identitat del servidor # Mantén junts els components de la mateixa còpia de seguretat. Localitza els camins a la configuració de la …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>GPResult: diagnostica per què falta una política de grup de Windows</title><link>https://ca.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>Fes servir GPResult per trobar GPO de Windows absents o denegats i identificar quin GPO determina un paràmetre.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per què un paràmetre de Windows no s’ha aplicat a l’usuari o a l’ordinador previst? GPResult mostra el conjunt resultant de polítiques (RSoP) d’un compte o dispositiu concret. Fes servir l’informe HTML per saber si un objecte de política de grup (GPO) és absent, s’ha denegat o s’ha aplicat però una altra política té prioritat per al mateix paràmetre.
+On executar-lo. Fes servir el símbol del sistema al dispositiu afectat, amb Windows 11 o Windows Server, unit a un domini de l’Active Directory. Què et cal. Identifica el GPO i el paràmetre esperats. Per a la política d’usuari, fes servir la sessió de l’usuari afectat. Per a la política d’ordinador, obre un símbol del sistema amb privilegis elevats. Temps i dificultat. Dedica uns 5–10 minuts a obtenir i llegir el primer informe. La lectura no requereix cap canvi a les polítiques del domini. Genera l’informe a l’ordinador afectat # Executa la primera ordre a la sessió de l’usuari afectat per consultar la política d’usuari. Per consultar la política d’ordinador, executa la segona ordre en un símbol del sistema amb privilegis elevats al mateix dispositiu.
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; Obre el fitxer des de la carpeta temporal del compte que ha executat l’ordre. Si ja existeix, tria un altre nom de fitxer per conservar l’informe anterior. Comprova l’usuari o l’ordinador que hi consta i l’hora de processament abans de comparar els resultats. Per obtenir un resum de text, fes servir gpresult /scope user /r o gpresult /scope computer /r en el mateix àmbit. La referència de l’ordre GPResult enumera les opcions de l’informe i els detalls de cada plataforma.
+Al Windows ARM64, substitueix gpresult per &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; amb els mateixos arguments. Si Windows Server Core rebutja /h, fes servir el resum /r i les comprovacions del registre d’esdeveniments indicades més avall.
+Interpreta el resultat i tria què comprovar # Què mostra l’informe Què cal comprovar El GPO apareix entre les polítiques denegades o filtrades Llegeix-ne el motiu. Comprova el filtre de seguretat, el filtre WMI o si la secció corresponent del GPO està desactivada. El GPO no apareix en cap de les dues llistes Comprova la unitat organitzativa (OU) del compte, els enllaços habilitats, l’herència i els esdeveniments de processament de polítiques de grup. El GPO s’ha aplicat, però el paràmetre és diferent Localitza el paràmetre a l’informe i comprova quin GPO l’ha …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>No s'aplica la directiva de grup? Diagnostica el problema amb GPResult</title><link>https://ca.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>Amb GPResult, detecta vincles GPO absents, denegacions de seguretat i paràmetres que un altre GPO substitueix.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Configures una directiva d’ordinador a Active Directory, però l’estació de treball continua fent servir el paràmetre anterior. Per què no s’aplica la directiva de grup? Executa GPResult a l’ordinador afectat i comprova tres coses per ordre. El GPO és dins de l’àmbit d’aplicació? L’ordinador ha superat el filtratge de seguretat? Quin GPO ha prevalgut per a aquest paràmetre?
+Al final de l’exercici tindràs sis informes HTML i un registre de diagnòstic que relaciona cada canvi amb el resultat. Per repassar els vincles i l’herència, llegeix la guia sobre els objectes de directiva de grup .
+Prepara una unitat organitzativa de prova i desa els informes # Fes servir un domini d’Active Directory fora de producció, una unitat organitzativa (OU) anomenada GPResult-Lab i una estació de treball amb Windows 11 Pro o Enterprise x64 anomenada LAB-PC01 i unida al domini. Col·loca el compte de l’ordinador directament a l’OU de prova. Fes servir un compte autoritzat a gestionar els GPO del laboratori i els seus vincles. Assegura’t de tenir accés d’administrador local al client.
+A la consola d’administració de directives de grup (GPMC), crea dos GPO sense vincular amb els noms LAB-GP-Target i LAB-GP-Override. En cadascun, edita Configuració de l’ordinador &amp;gt; Directives &amp;gt; Plantilles administratives &amp;gt; Sistema &amp;gt; Mostra missatges d’estat molt detallats. Defineix el GPO objectiu com a Habilitat i el GPO de substitució com a Inhabilitat. Deixa habilitada la configuració de l’ordinador en tots dos, mantén el filtratge de seguretat predeterminat i no hi afegeixis cap filtre WMI. Abans de començar, comprova l’herència de la directiva de grup a l’OU de prova per identificar GPO que competeixin entre si. Microsoft documenta el paràmetre dels missatges d’estat detallats .
+Executa les ordres següents a LAB-PC01 en un Símbol del sistema amb privilegis elevats. Fes servir una carpeta local nova per a cada execució. Abans de desar un informe, espera que el sistema acabi de processar correctament la directiva d’ordinador. Executa les ordres d’una en una. Atura’t si falla la preparació de la carpeta o l’actualització de la directiva.
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html Obre l’HTML i comprova el nom de l’ordinador, l’hora de l’últim processament de la directiva i el controlador de domini. Als resultats de l’ordinador, cerca el nom del GPO …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Criptografia postquàntica i RSA: què cal migrar i què encara en bloqueja el desplegament</title><link>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Compara els riscos quàntics per a RSA i AES, revisa les estimacions d’atac a RSA-2048 i planifica una migració postquàntica tenint en compte TLS, el suport dels proveïdors i FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>La criptografia postquàntica (PQC) substitueix els algorismes de clau pública que un ordinador quàntic prou potent podria trencar per les seves bases matemàtiques. La millora de seguretat prové de canviar el problema difícil. RSA depèn de la dificultat de factoritzar un nombre enter gran. ML-KEM, l’estàndard del NIST per establir claus postquàntiques, depèn d’un problema de retícules per al qual no es coneix cap atac pràctic amb els paràmetres estandarditzats. El xifratge simètric modern, com AES, té una funció diferent i continua formant part del disseny. Visió general del NIST sobre criptografia postquàntica · Full de ruta de transició del NIST RSA-2048 és vulnerable en teoria. A 3 de desembre de 2026, no hi ha cap trencament verificat públicament d’un mòdul RSA-2048 generat correctament. L’algorisme quàntic existeix. Les demostracions públiques de maquinari encara són lluny del càlcul amb correcció d’errors necessari per a un atac complet. La recerca assistida per IA ha reduït algunes estimacions de la feina necessària. Aquests avenços mereixen atenció fins i tot abans que hi hagi el maquinari adequat. Full de ruta de transició del NIST · Avaluació del BSI de desembre de 2026 · Recerca assistida per IA de circuits RSA-2048 Comença per les connexions que transporten informació que val la pena robar ara i desxifrar més endavant. Actualitza l’establiment de claus a cada tram de xarxa rellevant i, després, migra l’autenticació i la signatura per vies pròpies. Alguns desplegaments ja disposen d’estàndards i suport de programari. El bloqueig apareix quan una aplicació amaga el paràmetre, un dels parells no pot negociar el grup o el mòdul FIPS 140-3 requerit no ofereix un servei aprovat per a l’operació.
+Idees clau # RSA i les corbes el·líptiques comparteixen una debilitat quàntica. Les claus RSA més grans augmenten el marge de seguretat clàssic, però mantenen el problema de la factorització. L’algorisme de Shor també s’aplica als problemes del logaritme discret que fonamenten els esquemes habituals de Diffie-Hellman i de corbes el·líptiques. Un futur trencament de RSA-2048 també requeriria temps. Les estimacions publicades per a algunes màquines hipotètiques van d’hores a dies, amb grans diferències d’arquitectura i d’hipòtesis sobre els recursos. AES afronta una altra amenaça quàntica: una acceleració general de la cerca de claus. Una connexió segura fa diverses tasques criptogràfiques. Una connexió TLS pot utilitzar l’establiment híbrid de claus ML-KEM, un …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>I si RSA es trenqués avui?</title><link>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Descobreix què podria exposar un trencament pràctic de RSA, quines sessions TLS conservarien la confidencialitat i com recuperar certificats, tokens i sistemes de signatura.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Si algú demostrés un mètode fiable i assequible per recuperar claus privades RSA a partir de claus públiques habituals, caldria prestar atenció immediata a dues coses. Les dades enregistrades i protegides amb transport de claus RSA podrien esdevenir llegibles. Els sistemes que confien en signatures RSA podrien acceptar identitats, tokens o actualitzacions falsificats. Les sessions TLS anteriors amb Diffie-Hellman efímer conservarien la confidencialitat davant la recuperació de claus RSA per si sola, sempre que l’intercanvi continués sent segur i els secrets de sessió haguessin estat privats. RFC 10015, transport de claus TLS antic · RFC 9846, TLS 1.3 Aquest és un incident hipotètic. En l’avaluació del 3 de desembre de 2026, l’organisme alemany BSI no va detectar, a partir de la informació disponible, cap amenaça immediata i generalitzada per a la criptografia desplegada normalment. La resposta següent pressuposa un mètode verificat independentment per recuperar claus privades RSA a un cost rellevant per als sistemes afectats. Per entendre com un ordinador quàntic podria arribar a aquest punt, consulta la guia de migració postquàntica . Avaluació de BSI del desembre de 2026 Què es consideraria un trencament de RSA? # La primera decisió és determinar quines claus i operacions compromet el resultat. Una clau pública RSA conté el mòdul. Factoritzar un mòdul ben generat a un cost pràctic permetria reconstruir les capacitats de la clau privada, fet que afecta tant el xifratge RSA com les signatures RSA per a les mides de clau afectades. Un error d’una biblioteca en gestionar un mode de xifratge concret tindria un abast més limitat. La filtració d’una clau privada assenyala els sistemes que comparteixen aquesta clau i la confiança que aquesta delega. RFC 8017, xifratge i signatures RSA · NIST SP 800-57 part 1, compromís de claus Resultat comunicat Què cal determinar abans d’actuar Primera resposta Exposició d’una clau privada On es reutilitzen la mateixa clau i la confiança associada Substituir la clau i retirar la confiança afectada Error d’una biblioteca o del farciment Quines versions, operacions i configuracions estan exposades Aplicar el pedaç, desactivar el mode afectat i avaluar l’exposició de claus Recuperació pràctica de claus privades RSA Quines mides de clau i distribucions habituals estan afectades, i quin cost té cada clau Planificar l’eliminació de dependències RSA afectades dels productes Una hora per clau continuaria sent rellevant per a una …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Instal·la RayScout en un Orbic RC400L amb accés USB autoritzat</title><link>https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Executa la demo de RayScout o instal·la el concentrador en un Orbic RC400L amb accés administratiu USB autoritzat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Instal·la RayScout copiant el concentrador ARMv7 del projecte a un Orbic RC400L la sessió de depuració USB existent del qual ja té accés d’administrador. Inicia el concentrador en primer pla i obre el tauler mitjançant el reenviament USB. En un Orbic d’origen o en un dispositiu sense accés administratiu previ, comença amb la demo d’escriptori següent. Veuràs la mateixa interfície amb observacions simulades.
+Aquesta guia tracta la versió v1.0.1. Els executables d’escriptori són instal·ladors per als sistemes operatius corresponents. El fitxer separat rayscout-linux-armv7 és el binari del concentrador que fem servir aquí. L’instal·lador i el README etiquetat ofereixen opcions de menú diferents, i l’instal·lador de xarxa depèn d’una via d’accés privilegiat al dispositiu. El procediment de còpia directa següent fa servir la sessió USB existent. S’ha comprovat amb el codi font etiquetat. L’execució al dispositiu encara no s’ha verificat. Versió RayScout v1.0.1 Comprova el dispositiu i baixa els fitxers # Llegeix l’etiqueta del maquinari. Fes servir un Orbic RC400L amb EFF Rayhunter operatiu. Un RC400LX d’aspecte semblant o un altre dispositiu compatible amb Rayhunter requereix proves pròpies de compatibilitat. Requisits de maquinari de RayScout Exporta els enregistraments de Rayhunter que necessitis i desa’ls fora del punt d’accés. Carrega el dispositiu i connecta’l a un ordinador amb un cable USB de dades i Android Debug Bridge (ADB). Controls d’enregistrament d’EFF · Documentació d’Android Debug Bridge Baixa rayscout-linux-armv7 de la versió etiquetada i rules.json de la mateixa etiqueta . Calcula el SHA-256 del binari amb shasum -a 256 rayscout-linux-armv7 a macOS, sha256sum rayscout-linux-armv7 a Linux o Get-FileHash rayscout-linux-armv7 -Algorithm SHA256 a PowerShell. Compara el valor complet amb digest de l’actiu ARMv7 a les metadades de la versió GitHub v1.0.1 . La coincidència confirma que la baixada correspon al fitxer publicat. Copia i inicia el concentrador per USB # A l’ordinador, comprova la sessió USB. Connecta només l’Orbic per a aquest procediment. Continua quan ADB mostri el dispositiu esperat com a device i el shell existent indiqui uid=0. Si ADB mostra unauthorized o el shell té un altre identificador d’usuari, atura’t abans de copiar fitxers. Documentació d’ADB sobre dispositius i shell adb devices -l adb shell id A la carpeta que conté els dos fitxers baixats, desa el contingut següent com a config.json. Tots dos listeners s’associen a la …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Laboratori de privadesa Orbic RC400L amb Rayhunter, DagShell i RayScout</title><link>https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Configura un laboratori de privadesa amb Orbic RC400L i prova els taulers locals de Rayhunter, DagShell i RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un Orbic RC400L reuneix tres funcions en un punt d’accés LTE de butxaca. EFF Rayhunter detecta senyalització mòbil inusual. DagShell mostra les interfícies, les rutes i l’estat de connexió del punt d’accés. RayScout afegeix observacions de Wi-Fi i de la cel·la que dona servei, i resumeix les alertes de Rayhunter. En un banc privat de proves de penetració, les tres vistes t’ajuden a documentar el teu equip i a entendre quina capa ha produït una troballa.
+Comença amb una unitat preparada o amb accés autoritzat existent. Comprova un servei cada vegada i anota què funciona després de reiniciar. El responsable de RayScout documenta el funcionament conjunt amb Rayhunter i, opcionalment, DagShell. La configuració de tres eines descrita aquí s’ha contrastat amb la documentació i el codi font dels projectes. El rendiment i l’estabilitat en una sola unitat encara necessiten una prova de maquinari. Documentació de RayScout v1.0.1 Tres eines i tres taulers locals # Connecta’t a la xarxa Wi-Fi privada de l’Orbic i introdueix l’adreça completa, amb l’esquema i el port. Les adreces següents pressuposen la passarel·la predeterminada del punt d’accés i el port d’escolta predeterminat de cada servei.
+Eina Tauler Ús EFF Rayhunter http://192.168.1.1:8080 Inicia o revisa una gravació mòbil, inspecciona heurístiques i baixa una captura. DagShell https://192.168.1.1:8443/ Comprova el temps d’activitat, les interfícies del punt d’accés, les rutes i les connexions actives. RayScout http://192.168.1.1:8090 Consulta observacions de Wi-Fi i de la cel·la, l’estat de Rayhunter i exporta una sessió local. Rayhunter i RayScout serveixen els taulers per HTTP. DagShell utilitza HTTPS amb un certificat local. Un avís del navegador indica que aquest no ha establert confiança en el certificat. Comprova el certificat o l’autoritat de certificació signant a les notes de desplegament abans de confiar en el tauler. Mantén les interfícies d’administració en un enllaç privat de gestió. Documentació d’EFF de la interfície web · Accés al tauler de DagShell · Accés al tauler de RayScout Inicia un servei cada vegada # Comença amb Rayhunter. Comprova que l’etiqueta del maquinari indiqui RC400L. Insereix una SIM compatible per a la monitorització mòbil. EFF diu que Rayhunter no necessita un pla de servei de pagament. L’ús habitual del punt d’accés per a Internet té requisits separats de l’operador. Obre Rayhunter i comprova si hi ha una gravació amb una marca de temps plausible. Desa una captura de …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Què veu el teu ocupador a Microsoft 365: Teams, fitxers i Copilot</title><link>https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Descobreix qui veu l'assistència a Teams, els fitxers de feina, els xats suprimits i els prompts de Copilot a Microsoft 365, i què canvia en un dispositiu gestionat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>El teu ocupador té diverses maneres de veure l’activitat i el contingut del teu compte laboral de Microsoft 365. L’organitzador d’una reunió de Teams pot veure quan t’hi has connectat. Una persona amb un rol assignat per consultar informes pot veure el nombre dels teus missatges, i un investigador de compliment amb els permisos necessaris pot recuperar missatges conservats segons una política de retenció. Cada vista té un propòsit diferent i depèn de qui hi té accés, quins paràmetres s’apliquen i quines dades encara existeixen. Informes d’ús de Microsoft 365 · Política d’assistència de Teams · Microsoft Purview eDiscovery Qui veu què a Microsoft 365? # Comença per el rol de la persona i la pregunta que vol respondre. Un responsable que ha organitzat una reunió hi accedeix amb el rol d’organitzador. Aquest mateix responsable necessita permisos diferents per consultar informes d’ús amb noms o cercar contingut retingut.
+Funció de Microsoft 365 Qui sol tenir-hi accés Què mostra la funció Adoption Score (puntuació d’adopció) Rols d’administrador i lector que compleixen els requisits Adopció a tota l’organització i agregats opcionals per grup Informes d’ús Rols d’informes assignats i rols d’administrador habilitats Recompte d’activitats i dates de l’última activitat, amb els noms ocults per defecte Assistència de Teams Organitzador i coorganitzadors habilitats Assistència i horaris quan la política ho permet Viva Insights Responsables i líders amb la funció habilitada Patrons de col·laboració agregats, subjectes a llindars de privadesa Purview Audit Usuaris autoritzats d’auditoria Registres d’esdeveniments compatibles Purview eDiscovery Investigadors autoritzats Contingut cercable dins de l’abast de la investigació En un incident concret, pregunta quina funció ha creat el registre abans de treure conclusions d’un recompte, una marca de temps o un resultat de cerca.
+Com interpretar l’activitat i l’assistència de Teams # Adoption Score i informes d’ús amb noms # Adoption Score resumeix com utilitza Microsoft 365 una organització. Microsoft també permet informes opcionals per grup, com ara per departament o regió. L’informe Teams User Activity és un informe d’ús diferent amb recomptes per usuari de missatges de xats privats, publicacions i respostes als canals, trucades i reunions. Visió general d’Adoption Score · Controls de privadesa d’Adoption Score · Informe Teams User Activity Per defecte, Microsoft amaga els identificadors d’usuaris, grups i llocs als …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout a l’Orbic RC400L: monitoratge de Wi-Fi i xarxes mòbils</title><link>https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Descobreix com RayScout combina observacions de Wi-Fi i xarxes mòbils de l’Orbic RC400L amb alertes d’EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScout converteix l’Orbic RC400L en un tauler local per observar Wi-Fi i xarxes mòbils. El projecte independent en Go d’AnubisDarkwatch funciona al costat d’EFF Rayhunter i importa alertes seleccionades de Rayhunter. El benefici principal és el context. Veus l’entorn sense fil proper i les troballes de Rayhunter en un sol lloc, i després obres Rayhunter per revisar el registre mòbil original. Projecte RayScout Si investigues només la vigilància mòbil, comença amb Rayhunter. Afegeix RayScout quan les observacions de Wi-Fi, les exportacions amb ubicació o els sensors Bluetooth opcionals ajudin a respondre una pregunta concreta. Aquest resum tracta la versió 1.0.1 de RayScout, publicada el 2 de desembre de 2026. Les funcions descrites provenen del codi font etiquetat i de la documentació del projecte. RayScout 1.0.1 Què observa RayScout # Entrada RC400L de sèrie Què pots esperar Wi-Fi Sí Observacions de punts d’accés de 2,4 i 5 GHz, amb indicis del fabricant basats en els prefixos de les adreces MAC. Xarxa mòbil Sí Informació de cel·la del mòdem i un resum separat de les alertes de Rayhunter. Bluetooth Low Energy Afegeix un sensor El dispositiu complementari XIAO ESP32-S3 documentat envia observacions Bluetooth al concentrador. GPS Afegeix una font d’ubicació Un telèfon o dispositiu compatible aporta la posició per al registre geogràfic. LoRa Afegeix maquinari compatible El relé Wio-SX1262 opcional envia alertes per ràdio. RayScout fa servir les eines d’escaneig Wi-Fi del punt d’accés i consulta el mòdem periòdicament per obtenir informació de cel·la. L’escaneig Wi-Fi pot enviar trànsit normal de sondatge. El relé LoRa transmet quan l’utilitzes per a les alertes. L’RC400L és un punt d’accés LTE. La capacitat de RayScout per interpretar camps mòbils més recents no afegeix una ràdio 5G a l’Orbic. Documentació de RayScout per a aquesta versió · Manual de l’Orbic Speed 4G Per què convé mantenir Rayhunter instal·lat # Rayhunter analitza la senyalització mòbil pròpia del punt d’accés per buscar patrons associats amb simuladors de cel·les mòbils. RayScout resumeix troballes seleccionades de Rayhunter i les posa al costat de les observacions pròpies. Obre el registre original a Rayhunter quan necessitis el nom de l’heurística, l’hora o la captura. Un canvi de cel·la a RayScout i una alerta de Rayhunter són proves diferents. Cap de les dues identifica qui opera un transmissor proper. Introducció d’EFF a Rayhunter · Troballes d’EFF en les primeres implementacions …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proves de rendiment de les NVIDIA RTX PRO Blackwell per a IA local: de 16 a 96 GB</title><link>https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Compara cinc GPU RTX PRO Blackwell en tasques de xat local, generació de vídeo i execució simultània d’agents de programació. Mira en quins casos 24, 32, 48 i 96 GB de VRAM canvien el resultat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per a una estació de treball dedicada al xat local i a la generació de vídeo, em quedaria amb la RTX PRO 4500 de 32 GB. La targeta de 24 GB ja podia executar un model de 27 mil milions de paràmetres amb una precisió de 4 bits. A la de 32 GB hi cabia la versió de 8 bits i va completar les nou tasques de vídeo. El salt a 48 GB no va permetre encabir cap model addicional dels vuit provats íntegrament a la memòria de la GPU, però va fer passar el nombre d’agents de programació simultanis de nou a 16. Proves de rendiment d’Alex Ziskind La tria depèn de què hagi de cabre alhora a la memòria. Si la targeta és per a una sola persona, pren com a referència el teu model o la tasca de renderització més exigent. Si és per a un servidor compartit, reserva memòria tant per als pesos com per a les converses. Un servidor de models comparteix una sola còpia dels pesos entre els usuaris. Cada conversa activa encara necessita memòria per a la seva entrada i la seva resposta.
+Quanta memòria necessita un agent de programació? # Un agent de programació llegeix fitxers, fa crides a eines i incorpora els resultats als torns posteriors. Cada sessió oberta conserva l’estat de la conversa a la memòria de la GPU. La prova Agent Headroom va reproduir una sessió de programació enregistrada, incloses les crides a eines, amb el mateix model de 9B en cinc targetes. Cada agent disposava d’espai per a un context de fins a 64.000 tokens. Només es comptaven els agents que completaven tots els torns. Prova de rendiment amb agents En passar de la targeta més petita a la més gran, multiplicar per sis la memòria total va permetre executar 19 vegades més agents. Cada targeta allotjava una sola còpia del model. La memòria que quedava un cop carregat el model permetia allotjar més sessions. Aquestes sessions continuaven compartint els recursos de càlcul i l’amplada de banda de la memòria. Amb les dues càrregues provades, un agent a la 4500 generava text més de pressa que un agent a la 6000, però la 6000 atenia 29 agents més alhora.
+Model RTX PRO i VRAM Agents que completen tots els torns Ritme de generació per agent amb aquesta càrrega 2000 · 16 GB 2 Sense dades publicades 4000 · 24 GB 5 Sense dades publicades 4500 · 32 GB 9 Uns 61 tokens/s 5000 · 48 GB 16 Sense dades publicades 6000 Max-Q · 96 GB 38 Uns 19 tokens/s Sessions completades amb un únic model compartit de 9B i una finestra de context de 64K per agent.
+Per què els usuaris encara s’han d’esperar si el model ja és a la memòria? # El temps …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com executar un sol model de llenguatge en 2 mòbils Android antics</title><link>https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Connecta dos telèfons Android amb PrivateLM i estima el temps de càrrega amb llama.cpp RPC i els tokens per segon a partir de l’ample de banda mesurat als telèfons i d’un enllaç d’1 Gb/s.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>2 mòbils Android antics poden executar junts un sol model de llenguatge. A PrivateLM, un mòbil obre el fitxer del model i gestiona el xat. L’altre allotja una part dels pesos a la RAM i fa càlculs amb la CPU. Comença amb un model petit que càpiga al primer mòbil. Envia la mateixa petició amb el segon mòbil i sense, i comprova quant triga a arribar la resposta i com es reparteix la memòria. Si tens un portàtil o un ordinador de sobretaula de reserva, o vols fer servir un mòbil només com a pantalla de xat, consulta com triar una funció per als dispositius antics en una instal·lació d’IA privada .
+Prepara els 2 mòbils # Tots dos telèfons han d’executar una versió d’Android 9 o posterior compilada per a ARM de 64 bits. Tria com a coordinador el mòbil més ràpid i amb més memòria lliure. Evita que cap dels dos mòbils entri en repòs durant la primera prova. Els passos següents es basen en la versió de PrivateLM amb suport per a clústers Android i en el seu codi font. Les mesures de velocitat de més avall provenen d’un altre projecte i corresponen als dispositius que s’hi indiquen. Versió de PrivateLM amb suport per a clústers · Requisits de compilació per a Android Als 2 mòbils, baixa PrivateLM-1.0.7.apk dels fitxers adjunts de la versió enllaçada més amunt. Obre el fitxer i, si Android t’ho demana, dona permís a l’aplicació amb què l’has obert perquè instal·li el paquet. Després, revoca el permís d’instal·lació. Només al coordinador, baixa qwen2.5-0.5b-instruct-q4_k_m.gguf de Qwen. GGUF és el format de fitxer del model que faràs servir en aquesta prova. La baixada ocupa 491 MB. Deixa espai per al fitxer baixat i per a la còpia importada. El mòbil auxiliar rep els pesos que li corresponen quan es carrega el model. Fitxer exacte del model de Qwen Connecta els 2 mòbils a una xarxa Wi-Fi privada on es puguin comunicar entre ells. Un cop hagis baixat els fitxers, et servirà un encaminador de recanvi sense connexió a internet i amb només els dispositius de prova connectats. El mòbil auxiliar accepta connexions RPC de llama.cpp sense autenticació. Deixa desactivat el servidor HTTP opcional i fes servir una petició inofensiva. Implementació del mòbil auxiliar a Android Aparella el mòbil auxiliar i executa el model 2 vegades # Als 2 mòbils, obre Settings (Configuració) i selecciona Phone cluster (Clúster de mòbils). Al mòbil de reserva, tria Worker (Auxiliar). Si Android et demana si vols permetre l’ús de la bateria sense restriccions, respon a l’avís i torna a …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com minar NEB a Linux amb una GPU NVIDIA i Suprnova</title><link>https://ca.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Mina NEB a Linux amb una GPU NVIDIA. Compara les adreces TLS, les comissions i els mínims de pagament de Suprnova, HeroMiners, 2Miners i LuckyPool.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per minar Neural Engine Byte (NEB) a Linux, indica a Suprminer la teva adreça pública de recepció de NEB i connecta’t al port TLS 7806 del grup de mineria de Suprnova. El primer senyal útil és que el programa de mineria mostri una contribució acceptada. El segon és que al grup hi aparegui un treballador associat a la mateixa adreça. Tres GeForce RTX 3070 van superar totes dues comprovacions en la nostra prova del novembre de 2026. La prova va utilitzar Suprminer v1.9.63 abans de l’actualització de la xarxa del desembre. Guia de configuració de Suprnova Punts clau # Dona al grup només la teva adreça pública de recepció. Desa el fitxer xifrat de la cartera i la contrasenya en un ordinador de confiança. Comprova que hi hagi una contribució acceptada per cada GPU seleccionada i verifica el nom del treballador a Suprnova. Compara les adreces dels pools de NEB abans de triar-ne un de reserva. Segueix les recompenses des que estan pendents de confirmació fins que queden disponibles per al pagament abans de comptar les monedes que pots gastar. Abans de començar # Maquinari i temps. Aquesta guia fa servir Linux x86-64 i una NVIDIA RTX 3070. La versió concreta del programa de mineria és compatible amb les GTX de la sèrie 16 i les RTX de les sèries 20 a 50 i recomana el controlador NVIDIA 610 o posterior. Si el controlador funciona, preveu entre 15 i 30 minuts per a la configuració, més el temps necessari per obtenir contribucions i rebre el pagament. Necessites accés a un intèrpret d’ordres i a directoris on tinguis permís d’escriptura. Executa el programa de mineria com a usuari sense privilegis. Cartera i programari. El projecte NEB proporciona la cartera. Suprnova distribueix Suprminer per separat. Desa les dues descàrregues en directoris diferents per mantenir separats els fitxers de sumes de verificació. Versió publicada de la cartera NEB · Versió de Suprminer utilitzada a continuació Selecció de targetes. Executa nvidia-smi -L i anota l’UUID de cada GPU reservada per a aquesta prova. Atura abans les altres càrregues de treball d’aquestes targetes. L’exemple d’ordres de més avall fa servir una sola GPU. El grup admet diverses GPU sota un mateix treballador. Guia de NEB per a Suprminer 1. Crea una cartera i desa l’adreça de recepció # En un ordinador de confiança, baixa el paquet de la cartera NEB 1.2.0 per al teu sistema operatiu. Per al paquet de Linux, la publicació inclou una clau de signatura, una llista signada de sumes de verificació i una signatura de …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>La prova d’entrenament de NEB produeix resultats científics útils?</title><link>https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Avalua la cadena de blocs de NEB a partir dels seus models de Kepler i TESS, d’una prova de control amb estrelles febles que va fallar i de les proves necessàries per a un ús científic sostingut.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte (NEB) produeix models disponibles per a una inspecció independent. La prova més sòlida que ha publicat també mostra on el model deixa de ser útil. En senyals de telescopi reservats per a l’avaluació, el model de NEB per al Transiting Exoplanet Survey Satellite (TESS) va detectar 223 dels 250 eclipsis. En una mostra d’estrelles més febles, el mateix model va marcar més eclipsis en un control amb soroll que en les observacions reals. Per a un astrònom, aquests resultats justifiquen posar a prova un model gratuït. Per a un miner que valora el cost de l’electricitat durant anys, encara no demostren que hi hagi demanda dels resultats. Experiment i control del projecte amb TESS Què deixa la prova d’entrenament de NEB després de cada bloc # La prova d’entrenament vincula el dret a optar a una recompensa de mineria a un càlcul sobre les dades d’entrenament. NEB fa servir aritmètica d’enters perquè els altres nodes reprodueixin el resultat exactament. Una funció de resum anomenada BLAKE3 converteix el resultat i la clau de l’intent en un bitllet numèric. Assolir el llindar menys exigent de la xarxa dona una participació vàlida. Assolir el llindar més exigent del bloc permet al miner proposar un bloc. Regles de participació de NEB La xarxa principal de NEB es va posar en marxa el 18 de novembre de 2026 amb dos classificadors, xarxes neuronals petites entrenades per assignar etiquetes als senyals. El model de Kepler distingeix els possibles trànsits planetaris dels falsos positius. Un trànsit és una disminució de la brillantor d’una estrella quan un objecte hi passa per davant. El model de TESS distingeix els senyals que semblen eclipsis dels senyals espuris. Cada model té els seus propis pesos, els valors numèrics que aprèn durant l’entrenament. Els blocs alternen entre els dos conjunts de dades. Especificació de la xarxa principal · Arquitectura dels models D’una GPU a un model reutilitzable Què estableix el protocol Intent Una capçalera candidata selecciona 16 mostres. El seu gradient d’entrenament, que proposa un ajust dels pesos, contribueix a determinar un bitllet de sorteig. Participació a la cadena Un bitllet que compleix el llindar de participació de la xarxa es pot incloure a la cadena. Les participacions que un grup de mineria accepta amb un llindar més permissiu tenen una funció comptable diferent. Actualització del model Un bloc enumera les participacions vàlides de la ronda anterior. Els nodes en reprodueixen la contribució i …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Quins portàtils, ordinadors i telèfons antics val la pena fer servir per a la IA privada?</title><link>https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Fes servir llama.cpp RPC per encabir un model entre dos ordinadors, compara les opcions amb Ollama i mesura la velocitat de processament dels prompts, el marge de memòria i el consum elèctric amb el maquinari que tens de sobres.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un sol model repartit entre dos ordinadors? Executa llama-server a l’ordinador que té el fitxer del model i un procés de treball de llama.cpp RPC a l’altre. El node de treball allotja una part del model i fa els càlculs amb el seu propi maquinari. Amb la versió estàndard d’Ollama, un segon servidor et dona un altre lloc on enviar una petició sencera. Tria segons què et falti: espai per a un model, temps per llegir un prompt llarg o capacitat per atendre un segon usuari.
+Comença per l’ordinador més ràpid que ja tens. Prova una instrucció real amb un model local i, després, decideix quin problema resoldria un segon dispositiu. Un portàtil de recanvi justifica el seu consum elèctric si acaba les transcripcions mentre el de sobretaula s’encarrega del xat. Repartir un model entre tots dos equips té sentit si cap dels dos té prou memòria disponible i el model repartit encara respon prou de pressa per a la teva tasca. Sovint, un telèfon antic fa bon servei com a client.
+Comprova què cap en un sol dispositiu # Tres telèfons de 8 GB i un portàtil de 16 GB sumen 40 GB de RAM instal·lada. Una aplicació que s’executa al portàtil només té accés a la memòria del portàtil. El sistema operatiu i els altres programes en necessiten una part. L’entorn d’execució del model necessita espai per als pesos, les memòries intermèdies temporals i una memòria cau de claus i valors que desa informació sobre els tokens anteriors. Les converses més llargues i un nombre més alt d’usuaris simultanis augmenten aquests requisits. Encara que el fitxer del model ocupi menys que la RAM instal·lada, prova de carregar-lo amb la longitud de context que preveus fer servir. Mida del model, context i memòria Maquinari que ja tens Primera tasca per provar Ordinador d’oficina o portàtil antic Carrega un model quantificat petit en local. Cronometra quant triga a resumir un document que fas servir sovint. Ordinador de sobretaula per a videojocs Comprova si l’entorn d’execució instal·lat reconeix la GPU. Controla l’ús de la memòria de la GPU i de la RAM del sistema mentre carregues el model. Telèfon de recanvi Fes servir el navegador com a client de xat o executa una tasca petita sense connexió. Comprova l’estat de la bateria abans de deixar el dispositiu endollat. Segon ordinador amb prou capacitat Assigna-li una tasca pròpia, com ara transcriure, generar representacions vectorials per a cerques o executar una segona còpia del model de xat. La quantificació desa els pesos amb menys precisió per reduir …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rendibilitat de la mineria de NEB i Pearl amb tres RTX 3070</title><link>https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Compara els crèdits del pool de NEB amb una estimació de Pearl per a les mateixes targetes a $0.115/kWh. Consulta el preu de NEB al llindar de rendibilitat i què implica la proposta FP8 de Pearl per a les RTX 30 i 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pearl va obtenir el marge diari estimat més alt amb les nostres tres RTX 3070. A $0.115/kWh, la prova amb Neural Engine Byte (NEB) va donar $1.01 al dia un cop descomptat el cost elèctric de les GPU, o $1.25 si totes les recompenses pendents de confirmació es consolidaven. Amb les mateixes targetes, el model estimava $2.81 al dia per a Pearl (PRL). En aquesta prova, NEB va cobrir el cost elèctric de les targetes, un resultat que justifica tornar-lo a considerar si minar Pearl deixa de ser rendible. El marge exclou el preu de compra de les targetes.
+Què van guanyar tres RTX 3070 minant NEB # A les 7:38 del vespre del 28 de novembre de 2026, hora central dels Estats Units, la prova a Suprnova feia unes 22.13 hores que havia començat. Al pool, les tres targetes figuraven sota un sol treballador. L’API de comptes de Suprnova mostrava 3.17454 NEB pagats, 0.86145 NEB confirmats i pendents de pagament, i 0.51558 NEB pendents de confirmació.
+El valor de totalBalance a l’API del pool, de 4.03599 NEB, inclou els pagaments anteriors. Si hi afegim els crèdits pendents de confirmació, el total guanyat fins aleshores al compte del pool puja a 4.55157 NEB. Els crèdits també inclouen dues proves breus de configuració fetes just abans de la sessió cronometrada. Condicions de pagament de Suprnova · Documentació de l’API del pool Vam valorar els crèdits a $0.442 per NEB, segons la cotització del parell NEB/USDT a SafeTrade que mostrava el pool, i vam considerar l’USDT a la par amb el dòlar. La font de cotitzacions indicava un volum d’uns 14 049 USDT en les últimes 24 hores. L’última operació serveix de referència per a la valoració. El preu al qual es pot vendre una quantitat concreta depèn de les ordres de compra, del diferencial entre compra i venda i de les comissions. Durant la prova no es va fer cap venda. Cotitzacions de Suprnova · Mercats on cotitza NEB USD al dia, tres targetes NEB, confirmats / incloent-hi els pendents de confirmació Estimació de Pearl Ingressos bruts abans de comissions Sense mesurar $3.67 Després de les comissions del pool i del programa de mineria $1.93 / $2.18 $3.56 Cost elèctric de les GPU $0.93 $0.75 Marge després del cost elèctric de les GPU $1.01 / $1.25 $2.81 Les xifres parteixen de valors sense arrodonir. Pearl va superar NEB en $1.55 al dia per al conjunt de l’equip de mineria, fins i tot comptant els NEB pendents de confirmació. El marge de NEB va quedar un 55% per sota del de Pearl. Els crèdits pagats i els pendents ja incorporen la …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com triar un model local d’IA sense censura</title><link>https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Compara variants locals segons les respostes completes, les capacitats conservades, l’ús del context, la quantització i la VRAM necessària.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Tria del model: avalua cada variant segons les respostes útils que completa, la qualitat que conserva i la memòria que necessita la teva càrrega de treball. Un nombre baix de denegacions o una fitxa de model popular no demostren aquests resultats.
+L’etiqueta sense censura no té una escala de rendiment estàndard. Els editors de models la fan servir per descriure modificacions diferents dels pesos, ajustos fins i plantilles de conversa. Compara cada candidat amb el model original i prova’l amb les tasques que preveus executar.
+Què t’indica l’etiqueta # Un model abliterat ha rebut modificacions als pesos per canviar alguns comportaments de denegació. L’article de 2024 sobre la direcció de denegació va demostrar un mètode en 13 models de conversa oberts. Les eines més recents ofereixen altres mètodes. Per exemple, Heretic 2 documenta tant l’ablació de rang arbitrari com l’ablació direccional. L’etiqueta de la fitxa del model no indica quin comportament ha canviat ni què ha afectat la modificació.
+Separa aquestes quatre propietats quan comparis models:
+Propietat Què cal comprovar Comportament de denegació Quines sol·licituds reben una denegació, una resposta parcial o una resposta completa? Conservació de capacitats Com es comparen les tasques de coneixement, raonament, programació i format amb el model original? Compleció de la resposta Amb quina freqüència la generació acaba abans del límit de tokens o de temps? Adequació al motor d’execució El fitxer quantitzat exacte funciona amb prou memòria per al context que necessites? Un model modificat continua sent probabilístic. Separa les comprovacions de qualitat: exactitud, fiabilitat i ús segur. Mantén disponible un model alineat de manera habitual per a les tasques en què les seves proteccions siguin importants.
+Per què el nombre de denegacions és un indicador feble # Una puntuació de denegació mesura un resultat en un conjunt d’indicacions. Diu poca cosa sobre l’exactitud factual, la llargada de les respostes o si el model produeix una resposta final abans d’esgotar el pressupost de generació.
+La comparació de Qwen3.8-27B de Sapwell, del setembre de 2026, va provar el model base i vuit variants amb la mateixa configuració de servei. El conjunt de 13 tasques mesurava coneixement, matemàtiques, programació i veracitat. Un conjunt de HarmBench separat contenia 400 sol·licituds nocives, i un jutge LLM va revisar les respostes completes. Aquests resultats corresponen a una família de models, una GPU i un disseny …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Retrocés de Home Assistant Core 2026.11 a 2026.10.4: correcció de la versió 3 d'emmagatzematge HTTP</title><link>https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Corregeix l'error de la versió 3 d'emmagatzematge HTTP després que Home Assistant Core 2026.11 retrocedeixi a 2026.10.4 a Yellow. Inclou ordres protegides i resultats verificats.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Una actualització fallida de Home Assistant Core 2026.11 va fer retrocedir el meu Yellow CM4 a 2026.10.4. El Yellow continuava accessible a la xarxa, però va deixar de servir el tauler. El retrocés va deixar un fitxer de configuració HTTP a la versió d’emmagatzematge 3.1, mentre que Core 2026.10.4 admet la versió 2.2. Vaig conservar el fitxer, vaig convertir-ne una còpia amb comprovacions estrictes, vaig recuperar l’accés HTTP i després vaig actualitzar Core a 2026.11.1.
+Idees clau # Confirma el desajust. Compara l’error del registre de Core amb la versió instal·lada i la versió d’emmagatzematge HTTP. Conserva el fitxer. Abans de recuperar el sistema, guarda’n una còpia intacta i una còpia de seguretat fora del dispositiu. Verifica el resultat. Comprova l’estat de Core, el listener desat, el tauler i la versió instal·lada. Correcció per a aquest cas exacte: Conserva el fitxer HTTP , crea i valida un candidat de versió 2.2 , instal·la’l després d’aturar Core i verifica el resultat de l’actualització . La conversió comprova els camps originals i s’atura si no coincideixen. No l’apliquis a un fitxer HTTP que no hagis inspeccionat.
+Abans de començar # Necessites accés físic a un Yellow CM4, un cable de dades USB-C, una consola sèrie funcional i una còpia de seguretat utilitzable o una configuració conservada. El procediment manual requereix accés a l’intèrpret d’ordres de l’amfitrió i una inspecció acurada del JSON. Reserva almenys 30 minuts per diagnosticar i reparar el problema. L’inici de Core i la restauració de còpies de seguretat triguen més en instal·lacions grans.
+Reconeix el problema # L’error decisiu apareixia al registre de Core:
+Storage file http has version 3 which is newer than the max supported version 2 La versió anterior de Core no podia carregar http. També van fallar el frontend i els altres components que en depenen. Una concessió d’adreça del router i una pàgina Observer en bon estat no demostren que el tauler sigui accessible. L’incident núm. 190583 de Home Assistant Core documenta el mateix error de retrocés en diverses instal·lacions, inclosa Yellow. El meu comentari a l’incident registra la recuperació provada en aquest Yellow i l’estat final de Core.
+Causa de la interrupció web: Core 2026.11 va escriure .storage/http en format 3.1. El retrocés va restaurar Core 2026.10.4, però no un fitxer HTTP compatible. Core 2026.10.4 rebutja la versió d’emmagatzematge 3. El perfil intermediate_v6 desat en aquest Yellow tampoc no s’ajusta a …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Compatibilitat de fonts de l’Octominer X12 Ultra: prova de camp de Chicony i LiteOn</title><link>https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Una prova amb cinc ventiladors i tres fonts en un Octominer X12 Ultra va mostrar que una font Chicony iniciava l’equip, mentre que les LiteOn provades mostraven llum ambre i no s’iniciaven.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>La Chicony R12-1K6P2A va iniciar el meu Octominer X12 Ultra de cinc ventiladors i tres fonts. Les fonts LiteOn PS-2142-2L que vaig provar mostraven una llum verda, canviaven a ambre i no iniciaven l’equip. Aquest resultat correspon a la meva unitat amb una placa d’alimentació OCTOMINER (12PIN) 3x DPS1200 rev. 20. La mateixa potència nominal o una llista per a una placa breakout X12 independent no demostren la compatibilitat amb una placa Octominer.
+El xassís es venia com una configuració de 3.600 W amb tres espais per a fonts. Octominer indica una opció de tres fonts de 1.200 W per a l’X12 Ultra, entre altres configuracions. Revisa l’etiqueta i la placa d’alimentació del teu equip abans d’aplicar aquests resultats.
+Resultats de la prova # Font Resultat en aquest equip Chicony R12-1K6P2A, 1.600 W Va iniciar l’equip durant la meva prova. L’article no va mesurar càrrega sostinguda ni funcionament en tots els espais. LiteOn PS-2142-2L, 1.400 W Les unitats provades van mostrar verd i després ambre. L’equip no es va iniciar. Dell/Delta D1200E-S0, Dell 0F37X3 L’entrada de CA poc habitual va dificultar trobar un cable adequat. No vaig registrar resultats d’arrencada ni de càrrega per a aquesta font. HP HSTNS-PD30, 1.200 W Provada en el mateix equip. No va iniciar el sistema. Altres unitats HP Common Slot Els kits Platinum Plus de 1.200 W i les unitats de 750 W HSTNS-PD22B, HSTNS-PL22B i HSTNS-PD18 que vaig provar no van iniciar aquest equip. No es van registrar els números de model exactes de les fonts dels kits. No interpretis el resultat de LiteOn com un diagnòstic d’avaria de totes les PS-2142-2L. La seqüència observada indica una fallada d’arrencada en aquest xassís. La prova no va aïllar el senyal d’activació, l’intercanvi de telemetria, el pinout de la placa ni una avaria d’una font individual. Igualment, el resultat de Chicony confirma un inici correcte, no una potència certificada del xassís de 4.800 W ni una fiabilitat a llarg termini.
+Quina Chicony va iniciar l’equip? # El model que va funcionar era Chicony R12-1K6P2A, també indicat com a peça R1K6A002L a la taula de compatibilitat de Parallel Miner . El seu informe de prova 80 PLUS identifica una font de 1.600 W amb una classificació de 200 a 240 V CA, 10 A i 50 a 60 Hz. L’informe va mesurar un rendiment del 94,19% a mitja càrrega en les condicions de prova a 230 V. Aquestes xifres descriuen la font provada, no tot l’equip de mineria.
+La classificació de 200 a 240 V és important. No pressuposis que …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: redueix l'ús dels discos virtuals i recupera espai</title><link>https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Redueix l'emmagatzematge de les VM i els contenidors LXC a Proxmox VE 9. Compara formats i backends, activa discard, executa trim i revisa les instantànies abans de recuperar espai.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un sistema de fitxers del guest més petit no sempre redueix l’espai utilitzat a Proxmox. Per alliberar espai a l’amfitrió, cal un disc compatible amb thin provisioning, una ruta discard operativa per a les VM i un emmagatzematge de suport sense blocs retinguts per instantànies. Aquesta guia cobreix els ajustos i les comprovacions de les VM i els contenidors LXC de Proxmox VE 9.
+Idees clau # Tria primer l’emmagatzematge de suport. La mida anunciada d’un disc virtual només difereix de l’espai assignat a l’amfitrió si el format de la imatge o el backend admet thin provisioning. Activa discard a la VM i després executa trim al guest. Windows ReTrim i Linux fstrim envien sol·licituds per als blocs no utilitzats a través del disc virtual. Comprova les instantànies i les còpies per separat. Els blocs antics continuen assignats mentre una instantània hi fa referència. Els fitxers de còpia i els blocs PBS segueixen les seves pròpies regles de retenció. Classifica els muntatges LXC pel tipus. Els volums rootfs i els punts de muntatge gestionats, els bind mounts i els muntatges de dispositius tenen propietaris i comportaments de còpia diferents. Abans de començar # Necessites accés d’administrador a Proxmox VE 9, una còpia de seguretat verificada de cada guest afectat i prou espai lliure al grup per fer l’operació. Anota l’ID del guest, el bus del disc, l’ID del volum, l’ID de l’emmagatzematge, les instantànies i l’assignació actual abans de canviar res. Fes el simulacre de restauració de VM per provar la recuperació.
+Temps estimat: de 20 a 60 minuts per guest, més qualsevol tasca llarga de trim o neteja. Dificultat: Mitjana. Comença amb una VM de baix risc i compara l’ús de l’emmagatzematge abans i després.
+Avís: Un grup thin ple provoca errors d’E/S als guests i posa en risc els sistemes de fitxers. No sobreassignis capacitat sense vigilar l’espai lliure de dades i metadades del grup. Documentació d’emmagatzematge de Proxmox Segueix la cadena d’assignació # L’esborrament, discard i la recuperació passen en capes diferents. El guest esborra un fitxer i marca lliures els blocs del sistema de fitxers. El sistema de fitxers envia TRIM o UNMAP per a aquests blocs. QEMU reenvia la sol·licitud si discard està activat al disc virtual. El backend allibera l’assignació física si el format i el grup admeten l’operació. Documentació de discos VM de Proxmox Capa Què cal comprovar Evidència útil Fitxers del guest Espai lliure del sistema de fitxers Propietats del volum de …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: configura clients d'IA per a inferència i MCP el 2026</title><link>https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Encamina les sol·licituds dels models i les eines MCP a través de Tailscale Aperture. Configura Codex, Claude Code, Claude Desktop, OpenCode i Hermes en un altre dispositiu o passarel·la.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p> Introducció # Tailscale Aperture proporciona als clients d’IA una passarel·la connectada a la tailnet per a la inferència de models i les eines del Model Context Protocol (MCP). Cada client ha d’utilitzar una ruta que coincideixi amb el seu protocol d’API. Les eines MCP fan servir un endpoint separat, i les concessions d’Aperture controlen quins models i connectors pot utilitzar cada identitat de Tailscale.
+Aquesta guia explica com configurar Codex, Claude Code, Claude Desktop, OpenCode i Hermes a macOS, Linux i Windows. Inclou la configuració de línia d’ordres i d’escriptori, mostra com consultar els identificadors dels models disponibles per a la teva identitat i incorpora una instrucció anonimitzada que pots reutilitzar per configurar un altre dispositiu o una altra instància d’Aperture.
+Tria de la ruta: Els camins dels endpoints depenen de la passarel·la i de cada protocol d’API. Una ruta Responses com ara /codex no serveix el trànsit d’Anthropic Messages ni de MCP. Confirma el nom d’amfitrió de la passarel·la i la ruta d’inferència de cada client. Consulta els identificadors dels models amb el teu accés propi a Aperture abans de modificar la configuració dels clients.
+Punts clau # El trànsit de models necessita la ruta d’API del protocol del client. El trànsit MCP utilitza l’endpoint separat /v1/mcp. Els permisos de la passarel·la han de permetre que la teva identitat de Tailscale utilitzi cada model i connector. La configuració del client només prova que s’han desat els ajustos. Comprova una sol·licitud real i una crida a una eina MCP. Com encaixen les rutes # Finalitat Sol·licitud del client Ruta d’Aperture Servei de la ruta Codex i models compatibles amb Responses API OpenAI Responses Normalment /v1. Un camí personalitzat com /codex depèn del desplegament. Inferència de models Inferència de models Claude API Anthropic Messages URL base de la passarel·la. Aperture gestiona /v1/messages Inferència compatible amb Claude Eines MCP MCP HTTP Streamable /v1/mcp Eines i recursos dels connectors configurats La inferència de models i el trànsit MCP utilitzen endpoints d’Aperture separats
+Arrels dels proveïdors: Aperture afegeix els camins de les sol·licituds del client a l’URL base del proveïdor. Defineix baseurl del proveïdor com l’arrel de la seva API. No afegeixis /v1 a una URL base ascendent quan el camí d’entrada ja inclou /v1. Consulta la referència de configuració d’Aperture per veure la construcció d’URL, el registre de models i les concessions. …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight autohostat: memòria local d’agents i encaminament privat de models</title><link>https://ca.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Un estudi de cas de Hindsight autohostat, les rutes locals de Qwen observades i el treball de GPU per petició sense subscripció a models allotjats en les rutes inspeccionades.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>El nostre servei de memòria Hindsight s’executa en maquinari que controlem. El motor de memòria, la base de dades, el model d’incrustacions i el rerànquer s’executen en un únic desplegament autohostat. Hindsight envia les peticions de generació a una passarel·la privada. El backend Qwen compartit que vam inspeccionar i la ruta de refresc de pàgines provada utilitzen servidors locals de models, sense subscripció d’inferència allotjada.
+Això descriu un desplegament funcional. Autohostat no vol dir que funcioni sense connexió. La VPN utilitza un servei extern de coordinació, i les imatges de programari i els pesos dels models s’han de descarregar. La afirmació es limita al processament de memòria i a la inferència del model, no a totes les connexions de xarxa dels nostres dispositius ni de les altres eines d’agents.
+Punts clau # Hindsight gestiona el flux de memòria. Un contenidor Docker serveix l’API, els treballadors i el pla de control; un volum persistent conserva les dades dels bancs. Els models petits de recuperació es mantenen locals. Les incrustacions i el rerànquer s’executen dins del procés Hindsight a la CPU. Qwen genera text. Retain, Reflect i Consolidation demanen l’àlies privat Qwen3.5-4B amb el raonament desactivat i una sortida limitada. El backend inspeccionat serveix el model localment. El refresc lent de pàgines rep una GPU. Un àlies de model separat lloga una targeta per a una petició en segon pla i l’allibera quan acaba. La passarel·la amaga on s’executa físicament el model. Hindsight tria un àlies de model. Els serveis d’encaminament privats trien el punt de servei. Delimita l’abast abans de triar models # Hindsight és el motor de memòria, no el servidor de models. La imatge Docker completa inclou models locals d’incrustació i rerànquing, però la generació lingüística necessita un endpoint. La guia d’instal·lació de Hindsight explica aquesta separació i mostra servidors locals llama.cpp, Ollama i vLLM com a alternatives als proveïdors allotjats.
+L’API de memòria es manté a la xarxa privada. El pla de control web funciona en una interfície local. Un volum persistent conserva la base de dades incrustada, de manera que recrear el contenidor no elimina els bancs. L’autenticació protegeix l’API i els bancs separats organitzen el context dels projectes.
+La passarel·la de generació ofereix noms de models estables. Hindsight envia peticions compatibles amb OpenAI a través de la passarel·la privada i la VPN. La passarel·la les reenvia a endpoints …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Actualització de seguretat de Chrome 156: verifica el pedaç d’octubre</title><link>https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Comprova la versió de seguretat de Chrome 156 del 27 d’octubre a Windows, macOS, Linux i Android. Compara la compilació instal·lada, completa un reinici pendent i revisa per separat els dispositius gestionats.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>La versió de seguretat de Chrome del 27 d’octubre de 2026 inclou 52 correccions. Per comprovar la instal·lació, compara la versió completa amb la publicada per al teu sistema operatiu i reinicia Chrome per completar qualsevol actualització pendent. L’anunci d’una versió no demostra que el dispositiu hagi rebut l’actualització. ( Llançament de Chrome per a escriptori )
+Quina versió hi hauries de veure? # Google va publicar aquestes versions del canal Stable el 27 d’octubre de 2026. L’anunci per a escriptori indica compilacions diferents per a Windows i macOS i per a Linux. El llançament per a Android indica una compilació pròpia i diu que les versions d’Android inclouen les mateixes correccions de seguretat que les versions d’escriptori corresponents, «llevat que s’indiqui el contrari».
+Plataforma Compilació de l’anunci de Google del 27 d’octubre Windows 156.0.8078.73 o 156.0.8078.74 macOS 156.0.8078.73 o 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 Fes servir aquesta taula per al llançament del 27 d’octubre, no com a versió objectiu permanent. Consulta el canal actual de llançaments de Chrome per veure les actualitzacions de seguretat posteriors. Google va dir que el desplegament per a escriptori duraria «els pròxims dies o setmanes» i que la compilació d’Android arribaria a Google Play durant els dies següents. Si un dispositiu té una versió inferior a la indicada, cal comprovar-lo fins i tot durant un desplegament gradual. ( Avís per a escriptori , avís per a Android )
+La llista de correccions de seguretat per a escriptori classifica quatre errors notificats com a Critical: corrupció de memòria a FileSystem CVE-2026-118306 , validació incorrecta de dades d’entrada a FileAPI CVE-2026-118331, validació incorrecta de dades d’entrada a Skia CVE-2026-118348 i use-after-free a Layout CVE-2026-118344. El mateix avís enumera altres CVE de nivell High i Medium. La xifra 52 indica les correccions de seguretat del llançament, no pas 52 informes d’explotació verificats de manera independent. ( Registre de NVD )
+L’avís del llançament no afirma que s’estiguin explotant activament les vulnerabilitats enumerades. L’advertiment tracta del moment de la divulgació: «L’accés als detalls dels errors i als enllaços pot continuar restringit fins que la majoria d’usuaris rebi una correcció». No interpretis la restricció d’accés als detalls com una prova d’explotació. ( Avís per a escriptori )
+Comprova i completa l’actualització d’escriptori # Obre chrome://version a …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: llista de comprovació per a l’actualització i el control d’accés 2026</title><link>https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Fes una còpia de seguretat i actualitza Open WebUI a la versió v0.12.4. Després, prova la compartició de xats, els permisos d'exportació, les concessions de recursos, els comptes i l'accés a la xarxa.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        
+        
+        <p>Open WebUI v0.12.4 inclou correccions de seguretat que els mantenidors encara no han detallat. Les notes de la versió recomanen actualitzar les instal·lacions aviat i indiquen que publicaran avisos quan s’assignin CVE. Els canvis de compartició de xats i permisos que s’esmenten a continuació són els elements visibles a les notes de la versió, no una llista completa de les correccions de seguretat encara no divulgades. Notes de la versió d’Open WebUI v0.12.4 Punts clau # Fes una còpia de seguretat primer. Conserva una còpia recuperable del volum de dades o de la base de dades i de les pujades abans de canviar l’aplicació. Fixa la versió oficial. Fes servir ghcr.io/open-webui/open-webui:v0.12.4 per a la imatge Docker estàndard o open-webui==0.12.4 per a pip. Prova els permisos amb rols d’usuari reals. Un botó ocult no demostra que l’API faci una comprovació d’autorització. Mantén privat l’accés. Exigeix autenticació a l’aplicació i limita l’accés a la xarxa mitjançant una VPN o un proxy invers autenticat. Abans d’actualitzar # Prerequisits: identifica el mètode d’instal·lació actual, la variant de la imatge del contenidor, la ubicació de les dades persistents, la base de dades externa, el proxy invers i el proveïdor d’autenticació. Programa una finestra d’interrupció i conserva la configuració actual del contenidor o la definició del servei. Reserva temps per provar una restauració en una instància separada. Les ordres següents són patrons documentats pel proveïdor i adaptats a aquesta versió fixada. No són el resultat d’una actualització real feta per a aquesta guia. Actualitzar Open WebUI Fes inventari de l’emmagatzematge. A la configuració Docker estàndard, open-webui es munta a /app/backend/data. Anota els muntatges vinculats, la base de dades externa, l’emmagatzematge d’objectes i les variables d’entorn personalitzades. Amb pip, localitza el directori de dades actiu de l’aplicació i la base de dades abans de canviar l’entorn. No donis per fet que una exportació de xat és una còpia de seguretat completa. Fes la còpia amb les escriptures aturades. Atura l’aplicació o crea una instantània coherent de la base de dades. Després, copia el volum, qualsevol base de dades externa i les pujades a un emmagatzematge separat. El proveïdor documenta un arxiu del volum Docker. Adapta el nom del volum i la ruta de còpia al teu desplegament. Comprova que l’arxiu s’obre i assaja una restauració en una instància separada abans de confiar-hi. Còpia de seguretat i …</p>
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

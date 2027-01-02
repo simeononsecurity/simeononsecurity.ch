@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>RSA on simeononsecurity</title><image><url>https://ca.simeononsecurity.com/img/banner.webp</url><title>RSA on simeononsecurity</title><link>https://ca.simeononsecurity.com/tags/rsa/</link></image><link>https://ca.simeononsecurity.com/tags/rsa/</link><description>Recent content in RSA on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ca</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/tags/rsa/index.xml" rel="self" type="application/rss+xml"/><item><title>Criptografia postquàntica i RSA: què cal migrar i què encara en bloqueja el desplegament</title><link>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografia"
+, "Ciberseguretat"</category><guid>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Compara els riscos quàntics per a RSA i AES, revisa les estimacions d’atac a RSA-2048 i planifica una migració postquàntica tenint en compte TLS, el suport dels proveïdors i FIPS 140-3.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>I si RSA es trenqués avui?</title><link>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografia"
+, "Resposta a incidents"</category><guid>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Descobreix què podria exposar un trencament pràctic de RSA, quines sessions TLS conservarien la confidencialitat i com recuperar certificats, tokens i sistemes de signatura.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>El futur de la computació quàntica i la ciberseguretat</title><link>https://ca.simeononsecurity.com/articles/the-future-of-quantum-computing-in-cybersecurity/</link><pubDate>Wed, 08 Mar 2023 00:00:00 +0000</pubDate><category>
+"Computació quàntica"
+, "Ciberseguretat"
+, "Cúbits"
+, "RSA"
+, "ECC"
+, "Criptografia postquàntica"
+, "Recuita quàntica"
+, "Supremacia quàntica"
+, "Superposició"
+, "Entrellaçament"
+, "Algorismes criptogràfics"
+, "Infraestructura digital"
+, "Problemes d’optimització"
+, "Grans empreses tecnològiques"
+, "Recerca i desenvolupament"
+, "Descoherència"
+, "Transaccions en línia"
+, "Missatgeria segura"
+, "Banca en línia"
+, "Descobriment de fàrmacs"</category><guid>https://ca.simeononsecurity.com/articles/the-future-of-quantum-computing-in-cybersecurity/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Explora el futur de la computació quàntica i el seu impacte en la ciberseguretat, inclosa la criptografia postquàntica i les vulnerabilitats dels algorismes criptogràfics clàssics.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/An_animated_image_of_a_hacker_trying_to_break_into_a_computer.webp" length="234288" type="image/webp"/></item></channel></rss>

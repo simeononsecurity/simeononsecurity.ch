@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nivells De Gravetat Dels Incidents on simeononsecurity</title><image><url>https://ca.simeononsecurity.com/img/banner.webp</url><title>Nivells De Gravetat Dels Incidents on simeononsecurity</title><link>https://ca.simeononsecurity.com/tags/nivells-de-gravetat-dels-incidents/</link></image><link>https://ca.simeononsecurity.com/tags/nivells-de-gravetat-dels-incidents/</link><description>Recent content in Nivells De Gravetat Dels Incidents on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ca</language><lastBuildDate>Thu, 10 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/tags/nivells-de-gravetat-dels-incidents/index.xml" rel="self" type="application/rss+xml"/><item><title>Llista de verificació per a la resposta a incidents: mesures de seguretat eficaces</title><link>https://ca.simeononsecurity.com/checklists/incident-response-checklist/</link><pubDate>Thu, 10 Aug 2023 00:00:00 +0000</pubDate><category>
+"Ciberseguretat"
+, "Resposta a incidents"
+, "Mesures de seguretat"
+, "Bones pràctiques"
+, "Prevenció"
+, "Notificació d'incidents"
+, "Escalada"
+, "Contenció"
+, "Erradicació"
+, "Anàlisi posterior a l'incident"</category><guid>https://ca.simeononsecurity.com/checklists/incident-response-checklist/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Descobreix els passos clau i les bones pràctiques per millorar la capacitat de resposta a incidents i evitar incidents de seguretat en aquesta guia completa.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/incident-response-checklist.webp" length="237252" type="image/webp"/></item></channel></rss>
