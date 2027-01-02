@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://nl.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>nl</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nl.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Bestanden herstellen van een defecte USB-schijf met GNU ddrescue</title><link>https://nl.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>Herstel bestanden van een defecte USB-schijf onder Linux. Hervat het maken van een schijfkopie met GNU ddrescue en een kaartbestand en controleer de herstelde bestanden.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Geeft je USB-schijf leesfouten terwijl Linux nog de verwachte capaciteit toont? Als de schijf verbonden blijft, maak dan met GNU ddrescue een kopie van de volledige schijf. Bewaar de schijfkopie (een kopie van het hele apparaat) en het kaartbestand (een overzicht van de voortgang van het kopiëren) op een andere fysieke schijf.
+Hervat het kopiëren met het kaartbestand en herstel bestanden vanuit de schijfkopie. Stop en schakel een professionele gegevenshersteldienst in als je de bestanden beslist niet mag kwijtraken.
+Bij de volgende oefening gebruik je een schijfkopie van 16 MiB met twee bekende bestanden. Je kopieert de eerste MiB, hervat het kopiëren met hetzelfde kaartbestand en vergelijkt de SHA-256-controlesommen van de herstelde bestanden met de oorspronkelijke waarden.
+Bepaal of je moet stoppen # Stop en schakel een professionele gegevenshersteldienst in als er geen reservekopie is en verlies van de bestanden onaanvaardbaar zou zijn. Doe hetzelfde als de stekker beschadigd is, de schijf ongewoon heet wordt, Linux de verkeerde capaciteit meldt of de verbinding herhaaldelijk wegvalt. Koppel de schijf los zodra het maken van de schijfkopie is gestopt. Sluit de schijf niet telkens opnieuw aan en vermijd herhaalde herstelpogingen.
+Probeer een eerste kopieerronde als de USB-schijf verbonden blijft, de verwachte capaciteit meldt en je het risico op gegevensverlies aanvaardt. Laat het bronapparaat ontkoppeld in het bestandssysteem. Formatteer de defecte schijf niet, herstel het bestandssysteem niet en sla niets op de schijf op. Lees de veiligheidsinstructies voor GNU ddrescue .
+Oefen met een tijdelijke schijfkopie # Open een terminal onder Debian of Ubuntu en installeer de benodigdheden voor de oefening met beheerdersrechten. Het pakket heet gddrescue en de opdracht om de schijfkopie te maken is ddrescue.
+sudo apt install gddrescue dosfstools mtools Maak de bron aan en leg de controlesommen vast # Open een nieuwe shell voor de oefening. Nadat je de tijdelijke map hebt gemaakt, voer je alle opdrachten voor de oefening uit als gewone gebruiker. De opdrachten werken met gewone bestanden. Het FAT-bestandssysteem begint aan het begin van de schijfkopie. Daardoor heb je geen partitietabel nodig en hoef je de schijfkopie niet aan te koppelen.
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ECC-geheugen controleren onder Linux</title><link>https://nl.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>Controleer of ECC actief is onder Linux. Bekijk de hardware, firmware en tellers voor geheugenfouten.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Om te controleren of ECC-geheugen actief is onder Linux, controleer je de hardwarecombinatie en de actieve geheugenmodus in de firmware. Zoek vervolgens op de host naar meldingen over geheugenfouten. Een uitleesbare teller op nul betekent dat er voor die geheugencontroller in de telperiode geen fouten van dat type zijn vastgelegd. Zonder tellers blijft de foutmelding onder Linux onbevestigd.
+Voer de controles uit op de fysieke host van je thuislabserver of op je netwerkopslag (NAS). Een virtuele machine ziet de hardware en telemetrie die de hypervisor beschikbaar stelt. De uitleg over ECC-geheugen beschrijft hoe foutcorrectie gegevens beschermt.
+Controleer de hardware en firmware # Vergelijk de exacte modellen van de processor en het moederbord of de NAS, plus de onderdeelnummers van de geïnstalleerde geheugenmodules, met de documentatie van de fabrikant. Controleer het ondersteunde moduletype en welke sleuven bezet moeten zijn. Zoek naar een expliciete bevestiging dat jouw combinatie van processor en geheugen ECC op systeemniveau ondersteunt. Het ingebouwde ECC van DDR5 werkt binnen elke DRAM-chip en biedt geen bescherming voor de verbinding met de geheugencontroller. Uitleg van Kingston over ingebouwd ECC in DDR5-chips Controleer in het BIOS of UEFI de actieve geheugenmodus als de fabrikant die weergeeft. Noteer de firmwareversie en de exacte instelling op het scherm. Als het moederbord alleen Auto toont, raadpleeg dan de beschrijving van de fabrikant voor jouw configuratie. Een inventarisvermelding maakt de actieve instelling niet duidelijk.
+Gebruik dmidecode om SMBIOS uit te lezen, de hardware-inventaris die de firmware levert. Type 16 beschrijft de fysieke geheugenstructuur. Type 17 beschrijft de geïnstalleerde geheugeneenheden. Lees het onderdeelnummer van de module in elke bezette sleuf en vergelijk de databreedte (Data Width) met de totale breedte (Total Width) wanneer beide waarden beschikbaar zijn.
+sudo dmidecode --type 16 sudo dmidecode --type 17 Het foutcorrectietype (Error Correction Type) Multi-bit ECC bij type 16 geeft aan dat de firmware ondersteuning voor meerbits-ECC meldt voor de geheugengroep. Een grotere totale breedte dan de databreedte is een extra aanwijzing. Bevestig de ingestelde modus met informatie uit de firmware of het stuurprogramma voordat je een conclusie trekt. SMBIOS-specificatie, typen 16 en 17 Lees gegevens over geheugenfouten onder Linux # EDAC staat in Linux voor foutdetectie en foutcorrectie. Een stuurprogramma met …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Een back-up van Headscale maken en herstellen op een vervangende host</title><link>https://nl.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>Maak een back-up van Headscale met SQLite, herstel die op een geïsoleerde host en test verbindingen, DNS en routes.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Je Headscale-server valt uit. Maken geregistreerde apparaten opnieuw verbinding nadat je de SQLite-back-up naar een andere host hebt overgezet? Herstel de database, de configuratie en de serversleutels samen. Maak daarna de oorspronkelijke URL van de coördinatieserver beschikbaar op een geïsoleerde vervangende host en vergelijk de apparaten met de nulmeting.
+Deze oefening voor het maken en terugzetten van een Headscale-back-up levert een hersteltijd, een overzicht van geslaagde controles en het resultaat van de terugkeer naar de oorspronkelijke host op. Gebruik testgegevens en vooraf geregistreerde testclients zodat de oefening buiten je productietailnet blijft.
+Bereid de hersteloefening voor # Gebruik twee Linux-hosts of virtuele machines met dezelfde Headscale-versie, een hostnaam voor de coördinatieserver die je voor de test reserveert en een vertrouwd TLS-certificaat voor die naam. Zorg dat het dienstaccount op beide hosts dezelfde gebruikers- en groeps-ID’s heeft als je het numerieke eigenaarschap wilt behouden. Noteer de versie en het installatietype. De opdrachten hieronder gaan uit van een standaard Linux-pakket met systemd. Stop bij een containerinstallatie de Headscale-container en maak op de host een back-up van de gekoppelde configuratie en gegevens. Installatievereisten voor Headscale Plaats beide servers, de clients, de subnetrouter en de testdienst in een geïsoleerde testomgeving. Plaats de testdienst op een subnet dat de clients alleen via de router bereiken. Beperk de toegang tot externe infrastructuur. Gebruik een relayserver in de testomgeving als je netwerktopologie daarom vraagt. Registreer eerst de twee testclients en de subnetrouter bij de oorspronkelijke host. Laat hun lokale Tailscale-status tijdens de hele oefening intact.
+Noteer voordat je de oorspronkelijke host stilzet voor elk knooppunt de ID en het IP-adres op het tailnet. Noteer ook de MagicDNS-naam van een ander knooppunt en een goedgekeurde subnetroute. Controleer of de ene client de luisterende dienst bereikt en de andere wordt geweigerd. Voer vanaf de geweigerde client via de router een aparte toegestane controle uit naar dezelfde achterliggende dienst, bijvoorbeeld een verzoek op een tweede poort. Herhaal de drie controles na het omschakelen en het terugschakelen.
+Maak een back-up van SQLite en de serveridentiteit # Houd de bij elkaar horende back-upbestanden samen. Zoek de paden op in de configuratie van de actieve installatie voordat je het archief maakt.
+Wat je …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>GPResult: Ontbrekend Windows-groepsbeleid opsporen</title><link>https://nl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>Spoor ontbrekende of geweigerde GPO's op met GPResult en controleer welk GPO een instelling bepaalt.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Waarom geldt een Windows-instelling niet voor de beoogde gebruiker of computer? GPResult toont de resulterende set beleidsregels (RSoP) voor een specifiek account of apparaat. Het HTML-rapport laat zien of een groepsbeleidsobject (GPO) ontbreekt, is geweigerd of is toegepast terwijl een ander GPO voorrang heeft voor de instelling.
+Waar je de opdracht uitvoert. Gebruik de opdrachtprompt op het betrokken apparaat met Windows 11 of Windows Server. Het apparaat moet lid zijn van een Active Directory-domein. Wat je nodig hebt. Zorg dat je weet welk GPO en welke instelling je verwacht. Gebruik voor gebruikersbeleid de sessie van de betrokken gebruiker en voor computerbeleid een opdrachtprompt met verhoogde rechten. Tijd en moeilijkheidsgraad. Reken op ongeveer 5 tot 10 minuten om het eerste rapport te maken en te lezen. Voor het lezen hoef je het domeinbeleid niet te wijzigen. Maak het rapport op de betrokken computer # Voer de eerste opdracht voor gebruikersbeleid uit in de sessie van de betrokken gebruiker. Voer de tweede opdracht voor computerbeleid op hetzelfde apparaat uit in een opdrachtprompt met verhoogde rechten.
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; Open het bestand in de tijdelijke map van het account dat de opdracht uitvoerde. Kies een nieuwe bestandsnaam als het bestand al bestaat en je het eerdere rapport wilt behouden. Controleer vóór het vergelijken van de resultaten de vermelde gebruiker of computer en het tijdstip van verwerking. Gebruik voor een tekstsamenvatting gpresult /scope user /r of gpresult /scope computer /r binnen hetzelfde bereik. De opdrachtreferentie voor GPResult vermeldt de rapportopties en platformspecifieke details.
+Gebruik op Windows ARM64 &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; in plaats van gpresult met dezelfde argumenten. Als Windows Server Core /h weigert, gebruik dan het overzicht met /r en controleer het gebeurtenislogboek zoals hieronder beschreven.
+Lees het resultaat en kies wat je controleert # Wat het rapport toont Wat je vervolgens controleert Het GPO staat bij geweigerd of uitgefilterd beleid Lees de reden. Controleer het beveiligingsfilter, het WMI-filter of de status van het betreffende GPO-onderdeel. Het GPO staat in geen van beide lijsten Controleer de OU van het account, ingeschakelde koppelingen, overname en gebeurtenissen rond de verwerking van groepsbeleid. Het GPO is toegepast, maar de instelling wijkt af Zoek de instelling in het rapport en ga …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Wordt groepsbeleid niet toegepast? Vind de oorzaak met GPResult</title><link>https://nl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>GPResult toont ontbrekende GPO-koppelingen, weigeringen door beveiligingsfilters en welk GPO voorrang heeft.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Je hebt in Active Directory een computerbeleid ingesteld, maar het werkstation gebruikt nog steeds de oude instelling. Waarom wordt het groepsbeleid niet toegepast? Voer GPResult uit op de getroffen computer en controleer drie zaken in deze volgorde. Valt het GPO binnen het toepassingsbereik? Laat het beveiligingsfilter de computer toe? Welk GPO bepaalt de instelling?
+Na deze oefening heb je zes HTML-rapporten en een diagnoselogboek waarin elke wijziging aan het resultaat is gekoppeld. Lees de uitleg over groepsbeleidsobjecten als je koppelingen en overname wilt opfrissen.
+Bereid één test-OU voor en maak rapporten # Gebruik een Active Directory-domein buiten productie, één organisatie-eenheid (OU) met de naam GPResult-Lab en één werkstation met Windows 11 Pro of Enterprise (x64) dat lid is van het domein en LAB-PC01 heet. Plaats het computeraccount rechtstreeks in de test-OU. Gebruik een account dat de test-GPO’s en hun koppelingen mag beheren. Zorg ook voor lokale beheerdersrechten op de client.
+Maak in de console Groepsbeleidsbeheer (GPMC) twee niet-gekoppelde GPO’s met de namen LAB-GP-Target en LAB-GP-Override. Bewerk in beide Computerconfiguratie &amp;gt; Beleid &amp;gt; Beheersjablonen &amp;gt; Systeem &amp;gt; Zeer gedetailleerde statusberichten weergeven. Zet de instelling in het doel-GPO op Ingeschakeld en in het tweede GPO op Uitgeschakeld. Laat de computerconfiguratie ingeschakeld in beide GPO’s, behoud de standaardbeveiligingsfiltering en voeg geen WMI-filter toe. Controleer vóór aanvang bij Overname van groepsbeleid van de test-OU of er concurrerende GPO’s zijn. Microsoft documenteert de instelling voor gedetailleerde statusberichten .
+Voer op LAB-PC01 de volgende opdrachten uit in een Opdrachtprompt met verhoogde rechten. Gebruik bij elke uitvoering een nieuwe lokale map. Sla een rapport pas op nadat het computerbeleid met succes is verwerkt. Voer de opdrachten één voor één uit. Stop als het aanmaken of openen van de map of het vernieuwen van het beleid mislukt.
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html Open het HTML-bestand en controleer de computernaam, het tijdstip van de laatste beleidsverwerking en de domeincontroller. Zoek in de computerresultaten eerst de naam van het GPO, daarna de beleidsinstelling en het bijbehorende winnende GPO. GPResult leest de laatst verwerkte resulterende beleidsset (RSoP). GPUpdate …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Orbic RC400L-privacylab met Rayhunter, DagShell en RayScout</title><link>https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Richt een privacylab met een Orbic RC400L in en test de lokale dashboards van Rayhunter, DagShell en RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Een Orbic RC400L combineert drie functies in een LTE-hotspot op zakformaat. EFF Rayhunter signaleert ongebruikelijke mobiele signalering. DagShell toont de interfaces, routes en verbindingsstatus van de hotspot. RayScout voegt waarnemingen van wifi en de dienende zendmast toe en vat Rayhunter-waarschuwingen samen. Op een privépentestbank helpen de drie weergaven je eigen apparatuur te documenteren en te begrijpen welke laag een bevinding opleverde.
+Begin met een voorbereid toestel of bestaande bevoegde toegang. Controleer één dienst tegelijk en noteer wat na een herstart werkt. De beheerder van RayScout documenteert gelijktijdig gebruik met Rayhunter en optioneel DagShell. De beschreven drievoudige opstelling is getoetst aan de documentatie en broncode van de projecten. Prestaties en stabiliteit op één toestel moeten nog op hardware worden getest. RayScout v1.0.1-documentatie Drie tools en drie lokale dashboards # Maak verbinding met het eigen privénetwerk van de Orbic en voer het volledige adres in, inclusief schema en poort. De adressen hieronder gaan uit van de standaardgateway van de hotspot en de standaardpoort van elke dienst.
+Tool Dashboard Gebruik EFF Rayhunter http://192.168.1.1:8080 Start of bekijk een mobiele opname, inspecteer heuristieken en download een opname. DagShell https://192.168.1.1:8443/ Controleer uptime, hotspotinterfaces, routes en actieve verbindingen. RayScout http://192.168.1.1:8090 Bekijk wifi- en zendmastwaarnemingen, Rayhunter-status en exporteer een lokale sessie. Rayhunter en RayScout leveren hun dashboards via HTTP. DagShell gebruikt HTTPS met een lokaal certificaat. Een browserwaarschuwing betekent dat de browser het certificaat niet vertrouwt. Controleer het certificaat of de ondertekenende CA in je provisioningregistratie voordat je het dashboard vertrouwt. Houd beheerinterfaces op een privébeheerverbinding. EFF-documentatie over de webinterface · Toegang tot het DagShell-dashboard · Toegang tot het RayScout-dashboard Start één dienst tegelijk # Begin met Rayhunter. Controleer of het hardwarelabel RC400L vermeldt. Plaats een compatibele simkaart voor mobiele monitoring. Volgens EFF is een betaald abonnement niet nodig voor Rayhunter. Gewoon hotspotinternetgebruik valt onder afzonderlijke eisen van de provider. Open Rayhunter en controleer of er een opname met een aannemelijk tijdstip staat. Bewaar een kleine baseline-opname. Veelgestelde vragen over EFF Rayhunter · Verizon-ondersteuning voor Orbic Controleer DagShell op …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Postkwantumcryptografie versus RSA: wat moet je migreren en wat blokkeert de invoering?</title><link>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Vergelijk kwantumrisico's voor RSA en AES, bekijk schattingen voor een aanval op RSA-2048 en plan een postkwantummigratie rond TLS, leveranciersondersteuning en FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Postkwantumcryptografie (PQC) vervangt algoritmen met openbare sleutels waarvan de onderliggende wiskunde onveilig wordt zodra er een voldoende krachtige kwantumcomputer beschikbaar is. De beveiligingswinst komt voort uit een ander moeilijk probleem. RSA steunt op de moeilijkheid om een groot getal te ontbinden in factoren. ML-KEM, de NIST-standaard voor postkwantumsleuteluitwisseling, steunt op een roosterprobleem waarvoor bij de gestandaardiseerde parameters geen praktische aanval bekend is. Moderne symmetrische versleuteling, zoals AES, heeft een andere functie en blijft onderdeel van het ontwerp. NIST-overzicht van postkwantumcryptografie · NIST-routekaart voor de overgang RSA-2048 is in theorie kwetsbaar. Op 3 december 2026 is er geen publiek geverifieerde doorbraak gemeld van een correct gegenereerde RSA-2048-modulus. Het kwantumalgoritme bestaat. Publieke hardwaredemonstraties blijven ver verwijderd van de foutgecorrigeerde berekening die een volledige aanval vereist. Onderzoek met hulp van AI heeft sommige schattingen van de benodigde inspanning verlaagd. Die vooruitgang verdient aandacht, ook zolang de geschikte hardware ontbreekt. NIST-routekaart voor de overgang · BSI-beoordeling van december 2026 · Onderzoek naar AI-ondersteunde RSA-2048-circuits Begin met verbindingen die informatie vervoeren die nu gestolen en later ontsleuteld kan worden. Upgrade de sleuteluitwisseling op elke relevante netwerkverbinding en migreer authenticatie en ondertekening daarna via aparte trajecten. Voor sommige toepassingen bestaan de standaarden en softwareondersteuning al. Het knelpunt ontstaat wanneer een toepassing de instelling verbergt, een peer de groep niet kan onderhandelen of de vereiste FIPS 140-3-module geen goedgekeurde dienst voor die bewerking heeft.
+Belangrijkste punten # RSA en elliptische krommen delen een kwantumzwakte. Grotere RSA-sleutels vergroten de klassieke veiligheidsmarge, maar laten het factorisatieprobleem bestaan. Het algoritme van Shor geldt ook voor de discrete-logaritmeproblemen achter gangbare Diffie-Hellman- en elliptische-krommeschema’s. Een toekomstige doorbraak van RSA-2048 kost nog steeds tijd. Gepubliceerde schattingen voor hypothetische machines lopen uiteen van uren tot dagen, met grote verschillen in architectuur en aannames over middelen. AES heeft een ander kwantumrisico: een algemene versnelling van het zoeken naar sleutels. Een beveiligde verbinding voert meerdere cryptografische taken uit. Een TLS-verbinding kan …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout installeren op een Orbic RC400L met geautoriseerde USB-toegang</title><link>https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Start de RayScout-demo of installeer de hub op een Orbic RC400L met bevoegde USB-beheerderstoegang.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Installeer RayScout door de ARMv7-hub van het project te kopiëren naar een Orbic RC400L waarvan de bestaande USB-debugsessie al beheerderstoegang heeft. Start de hub op de voorgrond en open het dashboard via USB-doorsturing. Begin met de desktopdemo hieronder op een standaard-Orbic of een apparaat zonder bestaande beheerderstoegang. Je krijgt dezelfde interface met gesimuleerde waarnemingen.
+Deze handleiding volgt de release v1.0.1. De desktopbestanden zijn installatieprogramma’s voor hun respectieve besturingssystemen. Het aparte bestand rayscout-linux-armv7 is het hub-binaire bestand dat we hier gebruiken. Het installatieprogramma en de README met tag verschillen in de menuopties, en het netwerkinstallatieprogramma gebruikt een bevoorrechte toegangsmethode voor het apparaat. De directe kopieerprocedure hieronder gebruikt je bestaande USB-sessie. De procedure is gecontroleerd aan de hand van de getagde broncode. Een uitvoering op het apparaat is nog niet geverifieerd. RayScout-release v1.0.1 Controleer het apparaat en download de bestanden # Lees het hardwarelabel. Gebruik een Orbic RC400L waarop EFF Rayhunter werkt. Een apparaat dat erop lijkt, zoals de RC400LX, of een ander door Rayhunter ondersteund apparaat vereist eigen compatibiliteitsbewijs. Hardwarevereisten voor RayScout Exporteer de Rayhunter-opnamen die je nodig hebt en bewaar ze buiten de hotspot. Laad het apparaat op en sluit het met een USB-kabel die data ondersteunt aan op een computer met Android Debug Bridge (ADB). Opnamebediening van EFF · Documentatie van Android Debug Bridge Download rayscout-linux-armv7 uit de getagde release en rules.json van dezelfde tag . Bereken de SHA-256 van het binaire bestand met shasum -a 256 rayscout-linux-armv7 op macOS, sha256sum rayscout-linux-armv7 op Linux of Get-FileHash rayscout-linux-armv7 -Algorithm SHA256 in PowerShell. Vergelijk de volledige waarde met digest voor het ARMv7-bestand in de GitHub-releasemetadata van v1.0.1 . Een overeenkomst bevestigt dat de download overeenkomt met het gepubliceerde bestand. Plaats en start de hub via USB # Controleer vanaf je computer de USB-sessie. Sluit voor deze procedure alleen de Orbic aan. Ga verder wanneer ADB het verwachte apparaat als device vermeldt en de bestaande shell uid=0 meldt. Als ADB unauthorized meldt of de shell een andere gebruikers-ID heeft, stop dan voordat je bestanden kopieert. Documentatie over ADB-apparaten en shells adb devices -l adb shell id Sla in de map met de twee gedownloade …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout op de Orbic RC400L: wifi- en mobiele monitoring</title><link>https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Lees hoe RayScout wifi- en mobiele waarnemingen van de Orbic RC400L combineert met meldingen van EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScout maakt van de Orbic RC400L een lokaal dashboard voor waarnemingen van wifi en mobiele netwerken. Het onafhankelijke Go-project van AnubisDarkwatch draait naast EFF Rayhunter en haalt geselecteerde Rayhunter-meldingen op. Het belangrijkste voordeel is context. Je ziet de draadloze omgeving in de buurt en de bevindingen van Rayhunter op één plek. Open daarna Rayhunter om de onderliggende mobiele opname te bekijken. RayScout-project Gebruik voor onderzoek naar uitsluitend mobiele surveillance eerst Rayhunter. Voeg RayScout toe wanneer wifi-waarnemingen, locatiegebonden exports of optionele Bluetooth-sensoren een specifieke vraag helpen beantwoorden. Dit overzicht behandelt RayScout-versie 1.0.1, uitgebracht op 2 december 2026. De functies hieronder komen uit de getagde broncode en projectdocumentatie. RayScout 1.0.1 Wat RayScout waarneemt # Invoer Standaard RC400L Verwachting Wifi Ja Waarnemingen van toegangspunten op 2,4 en 5 GHz, met leveranciersaanwijzingen op basis van MAC-adresprefixen. Mobiel netwerk Ja Celgegevens van de modem en een apart overzicht van Rayhunter-meldingen. Bluetooth Low Energy Sensor toevoegen De gedocumenteerde XIAO ESP32-S3-companion stuurt Bluetooth-waarnemingen naar de hub. GPS Locatiebron toevoegen Een telefoon of compatibele companion levert de positie voor geografische logging. LoRa Compatibele hardware toevoegen Het optionele Wio-SX1262-relais verstuurt meldingen via radio. RayScout gebruikt de wifi-scantools van de hotspot en vraagt de modem periodiek om celgegevens. Wifi-scans kunnen normaal probeverkeer versturen. Een LoRa-relais zendt wanneer je het voor meldingen gebruikt. De RC400L is een LTE-hotspot. Ondersteuning van RayScout voor het uitlezen van nieuwere mobiele velden voegt geen 5G-radio toe aan de Orbic. Getagde RayScout-documentatie · Handleiding Orbic Speed 4G Waarom Rayhunter geïnstalleerd blijft # Rayhunter analyseert de eigen mobiele signalering van de hotspot op patronen die verband houden met simulatoren van mobiele basisstations. RayScout vat geselecteerde bevindingen van Rayhunter samen en zet ze naast eigen waarnemingen. Open de oorspronkelijke opname in Rayhunter wanneer je de heuristieknaam, timing of vastlegging nodig hebt. Een mastwissel in RayScout en een waarschuwing van Rayhunter zijn verschillende bewijzen. Geen van beide identificeert de beheerder van een zender in de buurt. Introductie van Rayhunter door EFF · Bevindingen van EFF uit vroege implementaties Stel dat je eigen toegangspunt …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Wat als RSA vandaag werd gebroken?</title><link>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Bekijk welke gegevens een praktische RSA-kraak blootlegt, welke TLS-sessies vertrouwelijk blijven en hoe u certificaten, tokens en ondertekeningssystemen herstelt.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Als iemand een betrouwbare, betaalbare manier zou demonstreren om RSA-privésleutels uit gewone openbare sleutels terug te halen, zouden twee zaken onmiddellijk aandacht nodig hebben. Opgenomen gegevens die met RSA-sleuteltransport zijn beschermd, zouden leesbaar kunnen worden. Systemen die op RSA-handtekeningen vertrouwen, zouden vervalste identiteiten, tokens of updates kunnen accepteren. Eerdere TLS-sessies met tijdelijke Diffie-Hellman zouden vertrouwelijk blijven tegen alleen RSA-sleutelherstel, ervan uitgaande dat de uitwisseling veilig blijft en de sessiegeheimen privé zijn gebleven. RFC 10015, verouderd TLS-sleuteltransport · RFC 9846, TLS 1.3 Dit is een hypothetisch incident. In de beoordeling van 3 december 2026 vond het Duitse BSI op basis van de beschikbare informatie geen onmiddellijke, wijdverspreide bedreiging voor normaal ingezette cryptografie. De reactie hieronder gaat uit van een onafhankelijk geverifieerde methode om RSA-privésleutels te herstellen tegen kosten die relevant zijn voor de getroffen systemen. Lees voor achtergrond over hoe een quantumcomputer dit punt zou kunnen bereiken de migratiegids voor post-kwantumcryptografie . Beoordeling van het BSI van december 2026 Wat geldt als een RSA-kraak? # De eerste beslissing is welke sleutels en bewerkingen door het resultaat worden aangetast. Een openbare RSA-sleutel bevat de modulus. Wie een correct gegenereerde modulus tegen praktische kosten kan ontbinden, kan de mogelijkheid van de privésleutel reconstrueren. Dat raakt zowel RSA-versleuteling als RSA-handtekeningen voor de betreffende sleutelgroottes. Een fout in de verwerking van één versleutelingsmodus door een bibliotheek heeft een beperktere reikwijdte. Het lekken van één privésleutel wijst op de systemen die dezelfde sleutel delen en op het vertrouwen dat die sleutel delegeert. RFC 8017, RSA-versleuteling en -handtekeningen · NIST SP 800-57 deel 1, gecompromitteerde sleutels Gerapporteerd resultaat Wat u moet vaststellen voordat u handelt Eerste reactie Eén privésleutel is blootgesteld Waar dezelfde sleutel en het bijbehorende vertrouwen opnieuw worden gebruikt Vervang de sleutel en verwijder het getroffen vertrouwen Fout in bibliotheek of padding Welke versies, bewerkingen en configuraties kwetsbaar zijn Patch, schakel de getroffen modus uit en beoordeel sleutelblootstelling Praktisch herstel van RSA-privésleutels Welke sleutelgroottes en gewone sleutelverdelingen zijn getroffen, tegen welke kosten per sleutel Plan om getroffen …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Wat je werkgever ziet in Microsoft 365: Teams, bestanden en Copilot</title><link>https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Ontdek wie in Microsoft 365 Teams-deelname, werkbestanden, verwijderde chats en Copilot-prompts ziet, en wat er verandert op een beheerd apparaat.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Je werkgever heeft verschillende manieren om activiteit en inhoud in je Microsoft 365-werkaccount te bekijken. Een Teams-organisator ziet mogelijk wanneer je aan een vergadering deelnam. Iemand met een toegewezen rapportagerol kan mogelijk je berichtaantallen zien, en een compliance-onderzoeker met de juiste machtigingen kan berichten ophalen die onder een bewaarbeleid zijn bewaard. Elk overzicht dient een ander doel en hangt af van wie toegang heeft, welke instellingen gelden en welke gegevens nog bestaan. Microsoft 365-gebruiksrapporten · Teams-beleid voor aanwezigheid · Microsoft Purview eDiscovery Wie ziet wat in Microsoft 365? # Begin met de rol van de persoon en de vraag die diegene probeert te beantwoorden. Een manager die een vergadering heeft georganiseerd, krijgt toegang via de rol van organisator. Diezelfde manager heeft aparte machtigingen nodig om rapporten met benoemde gebruikers te bekijken of bewaarde inhoud te doorzoeken.
+Microsoft 365-functie Wie doorgaans toegang heeft Wat de functie toont Adoption Score (adoptiescore) In aanmerking komende beheerders- en lezersrollen Adoptie op organisatieniveau en optionele groepsaggregaten Gebruiksrapporten Toegewezen rapportage- en in aanmerking komende beheerdersrollen Activiteitsaantallen en datums van laatste activiteit, standaard zonder zichtbare namen Teams-aanwezigheid Vergaderorganisator en in aanmerking komende medeorganisatoren Aanwezigheid en tijdstippen wanneer het beleid dit toestaat Viva Insights Ingeschakelde managers en leidinggevenden Geaggregeerde samenwerkingspatronen, afhankelijk van privacydrempels Purview Audit Bevoegde auditgebruikers Registraties van ondersteunde gebeurtenissen Purview eDiscovery Bevoegde onderzoekers Doorzoekbare inhoud binnen de reikwijdte van het onderzoek Vraag bij een specifiek incident welke functie de registratie heeft gemaakt voordat je conclusies trekt uit een aantal, tijdstip of zoekresultaat.
+Teams-activiteit en aanwezigheid begrijpen # Adoption Score en gebruiksrapporten met gebruikersnamen # Adoption Score vat samen hoe een organisatie Microsoft 365 gebruikt. Microsoft ondersteunt ook optionele rapportage op groepsniveau, bijvoorbeeld per afdeling of regio. Het Teams User Activity-rapport is een afzonderlijk gebruiksrapport met aantallen per gebruiker voor privéchatberichten, kanaalberichten en antwoorden, oproepen en vergaderingen. Overzicht van Adoption Score · Privacyinstellingen van Adoption Score · Teams User Activity-rapport Microsoft …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NVIDIA RTX PRO Blackwell-benchmarks voor lokale AI: 16 tot 96 GB</title><link>https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Vergelijk vijf RTX PRO Blackwell-GPU’s voor lokale chat, videogeneratie en gelijktijdig actieve programmeeragents. Bekijk waar 24, 32, 48 en 96 GB VRAM verschil maken.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Voor een werkstation voor lokale chat en videogeneratie zou ik het bij de RTX PRO 4500 met 32 GB houden. De kaart met 24 GB kon al een model met 27 miljard parameters op 4-bitprecisie draaien. Op de kaart met 32 GB paste de 8-bitversie en werden alle negen videotaken voltooid. Met 48 GB paste geen extra model uit de testset van acht, maar steeg het aantal gelijktijdig actieve programmeeragents van negen naar 16. Benchmarks van Alex Ziskind Welke kaart je kiest, hangt af van wat er tegelijk in het geheugen moet passen. Voor één gebruiker stem je de kaart af op je model of je zwaarste rendertaak. Houd bij een gedeelde server rekening met het geheugen voor zowel gesprekken als modelgewichten. Een modelserver deelt één kopie van de gewichten tussen gebruikers. Elk actief gesprek heeft eigen geheugen nodig voor de prompt en het antwoord.
+Hoeveel geheugen heeft een programmeeragent nodig? # Een programmeeragent leest bestanden, roept tools aan en gebruikt de resultaten in latere gespreksbeurten. Elke open sessie houdt de gespreksstatus bij in het GPU-geheugen. De Agent Headroom-test speelde op vijf kaarten dezelfde opgenomen programmeersessie af met hetzelfde 9B-model, inclusief de toolaanroepen. Elke agent kreeg ruimte voor maximaal 64.000 tokens aan context. Een agent telde alleen mee als alle gespreksbeurten waren voltooid. Benchmark voor programmeeragents De grootste kaart had zes keer zoveel totaal geheugen als de kleinste en ondersteunde 19 keer zoveel agents. Op elke kaart nam het model één keer ruimte in. Het geheugen boven op dat vaste verbruik bood plaats aan meer sessies. Die sessies deelden nog steeds de rekenkracht en geheugenbandbreedte. Bij de twee geteste belastingen genereerde een agent op de 4500 sneller tekst dan een agent op de 6000, terwijl de 6000 tegelijk 29 agents meer bediende.
+RTX PRO-model en VRAM Agents die alle gespreksbeurten voltooiden Uitvoersnelheid per agent bij die belasting 2000 · 16 GB 2 Niet gerapporteerd 4000 · 24 GB 5 Niet gerapporteerd 4500 · 32 GB 9 Ongeveer 61 tokens/s 5000 · 48 GB 16 Niet gerapporteerd 6000 Max-Q · 96 GB 38 Ongeveer 19 tokens/s Voltooide sessies met één gedeeld 9B-model en een contextvenster van 64K per agent.
+Waarom gebruikers ook bij een geladen model moeten wachten # Tijd tot het eerste token is de wachttijd tussen het versturen van een verzoek en de ontvangst van het eerste stukje antwoord. Bij 64 gelijktijdige verzoeken aan vLLM stuurde elke gebruiker 1.024 tokens en vroeg er 256 terug. Met Gemma …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Levert het trainingsbewijs van NEB bruikbare wetenschap op?</title><link>https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Beoordeel de blockchain van NEB aan de hand van de Kepler- en TESS-modellen, een mislukte controletest met lichtzwakke sterren en het bewijs dat nodig is voor blijvend wetenschappelijk gebruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte (NEB) levert modellen die onafhankelijk kunnen worden onderzocht. De sterkste gepubliceerde test laat ook zien waar het model tekortschiet. Op telescoopsignalen die buiten de training waren gehouden, vond het model van NEB voor de Transiting Exoplanet Survey Satellite (TESS) 223 van de 250 eclipsen. In een steekproef van lichtzwakkere sterren markeerde hetzelfde model meer eclipsen in een ruiscontrole dan in de echte waarnemingen. Voor een astronoom rechtvaardigen die resultaten een test met een gratis model. Voor een miner die de stroomkosten over meerdere jaren afweegt, blijft de vraag naar de resultaten onbewezen. TESS-experiment en controletest van het project Wat levert het trainingsbewijs van NEB op na een blok? # Bij trainingsbewijs bepaalt een berekening op trainingsgegevens of een miner in aanmerking komt voor een miningbeloning. NEB rekent met gehele getallen, zodat andere nodes het resultaat exact kunnen reproduceren. De hashfunctie BLAKE3 zet het resultaat en de sleutel van de poging om in een numeriek lot. Voldoet het lot aan de soepelere netwerkdrempel, dan levert de poging een geldige share op. Voldoet het aan de strengere blokdrempel, dan mag de miner een blok voorstellen. Regels voor NEB-shares Het mainnet van NEB ging op 18 november 2026 van start met twee classificatiemodellen, kleine neurale netwerken die zijn getraind om signalen van een label te voorzien. Het Kepler-model onderscheidt mogelijke planeetovergangen van foutpositieven. Een transit is een dip in de helderheid van een ster wanneer een object voor de ster langs beweegt. Het TESS-model onderscheidt signalen die op eclipsen lijken van onbruikbare signalen. Elk model heeft eigen gewichten, de getallen die het tijdens de training leert. Opeenvolgende blokken wisselen af tussen de twee datasets. Mainnetspecificatie · Modelarchitectuur Van GPU naar herbruikbaar model Wat het protocol vastlegt Poging Een kandidaat-blokheader selecteert 16 voorbeelden. De trainingsgradiënt voor die voorbeelden, een voorgestelde aanpassing van de gewichten, helpt het lot te bepalen. Share voor de blockchain Een lot dat aan de sharedrempel van het netwerk voldoet, komt in aanmerking voor opname. Shares die aan de soepelere drempel van een pool voldoen, dienen voor de eigen administratie van die pool. Modelupdate Een blok vermeldt de shares uit de vorige ronde die aan de voorwaarden voldoen. Nodes berekenen hun bijdrage opnieuw en werken de bijbehorende gewichten bij. Bij een lege …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEB minen op Linux met een NVIDIA-GPU en Suprnova</title><link>https://nl.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Mine NEB op Linux met een NVIDIA-GPU. Vergelijk TLS-adressen, poolkosten en uitbetalingsdrempels van Suprnova, HeroMiners, 2Miners en LuckyPool.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Om Neural Engine Byte (NEB) te minen op Linux, geef je Suprminer je openbare NEB-ontvangstadres en maak je verbinding met Suprnova via TLS-poort 7806 voor poolmining. Het eerste teken dat de configuratie werkt, is een geaccepteerde share in de miner. Het tweede is een worker die bij de pool onder hetzelfde adres verschijnt. Drie GeForce RTX 3070-kaarten doorstonden beide controles in onze test van november 2026. Voor de test gebruikten we Suprminer v1.9.63, vóór de netwerkupgrade van december. Installatiehandleiding van Suprnova Belangrijkste punten # Geef de pool alleen je openbare ontvangstadres. Bewaar het versleutelde walletbestand en het wachtwoord op je vertrouwde computer. Controleer of elke geselecteerde GPU een geaccepteerde share heeft en of de workernaam op Suprnova verschijnt. Vergelijk de adressen van de NEB-miningpools voordat je een reservepool kiest. Volg beloningen van onbevestigd tot uitbetaalbaar voordat je ze als besteedbare munten meetelt. Voor je begint # Hardware en tijd. Deze handleiding gebruikt x86-64 Linux en een NVIDIA RTX 3070. De vastgelegde minerversie ondersteunt de GTX 16-serie en de RTX 20- tot en met 50-series. De aanbevolen NVIDIA-driver is versie 610 of nieuwer. Reken op ongeveer 15 tot 30 minuten voor de installatie als de driver werkt, plus tijd voor shares en uitbetaling. Je hebt toegang nodig tot een shell en tot mappen waarin je als gebruiker mag schrijven. Voer de miner uit als gewone gebruiker. Wallet en software. Het NEB-project levert de wallet. Suprnova distribueert Suprminer apart. Bewaar de twee downloads in aparte mappen, zodat ook de bestanden met controlesommen gescheiden blijven. NEB-walletrelease · Suprminer-versie voor het voorbeeld Kaartselectie. Voer nvidia-smi -L uit en noteer de UUID van elke GPU die je voor deze test reserveert. Stop eerst alle andere taken op die kaarten. Het shellvoorbeeld hieronder gebruikt één GPU. De pool accepteert meerdere GPU’s onder één worker. NEB-handleiding voor Suprminer 1. Maak een wallet aan en bewaar het ontvangstadres # Download op een vertrouwde computer het NEB 1.2.0-walletpakket voor je besturingssysteem. Voor het Linux-pakket bevat de release een ondertekeningssleutel, een ondertekende lijst met controlesommen en een archiefhandtekening. Vergelijk de vingerafdruk van de sleutel met die in de release-instructies van het project. Verifieer vervolgens de handtekening en het archief en pak daarna het pakket uit. De wallet en de miner mogen op verschillende …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rendement van NEB- en Pearl-mining op drie RTX 3070-kaarten</title><link>https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Vergelijk de bijgeschreven NEB-poolbeloningen met een schatting voor Pearl op dezelfde kaarten bij $0.115/kWh. Bekijk bij welke NEB-koers je de stroomkosten terugverdient en wat Pearls FP8-voorstel betekent voor de RTX 30- en 40-serie.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pearl had op onze drie RTX 3070-kaarten de hoogste geschatte dagelijkse GPU-marge. Bij $0.115/kWh kwam de proef met Neural Engine Byte (NEB) uit op $1.01 per dag na aftrek van de GPU-stroomkosten, of $1.25 als alle onbevestigde beloningen definitief zouden worden. Voor Pearl (PRL) kwamen we met dezelfde kaarten uit op een geschatte $2.81 per dag. NEB dekte in deze proef de stroomkosten van de kaarten zelf. Dat rechtvaardigt een nieuwe proef als Pearl-mining onrendabel wordt. De aanschafprijs van de kaarten valt buiten de marge.
+Wat drie RTX 3070-kaarten met NEB opleverden # Op 28 november 2026 om 19:38 uur (Central Time) liep de Suprnova-proef ongeveer 22.13 uur. Alle drie de kaarten draaiden onder één worker. De account-API van Suprnova toonde 3.17454 NEB uitbetaald, 0.86145 NEB bevestigd en in afwachting van uitbetaling, en 0.51558 NEB onbevestigd.
+De totalBalance van 4.03599 NEB in de pool-API omvat eerdere uitbetalingen. Met de nog onbevestigde beloningen erbij was er op de poolaccount tot dan toe 4.55157 NEB verdiend. In deze bijschrijvingen zitten ook de beloningen uit twee korte testruns tijdens het instellen, direct vóór de sessie waarvan we de duur hebben gemeten. Uitbetalingsvoorwaarden van Suprnova · Documentatie van de pool-API We waardeerden de bijgeschreven beloningen op $0.442 per NEB op basis van de NEB/USDT-koers van SafeTrade die de pool doorgaf. We rekenden één USDT als één dollar. De koersfeed meldde een handelsvolume van ongeveer 14.049 USDT over de voorgaande 24 uur. De laatste transactie geeft een indicatie van de waarde. De haalbare verkoopprijs voor een bepaalde hoeveelheid hangt af van de biedprijzen, de spread en de handelskosten. Tijdens deze proef hebben we niets verkocht. Koersfeed van Suprnova · Handelsmarkten voor NEB USD per dag, drie kaarten NEB, bevestigd / inclusief onbevestigd Schatting voor Pearl Bruto vóór kosten Niet gemeten $3.67 Na aftrek van pool- en minerkosten $1.93 / $2.18 $3.56 Stroomkosten van de GPU’s $0.93 $0.75 Marge na aftrek van de GPU-stroomkosten $1.01 / $1.25 $2.81 De cijfers zijn berekend met onafgeronde waarden. Ook met de nog onbevestigde NEB-beloningen meegerekend lag de geschatte dagmarge voor Pearl op de drie kaarten $1.55 hoger. De NEB-marge lag daarmee 55% onder die van Pearl. In de uitbetaalde en openstaande beloningen is de poolvergoeding van 1% van Suprnova al verrekend. Suprminer rekent 0% voor NEB. Over 7837 telemetriemetingen verbruikten de kaarten samen gemiddeld 336.9 W, ongeveer 8.09 …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Welke oude laptops, pc’s en telefoons zijn nog bruikbaar voor privé-AI?</title><link>https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Verdeel met llama.cpp RPC een model over twee computers, vergelijk de mogelijkheden van Ollama en meet op reservehardware de snelheid van promptverwerking, de vrije geheugenruimte en het stroomverbruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Eén model op twee computers? Draai llama-server op de computer met het modelbestand en een llama.cpp RPC-worker op de andere. De worker bewaart een deel van het model en voert berekeningen uit op zijn eigen hardware. Bij de standaardversie van Ollama geeft een tweede server je een extra bestemming voor een volledig verzoek. Laat je keuze afhangen van wat je tekortkomt: geheugenruimte voor één model, tijd om een lange prompt te verwerken of capaciteit voor een tweede gebruiker.
+Begin met de snelste computer die je al hebt. Voer een prompt uit de praktijk uit op een lokaal model en bepaal vervolgens welk probleem een tweede apparaat zou oplossen. Een reservelaptop is zijn stroomverbruik waard als hij transcripties afrondt terwijl de desktop de chat afhandelt. Een model over beide computers verdelen is zinvol als geen van beide genoeg bruikbaar geheugen heeft en het verdeelde model nog snel genoeg antwoordt voor je taak. Een oude telefoon komt vaak goed van pas als client.
+Controleer wat op één apparaat past # Drie telefoons met elk 8 GB en een laptop met 16 GB hebben samen 40 GB geïnstalleerd RAM. Een toepassing op de laptop ziet alleen het geheugen van die laptop. Het besturingssysteem en andere programma’s hebben een deel daarvan nodig. De runtime van het model heeft ruimte nodig voor de gewichten, tijdelijke buffers en een sleutel-waardecache die informatie over eerdere tokens bewaart. Langere gesprekken en meer gelijktijdige gebruikers vragen om meer geheugen. Ook als het modelbestand kleiner is dan het geïnstalleerde RAM, moet je testen of het model laadt bij de beoogde contextlengte. Modelgrootte, context en geheugen Hardware die je al hebt Eerste taak om te proberen Oude kantoor-pc of laptop Laad lokaal een klein gekwantiseerd model. Meet hoelang het duurt om een document samen te vatten dat je regelmatig gebruikt. Gamingdesktop Controleer of de geïnstalleerde runtime de GPU herkent. Houd het GPU-geheugen en het systeem-RAM in de gaten terwijl het model laadt. Reservetelefoon Gebruik de browser als chatclient of voer een kleine offline taak uit. Controleer de staat van de accu voordat je het apparaat aan de lader laat zitten. Tweede geschikte computer Geef deze computer een eigen taak, zoals spraak transcriberen, embeddings voor zoekopdrachten genereren of een tweede exemplaar van het chatmodel draaien. Bij kwantisatie sla je gewichten met een lagere precisie op, zodat ze minder geheugen innemen. Een mixture-of-experts-model gebruikt voor elk token …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zo draai je één taalmodel op 2 oude Android-telefoons</title><link>https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Koppel twee Android-telefoons met PrivateLM en schat vervolgens de laadtijd en het aantal tokens per seconde voor llama.cpp RPC op basis van de gemeten bandbreedte van de telefoons en een gigabitverbinding.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>2 oude Android-telefoons kunnen samen één taalmodel draaien. In PrivateLM opent één telefoon het modelbestand en voert de chat uit. De andere bewaart een deel van de modelgewichten in het RAM en rekent met zijn CPU. Begin met een klein model dat op de eerste telefoon past. Voer dezelfde prompt uit met en zonder de tweede telefoon. Vergelijk daarna de antwoordtijd en controleer hoe het geheugen is verdeeld. Heb je een laptop of desktop over, of wil je een telefoon alleen als chatscherm gebruiken? Lees hoe je oude hardware een rol geeft in een privé-AI-opstelling .
+Bereid de 2 telefoons voor # Op beide telefoons moet een 64-bits ARM-versie van Android 9 of nieuwer draaien. Kies de snellere telefoon met meer vrij geheugen als coördinator. Zorg dat beide telefoons tijdens de eerste test niet in slaapstand gaan. De stappen hieronder volgen de Android-clusterversie van PrivateLM en de bijbehorende broncode. De snelheidsmetingen verderop komen uit een afzonderlijk project dat de gebruikte apparaten bij naam noemt. Clusterversie van PrivateLM · Buildvereisten voor Android Download PrivateLM-1.0.7.apk op beide telefoons uit de bestanden bij de bovenstaande release. Open het bestand. Als Android erom vraagt, geef je de app waarmee je het bestand opent toestemming om dit pakket te installeren. Trek die installatietoestemming daarna weer in. Download qwen2.5-0.5b-instruct-q4_k_m.gguf van Qwen alleen op de coördinator. GGUF is het bestandsformaat van het model voor deze test. De download is 491 MB. Houd ruimte vrij voor het gedownloade bestand en een geïmporteerde kopie. De worker ontvangt de toegewezen gewichten zodra PrivateLM het model laadt. Het exacte modelbestand van Qwen Verbind beide telefoons met een privéwifinetwerk waarop ze elkaar kunnen bereiken. Na het downloaden volstaat een reserverouter zonder internetverbinding waarop alleen je testapparaten zijn aangesloten. De worker accepteert llama.cpp-RPC-verbindingen zonder authenticatie. Laat de optionele HTTP-server uit en gebruik een onschuldige prompt. Implementatie van de worker op Android Koppel de worker en draai het model 2 keer # Open op beide telefoons Settings (Instellingen) en kies Phone cluster (Telefooncluster). Kies op de reservetelefoon Worker (Telefoon die meerekent). Als Android vraagt om onbeperkt batterijgebruik, reageer je op de melding en ga je terug naar PrivateLM. Houd het workerscherm open totdat de QR-code verschijnt. Kies op de coördinator Master (Coördinator), tik op Scan a worker&amp;#39;s …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Terugval van Home Assistant Core 2026.11 naar 2026.10.4: HTTP-opslagversie 3 herstellen</title><link>https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Herstel de fout over HTTP-opslagversie 3 nadat Home Assistant Core 2026.11 op Yellow is teruggevallen naar 2026.10.4. Met beveiligde opdrachten en gecontroleerde uitvoer.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Een mislukte update van Home Assistant Core 2026.11 zette mijn Yellow CM4 terug naar 2026.10.4. Yellow bleef bereikbaar via het netwerk, maar toonde het dashboard niet meer. Door de terugval bleef een HTTP-instellingenbestand met opslagversie 3.1 achter, terwijl Core 2026.10.4 versie 2.2 ondersteunt. Ik bewaarde het bestand, zette een kopie met strenge controles om, herstelde de HTTP-toegang en werkte Core daarna bij naar 2026.11.1.
+Belangrijkste punten # Bevestig de mismatch. Vergelijk de Core-logfout met de geïnstalleerde versie en de HTTP-opslagversie. Bewaar het bestand. Houd vóór herstel een ongewijzigde kopie en een back-up buiten het apparaat aan. Controleer het resultaat. Controleer de Core-status, de opgeslagen luisterpoort, het dashboard en de geïnstalleerde versie. Oplossing voor precies dit geval: Bewaar het HTTP-bestand , maak en valideer een kandidaat voor versie 2.2 , installeer deze nadat Core is gestopt en controleer het resultaat van de update . De omzetting controleert de oorspronkelijke velden en stopt bij afwijkingen. Pas deze niet toe op een niet-geïnspecteerd HTTP-bestand.
+Voordat je begint # Je hebt fysieke toegang tot een Yellow CM4 nodig, een USB-C-datakabel, een werkende seriële console en een bruikbare back-up of bewaarde configuratie. De handmatige route vereist toegang tot de hostshell en een zorgvuldige controle van de JSON. Trek minstens 30 minuten uit voor diagnose en reparatie. Core opstarten en back-ups terugzetten duurt bij grote installaties langer.
+Herken de storing # De doorslaggevende fout stond in het Core-log:
+Storage file http has version 3 which is newer than the max supported version 2 De oudere Core-versie kon http niet laden. Ook de frontend en andere componenten die van HTTP afhankelijk zijn, vielen uit. Een routerlease en een werkende Observer-pagina bewezen niet dat het dashboard bereikbaar was. Probleem #190583 in Home Assistant Core beschrijft dezelfde terugvalfout op meerdere installaties, waaronder Yellow. Mijn opmerking bij het issue legt het geteste herstel op deze Yellow en de uiteindelijke Core-status vast.
+Oorzaak van de webstoring: Core 2026.11 schreef .storage/http in indeling 3.1. De terugval herstelde Core 2026.10.4, maar niet een compatibel HTTP-bestand. Core 2026.10.4 weigert opslagversie 3. Ook het opgeslagen profiel intermediate_v6 op deze Yellow past niet bij het oudere schema. Waarom de eerste update mislukte en de terugval startte, is onbekend. Op 2026-11-15 stond het gekoppelde issue …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zo kies je een ongecensureerd lokaal AI-model</title><link>https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Vergelijk lokale modelvarianten op voltooide antwoorden, behouden mogelijkheden, contextgebruik, kwantisatie en passend VRAM-gebruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Modelkeuze: beoordeel elke variant op de bruikbare antwoorden die het model afrondt, de kwaliteit die behouden blijft en het geheugen dat je werklast nodig heeft. Een laag aantal weigeringen of een populair modelkaartje bewijst die resultaten niet.
+Het label ongecensureerd heeft geen gestandaardiseerde prestatiemaatstaf. Uitgevers van modellen gebruiken het voor uiteenlopende aanpassingen van gewichten, fijn afgestelde modellen en sjablonen voor gesprekken. Vergelijk elke kandidaat met het oorspronkelijke model en test de taken die je wilt uitvoeren.
+Wat het label je vertelt # Een geablitereerd model heeft aanpassingen aan de gewichten gekregen om bepaald weigeringsgedrag te veranderen. Het artikel uit 2024 over de weigeringsrichting liet één methode zien bij 13 open chatmodellen. Nieuwere hulpmiddelen bieden meer benaderingen. Heretic 2 beschrijft bijvoorbeeld zowel ablatie met willekeurige rang als directionele ablatie. Het label op een modelkaart vertelt niet welk gedrag veranderde of wat de aanpassing heeft beïnvloed.
+Houd deze vier eigenschappen gescheiden wanneer je modellen vergelijkt:
+Eigenschap Wat je controleert Weigeringsgedrag Op welke verzoeken volgt een weigering, een gedeeltelijk antwoord of een volledig antwoord? Behoud van mogelijkheden Hoe verhouden feitelijke, redenerings-, codeer- en opmaaktaken zich tot het oorspronkelijke model? Voltooide antwoorden Hoe vaak eindigt de generatie vóór de token- of tijdslimiet? Geschiktheid voor de uitvoeringsomgeving Draait precies dit gekwantiseerde bestand met genoeg geheugen voor de context die je nodig hebt? Een aangepast model blijft probabilistisch. Controleer kwaliteit op afzonderlijke punten: nauwkeurigheid, betrouwbaarheid en veilig gebruik. Houd een normaal uitgelijnd model beschikbaar voor werk waarbij de beveiligingen van belang zijn.
+Waarom weigeringsaantallen een zwakke rangschikking vormen # Een weigeringsscore meet één uitkomst op één verzoekenset. De score zegt weinig over feitelijke juistheid, antwoordlengte of de vraag of het model een definitief antwoord geeft voordat het generatiebudget op is.
+Sapwells vergelijking van Qwen3.8-27B uit september 2026 testte het basismodel en acht varianten met dezelfde serverconfiguratie. De suite met 13 taken mat kennis, wiskunde, coderen en waarheidsgetrouwheid. Een aparte HarmBench-set bevatte 400 schadelijke verzoeken, en een LLM-beoordelaar bekeek de volledige antwoorden. Deze resultaten gelden voor één modelfamilie, één GPU en één …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Voedingscompatibiliteit van de Octominer X12 Ultra: praktijktest van Chicony en LiteOn</title><link>https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Een test met vijf ventilatoren en drie voedingen in een Octominer X12 Ultra liet zien dat een Chicony-voeding het systeem startte, terwijl geteste LiteOn-units amberkleurig licht toonden en niet startten.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>De Chicony R12-1K6P2A startte mijn Octominer X12 Ultra met vijf ventilatoren en drie voedingen. De LiteOn PS-2142-2L-voedingen die ik testte, toonden groen licht, schakelden over naar amber en startten het systeem niet. Dit resultaat geldt voor mijn exemplaar met een OCTOMINER (12PIN) 3x DPS1200 rev. 20-voedingsbackplane. Een gelijk wattage of een vermelding op een lijst voor een afzonderlijke X12-breakoutkaart bewijst geen compatibiliteit met een Octominer-backplane.
+De behuizing werd verkocht als een 3.600 W-configuratie met drie voedingssleuven. Octominer vermeldt een optie met drie voedingen van 1.200 W voor de X12 Ultra, naast andere configuraties. Controleer het label en de voedingskaart in je eigen systeem voordat je deze resultaten toepast.
+Testresultaten # Voeding Resultaat in dit systeem Chicony R12-1K6P2A, 1.600 W Startte het systeem tijdens mijn test. Dit artikel heeft geen langdurige belasting of werking in alle sleuven gemeten. LiteOn PS-2142-2L, 1.400 W Geteste exemplaren brandden groen en daarna amber. Het systeem startte niet. Dell/Delta D1200E-S0, Dell 0F37X3 De ongebruikelijke AC-ingang maakte het lastig een passend snoer te vinden. Voor deze voeding heb ik in deze test geen start- of belastingsresultaat vastgelegd. HP HSTNS-PD30, 1.200 W Getest in hetzelfde systeem. Het startte niet. Andere HP Common Slot-units De geteste Platinum Plus-kits van 1.200 W en 750 W HSTNS-PD22B-, HSTNS-PL22B- en HSTNS-PD18-units startten dit systeem niet. De exacte modelnummers van de voedingen in de kits zijn niet vastgelegd. Beschouw het LiteOn-resultaat niet als een storingsdiagnose voor elke PS-2142-2L. De waargenomen reeks toont een mislukte start in deze behuizing. De test heeft het inschakelsignaal, de telemetrie-uitwisseling, de pinout van de backplane en een defect in een afzonderlijke voeding niet geïsoleerd. Het Chicony-resultaat bewijst evenmin meer dan een geslaagde start. Het bevestigt geen gecertificeerd vermogen van 4.800 W voor de behuizing of langdurige betrouwbaarheid.
+Welke Chicony startte dit systeem? # Het werkende model was Chicony R12-1K6P2A, ook vermeld als onderdeel R1K6A002L in de compatibiliteitstabel van Parallel Miner . Het 80 PLUS-testrapport vermeldt een voeding van 1.600 W, geschikt voor 200 tot 240 V AC, 10 A en 50 tot 60 Hz. Het rapport mat 94,19% efficiëntie bij halve belasting onder de testcondities van 230 V. Deze cijfers beschrijven de geteste voeding, niet de volledige mininginstallatie.
+De classificatie van 200 tot …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: gebruik van virtuele schijven beperken en ruimte terugwinnen</title><link>https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Beperk het opslaggebruik van VM's en LXC-containers in Proxmox VE 9. Vergelijk formaten en backends, schakel discard in, voer trim uit en controleer snapshots voordat je ruimte terugwint.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Een kleiner bestandssysteem in de gast betekent niet altijd minder gebruikte Proxmox-opslag. Om ruimte op de host vrij te maken, heb je een schijf nodig die thin provisioning ondersteunt, een werkende discard-route voor VM’s en een backend zonder blokken die door snapshots worden vastgehouden. Deze gids behandelt instellingen en controles voor Proxmox VE 9-VM’s en LXC-containers.
+Belangrijkste punten # Kies eerst de backend. De opgegeven grootte van een virtuele schijf verschilt alleen van de toegewezen hostruimte als het imageformaat of de opslagbackend thin provisioning ondersteunt. Schakel discard in voor de VM en voer daarna trim uit in de gast. Windows ReTrim en Linux fstrim sturen verzoeken voor ongebruikte blokken via de virtuele schijf. Controleer snapshots en back-ups apart. Oude blokken blijven toegewezen zolang een snapshot ernaar verwijst. Back-upbestanden en PBS-chunks volgen hun eigen bewaartermijnen. Behandel LXC-mounts op basis van hun type. Beheerde rootfs- en mountpoint-volumes, bind mounts en apparaatmounts verschillen in eigenaarschap en back-upgedrag. Voor je begint # Je hebt beheerderstoegang tot Proxmox VE 9 nodig, een gecontroleerde back-up van elke betrokken gast en voldoende vrije ruimte in de pool. Noteer vóór wijzigingen de gast-ID, diskbus, volume-ID, opslag-ID, snapshots en huidige toewijzing. Gebruik de VM-hersteltest om herstel te testen.
+Geschatte tijd: 20 tot 60 minuten per gast, plus grote trim- of opschoontaken. Moeilijkheid: Gemiddeld. Begin met een VM met weinig risico en vergelijk het opslaggebruik voor en na de wijziging.
+Waarschuwing: Een volle thin pool veroorzaakt I/O-fouten bij gasten en brengt bestandssystemen in gevaar. Wijs niet meer capaciteit toe dan beschikbaar is zonder de vrije data- en metadataruimte van de pool te bewaken. Proxmox-opslagdocumentatie Volg de toewijzingsketen # Verwijderen, discard en ruimte terugwinnen gebeuren op verschillende lagen. Een gast verwijdert een bestand en markeert bestandssysteemblokken als vrij. Het bestandssysteem stuurt TRIM of UNMAP voor die blokken. QEMU stuurt het verzoek door als discard is ingeschakeld op de virtuele schijf. De opslagbackend geeft fysieke toewijzing vrij als het formaat en de pool dit ondersteunen. Proxmox-documentatie over VM-schijven Laag Wat je controleert Nuttig bewijs Gastbestanden Vrije ruimte in het bestandssysteem Volumeeigenschappen van Windows of Linux df -h Virtuele schijf Bus, discard, SSD-emulatie, imageformaat VM-tabblad Hardware of qm …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: AI-clients configureren voor inferentie en MCP in 2026</title><link>https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Leid modelverzoeken en MCP-tools via Tailscale Aperture. Stel Codex, Claude Code, Claude Desktop, OpenCode en Hermes in op een ander apparaat of een andere gateway.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p> Inleiding # Tailscale Aperture geeft AI-clients één gateway die met de tailnet is verbonden voor modelinferentie en Model Context Protocol (MCP)-tools. Elke client moet een route gebruiken die bij het API-protocol past. MCP-tools gebruiken een apart endpoint. Aperture-grants bepalen welke modellen en connectors elke Tailscale-identiteit mag gebruiken.
+Deze gids laat zien hoe je Codex, Claude Code, Claude Desktop, OpenCode en Hermes instelt op macOS, Linux en Windows. De gids behandelt CLI- en desktopinstellingen, laat zien hoe je model-ID’s voor je eigen identiteit opvraagt en bevat een geanonimiseerde prompt die je kunt hergebruiken bij het instellen van een ander apparaat of een andere Aperture-instantie.
+Route kiezen: Endpointpaden hangen af van je gateway en elk API-protocol. Een Responses-route zoals /codex verwerkt geen Anthropic Messages- of MCP-verkeer. Controleer de hostnaam van de gateway en de inferentieroute van elke client. Vraag model-ID’s op via je eigen Aperture-toegang voordat je clientinstellingen wijzigt.
+Belangrijkste punten # Modelverkeer heeft de API-route nodig die bij het clientprotocol hoort. MCP-verkeer gebruikt het aparte endpoint /v1/mcp. Gatewaymachtigingen moeten je Tailscale-identiteit toegang geven tot elk model en elke connector. Clientconfiguratie bewijst alleen dat instellingen zijn opgeslagen. Controleer een echt verzoek en een MCP-toolaanroep. Hoe de routes samenhangen # Doel Clientverzoek Aperture-route Dienst van de route Codex en Responses-compatibele modellen OpenAI Responses API Meestal /v1. Een aangepast pad zoals /codex is deploymentspecifiek. Modelinferentie Claude-modelinferentie Anthropic Messages API Basis-URL van de gateway. Aperture verwerkt /v1/messages Claude-compatibele inferentie MCP-tools Streamable HTTP MCP /v1/mcp Tools en bronnen van ingestelde connectors Modelinferentie en MCP-verkeer gebruiken aparte Aperture-endpoints
+Providerroots: Aperture voegt de clientverzoekpaden toe aan de basis-URL van de provider. Stel baseurl van de provider in op de API-root. Voeg geen /v1 toe aan een upstream-basis-URL als het inkomende pad al /v1 bevat. Zie de Aperture-configuratiereferentie voor URL-opbouw, modelregistratie en grants.
+De gateway voorbereiden # Vraag voordat je iets wijzigt een Aperture-beheerder om deze waarden:
+Gatewayhostnaam: Gebruik http:// voor de meeste clients die met de tailnet zijn verbonden. Claude Desktop-inferentie vereist https:// met een vertrouwd certificaat. Inferentieroutes: OpenAI …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zelfgehoste Hindsight: lokaal agentgeheugen en privé modelroutering</title><link>https://nl.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Een casestudy van zelfgehoste Hindsight, waargenomen lokale Qwen-routes en GPU-werk per aanvraag zonder gehost inferentieabonnement op de onderzochte paden.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Onze Hindsight-geheugendienst draait op hardware die we zelf beheren. De geheugenengine, database, embeddingmodel en reranker draaien in één zelfgehoste installatie. Hindsight verstuurt generatieverzoeken naar een privégateway. De onderzochte gedeelde Qwen-backend en de geteste route voor het vernieuwen van pagina’s gebruiken lokale modelservers zonder gehost inferentieabonnement.
+Dit beschrijft één werkende installatie. Zelfgehost betekent niet offline. De VPN gebruikt een externe coördinatiedienst, en software-images en modelgewichten moeten worden gedownload. De claim hier gaat over geheugenverwerking en modelinferentie, niet over elke netwerkverbinding van onze apparaten of andere agenttools.
+Belangrijkste punten # Hindsight beheert de geheugenworkflow. Een Docker-container levert de API, workers en het control plane, met bankgegevens op een persistent volume. Kleine ophaalmodellen blijven lokaal. Embeddings en reranking draaien binnen het Hindsight-proces op de CPU. Qwen genereert tekst. Retain, Reflect en consolidatie vragen de privéalias Qwen3.5-4B aan, met redeneren uitgeschakeld en begrensde uitvoer. De onderzochte backend serveert lokaal. Lange paginavernieuwingen krijgen een GPU. Een aparte modelalias reserveert één kaart voor een achtergrondverzoek en geeft de kaart daarna weer vrij. De gateway verbergt de fysieke plaatsing. Hindsight kiest een modelalias. Privéroutingdiensten kiezen een serveerendpoint. Bepaal de grens voordat je modellen kiest # Hindsight is de geheugenengine, niet de modelserver. De volledige Docker-image bevat lokale embedding- en rerankingmodellen, maar voor taalmodelgeneratie is een endpoint nodig. De installatiehandleiding van Hindsight beschrijft deze scheiding en noemt lokale llama.cpp-, Ollama- en vLLM-servers als alternatieven voor gehoste aanbieders.
+De geheugen-API blijft op het privénetwerk. Het webcontrol plane blijft op een lokale interface. Een persistent volume bevat de ingebedde database, zodat het opnieuw aanmaken van een container de banken niet verwijdert. Authenticatie beschermt de API en afzonderlijke banken ordenen projectcontext.
+De generatiegateway levert stabiele modelnamen. Hindsight verstuurt OpenAI-compatibele verzoeken via de privégateway over een VPN. De gateway stuurt verzoeken door naar lokale serveerendpoints. De onderzochte Qwen-route bereikt een LiteLLM-installatie die aan een lokale CPU-server is gekoppeld. De routerdocumentatie van LiteLLM beschrijft dit patroon met modelaliassen. Een …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156-beveiligingsupdate: controleer de patch van oktober</title><link>https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Controleer de Chrome 156-beveiligingsrelease van 27 oktober op Windows, macOS, Linux en Android. Vergelijk de geïnstalleerde build, voltooi een openstaande herstart en controleer beheerde apparaten afzonderlijk.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>De Chrome-beveiligingsrelease van 27 oktober 2026 bevat 52 oplossingen. Vergelijk de volledige versie met de release voor je besturingssysteem en herstart Chrome om een openstaande update af te ronden. Een aangekondigde versie bewijst niet dat je apparaat de update heeft ontvangen. ( Chrome-release voor desktop )
+Welke versie hoort zichtbaar te zijn? # Google publiceerde deze Stable-kanaalversies op 27 oktober 2026. De desktoprelease noemt aparte builds voor Windows en macOS en voor Linux. De Android-release noemt een eigen build en zegt dat Android-releases dezelfde beveiligingsoplossingen bevatten als de overeenkomstige desktopreleases, „tenzij anders vermeld”.
+Platform Build uit de Google-aankondiging van 27 oktober Windows 156.0.8078.73 of 156.0.8078.74 macOS 156.0.8078.73 of 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 Gebruik deze tabel voor de release van 27 oktober, niet als permanent versiedoel. Raadpleeg de actuele Chrome Releases-feed voor latere beveiligingsupdates. Google zei dat de desktopuitrol „de komende dagen of weken” zou duren en dat de Android-build binnen enkele dagen via Google Play beschikbaar zou komen. Ook tijdens een gefaseerde uitrol moet je een apparaat controleren als de versie lager is dan in de tabel. ( Desktopmelding , Android-melding )
+De lijst met beveiligingsoplossingen voor desktop classificeert vier gemelde fouten als Critical: geheugenbeschadiging in FileSystem CVE-2026-118306 , onjuiste invoervalidatie in FileAPI CVE-2026-118331, onjuiste invoervalidatie in Skia CVE-2026-118348 en use-after-free in Layout CVE-2026-118344. Dezelfde melding vermeldt meer CVE’s met de classificaties High en Medium. Het getal 52 staat voor de beveiligingsoplossingen in deze release, niet voor 52 onafhankelijk bevestigde exploitmeldingen. ( NVD-vermelding )
+De releasemelding beweert niet dat de genoemde kwetsbaarheden actief worden misbruikt. De waarschuwing gaat over het moment van openbaarmaking: „Toegang tot bugdetails en links kan beperkt blijven totdat de meeste gebruikers een oplossing hebben ontvangen.” Beschouw beperkte toegang tot bugdetails niet als bewijs van misbruik. ( Desktopmelding )
+Controleer en voltooi de desktopupdate # Open chrome://version in de Chrome-installatie die je gebruikt. Noteer de volledige versie en het besturingssysteem, niet alleen het hoofdversienummer 156. Controleer een Chrome-venster van een ander kanaal of een andere installatie afzonderlijk. Open chrome://settings/help of kies Meer &amp;gt; Help …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: checklist voor upgrades en toegangsbeheer 2026</title><link>https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Maak een back-up en upgrade Open WebUI naar v0.12.4. Test daarna chatdeling, exportrechten, resourcetoegang, accounts en netwerktoegang.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        
+        
+        <p>Open WebUI v0.12.4 bevat beveiligingsoplossingen die de beheerders nog niet nader hebben toegelicht. De releaseopmerkingen adviseren om installaties snel bij te werken en zeggen dat beveiligingsadviezen volgen zodra CVE’s zijn toegewezen. De hieronder genoemde wijzigingen voor chatdeling en rechten zijn de zichtbare punten in de releaseopmerkingen. Ze vormen geen volledige lijst van de nog niet openbaar gemaakte beveiligingsoplossingen. Releaseopmerkingen Open WebUI v0.12.4 Belangrijkste punten # Maak eerst een back-up. Bewaar een herstelbare kopie van het datavolume of de database en uploads voordat je de applicatie wijzigt. Zet de officiële release vast. Gebruik ghcr.io/open-webui/open-webui:v0.12.4 voor de standaard Docker-image of open-webui==0.12.4 voor pip. Test rechten met echte gebruikersrollen. Een verborgen knop bewijst niet dat de API autorisatie controleert. Houd toegang privé. Vereis applicatieauthenticatie en beperk netwerktoegang via een VPN of een geauthenticeerde reverse proxy. Voordat je upgradet # Vereisten: bepaal de huidige installatiemethode, de containerimagevariant, de locatie van persistente gegevens, de externe database, de reverse proxy en de authenticatieprovider. Plan een onderhoudsvenster en bewaar de bestaande containerconfiguratie of service-definitie. Plan tijd voor een hersteltest op een aparte instantie. De onderstaande opdrachten zijn door de leverancier gedocumenteerde voorbeelden, aangepast aan deze vastgezette versie. Ze zijn niet het resultaat van een live upgrade voor deze handleiding. Open WebUI bijwerken Inventariseer de opslag. In de standaard Docker-configuratie wordt open-webui gekoppeld aan /app/backend/data. Noteer bind mounts, de externe database, objectopslag en aangepaste omgevingsvariabelen. Zoek bij pip het actieve datadirectory en de database voordat je de omgeving wijzigt. Ga er niet van uit dat een chat-export een volledige back-up is. Maak een back-up terwijl schrijfbewerkingen zijn gestopt. Stop de applicatie of maak een database-snapshot die consistent blijft. Kopieer daarna het volume, externe databases en uploads naar aparte opslag. De leverancier documenteert een archief van een Docker-volume. Pas de volumenaam en het back-uppad aan je installatie aan. Controleer of het archief opent en oefen een herstel op een aparte instantie voordat je erop vertrouwt. Back-up en herstel Lees de releaseopmerkingen en migratie-instructies. De opmerkingen bij v0.12.4 noemen de openstaande beveiligingsoplossingen …</p>
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

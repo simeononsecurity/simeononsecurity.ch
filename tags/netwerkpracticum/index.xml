@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Netwerkpracticum on simeononsecurity</title><image><url>https://nl.simeononsecurity.com/img/banner.webp</url><title>Netwerkpracticum on simeononsecurity</title><link>https://nl.simeononsecurity.com/tags/netwerkpracticum/</link></image><link>https://nl.simeononsecurity.com/tags/netwerkpracticum/</link><description>Recent content in Netwerkpracticum on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>nl</language><lastBuildDate>Sat, 29 Jul 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://nl.simeononsecurity.com/tags/netwerkpracticum/index.xml" rel="self" type="application/rss+xml"/><item><title>CompTIA Network+ N10-009: Netwerktools, gatewayherstel en linkburen</title><link>https://nl.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link><pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Controleer gateways en vergelijk de LLDP-registraties aan beide kanten van een switchverbinding met het kabelplan.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: Probleemoplossing en bereik van netwerkwijzigingen</title><link>https://nl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link><pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Toets een hypothese, beperk de reparatie en controleer de dienst voor getroffen én niet-getroffen gebruikers.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: draadloze beveiliging en toegang voor IoT-apparaten</title><link>https://nl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Oefen WPA2, WPA3, PSK, 802.1X en IoT-segmentatie voor Network+ N10-009. Leg een labstoring vast en controleer het herstel.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: wifi-standaarden en kanaalplanning</title><link>https://nl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link><pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergelijk wifi-standaarden, PHY-snelheden en gemeten doorvoer. Plan kanalen en beoordeel roaming met meetgegevens voor N10-009.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: ARP, NDP en IPv6-adresconflicten</title><link>https://nl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link><pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergelijk DHCP- en statische ARP-koppelingen. Controleer IPv6-herstel via de pakketopname en interfacestatus.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval · QoS</title><link>https://nl.simeononsecurity.com/network-plus/routing-technologies-concepts/</link><pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab. Controleer de QoS-wachtrijen.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: DHCP, DNS-problemen en veilige tijd</title><link>https://nl.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link><pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Onderzoek mislukte DHCP-leases en negatieve DNS-cacheantwoorden. Controleer DNSSEC en tijdbronnen met NTS.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: OSI-pakkettracering en tunnelcontrole</title><link>https://nl.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Computernetwerken"
+, "Certificeringscursus"</category><guid>https://nl.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Volg pakketten door VLAN’s en virtuele netwerken. Controleer GRE-doorsturing en IPsec-beveiliging voor N10-009.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp"/></item></channel></rss>
