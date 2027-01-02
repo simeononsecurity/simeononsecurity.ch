@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Encryption, PKI, Signing Transitions, and Recovery"
+title: "CEH v13: Encryption, TLS, PKI, and Cryptographic Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Check certificate status, verify signing transitions, and recover keys and archives."
+description: "Study CEH v13 encryption and PKI. Check TLS negotiations, certificate status, signing transitions, and key recovery."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -98,6 +98,20 @@ The **TLS handshake** authenticates the server, agrees on a cipher, and derives 
 - Rotate keys and store them in a hardware security module.
 
 Strong key management matters more than the algorithm, since a leaked key defeats any cipher. To build strong secrets, review [how to create strong passwords](/articles/how-to-create-strong-passwords/).
+
+### Verify what a TLS 1.3 negotiation established {#verify-tls-13-negotiation-evidence}
+
+The TLS 1.3 cipher suite `TLS_AES_128_GCM_SHA256` identifies AES-128-GCM for record protection and SHA-256 for the key-derivation function HKDF. Read the selected key exchange group, handshake signature scheme, and certificate validation result from separate fields. A signature scheme using the P-256 curve identifies a signing choice. It leaves the key exchange group unspecified. [RFC 8446, Appendix B.4](https://www.rfc-editor.org/rfc/rfc8446.html#appendix-B.4) defines which choices the cipher suite represents.
+
+A service policy requires a full, certificate-authenticated TLS 1.3 handshake, the approved AES-GCM suite, and X25519 for key exchange. The policy permits the `ecdsa_secp256r1_sha256` handshake signature scheme. Review records from three paths of the same service.
+
+| Service path | Supplied record | Decision |
+|---|---|---|
+| Primary | Fresh handshake reports `TLS_AES_128_GCM_SHA256`, X25519, and `ecdsa_secp256r1_sha256`. The client validates the certificate chain and service name. | The observed connection meets the policy. |
+| Standby | Fresh handshake uses the same suite and signature scheme. Certificate validation passes. The selected key exchange group is `secp256r1`. | The standby fails the X25519 requirement. Record its own result and ask the service owner to correct the effective configuration. |
+| Recovery | The saved listener profile lists the correct suite and group. No fresh client result is available. | Leave recovery unverified. Request a full handshake from the approved client on this path. |
+
+**Evidence for closure.** On each supported path, retain the protocol version, selected suite, selected key exchange group, handshake signature scheme, service name validation, and test time. Keep configuration and observed handshake records distinct. Repeat the check after a failover or listener change that affects the policy.
 
 ## Choose protection for a traveling employee
 

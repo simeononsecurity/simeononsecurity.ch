@@ -130,5 +130,16 @@
     },
     "correctanswer": "D",
     "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography), defensive response to a cryptanalytic finding. The file checksum does not identify the algorithm used to sign the package. Rev. 2 restricts new SHA-1 signatures and lists verification of existing signatures as legacy use. Apply the archive policy separately."
+  },
+  {
+    "question": "A service policy requires X25519 key exchange on its certificate-authenticated TLS 1.3 recovery endpoint. A fresh report shows the approved TLS_AES_128_GCM_SHA256 suite and a valid ECDSA handshake signature using P-256. The report omits the selected key exchange group. Which conclusion fits the evidence?",
+    "answers": {
+      "A": "The named suite proves the session used the required key exchange group",
+      "B": "The P-256 signature proves the session used P-256 for key exchange",
+      "C": "Keep the key exchange requirement unverified and request the selected group",
+      "D": "Treat the certificate validation result as evidence of the selected group"
+    },
+    "correctanswer": "C",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). The TLS 1.3 cipher suite specifies record protection and an HKDF hash. The handshake signature scheme and key exchange group are separate. Request an observed group from the recovery handshake before clearing the requirement."
   }
 ]

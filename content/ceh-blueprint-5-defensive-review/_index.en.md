@@ -1,6 +1,6 @@
 ---
 title: "EC-Council CEH Blueprint 5.0 Defensive Review"
-description: "Practice 12 defensive scenarios across nine CEH Blueprint 5.0 domains, including client trust and signing transitions."
+description: "Practice 13 defensive scenarios across nine CEH Blueprint 5.0 domains, including client trust and TLS negotiation."
 lastmod: 2027-01-02
 genre: ["Certification study", "CEH", "practice test"]
 tags: ["CEH", "CEH Blueprint 5.0", "practice questions"]
