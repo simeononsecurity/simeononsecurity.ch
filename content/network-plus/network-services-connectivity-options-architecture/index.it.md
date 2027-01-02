@@ -50,7 +50,7 @@ Un relay DHCP inoltra i messaggi tra client e server in sottoreti diverse. In un
 
 Il **Domain Name System (DNS)** è un servizio di rete fondamentale che traduce i nomi di dominio leggibili dall'uomo nei corrispondenti indirizzi IP, consentendo ai dispositivi di localizzarsi e comunicare tra loro in Internet e in altre reti.
 
-### Tipi di record e gerarchia globale
+### Tipi di record DNS e gerarchia dei domini {#tipi-di-record-e-gerarchia-globale}
 
 Il DNS utilizza vari tipi di record per gestire diversi tipi di informazioni. Questi includono:
 
@@ -72,7 +72,7 @@ Il DNS può essere suddiviso in DNS interno ed esterno. Il DNS interno gestisce 
 
 I trasferimenti di zona sono meccanismi utilizzati per replicare i dati delle zone DNS tra server dei nomi autorevoli. Questi trasferimenti garantiscono informazioni coerenti e aggiornate su più server DNS.
 
-### Caching DNS e tempo di vita (TTL)
+### Durata di conservazione delle risposte DNS (TTL) {#caching-dns-e-tempo-di-vita-ttl}
 
 La cache DNS conserva le risposte per ridurre le richieste ripetute. Il TTL ne limita il riuso nel funzionamento ordinario. Dopo una modifica, confronta le risposte autoritative con quelle del resolver ricorsivo.
 
@@ -84,7 +84,7 @@ Il DNS inverso, noto anche come reverse lookup, è il processo di risoluzione di
 
 Il **Network Time Protocol (NTP)** è un protocollo di rete che garantisce una sincronizzazione precisa dell'ora tra i dispositivi e le reti. La precisione dell'ora è fondamentale per numerose funzioni di rete, tra cui l'autenticazione, la registrazione e il coordinamento tra i sistemi.
 
-### Stratum e fonti di tempo
+### Livelli della gerarchia NTP e fonti orarie {#stratum-e-fonti-di-tempo}
 
 Lo strato NTP indica la posizione nella gerarchia di sincronizzazione. Un server primario di strato 1 si collega a un orologio di riferimento, per esempio un ricevitore GNSS. Un server sincronizzato tramite NTP annuncia lo strato successivo a quello della sorgente. Controlla anche scostamento, ritardo e stato della sorgente. Lo strato non misura l’errore attuale dell’orologio. [Specifica NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
@@ -129,7 +129,7 @@ Il Software-Defined Networking (SDN) è un approccio architettonico che separa i
 
 L'SDN offre flessibilità, gestione centralizzata e programmabilità, consentendo alle organizzazioni di adattare l'infrastruttura di rete alle mutevoli esigenze.
 
-### Architettura Spine e Foglie
+### Architettura con commutatori di dorsale e di accesso {#architettura-spine-e-foglie}
 
 L'architettura spine and leaf è una soluzione scalabile e ad alta larghezza di banda per le reti dei data center. È costituita dai seguenti componenti:
 

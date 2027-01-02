@@ -84,7 +84,7 @@ Reverse DNS, auch bekannt als Reverse Lookup, ist der Prozess der Auflösung ein
 
 Das **Network Time Protocol (NTP)** ist ein Netzwerkprotokoll, das eine genaue Zeitsynchronisierung zwischen Geräten und Netzwerken gewährleistet. Eine genaue Zeitmessung ist für zahlreiche Netzwerkfunktionen wie Authentifizierung, Protokollierung und Koordination zwischen Systemen unerlässlich.
 
-### Stratum und Zeitquellen
+### Zeitquellen und Stufen der NTP-Hierarchie {#stratum-und-zeitquellen}
 
 Das NTP-Stratum bezeichnet die Stellung in der Synchronisationshierarchie. Ein Primärserver mit Stratum 1 ist an eine Referenzuhr wie einen GNSS-Empfänger angeschlossen. Über NTP synchronisierte Server melden die nächsthöhere Stufe. Prüfen Sie Uhrabweichung, Laufzeit und Zustand der Quelle zusätzlich zum Stratum. Das Stratum misst die aktuelle Abweichung der Uhr nicht. [NTPv4-Spezifikation](https://www.rfc-editor.org/rfc/rfc5905)
 
@@ -129,7 +129,7 @@ Software-Defined Networking (SDN) ist ein architektonischer Ansatz, bei dem die 
 
 SDN bietet Flexibilität, zentralisierte Verwaltung und Programmierbarkeit, so dass Unternehmen ihre Netzwerkinfrastruktur an sich ändernde Anforderungen anpassen können.
 
-### Spine- und Leaf-Architektur
+### Zweistufige Rechenzentrumsnetze {#spine--und-leaf-architektur}
 
 Die Spine-and-Leaf-Architektur ist eine skalierbare Lösung mit hoher Bandbreite für Netzwerke in Rechenzentren. Sie besteht aus den folgenden Komponenten:
 
@@ -144,7 +144,7 @@ Diese Architektur bietet verbesserte Leistung, Skalierbarkeit und Fehlertoleranz
 
 Cloud Computing hat die Art und Weise revolutioniert, wie Unternehmen Daten und Anwendungen speichern, verarbeiten und darauf zugreifen. Das Verständnis von Cloud-Konzepten und Konnektivitätsoptionen ist entscheidend, um die Vorteile von Cloud-Diensten nutzen zu können.
 
-### Zweigstelle vs. Rechenzentrum vor Ort vs. Colocation
+### Zweigstelle, eigenes Rechenzentrum und Betrieb beim Hoster {#zweigstelle-vs-rechenzentrum-vor-ort-vs-colocation}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

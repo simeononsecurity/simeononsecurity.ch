@@ -142,7 +142,7 @@ O desenho facilita a expansão da rede e oferece caminhos alternativos em caso d
 
 Serviços de nuvem permitem executar aplicações e armazenar dados fora do ambiente local. Escolha a conectividade conforme a origem do tráfego e as necessidades de desempenho e segurança.
 
-### Filial, centro de dados próprio e colocation
+### Filial, centro de dados próprio e hospedagem de equipamentos em terceiros {#filial-centro-de-dados-próprio-e-colocation}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

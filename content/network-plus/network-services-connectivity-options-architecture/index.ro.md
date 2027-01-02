@@ -84,7 +84,7 @@ Reverse DNS, cunoscut și sub numele de reverse lookup, este procesul de rezolva
 
 **Network Time Protocol (NTP)** este un protocol de rețea care asigură o sincronizare precisă a timpului între dispozitive și rețele. Cronometrarea precisă a timpului este vitală pentru numeroase funcții de rețea, inclusiv autentificarea, înregistrarea și coordonarea între sisteme.
 
-### Stratum și surse de timp
+### Nivelurile ierarhiei NTP și sursele de timp {#stratum-și-surse-de-timp}
 
 Stratul NTP arată poziția în ierarhia de sincronizare. Un server primar de strat 1 se conectează la un ceas de referință, de exemplu un receptor GNSS. Un server sincronizat prin NTP anunță următorul strat față de sursa sa. Verifică și abaterea, întârzierea și starea sursei. Stratul nu măsoară eroarea curentă a ceasului. [Specificația NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
@@ -129,7 +129,7 @@ Software-Defined Networking (SDN) este o abordare arhitecturală care separă pl
 
 SDN oferă flexibilitate, gestionare centralizată și programabilitate, permițând organizațiilor să își adapteze infrastructura de rețea la cerințele în schimbare.
 
-### Arhitectura de tip Spine and Leaf
+### Arhitectură cu comutatoare de acces și de interconectare {#arhitectura-de-tip-spine-and-leaf}
 
 Arhitectura spine and leaf este o soluție scalabilă și cu lățime de bandă mare pentru rețelele centrelor de date. Ea este formată din următoarele componente:
 

@@ -50,7 +50,7 @@ Een DHCP-relay stuurt berichten door tussen clients en servers in verschillende 
 
 **Domain Name System (DNS)** is een kritieke netwerkservice die door mensen leesbare domeinnamen vertaalt naar de bijbehorende IP-adressen, waardoor apparaten elkaar kunnen vinden en met elkaar kunnen communiceren op het internet en andere netwerken.
 
-### Record Typen en globale hiërarchie
+### Soorten DNS-records en de hiërarchie van domeinnamen {#record-typen-en-globale-hiërarchie}
 
 DNS gebruikt verschillende recordtypes om verschillende soorten informatie te beheren. Deze omvatten:
 
@@ -84,7 +84,7 @@ Omgekeerde DNS, ook bekend als omgekeerde opzoeking, is het proces van het omzet
 
 **Network Time Protocol (NTP)** is een netwerkprotocol dat zorgt voor een nauwkeurige tijdsynchronisatie tussen apparaten en netwerken. Nauwkeurige tijdwaarneming is van vitaal belang voor vele netwerkfuncties, zoals verificatie, logging en coördinatie tussen systemen.
 
-### Stratum en tijdbronnen
+### NTP-niveaus en tijdbronnen {#stratum-en-tijdbronnen}
 
 Het NTP-stratum geeft de plaats in de synchronisatiehiërarchie aan. Een primaire server met stratum 1 is verbonden met een referentieklok, zoals een GNSS-ontvanger. Een server die via NTP synchroniseert, meldt een stratum hoger dan zijn bron. Controleer ook tijdsverschil, vertraging en bronstatus. Het stratum meet de huidige klokafwijking niet. [NTPv4-specificatie](https://www.rfc-editor.org/rfc/rfc5905)
 
@@ -144,7 +144,7 @@ Deze architectuur biedt betere prestaties, schaalbaarheid en fouttolerantie voor
 
 Cloud computing heeft een revolutie teweeggebracht in de manier waarop organisaties gegevens en applicaties opslaan, verwerken en benaderen. Inzicht in cloudconcepten en connectiviteitsopties is cruciaal om de voordelen van cloudservices te benutten.
 
-### Vestiging vs. Datacenter op locatie vs. Colocatie
+### Vestiging, eigen rekencentrum en uitbestede huisvesting {#vestiging-vs-datacenter-op-locatie-vs-colocatie}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

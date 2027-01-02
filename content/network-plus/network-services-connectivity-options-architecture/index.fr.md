@@ -140,11 +140,11 @@ L'architecture "spine and leaf" est une solution évolutive et à large bande pa
 
 Cette architecture permet d'améliorer les performances, l'évolutivité et la tolérance aux pannes dans les environnements de centres de données.
 
-## Concepts du cloud et options de connectivité
+## Services en nuage et options de connectivité {#concepts-du-cloud-et-options-de-connectivité}
 
 L'informatique en nuage a révolutionné la manière dont les entreprises stockent, traitent et accèdent aux données et aux applications. Il est essentiel de comprendre les concepts de l'informatique en nuage et les options de connectivité pour tirer parti des avantages des services en nuage.
 
-### Succursale, centre de données sur site et colocation {#branch-office-vs-on-premises-datacenter-vs-colocation}
+### Succursale, centre de données sur site et hébergement chez un prestataire {#branch-office-vs-on-premises-datacenter-vs-colocation}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

@@ -84,7 +84,7 @@ Reverse DNS, znany również jako reverse lookup, to proces rozwiązywania adres
 
 **Network Time Protocol (NTP)** to protokół sieciowy, który zapewnia dokładną synchronizację czasu między urządzeniami i sieciami. Precyzyjna synchronizacja czasu jest niezbędna dla wielu funkcji sieciowych, w tym uwierzytelniania, rejestrowania i koordynacji między systemami.
 
-### Stratum i źródła czasu
+### Hierarchia źródeł czasu w NTP {#stratum-i-źródła-czasu}
 
 Warstwa NTP oznacza pozycję w hierarchii synchronizacji. Serwer warstwy 1 jest połączony z zegarem odniesienia, np. odbiornikiem GNSS. Serwer synchronizowany przez NTP zgłasza warstwę o jeden wyższą od źródła. Sprawdź też odchyłkę, opóźnienie i stan źródła. Warstwa nie jest miarą bieżącego błędu zegara. [Specyfikacja NTPv4](https://www.rfc-editor.org/rfc/rfc5905)
 
