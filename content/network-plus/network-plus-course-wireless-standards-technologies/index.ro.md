@@ -120,7 +120,7 @@ Ce canal alegi? Nivelurile măsurate ale semnalului și zgomotului descriu condi
 - [Comisia Federală pentru Comunicații din SUA (FCC)](https://www.fcc.gov/)
 - [Certificările Wi-Fi Alliance](https://www.wi-fi.org/)
 
-## Identifică rețeaua wireless și punctul de acces (obiectivul 2.3)
+## Identifică rețeaua fără fir și punctul de acces (obiectivul 2.3) {#identifică-rețeaua-wireless-și-punctul-de-acces-obiectivul-23}
 
 SSID este numele rețelei văzut de clienți. Un set extins de servicii permite mai multor puncte de acces să folosească același SSID, cu un BSSID diferit pe fiecare interfață radio. Rețele vecine independente pot reutiliza numele. Identifică punctul de acces folosind BSSID, canalul și inventarul controlerului. Același SSID nu dovedește o administrare comună.
 

@@ -39,7 +39,7 @@ IEEE ha pubblicato [802.11ac nel 2013](https://ieeexplore.ieee.org/document/7797
 
 ______
 
-## Frequenze, portata e legame di canale nelle reti wireless
+## Frequenze, portata e aggregazione dei canali nelle reti senza fili {#frequenze-portata-e-legame-di-canale-nelle-reti-wireless}
 
 Le reti wireless utilizzano diverse frequenze, ciascuna con caratteristiche uniche. Analizziamo le frequenze più comuni e il loro impatto sulla portata e sul channel bonding.
 
@@ -120,7 +120,7 @@ Quale canale scegliere? Le misure del segnale e del rumore descrivono la qualit�
 - [Commissione federale delle comunicazioni statunitense (FCC)](https://www.fcc.gov/)
 - [Certificazioni della Wi-Fi Alliance](https://www.wi-fi.org/)
 
-## Identificare rete wireless e punto di accesso (obiettivo 2.3)
+## Identificare la rete senza fili e il punto di accesso (obiettivo 2.3) {#identificare-rete-wireless-e-punto-di-accesso-obiettivo-23}
 
 L’SSID identifica la rete vista dai client. Un insieme di servizi esteso consente a più punti di accesso di condividere l’SSID con un BSSID distinto per interfaccia radio. Anche reti vicine indipendenti riusano lo stesso nome. Identifica il punto di accesso con BSSID, canale e inventario del controller. Lo stesso SSID non dimostra una gestione comune.
 
