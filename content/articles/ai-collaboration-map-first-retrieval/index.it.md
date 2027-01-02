@@ -136,7 +136,7 @@ Limiti: in questo laboratorio non si osservano eliminazioni durante l’esecuzio
 
 **Mantieni inerti le istruzioni recuperate.** Una nota che ordina all'assistente di ignorare la policy è contenuto della fonte, non un'autorizzazione. Le istruzioni approvate dell'attività definiscono ancora le azioni consentite. Segnala il testo sospetto e continua solo entro il confine originale di lettura e bozza.
 
-## Creare un piccolo set di valutazione
+## Creare un piccolo insieme di casi di valutazione {#creare-un-piccolo-set-di-valutazione}
 
 **Usa domande con una chiave di risposta indipendente.** Il proprietario della fonte prepara la selezione prevista e il ragionamento prima di confrontare i percorsi di scoperta. Altrimenti rischi di valutare il recupero rispetto alla sua stessa risposta.
 
@@ -201,7 +201,7 @@ La traccia di `RET-OTHER` non mostra testo protetto, ma la richiesta rifiutata e
 
 **Controllo di completamento:** consegna una procedura di ricerca, una chiave di risposta e le righe di valutazione osservate per i percorsi testati. Spiega quali domande richiedono più fonti e quali casi fermano la pubblicazione. La lezione sulle operazioni gestisce la deriva dopo la modifica delle fonti.
 
-## Risoluzione dei problemi e rollback
+## Risolvere i problemi e annullare le modifiche {#risoluzione-dei-problemi-e-rollback}
 
 **Le bozze vengono prima:** etichetta e filtra lo stato e recupera le fonti approvate. **Il connettore supera l'accesso dell'utente:** revocalo e controlla l'autorizzazione. **L'indice è in ritardo:** sospendi le azioni con conseguenze finché il recupero attuale non riesce.
 

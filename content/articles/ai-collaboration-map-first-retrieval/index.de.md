@@ -201,7 +201,7 @@ Das Protokoll für `RET-OTHER` zeigt keinen geschützten Text. Die verweigerte A
 
 **Abschlussprüfung:** Liefere ein Abrufverfahren, einen Antwortschlüssel und beobachtete Bewertungszeilen für die getesteten Routen. Erkläre, welche Fragen mehrere Quellen benötigen und welche Fälle die Veröffentlichung stoppen. Die Betriebslektion behandelt die Abweichung, nachdem sich diese Quellen geändert haben.
 
-## Fehlerbehebung und Rollback
+## Fehler beheben und Änderungen rückgängig machen {#fehlerbehebung-und-rollback}
 
 **Entwürfe haben Vorrang:** Status kennzeichnen und filtern, genehmigte Quellen abrufen. **Konnektor überschreitet Benutzerzugriff:** widerrufen und Autorisierung prüfen. **Index hinkt hinterher:** Folgenschwere Aktionen pausieren, bis der Live-Abruf gelingt.
 
