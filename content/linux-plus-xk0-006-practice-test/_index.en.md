@@ -1,6 +1,6 @@
 ---
 title: "CompTIA Linux+ XK0-006 Objective Review"
-description: "Check each CompTIA Linux+ XK0-006 objective with an original Linux administration scenario, answer explanation, and course crosswalk."
+description: "Review 29 CompTIA Linux+ XK0-006 objectives and practice recognizing the NetworkManager connection selector."
 genre: ["Linux administration", "CompTIA Linux+", "practice test"]
 tags: ["CompTIA Linux+", "XK0-006", "practice questions"]
 sitemap:

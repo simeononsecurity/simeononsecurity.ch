@@ -119,7 +119,7 @@ Use the [Linux+ practice test](/linux-plus-practice-test/) to find recall gaps. 
 
 The linked XK0-006 practice bank currently contains 61 questions. Treat it as recall practice, not proof that you covered every V8 objective. The five lessons are structured around the current domains, and the official objective PDF remains the topic checklist. Record a lab result or study note for each objective you mark complete.
 
-The [XK0-006 objective review](/linux-plus-xk0-006-practice-test/) adds one scenario for each of the 29 numbered objectives. Use its feedback to choose a lesson or lab check. The 61-question link above opens the general recall bank.
+The [XK0-006 objective review](/linux-plus-xk0-006-practice-test/) includes 30 scenarios across the 29 numbered objectives. The extra scenario asks you to identify the documented NetworkManager selector behind the likely study meaning of `nmconnect`. Use the feedback to choose a lesson or lab check. The 61-question link above opens the general recall bank.
 
 ## Final XK0-006 objective crosswalk
 

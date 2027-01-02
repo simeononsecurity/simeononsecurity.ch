@@ -92,11 +92,11 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [CompTIA Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 - [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/)
 - [General Security+ Practice Test](/security-plus-practice-test/)
-- [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/)
+- [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) includes a NetworkManager command recognition scenario.
 - [CompTIA Linux+ Practice Test](/linux-plus-practice-test/)
 - [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 - [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test/)
-- [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/)
+- [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) includes TCP relay and Bluetooth evidence scenarios.
 - [CompTIA PenTest+ Practice Test](/pentest-plus-practice-test/)
 - [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
 - [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test/)

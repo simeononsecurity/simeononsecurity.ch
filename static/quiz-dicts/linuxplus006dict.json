@@ -317,5 +317,16 @@
     },
     "correctanswer": "D",
     "reasoning": "XK0-006 objective 5.5 (Troubleshooting). The observations point first to the remote storage or its path. Compare another authorized client to distinguish a shared problem from a first-client problem."
+  },
+  {
+    "question": "The XK0-006 outline lists nmconnect under NetworkManager. Your lab asks for the documented terminal selector that opens the list of profiles for activation. Which tool should you record?",
+    "answers": {
+      "A": "nmtui-edit, which edits a connection profile",
+      "B": "nmcli connection show, which lists connection profiles",
+      "C": "nmtui-connect, also documented as nmtui connect",
+      "D": "nm-connection-editor, a graphical profile editor"
+    },
+    "correctanswer": "C",
+    "reasoning": "XK0-006 objective 1.4 (System Management). NetworkManager documents nmtui-connect and nmtui connect for selecting a connection to activate. Read nmconnect as the outline's study label and cite the upstream spelling for the lab command."
   }
 ]

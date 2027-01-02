@@ -33,7 +33,7 @@
     <a href="{{ $review.course_route | relURL }}#{{ $review.course_anchor }}">course crosswalk</a> to review the related lessons.</p>
   <p>These scenarios check decisions about authorization, evidence, controls and remediation. Track hands-on exam performance separately.</p>
   {{ else }}
-  <p>Work through one scenario for each of the {{ $review.objective_count }} numbered objectives in the
+  <p>{{ if gt (len $bank) $review.objective_count }}Work through {{ len $bank }} scenarios covering all {{ $review.objective_count }} numbered objectives{{ else }}Work through one scenario for each of the {{ $review.objective_count }} numbered objectives{{ end }} in the
     <a href="{{ $review.outline_url }}">{{ $review.outline_label }}</a>.
     Each answer shows an explanation and its objective number. Use the
     <a href="{{ $review.course_route | relURL }}#{{ $review.course_anchor }}">course crosswalk</a> to review missed topics and choose a lab exercise.</p>

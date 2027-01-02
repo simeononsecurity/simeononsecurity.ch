@@ -83,7 +83,11 @@ Per domain, ~40 concepts × 3 styles yield ~120 questions. Require at least 100 
 
 A short objective review uses one original scenario per numbered objective.
 The Linux+ XK0-006 review keeps its own route and bank beside the general
-Linux+ recall quiz. Treat the review as a diagnostic sample. Use the official
+Linux+ recall quiz. It adds a NetworkManager terminology scenario. The PenTest+
+PT0-003 defensive review adds two scenarios for classifying supplied tool
+records. Keep the extra scenarios after the objective set and keep
+`objective_count` equal to the number of objectives. Check the displayed bank
+total against the loaded JSON. Treat the review as a diagnostic sample. Use the official
 outline and course crosswalk for subordinate topics and hands-on tasks.
 
 Keep four plausible choices and one defensible answer. Include the exam code,
