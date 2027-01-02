@@ -110,7 +110,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Link-state-, distance-vector- en hybride routeringsprotocollen
 - Configuratie en gebruik van statische routering en standaardroutes
 
-### [QoS-wachtrijen, shaping en policing (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreedtebeheer-en-qos}
+### [QoS-wachtrijen, verkeersdosering en verkeersbegrenzing (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreedtebeheer-en-qos}
 
 - [Bereken de wachtrij bij een verkeerspiek en kies hoe je de snelheid begrenst (in het Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
@@ -159,7 +159,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Overzicht van SNMP (eenvoudig protocol voor netwerkbeheer)
 - Traps, OID's en MIB's gebruiken voor monitoring
 
-### [Netwerklogboeken en logging (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netwerklogboeken-en-logging}
+### [Gebeurtenissen vastleggen in netwerklogboeken (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#netwerklogboeken-en-logging}
 - Het belang van logboeken van netwerkapparaten
 - Logboekreviews en hun betekenis
 - Soorten logboeken: verkeerslogboeken, auditlogboeken, syslog
@@ -221,7 +221,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Standaardwachtwoorden wijzigen en wachtwoordcomplexiteit afdwingen
 - DHCP snooping toepassen en de standaard-VLAN wijzigen
 
-### [Patch- en firmwarebeheer (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--en-firmwarebeheer}
+### [Firmware en softwarecorrecties beheren (in het Engels)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--en-firmwarebeheer}
 - Het belang van patch- en firmwarebeheer voor netwerkbeveiliging
 - Aanbevolen werkwijzen voor patches en firmware-updates
 - Access control lists en rolgebaseerde toegang configureren

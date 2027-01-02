@@ -221,7 +221,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Canvi de les contrasenyes per defecte i aplicació de la complexitat de contrasenya
 - Implementació de DHCP snooping i canvi de la VLAN per defecte
 
-### [Gestió de pedaços i de firmware (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestió-de-pedaços-i-de-firmware}
+### [Actualitzacions i gestió del microprogramari (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestió-de-pedaços-i-de-firmware}
 - Importància de la gestió de pedaços i de firmware en la seguretat de xarxa
 - Bones pràctiques per gestionar pedaços i actualitzacions de firmware
 - Configuració de llistes de control d'accés i d'accés basat en rols

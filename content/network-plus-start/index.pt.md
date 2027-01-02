@@ -159,7 +159,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Visão geral do SNMP (Protocolo Simples de Gerenciamento de Rede)
 - Uso de traps, OIDs e MIBs para monitoramento
 
-### [Registros e registro de logs de rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#registros-e-registro-de-logs-de-rede}
+### [Registro de eventos da rede (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/) {#registros-e-registro-de-logs-de-rede}
 - Importância dos registros de dispositivos de rede
 - Revisões de logs e sua importância
 - Tipos de log: logs de tráfego, logs de auditoria, syslog
@@ -221,7 +221,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Alteração de senhas padrão e imposição de complexidade de senha
 - Implementação de DHCP snooping e alteração da VLAN padrão
 
-### [Gerenciamento de patches e firmware (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gerenciamento-de-patches-e-firmware}
+### [Atualizações de firmware e aplicação de correções (em inglês)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gerenciamento-de-patches-e-firmware}
 - Importância do gerenciamento de patches e firmware na segurança de rede
 - Boas práticas para gerenciar patches e atualizações de firmware
 - Configuração de listas de controle de acesso e acesso baseado em função
@@ -274,7 +274,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Solução de problemas comuns de cabo: atenuação, interferência, pinagem incorreta, portas defeituosas, aberto e curto e outros
 - Ferramentas essenciais para solução de problemas de cabo: alicate de crimpagem, punchdown tool, gerador de tom, testador de cabo e outras
 
-### [Ferramentas de rede, recuperação do gateway e vizinhos](/network-plus/network-plus-course-network-software-tools-commands/) {#ferramentas-e-comandos-de-software-de-rede}
+### [Ferramentas de rede, recuperação do dispositivo de saída e vizinhos](/network-plus/network-plus-course-network-software-tools-commands/) {#ferramentas-e-comandos-de-software-de-rede}
 - Exploração de ferramentas essenciais de software de rede: analisador de WiFi, analisador de protocolo, testador de velocidade de largura de banda e outros
 - Entendimento das ferramentas de linha de comando: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert e outras
 - Comandos básicos de plataforma de rede para solução de problemas: `show interface`, `show config`, `show route` e outros. Verifique a sintaxe do sistema operacional do dispositivo antes de executar o comando.
@@ -432,7 +432,7 @@ end
 copy running-config startup-config
 ```
 
-### Configuração base do switch
+### Configuração inicial do comutador {#configuração-base-do-switch}
 
 Insira este bloco compartilhado nos dois switches:
 

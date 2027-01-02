@@ -82,7 +82,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Explicarea diferitelor tipuri de conexiuni în rețelele de stocare
 - Discuție despre tehnologiile Fibre Channel, FCoE și iSCSI
 
-### [Concepte de cloud computing și infrastructură (în engleză)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#concepte-de-cloud-computing-și-infrastructură}
+### [Servicii de calcul în cloud și infrastructură (în engleză)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#concepte-de-cloud-computing-și-infrastructură}
 
 - Înțelegerea modelelor de implementare: public, privat, hibrid și comunitar
 - Explicarea modelelor de servicii: SaaS, IaaS, PaaS și DaaS
@@ -134,13 +134,13 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 [Verifică revenirea după un conflict de adrese IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
-### [Standarde și tehnologii wireless](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [Standarde și tehnologii fără fir](/network-plus/network-plus-course-wireless-standards-technologies/) {#standarde-și-tehnologii-wireless}
 
 - Explorarea diferitelor standarde 802.11: a, b, g, n, ac, ax
 - Frecvențe, rază de acoperire și agregare de canale în rețelele wireless
 - Prezentare generală a tipurilor de antene, a standardelor de criptare și a configurațiilor SSID
 
-### [Tehnologii celulare și comunicații wireless (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tehnologii-celulare-și-comunicații-wireless}
+### [Tehnologii celulare și comunicații fără fir (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tehnologii-celulare-și-comunicații-wireless}
 
 - Înțelegerea tehnologiilor celulare: CDMA, GSM, LTE, 3G, 4G, 5G
 - Explorarea conceptelor MIMO și MU-MIMO în comunicațiile wireless
@@ -221,14 +221,14 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Schimbarea parolelor implicite și aplicarea complexității parolelor
 - Implementarea DHCP snooping și schimbarea VLAN-ului implicit
 
-### [Administrarea patch-urilor și a firmware-ului (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#administrarea-patch-urilor-și-a-firmware-ului}
+### [Actualizări de firmware și corecții software (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#administrarea-patch-urilor-și-a-firmware-ului}
 - Importanța administrării patch-urilor și a firmware-ului în securitatea rețelei
 - Cele mai bune practici pentru administrarea patch-urilor și a actualizărilor de firmware
 - Configurarea listelor de control al accesului și a accesului bazat pe roluri
 - Înțelegerea regulilor de firewall și a refuzului implicit și explicit
 - Considerații și bune practici pentru securitatea wireless
 
-### [Securitatea wireless și accesul IoT](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [Securitatea rețelelor fără fir și accesul IoT](/network-plus/network-plus-course-wireless-security-iot-access/) {#securitatea-wireless-și-accesul-iot}
 - Implementarea filtrării MAC și a plasării corecte a antenelor
 - Setarea nivelurilor de putere potrivite pentru rețelele wireless
 - Configurarea izolării clienților wireless și a izolării rețelei pentru oaspeți
@@ -274,7 +274,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Depanarea problemelor comune de cablare: atenuare, interferență, pinout incorect, porturi defecte, circuit deschis sau scurt și altele
 - Instrumente esențiale pentru depanarea cablurilor: clește de sertizat, instrument de impact, generator de ton, tester de cabluri și altele
 
-### [Instrumente de rețea, refacerea gateway-ului și vecini](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
+### [Instrumente de rețea, refacerea porții de acces și vecinii de rețea](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
 - Explorarea instrumentelor software esențiale de rețea: analizor WiFi, analizor de protocol, tester de viteză a lățimii de bandă și altele
 - Înțelegerea instrumentelor din linia de comandă: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert și altele
 - Comenzi de bază ale platformelor de rețea pentru depanare: `show interface`, `show config`, `show route` și altele. Verifică sintaxa pentru sistemul de operare al dispozitivului înainte de a executa comanda.

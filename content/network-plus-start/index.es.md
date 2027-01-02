@@ -221,7 +221,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - Cambio de las contraseñas predeterminadas y aplicación de la complejidad de contraseñas
 - Implementación de DHCP snooping y cambio de la VLAN predeterminada
 
-### [Gestión de parches y firmware (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestión-de-parches-y-firmware}
+### [Actualizaciones del firmware y aplicación de parches (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestión-de-parches-y-firmware}
 - Importancia de la gestión de parches y firmware en la seguridad de red
 - Buenas prácticas para gestionar parches y actualizaciones de firmware
 - Configuración de listas de control de acceso y acceso basado en roles

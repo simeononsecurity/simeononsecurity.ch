@@ -110,7 +110,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 - Link-State-, Distance-Vector- und hybride Routingprotokolle erklären
 - Konfiguration und Nutzung von statischem Routing und Standardrouten
 
-### [QoS-Warteschlangen, Shaping und Policing (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreitenmanagement-und-qos}
+### [QoS-Warteschlangen, Verkehrsformung und Ratenkontrolle (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#bandbreitenmanagement-und-qos}
 
 - [Warteschlange bei einer Lastspitze berechnen und die Ratenbegrenzung wählen (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
@@ -151,7 +151,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 
 {{< figure src="network-performance-monitoring.webp" alt="Ein Bild eines Network Operations Center (NOC) mit mehreren Bildschirmen, die Leistungskennzahlen in Echtzeit, Protokolle und Daten von Umgebungssensoren zeigen. Techniker überwachen und steuern die Netzwerkleistung und bearbeiten auftretende Probleme. Das NOC ist gut organisiert und mit modernen Überwachungswerkzeugen ausgestattet." caption="Netzwerkleistung optimieren: im Network Operations Center (NOC)." >}}
 
-### [Leistungsüberwachung und -management (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#leistungsüberwachung-und--management}
+### [Netzwerkleistung überwachen und steuern (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) {#leistungsüberwachung-und--management}
 - Einführung in Leistungskennzahlen und Sensoren
 - Leistungskennzahlen von Geräten und Gehäusen verstehen
 - Temperatur, CPU-Auslastung und Speicher überwachen
@@ -221,7 +221,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 - Standardpasswörter ändern und Passwortkomplexität erzwingen
 - DHCP Snooping umsetzen und das Standard-VLAN ändern
 
-### [Patch- und Firmware-Management (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--und-firmware-management}
+### [Korrekturen und Firmware-Aktualisierungen verwalten (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#patch--und-firmware-management}
 - Bedeutung von Patch- und Firmware-Management für die Netzwerksicherheit
 - Bewährte Verfahren für Patches und Firmware-Updates
 - Zugriffskontrolllisten und rollenbasierte Zugriffe konfigurieren

@@ -82,7 +82,7 @@ Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.fi
 - Explication des différents types de connexion dans les réseaux de stockage
 - Présentation des technologies Fibre Channel, FCoE et iSCSI
 
-### [Informatique cloud et concepts d'infrastructure (en anglais)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#informatique-cloud-et-concepts-d}
+### [Informatique en nuage et infrastructure (en anglais)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#informatique-cloud-et-concepts-d}
 
 - Compréhension des modèles de déploiement : public, privé, hybride et communautaire
 - Explication des modèles de service : SaaS, IaaS, PaaS et DaaS

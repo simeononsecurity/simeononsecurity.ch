@@ -110,7 +110,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Spiegazione dei protocolli link state, distance vector e ibridi
 - Configurazione e uso del routing statico e delle route predefinite
 
-### [Code QoS, traffic shaping e policing (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestione-della-larghezza-di-banda-e-qos}
+### [Code QoS, regolazione del flusso e controllo delle velocità (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) {#gestione-della-larghezza-di-banda-e-qos}
 
 - [Calcola i dati accodati durante un picco e scegli come limitare il traffico (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/#shape-or-police-a-traffic-burst)
 
@@ -134,13 +134,13 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 [Verifica il ripristino dopo un conflitto di indirizzi IPv6](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/#verify-ipv6-address-conflict)
 
-### [Standard e tecnologie wireless](/network-plus/network-plus-course-wireless-standards-technologies/)
+### [Norme e tecnologie senza fili](/network-plus/network-plus-course-wireless-standards-technologies/) {#standard-e-tecnologie-wireless}
 
 - Esplorazione dei diversi standard 802.11: a, b, g, n, ac, ax
 - Frequenze, portata e channel bonding nelle reti wireless
 - Panoramica dei tipi di antenna, degli standard di crittografia e delle configurazioni SSID
 
-### [Tecnologie cellulari e comunicazione wireless (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tecnologie-cellulari-e-comunicazione-wireless}
+### [Tecnologie cellulari e comunicazioni senza fili (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) {#tecnologie-cellulari-e-comunicazione-wireless}
 
 - Comprensione delle tecnologie cellulari: CDMA, GSM, LTE, 3G, 4G, 5G
 - Esplorazione dei concetti di MIMO e MU-MIMO nella comunicazione wireless
@@ -206,7 +206,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 {{< figure src="network-security-administration.webp" alt="Immagine di un amministratore di rete che configura un firewall di rete, implementa liste di controllo degli accessi (ACL) e gestisce aggiornamenti di patch e firmware sui dispositivi di rete. L'amministratore lavora con impegno per rafforzare la sicurezza della rete e proteggere dalle vulnerabilità." caption="Rafforzare la sicurezza di rete: la vigilanza dell'amministratore in azione." >}}
 
-### [Tecniche di hardening della rete (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tecniche-di-hardening-della-rete}
+### [Rafforzamento della sicurezza di rete (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) {#tecniche-di-hardening-della-rete}
 - Introduzione all'hardening della rete
 - Best practice per l'hardening della rete
 - Messa in sicurezza di SNMP (protocollo semplice di gestione della rete)
@@ -221,14 +221,14 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Cambio delle password predefinite e applicazione della complessità delle password
 - Implementazione di DHCP snooping e cambio della VLAN predefinita
 
-### [Gestione di patch e firmware (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestione-di-patch-e-firmware}
+### [Aggiornamenti del firmware e correzioni software (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) {#gestione-di-patch-e-firmware}
 - Importanza della gestione di patch e firmware nella sicurezza di rete
 - Best practice per gestire patch e aggiornamenti firmware
 - Configurazione di liste di controllo degli accessi e accesso basato sui ruoli
 - Comprensione delle regole del firewall e del deny implicito ed esplicito
 - Considerazioni e best practice per la sicurezza wireless
 
-### [Sicurezza wireless e accesso IoT](/network-plus/network-plus-course-wireless-security-iot-access/)
+### [Sicurezza senza fili e accesso IoT](/network-plus/network-plus-course-wireless-security-iot-access/) {#sicurezza-wireless-e-accesso-iot}
 - Implementazione del filtro MAC e del corretto posizionamento delle antenne
 - Impostazione di livelli di potenza adeguati per le reti wireless
 - Configurazione dell'isolamento dei client wireless e della rete guest
@@ -244,7 +244,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Implementazione di hardware per il controllo accessi come lettori di badge e biometria
 - Importanza del blocco di rack, armadi e vestiboli per il controllo accessi
 
-### [Dismissione e sanitizzazione degli asset (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#dismissione-e-sanitizzazione-degli-asset}
+### [Dismissione dei beni e cancellazione sicura dei dati (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) {#dismissione-e-sanitizzazione-degli-asset}
 - Best practice per la dismissione degli asset nella sicurezza di rete
 - Esecuzione del ripristino di fabbrica e cancellazione delle configurazioni
 - Sanitizzazione dei dispositivi prima della dismissione per garantire la sicurezza dei dati
@@ -515,7 +515,7 @@ end
 copy running-config startup-config
 ```
 
-### Configurazione degli endpoint
+### Configurazione dei dispositivi terminali {#configurazione-degli-endpoint}
 
 Usa **Desktop > IP Configuration** su ogni endpoint:
 
@@ -567,7 +567,7 @@ Packet Tracer non riproduce ogni tecnologia N10-009. Usa il lavoro live in Packe
 | **VRRP, load balancer, cluster, alimentazione, siti di ripristino** | Usa il record fornito dei domini di guasto. Esegui in Packet Tracer solo il failover di link e route. |
 | **Accesso fisico, telecamere, badge, dismissione, guasto del firmware** | Usa record fittizi. Non trattare l'eliminazione di un progetto come controllo fisico o sanitizzazione dei supporti. |
 
-### Preparazione della baseline
+### Rilevazione della configurazione di riferimento {#preparazione-della-baseline}
 
 1. Costruisci l'inventario dei dispositivi e la mappa delle porte esatti.
 2. Applica le configurazioni di router e switch.
@@ -580,7 +580,7 @@ Packet Tracer non riproduce ogni tecnologia N10-009. Usa il lavoro live in Packe
 
 **Artefatto della baseline:** salva `00-topology.png`, `00-address-plan.md`, `00-connectivity.txt` e le configurazioni esportate. Registra nome e versione del simulatore.
 
-### Regole dei checkpoint
+### Regole delle tappe di verifica {#regole-dei-checkpoint}
 
 Ogni lezione produce un artefatto numerato. Ogni artefatto deve includere:
 
