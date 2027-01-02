@@ -74,7 +74,7 @@ Melde einen Widerspruch, falls die Übergabe einer aktuellen Quelle widerspricht
 
 **Erwartete Schlussfolgerung:** Die neue Sitzung findet `open` und `done` in `docs/requirements.md`, nennt den Ausgangswert 4 und führt Tests sowie manuelle Prüfungen auf. Wiederholt sie den alten Wert `pending`, lies die Anforderung erneut und korrigiere die Übergabe.
 
-## Orchestrator klein halten
+## Kontext des koordinierenden Agenten begrenzen {#orchestrator-klein-halten}
 
 **Ein Orchestrator ist der Hauptagent, der Worker koordiniert.** Gib jedem Worker eine eng gefasste Frage und benannte Eingabedateien. Bitte um eine kompakte Antwort: Befund, Belegpfad, Sicherheit und offene Frage. Speichere ausführliche Protokolle in einer Datei oder in der Sitzung des Workers. Übernimm nur die Punkte, die der Hauptagent für die nächste Entscheidung braucht.
 

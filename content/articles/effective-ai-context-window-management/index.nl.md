@@ -74,7 +74,7 @@ Meld het conflict als de overdracht afwijkt van een huidige bron.
 
 **Verwacht redeneren:** de nieuwe sessie vindt `open` en `done` in `docs/requirements.md`, noemt de beginwaarde 4 en wijst op tests en handmatige controles. Herhaalt de sessie de oude waarde `pending`, lees dan de eis opnieuw en corrigeer de overdracht.
 
-## Houd de orchestrator klein
+## Beperk de context van de hoofdagent {#houd-de-orchestrator-klein}
 
 **Een orchestrator is de hoofdagent die workers coördineert.** Geef elke worker een afgebakende vraag en benoemde invoerbestanden. Vraag om een kort resultaat: bevinding, bewijsbestand, zekerheid en onopgelost punt. Bewaar gedetailleerde logs in een bestand of in de workersessie. Neem alleen mee wat de hoofdagent nodig heeft voor de volgende beslissing.
 
