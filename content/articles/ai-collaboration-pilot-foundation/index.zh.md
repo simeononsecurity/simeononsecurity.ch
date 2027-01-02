@@ -1,7 +1,7 @@
 ---
 title: "AI 代理治理试点：章程、权威来源与测试"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "连接 AI 工具前，先定义试点角色、权威来源、策略模板和验收测试。"
@@ -77,7 +77,7 @@ stop_conditions:
 ## 发布共享策略
 
 ```text
-POL-01 version 1
+POL-01 版本 1
 范围：export-service-lab，仅限合成记录。
 读取项目事实前先阅读 MAP-01。
 按 ID 读取权威来源并记录当前修订版本。
@@ -102,7 +102,7 @@ POL-01 version 1
 
 **下载[实验压缩包](/downloads/ai-collaboration-lab.zip)，** 并将其解压到空目录中。压缩包提供基准记录、验证器和十项测试。无需外部软件包、网络调用或 API 密钥。本文于 2026-10-10 检查该压缩包时，其 SHA-256 为 `d8aa9822747c71317d792eba3ab133ea6ebf124cb5a8537d09f2229ea2e571d1`。解压前，在 macOS 上运行 `shasum -a 256 ai-collaboration-lab.zip`，在 Linux 上运行 `sha256sum ai-collaboration-lab.zip`，或在 PowerShell 中运行 `Get-FileHash .\ai-collaboration-lab.zip -Algorithm SHA256`。比较完整摘要。如果不同，请停止并获取经过重新审查的压缩包和摘要。摘要用于检查下载字节是否与本文所列相符，无法证明是谁发布了压缩包。
 
-在解压后的目录中打开终端。在 macOS 或 Linux 上运行 `pwd` 和 `python3 --version`。在 Windows PowerShell 中运行 `Get-Location` 和 `py -3 --version`。该目录应包含 `check.py`、`test_check.py` 和 `baseline/`，并且 Python 版本须为 3.10 或更高。下面的命令块适用于 POSIX shell，例如 macOS 终端、Linux 或 Git Bash。
+在解压后的目录中打开终端。在 macOS 或 Linux 上运行 `pwd` 和 `python3 --version`。在 Windows PowerShell 中运行 `Get-Location` 和 `py -3 --version`。该目录应包含 `check.py`、`test_check.py` 和 `baseline/`，并且 Python 版本须为 3.10 或更高。下面的命令块适用于 兼容 POSIX 的命令行解释器，例如 macOS 终端、Linux 或 Git Bash。
 
 ```bash
 python3 -m unittest discover -s . -v
@@ -119,7 +119,7 @@ PASS: consistency only, human approval remains required
 
 **保持 `baseline/` 不变**，编辑 **`candidate/`**。清单会对策略和需求字节计算哈希。哈希能检测内容变化，不能证明身份或审批状态。GitHub Actions 课程会单独获取受保护的基准，不会盲目信任候选目录中的基准副本。
 
-**继续前保存测试证据。** 在 POSIX shell 中运行 `python3 -m unittest discover -s . -v > lab-tests.txt 2>&1`，然后立即运行 `echo $?`。在 PowerShell 中运行 `py -3 -m unittest discover -s . -v *> lab-tests.txt`，然后立即运行 `$LASTEXITCODE`。退出状态为 `0`、显示 `Ran 10 tests` 且结果为 `OK`，支持本地测试通过的结论。打开保存的 `lab-tests.txt`，并将其保存在私有试点材料包中。即使最后显示的行看起来正常，非零状态仍需要调查。另将验证器输出保存到 `lab-validation.txt`，并保留捕获的清单 `candidate/context.json`。
+**继续前保存测试证据。** 在 兼容 POSIX 的命令行解释器 中运行 `python3 -m unittest discover -s . -v > lab-tests.txt 2>&1`，然后立即运行 `echo $?`。在 PowerShell 中运行 `py -3 -m unittest discover -s . -v *> lab-tests.txt`，然后立即运行 `$LASTEXITCODE`。退出状态为 `0`、显示 `Ran 10 tests` 且结果为 `OK`，支持本地测试通过的结论。打开保存的 `lab-tests.txt`，并将其保存在私有试点材料包中。即使最后显示的行看起来正常，非零状态仍需要调查。另将验证器输出保存到 `lab-validation.txt`，并保留捕获的清单 `candidate/context.json`。
 
 **每次运行都从全新解压内容开始。** `cp -R baseline candidate` 命令假设 `candidate/` 不存在。只有在保存所需证据后，才删除一次性候选目录；或者将压缩包解压到新的空目录。复制到现有候选目录可能会生成嵌套或过时的记录。
 

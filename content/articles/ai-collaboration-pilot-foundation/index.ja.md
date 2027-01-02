@@ -1,7 +1,7 @@
 ---
 title: "AIエージェントガバナンスパイロット: 憲章、権限、テスト"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "AIツールを接続する前に、パイロットの役割、権威ある情報源、ポリシーテンプレート、受け入れテストを定義します。"
@@ -77,7 +77,7 @@ stop_conditions:
 ## 共有ポリシーを公開する
 
 ```text
-POL-01 version 1
+POL-01 バージョン 1
 範囲: export-service-lab、合成レコードのみ。
 プロジェクト情報を取得する前に MAP-01 を読みます。
 正式な情報源を ID で読み、現在の改訂番号を記録します。
@@ -102,7 +102,7 @@ PROP-042 を製品責任者と運用責任者にレビューしてもらいま�
 
 **[ラボアーカイブ](/downloads/ai-collaboration-lab.zip)をダウンロード**し、空のディレクトリに展開します。ベースラインレコード、バリデーター、10個のテストが含まれます。外部パッケージ、ネットワーク呼び出し、APIキーは必要ありません。
 
-展開したディレクトリでターミナルを開きます。macOSまたはLinuxでは `pwd` と `python3 --version` を実行します。Windows PowerShellでは `Get-Location` と `py -3 --version` を実行します。ディレクトリには `check.py`、`test_check.py`、`baseline/` があり、Pythonは3.10以降を示す必要があります。以下のコマンドブロックは、macOS Terminal、Linux、Git BashなどのPOSIXシェルを使用します。
+展開したディレクトリでターミナルを開きます。macOSまたはLinuxでは `pwd` と `python3 --version` を実行します。Windows PowerShellでは `Get-Location` と `py -3 --version` を実行します。ディレクトリには `check.py`、`test_check.py`、`baseline/` があり、Pythonは3.10以降を示す必要があります。以下のコマンドブロックは、macOSのターミナル、Linux、Git BashなどのPOSIXシェルを使用します。
 
 ```bash
 python3 -m unittest discover -s . -v

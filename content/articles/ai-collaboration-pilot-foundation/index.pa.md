@@ -1,7 +1,7 @@
 ---
 title: "AI ਏਜੰਟ ਗਵਰਨੈਂਸ ਪਾਇਲਟ: ਚਾਰਟਰ, ਅਧਿਕਾਰ ਅਤੇ ਟੈਸਟ"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "AI ਟੂਲ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਪਾਇਲਟ ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ, ਅਧਿਕਾਰਤ ਸਰੋਤ, ਨੀਤੀ ਟੈਂਪਲੇਟ ਅਤੇ ਸਵੀਕ੍ਰਿਤੀ ਟੈਸਟ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ।"
@@ -77,7 +77,7 @@ stop_conditions:
 ## ਸਾਂਝੀ ਨੀਤੀ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ
 
 ```text
-POL-01 version 1
+POL-01 ਵਰਜਨ 1
 ਦਾਇਰਾ: export-service-lab, ਸਿਰਫ਼ ਕ੍ਰਿਤ੍ਰਿਮ ਰਿਕਾਰਡ।
 ਪ੍ਰੋਜੈਕਟ ਤੱਥ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ MAP-01 ਪੜ੍ਹੋ।
 ਅਧਿਕਾਰਤ ਸਰੋਤਾਂ ਨੂੰ ID ਰਾਹੀਂ ਪੜ੍ਹੋ ਅਤੇ ਮੌਜੂਦਾ ਰਿਵਿਜ਼ਨ ਦਰਜ ਕਰੋ।
@@ -102,7 +102,7 @@ PROP-042 ਲਈ ਉਤਪਾਦ ਅਤੇ ਓਪਰੇਸ਼ਨ ਮਾਲਕ ਦ
 
 **[ਲੈਬ ਅਭਿਲੇਖ ਡਾਊਨਲੋਡ ਕਰੋ](/downloads/ai-collaboration-lab.zip)** ਅਤੇ ਇਸਨੂੰ ਖਾਲੀ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਖੋਲ੍ਹੋ। ਇਸ ਵਿੱਚ ਆਧਾਰ ਰਿਕਾਰਡ, ਜਾਂਚਕ ਅਤੇ ਦਸ ਟੈਸਟ ਹਨ। ਬਾਹਰੀ ਪੈਕੇਜ, ਨੈੱਟਵਰਕ ਕਾਲ ਜਾਂ API ਕੁੰਜੀ ਦੀ ਲੋੜ ਨਹੀਂ। 2026-10-10 ਨੂੰ ਇਸ ਪਾਠ ਦੀ ਜਾਂਚ ਵੇਲੇ ਅਭਿਲੇਖ ਦਾ SHA-256 `d8aa9822747c71317d792eba3ab133ea6ebf124cb5a8537d09f2229ea2e571d1` ਸੀ। ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ macOS ਉੱਤੇ `shasum -a 256 ai-collaboration-lab.zip`, Linux ਉੱਤੇ `sha256sum ai-collaboration-lab.zip`, ਜਾਂ PowerShell ਵਿੱਚ `Get-FileHash .\ai-collaboration-lab.zip -Algorithm SHA256` ਚਲਾਓ। ਪੂਰੇ ਡਾਈਜੈਸਟ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਜੇ ਇਹ ਵੱਖਰਾ ਹੋਵੇ, ਤਾਂ ਰੁਕੋ ਅਤੇ ਨਵਾਂ ਸਮੀਖਿਆ ਕੀਤਾ ਅਭਿਲੇਖ ਤੇ ਡਾਈਜੈਸਟ ਲਵੋ। ਡਾਈਜੈਸਟ ਡਾਊਨਲੋਡ ਕੀਤੇ ਬਾਈਟਾਂ ਦੀ ਇਸ ਪਾਠ ਨਾਲ ਤੁਲਨਾ ਕਰਦਾ ਹੈ। ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਅਭਿਲੇਖ ਕਿਸ ਨੇ ਪ੍ਰਕਾਸ਼ਿਤ ਕੀਤਾ।
 
-ਖੋਲ੍ਹੀ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਟਰਮੀਨਲ ਚਲਾਓ। macOS ਜਾਂ Linux ਉੱਤੇ `pwd` ਅਤੇ `python3 --version` ਵਰਤੋ। Windows PowerShell ਉੱਤੇ `Get-Location` ਅਤੇ `py -3 --version` ਵਰਤੋ। ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ `check.py`, `test_check.py` ਅਤੇ `baseline/` ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ, ਅਤੇ Python ਦਾ ਵਰਜਨ 3.10 ਜਾਂ ਨਵਾਂ ਹੋਵੇ। ਹੇਠਾਂ ਦਿੱਤੇ ਕਮਾਂਡ ਬਲਾਕ ਲਈ POSIX ਸ਼ੈੱਲ, ਜਿਵੇਂ macOS Terminal, Linux ਜਾਂ Git Bash, ਵਰਤੋ।
+ਖੋਲ੍ਹੀ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਟਰਮੀਨਲ ਚਲਾਓ। macOS ਜਾਂ Linux ਉੱਤੇ `pwd` ਅਤੇ `python3 --version` ਵਰਤੋ। Windows PowerShell ਉੱਤੇ `Get-Location` ਅਤੇ `py -3 --version` ਵਰਤੋ। ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ `check.py`, `test_check.py` ਅਤੇ `baseline/` ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ, ਅਤੇ Python ਦਾ ਵਰਜਨ 3.10 ਜਾਂ ਨਵਾਂ ਹੋਵੇ। ਹੇਠਾਂ ਦਿੱਤੇ ਕਮਾਂਡ ਬਲਾਕ ਲਈ POSIX ਸ਼ੈੱਲ, ਜਿਵੇਂ macOS ਦਾ ਟਰਮੀਨਲ, Linux ਜਾਂ Git Bash, ਵਰਤੋ।
 
 ```bash
 python3 -m unittest discover -s . -v

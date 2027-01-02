@@ -1,7 +1,7 @@
 ---
 title: "مشروع تجريبي لحوكمة وكلاء الذكاء الاصطناعي: الميثاق والمصادر المرجعية والاختبارات"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "حدّد أدوار المشروع التجريبي والمصادر المرجعية وقوالب السياسات واختبارات القبول قبل ربط أدوات الذكاء الاصطناعي."
@@ -77,7 +77,7 @@ stop_conditions:
 ## انشر السياسة المشتركة
 
 ```text
-POL-01 version 1
+الإصدار 1 من POL-01
 النطاق: export-service-lab، سجلات اصطناعية فقط.
 اقرأ MAP-01 قبل جلب معلومات المشروع.
 اقرأ المصادر المرجعية بمعرّفاتها وسجّل المراجعات الحالية.
@@ -102,7 +102,7 @@ POL-01 version 1
 
 **نزّل [أرشيف المختبر](/downloads/ai-collaboration-lab.zip)** واستخرجه في دليل فارغ. يوفر سجلات أساسية ومدققا وعشرة اختبارات. لا يحتاج إلى حزم خارجية أو اتصال بالشبكة أو مفاتيح API.
 
-افتح طرفية في الدليل المستخرج. على macOS أو Linux شغّل `pwd` و`python3 --version`. على Windows PowerShell شغّل `Get-Location` و`py -3 --version`. يجب أن يحتوي الدليل على `check.py` و`test_check.py` و`baseline/`، ويجب أن يبلغ Python عن الإصدار 3.10 أو أحدث. يستخدم مقطع الأوامر أدناه صدفة POSIX مثل macOS Terminal أو Linux أو Git Bash.
+افتح طرفية في الدليل المستخرج. على macOS أو Linux شغّل `pwd` و`python3 --version`. على Windows PowerShell شغّل `Get-Location` و`py -3 --version`. يجب أن يحتوي الدليل على `check.py` و`test_check.py` و`baseline/`، ويجب أن يبلغ Python عن الإصدار 3.10 أو أحدث. يستخدم مقطع الأوامر أدناه صدفة POSIX مثل طرفية macOS أو Linux أو Git Bash.
 
 ```bash
 python3 -m unittest discover -s . -v
