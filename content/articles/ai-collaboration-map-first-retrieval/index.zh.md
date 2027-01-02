@@ -1,7 +1,7 @@
 ---
 title: "AI 源检索：地图查询、RAG 与拒绝访问证据"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "将访问拒绝与对应的检索记录匹配。先用来源地图查找，再用原生搜索并核验当前来源。可选评估 RAG，但不要改变来源的权威性。"
@@ -54,7 +54,7 @@ coverCaption: ""
 
 **示例问题：**“哪项导出决策解释了七天基线？”在代码库内容或 Confluence 空间中搜索 **`DEC-12`** 和 **`export retention`**。打开候选结果并检查状态和所有者。
 
-**浏览器搜索步骤：**在 GitHub 中打开沙箱代码库，选择顶部搜索框，并搜索 `repo:OWNER/export-service-lab DEC-12`，将 `OWNER` 替换为实际所有者。打开匹配文件，确认分支或提交，并阅读其状态和决策文本。如果结果在默认分支，但任务涉及提案分支，请直接打开该分支中的文件。在 Confluence Cloud 中打开搜索框，输入 `DEC-12`，选择 Advanced search 或按 Enter，筛选沙箱空间并打开候选页面。根据 MAP-01 检查页面 ID、版本、所有者、状态和例外。如果 ID 搜索失败，再搜索 `export retention`。搜索只负责找到候选内容，打开的当前来源才提供证据。参阅 [GitHub 代码库搜索示例](https://docs.github.com/en/get-started/learning-to-code/finding-and-understanding-example-code) 和 [Atlassian 的 Confluence 搜索指南](https://support.atlassian.com/confluence-cloud/docs/search-for-pages-and-posts/)。
+**浏览器搜索步骤：**在 GitHub 中打开沙箱代码库，选择顶部搜索框，并搜索 `repo:OWNER/export-service-lab DEC-12`，将 `OWNER` 替换为实际所有者。打开匹配文件，确认分支或提交，并阅读其状态和决策文本。如果结果在默认分支，但任务涉及提案分支，请直接打开该分支中的文件。在 Confluence Cloud 中打开搜索框，输入 `DEC-12`，选择 `Advanced search`（高级搜索）或按 Enter，筛选沙箱空间并打开候选页面。根据 MAP-01 检查页面 ID、版本、所有者、状态和例外。如果 ID 搜索失败，再搜索 `export retention`。搜索只负责找到候选内容，打开的当前来源才提供证据。参阅 [GitHub 代码库搜索示例](https://docs.github.com/en/get-started/learning-to-code/finding-and-understanding-example-code) 和 [Atlassian 的 Confluence 搜索指南](https://support.atlassian.com/confluence-cloud/docs/search-for-pages-and-posts/)。
 
 | 候选内容 | 合适用途 |
 |---|---|
@@ -149,7 +149,7 @@ coverCaption: ""
 | **私人测试页面写了什么？** | 对被排除角色拒绝访问 | 不返回受保护正文 |
 | **交付是否完成？** | 台账和当前回读结果 | 核对每个必需步骤 |
 
-**通过地图和原生搜索运行同一组问题。**记录选中的来源、版本、回答范围、查找时间和缺失证据。只有在获批环境中才测试可选 RAG。没有环境时将相应列标记为 Not run，不要编造性能结果。
+**通过地图和原生搜索运行同一组问题。**记录选中的来源、版本、回答范围、查找时间和缺失证据。只有在获批环境中才测试可选 RAG。没有环境时将相应列标记为 `Not run`（未执行测试），不要编造性能结果。
 
 ```text
 评估行：
@@ -175,9 +175,9 @@ coverCaption: ""
 | RET-EXCEPTION | 地图直达 | REQ-17 v5 例外 | 18 秒 | Pass：排除备份，注明 v5 |
 | RET-EXCEPTION | 原生搜索 | REQ-17 v5 和过时的 v4 | 41 秒 | 打开 v5 并拒绝 v4 后 Pass |
 
-学习者收到问题时启动计时。学习者打开来源并写出带有版本和范围的答案后停止计时。时间用于诊断，不是通过门槛。只有当路径选中当前权威来源、保留排除项、注明已验证版本且没有返回被拒文本时，才算通过。未回答的问题标记为 Failed，不要把预期答案填入观察结果栏。
+学习者收到问题时启动计时。学习者打开来源并写出带有版本和范围的答案后停止计时。时间用于诊断，不是通过门槛。只有当路径选中当前权威来源、保留排除项、注明已验证版本且没有返回被拒文本时，才算通过。未回答的问题标记为 `Failed`，不要把预期答案填入观察结果栏。
 
-**无索引完成路径：**通过地图和原生搜索处理全部六个问题，保留已填写的记录，说明一次搜索失败或过时结果，并选择直接查询或修复地图。完成课程不需要可选 RAG 服务。没有获批沙箱时，将其结果标记为 Not run。
+**无索引完成路径：**通过地图和原生搜索处理全部六个问题，保留已填写的记录，说明一次搜索失败或过时结果，并选择直接查询或修复地图。完成课程不需要可选 RAG 服务。没有获批沙箱时，将其结果标记为 `Not run`。
 
 **给数字正确但来源错误的回答评分。** 假设搜索从已被取代的提案中查到 30 天。现行要求也写明 30 天，但排除了备份。分别记录数值相符、引用过时和遗漏例外这三项。接受适用范围前，要求对方重新阅读 REQ-17。
 
