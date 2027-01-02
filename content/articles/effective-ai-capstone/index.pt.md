@@ -1,10 +1,10 @@
 ---
-title: "Projeto final de IA: verificar contagens e erros JSON"
+title: "Projeto final do fluxo com IA: verifique contagens e tipos JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Crie um relatório JSON. Verifique a contagem de novos estados, compare as saídas de texto e JSON e entregue os resultados."
+description: "Crie um relatório JSON. Verifique as contagens, os tipos, os erros e a entrega a uma nova sessão."
 genre: ["Inteligência artificial", "Engenharia de software", "Educação"]
 tags: ["projeto final de fluxo de trabalho com IA", "projeto de agente de programação", "verificação de tarefas com IA", "AGENTS.md", "prática de MCP", "transferência de agente"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Um relatório com `total` 3, `open` 1 e `done` 2 soma corretamente, mas atribui registros ao estado errado. Registre uma falha na contagem por estado e examine a lógica de agrupamento. Mantenha o arquivo inicial `tasks.json` intacto.
+
+### Verifique os tipos das contagens JSON {#verify-json-count-types}
+
+**Compare três relatórios com a mesma entrada.** Use as três tarefas de `extra-status.json` acima. Os três relatórios são legíveis como JSON. Qual atende ao requisito de contagens numéricas?
+
+**Relatório A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Relatório B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Relatório C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Aceite o relatório A.** Em B, `true` é um valor booleano. Em C, `"2"` é uma cadeia de caracteres. Leia sua saída e verifique se `total` e cada contagem em `by_status` são inteiros com o valor esperado. Registre um erro de tipo mesmo quando a linguagem considera os valores iguais.
+
+[Tipos de valores JSON no RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Fase 7: Transferência para uma nova sessão
 

@@ -1,7 +1,7 @@
 ---
 title: "Practical AI Workflow Course: Coding, Testing, and Handoffs"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Use ChatGPT and coding agents to scope a task, test an edit in a local lab, and verify a fresh-session handoff against the source and output."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delegate to Agents](/articles/effective-ai-agent-delegation/) | One independent worker report and one integration note |
 | **10** | [Run Bounded Goal Loops](/articles/effective-ai-bounded-agent-loops/) | Retry contract and failure handoff · [Check which command returned success](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Evaluate Specialized Agents](/articles/effective-ai-specialized-agent-evaluation/) | Optional access worksheet and pilot decision |
-| **12** | [Complete the Capstone](/articles/effective-ai-capstone/) | Verified JSON report and fresh handoff · [Test a status absent from the starter data](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [Complete the Capstone](/articles/effective-ai-capstone/) | Verified JSON report and fresh handoff · [Test a status absent from the starter data](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [Verify JSON count types](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **Follow the order for your first pass.** The optional specialized-agent lesson helps you assess persistent tools such as OpenClaw and Hermes Agent. It is not required to run the capstone.
 

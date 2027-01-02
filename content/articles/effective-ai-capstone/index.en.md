@@ -1,10 +1,10 @@
 ---
-title: "AI Workflow Capstone: Verify JSON Counts and Errors"
+title: "AI Workflow Capstone: Verify JSON Counts and Types"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Build a JSON task report. Verify counts for new status values, compare text and JSON output, and hand off tested results."
+description: "Build a JSON task report. Verify counts, value types, error handling, and a fresh-session handoff."
 genre: ["Artificial Intelligence", "Software Engineering", "Education"]
 tags: ["AI workflow capstone", "coding agent project", "AI task verification", "AGENTS.md", "MCP practice", "agent handoff"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 A report with `total` 3, `open` 1, and `done` 2 adds up, but assigns records to the wrong status. Record a failure for the per-status counts and inspect the grouping logic. Keep the starter `tasks.json` file unchanged.
+
+### Verify JSON count types {#verify-json-count-types}
+
+**Compare three reports from the same input.** Use the three tasks in `extra-status.json` above. Each report parses as JSON. Which one meets the numeric count requirement?
+
+**Report A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Report B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Report C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Accept report A.** In B, `true` is a boolean. In C, `"2"` is a string. Parse your own output and check the integer type and expected value of `total` and every count under `by_status`. Record a type failure even when your language treats the values as equal.
+
+[JSON value types in RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Checkpoint 7: Fresh Handoff
 

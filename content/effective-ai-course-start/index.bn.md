@@ -1,7 +1,7 @@
 ---
 title: "ব্যবহারিক AI কর্মপ্রবাহ কোর্স: কোড লেখা, পরীক্ষা ও কাজ হস্তান্তর"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "ChatGPT ও কোডিং এজেন্ট দিয়ে কাজের পরিধি নির্ধারণ করুন, স্থানীয় অনুশীলনাগারে পরিবর্তন পরীক্ষা করুন এবং উৎস ও ফলাফল দেখে নতুন সেশনে হস্তান্তর যাচাই করুন।"
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [এজেন্টকে কাজ ভাগ করে দেওয়া](/articles/effective-ai-agent-delegation/) | একটি স্বাধীন ওয়ার্কার রিপোর্ট ও একটি একীকরণ নোট |
 | **10** | [সীমাবদ্ধ লক্ষ্য লুপ চালানো](/articles/effective-ai-bounded-agent-loops/) | পুনঃচেষ্টার চুক্তি ও ব্যর্থতার হ্যান্ডঅফ · [কোন কমান্ড সফল হয়েছে যাচাই করুন](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [বিশেষায়িত এজেন্ট মূল্যায়ন](/articles/effective-ai-specialized-agent-evaluation/) | ঐচ্ছিক অ্যাক্সেস ওয়ার্কশিট ও পাইলটের সিদ্ধান্ত |
-| **12** | [ক্যাপস্টোন সম্পূর্ণ করা](/articles/effective-ai-capstone/) | যাচাই করা JSON রিপোর্ট ও নতুন হ্যান্ডঅফ · [প্রারম্ভিক ডেটায় নেই এমন অবস্থা পরীক্ষা করুন](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [ক্যাপস্টোন সম্পূর্ণ করা](/articles/effective-ai-capstone/) | যাচাই করা JSON রিপোর্ট ও নতুন হ্যান্ডঅফ · [প্রারম্ভিক ডেটায় নেই এমন অবস্থা পরীক্ষা করুন](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [JSON গণনার মানের ধরন যাচাই](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **প্রথম ধাপে ক্রমটি অনুসরণ করুন।** ঐচ্ছিক বিশেষায়িত-এজেন্ট পাঠ OpenClaw ও Hermes Agent-এর মতো স্থায়ী টুল মূল্যায়নে সাহায্য করে। ক্যাপস্টোন চালানোর জন্য এটি বাধ্যতামূলক নয়।
 

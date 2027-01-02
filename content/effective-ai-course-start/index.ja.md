@@ -1,7 +1,7 @@
 ---
 title: "実践AIワークフローコース：コーディング、テスト、引き継ぎ"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "ChatGPTとコーディングエージェントを使って作業範囲を決め、ローカル環境で変更をテストし、ソースと出力をもとに新しいセッションへの引き継ぎを確認します。"
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [エージェントに委任する](/articles/effective-ai-agent-delegation/) | 独立した作業者レポート1件と統合メモ1件 |
 | **10** | [範囲を限定したゴールループを実行する](/articles/effective-ai-bounded-agent-loops/) | 再試行の契約と失敗時の引き継ぎ · [成功したコマンドを特定する](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [専門エージェントを評価する](/articles/effective-ai-specialized-agent-evaluation/) | 任意のアクセス調査シートとパイロットの判断 |
-| **12** | [最終課題を完了する](/articles/effective-ai-capstone/) | 検証済みのJSONレポートと新しいセッションへの引き継ぎ · [初期データにない状態を試す](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [最終課題を完了する](/articles/effective-ai-capstone/) | 検証済みのJSONレポートと新しいセッションへの引き継ぎ · [初期データにない状態を試す](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [JSONの件数の型を検証する](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **最初は順番どおりに進めてください。** 任意の専門エージェントのレッスンでは、OpenClawやHermes Agentのような常駐ツールを評価する方法を学びます。最終課題の実行に必須ではありません。
 

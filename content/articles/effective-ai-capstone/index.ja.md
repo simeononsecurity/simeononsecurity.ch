@@ -1,10 +1,10 @@
 ---
-title: "AI ワークフロー総合演習：JSON の集計とエラーを検証する"
+title: "AIワークフローの最終課題：JSONの件数と型を検証する"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "JSON タスクレポートを作り、新しい状態値の件数を検証します。テキストと JSON の出力を比較して結果を引き継ぎます。"
+description: "JSONレポートを作り、件数、値の型、エラー処理、新しいセッションへの引き継ぎを確認します。"
 genre: ["人工知能", "ソフトウェアエンジニアリング", "教育"]
 tags: ["AIワークフロー実践課題", "コーディングエージェントのプロジェクト", "AIタスクの検証", "AGENTS.md", "MCP演習", "エージェント間の引き継ぎ"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 `total` が 3、`open` が 1、`done` が 2 の出力は、合計が一致しても項目を誤った状態に分類しています。状態別集計の失敗を記録し、分類の処理を確認します。初期ファイルの `tasks.json` は変更しません。
+
+### JSONの件数の型を検証する {#verify-json-count-types}
+
+**同じ入力から作った3つのレポートを比較します。** 上の `extra-status.json` にある3件のタスクを使います。3つともJSONとして読み込めます。件数を数値で返す要件を満たすのはどれですか。
+
+**レポート A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**レポート B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**レポート C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**レポートAが合格です。** Bの `true` は真偽値で、Cの `"2"` は文字列です。自分の出力を解析し、`total` と `by_status` の各件数が整数で、期待値と一致することを確かめます。言語が同じ値と判断する場合も、型の不一致は不合格として記録します。
+
+[RFC 8259のJSON値の型](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## チェックポイント7: 新しいセッションへの引き継ぎ
 

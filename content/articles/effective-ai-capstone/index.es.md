@@ -1,10 +1,10 @@
 ---
-title: "Proyecto final de IA: verifica recuentos y errores en JSON"
+title: "Proyecto final del flujo con IA: verifica recuentos y tipos JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Crea un informe JSON. Verifica los recuentos de estados nuevos y compara la salida de texto con la de JSON."
+description: "Crea un informe JSON. Verifica los recuentos, los tipos, los errores y la entrega a una sesión nueva."
 genre: ["Inteligencia artificial", "Ingeniería de software", "Educación"]
 tags: ["proyecto final de flujo de trabajo con IA", "proyecto con agente de programación", "verificación de tareas con IA", "AGENTS.md", "práctica de MCP", "transferencia entre agentes"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Un informe con `total` 3, `open` 1 y `done` 2 suma bien, pero asigna registros al estado equivocado. Registra un fallo en los recuentos por estado y revisa la lógica de agrupación. Mantén intacto el archivo inicial `tasks.json`.
+
+### Verifica los tipos de los recuentos JSON {#verify-json-count-types}
+
+**Compara tres informes con la misma entrada.** Usa las tres tareas de `extra-status.json` del apartado anterior. Los tres informes se leen como JSON. ¿Cuál cumple el requisito de recuentos numéricos?
+
+**Informe A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Informe B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Informe C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Acepta el informe A.** En B, `true` es un valor booleano. En C, `"2"` es una cadena. Analiza tu salida y comprueba que `total` y los recuentos de `by_status` son enteros y tienen el valor esperado. Registra un error de tipo aunque el lenguaje trate los valores como iguales.
+
+[Tipos de valores JSON en el RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Punto de control 7: Transferencia a una sesión nueva
 

@@ -1,10 +1,10 @@
 ---
-title: "Proiect final IA: verifică numărătorile și erorile JSON"
+title: "Proiect final pentru fluxul IA: verifică numărătorile și tipurile JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Creează un raport JSON. Verifică numărătorile pentru stări noi, compară textul cu JSON și predă rezultatele testate."
+description: "Creează un raport JSON. Verifică numărătorile, tipurile, erorile și predarea către o sesiune nouă."
 genre: ["Inteligență artificială", "Inginerie software", "Educație"]
 tags: ["proiect final flux de lucru AI", "proiect cu agent de programare", "verificarea sarcinilor AI", "AGENTS.md", "exercițiu MCP", "predare către agent"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Cu `total` 3, `open` 1 și `done` 2, suma este corectă, dar înregistrările au fost atribuite stării greșite. Notează o eroare pentru numărarea pe stări și verifică logica de grupare. Păstrează fișierul inițial `tasks.json` neschimbat.
+
+### Verifică tipurile numărătorilor JSON {#verify-json-count-types}
+
+**Compară trei rapoarte cu aceeași intrare.** Folosește cele trei sarcini din `extra-status.json` de mai sus. Toate rapoartele se pot citi ca JSON. Care respectă cerința de numărători numerice?
+
+**Raport A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Raport B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Raport C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Acceptă raportul A.** În B, `true` este o valoare booleană. În C, `"2"` este un șir. Analizează rezultatul propriu și verifică dacă `total` și fiecare numărătoare din `by_status` sunt numere întregi cu valoarea așteptată. Consemnează eroarea de tip chiar dacă limbajul consideră valorile egale.
+
+[Tipurile de valori JSON în RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Punctul de control 7: Predarea către o sesiune nouă
 

@@ -30,6 +30,9 @@ Exclude certification domain weights and quiz banks.
   the exact typed counts `open: 1` and `deferred: 2` with `total: 3`, then
   check the default text output. Preserve the starter `tasks.json`. A matching
   sum alone does not establish correct status grouping.
+- Grade the count-type exercise after JSON parsing. Require integer counts
+  for the supplied case. Check that the boolean and string reports fail
+  even though both parse as JSON.
 
 ## Lesson State
 

@@ -1,10 +1,10 @@
 ---
-title: "Progetto finale IA: verifica conteggi ed errori JSON"
+title: "Progetto finale del flusso IA: verifica conteggi e tipi JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Crea un report JSON. Verifica i conteggi di nuovi stati, confronta l’output testuale e JSON e consegna i risultati."
+description: "Crea un report JSON. Verifica conteggi, tipi, errori e passaggio di consegne a una nuova sessione."
 genre: ["Intelligenza artificiale", "Ingegneria del software", "Istruzione"]
 tags: ["capstone del flusso di lavoro IA", "progetto con agente di programmazione", "verifica delle attività IA", "AGENTS.md", "esercitazione MCP", "passaggio tra agenti"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Un report con `total` 3, `open` 1 e `done` 2 ha la somma corretta, ma assegna alcune voci allo stato sbagliato. Registra un errore nei conteggi per stato e controlla la logica di raggruppamento. Lascia intatto il file iniziale `tasks.json`.
+
+### Verifica i tipi dei conteggi JSON {#verify-json-count-types}
+
+**Confronta tre report con gli stessi dati.** Usa le tre attività di `extra-status.json` indicate sopra. Tutti e tre i report si leggono come JSON. Quale soddisfa il requisito dei conteggi numerici?
+
+**Report A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Report B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Report C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Accetta il report A.** In B, `true` è un valore booleano. In C, `"2"` è una stringa. Analizza il tuo output e verifica che `total` e ogni conteggio in `by_status` siano interi e corrispondano al valore atteso. Registra un errore di tipo anche se il linguaggio considera uguali i valori.
+
+[Tipi dei valori JSON nella RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Verifica 7: Consegna a una nuova sessione
 

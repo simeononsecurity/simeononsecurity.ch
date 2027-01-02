@@ -1,10 +1,10 @@
 ---
-title: "AI 工作流综合练习：核实 JSON 计数和错误"
+title: "AI 工作流结业项目：验证 JSON 计数和类型"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "生成 JSON 任务报告，核对新状态的计数，比较文本与 JSON 输出，并交接已测试的结果。"
+description: "构建 JSON 任务报告，验证计数、值的类型、错误处理以及向新会话交接的结果。"
 genre: ["人工智能", "软件工程", "教育"]
 tags: ["AI 工作流综合实践", "编程代理项目", "AI 任务验证", "AGENTS.md", "MCP 练习", "代理交接"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 如果报告为 `total` 3、`open` 1 和 `done` 2，虽然加总正确，记录却归入了错误的状态。将按状态计数记为失败并检查分组逻辑。保持初始文件 `tasks.json` 不变。
+
+### 验证 JSON 计数类型 {#verify-json-count-types}
+
+**对比基于同一输入的三份报告。** 使用上面的 `extra-status.json` 中的三个任务。三份报告都能解析为 JSON。哪一份符合数值计数要求？
+
+**报告 A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**报告 B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**报告 C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**接受报告 A。** B 中的 `true` 是布尔值，C 中的 `"2"` 是字符串。解析自己的输出，检查 `total` 和 `by_status` 中的每个计数是否为整数且符合预期。即使编程语言将两个值视为相等，也要记录类型错误。
+
+[RFC 8259 定义的 JSON 值类型](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## 检查点 7：交接给新会话
 

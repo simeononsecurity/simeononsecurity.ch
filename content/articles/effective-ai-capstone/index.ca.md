@@ -1,10 +1,10 @@
 ---
-title: "Projecte final d’IA: verifica els recomptes i errors de JSON"
+title: "Projecte final del flux amb IA: verifica els recomptes i els tipus JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Crea un informe JSON. Comprova els recomptes per a estats nous i compara la sortida de text amb la de JSON."
+description: "Crea un informe JSON. Verifica els recomptes, els tipus, els errors i el traspàs a una sessió nova."
 genre: ["Intel·ligència artificial", "Enginyeria del programari", "Educació"]
 tags: ["projecte final de flux de treball amb IA", "projecte amb agent de programació", "verificació de tasques amb IA", "AGENTS.md", "pràctica de MCP", "traspàs entre agents"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Un informe amb `total` 3, `open` 1 i `done` 2 suma bé, però assigna registres a l’estat equivocat. Anota un error en el recompte per estat i revisa la lògica d’agrupació. Mantén intacte el fitxer inicial `tasks.json`.
+
+### Verifica els tipus dels recomptes JSON {#verify-json-count-types}
+
+**Compara tres informes amb les mateixes dades.** Fes servir les tres tasques del fitxer `extra-status.json` de més amunt. Els tres informes es poden llegir com a JSON. Quin compleix el requisit de recomptes numèrics?
+
+**Informe A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Informe B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Informe C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Accepta l’informe A.** A B, `true` és un booleà. A C, `"2"` és una cadena. Analitza la teva sortida i comprova que `total` i tots els recomptes de `by_status` són enters i tenen el valor esperat. Registra un error de tipus encara que el llenguatge consideri els valors iguals.
+
+[Tipus de valors JSON a l’RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Fase del recorregut 7: Traspàs a una sessió nova
 

@@ -1,7 +1,7 @@
 ---
 title: "व्यावहारिक AI कार्यप्रवाह कोर्स: कोडिंग, परीक्षण और कार्य हस्तांतरण"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "ChatGPT और कोडिंग एजेंट से काम की सीमा तय करें, स्थानीय लैब में बदलाव जाँचें और स्रोत व आउटपुट से नए सत्र में कार्य हस्तांतरण सत्यापित करें।"
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [एजेंट को काम सौंपें](/articles/effective-ai-agent-delegation/) | एक स्वतंत्र वर्कर रिपोर्ट और एक इंटीग्रेशन नोट |
 | **10** | [सीमित लक्ष्य लूप चलाएं](/articles/effective-ai-bounded-agent-loops/) | पुनः प्रयास अनुबंध और विफलता हैंडऑफ़ · [पता करें कि कौन-सी कमांड सफल हुई](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [विशेषज्ञ एजेंट का मूल्यांकन करें](/articles/effective-ai-specialized-agent-evaluation/) | वैकल्पिक एक्सेस वर्कशीट और पायलट निर्णय |
-| **12** | [कैपस्टोन पूरा करें](/articles/effective-ai-capstone/) | सत्यापित JSON रिपोर्ट और नया हैंडऑफ़ · [शुरुआती डेटा में न दी गई स्थिति का परीक्षण करें](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [कैपस्टोन पूरा करें](/articles/effective-ai-capstone/) | सत्यापित JSON रिपोर्ट और नया हैंडऑफ़ · [शुरुआती डेटा में न दी गई स्थिति का परीक्षण करें](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [JSON गिनती के मानों का प्रकार जाँचें](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **अपने पहले प्रयास में इसी क्रम का पालन करें।** वैकल्पिक विशेषज्ञ-एजेंट पाठ आपको OpenClaw और Hermes Agent जैसे स्थायी टूल का आकलन करने में मदद करता है। कैपस्टोन चलाने के लिए यह आवश्यक नहीं है।
 

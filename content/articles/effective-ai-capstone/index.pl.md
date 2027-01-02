@@ -1,10 +1,10 @@
 ---
-title: "Projekt końcowy AI: sprawdzanie zliczeń i błędów JSON"
+title: "Projekt końcowy AI: sprawdź liczniki i typy w JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Utwórz raport JSON. Sprawdź zliczenia nowych statusów, porównaj tekst z JSON i przekaż sprawdzone wyniki."
+description: "Zbuduj raport JSON. Sprawdź liczniki, typy, obsługę błędów i przekazanie do nowej sesji."
 genre: ["Sztuczna inteligencja", "Inżynieria oprogramowania", "Edukacja"]
 tags: ["projekt końcowy przepływu pracy AI", "projekt agenta programistycznego", "weryfikacja zadań AI", "AGENTS.md", "ćwiczenie MCP", "przekazanie agentowi"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Przy `total` 3, `open` 1 i `done` 2 suma jest poprawna, ale pozycje trafiły do niewłaściwego statusu. Zapisz błąd zliczania według statusu i sprawdź logikę grupowania. Nie zmieniaj początkowego pliku `tasks.json`.
+
+### Sprawdź typy liczników w JSON {#verify-json-count-types}
+
+**Porównaj trzy raporty dla tych samych danych.** Wykorzystaj trzy zadania z pliku `extra-status.json` powyżej. Wszystkie raporty da się odczytać jako JSON. Który spełnia wymaganie dotyczące liczników numerycznych?
+
+**Raport A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Raport B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Raport C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Zaakceptuj raport A.** W B wartość `true` jest wartością logiczną. W C `"2"` jest ciągiem znaków. Odczytaj własny wynik i sprawdź, czy `total` i każdy licznik w `by_status` to liczba całkowita o oczekiwanej wartości. Zapisz błąd typu nawet wtedy, gdy język programowania uznaje wartości za równe.
+
+[Typy wartości JSON w RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Punkt kontrolny 7: Przekazanie nowej sesji
 

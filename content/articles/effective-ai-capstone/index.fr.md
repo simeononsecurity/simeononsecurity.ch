@@ -1,10 +1,10 @@
 ---
-title: "Projet final IA : vérifier les comptages et erreurs JSON"
+title: "Projet final du parcours IA : vérifier les comptages et les types JSON"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Créez un rapport JSON. Vérifiez le comptage des nouveaux statuts et comparez la sortie texte avec la sortie JSON."
+description: "Créez un rapport JSON. Vérifiez les comptages, les types, les erreurs et la transmission à une nouvelle session."
 genre: ["Intelligence artificielle", "Génie logiciel", "Éducation"]
 tags: ["projet final de workflow IA", "projet d’agent de programmation", "vérification de tâche IA", "AGENTS.md", "exercice MCP", "transfert d’agent"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Avec `total` 3, `open` 1 et `done` 2, la somme est correcte, mais les éléments sont classés sous le mauvais statut. Consignez un échec du comptage par statut et examinez la logique de regroupement. Conservez le fichier initial `tasks.json` intact.
+
+### Vérifier le type des nombres dans le rapport JSON {#verify-json-count-types}
+
+**Comparez trois rapports issus des mêmes données.** Utilisez les trois tâches de `extra-status.json` ci-dessus. Les trois rapports sont lisibles comme du JSON. Lequel respecte l’exigence de comptages numériques ?
+
+**Rapport A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Rapport B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Rapport C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Acceptez le rapport A.** Dans B, `true` est un booléen. Dans C, `"2"` est une chaîne. Analysez votre sortie et vérifiez que `total` et chaque compteur dans `by_status` sont des entiers et correspondent aux valeurs attendues. Relevez une erreur de type même si votre langage considère les valeurs comme égales.
+
+[Types de valeurs JSON dans la RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Point 7 : Transfert vers une nouvelle session
 

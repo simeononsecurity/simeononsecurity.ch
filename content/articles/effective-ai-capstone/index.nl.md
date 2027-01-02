@@ -1,10 +1,10 @@
 ---
-title: "AI-workflow als eindopdracht: JSON-tellingen en fouten testen"
+title: "Eindopdracht AI-workflow: controleer JSON-aantallen en typen"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Maak een JSON-taakrapport. Controleer tellingen voor nieuwe statussen, vergelijk tekst met JSON en draag de resultaten over."
+description: "Maak een JSON-rapport. Controleer aantallen, typen, foutafhandeling en de overdracht naar een nieuwe sessie."
 genre: ["Kunstmatige intelligentie", "Softwareontwikkeling", "Onderwijs"]
 tags: ["AI-workflowcapstone", "codeeragentproject", "AI-taakverificatie", "AGENTS.md", "MCP-oefening", "agentoverdracht"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Met `total` 3, `open` 1 en `done` 2 klopt de som, maar staan de records bij de verkeerde status. Noteer een fout bij de telling per status en bekijk de groepslogica. Laat het oorspronkelijke bestand `tasks.json` ongemoeid.
+
+### Controleer de typen van JSON-aantallen {#verify-json-count-types}
+
+**Vergelijk drie rapporten met dezelfde invoer.** Gebruik de drie taken uit `extra-status.json` hierboven. De drie rapporten zijn als JSON te lezen. Welk rapport voldoet aan de eis voor numerieke aantallen?
+
+**Rapport A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Rapport B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Rapport C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Accepteer rapport A.** In B is `true` een booleaanse waarde. In C is `"2"` een tekenreeks. Lees je eigen uitvoer in en controleer of `total` en elk aantal in `by_status` een geheel getal met de verwachte waarde is. Noteer een typefout ook als je programmeertaal de waarden als gelijk behandelt.
+
+[JSON-waardetypen in RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Controlepunt 7: Overdracht naar een nieuwe sessie
 

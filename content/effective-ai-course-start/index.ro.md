@@ -1,7 +1,7 @@
 ---
 title: "Curs practic de fluxuri cu IA: programare, testare și predarea lucrului"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Folosește ChatGPT și agenți de programare pentru a delimita o sarcină, a testa local o modificare și a verifica predarea către o sesiune nouă pe baza sursei și a rezultatelor."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delegă către agenți](/articles/effective-ai-agent-delegation/) | Un raport independent de lucrător și o notă de integrare |
 | **10** | [Rulează bucle de obiective delimitate](/articles/effective-ai-bounded-agent-loops/) | Contract de reîncercare și predare la eșec · [Verifică ce comandă s-a încheiat cu succes](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Evaluează agenți specializați](/articles/effective-ai-specialized-agent-evaluation/) | Fișă opțională de acces și decizie de pilot |
-| **12** | [Finalizează proiectul final](/articles/effective-ai-capstone/) | Raport JSON verificat și predare către o sesiune nouă · [Testează o stare absentă din datele inițiale](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [Finalizează proiectul final](/articles/effective-ai-capstone/) | Raport JSON verificat și predare către o sesiune nouă · [Testează o stare absentă din datele inițiale](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [Verifică tipurile numărătorilor JSON](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **Urmează ordinea la prima parcurgere.** Lecția opțională despre agenți specializați te ajută să evaluezi instrumente persistente precum OpenClaw și Hermes Agent. Nu este necesară pentru a rula proiectul final.
 

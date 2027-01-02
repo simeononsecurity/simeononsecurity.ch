@@ -1,7 +1,7 @@
 ---
 title: "Curs pràctic de fluxos amb IA: programació, proves i traspàs"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Utilitza ChatGPT i agents de programació per delimitar una tasca, provar un canvi en un laboratori local i verificar el traspàs a una sessió nova amb el codi font i la sortida."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delega en agents](/articles/effective-ai-agent-delegation/) | Un informe de treballador independent i una nota d'integració |
 | **10** | [Executa bucles d'objectiu acotats](/articles/effective-ai-bounded-agent-loops/) | Contracte de reintent i traspàs en cas de fallada · [Comprova quina ordre ha acabat correctament](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Avalua agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/) | Full de treball d'accés opcional i decisió de pilot |
-| **12** | [Completa el projecte final](/articles/effective-ai-capstone/) | Informe JSON verificat i traspàs en sessió nova · [Prova un estat que no apareix a les dades inicials](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [Completa el projecte final](/articles/effective-ai-capstone/) | Informe JSON verificat i traspàs en sessió nova · [Prova un estat que no apareix a les dades inicials](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [Verifica els tipus dels recomptes JSON](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **Segueix l'ordre en la primera passada.** La lliçó opcional sobre agents especialitzats t'ajuda a avaluar eines persistents com OpenClaw i Hermes Agent. No cal per fer el projecte final.
 

@@ -1,7 +1,7 @@
 ---
 title: "实用 AI 工作流课程：编码、测试与交接"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "使用 ChatGPT 和编码智能体界定任务，在本地实验环境测试改动，并依据源码和命令输出核验向新会话的交接。"
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [委派给智能体](/articles/effective-ai-agent-delegation/) | 一份独立工作者报告与一份整合说明 |
 | **10** | [运行有边界的目标循环](/articles/effective-ai-bounded-agent-loops/) | 重试约定与失败交接 · [核对哪个命令成功退出](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [评估专用智能体](/articles/effective-ai-specialized-agent-evaluation/) | 可选的访问评估表与试点决定 |
-| **12** | [完成结业项目](/articles/effective-ai-capstone/) | 已验证的 JSON 报告与全新交接 · [测试初始数据中没有的状态](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [完成结业项目](/articles/effective-ai-capstone/) | 已验证的 JSON 报告与全新交接 · [测试初始数据中没有的状态](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [验证 JSON 计数类型](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **第一遍请按顺序学习。** 可选的专用智能体课帮助你评估 OpenClaw 和 Hermes Agent 这类常驻工具。完成结业项目并不要求这一课。
 

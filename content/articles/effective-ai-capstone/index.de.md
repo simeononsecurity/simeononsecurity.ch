@@ -1,10 +1,10 @@
 ---
-title: "KI-Abschlussprojekt: JSON-Zählungen und Fehler prüfen"
+title: "KI-Workflow-Abschlussprojekt: JSON-Zählwerte und Typen prüfen"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Erstelle einen JSON-Aufgabenbericht. Prüfe neue Statuswerte, vergleiche Text und JSON und übergib getestete Ergebnisse."
+description: "Erstelle einen JSON-Bericht. Prüfe Zählwerte, Datentypen, Fehler und die Übergabe an eine neue Sitzung."
 genre: ["Künstliche Intelligenz", "Softwareentwicklung", "Bildung"]
 tags: ["KI-Workflow-Capstone", "Coding-Agent-Projekt", "KI-Aufgabenprüfung", "AGENTS.md", "MCP-Übung", "Agentenübergabe"]
 cover: "/img/cover/effective-ai-capstone.webp"
@@ -130,6 +130,32 @@ python3 task_report.py ../extra-status.json
 ```
 
 Bei `total` 3, `open` 1 und `done` 2 stimmt die Summe, aber die Einträge landen beim falschen Status. Erfasse einen Fehler bei den Statuszählungen und prüfe die Gruppierungslogik. Lasse die Ausgangsdatei `tasks.json` unverändert.
+
+### Datentypen der JSON-Zählwerte prüfen {#verify-json-count-types}
+
+**Vergleiche drei Berichte zur selben Eingabe.** Nutze die drei Aufgaben aus `extra-status.json` im vorigen Abschnitt. Alle Berichte lassen sich als JSON einlesen. Welcher erfüllt die Vorgabe für numerische Zählwerte?
+
+**Bericht A**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":2}}
+```
+
+**Bericht B**
+
+```json
+{"total":3,"by_status":{"open":true,"deferred":2}}
+```
+
+**Bericht C**
+
+```json
+{"total":3,"by_status":{"open":1,"deferred":"2"}}
+```
+
+**Akzeptiere Bericht A.** In B ist `true` ein boolescher Wert. In C ist `"2"` eine Zeichenkette. Lies deine Ausgabe ein. Prüfe, ob `total` und alle Zählwerte in `by_status` Ganzzahlen mit den erwarteten Werten sind. Halte einen Typfehler auch fest, wenn deine Programmiersprache die Werte als gleich behandelt.
+
+[JSON-Werttypen in RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html#section-3)
 
 ## Prüfschritt 7: Übergabe an eine neue Sitzung
 

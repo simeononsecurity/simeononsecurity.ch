@@ -1,7 +1,7 @@
 ---
 title: "Praktyczny kurs pracy z AI: kodowanie, testy i przekazywanie zadań"
 date: 2026-10-10
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Za pomocą ChatGPT i agentów programistycznych ustal zakres zadania, przetestuj zmianę lokalnie i sprawdź przekazanie do nowej sesji na podstawie kodu źródłowego i wyniku."
@@ -61,7 +61,7 @@ coverCaption: ""
 | **9** | [Delegowanie do agentów](/articles/effective-ai-agent-delegation/) | Jeden niezależny raport wykonawcy i jedna notatka o integracji |
 | **10** | [Ograniczone pętle celów](/articles/effective-ai-bounded-agent-loops/) | Kontrakt ponawiania i przekazanie przy niepowodzeniu · [Ustal, które polecenie zakończyło się sukcesem](/articles/effective-ai-bounded-agent-loops/#check-the-program-exit-status) |
 | **11** | [Ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/) | Opcjonalny arkusz dostępu i decyzja o pilocie |
-| **12** | [Ukończenie zadania końcowego](/articles/effective-ai-capstone/) | Zweryfikowany raport JSON i świeże przekazanie · [Sprawdź status nieobecny w danych początkowych](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) |
+| **12** | [Ukończenie zadania końcowego](/articles/effective-ai-capstone/) | Zweryfikowany raport JSON i świeże przekazanie · [Sprawdź status nieobecny w danych początkowych](/articles/effective-ai-capstone/#verify-unfamiliar-status-counts) · [Sprawdź typy liczników w JSON](/articles/effective-ai-capstone/#verify-json-count-types) |
 
 **Zachowaj kolejność przy pierwszym przejściu.** Opcjonalna lekcja o wyspecjalizowanych agentach pomaga ocenić trwałe narzędzia, takie jak OpenClaw i Hermes Agent. Nie jest wymagana do wykonania zadania końcowego.
 
