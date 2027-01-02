@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ja.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ja</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>GNU ddrescueで故障しかけたUSBドライブからファイルを復旧する</title><link>https://ja.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>Linuxで故障しかけたUSBドライブからファイルを復旧します。GNU ddrescueのイメージ作成をマップファイルで再開し、復旧したファイルを検証します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Linuxで想定どおりの容量が表示されているのに、USBドライブで読み取りエラーが発生しますか？ 接続が維持されている場合は、GNU ddrescueでドライブ全体のイメージを作成します。ディスクイメージ（デバイス全体のコピー）とマップファイル（イメージ作成の進捗記録）を、別の物理ドライブに保存します。
+マップファイルを使ってイメージの作成を再開し、イメージからファイルを復旧します。ファイルの消失を許容できない場合は、作業を中止して専門のデータ復旧業者に相談してください。
+以下の練習では、内容が分かっている2つのファイルを含む16 MiBのイメージを使います。先頭の1 MiBをコピーし、同じマップファイルで再開して、復旧したファイルを元のSHA-256チェックサムで検証します。
+作業を中止すべきか判断する # バックアップがなく、ファイルの消失を許容できない場合は、作業を中止して専門のデータ復旧業者に相談してください。コネクターが破損している、ドライブが異常に熱くなる、Linuxが誤った容量を表示する、接続が繰り返し切れる場合も同様です。イメージ作成が停止してからドライブを取り外します。抜き差しや修復の試行を繰り返さないでください。
+イメージ作成の初回パスを試すのは、USBドライブの接続が維持され、想定どおりの容量が表示され、データ消失のリスクを受け入れられる場合です。コピー元はアンマウントしたままにします。故障しかけたドライブをフォーマットしたり、ファイルシステムを修復したり、データを書き込んだりしないでください。 GNU ddrescueの安全上の注意 を参照してください。
+使い捨てのイメージで練習する # 管理者権限を使えるDebianまたはUbuntuの端末で、練習用のツールをインストールします。パッケージ名は gddrescue、イメージ作成コマンドは ddrescue です。
+sudo apt install gddrescue dosfstools mtools コピー元を作成してチェックサムを記録する # 練習には新しいシェルを使います。一時ディレクトリを作成した後のコマンドは、すべて一般ユーザー権限で実行し、通常のファイルだけを扱います。FATファイルシステムはイメージの先頭から始まるので、パーティションテーブルもマウントも不要です。
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: 先頭の1 MiBをコピーしてから再開する # 最初のコマンドではコピーを 1 MiB に制限します。正常なテストデータの決まった位置で処理を止めるためです。この練習では読み取りエラーを発生させません。
+ddrescue --no-scrape --size=1MiB source.img rescue.img rescue.map ddrescuelog --show-status rescue.map wc -c &amp;lt; rescue.img イメージは1,048,576バイトになります。マップファイルにはddrescueがコピーした範囲が記録されます。入力、出力、マップファイルを変えずに、サイズ制限だけを外します。ddrescueはコピー済みの範囲を飛ばし、残りをコピーします。 GNU ddrescueのマニュアル を参照してください。
+ddrescue --no-scrape source.img rescue.img rescue.map ddrescuelog --show-status rescue.map wc -c &amp;lt; rescue.img cmp source.img rescue.img 両方のイメージが一致すれば、サイズは16,777,216バイトになり、cmp は何も出力しません。実際のドライブでは読み取れない範囲が残ることがあります。完全なイメージでは、マップの rescued の合計がコピー元のサイズと一致し、non-tried、non-trimmed、non-scraped、bad-sector がすべてゼロになります。コマンドが終了しただけでは、イメージの完全性を確認できません。
+2つのファイルを取り出して検証する # rescue.img からファイルを読み出し、別の recovered ディレクトリに書き込みます。そのディレクトリで、元のファイルから作ったチェックサム一覧と照合します。
+mcopy -i rescue.img ::REPORT.TXT recovered/REPORT.TXT mcopy -i rescue.img ::SAMPLE.BIN recovered/SAMPLE.BIN (cd recovered &amp;amp;&amp;amp; sha256sum -c ../SHA256SUMS) 英語の端末出力では、両方の行末に成功を示す OK が表示されます。チェックサムが一致しない場合やファイルが見つからない場合は検証失敗です。元のチェックサムがない実際の復旧では、正常なストレージ上で復旧ファイルを開くかテストします。ファイルが開くことだけでは、チェックサムの一致ほど確かな確認にはなりません。
+Linuxで故障しかけたドライブのイメ …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>GPResult で Windows のグループポリシーが適用されない原因を調べる</title><link>https://ja.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>GPResult で適用されていない、または拒否された Windows の GPO を調べ、有効な設定を指定した GPO を特定します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Windows の設定が対象のユーザーやコンピューターに適用されないのはなぜでしょうか。GPResult は、指定したアカウントやデバイスの**ポリシーの結果セット（RSoP）**を報告します。HTML レポートを使うと、グループポリシーオブジェクト（GPO）が見つからないのか、拒否されたのか、適用はされたものの別のポリシーの設定が優先されたのかを判断できます。
+実行場所。 Active Directory ドメインに参加している、問題が発生した Windows 11 または Windows Server デバイスでコマンドプロンプトを使います。 事前に確認すること。 適用されるはずの GPO と設定を把握しておきます。ユーザーポリシーは対象ユーザーのセッションで、コンピューターポリシーは管理者権限のコマンドプロンプトで確認します。 所要時間と難易度。 最初のレポートを収集して読むまで約 5〜10 分です。レポートを読むためにドメインポリシーを変更する必要はありません。 問題が発生したコンピューターでレポートを生成する # ユーザーポリシーを確認するには、対象ユーザーのセッションで最初のコマンドを実行します。コンピューターポリシーを確認するには、同じデバイスで管理者権限のコマンドプロンプトを開き、2 番目のコマンドを実行します。
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; コマンドを実行したアカウントの一時フォルダーからファイルを開きます。すでにファイルがある場合は、別の名前を指定して前のレポートを残します。結果を比較する前に、レポートの対象ユーザーまたはコンピューターと、ポリシーが処理された時刻を確認します。同じ適用範囲の概要をテキストで表示するには、gpresult /scope user /r または gpresult /scope computer /r を使います。レポートのオプションとプラットフォームごとの詳細は、 GPResult コマンドリファレンス を参照してください。
+Windows ARM64 では、同じ引数で gpresult の代わりに &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; を使います。 Windows Server Core で /h が使えない場合は、/r の概要と下記のイベント ログを確認します。
+結果を読み取り、次の確認項目を選ぶ # レポートの表示 次に確認すること 拒否またはフィルターで除外されたポリシーの一覧に GPO がある 理由を読みます。セキュリティフィルター、WMI フィルター、該当する GPO の構成セクションが無効になっていないかを確認します。 どちらの一覧にも GPO がない アカウントが属する OU、有効なリンク、継承の状態、グループポリシーの処理イベントを確認します。 GPO は適用されたが、設定が想定と異なる レポートで該当する設定を探し、その設定を指定した GPO を確認します。グループポリシー管理コンソール（GPMC）で優先順位を比較します。 例。 Ana が PC-01 にサインインします。Pilot-User によって、スタートメニューから「ファイル名を指定して実行」が削除されるはずです。ユーザーレポートでは、Pilot-User がセキュリティフィルターで拒否されています。Ana が試験対象のグループに所属しているかを確認し、GPMC で GPO の読み取りとグループポリシーの適用のアクセス許可を確認します。承認を受けて修正した後、サインアウトして再度サインインし、新しいレポートを生成します。GPO が適用され、想定どおりの設定を指定していることを確認します。この例は、レポートに表示される結果の見方を示しています。
+ユーザー ポリシーの場合は、GPO を取得するための 対象コンピューター アカウントの読み取り権限 も確認します。
+GPResult で失敗の原因が分からない場合 # 問題が発生したコンピューターでイベントビューアーを開き、グループポリシーの操作ログを表示します。直近で失敗した処理の ActivityID を使って、対応するイベントを特定します。 Microsoft のグループポリシーのトラブルシューティング手順 に従い、それらのイベントを追跡します。レポートは組織内で管理してください。アカウント名、デバイス名、ポリシー設定が含まれる場合があります。
+レポートが想定外のアカウントやリンクを示す場合は、適用範囲を変更する前に、 Windows の GPO がユーザーとコンピューターを対象にする仕組み を確認してください。
+</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Headscaleのバックアップと代替ホストへの復元</title><link>https://ja.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>SQLiteを使うHeadscaleをバックアップして隔離したホストに復元し、クライアントの再接続、DNS、経路、ポリシー、切り戻しを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Headscaleサーバーが故障したとき、SQLiteのバックアップを別のホストに移せば登録済みの端末は再接続できるでしょうか。データベース、設定、サーバーの鍵を一緒に復元します。次に、隔離した代替ホストで元の制御用URLを有効にし、事前に記録した基準と照らし合わせて端末の動作を確認します。
+このHeadscaleのバックアップと復元の訓練では、復旧時間、代替ホストが合格した確認項目、切り戻しの結果を記録します。本番のtailnetに影響しないよう、検証環境のデータと登録済みの検証用クライアントを使います。
+復旧訓練の準備 # 同じバージョンのHeadscaleを実行するLinuxホストまたは仮想マシンを2台用意します。検証専用の制御用ホスト名と、その名前に対して信頼できるTLS証明書も用意します。数値の所有者IDを保持する場合は、代替ホストのサービス用ユーザーIDとグループIDを元のホストに合わせます。バージョンとインストール方式を記録します。以下のコマンドはsystemdを使う標準のLinuxパッケージを前提とします。コンテナで運用している場合は、Headscaleのコンテナを停止し、ホスト側でマウントされている設定とデータをバックアップします。 Headscaleのインストール要件 サーバー2台、クライアント、サブネットルーター、テスト用サービスは隔離した検証環境に置きます。テスト用サービスは、クライアントから直接到達できないサブネットに配置します。外部基盤へのアクセスを制限します。ネットワーク構成上リレーが必要なら、検証用のリレーを使います。まず元のホストにテスト用クライアント2台とサブネットルーターを登録します。訓練中はそれらの端末に保存されたTailscaleの状態を保持します。
+元のホストを停止する前に、各ノードのIDとtailnetのIPアドレス、対向ノードのMagicDNS名、承認済みのサブネット経路1件を記録します。一方のクライアントから待ち受け中のサービスに到達でき、もう一方は拒否されることを確認します。拒否されたクライアントからは、別のポートへのリクエストなど、ルーターを経由して同じバックエンドに送る別の許可済みの疎通テストが成功することを確かめます。切り替え後と切り戻し後に、3つのテストをすべて繰り返します。
+SQLiteとサーバーの識別情報をバックアップする # 同じ時点のバックアップ一式をまとめて保管します。アーカイブを作る前に、稼働中の環境の設定で各パスを調べます。
+対象 確認事項 SQLiteとデータディレクトリ 設定されたデータベースのパス、存在するジャーナルファイル、Noiseの鍵。組み込みリレーを有効にしている場合は、その鍵も含めます。 設定とポリシー ファイル形式のポリシーと、追加のDNSレコードを格納するファイルがあれば含めます。データベースに保存する方式のポリシーはSQLiteに含まれます。標準ディレクトリの外にある参照先ファイルは個別に保存します。 接続先が依存するもの リバースプロキシの設定、信頼されるTLS証明書などの資材または発行手順、検証環境のDNSレコードを保存します。サービス設定の上書き、ファイアウォールの規則、それぞれの管理担当者を記録します。 Headscaleのバックアップ手順 では、サービスを停止してから標準ディレクトリを両方コピーします。ほかの書き込み元も停止します。SQLiteの先行書き込みログ方式では、コミット済みの変更がWALに残っている場合があります。WALが残っていれば、対応するデータベースと同じ場所に保管します。 SQLiteの先行書き込みログ 元のホストでsudo権限のあるアカウントを使います。以下のコマンドでアクセスを制限したディレクトリを作り、標準パスをアーカイブします。バックアップ対象がシンボリックリンクの場合は、リンク先も保存します。バックアップのコマンドは、いずれかが失敗すると中断します。Headscaleの停止後に失敗した場合は、原因を調べて元のサービスを再起動してから、訓練の日程を組み直します。
+( set -e umask 077 backup_dir=$(mktemp -d) printf &amp;#39;%s\n&amp;#39; &amp;#34;$backup_dir&amp;#34; sudo systemctl stop headscale sudo tar --numeric-owner -C / -cpf - etc/headscale var/lib/headscale \ &amp;gt; &amp;#34;$backup_dir/headscale.tar&amp;#34; cd &amp;#34;$backup_dir&amp;#34; sha256sum headscale.tar &amp;gt; headscale.tar.sha256 tar -tf headscale.tar ) アーカイブの一覧を、対象の一覧と照合します。アーカイブ、チェックサム、個別に保存した依存ファイルは、ホストの外にあるアクセス制限付きの暗号化ストレージに保管します。チェックサムを信頼できる控えと比較すれば、意図しない変更を検出できます。アーカイブには秘密鍵が含まれ、認証情報が含まれる場合もあります。切り替え中は元のホストのサービスを停止したままにし、切り戻しに備えて元の状態を保持します。
+代替ホストに復元する # 元のホストが利用できなくなったと判断した時点で復旧時間の計測を始めます。その後にアーカイブを取得したり代替ホストを準備したりする場合は、その所要時間も含めます。代替ホストを事前に構築していたかを記録します。
+バックアップ一式を、隔離した代替ホストのアクセス制限付きディレクトリにコピーします。同じバージョンのHeadscaleをインストールします。Headscaleの更新でデータベースが移行される場合があるため、バージョンの変更は別の訓練で行います。 Headscaleの更新順序 代替ホストでHeadscaleを停止します。初期状態の …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Linux で ECC メモリの動作を確認する方法</title><link>https://ja.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>Linux で ECC が有効か確認します。ハードウェアの対応状況、ファームウェアの設定、Linux のメモリエラーカウンターを照合します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Linux で ECC メモリ が有効か調べるには、ハードウェアの組み合わせを確認し、ファームウェアで現在有効なメモリモードを調べ、ホストのメモリエラー報告を確認します。読み取れるカウンターがゼロなら、集計期間中にそのコントローラーでは該当する種類のエラーが記録されなかったことを示します。カウンターがなければ、Linux での報告状況は未確認です。
+自宅ラボのサーバーやネットワーク接続ストレージ（NAS）の 物理ホスト で確認してください。仮想マシンに見えるのは、ハイパーバイザーが公開するハードウェアと監視データです。 ECC メモリの解説 では、誤り訂正がデータを守る仕組みを説明しています。
+ハードウェアとファームウェアを確認する # ベンダーの文書で、CPU、マザーボードまたは NAS の正確な型番と、装着済みメモリモジュールの部品番号 を照合します。対応するモジュールの種類とスロットへの装着条件を確認します。使用中の CPU とメモリの組み合わせで、システム全体の ECC をサポートすると明記されているか調べます。DDR5 のオンダイ ECC は個々の DRAM チップの内部で動作します。チップとメモリコントローラー間のリンクは保護の対象外です。 Kingston による DDR5 のオンダイ ECC の解説 ベンダーが BIOS または UEFI に現在のメモリモードを表示している場合は、そのモードを確認します。ファームウェアのバージョンと、表示された設定を正確に記録します。マザーボードに Auto だけが表示される場合は、使用中の構成についてベンダーの説明を確認します。機器一覧の項目だけでは、有効な設定は判断できません。
+dmidecode で、ファームウェアが提供するハードウェア情報 SMBIOS を読み取ります。タイプ 16 は物理メモリアレイを、タイプ 17 は搭載済みのメモリデバイスを示します。モジュールを装着した各スロットの部品番号を読み取り、Data Width と Total Width が両方表示される場合は比較します。
+sudo dmidecode --type 16 sudo dmidecode --type 17 タイプ 16 の Error Correction Type が Multi-bit ECC なら、そのメモリアレイが当該方式に対応するとファームウェアが報告しています。総ビット幅がデータ幅より広いことも手がかりです。結論を出す前に、ファームウェアまたはドライバーの情報で設定されたモードを確認します。 SMBIOS 仕様のタイプ 16 と 17 Linux のメモリエラー監視データを読み取る # Linux の EDAC は、誤りの検出と訂正を指します。報告機能に対応するドライバーは、メモリコントローラーを mc0、mc1 などの名前で公開します。sh などの POSIX シェルで、次の読み取り専用の確認を実行します。 Linux EDAC のドキュメント for mc in /sys/devices/system/edac/mc/mc[0-9]*; do [ -d &amp;#34;$mc&amp;#34; ] || continue for field in mc_name ce_count ue_count seconds_since_reset; do [ -r &amp;#34;$mc/$field&amp;#34; ] || continue printf &amp;#39;%s/%s &amp;#39; &amp;#34;${mc##*/}&amp;#34; &amp;#34;$field&amp;#34; cat &amp;#34;$mc/$field&amp;#34; done done ce_count は訂正可能なエラーを数えます。ue_count は訂正不能なエラーを数えます。ドライバーが seconds_since_reset を公開していれば、集計期間を判断するために使います。dimm_edac_mode が dimm* または rank* ディレクトリにあれば、該当するモジュールまたはランクのモードとしてドライバーが報告する値を示します。 Linux EDAC の sysfs インターフェース ループで利用可能なカウントが表示されない場合は、今回の起動時点からのカーネルログ を確認します。systemd が動作するホストでは、次のコマンドを実行します。それ以外では sudo dmesg でカーネルログを調べます。メモリに関する明示的な報告を探してください。ドライバーの起動メッセージや一般的なハードウェアエラーだけでは、メモリエラーが報告されるかは未確認です。
+sudo journalctl -k -b --no-pager | grep -Ei &amp;#39;EDAC|GHES|APEI|hardware error|ECC&amp;#39; 一部のシステムでは ファームウェア優先の報告 を使います。この方式では、ファームウェアがエラー記録を OS に渡します。記録にメモリ関連のセクションがあるか調べます。ログ全体で該当イベントの前後を読み、ハードウェア管理ログがあれば確認します。ログに関連記録がなければ、イベントが OS に届くかは未確認です。ログにアクセスできなければ、アクセスの失敗を別に記録します。 Linux のファームウェアエラー記録形式 自宅ラボのホスト 2 台を比較する # 以下の 例 は、ファームウェアの機器一覧に同じ情報が記載されていても、Linux で得られた根拠に応じてどう判断するかを示します。
+確認項目 ホスト A、Linux のカウンターあり ホスト B、利用可能なカウンターなし ハードウェア ベンダーは搭載されている CPU、マザーボード、DIMM をサポート ベンダーは搭載されている CPU、マザーボード、DIMM をサポート ファームウェア SMBIOS に Multi-bit ECC の記載あり。現在の ECC モードが表示される SMBIOS に Multi-bit ECC の記載あり。現在のモードは確認できない …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>グループ ポリシーが適用されないときに GPResult で原因を調べる</title><link>https://ja.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>GPResult を使い、グループ ポリシーが適用されない原因を調べます。リンク漏れ、セキュリティによる適用拒否、別の GPO による設定の上書きを見分けます。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Active Directory でコンピューターのポリシーを設定したのに、ワークステーションでは古い設定のままです。なぜグループ ポリシーが適用されないのでしょうか。問題のあるコンピューターで GPResult を実行し、次の順に確認します。GPO は適用範囲に入っているか。コンピューターはセキュリティ フィルターを通過したか。その設定にはどの GPO が優先されたか。
+この演習では 6 本の HTML レポートを作成し、各変更とその結果を対応づけた診断記録を残します。リンクと継承の仕組みを確認するには、 グループ ポリシー オブジェクトの解説 を参照してください。
+テスト用 OU を用意してレポートを取得する # 運用環境とは別の Active Directory ドメインで、GPResult-Lab という組織単位を 1 つと、ドメインに参加した LAB-PC01 という Windows 11 Pro または Enterprise x64 ワークステーションを 1 台用意します。コンピューター アカウントをテスト用 OU の直下に配置します。演習用 GPO とそのリンクを管理する権限のあるアカウントを使い、クライアントのローカル管理者権限も確保します。
+グループ ポリシーの管理コンソール（GPMC）で、リンクを設定せずに LAB-GP-Target と LAB-GP-Override の 2 つの GPO を作成します。どちらも コンピューターの構成 &amp;gt; ポリシー &amp;gt; 管理用テンプレート &amp;gt; システム &amp;gt; 非常に詳細なステータス メッセージを表示する を編集します。対象側は 有効、上書き側は 無効 に設定します。両方の GPO でコンピューターの構成自体は有効のままにし、既定のセキュリティ フィルターを維持して、WMI フィルターは追加しません。作業前に、テスト用 OU のグループ ポリシーの継承を調べ、競合する GPO がないか確認します。Microsoft の文書に 詳細な状態メッセージの設定 の説明があります。
+LAB-PC01 で コマンド プロンプトを管理者として起動し、次のコマンドを実行します。演習を実行するたびに、新しいローカル フォルダーを使います。コンピューター ポリシーの処理が正常に完了してからレポートを保存します。 コマンドは1行ずつ実行します。フォルダーの作成や移動、またはポリシーの更新に失敗した場合は中止します。
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html HTML を開き、コンピューター名、前回のポリシー処理時刻、ドメイン コントローラーを確認します。コンピューターの結果で GPO 名を検索し、次に目的のポリシー設定と、その設定で 優先された GPO を探します。GPResult は前回処理されたポリシーの結果セット（RSoP）を読み取ります。GPUpdate はポリシーの再処理を要求します。Microsoft の GPResult と GPUpdate のコマンド リファレンスを参照してください。
+変更前後のレポートを 3 組比較する # 以下は期待される結果を示すレポートの抜粋例です。Windows で自分の HTML レポートを生成し、診断記録には実際のレポートの文言をそのまま記載します。
+1. GPO が適用範囲外にある # どちらの GPO もリンクしていない状態では、01-scope-before.html の「適用済み」と「拒否」のどちらの一覧にも LAB-GP-Target は表示されないはずです。GPMC で GPResult-Lab、適用範囲に関係する親コンテナー、サイトのいずれにも対象 GPO のリンクがないことを確認します。対象 GPO をテスト用 OU にリンクします。上書き側にはリンクを設定しません。
+gpupdate /target:computer /force gpresult /scope computer /h 01-scope-after.html レポート 期待される表示の抜粋 変更前 LAB-GP-Target は表示されない 変更後 LAB-GP-Target が適用される。対象 GPO が優先され、設定は 有効 になる。 2. セキュリティ フィルターで GPO が拒否される # 対象 GPO のリンクを維持します。対象 GPO の 委任 &amp;gt; 詳細設定 を開き、認証されたユーザー（Authenticated Users）の 読み取り は許可したまま、グループ ポリシーの適用 の 許可 のチェックを外します。拒否欄はオフのままにし、演習用コンピューターに別経路から適用権限が付与されていないことを確認します。ポリシーを更新し、変更前のレポートを保存します。
+gpupdate /target:computer /force gpresult /scope computer /h 02-security-before.html 対象 GPO の スコープ &amp;gt; セキュリティ フィルター で LAB-PC01 をコンピューター オブジェクトとして追加します。このコンピューターに 読み取り と グループ ポリシーの適用 の両方の権限が付いたことを確認します。ポリシーを更新し、変更後のレポートを保存します。 対象のコンピューターが表示されない場合は、選択画面で オブジェクトの種類 &amp;gt; コンピューター を選びます。
+gpupdate /target:computer /force gpresult …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Microsoft 365で雇用主に見える情報：Teams、ファイル、Copilot</title><link>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Microsoft 365でTeamsの出席、業務ファイル、削除済みチャット、Copilotのプロンプトを誰が確認できるか、管理対象デバイスで何が変わるかを説明します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>雇用主は、Microsoft 365の業務アカウントでの操作やコンテンツを確認する方法をいくつも持っています。Teams会議の開催者は、あなたが参加した時刻を確認できる場合があります。レポート作成ロールを割り当てられた人はメッセージ数を確認でき、必要な権限を持つコンプライアンス調査担当者は、保持ポリシーに従って保存されたメッセージを取得できる場合があります。それぞれ目的が異なり、アクセスできる人、適用される設定、現在も残っているデータによって確認できる内容が変わります。 Microsoft 365の利用状況レポート · Teamsの出席レポートポリシー · Microsoft Purview eDiscovery Microsoft 365では誰が何を確認できる？ # まず、確認する人の役割と、知ろうとしている内容を考えます。会議を開催したマネージャーは開催者の役割で会議情報にアクセスできます。同じマネージャーが個人名付きの利用レポートを表示したり、保持対象のコンテンツを検索したりするには、別の権限が必要です。
+Microsoft 365の機能 通常アクセスできる人 表示される情報 Adoption Score (導入状況スコア) 対象となる管理者および閲覧者ロール 組織全体の利用状況と、任意のグループ集計 利用状況レポート 割り当てられたレポートロールおよび対象管理者ロール アクティビティ数と最終活動日。既定では名前を非表示 Teamsの出席情報 会議の開催者および対象となる共同開催者 ポリシーで許可される範囲の出席者と時刻 Viva Insights 有効化されたマネージャーやリーダー プライバシーのしきい値を適用した、集計済みの共同作業パターン Purview Audit 権限を持つ監査ユーザー 対応イベントの記録 Purview eDiscovery 権限を持つ調査担当者 調査対象範囲内で検索できるコンテンツ 特定の事案を調べる場合は、数値、時刻、検索結果から結論を出す前に、どの機能がその記録を作成したか確認してください。
+Teamsのアクティビティと出席情報の読み方 # Adoption Scoreと個人別の利用状況レポート # Adoption Scoreは、組織によるMicrosoft 365の利用状況をまとめます。Microsoftは、部門や地域などのグループ単位のレポートも任意で提供しています。Teams User Activityレポートは別の利用状況レポートで、ユーザーごとのプライベートチャットのメッセージ、チャネルへの投稿と返信、通話、会議の数を示します。 Adoption Scoreの概要 · Adoption Scoreのプライバシー設定 · Teams User Activityレポート Microsoftは利用状況レポートのユーザー、グループ、サイトの識別情報を既定で非表示にします。グローバル管理者は設定を変更できます。Usage Summary Reports Readerロールでも、ユーザーの詳細を含まない概要が表示されます。Microsoftによると、レポートは通常24～72時間以内に利用可能になります。 利用状況レポートのロールとプライバシー設定 Teamsレポートの音声時間には注意が必要です。Microsoftはこの項目を、ユーザーが音声を送受信した通話や会議への参加時間と定義しています。45分という記録だけでは、その人が話した時間はほとんど分かりません。 Teamsの指標の定義 会議の出席状況と通話品質 # 出席レポートは個々の会議について作成されます。Teams管理者は、レポートをオフ、常にオン、または開催者に任せる設定を選びます。レポートを利用できる場合、開催者と対象となる共同開催者がアクセスできます。 会議出席ポリシー · 開催者と共同開催者のアクセス 別々の2つのポリシー設定で、参加者をレポートに含めるかと参加者の詳細を含めるかを制御します。参加者は、ポリシーで選択が許されている場合、Identify me in attendance reportsを使ってレポートに表示するか選べます。詳細設定では、参加時刻、退出時刻、滞在時間を記載するか、出席者だけを記載するかを選びます。 出席ポリシーのオプション 通話が途切れる場合、サポートチームはCall Quality Dashboardで全体的な品質の傾向を調べ、Call Analyticsで個別の通話や会議を診断します。アクセスできるかどうかはTeamsのロールによって異なります。これらのツールは接続不良の調査に役立ちます。会議に誰が参加したかを示すのは出席レポートです。 Call Quality Dashboardの設定とロール · Teams Call Analytics 例：架空のプロジェクト会議のレポートに、参加者が10:04に参加し、10:26に退出したと記録されているとします。この行が示すのは、表示されたセッションでの22分間の接続時間です。フォローアップ作業を引き受けた人を確認するには、会議メモやタスク記録を調べます。出席レポートは別の質問に答えるものです。
+Viva Insightsでマネージャーに見える情報 # Viva Insightsは、有効化されたマネージャーやリーダーに、会議時間などの集計済みの共同作業パターンを表示します。Microsoftは、マネージャーが利用対象になるかを判断するチームの最小人数と、対象ビューでしきい値を下回るグループの結果を抑制するグループの最小人数を区別しています。これらの設定では5人が最小値として文書化されており、より高いしきい値も指定できます。マネージャーのアクセス権は構成にも左右されます。 Viva Insightsのマネージャー設定 · Viva Insightsのプライバシー保護 例：組織がグループの最小人数を8人に設定し、1週間にOutlookと …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Orbic RC400L上のRayScout：Wi-Fiと携帯網の監視</title><link>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>RayScoutがOrbic RC400LのWi-Fi・携帯網の観測とEFF Rayhunterのアラートをどうまとめるかを説明します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScoutはOrbic RC400Lを、Wi-Fiと携帯網の観測を確認するローカルダッシュボードにします。AnubisDarkwatchが開発する独立したGoプロジェクトで、EFF Rayhunterと並行して動き、選択したRayhunterアラートを取り込みます。主な利点は状況を一か所で把握できることです。近くの無線環境とRayhunterの検出結果を確認した後、Rayhunterを開いて元の携帯網記録を調べられます。 RayScoutプロジェクト 携帯網の監視だけを調べる場合は、まずRayhunterを使ってください。Wi-Fiの観測、位置情報付きのエクスポート、または任意のBluetoothセンサーが具体的な疑問への回答に役立つ場合は、RayScoutを追加します。この記事は2026年12月2日に公開されたRayScout 1.0.1を扱います。機能の説明は、タグ付けされたソースとプロジェクト文書に基づきます。 RayScout 1.0.1 RayScoutで確認できる情報 # 入力 標準のRC400L 確認できる情報 Wi-Fi 対応 2.4 GHzと5 GHzのアクセスポイントを観測し、MACアドレスのプレフィックスからベンダー情報を推定します。 携帯網 対応 モデムからセル情報を取得し、Rayhunterアラートを別に要約します。 Bluetooth Low Energy センサーを追加 文書化されたXIAO ESP32-S3連携機器がBluetoothの観測情報をハブへ送ります。 GPS 位置情報源を追加 電話または互換機器が位置を提供し、地理情報を記録します。 LoRa 対応ハードウェアを追加 オプションのWio-SX1262リレーが無線でアラートを送信します。 RayScoutはホットスポットのWi-Fiスキャン機能を使い、モデムに定期的に問い合わせてセル情報を取得します。Wi-Fiスキャンは通常のプローブ通信を送る場合があります。LoRaリレーをアラートに使うと無線送信が行われます。RC400LはLTEホットスポットです。RayScoutが新しい携帯網フィールドを解析できても、Orbicに5G無線機能が追加されるわけではありません。 RayScoutのバージョン文書 · Orbic Speed 4Gのマニュアル Rayhunterをインストールしたままにする理由 # Rayhunterはホットスポット自身の携帯網シグナリングを分析し 、基地局シミュレーターに関係するパターンを探します。 RayScoutはRayhunterの一部の検出結果を要約し 、自分の観測と並べて表示します。ヒューリスティック名、時刻、またはキャプチャが必要な場合は、Rayhunterで元の記録を開いてください。RayScoutのセル変更とRayhunterの警告は別々の証拠です。どちらも近くの送信機を誰が運用しているかは特定しません。 EFFによるRayhunterの紹介 · 初期導入時にEFFが確認した内容 meshノードを追加した後、自分のアクセスポイントが2つ目の無線アドレスで表示されたとします。RayScoutを使えば観測結果を比較できます。その項目を不審と判断する前に、ルーターの無線機器一覧を確認してください。同じ時刻にRayhunterが携帯網イベントを警告した場合は、別々に調査して記録します。時刻が一致するだけでは、2つの事象を関連付ける根拠になりません。
+ダッシュボードを確認し、エクスポートを扱う # OrbicのプライベートWi-Fiに接続し、RayScoutには http://192.168.1.1:8090 、Rayhunterには http://192.168.1.1:8080 を開きます。どちらもHTTPを使います。ホットスポットのWi-Fiをアクセス境界として扱い、共有ネットワークや公衆ネットワークに各インターフェースを公開しないでください。RayScoutサーバーでは観測情報に加えて設定とエクスポート操作も利用できます。 RayScoutダッシュボードの文書 · Rayhunter Web UIガイド RayScoutは WiGLE CSV、GeoJSON、KML にエクスポートでき、任意で第三者へアップロードできます。まずローカルにエクスポートしてください。共有前に座標と無線識別子を確認します。自分の機器の周辺で取得した記録にも、近隣のネットワークが含まれたり、観測結果が自宅や移動経路と結び付いたりする可能性があります。 RayScoutのバージョン文書 ローカルのみで作業する場合 は、アップロード用の認証情報を設定せず、 Live Map &amp;amp; Radar（ライブマップとレーダー） を開く前にインターネットアクセスを遮断してください。タブは標準でStreet Map（道路地図）を開き、位置情報がある場合は外部の地図タイルを要求します。RSSIレーダー表示はオフラインで動作します。 RayScoutのマップとレーダーのソース 次の手順を選ぶ # シミュレーション用ダッシュボードを動かす場合や、管理済みのRC400Lにハブを追加する場合は、 RayScoutセットアップガイド から始めてください。 3つのダッシュボードを使うOrbicプライバシーラボ では、DagShellの役割と各サービスを確認する順序を説明しています。 Rayhunter対応デバイスの比較 ではハードウェアを比較します。 Rayhunterセキュリティ分析ガイド では記録の確認方法を扱います。
+ストアに関する案内。 セットアップ済みのOrbicを購入する場合は、 ファームウェアを選択できるSTS Collectiveの商品ページ を確認してください。DagShellオプション付きの商品でRayScoutを探し、注文前にファームウェアを確認します。対象商品は SIMEONONSECURITY で最大20%割引にな …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rayhunter、DagShell、RayScoutを使うOrbic RC400Lプライバシーラボ</title><link>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Orbic RC400Lのプライバシーラボを構成し、Rayhunter、DagShell、RayScoutのローカルダッシュボードをテストします。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Orbic RC400Lは、ポケットサイズのLTEホットスポットに3つの役割をまとめます。EFF Rayhunterは異常なセルラー信号を検出します。DagShellはホットスポットのインターフェース、ルート、接続状態を表示します。RayScoutはWi-Fiと接続中の基地局の観測情報を加え、Rayhunterのアラートを要約します。プライベートなペネトレーションテスト環境では、3つの画面を使って自分の機器を記録し、どの層が結果を出したかを把握できます。
+準備済みの端末、またはすでに許可を得たアクセスから始めます。サービスを一つずつ確認し、再起動後に動作したものを記録してください。RayScoutのメンテナーは、Rayhunterおよび任意のDagShellと同時に使う方法を説明しています。ここで説明する3ツール構成は、各プロジェクトのドキュメントとソースコードに照らして確認しました。1台での性能と安定性は、ハードウェア上でのテストが必要です。 RayScout v1.0.1のドキュメント 3つのツールと3つのローカルダッシュボード # Orbic専用のプライベートWi-Fiに接続し、スキームとポートを含む完全なアドレスを入力します。以下のアドレスは、ホットスポットのデフォルトゲートウェイと各サービスのデフォルト待受ポートを前提とします。
+ツール ダッシュボード 用途 EFF Rayhunter http://192.168.1.1:8080 セルラー記録を開始または確認し、ヒューリスティックを調べ、キャプチャをダウンロードします。 DagShell https://192.168.1.1:8443/ 稼働時間、ホットスポットのインターフェース、ルート、アクティブな接続を確認します。 RayScout http://192.168.1.1:8090 Wi-Fiと基地局の観測情報、Rayhunterの状態を確認し、ローカルセッションをエクスポートします。 RayhunterとRayScoutはHTTPでダッシュボードを提供します。DagShellはローカル証明書を使ってHTTPSで接続します。ブラウザーの警告は、証明書への信頼が確立されていないことを示します。ダッシュボードを信頼する前に、プロビジョニング記録で証明書または署名した認証局を確認してください。管理インターフェースはプライベートな管理用リンク内に置いてください。 EFFのWeb UIドキュメント · DagShellダッシュボードへのアクセス · RayScoutダッシュボードへのアクセス サービスを一つずつ起動する # Rayhunterから始めます。 ハードウェアラベルにRC400Lと記載されていることを確認します。セルラー監視には対応するSIMを挿入してください。EFFによると、Rayhunterに有料プランは不要です。ホットスポットで通常のインターネット通信を行う場合は、通信事業者の別要件が適用されます。Rayhunterを開き、妥当な時刻の記録があるか確認します。短い基準キャプチャを保存してください。 EFF Rayhunter FAQ · Verizon Orbicサポート 準備済み、または管理下にある端末でDagShellを確認します。 HTTPSダッシュボードを開き、稼働時間を確認します。IPとルーティングの表示を、テスト環境の既知の構成と比べてください。導入記録でインストール済みビルドと証明書を確認します。確認作業は読み取り専用の診断に限ります。 DagShellプロジェクトのドキュメント · DagShellとRayhunterのガイド 既存の許可済みUSB管理アクセスを使ってRayScoutを追加します。 ARMv7ハブとUSB専用ダッシュボードには、 RayScoutインストールガイド を使います。この構成では、接続先コンピューターのhttp://127.0.0.1:8090で開きます。Wi-Fiにバインドされた標準のRayScoutサービスは表内のアドレスを使います。BluetoothセンサーやGPSソースを追加する前に、 RayScoutの概要 を読んでください。 再起動して確認を繰り返します。 標準の管理ページ、Rayhunterの記録、DagShellの状態を確認します。USB専用ガイドを使った場合は、RayScoutを手動で再起動してください。ダッシュボードに接続できればWebサービスの応答は確認できます。記録の時刻が新しくなったこと、ネットワーク状態が更新されたこと、新たな観測があることを確認し、3つのデータ経路を検証します。 インストール範囲を明確にします。 各プロジェクトが文書化している手順は、特権を伴うOrbicアクセス経路を使います。RayhunterとDagShellを設定済みの端末は、最初の2つのダッシュボードを確認する基準になります。RayScoutのUSB手順は、管理用USBアクセスがすでにあることを前提とします。端末にそのアクセスがない場合は、シミュレーションデモから始めてください。
+軽い負荷でサービスを確認する # 自分のアクセスポイントと既知のネットワーク構成を使います。RayScoutで、そのアクセスポイントの新しい観測を探します。DagShellではホットスポットのルートと状態を確認します。Rayhunterでは、現在の記録時刻と名前付きヒューリスティック警告を記録します。テスト中に設定を変えず、既知の構成と結果を比較してください。
+ポートを分けても無線機能は分離されません。 RayScoutはモデムのATインターフェースをポーリングし、RayhunterのローカルHTTPインターフェースからデータを読みます。一部のモデムインターフェースはDagShellと重複します。結果が止まったり一貫しなくなったりしたら、追加のモデムポーリングを止め、Rayhunter単体でもう一度確認します。変更 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>今日RSAが破られたら何が起きるのか</title><link>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>RSAが実用的に破られた場合に何が漏えいするか、どのTLSセッションが機密性を保つか、証明書・トークン・署名システムをどう復旧するかを解説します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>通常の公開鍵からRSA秘密鍵を確実かつ低コストで復元する方法が実証された場合、すぐに対応すべき点が二つあります。 RSA鍵配送で保護された記録済みデータが読める可能性があります。RSA署名を信頼するシステムが、偽のID、トークン、更新ファイルを受け入れるおそれがあります。 エフェメラルDiffie-Hellmanを使った過去のTLSセッションは、RSA鍵の復元だけでは機密性を失いません。ただし、鍵交換が安全で、セッションシークレットが漏れていないことが前提です。 RFC 10015、旧式TLS鍵配送 · RFC 9846、TLS 1.3 これは仮定のインシデントです。ドイツのBSIは2026年12月3日の評価で、入手可能な情報に基づき、通常運用されている暗号に差し迫った広範な脅威はないと判断しました。以下の対応は、影響を受けるシステムにとって現実的なコストでRSA秘密鍵を復元する方法が、独立して検証されたことを前提とします。量子コンピューターがこの段階に至る背景は、 耐量子暗号への移行ガイド を参照してください。 BSIの2026年12月評価 何をもってRSAが破られたと言えるのか # 最初に、その結果がどの鍵と処理に影響するかを確認します。RSA公開鍵には法が含まれます。正しく生成された法を現実的なコストで素因数分解できれば、対応する秘密鍵の機能を再構成できます。影響する鍵長では、RSA暗号化とRSA署名の両方が対象です。ライブラリが一つの暗号化モードを処理する際の欠陥なら、影響範囲はより狭くなります。秘密鍵が一つ漏れた場合は、その鍵を共有するシステムと、その鍵が委任する信頼を調べます。 RFC 8017、RSA暗号化と署名 · NIST SP 800-57 第1部、鍵の侵害 報告された結果 対応前に確認すること 最初の対応 秘密鍵が一つ漏えい 同じ鍵と関連する信頼がどこで再利用されているか 鍵を交換し、影響を受ける信頼を取り消す ライブラリまたはパディングの欠陥 どのバージョン、処理、構成が影響を受けるか 修正を適用し、該当モードを無効にして鍵の露出を評価する RSA秘密鍵の実用的な復元 影響を受ける鍵長と一般的な鍵分布、および1鍵あたりのコスト 製品から該当するRSA依存を取り除く計画を立てる 1鍵あたり1時間でも、認証局、トークン発行者、更新署名者にとっては重大です。一つの信頼された鍵が数千のシステムに及ぶことがあります。同じコストでも、無関係なサービス間で独立して生成された鍵に対する影響は異なります。一つの実証を大規模な露出の指標とみなす前に、鍵ごとの必要リソース、失敗率、独立した再現の証拠を確認してください。パディングやハッシュを変更しても、復元されたRSA秘密鍵の侵害は解消しません。 RFC 8017 · NISTの鍵管理ガイダンス どの過去の通信が読めるようになるのか # 旧式TLSでのRSA鍵配送 # TLS_RSA_*鍵交換を使う旧式TLSでは、クライアントがサーバーのRSA公開鍵でプレマスターシークレットを暗号化します。ハンドシェイク全体と暗号化通信が記録されていれば、後からRSA秘密鍵を復元することで、通信鍵の導出に使った情報が明らかになります。データ暗号にはAES-256が使われていたかもしれません。弱点は、セッションがAES鍵を取得した方法にあります。 今日サーバー証明書を交換しても、過去の記録は保護されません。 RFC 10015はTLS 1.2とDTLS 1.2でのRSA鍵配送を非推奨としています。 RFC 10015、RSA鍵配送 RSA認証を使うエフェメラルDiffie-Hellman # TLS 1.2のECDHE_RSA接続では、エフェメラル楕円曲線Diffie-Hellmanが共有シークレットを確立し、RSAが交換を認証します。TLS 1.3も認証用のRSA署名をサポートしますが、完全な公開鍵ハンドシェイクでは鍵確立を別に行います。RSA署名鍵を復元しただけでは、記録からエフェメラルシークレットを取得できません。 クライアントが侵害された認証を信頼し続けると、今後の接続はなりすましの危険にさらされます。 攻撃者は、クライアントに対して正規のエンドポイントを装う手段も必要です。 RFC 10015 · RFC 9846、認証と前方秘匿性 記録された各接続について、鍵確立と認証を比較してください。
+これはRSAだけが破られた場合の区別です。Shorのアルゴリズムを十分な規模で実行できる量子システムは、従来のDiffie-Hellmanや楕円曲線が使う離散対数問題も脅かします。再開セッションと早期データは、鍵確立の性質が異なるため、完全なハンドシェイクとは別に評価してください。ハイブリッドML-KEM鍵確立を使うセッションでは機密性の依存先が異なりますが、証明書チェーンとハンドシェイク署名は個別に評価する必要があります。 NIST IR 8547 · RFC 9846、再開と早期データ · RFC 10024、ハイブリッドTLSグループ 暗号化メール、バックアップ、エクスポート # 保存データにも同じ区別があります。暗号化アーカイブには、AESの暗号文と、各受信者向けにラップしたデータ鍵のコピーが含まれることがあります。 受信者のRSA鍵が復元されると、その鍵でラップされたアクセス可能な古いコピーがすべて危険にさらされます。 実際に使われたラップ方式は、エンベロープまたは鍵管理記録で確認してください。S/MIMEとCMSは複数の方式をサポートしているため、ファイル形式だけでは露出の有無を判断できません。 RFC 8551、S/MIME · RFC 9690、CMSでのRSA-KEM 第三者が古いラップ済み鍵と暗号文をすでに持っている場合、自分のコピーを再ラップしても第三者のコピーは復号可能なままです。自分が管理するデータには、サポート対象のラップ方式で新しいデータ鍵を使い …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>耐量子暗号とRSA:移行すべきものと導入を妨げる要因</title><link>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>RSAとAESの量子リスクを比較し、RSA-2048への攻撃に関する推定を確認して、TLS、ベンダーサポート、FIPS 140-3を考慮した耐量子移行を計画します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>耐量子暗号（PQC） は、十分な性能を持つ量子コンピューターが実用化されたときに数学的基盤を破られる公開鍵アルゴリズムを置き換えます。安全性の向上は、困難な数学問題を変更することで得られます。RSAは大きな整数の素因数分解の困難さに依存します。ML-KEMは耐量子鍵確立に関するNIST標準で、標準化されたパラメーターに対する実用的な攻撃が知られていない格子問題に依存します。AESのような現代の共通鍵暗号は別の役割を担い、設計の一部として引き続き使われます。 NISTの耐量子暗号概要 · NIST移行ロードマップ RSA-2048は理論上、脆弱です。2026年12月3日時点で、正しく生成されたRSA-2048モジュラスを破ったという公開検証済みの報告はありません。 量子アルゴリズムは存在します。公開されているハードウェア実証は、完全な攻撃に必要な誤り訂正付き計算にはまだ遠く及びません。AIを活用した研究により、必要な作業量の推定がいくつか引き下げられました。適切なハードウェアが実現する前であっても、こうした進展を注視してください。 NIST移行ロードマップ · BSIの2026年12月評価 · AI支援によるRSA-2048回路の研究 今すぐ盗み、後で解読する価値のある情報を運ぶ接続から始めてください。関連するすべてのネットワーク経路で鍵確立を更新し、その後、認証と署名を別々の計画で移行します。一部の導入では標準とソフトウェアサポートがすでに利用できます。アプリケーションが設定を隠している、片方のピアがグループをネゴシエートできない、または必要なFIPS 140-3モジュールにその操作の承認済みサービスがない場合に、障害が生じます。
+要点 # RSAと楕円曲線は同じ量子脆弱性を持ちます。 RSA鍵を大きくすると古典コンピューターに対する安全余裕は増しますが、素因数分解の問題は残ります。Shorのアルゴリズムは、一般的なDiffie-Hellman方式や楕円曲線方式を支える離散対数問題にも適用されます。 将来RSA-2048を破る場合にも時間がかかります。 仮想的な一部のマシンに関する公開推定では数時間から数日まで幅があり、アーキテクチャとリソースの前提にも大きな差があります。AESには別の量子脅威があります。鍵探索を一般的に高速化する脅威です。 安全な接続は複数の暗号処理を行います。 TLS接続では、ハイブリッドML-KEM鍵確立、RSAまたはECDSA証明書、転送データ向けのAES-GCMを使う場合があります。それぞれ異なるセキュリティ上の問いに答えます。 FIPS 203とFIPS 140-3は異なる問いに答えます。 前者はML-KEMを定義します。後者は特定の暗号モジュールに対する検証要件を扱います。検討中の正確なバージョン、プラットフォーム、モードで承認された操作を確認してください。 ネゴシエーションの実証データを使ってください。 ブラウザー、ロードバランサー、VPN、アプリケーション、サーバーがリリースノートでPQCをサポートしていても、両方のエンドポイントと選択されたアルゴリズムを確認するまでは、実際のセッションについてほとんど分かりません。 長期間維持する信頼を今すぐ保護してください。 傍受された機密記録は保存されるため、優先度の高い短期課題です。ファームウェア、証明書ルート、成果物の署名も早く計画してください。検証鍵の交換には時間がかかります。 耐量子暗号がRSAより強い理由 # 困難な問題が変わる # RSAでは、大きな素数を掛け合わせたモジュラスを使います。古典コンピューターには、推奨サイズの適切に生成されたRSAモジュラスを因数分解する実用的な一般手法がありません。暗号解析上意味のある量子コンピューター（CRQC）は、現実の暗号パラメーターに対してShorのアルゴリズムを実行できるだけの信頼性の高い量子リソースを備えるコンピューターです。Shorのアルゴリズムは、該当する量子モデルで整数の素因数分解と離散対数を多項式時間で解きます。 NIST IR 8547、量子脆弱なアルゴリズム RSA-2048からRSA-3072への移行は、古典コンピューターに対する安全余裕を高めます。NISTの鍵管理ガイダンスでは、これらのモジュラスサイズはそれぞれ約112ビット、128ビットの古典的なセキュリティ強度に対応します。どちらも素因数分解の前提を置き換えません。ECDH、ECDSA、EdDSAは公開鍵がずっと小さい楕円曲線を使いますが、Shorのアルゴリズムはその基礎となる離散対数問題にも適用されます。 NIST鍵管理ガイダンス · NIST IR 8547 ML-KEMは基礎となる問題をModule Learning With Errorsに変更します。この名前は、小さな誤差を加えた構造化方程式の大規模な集合として考えると分かりやすくなります。公開データから隠れた情報を回復するには、RSAの素因数分解や楕円曲線の離散対数計算とは異なる問題を解く必要があります。ML-DSAも構造化格子を用いますが、別の暗号処理を担います。SLH-DSAはハッシュ関数から署名を構成し、異なる数学的系統から承認済みの署名方式を提供します。 FIPS 203 · FIPS 204 · FIPS 205 現在の量子プロセッサーが実証したこと # 物理量子ビットは、ノイズの影響を受けるハードウェア要素です。論理量子ビットは複数の物理量子ビットに量子情報を符号化し、計算中に機械がエラーを検出して訂正できるようにします。重要な指標は、大規模計算の間に維持できる信頼性の高い論理演算の数です。単純な量子ビット数では、エラー率、対応演算、回路の完了に必要な時間が分かりません。 耐障害性のある中性原子量子計算に関するNIST研究 2026年12月、Quantinuumの研究者はHelios上でリアルタイムのエラー復号と普遍的な論理演算を報 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>認証済みUSBアクセスでOrbic RC400LにRayScoutをインストールする</title><link>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>RayScoutのデモを実行するか、USB経由の管理者アクセスが認証されたOrbic RC400Lにハブをインストールします。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>プロジェクトのARMv7ハブをOrbic RC400LにコピーしてRayScoutをインストールします。既存のUSBデバッグセッションに管理者アクセス権があることを確認してください。ハブをフォアグラウンドで起動し、USB転送経由でダッシュボードを開きます。標準状態のOrbicや、管理者アクセスが設定されていない端末では、下記のデスクトップデモから始めてください。模擬観測データを表示する同じインターフェースを利用できます。
+このガイドはv1.0.1リリースに基づいています。デスクトップ実行ファイルは各OS向けのインストーラーです。別ファイルのrayscout-linux-armv7は、ここで使用するハブのバイナリです。インストーラーとタグ付きREADMEではメニュー項目が異なり、ネットワークインストーラーはデバイスへの特権アクセス経路に依存します。以下の直接コピー手順では既存のUSBセッションを使用します。タグ付きソースを基に手順を確認しました。実機での実行は未検証です。 RayScout v1.0.1リリース 端末を確認してファイルをダウンロードする # ハードウェアラベルを読みます。EFF Rayhunterが動作するOrbic RC400Lを使用してください。外見が似たRC400LXや、Rayhunter対応の別端末には、それぞれ互換性の確認が必要です。 RayScoutのハードウェア要件 必要なRayhunterの録画をエクスポートし、ホットスポットの外部に保存します。端末を充電し、データ転送対応のUSBケーブルでAndroid Debug Bridge（ADB）を使うコンピューターに接続します。 EFFの録画操作 · Android Debug Bridgeのドキュメント タグ付きリリースからrayscout-linux-armv7と 同じタグのrules.json をダウンロードします。macOSではshasum -a 256 rayscout-linux-armv7、Linuxではsha256sum rayscout-linux-armv7、PowerShellではGet-FileHash rayscout-linux-armv7 -Algorithm SHA256を実行してバイナリのSHA-256を計算します。 GitHub v1.0.1リリースのメタデータ にあるARMv7アセットのdigestと完全な値を比較します。一致すれば、ダウンロードしたファイルが公開アセットと一致します。 USB経由でハブを配置して起動する # コンピューターでUSBセッションを確認します。この手順ではOrbicだけを接続してください。ADBが想定した端末をdeviceとして表示し、既存のシェルがuid=0を返したら続行します。ADBがunauthorizedを表示する場合や、シェルのユーザーIDが異なる場合は、ファイルをコピーする前に中止してください。 ADBの端末とシェルに関するドキュメント adb devices -l adb shell id ダウンロードした2つのファイルがあるフォルダーで、次の内容をconfig.jsonとして保存します。両方のリスナーは端末のループバックインターフェースにバインドされます。この例では専用のデータディレクトリを使い、ダッシュボードの確認中はGPS転送を無効にします。
+{ &amp;#34;listen_addr&amp;#34;: &amp;#34;127.0.0.1:8090&amp;#34;, &amp;#34;nmea_listen_addr&amp;#34;: &amp;#34;127.0.0.1:10110&amp;#34;, &amp;#34;data_dir&amp;#34;: &amp;#34;/data/rayscout-local/data&amp;#34;, &amp;#34;rules_path&amp;#34;: &amp;#34;/data/rayscout-local/rules.json&amp;#34;, &amp;#34;cell_baseline_path&amp;#34;: &amp;#34;/data/rayscout-local/cell_baseline.csv&amp;#34;, &amp;#34;rayhunter_forward_gps&amp;#34;: false } 新しいステージングディレクトリを作成します。この手順ではバイナリの別コピーを配置し、起動設定とファイアウォール設定は変更しません。 RayScoutの設定ソース adb shell &amp;#39;mkdir /data/rayscout-local &amp;amp;&amp;amp; chmod 700 /data/rayscout-local &amp;amp;&amp;amp; echo &amp;#34;Staging directory created&amp;#34;&amp;#39; ADBがStaging directory createdと出力した場合に限り続行します。次のコマンドを順番に実行し、転送または権限変更に失敗したら停止してください。
+adb push rayscout-linux-armv7 /data/rayscout-local/rayscout adb push rules.json /data/rayscout-local/rules.json adb push config.json /data/rayscout-local/config.json adb shell chmod 700 /data/rayscout-local/rayscout adb shell Orbicのシェルでハブをフォアグラウンド起動します。
+/data/rayscout-local/rayscout -config /data/rayscout-local/config.json そのターミナルは開いたままにします。2つ目のターミナルでコンピューターへのポート転送を設定します。--no-rebindにより、ADBがコンピューター側の既存の転送を置き換えることはありません。 ADBコマンドリファレンス adb forward --no-rebind tcp:8090 tcp:8090 転送が成功したら、接続中のコンピューターで http://127.0.0.1:8090 を開きます。ADBが競合を報告 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ローカルAI向けNVIDIA RTX PRO Blackwellベンチマーク：16～96 GB</title><link>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>RTX PRO Blackwell GPU 5製品を、ローカルチャット、動画生成、コーディングエージェントの同時実行で比較します。VRAMが24、32、48、96 GBになると、どのタスクで差が出るかを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>ローカルチャットと動画生成に使うワークステーションなら、私なら32 GBのRTX PRO 4500までにします。24 GBのカードでも、4ビット精度なら270億パラメータのモデルを実行できました。32 GBのカードには8ビット版も収まり、動画生成ジョブは9件すべて完了しました。48 GBに増やしても、テスト対象の8モデルのうち新たに収まるものはありませんでしたが、同時に実行できるコーディングエージェントは9から16に増えました。 Alex Ziskindによるベンチマーク カード選びは、何を同時にメモリに収める必要があるかで決まります。1人で使うなら、実行したいモデルや最も負荷の高いレンダリングを基準に容量を選びます。共有サーバーでは、モデルの重みだけでなく、会話に必要なメモリも見込みます。1つのモデルサーバーでは、複数のユーザーが1組のモデルの重みを共有します。一方、処理中の会話ごとに、入力と応答を保持するメモリが必要です。
+コーディングエージェントにはどれだけのメモリが必要か # コーディングエージェントはファイルを読み、ツールを呼び出し、その結果を後続のターンで使います。実行中のセッションは、それぞれ会話の状態をGPUメモリに保持します。Agent Headroomテストでは、ツール呼び出しを含む記録済みのコーディングセッションを、5枚のカードで同じ9Bモデルを使って再現しました。各エージェントには最大64,000トークン分のコンテキストを確保しました。すべてのターンを完了したエージェントだけを集計しました。 エージェントのベンチマーク 最小容量のカードと最大容量のカードを比べると、総メモリ容量は6倍で、同時に処理できたエージェント数は19倍でした。各カードで、モデルがメモリを占有するのは1組分だけです。その固定分を超えるメモリを、追加のセッションに割り当てられます。ただし、各セッションはGPUの演算資源とメモリ帯域幅を共有します。それぞれのテスト負荷では、エージェント1つあたりのテキスト生成は4500のほうが6000より速く、6000は同時に29多くのエージェントを処理しました。
+RTX PROのモデルとVRAM 全ターンを完了したエージェント数 その負荷でのエージェントあたりの出力速度 2000 · 16 GB 2 報告なし 4000 · 24 GB 5 報告なし 4500 · 32 GB 9 約61トークン/秒 5000 · 48 GB 16 報告なし 6000 Max-Q · 96 GB 38 約19トークン/秒 1つの9Bモデルを共有し、各エージェントのコンテキストウィンドウを64Kとした場合の完了セッション数。
+モデルを読み込み済みでもユーザーが待たされる理由 # 最初のトークンまでの待ち時間は、リクエストを送ってから応答の最初のトークンが届くまでの時間です。vLLMに64件のリクエストを同時に送り、各ユーザーの入力を1,024トークン、要求する出力を256トークンとしました。Gemma 4 31Bでは、最初のトークンまでの待ち時間が48 GBの5000での29秒から、96 GBの6000での2.3秒に短縮されました。端末の前で応答を待つチームにとっては、短い応答の残りがどれだけ速く生成されるかよりも、この26.7秒の差のほうが重要です。 共有サーバーのベンチマーク 32 GBのカードでは、別のモデルを使ったテストで待ちが生じる様子が分かります。27Bモデルを読み込んだ後、4500のキー・バリュー（KV）キャッシュには約65,000トークン分の空きがありました。このキャッシュは先行トークンのキーとバリューを保持し、モデルが各ステップでそれらを再計算せずに済むようにします。64件すべてのリクエストが同時に最大長に達すると、合計は81,920トークン、つまり64 × (1,024 + 256)です。入力だけで計65,536トークンに達し、すでに丸めたキャッシュ容量の概算値に近づいていました。最初のトークンまでの待ち時間は24.2秒に達しました。キャッシュ容量の逼迫は遅延の一因ですが、カード間では演算性能と帯域幅にも差があります。これらの時間は、個別のワークロードにおける測定例として参照してください。遅延の集計指標、試行回数、キャッシュ設定の詳細は示されていません。 vLLMによるKVキャッシュの解説 以下の表とグラフでは、両カードで同じGemma 4 31Bを使った結果を直接比較します。
+RTX PROのモデルとVRAM 64件のリクエストでの最初のトークンまでの待ち時間 5000 · 48 GB 29秒 6000 Max-Q · 96 GB 2.3秒 両カードでモデルとリクエスト長は同じ。棒が短いほど待ち時間も短い。
+24 GBと32 GBで1件のジョブにどんな差が出るか # 対話型チャットでは、まずモデル全体がGPUメモリに収まるかを確認します。5枚のカードはすべて、システムRAMを128 GB搭載した同じDell Precision Xeonワークステーションでテストしました。96 GBのカードはRTX PRO 6000 Blackwell Max-Q Workstation Editionです。4ビット版のQwen 27Bを実行するには約16.6 GBが必要でした。16 GBのRTX PRO 2000ではCPUが処理の一部を担い、24 GBのRTX PRO 4000ではモデル全体がGPUメモリに収まりました。出力速度は毎秒12.9トークンから32.3トークンに上がり、約2.5倍になりました。96 GBのカードは、同じチャットタスクで毎秒約80トークンに達しました。 単一ユーザーのベンチマーク RTX PROのモデルとVRAM 4ビットモデルの実行先 Qwen 27Bの出力速度 2000 · 16 GB GPUとCPU 12.9トークン/秒 4000 · 24 GB GPUのみ 32.3 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>LinuxでNVIDIA GPUとSuprnovaを使ってNEBをマイニングする方法</title><link>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>LinuxとNVIDIA GPUでNEBを採掘します。Suprnova、HeroMiners、2Miners、LuckyPoolのTLSアドレス、手数料、最低支払額を比較します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>LinuxでNeural Engine Byte (NEB) をマイニングするには、SuprminerにNEBの公開受取アドレスを指定し、Suprnovaのプールマイニング用TLSポート (7806) に接続します。 まず、マイニングソフトでシェアが承認されたことを確認します。次に、プールで同じアドレスの下にワーカーが表示されることを確認します。2026年11月のテストでは、GeForce RTX 3070の3枚すべてで両方を確認できました。このテストは12月のネットワーク更新前にSuprminer v1.9.63で行いました。 Suprnovaの設定ガイド 要点 # プールに渡すのは 公開受取アドレス だけです。暗号化したウォレットファイルとパスワードは、信頼できるコンピューターに保管します。 選択した各GPUでシェアが承認されたこと と、Suprnova上のワーカー名を確認します。 予備のプールを選ぶ前に、 NEBマイニングプールのアドレス を比較します。 報酬が 未確認から支払い可能に変わるまで を追跡してから、使えるコインとして数えます。 始める前に # ハードウェアと所要時間。この手順では、x86-64 LinuxとNVIDIA RTX 3070を使います。ここで指定するマイニングソフトのバージョンは、GTX 16シリーズとRTX 20〜50シリーズに対応し、NVIDIAドライバー610以降を推奨しています。ドライバーが正常に動作していれば、セットアップに約15〜30分を見込み、シェアの承認と報酬の支払いには別途時間を見込んでください。シェルと、ユーザーが書き込めるディレクトリが必要です。マイニングソフトは一般ユーザー権限で実行します。 ウォレットとソフトウェア。ウォレットはNEBプロジェクトが提供し、SuprminerはSuprnovaが別途配布しています。チェックサムファイルが混在しないよう、ダウンロードしたファイルは別々のディレクトリに保存します。 NEBウォレットのリリース · 以下の手順で使うSuprminerのリリース GPUの選択。まず、テストに使うGPUでほかの処理を停止します。次に nvidia-smi -L を実行し、各GPUのUUIDを記録します。以下のシェルの例ではGPUを1枚使います。プールでは、1つのワーカーで複数のGPUを使えます。 SuprminerのNEBガイド 1. ウォレットを作成し、受取アドレスを保存する # 信頼できるコンピューターで、使用するOS向けの NEB 1.2.0ウォレットバンドル をダウンロードします。Linux向けバンドルのリリースには、署名用の鍵、署名済みのチェックサム一覧、アーカイブの署名が含まれています。鍵のフィンガープリントをプロジェクトのリリース手順と照合し、署名とアーカイブを検証してから、バンドルを展開します。ウォレットとマイニングソフトは別々のコンピューターで動かせます。 ウォレットのリリースと検証手順 公開されているx86-64 Linux向けウォレットには glibc 2.34以降 が必要です。ウォレットを使うコンピューターで getconf GNU_LIBC_VERSION を実行して確認します。x86-64 Linuxでは、 NEB 1.2.0のリリース から取得したアーカイブと、対応する .sig および release-key.asc を同じディレクトリに置きます。まず鍵の情報を表示します。
+gpg --show-keys --with-fingerprint release-key.asc フィンガープリントを、プロジェクトのリリース手順に記載された EBF3 A9A0 37BC D121 0464 2A30 D7FC 5241 9E25 BBC4 と照合します。一致した場合に限り、先に進みます。以下の手順では、アーカイブの分離署名を検証してから展開します。
+wallet_archive=neb-1.2.0-linux-x86_64.tar.gz gpg --import release-key.asc &amp;amp;&amp;amp; gpg --verify &amp;#34;$wallet_archive.sig&amp;#34; &amp;#34;$wallet_archive&amp;#34; &amp;amp;&amp;amp; tar -xzf &amp;#34;$wallet_archive&amp;#34; neb-wallet を含む展開先のディレクトリで、未使用のファイル名を指定してウォレットを作成します。プロジェクトのドキュメントには、以下のコマンドが記載されています。NEBメインネットのウォレットをすでに持っている場合は、作成を省略します。
+umask 077 ./neb-wallet --wallet wallet.txt new ./neb-wallet --wallet wallet.txt address 暗号化したウォレットファイルと、そのパスワードをバックアップします。 マイニングリグにコピーするのは、neb1 で始まる公開アドレスだけです。Suprnovaでは、このアドレスをアカウントとして使います。以下のマイニング用パスワード x は、プールに渡すダミーの値です。 NEBウォレットのドキュメント · Suprnovaの設定手順 2. Suprminerを検証し、データセットを確認する # 現在のネットワークでNVIDIA GPUを使う場合は、Suprminer v1.9.79以降を使用します。2026年12月9日のブロック30420から、NEBの採掘では試行ごとにKeplerとTESSの両モデルを使用します。 ネットワーク更新に関するSuprminerのリリースノート マイニングリグ上の空のディレクトリに、 Suprminer v1.9.120のダウンロードページ から suprminer-1.9.120-linux-x86_64.tar.gz をダウンロードします。以下のハッシュ値は このLinux向けNVIDIAビルド専用 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEBの学習証明は科学研究に役立つ成果を生むか？</title><link>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>NEBのブロックチェーンを、KeplerとTESSのモデル、暗い恒星の対照試験で明らかになった失敗、継続的な科学利用に必要な証拠から評価する。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte（NEB）は、 第三者が独立に検証できるモデル を生成する。公表された試験のうち、最も強い裏付けを示すものは、モデルがどこで役に立たなくなるかも示している。学習に使わず取り分けた望遠鏡の観測信号では、NEBのトランジット系外惑星探査衛星（TESS）用モデルが250件の食のうち223件を検出した。一方、より暗い恒星のサンプルでは、同じモデルが実際の観測データよりもノイズ対照データで多くの信号を食と判定した。天文学者にとっては、無料のモデルを試す根拠になる。何年分もの電気代を見込むマイナーにとっては、モデルの需要を裏付けるには至らない。 プロジェクトによるTESSの実験と対照試験 ブロック生成後にNEBの学習証明が残すもの # 学習証明 では、学習データを使った計算に基づいて、マイニング報酬を得る資格が決まる。NEBは整数演算を使うため、他のノードも結果を厳密に再現できる。BLAKE3というハッシュ関数が、計算結果と試行キーから抽選に使う数値を生成する。比較的緩いネットワークのしきい値を満たせば、有効なシェアが得られる。さらに厳しいブロックのしきい値を満たせば、マイナーはブロックを提案できる。 NEBのシェアに関する規則 NEBのメインネットは2026年11月18日、2種類の 分類器 とともに稼働を開始した。分類器は、信号にラベルを付けるように学習した小規模なニューラルネットワークだ。Keplerモデルは、惑星のトランジット候補を偽陽性と区別する。トランジットとは、天体が恒星の手前を横切ることで、恒星の見かけの明るさが一時的に下がる現象だ。TESSモデルは、食に似た信号を不要な信号と区別する。各モデルは、学習によって得られた数値である重みを個別に持つ。ブロックごとに2つのデータセットを交互に使う。 メインネット仕様 · モデル構造 GPUの計算から再利用可能なモデルまで プロトコルで定める内容 試行 候補ヘッダーに基づいて16件のサンプルを選ぶ。それらの学習勾配は重みの調整案に相当し、抽選に使う数値の決定に用いる。 チェーン上のシェア 抽選に使う数値がネットワークのシェア目標値を満たせば、ブロックへの収録対象となる。プールが集計に使う、条件の緩いシェアには別の用途がある。 モデルの更新 ブロックには、前のラウンドで条件を満たしたシェアを列挙する。ノードは各シェアの寄与を再計算し、対応する重みを更新する。リストが空なら、重みは変わらない。 エクスポート ノードは getmodel 呼び出しを通じてモデルデータを提供する。研究者はスナップショットを使って別の観測データにスコアを付け、手法を比較する。 電気代を評価するうえで、この違いは重要だ。モデルの状態が同じ間、マイナーはサンプルごとの厳密な計算結果をキャッシュし、後続の試行で再利用する。試行回数を増やせば当選の機会は増えるが、それだけでは学習も同じ割合で進むとはいえない。コンセンサスは計算を検証する。科学的価値は 独立した検証 で測る。 シェアと更新の規則 · 計算結果の再利用と前提に関するホワイトペーパー · ノードのインターフェース 天文学でモデルの性能が確かめられた範囲 # プロジェクトは、 ブロック11,457 時点のTESSモデルのスナップショットを、学習に使わず取り分けた1,860件の信号で評価した。サンプルの大半が不要な信号なので、すべてを不要と判定するだけで正解率は86.6%になる。NEBの正解率は95.0%だった。正解率だけを見るよりも、誤判定の内訳を見る方が結果を詳しく把握できる。 TESSの評価とデータの準備 学習に使わず取り分けた信号での評価項目 結果 検出した既知の食 250件中223件 見逃した既知の食 250件中27件 確認対象と判定された不要な信号 1,610件中66件 確認対象のうち既知の食に該当する割合 289件中223件、約77% 別の処理パイプラインで処理した より暗い1,977個の恒星 では、対照試験で弱点が明らかになった。チームは光度曲線を1本ずつ上下に反転させた。本物の減光は、反転後には光度のピークになる。それでもモデルは、反転した光度曲線では319件、実際の光度曲線では56件しか食と判定しなかった。このサンプルでモデルが検出した候補をすべて天文学者に回せば、限られた確認時間を浪費することになる。 暗い恒星を対象とした対照試験 次にプロジェクトは、減光がどこで生じたかを確かめるため、元の観測画像をピクセル単位で調べた。チームは2回の探索で、互いの手前を通過して食を起こす恒星のペアである 6組の食連星 を報告した。そのうち5組はすでにカタログに登録されていた。決め手はピクセル単位の確認だった。別のプログラムである neb-sky は、CPUのスレッドを使ってさらに多くの光度曲線を探索する。プロジェクトのマイニングソフトウェアにも、利用者が有効にできる機能としてこの探索が組み込まれている。ブロックを採掘した事実だけでは、この探索に参加したことの証明にはならない。 プロジェクトの結果 · 天体探索ツールのリリース NEBが長期的に成り立つために必要なもの # 科学利用。 独立したチームに、重みを固定したモデル、モデルがまだ見ていない恒星のデータ、一定の確認作業予算を用意する。1時間あたりに見つけた候補数を、従来型の分類器や、ピクセルの確認から始める探索手法と比較する。成功例とともに、見逃しや誤検出も公表する。以前のKepler試験は、このリスクを示している。ブロック1,428時点の旧テストネットモデルを使ったブラインド検証では、探索で既知の惑星信号を17件見つけ、分類器はそのうち9件を惑星と判定した。 Keplerのブラインド再検出試験 ブロックチェーンが生む価値。 同じ公開データを使ってNEBと従来の学習処理を比較し、学習に使わず取り分けたデータでのスコアを同じ指標で評価し、コンセント …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RTX 3070 3枚で比較するNEBとPearlのマイニング収益性</title><link>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>電気料金を$0.115/kWhとして、NEBのプール計上報酬と、同じGPUでのPearlの推計収益を比較します。NEBの損益分岐価格と、PearlのFP8移行案がRTX 30および40シリーズに与える影響を解説します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>RTX 3070 3枚で比較すると、 GPU電気代差し引き後の日次推計利益はPearlの方が高くなりました 。電気料金を$0.115/kWhとすると、Neural Engine Byte（NEB）の試験では、 GPU電気代を引いて1日あたり$1.01 、未確定報酬がすべて確定すれば $1.25 でした。同じカードでPearl（PRL）を採掘した場合の推計は 1日あたり$2.81 でした。今回の試験ではNEBの報酬がGPUボードの電気代を上回ったため、Pearlの採掘が採算割れした場合にはNEBを再検討する余地があります。利益にはカードの購入費を含めていません。
+RTX 3070 3枚で得たNEB報酬 # 2026年11月28日午後7:38（米国中部時間） の時点で、Suprnovaでの試験開始から約22.13時間が経過していました。3枚のカードはまとめて1つのワーカーとして登録しました。SuprnovaのアカウントAPIでは、 支払い済みが3.17454 NEB、確定済みで支払い待ちが0.86145 NEB、未確定が0.51558 NEB でした。
+プールAPIの totalBalance が示す4.03599 NEBには、過去の支払い分も含まれます。未確定分を加えると、プールアカウントに計上された累計報酬は4.55157 NEBです。この報酬には、計測開始直前にセットアップのため短時間稼働させた2回分も含まれます。 Suprnovaの支払い条件 · プールAPIのドキュメント プールが配信するSafeTradeのNEB/USDT価格を用い、USDTを米ドルと等価として、計上報酬を 1 NEBあたり$0.442 で評価しました。価格フィードが示した直近24時間の取引高は約14,049 USDTでした。直近の約定価格は評価額の算定に使えます。特定の数量を実際に売却できる価格は、買い注文、スプレッド、手数料によって変わります。今回の試験では売却していません。 Suprnovaの価格フィード · NEBの取引市場一覧 3枚合計、1日あたりの米ドル額 NEB（確定分 / 未確定分込み） Pearlの推計 手数料差し引き前の総収入 未測定 $3.67 プールとマイニングソフトの手数料差し引き後の収入 $1.93 / $2.18 $3.56 GPUの電気代 $0.93 $0.75 GPU電気代差し引き後の利益 $1.01 / $1.25 $2.81 計算には丸め前の値を使っています。NEBの未確定報酬を含めても、 リグ全体でPearlが1日あたり$1.55上回り 、NEBの利益はPearlより55%低くなりました。支払い済みの報酬と、確定・未確定を含む未払いの計上報酬には、Suprnovaのプール手数料1%がすでに反映されています。NEB採掘時のSuprminerの手数料は0%です。7,837件のテレメトリ測定値によると、カードの合計消費電力は平均336.9 Wで、1日あたり約8.09 kWhに相当します。各カードの電力上限は120 Wに設定して稼働させました。 Suprnovaのプール利用条件 同じカードでのPearlの収益を推計した方法 # 切り替え直前にマイニングソフトが報告したハッシュレートは 70.22、70.25、70.23 TH/s 、対応する消費電力は 89.6、93.6、88.7 W でした。合計210.70 TH/sに、切り替え後にHashrate.noが示した収入単価（1 TH/sあたり1日$0.0174）を掛け、LuckyPoolの手数料1%とSRBMiner 3.9.0のPearl向け開発者手数料2%を適用してから、電気代を差し引きました。TH/sはPearlの処理に対する単位です。PearlのTH/sとNEBのMH/sを直接比較しても、その比率に意味はありません。 Pearlの収入単価 · LuckyPoolの利用条件 · SRBMiner 3.9.0の手数料表 比較を再現するための項目 計算式 NEBの1日換算収入 計上されたNEB × 24 ÷ 22.13時間 × $0.442 Pearlの手数料差し引き後の収入 210.70 × $0.0174 × 0.99 × 0.98 1日あたりの電気代 ボード消費電力（W） ÷ 1,000 × 24 × $0.115 両者の数値は根拠となるデータが異なります。 NEBは実際にプールに計上された報酬を1日分に換算しています。Pearlは切り替え前の測定値と、その後の市場ベースの収入単価を使っています。どちらの列も、同じ24時間に実際に支払われた額、収益性の逆転が続くこと、コンセント側で測った消費電力に基づく利益を示すものではありません。利益の計算には、ホストの消費電力、冷却、電源ユニットの変換損失、機材費、出金手数料、売却費用を含めていません。Pearlで任意に利用できるマージマイニングの収入も比較から除外しています。 Pearlのプールの選択肢 · Pearlのマイニング設定と採算性 PearlのFP8移行がRTX 30および40シリーズに与える影響 # 11月28日時点で、 PearlはテストネットでFP8を有効化していました 。11月26日にマージされたコンセンサスルールの変更では、メインネットで有効化するブロック高は未設定のままでした。ここでのFP8は、所定の丸め規則に従う8ビット浮動小数点の行列演算を指します。ルールにはH100とB200の2つの演算プロファイルが組み込まれました。GPUが一部のFP8演算に対応していても、それだけでいずれかのプロファイルの検証を通る結果が得られるわけではありません。 マージ済みのPearlコンセンサスルール変更 · 検証器のデバイスプロファイル 試験に使った3070を含むRTX 30シリーズ。 AmpereのTensor CoreはFP8演算にネイティブ対応していません。マージ済みのプロファイルがメインネ …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>プライベートなAI環境に活用するなら、どの古いノートPC・デスクトップPC・スマホが向いている？</title><link>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>llama.cpp RPCで1つのモデルを2台のコンピューターに分けて載せ、Ollamaで選べる構成と比較し、余っている機材でプロンプトの処理速度、メモリの余裕、消費電力を測ります。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>1つのモデルを2台のコンピューターで動かすには？ モデルファイルがあるマシンで llama-server を、もう一方で llama.cpp RPC ワーカーを動かします。ワーカーはモデルの一部を保持し、自分のハードウェアで計算します。標準版の Ollama では、2台目のサーバーを用意すると、リクエスト全体を送れる先がもう1つ増えます。構成を選ぶときは、1つのモデルを載せるメモリ、長いプロンプトを読み込む時間、2人目のユーザーを処理する余力のうち、どれが足りないかを考えます。
+まずは手持ちで最も速いPCを使いましょう。 ローカルモデルに実際に使うプロンプトを1つ送り、次に、もう1台で何を解決したいかを考えます。デスクトップPCがチャットを処理する間に、余っているノートPCで文字起こしを終えられるなら、そのノートPCを動かす電力に見合う価値があります。どちらのPCも単体では使えるメモリが足りず、モデルを分割しても用途に必要な応答速度を確保できるなら、2台に分けて動かす意味があります。古いスマホは、クライアントとして役立つことがよくあります。
+1台で動かせるモデルを確認する # 8 GBのスマホ3台と16 GBのノートPCを合わせると、搭載RAMの合計は40 GB です。ノートPC上のアプリケーションから見えるのは、そのPCのメモリだけです。OSやほかのプログラムもその一部を使います。モデルのランタイムには、重み、一時バッファ、先行トークンの情報を保持するキー・バリューキャッシュを格納する領域が必要です。会話が長くなったり、同時利用者が増えたりすると、必要なメモリも増えます。モデルファイルが搭載RAMより小さくても、実際に使うコンテキスト長で読み込みを試す必要があります。 モデルサイズ、コンテキスト、メモリ 手持ちの機器 最初に試す作業 古い業務用PCやノートPC 小型の量子化モデルをローカルで読み込みます。普段使う文書を要約させ、所要時間を測ります。 ゲーミングデスクトップPC インストール済みのランタイムがGPUを認識するか確認します。モデルの読み込み中にGPUメモリとシステムRAMの使用量を確認します。 余っているスマホ ブラウザーをチャットクライアントとして使うか、小規模なタスクをオフラインで実行します。電源につないだまま使う前に、バッテリーの状態を確認します。 十分な性能を持つもう1台のPC 文字起こし、検索用の埋め込みベクトルの生成、同じチャットモデルの別インスタンスの実行など、独立した作業を割り当てます。 量子化では、重みを低い精度で保存してメモリ使用量を減らします。混合エキスパートモデルは、トークンごとに一部のエキスパートの重みだけを使いますが、ランタイムはほかのエキスパートにもアクセスできる必要があります。CPUへのオフロードやストレージを使った読み込みでは、転送時間と引き換えに、限られたGPUメモリの使用量を抑えられます。アダプター、スイッチ、GPUを購入する前に、実際に使うモデルファイル、ランタイムのビルド、コンテキスト長の組み合わせで試してください。 llama.cppの推論とハードウェアバックエンド 2台目を加えると、メモリはどれだけ増える？ # 必要な容量を見積もる例として、Qwen2.5-14B-Instruct を取り上げます。Q4_K_M の GGUF ファイルはディスク上で8.99 GB、約8.37 GiBです。8 GiBのGPUでは、ファイルのサイズだけでも容量が足りません。まず、各マシンで空きVRAMと空きシステムRAMを別々に測ります。ユニファイドメモリを採用したデバイスでは、CPUとGPUが同じメモリを共有します。両方を足すと、実際の2倍の容量があるように見えてしまいます。 量子化ファイルのサイズ コンテキスト長によって必要なメモリは変わります。このモデルには48層と8個のキー／バリューヘッドがあり、各ヘッドは128個の値を持ちます（隠れ次元数5,120をアテンションヘッド数40で割った値）。キーとバリューが16ビットの場合、キャッシュは1トークンあたり約 192 KiB です。内訳は2配列 × 48層 × 8ヘッド × 128個の値 × 2バイトです。1シーケンスの場合、2,048トークンで約0.375 GiB、8,192トークンで1.5 GiBのキャッシュが必要です。ファイルサイズを足すと、必要量の目安はそれぞれ 8.75 GiBと9.87 GiB です。計算用バッファ、その他のメモリ割り当て、OSが使う分は含みません。モデルやキャッシュ形式が変われば、計算結果も変わります。 Qwenのモデル設定 デスクトップPCのGPUに6 GiB、ワーカー側のGPUに4 GiBの空きがある場合、コンテキストが長い方の例では約0.13 GiBしか残りません。コンテキストを短くするか、一部の層をホストのRAMに置いてから測定します。一方、32 GBのDDR3、2 GBのQuadro K2000M、SSDを搭載したThinkPad W530では、検討する点が異なります。まずCPUで推論し、プロンプトの処理速度と出力速度を記録します。VRAMを見積もりに入れる前に、ランタイムのデバイス一覧にQuadroが表示されるか確認します。CPUで長い文書を読み込むのに時間がかかりすぎてチャットに向かない場合は、ノートPCをRPCワーカーに加える前に、夜間に要約を実行してみます。 読者のThinkPad構成 最も性能の高いホストでローカルチャットを始める # OSとハードウェアに対応するllama.cppの公式ビルドを使います。用途がライセンスで認められている、小型の 指示チューニング済みGGUFファイル を選びます。GGUFは、対応するランタイムで使えるようにモデルをまとめた形式です。llama-server にパスが通っている状態で、ターミナルからローカルファイルを指定して起動します。 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>古いAndroidスマホ2台で1つの言語モデルを動かす方法</title><link>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>PrivateLM で Android スマートフォン 2 台を接続し、端末で測定した処理帯域とギガビット回線の想定速度から、llama.cpp RPC のロード時間と 1 秒あたりの出力トークン数を見積もります。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>古いAndroidスマホ2台で、1つの言語モデルを分担して動かせます。 PrivateLMでは、片方がモデルファイルを開いてチャットを実行します。もう片方は重みの一部をRAMに保持し、CPUで計算を担当します。まずは1台目に収まる小さなモデルから始めます。2台目を使う場合と使わない場合で同じプロンプトを実行し、応答時間とメモリの分担を確認します。余ったノートPCやデスクトップPC、チャット画面専用にしたいスマホについては、 プライベートなAI環境で古い機器に役割を割り当てる方法 を参照してください。
+スマホ2台を準備する # 両方の端末で、64ビットARM向けのAndroid 9以降が動作している必要があります。処理が速く、空きメモリの多い端末をコーディネーターにします。初回の実行中は両端末がスリープに入らないようにしてください。以下の手順は、PrivateLMのAndroid向けクラスター版とそのソースコードに基づいています。後述の速度は、別のプロジェクトが機種を明示して測定した値です。 PrivateLMのクラスター版リリース · Android版のビルド要件 両方の端末で、上記リリースの配布ファイルから PrivateLM-1.0.7.apk をダウンロードします。ファイルを開き、Androidから確認が出たら、ファイルを開いたアプリにこのパッケージのインストールを許可します。インストール後はその許可をオフに戻します。 コーディネーターだけで、Qwenから qwen2.5-0.5b-instruct-q4_k_m.gguf をダウンロードします。GGUFはこの実習で使うモデルファイル形式です。ダウンロードサイズは491 MBです。ダウンロードしたファイルとインポート時に作られるコピーの両方を保存できる空き容量を確保します。ワーカーはモデルの読み込み時に、割り当てられた重みを受け取ります。 使用するQwenモデルのファイル 両端末を、互いに通信できるプライベートなWi-Fiネットワークに接続します。ダウンロード後なら、インターネットに接続せず、テスト用端末だけをつないだ予備のルーターで十分です。ワーカーは認証なしでllama.cppのRPC接続を受け付けます。オプションのHTTPサーバーはオフのままにし、無害なプロンプトを使います。 Androidワーカーの実装 ワーカーをペアリングし、モデルを2回実行する # 両端末で Settings（設定）を開き、Phone cluster（スマホクラスター）を選びます。予備の端末で Worker（ワーカー）を選びます。Androidにバッテリー使用の制限を解除するか聞かれたら、画面の案内に従い、PrivateLMに戻ります。QRコードが表示されるまでワーカーの画面を開いておきます。コーディネーターで Master（親機）を選び、Scan a worker&amp;#39;s QR code（ワーカーのQRコードを読み取る）をタップして、カメラをワーカーの画面に向けます。カメラへのアクセスを求められたら許可します。 コーディネーターに Workers (1)（ワーカー1台）と表示されれば、ペアリングは完了です。失敗した場合は、両端末が同じネットワークに接続されたままか、ルーターがWi-Fi端末同士の通信を許可しているかを確認します。カメラが使えない場合は、コーディネーターで Find nearby（近くの端末を探す）を使い、対象ワーカーの横にある Add（追加）をタップします。 ペアリング画面の操作項目 コーディネーターで Models（モデル）を開き、My models（マイモデル）に進みます。Import（インポート）をタップし、Import file（ファイルを取り込む）を選び、Androidのファイル選択画面でダウンロード済みのGGUFを指定します。ライブラリにファイルが表示されたら、その行にある Load（読み込む）をタップします。このテストにはGGUFを使います。PrivateLMのLiteRTモデルは1台で動作します。 モデルライブラリの操作項目 コーディネーター単体で時間を測ります。 選択肢が表示されたら、Load on this phone only（この端末だけで読み込む）を選びます。Chat（チャット）を開き、「古いスマホの再利用方法を5つ教えてください。」と送信します。送信から最初の文字が表示されるまでと、送信から回答が完成するまでの時間を記録します。回答の長さを比較できるように、出力も保存します。アプリが自動で分散配置を選んだ場合、その読み込みでは単体の時間を測れません。比較には、より小さいGGUFを選びます。 同じファイルを2台で動かします。 モデルライブラリで、読み込み済みのモデルの Unload（読み込みを解除）をタップします。同じファイルを再度読み込みます。コーディネーターのメモリに余裕がある場合は、Share with 1 worker（ワーカー1台と分担）をタップします。モデルの推定必要量がコーディネーターのメモリ予算を超える場合、端末の予算を合算して足りれば、アプリが使用する端末を自動で選びます。新しいチャットを開始し、同じ設定で同じプロンプトを送ります。 このリリースでのモデル配置 2台とも処理に参加していることを確認します。 コーディネーターのクラスター画面に戻ります。Loaded model（読み込み済みモデル）の欄で、Running on 2 phones（2台で実行中）と表示され、各端末の重みの分担量が0より大きいことを確認します。アプリはワーカー側の重みバッファーを読み取り、ファイルの残りからコーディネーターの分担量を推定します。ワーカー側でも、Sharing with master（親機と分担中）と表示され、Holding（保持量）が0より大きいことを確認します。ペアリング済みでも、ワーカーに重みの割り当てがなければ、分散実行 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Home Assistant Core 2026.11 から 2026.10.4 へのロールバック後に HTTP ストレージバージョン 3 を修復する</title><link>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Yellow で Home Assistant Core 2026.11 が 2026.10.4 に戻った後に発生する HTTP ストレージバージョン 3 のエラーを修復します。安全策を組み込んだコマンドと検証済みの出力を示します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Home Assistant Core 2026.11 の更新に失敗し、手元の Yellow CM4 は 2026.10.4 に戻りました。Yellow はネットワーク上で到達可能でしたが、ダッシュボードを表示しなくなりました。ロールバック後の HTTP 設定ファイルはストレージバージョン 3.1 でしたが、Core 2026.10.4 が対応するのはバージョン 2.2 です。ファイルを保全し、厳密な検査を通したコピーを変換して HTTP アクセスを復旧した後、Core を 2026.11.1 に更新しました。
+要点 # 不一致を確認します。 Core のログエラーを、インストール済みリリースと HTTP ストレージバージョンに照らして確認します。 ファイルを保全します。 復旧前に未変更のコピーと、デバイス外のバックアップを確保します。 結果を検証します。 Core の状態、保存済みリスナーポート、ダッシュボード、インストール済みバージョンを確認します。 この事例に対する修復手順: HTTP ファイルを保全し 、 バージョン 2.2 の候補を作成して検証し 、 Core を停止してからインストールし 、 更新後の状態を確認します 。変換処理は元のフィールドを確認し、差異があれば停止します。確認していない HTTP ファイルには適用しないでください。
+作業を始める前に # Yellow CM4 への物理アクセス、USB-C データケーブル、動作するシリアルコンソール、利用可能なバックアップまたは保全済みの設定が必要です。手動手順ではホストシェルへのアクセスと、JSON の慎重な確認が必要です。診断と修復に少なくとも 30 分を見込んでください。大規模な環境では Core の起動やバックアップの復元にさらに時間がかかります。
+障害を特定する # Core のログには、決定的なエラーが表示されていました。
+Storage file http has version 3 which is newer than the max supported version 2 旧バージョンの Core は http を読み込めませんでした。フロントエンドや HTTP に依存する他のコンポーネントも失敗しました。ルーターからリースを取得できたことや Observer ページが正常だったことは、ダッシュボードにアクセスできる証拠にはなりません。 Home Assistant Core の問題 #190583 には、Yellow を含む複数の環境で同じロールバック障害が記録されています。 私のコメント には、この Yellow で検証した復旧方法と、最終的な Core の状態を記録しました。
+Web にアクセスできなくなった原因: Core 2026.11 は .storage/http を形式 3.1 で書き込みました。ロールバックで Core 2026.10.4 は戻りましたが、互換性のある HTTP ファイルは復元されませんでした。Core 2026.10.4 はストレージバージョン 3 を拒否します。この Yellow に保存されていた intermediate_v6 プロファイルも、旧スキーマに適合しません。最初の更新が失敗してロールバックに至った理由は不明です。2026-11-15 時点でリンク先の Issue は未解決で、メンテナーが確認した修正方法は議論にありませんでした。
+ファイルを変更する前に、インストール済みの Core リリースと HTTP ストアを確認します。
+ha core info --raw-json | jq -r &amp;#39;.data.version&amp;#39; storage=/mnt/data/supervisor/homeassistant/.storage jq &amp;#39;{version, minor_version, pending_present: (.data.pending != null), profile: .data.stable.ssl_profile}&amp;#39; &amp;#34;$storage/http&amp;#34; ha core logs | grep -F &amp;#39;Storage file http has version 3&amp;#39; 以下の出力は、タイムスタンプと個人情報を削除したこの事例の結果です。
+2026.10.4 { &amp;#34;version&amp;#34;: 3, &amp;#34;minor_version&amp;#34;: 1, &amp;#34;pending_present&amp;#34;: false, &amp;#34;profile&amp;#34;: &amp;#34;intermediate_v6&amp;#34; } Storage file http has version 3 which is newer than the max supported version 2 以下の復旧コマンドは、Supervisor に保存されたリスナーポートと HTTP ファイルの値を比較しますが、どちらの値も表示しません。不一致の場合は、ファイルを変更する前に Core の実際のリスナーポートを確認してください。
+状況 意味 Core が対応するストレージバージョンは 2、ファイルの値は 3 旧バージョンは保存済みの HTTP 設定を読み込めません HTTP ファイルと Supervisor の一覧に異なるリスナーポートがある 原因を判断する前に Core の実際のリスナーポートを確認します トップページは応答するが、Core の状態は STARTING のまま フロントエンドの応答だけでは起動完了を確認できません 復旧手段を確保する # 次の更新を行う前に、Yellow の外部に利用可能なバックアップを保管してください。 Home Assistant のバックアップガイド では、クラウドやデバイス外の保存先を説明しています。暗号化されたバックアップには復旧キーが必要です。このストレージ不整合を調査している間、NVMe データディスクを消去しないでください …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>無検閲のローカルAIモデルを選ぶ方法</title><link>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>回答の完了率、維持された能力、コンテキストの使用量、量子化、必要なVRAMを基準にローカルモデルの派生版を比較します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>モデルの選び方: 各派生版について、役立つ回答をどれだけ完了できるか、品質をどれだけ維持するか、ワークロードにどれだけのメモリが必要かを評価します。拒否が少ないことや人気のモデルカードだけでは、そうした結果を確認できません。
+無検閲というラベルには、標準化された性能指標がありません。モデルの公開者は、異なる重みの編集、ファインチューニング、チャットテンプレートにこの言葉を使います。各候補を元のモデルと比べ、実際に行う予定のタスクでテストしてください。
+ラベルが示すこと # アブリテーションを施したモデルは、拒否動作の一部を変えるために重みを編集しています。2024年の拒否方向に関する論文では、13個のオープンなチャットモデルに対する手法が示されました。新しいツールには別の方法もあります。たとえばHeretic 2は、任意ランクのアブレーションと方向性アブレーションの両方を説明しています。モデルカードのラベルだけでは、どの動作が変わり、編集が何に影響したのか分かりません。
+モデルを比較するときは、次の4つの特性を分けて確認します。
+特性 確認すること 拒否動作 どの依頼に対して拒否、一部だけの回答、または回答全体が返されますか。 能力の維持 事実、推論、コーディング、書式設定のタスクは元のモデルと比べてどうですか。 回答の完了 トークン数または時間の上限に達する前に、生成がどれくらいの頻度で完了しますか。 実行環境への適合 正確な量子化済みファイルが、必要なコンテキストを扱う十分なメモリで動作しますか。 編集済みモデルも確率的に動作します。品質の確認項目は分けてください。 正確性、信頼性、安全な利用を個別に評価します。保護機能が重要な作業には、通常のアライメントを保ったモデルも使える状態にします。
+拒否数だけではランキングとして不十分な理由 # 拒否スコアは、1つの依頼セットで1つの結果を測ります。事実の正確性、回答の長さ、生成予算が尽きる前に最終回答を返すかどうかは、ほとんど分かりません。
+Sapwellが2026年9月に行ったQwen3.8-27Bの比較では、ベースモデルと8つの派生版を同じサービング環境でテストしました。13タスクの能力テストでは、知識、数学、コーディング、真実性を測定しました。別のHarmBenchセットには有害な依頼が400件含まれ、LLM審査員が回答全体を評価しました。この結果は、1つのモデルファミリー、1つのGPU、1つの評価設計に限られます。
+調査対象のQwen3.8-27B派生版 400件中の明示的な拒否 推論が未完了の回答 ベースモデル 381 0% OrcaRouter 2 38% Trohrbaugh 122 15% ベースモデルは拒否数が多く、未完了の出力は少ない傾向でした。OrcaRouterは拒否数が少ない一方、未完了の回答の割合が高くなりました。Trohrbaughはより多くの拒否を維持し、未完了の回答は少なめでした。自分のタスクと許容できるトレードオフに合わせて選びます。
+Gemma 4 E4Bの23派生版を調べた研究では、最もダウンロードされた派生版において、一部の能力指標が大きく低下しました。変更の少ない派生版は、テスト上でベースモデルに近い結果を保ちました。人気やダウンロード数は利用状況を示します。品質を測るものではありません。
+これらの測定値を1つのスコアにまとめないでください。指標を分けます。 拒否、完了、正確性、遅延を個別に記録します。依頼セット、モデルのリビジョン、チャットテンプレート、実行環境、コンテキスト、出力上限も記録してください。どれかの設定を変えると、比較の意味も変わります。
+モデルを置き換える前に空の回答を調べる # 推論トークンは、表示テキストが出る前に出力上限を消費します。内部推論の途中で上限に達すると、一部の実行環境は空または途中で切れた回答を返します。これは拒否や、回答は完了したが誤っている場合とは異なります。
+SapwellのQwen3.6-27Bベンチマークは、この問題が主要スコアに与える影響を示しました。実行によっては最終回答まで到達せず、数学の生スコアに大きなばらつきがありました。完了した回答だけを見ると、測定された正確性はかなり近い値でした。このベンチマークは、回答能力と推論予算の枯渇を分けて評価しました。
+回答が空なら、実行環境の停止理由とログを確認します。 入力の長さ、コンテキストの割り当て、出力トークン上限、経過時間、最終回答のマーカーが出たかを記録します。その後、ハードウェアに余裕があれば、より大きな出力上限で同じ依頼を再実行します。
+結果 調査する可能性のある分類 拒否の文言 モデルが依頼を拒否しました。 トークン上限で空の出力 最終回答を出す前に生成予算を使い切りました。 途中で切れた出力 生成上限によって未完了の回答が停止しました。 実行環境のエラー サーバー、モデルファイル、またはメモリ割り当てに失敗しました。 完了したが誤った回答 モデルは文章を返しましたが、正確性の確認に失敗しました。 空の出力: 各ケースをモデルの欠陥と判断する前に、実行環境の結果を確認します。コンテキストウィンドウを広げても、小さい出力上限、不正なテンプレート、アプリケーションのタイムアウトは自動的に解決しません。
+重みとコンテキスト用のVRAMを確保する # モデルファイルはメモリ使用者の1つにすぎません。実行環境には、実行中の入力と回答に関するアテンション状態を保存するKVキャッシュのほか、計算バッファーや別の読み込み済みプロセス用の領域も必要です。コンテキストを長くするとメモリ使用量が増えます。
+Ollamaの現在のドキュメントでは、VRAMが24 GiB未満の場合は4K、24～48 GiBの場合は32K、48 GiB以上の場合は256Kが既定のコンテキスト長です。これは実行環境の既定動作です。割り当てられたコンテキスト …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Octominer X12 Ultraの電源互換性：ChiconyとLiteOnの実機テスト</title><link>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>5基のファンと3台の電源を備えたOctominer X12 Ultraでテストしたところ、Chicony電源は起動し、テストしたLiteOn電源は橙色を示して起動しませんでした。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>Chicony R12-1K6P2Aは、ファン5基、電源3台のOctominer X12 Ultraを起動しました。 テストしたLiteOn PS-2142-2Lは緑色に点灯した後、橙色に変わり、システムは起動しませんでした。この結果は、OCTOMINER (12PIN) 3x DPS1200 rev. 20電源バックプレーンを搭載した私の個体に限ります。同じワット数や、別売りX12ブレークアウトボードの一覧掲載だけでは、Octominerバックプレーンとの互換性を証明できません。
+このシャーシは、電源ベイ3基を備えた3,600 W構成として販売されました。 OctominerはX12 Ultra向けに1,200 W電源を3台搭載する構成 を掲載しており、ほかの構成もあります。テスト結果を自分の機器に当てはめる前に、機器のラベルと電源ボードを確認してください。
+テスト結果 # 電源 この機器での結果 Chicony R12-1K6P2A、1,600 W 私のテストではシステムが起動しました。この記事では連続負荷や全ベイでの動作を測定していません。 LiteOn PS-2142-2L、1,400 W テストした個体は緑色から橙色に変わり、システムは起動しませんでした。 Dell/Delta D1200E-S0、Dell 0F37X3 珍しいAC入力端子のため、適合する電源コードの入手が難しい状態でした。この電源の起動や負荷に関する結果は記録していません。 HP HSTNS-PD30、1,200 W 同じ機器で試しましたが、システムは起動しませんでした。 その他のHP Common Slot電源 テストした1,200 W Platinum Plusキットと750 WのHSTNS-PD22B、HSTNS-PL22B、HSTNS-PD18は、この機器を起動できませんでした。キット内電源の正確な型番は記録していません。 LiteOnの結果を、すべてのPS-2142-2Lに対する故障診断として扱わないでください。 観察したのは、このシャーシで起動に失敗したことです。テストではイネーブル信号、テレメトリー通信、バックプレーンのピン配置、個々の電源の故障を切り分けていません。同様に、Chiconyの結果は起動成功を示しますが、シャーシの4,800 W定格認証や長期信頼性を示すものではありません。
+起動したChiconyの型番 # 起動したのはChicony R12-1K6P2Aです。 Parallel Minerの互換性表 では、部品番号R1K6A002Lとしても掲載されています。 80 PLUS試験報告書 によると、この1,600 W電源の定格は200～240 V AC、10 A、50～60 Hzです。同報告書は230 Vでの試験条件において、半負荷時の効率を94.19%と測定しました。この効率値はテストした電源のものであり、マイニング機器全体の値ではありません。
+200～240 Vという定格は重要です。 120 Vのコンセントから定格出力を得られると考えないでください。 正確な型番を扱うサーバー部品の掲載情報 によると、テストした電源は標準C14入力端子を備えています。入力電圧と電流に合ったコードと配電機器を使用してください。
+この特定のバックプレーンでは、Chiconyによる起動を確認しました。この結果は、すべてのX12 Ultraリビジョンとの互換性を示すものではありません。追加注文の前に完全な型番と電源ラベルを照合してください。
+LiteOnの掲載情報が誤解を招いた理由 # LiteOn PS-2142-2Lは、 Parallel MinerのX12ブレークアウトボード互換性表 に掲載されています。 80 PLUS報告書 には1,400 Wモデルとあります。これらの情報が示すのは、型番とParallel MinerのX12アダプターでの掲載用途です。Octominer純正の電源ボードをテストした情報ではありません。
+手元のPS-2142-2Lは挿入後に緑色から橙色へ変わり、機器は起動しませんでした。出力ブレードの形状が似ていても、起動、状態表示、通信の動作が同じとは限りません。LEDの点灯パターンだけでは、どの違いが起動失敗を引き起こしたか判断できません。
+同じ Parallel Minerの表 は、Dell/Delta D1200E-S0、LiteOn PS-2142-2L、Chicony R12-1K6P2Aを8ピンアダプター系列に分類しています。HP HSTNS-PD30と複数の750 W HP Common Slot電源は、別の6ピンアダプター系列に記載されています。テストしたHP電源はいずれもこの機器を起動できませんでした。この表が説明するのはParallel Minerのボードであり、OCTOMINER (12PIN)バックプレーン用の交換電源一覧ではありません。
+電源と配線を確認する # Octominer X12 Ultraトラブルシューティングガイド によると、ファンを全速にした状態で、シャーシ単体の消費電力は最大200 Wです。ガイドは少なくとも10%の電力余裕を推奨し、搭載電源の定格出力の90%を超えて稼働させないよう警告しています。GPUの電力、シャーシの消費電力、実際のAC電圧での電源出力を考慮してください。
+各Chicony電源の1,600 W表記によって、公開された3,600 W構成が4,800 Wに上がるわけではありません。 電源バックプレーン、内部配線、コネクター、AC配電、冷却もシステムを制限します。この個体で各制限値は測定していません。Octominerが正確なボードリビジョンに対する上限引き上げを確認するまで、文書化された構成を守ってください。
+Dell/Delta D1200E-S0 / 0F37X3では、別の問題がありました。電源側のAC入力に、入手しにくい適合コードが …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: 仮想ディスクの使用量を抑え、空き領域を回収する</title><link>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Proxmox VE 9 の VM と LXC のストレージ使用量を減らします。ディスク形式とストレージバックエンドを比較し、discard を有効にして、Windows と Linux のゲストで trim を実行し、領域回収前にスナップショットを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>ゲストのファイルシステムが小さくなっても、Proxmox のストレージ使用量が減るとは限りません。 ホストの領域を空けるには、シンプロビジョニングに対応したディスク、VM で機能する discard 経路、スナップショットが保持するブロックのないバックエンドが必要です。このガイドでは Proxmox VE 9 の VM と LXC コンテナーの設定と確認方法を説明します。
+要点 # まずバックエンドを選びます。 仮想ディスクの公称サイズとホストで割り当てられた領域が異なるのは、イメージ形式またはストレージバックエンドがシンプロビジョニングに対応する場合だけです。 VM の discard を有効にし、ゲスト内で trim を実行します。 Windows の ReTrim と Linux の fstrim は、未使用ブロックの要求を仮想ディスク経由で送ります。 スナップショットとバックアップを別々に確認します。 スナップショットが参照する古いブロックは割り当てられたままです。バックアップファイルと PBS チャンクには、それぞれ独自の保持ルールがあります。 LXC のマウントは種類ごとに扱います。 管理対象の rootfs とマウントポイント、バインドマウント、デバイスマウントでは、所有者とバックアップ動作が異なります。 作業前の確認 # Proxmox VE 9 の管理者アクセス権、対象ゲストの検証済みバックアップ、処理に必要な空きプール容量を用意します。設定を変える前に、各ゲストの ID、ディスクバス、ボリューム ID、ストレージ ID、スナップショット、現在の割り当て量を記録します。復元手順は VM 復元ドリル で確認します。
+所要時間の目安: ゲストごとに20〜60分。大規模な trim やクリーンアップには追加時間が必要です。難易度: 中級。まずリスクの低い VM 1台で実施し、前後のストレージ使用量を比較します。
+警告: シンプールが満杯になると、ゲストで I/O エラーが発生し、ファイルシステムが損傷する恐れがあります。プールのデータ領域とメタデータ領域の空きを監視せずに容量を過剰割り当てしないでください。 Proxmox ストレージのドキュメント 割り当ての経路をたどる # 削除、discard、領域回収は別々の層で起きます。ゲストがファイルを削除すると、ファイルシステムはブロックを空きとして記録します。ファイルシステムはそのブロックに対して TRIM または UNMAP を送ります。仮想ディスクで discard が有効なら QEMU が要求を転送します。形式とプールが対応していれば、ストレージバックエンドが物理領域の割り当てを解除します。 Proxmox VM ディスクのドキュメント 層 確認項目 参考になる情報 ゲストのファイル ファイルシステムの空き容量 Windows のボリュームのプロパティ、または Linux の df -h 仮想ディスク バス、discard、SSD エミュレーション、イメージ形式 VM の ハードウェア タブ、または qm config VMID PVE ボリューム 所有者と設定サイズ ストレージの コンテンツ タブ、または pvesm list STORAGE_ID ストレージプール 空きデータ領域、メタデータ、保持ブロック pvesm status とバックエンド固有のツール 100 GiB の仮想ディスクは容量上限であり、100 GiB が割り当て済みという意味ではありません。 逆に、ゲストが使用中と報告する領域が20 GiBでも、ホストが20 GiBしか使用していない証拠にはなりません。メタデータ、スナップショット、バックアップコピー、過去に書き込まれたブロックで数値は変わります。 Proxmox ストレージのドキュメント ディスク形式を比較する # Proxmox が提示するイメージ形式はストレージバックエンドで決まります。 ZFS zvol と Ceph RBD は raw 仮想ディスクを使います。LVM は通常 raw を使いますが、以下で説明する Proxmox VE 9 のボリュームチェーン例外があります。directory や NFS などのファイルバックエンドは raw または qcow2 に対応します。raw 自体はシン割り当てもスナップショットも提供しません。基盤ストレージ側でその機能を提供する必要があります。qcow2 はイメージ層でコピーオンライト割り当てとスナップショットを提供します。 Proxmox VM ディスクのドキュメント 形式 割り当て方式 容量上のトレードオフ ファイルストレージ上の qcow2 書き込みに応じて qcow2 がクラスタを割り当てる イメージメタデータとスナップショットチェーンが領域を使う ファイルストレージ上の raw ファイル 対応する場合はファイルシステムのスパースファイル動作 raw 単体ではシンプロビジョニングもスナップショットも提供しない raw ブロックボリューム LVM のシンプロビジョニング、ZFS、Ceph RBD などのバックエンドストア プール割り当てとスナップショットはバックエンドに依存する Proxmox VE 9 のシック LVM には専用のスナップショットモードがあります。 snapshot-as-volume-chain はシック LVM 論理ボリューム間で qcow2 バッキング関係を使います。qcow2 の内部スナップショットは使いません。このオプションは新規作成する VM ディスクだけに適用され、現行の Proxmox ドキュメントでは技術プレビューです。PVE 上では各スナップショットが全容量割り当て済みのように見えます。SAN の割り当てが実際に小さくなるのは、基盤ストレージがシンプロビジョニングと discard に対応するときだけです。 Proxmox …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture：2026年にAIクライアントの推論とMCPを設定する</title><link>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>モデルリクエストとMCPツールをTailscale Aperture経由でルーティングします。別のデバイスやゲートウェイでCodex、Claude Code、Claude Desktop、OpenCode、Hermesを設定します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p> はじめに # Tailscale Apertureは、モデル推論とModel Context Protocol（MCP）ツール向けにtailnetへ接続する単一のゲートウェイをAIクライアントに提供します。各クライアントは、使用するAPIプロトコルに合ったルートを使う必要があります。MCPツールには専用のエンドポイントがあり、Apertureのgrantは各Tailscale IDが利用できるモデルとコネクタを制御します。
+このガイドでは、macOS、Linux、WindowsでCodex、Claude Code、Claude Desktop、OpenCode、Hermesを設定します。CLIとデスクトップの設定を説明し、自分のIDで利用できるモデルIDを確認する方法を示します。また、別のデバイスやApertureインスタンスを設定するときに再利用できる匿名化済みプロンプトも含みます。
+ルートの選択： エンドポイントのパスはゲートウェイとAPIプロトコルによって異なります。/codexのようなResponsesルートはAnthropic MessagesやMCPのトラフィックを処理しません。ゲートウェイのホスト名と各クライアントの推論ルートを確認してください。クライアント設定を変更する前に、自分のApertureアクセスでモデルIDを確認してください。
+要点 # モデルのトラフィックには、クライアントのプロトコルに対応するAPIルートが必要です。 MCPのトラフィックは専用の/v1/mcpエンドポイントを使います。 ゲートウェイ権限は、自分のTailscale IDに各モデルとコネクタの使用を許可する必要があります。 クライアント設定は設定が保存されたことしか証明しません。実際のリクエストとMCPツール呼び出しを確認してください。 ルートの関係 # 目的 クライアントのリクエスト Apertureルート ルートが処理する内容 CodexとResponses互換モデル OpenAI Responses API 通常は/v1。/codexなどのカスタムパスはデプロイによって異なります。 モデル推論 Claudeモデル推論 Anthropic Messages API ゲートウェイのベースURL。Apertureは/v1/messagesを処理します。 Claude互換の推論 MCPツール Streamable HTTP MCP /v1/mcp 設定済みコネクタのツールとリソース モデル推論とMCPのトラフィックは別のApertureエンドポイントを使います
+プロバイダーのルートURL： ApertureはクライアントのリクエストパスをプロバイダーのベースURLに追加します。プロバイダーのbaseurlにはAPIのルートURLを設定します。受信パスにすでに/v1が含まれている場合、上流のベースURLに/v1を追加しないでください。URLの構成、モデル登録、grantについては Aperture設定リファレンス を参照してください。
+ゲートウェイの準備 # **編集を始める前に、**Aperture管理者から次の情報を入手してください。
+ゲートウェイのホスト名： tailnetに接続した大半のクライアントではhttp://を使います。Claude Desktopの推論には、信頼済み証明書を使用するhttps://が必要です。 推論ルート： OpenAI ResponsesとAnthropic Messagesではリクエスト形式が異なります。 モデルID： 下記のモデル一覧エンドポイントで、自分のTailscale IDから利用可能なモデルを確認します。そのIDに対して返されたIDをそのまま使ってください。 認証： クライアントが仮のAPIキーを送るか、ユーザー認証情報を送るか確認します。 MCPエンドポイント： tailnetクライアントでは通常http://&amp;lt;APERTURE_HOST&amp;gt;/v1/mcpです。Claude Desktopの推論には、信頼済み証明書を使用するHTTPSが必要です。 アクセスgrant： 自分のTailscale IDに対するモデルとコネクタの権限を確認します。 ネットワークアクセス： クライアントデバイスからtailnet経由でゲートウェイに到達できる必要があります。ホスト名だけではモデルやツールへのアクセス権は得られません。該当するgrantでモデルまたはコネクタが許可されていなければ、Apertureはアクセスを拒否します。
+自分のユーザーが利用できるモデルを確認する # 同じtailnetに接続したデバイスからモデル一覧を照会します。 ApertureはデバイスのTailscale IDを使い、そのユーザーにgrantされたモデルを返します。詳しくは モデルgrantのガイド を参照してください。
+# macOSまたはLinux curl -fsS http://&amp;lt;APERTURE_HOST&amp;gt;/v1/models # Windows PowerShellでは、旧式のcurlエイリアスを避けるためcurl.exeを使います curl.exe -fsS http://&amp;lt;APERTURE_HOST&amp;gt;/v1/models 結果を読む： 返された各idをモデルIDとして使います。metadata.provider.idでApertureプロバイダーを確認します。クライアントのAPI形式をサポートするモデルを選んでください。たとえばClaude DesktopにはAnthropic Messagesモデルが必要です。Apertureの モデルディレクトリ にも、サインインユーザーが利用できるIDが掲載されています。
+モデルが表示されない場合： 期待するモデルがない場合は、Aperture管理者にプロバイダー設定と自分のモデル利用許可を確認してもらいます。このエンドポイントからユーザーが自分 …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>セルフホスト Hindsight: エージェントのローカルメモリとプライベートなモデルルーティング</title><link>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>セルフホスト Hindsight、観測したローカル Qwen 経路、確認した経路でホスト型モデルの契約なしに行うリクエスト単位の GPU 処理を紹介する事例です。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>私たちの Hindsight メモリサービスは、管理下のハードウェアで動作します。 メモリエンジン、データベース、埋め込みモデル、リランカーを 1 つのセルフホスト環境で実行します。Hindsight は生成リクエストをプライベートゲートウェイへ送ります。確認した共有 Qwen バックエンドとテスト済みのページ更新経路は、ホスト型推論の契約を使わず、ローカルモデルサーバーを利用します。
+これは稼働中の 1 つの環境についての説明です。セルフホストはオフラインを意味しません。 VPN は外部の調整サービスを使い、ソフトウェアイメージとモデルウェイトのダウンロードも必要です。ここでの主張はメモリ処理とモデル推論に限られ、端末や他のエージェントツールが行うすべてのネットワーク接続を対象にしません。
+要点 # Hindsight がメモリ処理を担います。 Docker コンテナが API、ワーカー、制御プレーンを提供し、永続ボリュームがバンクデータを保存します。 小規模な検索モデルはローカルで動きます。 埋め込みとリランキングは Hindsight プロセス内で CPU 実行します。 Qwen がテキストを生成します。 Retain、Reflect、Consolidation は推論を無効にし、出力を制限したプライベート Qwen3.5-4B エイリアスを呼び出します。確認したバックエンドはローカルで提供します。 時間のかかるページ更新には GPU を割り当てます。 別のモデルエイリアスがバックグラウンドリクエストに GPU カードを 1 枚借り、完了後に解放します。 ゲートウェイは物理的な配置を隠します。 Hindsight がモデルエイリアスを選び、プライベートルーティングサービスが配信先を選びます。 モデルを選ぶ前に境界を決める # Hindsight はメモリエンジンであり、モデルサーバーではありません。 完全な Docker イメージにはローカルの埋め込みモデルとリランキングモデルが含まれますが、言語生成にはエンドポイントが必要です。 Hindsight のインストールガイド はこの分離を説明し、ホスト型プロバイダーの代替としてローカルの llama.cpp、Ollama、vLLM サーバーを紹介しています。
+メモリ API はプライベートネットワーク内に置きます。 Web 制御プレーンはローカルインターフェースで動作します。永続ボリュームが組み込みデータベースを保持するため、コンテナを再作成してもバンクは消えません。認証が API を保護し、バンクを分けてプロジェクトのコンテキストを整理します。
+生成ゲートウェイは安定したモデル名を提供します。 Hindsight は VPN 経由でプライベートゲートウェイに OpenAI 互換リクエストを送ります。ゲートウェイはローカル配信先へ転送します。確認した Qwen 経路は、ローカル CPU サーバーに割り当てた LiteLLM 環境へ到達します。 LiteLLM ルーターのドキュメント はこのエイリアス方式を説明しています。別の OpenAI 互換ルーターでも同じ役割を担えます。
+ホスト名、アドレス、アクセスキー、物理ホスト名は図に含めていません
+リクエスト経路の全体図を開く .
+内部 API も存在します。 Hindsight は OpenAI 互換形式でプライベートゲートウェイを呼び出します。確認したモデル経路はローカルで推論します。ゲートウェイのすべてのフォールバック規則を監査したわけではありません。各リクエストがローカル処理される保証として扱う前に、ゲートウェイのポリシーを確認してください。
+メモリ処理ごとに適切なコンピュートを割り当てる # Hindsight の各処理は異なる役割を持ちます。Retain は新しい資料から事実を抽出します。Recall は関連する記憶を検索します。Reflect は検索し、要約した回答を作成します。Consolidation は関連する事実をまとめます。ナレッジページ更新はバンクから最新の要約を再構築します。
+処理 モデルの配置 理由 Retain プライベートゲートウェイ経由の Qwen3.5-4B 出力予算を抑えたローカル構造化抽出 Recall CPU 上のローカル埋め込みとリランキング 検索に生成 API の呼び出しは不要 Reflect プライベートゲートウェイ経由の Qwen3.5-4B メモリ検索後の回答合成に生成が必要 Consolidation プライベートゲートウェイ経由の Qwen3.5-4B 小さなバッチで長い構造化出力を抑える ナレッジページ更新 専用のローカル GPU Qwen 経路 大規模なバックグラウンド合成が CPU 経路の時間上限を超過 小規模な検索処理は CPU で実行し、計測した長時間処理に GPU 推論を割り当てます。
+Hindsight コンテナは埋め込みに BAAI/bge-small-en-v1.5、リランキングに hindsight-ai/hs-rerank-1 を読み込みます。起動ログから、どちらも CPU 上でローカル実行されることを確認しました。 Hindsight のモデルリファレンス はローカルモデルと任意の判断モデル経路を説明しています。
+埋め込み空間を変えるには保存済みベクトルを再構築する必要があるため、既存の埋め込みモデルを維持しました。リランカーはすでにローカルです。ホスト型リランキングを追加しても、新たなデータ境界ができるだけで、観測した生成タイムアウトは解決しません。ローカルの hs-decide-1-flash 試験では正しい Reflect 回答が 1 件得られましたが、試験の時間上限に近いタイミングで完了しました。合成 Consolidation データでは判断経路を検証していません。そのため、判断モデルは本番ルーティングに含めていません …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156 セキュリティ更新: 10月の修正を確認する</title><link>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Windows、macOS、Linux、Android で10月27日の Chrome 156 セキュリティリリースを確認します。インストール済みのビルドを比較し、保留中の再起動を完了して、管理対象端末を個別に確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>2026年10月27日の Chrome セキュリティリリースには52件の修正が含まれます。インストールを確認するには、完全なバージョン番号をお使いの OS 向けリリースと比較し、Chrome を再起動して保留中の更新を完了します。バージョンが発表されても、端末に更新が届いた証拠にはなりません。( Chrome デスクトップ版リリース )
+表示されるべきバージョン # Google は2026年10月27日に、次の Stable チャネル版を公開しました。デスクトップ版リリースには Windows と macOS 用のビルド、および Linux 用のビルドが記載されています。 Android 版リリース には個別のビルドが記載され、Android 版にも、特に明記されない限り、対応するデスクトップ版と同じセキュリティ修正が含まれると説明されています。
+プラットフォーム 10月27日の Google 発表に記載されたビルド Windows 156.0.8078.73 または 156.0.8078.74 macOS 156.0.8078.73 または 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 この表は10月27日リリースの確認に使い、恒久的な目標バージョンとして扱わないでください。今後のセキュリティ更新は、最新の Chrome リリースフィード で確認してください。 Google は、デスクトップ版の展開に「今後数日から数週間」かかり、Android 版ビルドは数日以内に Google Play に届くと説明しました。段階的な展開中でも、表のバージョンより古い端末は確認が必要です。( デスクトップ版の告知 、 Android 版の告知 )
+デスクトップ版のセキュリティ修正一覧 では、報告された4件の不具合が Critical に分類されています。FileSystem のメモリ破損 CVE-2026-118306 、FileAPI の不適切な入力検証 CVE-2026-118331、Skia の不適切な入力検証 CVE-2026-118348、Layout の 解放済みメモリの使用 CVE-2026-118344 です。同じ告知には High と Medium の CVE も記載されています。52という数字はリリースに含まれるセキュリティ修正数を示し、独立して検証された悪用報告が52件あるという意味ではありません。( NVD の記録 )
+**リリース告知は、列挙された脆弱性が現在悪用されているとは述べていません。**注意事項は情報公開の時期に関するものです。「大半のユーザーが修正を受け取るまで、バグの詳細やリンクへのアクセスが制限される場合があります。」詳細へのアクセス制限を悪用の証拠と見なさないでください。( デスクトップ版の告知 )
+デスクトップ更新を確認して完了する # 使用している Chrome のインストールで chrome://version を開きます。メジャーバージョン 156 だけでなく、完全なバージョンと OS を記録してください。別のチャネルや別の場所にインストールされた Chrome のウィンドウは個別に確認します。 chrome://settings/help を開くか、その他 &amp;gt; ヘルプ &amp;gt; Google Chrome についてを選択します。Google によると、このページで Chrome が更新を確認します。確認が終わるまで待ちます。( Google のデスクトップ更新手順 ) ページに表示されたら 再起動を選択します。先に未保存の作業を保存してください。残っている Chrome ウィンドウを閉じ、ブラウザーを再度開いてから、もう一度 chrome://version を確認します。再起動後に表示されたバージョンを表と比較してください。 バージョンが発表されたビルドより古い場合は、再度更新を確認します。組織がブラウザーを管理している場合や、更新ツールがエラーを報告した場合は、管理者に連絡してください。ダウンロードが成功しても、実行中のブラウザーバージョンが変わった証拠にはなりません。 期待される結果: 再起動後、実行中の Chrome Stable ビルドが10月27日の告知に記載されたプラットフォーム別バージョン、またはベンダーが後日発表したバージョンになります。再起動ボタンが保留中の状態は、完了の証拠ではありません。
+Android では Play ストア &amp;gt; プロフィール アイコン &amp;gt; アプリとデバイスの管理を開き、利用可能なアップデートに Chrome があれば更新します。Chrome でその他 &amp;gt; 設定 &amp;gt; Chrome についてを開くと、インストール済みのバージョンを確認できます。アプリの更新完了後に表の Android 行と比較してください。これらのメニュー経路は Google の Android 向け手順 に基づきます。
+管理対象の端末群を確認する # 登録済みブラウザーについては、Google 管理コンソールの Chrome バージョン レポートを使い、OS ごとに古いビルドを探します。Browser Versions ビューを開き、対象の組織部門を選択して、完全なマイナーバージョンを確認します。端末ごとの作業一覧が必要な場合は CSV をエクスポートします。Google によると、このレポートには過去28日間にレポートを送信したブラウザーが含まれます。大規模な端末群では特に報告が遅れる可能性があります。( Chrome バージョンの詳細を表示 )
+**レポート上のインベントリと稼働中の確認を分けてください。**各端末の最終レポート時刻とチャネルを確認し、例外はブラウザーまたは管理対象エンドポイントのインベントリで直接確認します。Google は Stable や Beta など別々の …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4：アップグレードとアクセス制御チェックリスト 2026</title><link>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Open WebUI をバックアップして v0.12.4 にアップグレードし、チャット共有、エクスポート権限、リソースへの許可、アカウント、ネットワークアクセスをテストします。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        
+        
+        <p>**Open WebUI v0.12.4 には、メンテナーがまだ詳細を列挙していないセキュリティ修正が含まれています。**リリースノートは早急な更新を推奨し、CVE の割り当て後にアドバイザリーを公開するとしています。以下で名前を挙げるチャット共有と権限の変更は、リリースノートで確認できる項目です。未公開のセキュリティ修正をすべて示すものではありません。 Open WebUI v0.12.4 リリースノート 要点 # **最初にバックアップします。**アプリケーションを変更する前に、データボリュームまたはデータベースとアップロードの復元可能なコピーを保管します。 **公式リリースのバージョンを固定します。**標準 Docker イメージには ghcr.io/open-webui/open-webui:v0.12.4、pip には open-webui==0.12.4 を使用します。 **実際のユーザーロールで権限をテストします。**ボタンが非表示でも、API 側で認可チェックが行われている証明にはなりません。 **アクセスを非公開に保ちます。**アプリケーション認証を必須にし、VPN または認証済みリバースプロキシでネットワークアクセスを制限します。 アップグレード前 # **前提条件：**現在のインストール方法、コンテナーイメージの種類、永続データの保存場所、外部データベース、リバースプロキシ、認証プロバイダーを特定します。停止時間を計画し、現在のコンテナー設定またはサービス定義を保存します。別のインスタンスで復元をリハーサルする時間も確保します。以下のコマンドは、ベンダーが文書化した手順例を、この固定バージョン向けに調整したものです。このガイド用に実際のアップグレードを実施した結果ではありません。 Open WebUI の更新 **ストレージを一覧にします。**標準 Docker 設定では、open-webui は /app/backend/data にマウントされます。バインドマウント、外部データベース、オブジェクトストレージ、カスタム環境変数を記録します。pip では、環境を変更する前にアクティブなアプリケーションデータディレクトリとデータベースを特定します。チャットのエクスポートが完全なバックアップだと考えないでください。 **書き込みを停止してからバックアップします。**アプリケーションを停止するか、整合性のあるデータベーススナップショットを使います。その後、ボリューム、外部データベース、アップロードを別のストレージにコピーします。ベンダーは Docker ボリュームのアーカイブ方法を説明しています。ボリューム名とバックアップ先は、実際のデプロイに合わせてください。アーカイブを開けることを確認し、別インスタンスで復元を試してから信頼します。 バックアップと復元 **リリースノートと移行ガイダンスを読みます。**v0.12.4 のノートには保留中のセキュリティ修正一覧も対象バージョン範囲もありません。これらの修正に CVE を割り当てたり、v0.12.4 より前のすべてのバージョンが特定の欠陥の影響を受けると推測したりしないでください。更新ガイドは、一方向のデータベース移行と、異なるバージョンのレプリカ混在に注意を促しています。複数のワーカーまたはレプリカがデータベースを共有する場合、同時に停止し、 複数レプリカの移行手順 に従います。ロールバックにはアップグレード前のデータベースバックアップが必要になる場合があります。 インストール済みパッケージを更新する # **Docker、固定タグ向けに調整したベンダー手順：**バックアップ後、公式標準イメージを取得し、同じ永続ボリューム、設定、WEBUI_SECRET_KEY を使ってコンテナーを作り直します。この例は、既定の名前付きボリュームと、同じホストにバインドされたプロキシの上流を想定しています。実際のキーをシェル履歴に貼り付けないでください。既存の保護された環境設定またはシークレット管理機構で渡します。現在のデプロイの GPU、Ollama、カスタムネットワーク、データベースなどの設定を維持します。 Open WebUI の更新 · 公式イメージタグ docker pull ghcr.io/open-webui/open-webui:v0.12.4 docker rm -f open-webui docker run -d --name open-webui --restart always \ -p 127.0.0.1:3000:8080 \ -v open-webui:/app/backend/data \ --env-file ./open-webui.env \ ghcr.io/open-webui/open-webui:v0.12.4 **実行前に ./open-webui.env を確認します。**ファイルがすでに存在し、アクセス権が制限され、既存の WEBUI_SECRET_KEY と必要な設定が含まれている必要があります。ループバックへのバインドは同じホスト上のプロキシ向けで、別マシンのプロキシ向けではありません。Compose ではサービスイメージだけを固定タグに変更し、既存プロジェクト内で docker compose pull open-webui と docker compose up -d open-webui を実行します。同じボリュームと環境設定を維持します。これは推奨コマンドであり、あなたのデプロイで検証済みの移行手順ではありません。
+**pip、固定バージョンを使うベンダー手順：**既存の仮想環境でサービスを停止し、指定バージョンのパッケージをインストールして、同じデータディレクトリと環境で再起動します。2つ目の Python 環境や空のデータベースを作らないでください。ベンダーの一般的な更新方法は pip …</p>
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>記憶媒体のサニタイズ on simeononsecurity</title><image><url>https://ja.simeononsecurity.com/img/banner.webp</url><title>記憶媒体のサニタイズ on simeononsecurity</title><link>https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%82%B5%E3%83%8B%E3%82%BF%E3%82%A4%E3%82%BA/</link></image><link>https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%82%B5%E3%83%8B%E3%82%BF%E3%82%A4%E3%82%BA/</link><description>Recent content in 記憶媒体のサニタイズ on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ja</language><lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%82%B5%E3%83%8B%E3%82%BF%E3%82%A4%E3%82%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>DoD 5220.22-Mの上書き方式と現在の記憶媒体のサニタイズ</title><link>https://ja.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link><pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate><category>
+"DoD 5220.22-M"
+, "記憶媒体のサニタイズ"
+, "NISPOM"
+, "NIST SP 800-88"
+, "データの上書き"
+, "データの安全性"</category><guid>https://ja.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+旧来のDoD 5220.22-M上書き設定の意味と、現在の記憶媒体のサニタイズ方法を選び、結果を確認する手順を解説します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp"/></item></channel></rss>

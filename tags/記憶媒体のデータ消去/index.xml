@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>記憶媒体のデータ消去 on simeononsecurity</title><image><url>https://ja.simeononsecurity.com/img/banner.webp</url><title>記憶媒体のデータ消去 on simeononsecurity</title><link>https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%B6%88%E5%8E%BB/</link></image><link>https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%B6%88%E5%8E%BB/</link><description>Recent content in 記憶媒体のデータ消去 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ja</language><lastBuildDate>Sat, 11 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/tags/%E8%A8%98%E6%86%B6%E5%AA%92%E4%BD%93%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%B6%88%E5%8E%BB/index.xml" rel="self" type="application/rss+xml"/><item><title>NIST SP 800-88 Rev. 2 記憶媒体のデータ消去ガイド</title><link>https://ja.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</link><pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate><category>
+"記憶媒体のデータ消去"
+, "NIST SP 800-88"
+, "ハードディスク"
+, "SSD"
+, "USB メモリ"
+, "光ディスク"
+, "データセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+HDD、SSD、着脱式フラッシュに適した論理消去、高度消去、破壊の選び方と、結果の確認・記録を解説します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp" length="91898" type="image/webp"/></item></channel></rss>
