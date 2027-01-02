@@ -2893,6 +2893,18 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(copied_english_headings(source, unchanged), ["find the code owner"])
         self.assertEqual(hugo_github_heading_ids(localized), [("find-code-owner", True)])
 
+    def test_retains_json_acronym_in_translated_heading_but_checks_prose(self):
+        source = "### Verify JSON count types {#verify-json-count-types}"
+        localized = "### Vérifier le type des nombres JSON {#verify-json-count-types}"
+        mixed = "### Vérifier les count types JSON {#verify-json-count-types}"
+
+        self.assertEqual(copied_english_headings(source, localized, "fr"), [])
+        self.assertEqual(copied_english_headings(source, source, "fr"), ["verify json count types"])
+        self.assertEqual(
+            copied_english_headings(source, mixed, "fr"),
+            ["count in vérifier les count types json", "types in vérifier les count types json"],
+        )
+
     def test_blocks_an_unchanged_english_acronym_expansion(self):
         source = "- **BaaS**: Backend as a Service\n"
         unchanged = "- **BaaS**: Backend as a Service\n"

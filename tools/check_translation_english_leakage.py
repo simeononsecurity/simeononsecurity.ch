@@ -2600,7 +2600,7 @@ FIXED_NETWORK_HEADING_IDENTIFIERS = re.compile(
 
 FIXED_HEADING_FRAGMENT_IDENTIFIERS = re.compile(
     r"(?<![A-Za-z0-9_])(?:ATS|CLI|ChatGPT Pro|ChatGPT|Claude Code|Claude|Confluence|Ethernet|"
-    r"GPU|GitHub Actions|GitHub|Git|Hermes Agent|Jira|OpenAI|Packet Tracer|RAG|VRAM)(?![A-Za-z0-9_])"
+    r"GPU|GitHub Actions|GitHub|Git|Hermes Agent|Jira|JSON|OpenAI|Packet Tracer|RAG|VRAM)(?![A-Za-z0-9_])"
 )
 HEADING_SHARED_TERMS = {
     "fr": {

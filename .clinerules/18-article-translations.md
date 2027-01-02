@@ -740,6 +740,8 @@ Latin product names, fixed identifiers, literal data and runtime output.
 - The heading-copy screen compares visible labels. It ignores a trailing
   explicit heading ID such as `{#find-code-owner}`. Preserve existing IDs
   and continue verifying incoming fragments in rendered Hugo output.
+- Keep uppercase `JSON` in headings for data-format exercises. Screen the
+  surrounding wording and keep unchanged English headings in review.
 - The French heading screen excludes reviewed shared words such as
   `configuration`, `module`, and `service` from fragment matches. Keep exact
   heading matches and neighboring English words in review. Check every
