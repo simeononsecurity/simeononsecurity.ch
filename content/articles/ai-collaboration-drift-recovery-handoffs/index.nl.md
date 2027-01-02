@@ -43,7 +43,7 @@ coverCaption: ""
 
 **De nieuwste tekst is niet automatisch de goedgekeurde autoriteit.** Een recente ongeautoriseerde bewerking vereist onderzoek, geen automatische overname. Stel eerst de status en eigenaar vast voordat je waarden kopieert.
 
-## Voer de preflight uit
+## Voer de voorafgaande controle uit {#voer-de-preflight-uit}
 
 ```text
 Lees MAP-01 en noteer de revisie.
