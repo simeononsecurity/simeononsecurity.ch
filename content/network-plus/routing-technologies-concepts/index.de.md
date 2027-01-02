@@ -30,7 +30,7 @@ Dynamische Routing-Protokolle wurden entwickelt, um den Austausch von Routing-In
 
 RIP verwendet einen Distanzvektor-Algorithmus mit der Anzahl der Router-Sprünge als Standardmetrik. Die Metrik 16 bedeutet unerreichbar. RIPv2 überträgt IPv4-Routen. Für IPv6 gibt es RIPng. [RIPv2-Spezifikation](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-Spezifikation](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Link-State-Routing mit OSPF {#open-shortest-path-first-ospf}
+### OSPF und der Zustand der Netzwerkverbindungen {#open-shortest-path-first-ospf}
 
 OSPF berechnet Pfade mit dem Dijkstra-Algorithmus und addiert die Ausgangskosten der Schnittstellen. Der Pfad mit den niedrigsten Gesamtkosten gewinnt. Manche Geräte leiten die Standardkosten aus der Bandbreite ab. Prüfe Referenzbandbreite und konfigurierte Schnittstellenkosten. [RFC 2328, Abschnitt 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
@@ -42,11 +42,11 @@ Cisco entwickelte EIGRP als erweitertes Distanzvektorprotokoll. Manche Lernmater
 
 Das Border Gateway Protocol (BGP) ist ein Protokoll für externe Gateways, das für das Routing zwischen autonomen Systemen (ASes) im Internet verwendet wird. BGP ist hoch skalierbar und ermöglicht es autonomen Systemen, Routing-Informationen auszutauschen. Es verwendet Pfadattribute und Richtlinien, um Routing-Entscheidungen auf der Grundlage von Faktoren wie Netzwerkrichtlinien, Pfadlänge und AS-Pfad zu treffen.
 
-## Link-State-, Distanzvektor- und Hybrid-Routing-Protokolle
+## Routing nach Verbindungszustand oder Distanzvektor und hybride Verfahren {#link-state--distanzvektor--und-hybrid-routing-protokolle}
 
 Routing-Protokolle können aufgrund ihrer Funktionsweise und der Informationen, die sie zur Bestimmung von Routen verwenden, in Link-State-, Distanzvektor- und Hybrid-Protokolle unterteilt werden.
 
-### Link-State-Routing-Protokolle
+### Routingprotokolle auf Basis von Verbindungszuständen {#link-state-routing-protokolle}
 
 OSPF-Router synchronisieren innerhalb eines Bereichs eine Datenbank über die Verbindungen und berechnen Pfade mit den Verbindungskosten. Bereichsgrenzrouter kündigen erreichbare Präfixe zwischen Bereichen an.
 

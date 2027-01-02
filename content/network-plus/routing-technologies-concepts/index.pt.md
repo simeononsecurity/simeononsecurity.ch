@@ -36,7 +36,7 @@ O OSPF é um protocolo de estado de enlace. Ele calcula caminhos com o algoritmo
 
 A Cisco desenvolveu o EIGRP, um protocolo avançado de vetor de distância. Alguns materiais o chamam de híbrido. O EIGRP usa o algoritmo de atualização difusa (DUAL), aceita balanceamento entre rotas de custos desiguais e permite resumir rotas.
 
-### Protocolo de gateway de fronteira (BGP)
+### Roteamento entre sistemas autônomos com BGP {#protocolo-de-gateway-de-fronteira-bgp}
 
 O BGP troca rotas entre sistemas autônomos (AS). A decisão considera a política e os atributos de caminho, como a sequência de sistemas autônomos que o anúncio percorreu. Uma política pode preferir um caminho que não seja o mais curto.
 

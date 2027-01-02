@@ -30,7 +30,7 @@ Dynamiczne protokoły routingu zostały zaprojektowane w celu zautomatyzowania p
 
 RIP to protokół wektora odległości, w którym domyślna metryka oznacza liczbę skoków. Wartość 16 wskazuje nieosiągalny cel. RIPv2 przenosi trasy IPv4, a RIPng jest osobnym protokołem dla IPv6. [Specyfikacja RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specyfikacja RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Routing według stanu łączy z OSPF {#open-shortest-path-first-ospf}
+### Trasowanie według stanu łączy z OSPF {#open-shortest-path-first-ospf}
 
 OSPF stosuje algorytm Dijkstry i sumuje koszty interfejsów wyjściowych. Preferuje ścieżkę o najniższym łącznym koszcie. Część urządzeń wylicza domyślny koszt z przepustowości. Sprawdź przepustowość odniesienia i przypisane koszty. [RFC 2328, sekcja 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
@@ -58,7 +58,7 @@ Protokoły routingu wektora odległości, takie jak RIP, wykorzystują prostą m
 
 EIGRP utrzymuje tabelę z celami i trasami ogłoszonymi przez sąsiadów. DUAL ocenia te trasy i wybiera możliwe alternatywy. Tabela różni się od bazy stanu łączy obszaru OSPF.
 
-## Routing statyczny i trasy domyślne
+## Trasowanie statyczne i trasy domyślne {#routing-statyczny-i-trasy-domyślne}
 
 Routing statyczny polega na ręcznym konfigurowaniu tablicy routingu na routerach, określając ścieżki dostępu do określonych sieci. Jest on zwykle używany w scenariuszach, w których zmiany topologii sieci są minimalne lub przewidywalne. Trasy statyczne są łatwe w konfiguracji i mogą być przydatne w przypadku małych sieci lub określonych segmentów sieci.
 
@@ -72,7 +72,7 @@ Trasa domyślna, znana również jako brama ostatniej instancji, jest używana, 
 
 Odległość administracyjna (AD) porządkuje źródła, które oferują użyteczne trasy do tego samego prefiksu. Cisco IOS domyślnie przypisuje 110 do OSPF i 120 do RIP, dlatego dla identycznego prefiksu wybiera OSPF. Wartość jest lokalna i konfigurowalna. [Dokumentacja Cisco o AD](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
-### Routing zewnętrzny a wewnętrzny
+### Trasowanie zewnętrzne i wewnętrzne {#routing-zewnętrzny-a-wewnętrzny}
 
 Zewnętrzne protokoły routingu, takie jak BGP, są używane do wymiany informacji o routingu między systemami autonomicznymi (AS). Obsługują one routing pomiędzy różnymi organizacjami i dostawcami usług. Z drugiej strony, wewnętrzne protokoły routingu, takie jak RIP, OSPF i EIGRP, są używane do routingu wewnątrz systemu autonomicznego.
 
@@ -162,7 +162,7 @@ Zainstalowana jest także statyczna trasa domyślna o AD 1. Pakiety do `192.0.2.
 
 Przejdź do [zarządzania przepustowością i QoS (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) lub wróć do [kursu Network+](/network-plus-start/).
 
-## Laboratorium, etap 06: routing
+## Laboratorium, etap 06: trasowanie {#laboratorium-etap-06-routing}
 
 Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `06-before`.
 
