@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>NIST SP 800-88 on simeononsecurity</title><image><url>https://hi.simeononsecurity.com/img/banner.webp</url><title>NIST SP 800-88 on simeononsecurity</title><link>https://hi.simeononsecurity.com/tags/nist-sp-800-88/</link></image><link>https://hi.simeononsecurity.com/tags/nist-sp-800-88/</link><description>Recent content in NIST SP 800-88 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>hi</language><lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://hi.simeononsecurity.com/tags/nist-sp-800-88/index.xml" rel="self" type="application/rss+xml"/><item><title>DoD 5220.22-M ओवरराइट और भंडारण माध्यमों का मौजूदा शोधन</title><link>https://hi.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link><pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate><category>
+"DoD 5220.22-M"
+, "भंडारण माध्यमों का शोधन"
+, "NISPOM"
+, "NIST SP 800-88"
+, "डेटा पर दोबारा लिखना"
+, "डेटा सुरक्षा"</category><guid>https://hi.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+जानें कि पुराने DoD 5220.22-M ओवरराइट विकल्प का क्या मतलब था और आज भंडारण माध्यम के शोधन की विधि कैसे चुनें और जाँचें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp"/></item><item><title>NIST SP 800-88 Rev. 2 के अनुसार भंडारण माध्यमों से डेटा सुरक्षित ढंग से मिटाने की मार्गदर्शिका</title><link>https://hi.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</link><pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate><category>
+"डेटा का सुरक्षित विलोपन"
+, "NIST SP 800-88"
+, "हार्ड डिस्क"
+, "ठोस अवस्था ड्राइव"
+, "USB फ़्लैश ड्राइव"
+, "ऑप्टिकल डिस्क"
+, "डेटा सुरक्षा"</category><guid>https://hi.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+HDD, SSD और हटाने योग्य फ़्लैश के लिए Clear, Purge या Destroy चुनें। नतीजे की जाँच करें और उसका रिकॉर्ड रखें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp" length="91898" type="image/webp"/></item></channel></rss>

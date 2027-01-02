@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Active Directory on simeononsecurity</title><image><url>https://hi.simeononsecurity.com/img/banner.webp</url><title>Active Directory on simeononsecurity</title><link>https://hi.simeononsecurity.com/tags/active-directory/</link></image><link>https://hi.simeononsecurity.com/tags/active-directory/</link><description>Recent content in Active Directory on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>hi</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hi.simeononsecurity.com/tags/active-directory/index.xml" rel="self" type="application/rss+xml"/><item><title>समूह नीति लागू नहीं हो रही? GPResult से कारण पता करें</title><link>https://hi.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><category>
+"Windows प्रशासन"
+, "सिस्टम की समस्याओं का निदान"</category><guid>https://hi.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+समूह नीति लागू नहीं हुई? GPResult से छूटे लिंक, सुरक्षा के कारण अस्वीकृति और दूसरे GPO की प्राथमिकता जाँचें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp" length="43976" type="image/webp"/></item><item><title>Active Directory को सुरक्षित करें</title><link>https://hi.simeononsecurity.com/articles/active-directory-security-best-practices/</link><pubDate>Sat, 14 Oct 2023 00:00:00 +0000</pubDate><category>
+"साइबर सुरक्षा"
+, "नेटवर्क प्रबंधन"
+, "सूचना प्रौद्योगिकी"
+, "डेटा सुरक्षा"
+, "उद्यम सुरक्षा"
+, "डिजिटल अवसंरचना"
+, "अभिगम नियंत्रण"
+, "उपयोगकर्ता प्रमाणीकरण"
+, "आईटी की श्रेष्ठ प्रक्रियाएँ"
+, "सुरक्षा जागरूकता"</category><guid>https://hi.simeononsecurity.com/articles/active-directory-security-best-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Active Directory को सुरक्षित करने, डेटा की रक्षा करने और नेटवर्क अवसंरचना में सेंध रोकने की आवश्यक तकनीकें जानें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/active-directory-security-best-practices.webp" length="211496" type="image/webp"/></item></channel></rss>
