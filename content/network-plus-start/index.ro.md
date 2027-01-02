@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Exersează depanarea N10-009 cu laboratoare progresive, o probă finală cu trei defecțiuni, transcrieri și un exercițiu de rutare de întoarcere IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Rețelistică", "Curs de certificare"]
 tags: ["CompTIA Network+", "N10-009", "laborator de rețea", "concepte de rețea", "implementare de rețea", "operațiuni de rețea", "securitate de rețea", "depanare rețea", "pregătire examen"]
 course_landing: true
@@ -74,6 +74,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - [Compararea înregistrărilor clientului, releului și serverului la o atribuire DHCP eșuată](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Verifică vechimea, abaterea și autentificarea unei probe de timp](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Verifică DNSSEC pe o conexiune criptată](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnostichează un răspuns DNS negativ din cache](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Înțelegerea arhitecturii de rețea de bază pentru companii și centre de date
 - Rezumatul conceptelor de cloud și al opțiunilor de conectivitate
 - Explicarea diferitelor tipuri de conexiuni în rețelele de stocare

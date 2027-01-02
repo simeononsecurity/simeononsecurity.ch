@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "ਕ੍ਰਮਵਾਰ ਲੈਬਾਂ, ਤਿੰਨ ਖ਼ਰਾਬੀਆਂ ਵਾਲੀ ਆਖ਼ਰੀ ਪਰਖ, ਦਿੱਤੇ ਕਮਾਂਡ ਰਿਕਾਰਡਾਂ ਅਤੇ IPv6 ਵਾਪਸੀ ਰਾਹ ਦੀ ਕਸਰਤ ਨਾਲ N10-009 ਸਮੱਸਿਆਵਾਂ ਹੱਲ ਕਰਨ ਦਾ ਅਭਿਆਸ ਕਰੋ।"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕਿੰਗ", "ਸਰਟੀਫਿਕੇਸ਼ਨ ਕੋਰਸ"]
 tags: ["CompTIA Network+", "N10-009", "ਨੈੱਟਵਰਕ ਲੈਬ", "ਨੈੱਟਵਰਕਿੰਗ ਸੰਕਲਪ", "ਨੈੱਟਵਰਕ ਲਾਗੂਕਰਨ", "ਨੈੱਟਵਰਕ ਕਾਰਜ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ", "ਪਰੀਖਿਆ ਤਿਆਰੀ"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - [DHCP ਲੀਜ਼ ਫੇਲ੍ਹ ਹੋਣ ਉੱਤੇ ਕਲਾਇੰਟ, ਰਿਲੇਅ ਅਤੇ ਸਰਵਰ ਦੇ ਸਬੂਤ ਮਿਲਾਓ](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [ਸਮੇਂ ਦੇ ਨਮੂਨੇ ਦੀ ਤਾਜ਼ਗੀ, ਫ਼ਰਕ ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਜਾਂਚੋ](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [ਇਨਕ੍ਰਿਪਟ ਕੀਤੇ ਕਨੈਕਸ਼ਨ ਉੱਤੇ DNSSEC ਦੀ ਜਾਂਚ ਕਰੋ](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [ਕੈਸ਼ ਕੀਤੇ ਨਕਾਰਾਤਮਕ DNS ਜਵਾਬ ਦੀ ਜਾਂਚ ਕਰੋ](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - ਬੁਨਿਆਦੀ ਕਾਰਪੋਰੇਟ ਅਤੇ ਡੇਟਾ ਸੈਂਟਰ ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਚਰ ਨੂੰ ਸਮਝਣਾ
 - ਕਲਾਉਡ ਸੰਕਲਪਾਂ ਅਤੇ ਕਨੈਕਟੀਵਿਟੀ ਵਿਕਲਪਾਂ ਦਾ ਸੰਖੇਪ
 - ਸਟੋਰੇਜ ਏਰੀਆ ਨੈੱਟਵਰਕਾਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕਨੈਕਸ਼ਨ ਕਿਸਮਾਂ ਦੀ ਵਿਆਖਿਆ

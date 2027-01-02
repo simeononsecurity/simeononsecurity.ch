@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "تدرّب على استكشاف أعطال N10-009 بمختبرات متدرجة واختبار عملي بثلاثة أعطال وسجلات جاهزة وتمرين على مسار عودة IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "الشبكات", "دورة شهادة"]
 tags: ["CompTIA Network+", "N10-009", "مختبر الشبكات", "مفاهيم الشبكات", "تنفيذ الشبكات", "عمليات الشبكات", "أمن الشبكات", "استكشاف أعطال الشبكات وإصلاحها", "التحضير للاختبار"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 - [مقارنة أدلة العميل والمرحّل والخادم عند تعذّر الحصول على تأجير DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [افحص حداثة عيّنة التوقيت وانحرافها ومصادقتها](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [تحقّق من DNSSEC عبر اتصال مشفّر](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [تشخيص نتيجة DNS سلبية مخزّنة مؤقتًا](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - فهم البنية المعمارية الأساسية لشبكات الشركات ومراكز البيانات
 - تلخيص مفاهيم السحابة وخيارات الاتصال
 - شرح أنواع الاتصال المختلفة في شبكات مناطق التخزين

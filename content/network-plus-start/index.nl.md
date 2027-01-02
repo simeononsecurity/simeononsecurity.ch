@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Oefen N10-009-probleemoplossing met opeenvolgende labs, een eindopdracht met drie storingen, aangeleverde logboeken en een IPv6-retourrouteoefening."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Netwerken", "Certificeringscursus"]
 tags: ["CompTIA Network+", "N10-009", "netwerklab", "netwerkconcepten", "netwerkimplementatie", "netwerkoperaties", "netwerkbeveiliging", "netwerkprobleemoplossing", "examentraining"]
 course_landing: true
@@ -74,6 +74,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - [Vergelijk bij een mislukte DHCP-toewijzing de gegevens van client, relay en server](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Controleer ouderdom, afwijking en authenticatie van een tijdmeting](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Controleer DNSSEC via een versleutelde verbinding](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Onderzoek een negatief DNS-antwoord in de cache](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Basisarchitectuur van bedrijfs- en datacenternetwerken
 - Samenvatting van cloudconcepten en connectiviteitsopties
 - Verschillende verbindingstypen in storage area networks

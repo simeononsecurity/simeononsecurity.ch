@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "ধাপে ধাপে ল্যাব, তিনটি ত্রুটির চূড়ান্ত অনুশীলন, দেওয়া কমান্ড রেকর্ড ও IPv6 ফেরার পথের অনুশীলনে N10-009 সমস্যা সমাধানের চর্চা করুন।"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "নেটওয়ার্কিং", "সার্টিফিকেশন কোর্স"]
 tags: ["CompTIA Network+", "N10-009", "নেটওয়ার্ক ল্যাব", "নেটওয়ার্কিং ধারণা", "নেটওয়ার্ক বাস্তবায়ন", "নেটওয়ার্ক অপারেশন", "নেটওয়ার্ক নিরাপত্তা", "নেটওয়ার্ক সমস্যা সমাধান", "পরীক্ষার প্রস্তুতি"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 - [DHCP লিজের ত্রুটি খুঁজতে ক্লায়েন্ট, রিলে ও সার্ভারের প্রমাণ তুলনা](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [সময়ের নমুনা কতটা নতুন, তার পার্থক্য ও প্রমাণীকরণ যাচাই করুন](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [এনক্রিপ্ট করা সংযোগে DNSSEC যাচাই করুন](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [DNS ক্যাশে থাকা নেতিবাচক উত্তর নির্ণয় করুন](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - মৌলিক কর্পোরেট ও ডেটাসেন্টার নেটওয়ার্ক আর্কিটেকচার বোঝা
 - ক্লাউড ধারণা ও সংযোগের বিকল্প সারসংক্ষেপ
 - স্টোরেজ এরিয়া নেটওয়ার্কে বিভিন্ন সংযোগ ধরন ব্যাখ্যা

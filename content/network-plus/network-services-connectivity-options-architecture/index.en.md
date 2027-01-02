@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, DNS Validation, and Secure Time"
+title: "CompTIA Network+ N10-009: DHCP, DNS Troubleshooting, and Secure Time"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnose failed DHCP leases and stale DNS answers. Verify DNSSEC over encrypted DNS and check time sources with NTS."
+description: "Diagnose failed DHCP leases and cached DNS misses. Verify DNSSEC over encrypted DNS and check time sources with NTS."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Services", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -207,6 +207,14 @@ Use this paper exercise after a planned server move. The **primary** holds the u
 | Recursive resolver, non-authoritative answer | Not shown | Old address, 90 seconds of TTL left |
 
 **First check.** Investigate replication to the secondary. A client cache refresh alone leaves an authoritative server returning old data. After the serials agree, check both authoritative answers and repeat the resolver query after the old TTL expires. Verify the forward zone’s A or AAAA record and the reverse zone’s PTR separately. Updating one zone does not automatically update the other.
+
+### Diagnose a cached DNS miss {#diagnose-cached-negative-dns-answer}
+
+**Compare the authoritative answer with the recursive cache.** At 10:00:00, the recursive resolver cached `NXDOMAIN` for `app.lab.example` for 120 seconds. At 10:00:40, both authoritative servers had the new `A` record. At 10:01:00, the recursive resolver still returned `NXDOMAIN`, with 60 seconds left on the negative answer.
+
+**Keep the new record.** Record the resolver, response code, and remaining TTL. At 10:02:05, repeat the `A` query through that resolver and verify the service address. A separate `AAAA` query that returns `NOERROR`, an empty answer, and a zone `SOA` indicates that the name exists and has no record of the requested type.
+
+[How recursive resolvers cache negative answers](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Check the IPv6 default route (objective 3.4)
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, validation DNS et heure sécurisée"
+title: "CompTIA Network+ N10-009 : DHCP, diagnostic DNS et heure sécurisée"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostiquez les échecs de bail DHCP et les réponses DNS périmées. Vérifiez DNSSEC sur du DNS chiffré et contrôlez les sources horaires avec NTS."
+description: "Diagnostiquez les échecs DHCP et les réponses DNS négatives en cache. Vérifiez DNSSEC et les sources de temps avec NTS."
 genre: ["Technologie", "Mise en réseau", "Connectivité", "Échange de données", "Architecture du réseau", "Informatique en nuage", "Services de réseau", "DNS", "DHCP", "NTP"]
 tags: ["services de réseau", "options de connectivité", "l'architecture", "DHCP", "DNS", "NTP", "réseau d'entreprise", "réseau de centres de données", "concepts de nuages", "connectivité", "architecture à trois niveaux", "réseau défini par logiciel", "architecture de la colonne vertébrale et des feuilles", "les flux de trafic", "succursale", "on-premises datacenter", "colocation", "réseaux de stockage", "Fibre Channel sur Ethernet", "iSCSI", "explorer le DHCP", "comprendre les DNS", "synchronisation de l'heure du réseau", "architecture des réseaux d'entreprise", "options de connectivité au nuage", "architecture de réseau à trois niveaux", "avantages des réseaux définis par logiciel", "l'architecture des réseaux de type spine et leaf (épine dorsale et feuille)", "connectivité en nuage pour les succursales", "les types de réseaux de stockage"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Sur papier, attribuez à PC-A une entrée hosts obsolète pour `app.lab.example`
 | Résolveur récursif, réponse ne faisant pas autorité | Non indiqué | Ancienne adresse, TTL restant de 90 secondes |
 
 **Premier contrôle.** Examinez la réplication vers le secondaire. Vider le cache client laisse un serveur faisant autorité diffuser des données périmées. Une fois les numéros alignés, vérifiez les deux réponses faisant autorité et interrogez à nouveau le résolveur après expiration de l’ancien TTL. Contrôlez séparément A ou AAAA dans la zone directe et PTR dans la zone inverse. Mettre à jour une zone ne modifie pas automatiquement l’autre.
+
+### Diagnostiquer une réponse DNS négative en cache {#diagnose-cached-negative-dns-answer}
+
+**Comparez la réponse du serveur faisant autorité avec le cache du résolveur récursif.** À 10:00:00, le résolveur a mis en cache `NXDOMAIN` pour `app.lab.example` pendant 120 secondes. À 10:00:40, les deux serveurs faisant autorité disposaient du nouvel enregistrement `A`. À 10:01:00, le résolveur répondait encore `NXDOMAIN`. La réponse négative restait valable 60 secondes.
+
+**Conservez le nouvel enregistrement.** Notez le résolveur, le code de réponse et le TTL restant. À 10:02:05, répétez la requête `A` via ce résolveur et vérifiez l’adresse du service. Une requête `AAAA` distincte avec `NOERROR`, une section réponse vide et le `SOA` de la zone indique que le nom existe sans enregistrement du type demandé.
+
+[Mise en cache des réponses négatives par les résolveurs récursifs](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Vérifier la route IPv6 par défaut (objectif 3.4)
 

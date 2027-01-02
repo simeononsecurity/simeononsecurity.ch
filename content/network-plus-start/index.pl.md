@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Ćwicz diagnostykę N10-009 z kolejnymi laboratoriami, finałem z trzema usterkami, zapisami poleceń i ćwiczeniem trasy powrotnej IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Sieci komputerowe", "Kurs certyfikacyjny"]
 tags: ["CompTIA Network+", "N10-009", "laboratorium sieciowe", "koncepcje sieci", "implementacja sieci", "eksploatacja sieci", "bezpieczeństwo sieci", "rozwiązywanie problemów z siecią", "przygotowanie do egzaminu"]
 course_landing: true
@@ -74,6 +74,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - [Porównanie zapisów klienta, przekaźnika i serwera przy nieudanej dzierżawie DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Sprawdź aktualność, odchyłkę i uwierzytelnienie próbki czasu](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Sprawdź DNSSEC przez szyfrowane połączenie](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Zdiagnozuj zapisaną w pamięci negatywną odpowiedź DNS](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Zrozumienie podstawowej architektury sieci korporacyjnej i centrów danych
 - Podsumowanie koncepcji chmury i opcji łączności
 - Wyjaśnienie typów połączeń w sieciach pamięci masowej

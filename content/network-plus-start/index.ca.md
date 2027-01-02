@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Practica la resolució d’avaries de l’N10-009 amb laboratoris progressius, una prova final amb tres avaries, transcripcions i un exercici de retorn IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Xarxes", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "laboratori de xarxa", "conceptes de xarxa", "implementació de xarxa", "operacions de xarxa", "seguretat de xarxa", "resolució de problemes de xarxa", "preparació de l'examen"]
 course_landing: true
@@ -74,6 +74,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - [Comparar proves del client, el relé i el servidor quan falla una concessió DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Comprova l’antiguitat, la desviació i l’autenticació d’una mostra horària](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Comprova DNSSEC amb una connexió xifrada](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnostica una resposta DNS negativa en memòria cau](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Comprensió de l'arquitectura bàsica de xarxa corporativa i de centre de dades
 - Resum dels conceptes de núvol i de les opcions de connectivitat
 - Explicació dels diferents tipus de connexió a les xarxes d'emmagatzematge

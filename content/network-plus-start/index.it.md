@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Esercitati sui guasti N10-009 con laboratori progressivi, una prova finale con tre guasti, trascrizioni e un esercizio sul percorso di ritorno IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Reti", "Corso di certificazione"]
 tags: ["CompTIA Network+", "N10-009", "laboratorio di rete", "concetti di rete", "implementazione di rete", "operazioni di rete", "sicurezza di rete", "risoluzione dei problemi di rete", "preparazione all'esame"]
 course_landing: true
@@ -74,6 +74,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - [Confrontare le evidenze di client, relay e server quando il lease DHCP non arriva](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Verifica data, scarto e autenticazione di un campione orario](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Verifica DNSSEC su una connessione cifrata](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnostica una risposta DNS negativa in cache](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Comprensione dell'architettura di rete aziendale e dei datacenter di base
 - Sintesi dei concetti cloud e delle opzioni di connettività
 - Spiegazione dei diversi tipi di connessione nelle storage area network

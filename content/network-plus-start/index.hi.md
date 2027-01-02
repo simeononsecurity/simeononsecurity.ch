@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "क्रमिक लैब, तीन दोषों की अंतिम परीक्षा, दिए गए कमांड रिकॉर्ड और IPv6 वापसी मार्ग के अभ्यास से N10-009 समस्या निवारण सीखें।"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "नेटवर्किंग", "प्रमाणन कोर्स"]
 tags: ["CompTIA Network+", "N10-009", "नेटवर्क लैब", "नेटवर्किंग अवधारणाएँ", "नेटवर्क कार्यान्वयन", "नेटवर्क संचालन", "नेटवर्क सुरक्षा", "नेटवर्क समस्या निवारण", "परीक्षा की तैयारी"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - [DHCP लीज़ विफल होने पर क्लाइंट, रिले और सर्वर के प्रमाणों की तुलना](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [समय के नमूने की ताज़गी, अंतर और प्रमाणीकरण जाँचें](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [एन्क्रिप्टेड कनेक्शन पर DNSSEC की जाँच करें](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [कैश किए गए नकारात्मक DNS उत्तर का निदान करें](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - बुनियादी कॉर्पोरेट और डेटासेंटर नेटवर्क आर्किटेक्चर की समझ
 - क्लाउड अवधारणाओं और कनेक्टिविटी विकल्पों का सार
 - स्टोरेज एरिया नेटवर्क में विभिन्न कनेक्शन प्रकारों की व्याख्या

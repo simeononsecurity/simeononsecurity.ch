@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, validación de DNS y hora segura"
+title: "CompTIA Network+ N10-009: DHCP, diagnóstico DNS y hora segura"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica fallos de concesión DHCP y respuestas DNS obsoletas. Comprueba DNSSEC con DNS cifrado y verifica las fuentes horarias mediante NTS."
+description: "Diagnostica fallos DHCP y respuestas DNS negativas en caché. Comprueba DNSSEC y las fuentes de hora con NTS."
 genre: ["Tecnología", "Red", "Conectividad", "Intercambio de datos", "Arquitectura de red", "Computación en nube", "Servicios de red", "DNS", "DHCP", "NTP"]
 tags: ["servicios de red", "opciones de conectividad", "arquitectura", "DHCP", "DNS", "NTP", "red corporativa", "red de centros de datos", "conceptos de nube", "conectividad", "arquitectura de tres niveles", "redes definidas por software", "arquitectura de la columna vertebral y de las hojas", "flujos de tráfico", "sucursal", "centro de datos local", "colocación", "redes de área de almacenamiento", "Canal de fibra sobre Ethernet", "iSCSI", "explorando DHCP", "Comprender el DNS", "sincronización horaria en red", "arquitectura de redes corporativas", "opciones de conectividad en la nube", "arquitectura de red de tres niveles", "ventajas de las redes definidas por software", "arquitectura de la red troncal y de la red de hojas", "conectividad en la nube para sucursales", "tipos de redes de área de almacenamiento"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Analiza en papel una migración planificada. El **primario** tiene la zona actua
 | Resolutor recursivo, respuesta no autoritativa | No visible | Dirección antigua, quedan 90 segundos de TTL |
 
 **Primera comprobación.** Investiga la replicación al secundario. Renovar la caché del cliente deja un servidor autoritativo con datos antiguos. Cuando coincidan los números de serie, verifica ambas respuestas autoritativas y repite la consulta al resolutor al vencer el TTL anterior. Comprueba por separado A o AAAA en la zona directa y PTR en la inversa. Actualizar una zona no actualiza la otra automáticamente.
+
+### Diagnostica una respuesta DNS negativa en caché {#diagnose-cached-negative-dns-answer}
+
+**Compara la respuesta autoritativa con la caché del resolutor recursivo.** A las 10:00:00, el resolutor guardó `NXDOMAIN` para `app.lab.example` durante 120 segundos. A las 10:00:40, ambos servidores autoritativos tenían el registro `A` nuevo. A las 10:01:00, el resolutor aún devolvía `NXDOMAIN`, con 60 segundos de vigencia para la respuesta negativa.
+
+**Conserva el registro nuevo.** Anota el resolutor, el código de respuesta y el TTL restante. A las 10:02:05, repite la consulta `A` con ese resolutor y comprueba la dirección del servicio. Una consulta `AAAA` separada con `NOERROR`, una respuesta vacía y el registro `SOA` de la zona indica que el nombre existe y carece de un registro del tipo solicitado.
+
+[Cómo guardan las respuestas negativas los resolutores recursivos](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Comprobar la ruta predeterminada IPv6 (objetivo 3.4)
 

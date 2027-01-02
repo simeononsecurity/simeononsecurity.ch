@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Practice N10-009 troubleshooting with progressive labs, a three-fault final, supplied transcripts, and an IPv6 return-path exercise."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "network lab", "networking concepts", "network implementation", "network operations", "network security", "network troubleshooting", "exam prep"]
 course_landing: true
@@ -74,6 +74,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - [Compare client, relay, and server evidence for a failed DHCP lease](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Check the freshness, offset, and authentication of a time sample](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Check DNSSEC over an encrypted connection](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnose a cached DNS miss](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Understanding basic corporate and datacenter network architecture
 - Summarizing cloud concepts and connectivity options
 - Explaining different connection types in storage area networks

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, validarea DNS și ora securizată"
+title: "CompTIA Network+ N10-009: DHCP, depanare DNS și timp securizat"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostichează eșecurile de închiriere DHCP și răspunsurile DNS învechite. Verifică DNSSEC pe DNS criptat și sursele de timp cu NTS."
+description: "Diagnostichează eșecurile DHCP și răspunsurile DNS negative din cache. Verifică DNSSEC și sursele de timp cu NTS."
 genre: ["Tehnologie", "Rețea", "Conectivitate", "Schimbul de date", "Arhitectura de rețea", "Cloud Computing", "Servicii de rețea", "DNS", "DHCP", "NTP"]
 tags: ["servicii de rețea", "opțiuni de conectivitate", "arhitectură", "DHCP", "DNS", "NTP", "rețea corporativă", "rețeaua centrului de date", "concepte de cloud", "conectivitate", "arhitectură pe trei niveluri", "rețele definite de software", "arhitectura coloanei vertebrale și a frunzelor", "fluxuri de trafic", "sucursală", "centru de date local", "colocare", "rețele de stocare", "Fibre Channel peste Ethernet", "iSCSI", "explorarea DHCP", "înțelegerea DNS", "sincronizarea timpului în rețea", "arhitectura rețelei corporative", "opțiuni de conectivitate în cloud", "arhitectură de rețea pe trei niveluri", "beneficiile rețelelor definite de software", "arhitectura rețelei de coloană vertebrală și a rețelei foliare", "conectivitate cloud pentru sucursale", "tipuri de rețele de stocare"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Analizează pe hârtie o migrare planificată. **Serverul primar** deține zona 
 | Rezolvator recursiv, răspuns fără autoritate | Neafișat | Adresă veche, mai sunt 90 de secunde din TTL |
 
 **Prima verificare.** Examinează replicarea către secundar. Reîmprospătarea memoriei clientului lasă un server cu autoritate să răspundă cu date vechi. Când seriile coincid, verifică ambele răspunsuri cu autoritate și repetă interogarea rezolvatorului după expirarea vechiului TTL. Verifică separat A sau AAAA din zona directă și PTR din zona inversă. Actualizarea unei zone nu o actualizează automat pe cealaltă.
+
+### Diagnostichează un răspuns DNS negativ din cache {#diagnose-cached-negative-dns-answer}
+
+**Compară răspunsul autoritativ cu memoria cache a resolverului recursiv.** La 10:00:00, resolverul a stocat `NXDOMAIN` pentru `app.lab.example` timp de 120 de secunde. La 10:00:40, ambele servere autoritative aveau noua înregistrare `A`. La 10:01:00, resolverul răspundea încă `NXDOMAIN`, cu 60 de secunde rămase pentru răspunsul negativ.
+
+**Păstrează înregistrarea nouă.** Notează resolverul, codul de răspuns și TTL-ul rămas. La 10:02:05, repetă interogarea `A` prin același resolver și verifică adresa serviciului. Dacă o interogare separată `AAAA` returnează `NOERROR`, o secțiune de răspuns goală și înregistrarea `SOA` a zonei, numele există fără o înregistrare de tipul cerut.
+
+[Cum stochează resolverele recursive răspunsurile negative](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Verifică ruta IPv6 implicită (obiectivul 3.4)
 

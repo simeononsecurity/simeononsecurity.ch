@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Préparez le dépannage N10-009 avec des ateliers progressifs, un examen final à trois pannes, des traces fournies et un exercice sur le trajet retour IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Réseaux", "Cours de certification"]
 tags: ["CompTIA Network+", "N10-009", "laboratoire réseau", "concepts réseau", "mise en œuvre réseau", "exploitation réseau", "sécurité réseau", "dépannage réseau", "préparation à l'examen"]
 course_landing: true
@@ -74,6 +74,7 @@ Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.fi
 - [Comparer les traces du client, du relais et du serveur lors d’un échec d’attribution DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Vérifier l’actualité, le décalage et l’authentification d’un échantillon horaire](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Vérifier DNSSEC sur une connexion chiffrée](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnostiquer une réponse DNS négative en cache](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Compréhension de l'architecture réseau de base en entreprise et en centre de données
 - Synthèse des concepts cloud et des options de connectivité
 - Explication des différents types de connexion dans les réseaux de stockage

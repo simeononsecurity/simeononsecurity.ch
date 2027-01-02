@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "通过分阶段实验、三故障实操考核、给定的命令记录和 IPv6 返回路径练习，掌握 N10-009 故障排查。"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "网络", "认证课程"]
 tags: ["CompTIA Network+", "N10-009", "网络实验", "网络概念", "网络实施", "网络运维", "网络安全", "网络故障排除", "备考"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "助力你的网络职业生涯"
 - [对照客户端、中继和服务器的记录，定位 DHCP 租约获取失败的位置](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [检查时间样本的采集时间、偏差和认证结果](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [通过加密连接检查 DNSSEC](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [诊断 DNS 缓存中的否定响应](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - 理解基本的企业与数据中心网络架构
 - 概述云概念与连接选项
 - 讲解存储区域网络中的不同连接类型

@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Übe für N10-009 mit aufeinander aufbauenden Laborübungen, einer Abschlussprüfung mit drei Fehlern, Beispielprotokollen und einer Übung zum IPv6-Rückweg."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Netzwerktechnik", "Zertifizierungskurs"]
 tags: ["CompTIA Network+", "N10-009", "Netzwerklabor", "Netzwerkkonzepte", "Netzwerkimplementierung", "Netzwerkbetrieb", "Netzwerksicherheit", "Fehlerbehebung im Netzwerk", "Prüfungsvorbereitung"]
 course_landing: true
@@ -74,6 +74,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 - [Bei einem DHCP-Fehler die Daten von Client, Relay und Server vergleichen](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Aktualität, Abweichung und Authentifizierung einer Zeitprobe prüfen](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [DNSSEC über eine verschlüsselte Verbindung prüfen](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Einen negativen DNS-Cacheeintrag untersuchen](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Grundlegende Unternehmens- und Rechenzentrumsarchitektur verstehen
 - Cloud-Konzepte und Konnektivitätsoptionen zusammenfassen
 - Verschiedene Verbindungstypen in Storage Area Networks erklären

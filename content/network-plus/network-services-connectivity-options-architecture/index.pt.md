@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, validação de DNS e hora segura"
+title: "CompTIA Network+ N10-009: DHCP, diagnóstico DNS e hora segura"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostique falhas de concessão DHCP e respostas DNS obsoletas. Verifique DNSSEC em DNS criptografado e fontes de tempo com NTS."
+description: "Diagnostique falhas de concessão DHCP e respostas DNS negativas em cache. Verifique DNSSEC e fontes de tempo com NTS."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Serviços de rede", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -206,6 +206,14 @@ Use este exercício após uma mudança planejada de servidor. O **primário** ma
 | Resolvedor recursivo, resposta não autoritativa | Não exibido | Endereço antigo, faltam 90 segundos de TTL |
 
 **Primeira verificação.** Investigue a replicação para o servidor secundário. Limpar o cache do cliente ainda deixa um servidor autoritativo com dados antigos. Quando os seriais coincidirem, consulte os dois servidores autoritativos e repita a consulta ao resolvedor após o TTL antigo expirar. Verifique separadamente A ou AAAA da zona direta e PTR da zona reversa. Atualizar uma zona não altera a outra automaticamente.
+
+### Diagnostique uma resposta DNS negativa em cache {#diagnose-cached-negative-dns-answer}
+
+**Compare a resposta autoritativa com o cache do resolvedor recursivo.** Às 10:00:00, o resolvedor guardou `NXDOMAIN` para `app.lab.example` por 120 segundos. Às 10:00:40, os dois servidores autoritativos tinham o novo registro `A`. Às 10:01:00, o resolvedor ainda retornava `NXDOMAIN`, com 60 segundos restantes para a resposta negativa.
+
+**Mantenha o registro novo.** Anote o resolvedor, o código de resposta e o TTL restante. Às 10:02:05, repita a consulta `A` pelo mesmo resolvedor e confira o endereço do serviço. Uma consulta `AAAA` separada com `NOERROR`, seção de resposta vazia e o registro `SOA` da zona indica que o nome existe e não tem registro do tipo solicitado.
+
+[Como os resolvedores recursivos armazenam respostas negativas](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Verifique a rota padrão do IPv6 (objetivo 3.4)
 

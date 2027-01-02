@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, walidacja DNS i bezpieczny czas"
+title: "CompTIA Network+ N10-009: DHCP, diagnostyka DNS i bezpieczny czas"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnozuj nieudane dzierżawy DHCP i nieaktualne odpowiedzi DNS. Sprawdź DNSSEC w szyfrowanym DNS oraz źródła czasu za pomocą NTS."
+description: "Diagnozuj awarie dzierżaw DHCP i negatywne odpowiedzi DNS w pamięci podręcznej. Sprawdzaj DNSSEC i źródła czasu z NTS."
 genre: ["Technologia", "Tworzenie sieci", "Łączność", "Wymiana danych", "Architektura sieci", "Przetwarzanie w chmurze", "Usługi sieciowe", "DNS", "DHCP", "NTP"]
 tags: ["usługi sieciowe", "opcje łączności", "architektura", "DHCP", "DNS", "NTP", "sieć korporacyjna", "sieć centrum danych", "koncepcje chmury", "łączność", "Architektura trójwarstwowa", "sieci definiowane programowo", "Architektura kręgosłupa i liści", "przepływy ruchu", "oddział", "Lokalne centrum danych", "kolokacja", "sieci pamięci masowej", "Fibre Channel over Ethernet", "iSCSI", "odkrywanie DHCP", "Zrozumienie DNS", "synchronizacja czasu w sieci", "Architektura sieci korporacyjnej", "Opcje łączności w chmurze", "Trójwarstwowa architektura sieci", "zalety sieci definiowanych programowo", "Architektura sieci typu spine i leaf", "łączność w chmurze dla oddziałów", "rodzaje sieci pamięci masowej"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Przeanalizuj na papierze planową migrację serwera. **Serwer podstawowy** ma ak
 | Rekursywny, odpowiedź nieautorytatywna | Brak danych | Stary adres, do końca TTL zostało 90 sekund |
 
 **Pierwsza kontrola.** Sprawdź replikację na serwer dodatkowy. Samo odświeżenie pamięci klienta pozostawi serwer autorytatywny ze starymi danymi. Gdy numery się zrównają, sprawdź obie odpowiedzi autorytatywne i ponów zapytanie do serwera rekursywnego po wygaśnięciu starego TTL. Osobno sprawdź A lub AAAA w strefie wyszukiwania do przodu i PTR w strefie odwrotnej. Zmiana jednej strefy nie aktualizuje automatycznie drugiej.
+
+### Zdiagnozuj zapisaną w pamięci negatywną odpowiedź DNS {#diagnose-cached-negative-dns-answer}
+
+**Porównaj odpowiedź autorytatywną z pamięcią podręczną resolvera rekurencyjnego.** O 10:00:00 resolver zapisał `NXDOMAIN` dla `app.lab.example` na 120 sekund. O 10:00:40 oba serwery autorytatywne miały nowy rekord `A`. O 10:01:00 resolver nadal zwracał `NXDOMAIN`, a negatywna odpowiedź była ważna przez kolejne 60 sekund.
+
+**Zachowaj nowy rekord.** Zapisz resolver, kod odpowiedzi i pozostały TTL. O 10:02:05 powtórz zapytanie o `A` przez ten sam resolver i sprawdź adres usługi. Jeśli osobne zapytanie o `AAAA` zwraca `NOERROR`, pustą sekcję odpowiedzi i rekord `SOA` strefy, nazwa istnieje i nie ma rekordu żądanego typu.
+
+[Zapisywanie negatywnych odpowiedzi przez resolvery rekurencyjne](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Sprawdź domyślną trasę IPv6 (cel 3.4)
 

@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Practica la resolución de fallos de N10-009 con laboratorios progresivos, una prueba final de tres fallos, transcripciones y un ejercicio de retorno IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Redes", "Curso de certificación"]
 tags: ["CompTIA Network+", "N10-009", "laboratorio de red", "conceptos de red", "implementación de red", "operaciones de red", "seguridad de red", "solución de problemas de red", "preparación de examen"]
 course_landing: true
@@ -74,6 +74,7 @@ Consulta el [PDF de N10-009, versión 6.0](https://lecbyo.files.cmp.optimizely.c
 - [Comparar las pruebas del cliente, el agente y el servidor cuando falla una concesión DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Comprueba la vigencia, el desfase y la autenticación de una muestra horaria](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Comprueba DNSSEC con una conexión cifrada](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Diagnostica una respuesta DNS negativa en caché](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Comprensión de la arquitectura básica de redes corporativas y de centro de datos
 - Resumen de los conceptos de nube y las opciones de conectividad
 - Explicación de los distintos tipos de conexión en redes de área de almacenamiento

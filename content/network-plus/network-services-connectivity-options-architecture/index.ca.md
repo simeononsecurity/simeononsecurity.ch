@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, validació DNS i hora segura"
+title: "CompTIA Network+ N10-009: DHCP, diagnòstic DNS i temps segur"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica errors de concessió DHCP i respostes DNS obsoletes. Comprova DNSSEC amb DNS xifrat i verifica les fonts de temps amb NTS."
+description: "Diagnostica fallades DHCP i respostes DNS negatives en memòria cau. Verifica DNSSEC i les fonts de temps amb NTS."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Serveis de xarxa", "Pràctiques de xarxa", "Diagnòstic de xarxes", "Preparació d’exàmens"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -206,6 +206,14 @@ Treballa amb aquest exercici després d’un trasllat planejat de servidor. El *
 | Resolutor recursiu, resposta no autoritativa | No es mostra | Adreça antiga, queden 90 segons de TTL |
 
 **Primera comprovació.** Revisa la replicació al servidor secundari. Refrescar la cau del client encara deixa una resposta antiga en un servidor autoritatiu. Quan els números de sèrie coincideixin, comprova les dues respostes autoritatives i torna a consultar el resolutor quan caduqui el TTL. Comprova per separat el registre A o AAAA de la zona directa i el PTR de la zona inversa. Actualitzar una zona no modifica l’altra automàticament.
+
+### Diagnostica una resposta DNS negativa en memòria cau {#diagnose-cached-negative-dns-answer}
+
+**Compara la resposta autoritativa amb la memòria cau del resolutor recursiu.** A les 10:00:00, el resolutor va desar `NXDOMAIN` per a `app.lab.example` durant 120 segons. A les 10:00:40, els dos servidors autoritatius ja tenien el registre `A` nou. A les 10:01:00, el resolutor encara retornava `NXDOMAIN`, amb 60 segons pendents a la resposta negativa.
+
+**Mantén el registre nou.** Anota el resolutor, el codi de resposta i el TTL restant. A les 10:02:05, repeteix la consulta `A` a través del mateix resolutor i comprova l’adreça del servei. Si una consulta `AAAA` separada retorna `NOERROR`, una resposta buida i el registre `SOA` de la zona, el nom existeix i no té cap registre del tipus demanat.
+
+[Com els resolutors recursius conserven les respostes negatives](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Comprova la ruta per defecte IPv6 (objectiu 3.4)
 

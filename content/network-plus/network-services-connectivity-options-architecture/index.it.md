@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, convalida DNS e ora sicura"
+title: "CompTIA Network+ N10-009: DHCP, diagnosi DNS e ora sicura"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica i lease DHCP non riusciti e le risposte DNS obsolete. Verifica DNSSEC con DNS cifrato e controlla le fonti orarie con NTS."
+description: "Diagnostica lease DHCP falliti e risposte DNS negative in cache. Verifica DNSSEC e sorgenti orarie con NTS."
 genre: ["Tecnologia", "Collegamento in rete", "Connettività", "Scambio di dati", "Architettura di rete", "Cloud Computing", "Servizi di rete", "DNS", "DHCP", "NTP"]
 tags: ["servizi di rete", "Opzioni di connettività", "architettura", "DHCP", "DNS", "NTP", "rete aziendale", "rete di data center", "concetti di cloud", "connettività", "architettura a tre livelli", "rete definita dal software", "architettura della colonna vertebrale e delle foglie", "flussi di traffico", "filiale", "centro dati on-premises", "colocazione", "reti di archiviazione", "Fibre Channel su Ethernet", "iSCSI", "esplorare il DHCP", "capire il DNS", "sincronizzazione dell'ora di rete", "architettura di rete aziendale", "opzioni di connettività cloud", "architettura di rete a tre livelli", "vantaggi della rete definita dal software", "architettura di rete spine e foglie", "connettività cloud per le filiali", "tipi di reti di storage area"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Analizza su carta una migrazione pianificata. Il **primario** conserva la zona a
 | Risolutore ricorsivo, risposta non autoritativa | Non indicato | Vecchio indirizzo, TTL residuo di 90 secondi |
 
 **Primo controllo.** Esamina la replica al secondario. Svuotare la cache del client lascia un server autoritativo con dati vecchi. Quando i numeri coincidono, verifica entrambe le risposte autoritative e interroga di nuovo il risolutore alla scadenza del vecchio TTL. Controlla separatamente A o AAAA nella zona diretta e PTR nella zona inversa. Aggiornare una zona non aggiorna automaticamente l’altra.
+
+### Diagnostica una risposta DNS negativa in cache {#diagnose-cached-negative-dns-answer}
+
+**Confronta la risposta autorevole con la cache del resolver ricorsivo.** Alle 10:00:00 il resolver ha conservato `NXDOMAIN` per `app.lab.example` per 120 secondi. Alle 10:00:40 entrambi i server autorevoli avevano il nuovo record `A`. Alle 10:01:00 il resolver restituiva ancora `NXDOMAIN`, con 60 secondi rimanenti per la risposta negativa.
+
+**Mantieni il nuovo record.** Annota il resolver, il codice di risposta e il TTL rimanente. Alle 10:02:05 ripeti la query `A` con lo stesso resolver e verifica l’indirizzo del servizio. Una query `AAAA` separata con `NOERROR`, sezione di risposta vuota e record `SOA` della zona indica che il nome esiste senza un record del tipo richiesto.
+
+[Come i resolver ricorsivi conservano le risposte negative](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### Verificare la rotta predefinita IPv6 (obiettivo 3.4)
 

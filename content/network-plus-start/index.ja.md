@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "段階的な実習、3件の障害を扱う最終課題、配布ログ、IPv6の戻り経路演習でN10-009のトラブルシューティングを練習します。"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "ネットワーキング", "認定コース"]
 tags: ["CompTIA Network+", "N10-009", "ネットワークラボ", "ネットワークの概念", "ネットワーク実装", "ネットワーク運用", "ネットワークセキュリティ", "ネットワークのトラブルシューティング", "試験対策"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - [DHCP リース取得障害でクライアント、リレー、サーバーの記録を比較する](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [時刻サンプルの取得時刻、時刻差、認証結果を確認する](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [暗号化された接続で DNSSEC を確認する](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [DNSのネガティブキャッシュを診断する](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - 企業ネットワークとデータセンターの基本的なアーキテクチャの理解
 - クラウドの概念と接続オプションの要約
 - ストレージエリアネットワークにおける各種接続方式の説明

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, DNS-validatie en veilige tijd"
+title: "CompTIA Network+ N10-009: DHCP, DNS-problemen en veilige tijd"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnosticeer mislukte DHCP-leases en verouderde DNS-antwoorden. Controleer DNSSEC via versleutelde DNS en tijdbronnen met NTS."
+description: "Onderzoek mislukte DHCP-leases en negatieve DNS-cacheantwoorden. Controleer DNSSEC en tijdbronnen met NTS."
 genre: ["Technologie", "Netwerken", "Connectiviteit", "Uitwisseling van gegevens", "Netwerkarchitectuur", "Cloud computing", "Netwerkdiensten", "DNS", "DHCP", "NTP"]
 tags: ["netwerkdiensten", "connectiviteitsopties", "architectuur", "DHCP", "DNS", "NTP", "bedrijfsnetwerk", "datacenternetwerk", "cloudconcepten", "connectiviteit", "drielaagse architectuur", "softwaregedefinieerde netwerken", "wervelkolom en bladarchitectuur", "verkeersstromen", "vestiging", "on-premises datacenter", "colocatie", "opslagnetwerken", "Fibre Channel over Ethernet", "iSCSI", "DHCP verkennen", "understanding DNS", "netwerk tijdsynchronisatie", "bedrijfsnetwerkarchitectuur", "opties voor cloudconnectiviteit", "drieledige netwerkarchitectuur", "voordelen van softwaregedefinieerde netwerken", "ruggengraat- en bladnetwerkarchitectuur", "cloudconnectiviteit voor bijkantoren", "soorten netwerken voor opslagruimte"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Onderzoek op papier een geplande serververhuizing. De **primaire server** heeft 
 | Recursieve resolver, niet-gezaghebbend antwoord | Niet getoond | Oud adres, nog 90 seconden TTL |
 
 **Eerste controle.** Onderzoek replicatie naar de secundaire server. Alleen de clientcache verversen laat een gezaghebbende server oude gegevens leveren. Controleer na overeenstemming van de serienummers beide gezaghebbende antwoorden en bevraag de resolver opnieuw na afloop van de oude TTL. Controleer A of AAAA in de voorwaartse zone en PTR in de omgekeerde zone apart. Een wijziging in één zone werkt de andere niet automatisch bij.
+
+### Onderzoek een negatief DNS-antwoord in de cache {#diagnose-cached-negative-dns-answer}
+
+**Vergelijk het autoritatieve antwoord met de cache van de recursieve resolver.** Om 10:00:00 sloeg de resolver `NXDOMAIN` voor `app.lab.example` 120 seconden op. Om 10:00:40 hadden beide autoritatieve servers het nieuwe `A`-record. Om 10:01:00 gaf de resolver nog steeds `NXDOMAIN` terug. De negatieve cachevermelding had nog 60 seconden te gaan.
+
+**Behoud het nieuwe record.** Noteer de resolver, antwoordcode en resterende TTL. Herhaal om 10:02:05 de `A`-query via dezelfde resolver en controleer het serviceadres. Een aparte `AAAA`-query met `NOERROR`, een lege antwoordsectie en het `SOA`-record van de zone betekent dat de naam bestaat zonder een record van het gevraagde type.
+
+[Hoe recursieve resolvers negatieve antwoorden cachen](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### De standaardroute voor IPv6 controleren (doel 3.4)
 

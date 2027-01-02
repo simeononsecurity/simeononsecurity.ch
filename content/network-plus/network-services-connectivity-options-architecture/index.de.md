@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: DHCP, DNS-Validierung und sichere Zeit"
+title: "CompTIA Network+ N10-009: DHCP, DNS-Fehlersuche und sichere Zeit"
 date: 2023-07-04
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostizieren Sie fehlgeschlagene DHCP-Leases und veraltete DNS-Antworten. Prüfen Sie DNSSEC bei verschlüsseltem DNS und Zeitquellen mit NTS."
+description: "Prüfe DHCP-Leasefehler, negative DNS-Cacheantworten, DNSSEC über verschlüsseltes DNS und Zeitquellen mit NTS."
 genre: ["Technologie", "Vernetzung", "Konnektivität", "Datenaustausch", "Netzarchitektur", "Cloud Computing", "Netzdienste", "DNS", "DHCP", "NTP"]
 tags: ["Netzdienste", "Konnektivitätsoptionen", "Architektur", "DHCP", "DNS", "NTP", "Unternehmensnetzwerk", "Netzwerk des Rechenzentrums", "Cloud-Konzepte", "Konnektivität", "dreistufige Architektur", "Software-definiertes Netzwerk", "Wirbelsäule und Blattarchitektur", "Verkehrsströme", "Zweigstelle", "On-Premises Datacenter", "Kolokation", "Storage Area Networks", "Fibre Channel über Ethernet", "iSCSI", "DHCP erforschen", "DNS verstehen", "Netzwerk-Zeitsynchronisation", "Unternehmensnetzarchitektur", "Cloud-Konnektivitätsoptionen", "dreistufige Netzarchitektur", "Vorteile von Software-definierten Netzwerken", "Architektur des Wirbelsäulen- und Blattnetzes", "Cloud-Konnektivität für Zweigstellen", "Arten von Speichernetzwerken"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_various_networks.webp"
@@ -208,6 +208,14 @@ Betrachten Sie einen geplanten Serverumzug auf Papier. Der **Primärserver** hä
 | Rekursiver Resolver, nicht autoritativ | Nicht angegeben | Alte Adresse, noch 90 Sekunden TTL |
 
 **Erste Prüfung.** Untersuchen Sie die Replikation zum Sekundärserver. Ein geleerter Clientcache ändert die veraltete autoritative Antwort nicht. Stimmen die Seriennummern überein, prüfen Sie beide autoritativen Antworten und fragen Sie nach Ablauf der alten TTL erneut den Resolver ab. Kontrollieren Sie A oder AAAA in der Vorwärtszone und PTR in der Rückwärtszone getrennt. Änderungen einer Zone aktualisieren die andere nicht automatisch.
+
+### Einen negativen DNS-Cacheeintrag untersuchen {#diagnose-cached-negative-dns-answer}
+
+**Vergleiche die autoritative Antwort mit dem Cache des rekursiven Resolvers.** Um 10:00:00 speicherte der Resolver `NXDOMAIN` für `app.lab.example` für 120 Sekunden. Um 10:00:40 hatten beide autoritativen Server den neuen `A`-Eintrag. Um 10:01:00 meldete der Resolver weiterhin `NXDOMAIN`. Der negative Eintrag war noch 60 Sekunden gültig.
+
+**Behalte den neuen Eintrag.** Notiere Resolver, Antwortcode und verbleibende TTL. Wiederhole die `A`-Abfrage um 10:02:05 über denselben Resolver und prüfe die Dienstadresse. Ergibt eine getrennte `AAAA`-Abfrage `NOERROR`, eine leere Antwortsektion und den `SOA`-Eintrag der Zone, existiert der Name ohne einen Eintrag des angefragten Typs.
+
+[Zwischenspeicherung negativer Antworten durch rekursive Resolver](https://www.rfc-editor.org/rfc/rfc2308.html#section-5)
 
 ### IPv6-Standardroute prüfen (Ziel 3.4)
 

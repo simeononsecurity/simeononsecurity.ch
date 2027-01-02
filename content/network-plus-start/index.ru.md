@@ -4,7 +4,7 @@ date: 2023-07-28
 toc: true
 draft: false
 description: "Практикуйте диагностику N10-009 в поэтапных лабораториях, итоговом задании с тремя сбоями, по готовым журналам и в упражнении по обратному маршруту IPv6."
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 genre: ["CompTIA Network+", "N10-009", "Сети", "Сертификационный курс"]
 tags: ["CompTIA Network+", "N10-009", "сетевая лаборатория", "сетевые концепции", "сетевая реализация", "сетевые операции", "сетевая безопасность", "устранение сетевых неполадок", "подготовка к экзамену"]
 course_landing: true
@@ -74,6 +74,7 @@ coverCaption: "Укрепите свою карьеру в сетях"
 - [Сравнение данных клиента, ретранслятора и сервера при сбое выдачи адреса DHCP](/network-plus/network-services-connectivity-options-architecture/#locate-failed-dhcp-lease)
 - [Проверьте время получения, смещение и аутентификацию выборки](/network-plus/network-services-connectivity-options-architecture/#verify-authenticated-time-source)
 - [Проверьте DNSSEC в зашифрованном соединении](/network-plus/network-services-connectivity-options-architecture/#check-dnssec-over-encrypted-dns)
+- [Диагностика отрицательного ответа в кэше DNS](/network-plus/network-services-connectivity-options-architecture/#diagnose-cached-negative-dns-answer)
 - Понимание базовой корпоративной архитектуры сети и архитектуры центра обработки данных
 - Обобщение облачных концепций и вариантов подключения
 - Объяснение различных типов подключения в сетях хранения данных
