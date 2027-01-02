@@ -463,6 +463,10 @@ fixture behavior before adding another entry to `FIXED_COURSE_PYTHON_OUTPUT`.
   `FIXED_COURSE_TAXONOMY_LABELS` when both editions retain the same name or
   identifier. Translate any attached descriptive words and retain punctuation
   in exam codes such as `N10-009`.
+- `LOCALIZED_TAXONOMY_LABELS` recognizes reviewed complete terms such as French
+  `compensation`, Dutch `Software-engineering`, and German `GitHub-Repository`.
+  Match the full label and locale before normalizing punctuation. Keep copied
+  English descriptions and unreviewed compounds in the report.
 - If English tags include `Chocolatey`, preserve `Chocolatey`, `Puppet`,
   `Chef`, `Ansible` and `DoD STIG` exactly wherever present. Strict checks
   detect missing canonical tags in this context.

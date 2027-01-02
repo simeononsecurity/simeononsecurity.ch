@@ -2617,6 +2617,28 @@ class FencedProseTests(unittest.TestCase):
             {"genre": ["N10-009"], "tags": ["GitHub Actions tutorial"]},
         )
 
+    def test_recognizes_verified_taxonomy_compounds_and_loanwords(self):
+        source = {
+            "genre": ["Privacy", "Software Engineering"],
+            "tags": ["Codex app", "AI agents", "AI context", "MCP server", "AI agent tutorial"],
+        }
+        dutch = {
+            "genre": ["Privacy", "Software-engineering"],
+            "tags": ["Codex-app", "AI-agents", "AI context", "MCP-server", "AI-agent tutorial"],
+        }
+        self.assertEqual(
+            copied_english_taxonomy(source, dutch, "nl"),
+            {"tags": ["AI agent tutorial", "AI context"]},
+        )
+        self.assertEqual(
+            copied_english_taxonomy(source, dutch, "de"),
+            {"genre": ["Privacy", "Software Engineering"], "tags": ["AI agent tutorial", "AI agents", "AI context"]},
+        )
+        compensation = {"tags": ["compensation", "restore history"]}
+        self.assertEqual(
+            copied_english_taxonomy(compensation, compensation, "fr"), {"tags": ["restore history"]},
+        )
+
     def test_identifies_unchanged_generic_english_taxonomy_labels(self):
         source = {
             "genre": ["Data Privacy", "Cloud Computing", "Python Security"],

@@ -568,17 +568,27 @@ FIXED_COURSE_TAXONOMY_LABELS = {
     "owasp llm top 10", "owasp ml security top 10", "qwen3.8", "rag", "tailscale",
     "vllm",
 }
+LOCALIZED_TAXONOMY_LABELS = {
+    "de": {"codex-app", "github-repository", "mcp-server", "prompt-firewall", "prompt-injection", "system-prompts"},
+    "fr": {"compensation"},
+    "it": {"privacy"},
+    "nl": {"ai-agents", "ai-context", "codex-app", "mcp-server", "privacy", "software-engineering"},
+}
 
 
-def copied_english_taxonomy(source: dict, target: dict) -> dict[str, list[str]]:
-    """Find unchanged genre or tag values other than approved fixed labels."""
+def copied_english_taxonomy(source: dict, target: dict, locale: str = "") -> dict[str, list[str]]:
+    """Find unchanged genre or tag values outside reviewed complete labels."""
+    localized_labels = LOCALIZED_TAXONOMY_LABELS.get(locale, ())
     copied: dict[str, list[str]] = {}
     for key in ("genre", "tags"):
         source_values = source.get(key, [])
         target_values = target.get(key, [])
         if not isinstance(source_values, list) or not isinstance(target_values, list):
             continue
-        target_normalized = {normalize(value) for value in target_values if isinstance(value, str)}
+        target_normalized = {
+            normalize(value) for value in target_values
+            if isinstance(value, str) and value.casefold() not in localized_labels
+        }
         retained_fixed_labels = {
             value.casefold() for value in target_values
             if isinstance(value, str) and value.casefold() in FIXED_COURSE_TAXONOMY_LABELS
@@ -599,7 +609,7 @@ def copied_generic_english_taxonomy(
     source: dict, target: dict, locale: str = ""
 ) -> dict[str, list[str]]:
     """Find unchanged generic English genre/tag values that must be localized."""
-    copied = copied_english_taxonomy(source, target)
+    copied = copied_english_taxonomy(source, target, locale)
     accepted_loanwords = LOCALE_ACCEPTED_TAXONOMY_LOANWORDS.get(locale, set())
     generic = {
         key: [
@@ -3642,7 +3652,7 @@ def audit_bundle(
             reasons.extend(cover_metadata_regressions(
                 source_meta, metadata, previous_source, previous_target
             ))
-        copied_taxonomy = copied_english_taxonomy(source_meta, metadata)
+        copied_taxonomy = copied_english_taxonomy(source_meta, metadata, locale)
         copied_generic_taxonomy = copied_generic_english_taxonomy(
             source_meta, metadata, locale
         )
