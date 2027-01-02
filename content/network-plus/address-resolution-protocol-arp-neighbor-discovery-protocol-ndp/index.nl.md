@@ -80,13 +80,13 @@ Het ARP-verzoekpakket bevat het IP-adres van de bedoelde bestemming. Dit pakket 
 
 Wanneer het apparaat met het gevraagde IP-adres het ARP-verzoek ontvangt, reageert het met een **ARP-antwoord**. Dit antwoordpakket bevat het MAC-adres van het reagerende apparaat. Het oorspronkelijke apparaat werkt vervolgens zijn ARP-cache bij met het nieuw verkregen MAC-adres.
 
-#### ARP-cache
+#### Vermeldingen in de ARP-cache van een host {#arp-cache}
 
 De ARP-cache, ook wel ARP-tabel genoemd, is een lokale database die op een apparaat wordt opgeslagen. Het houdt een overzicht bij van IP-naar-MAC-adreskoppelingen die zijn ontdekt via ARP-verzoeken en -antwoorden. De ARP-cache helpt de netwerkprestaties te optimaliseren door het aantal ARP-verzoeken te verminderen.
 
 Echter, vermeldingen in de ARP-cache hebben een beperkte levensduur en kunnen ongeldig worden als het bijbehorende apparaat zijn MAC-adres wijzigt of onbereikbaar wordt. Regelmatige ARP-verzoeken en updates zorgen ervoor dat de cache actueel blijft.
 
-#### ARP-spoofing
+#### Vervalste ARP-koppelingen {#arp-spoofing}
 
 **ARP-spoofing** is een kwaadaardige techniek die aanvallers gebruiken om ARP-tabellen te manipuleren en netwerkverkeer te onderscheppen. Bij ARP-spoofing sturen aanvallers valse ARP-antwoorden met hun eigen MAC-adres, waardoor apparaten hun MAC-adres koppelen aan een specifiek IP-adres.
 

@@ -176,7 +176,7 @@ Confronta il collegamento dell’interfaccia virtuale della terza macchina con l
 
 I link dei provider si riferiscono ai vari tipi di opzioni di connettività offerte dai provider. Ecco alcuni link di provider comuni:
 
-### Satellite
+### Collegamenti via satellite {#satellite}
 
 I collegamenti **satellitari** utilizzano i satelliti di comunicazione per trasmettere dati su lunghe distanze. Sono spesso utilizzati in aree remote dove le altre opzioni di connettività sono limitate.
 

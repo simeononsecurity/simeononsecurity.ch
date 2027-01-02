@@ -160,7 +160,7 @@ O **carte de interfață de rețea virtuală (vNIC)** este o placă de interfaț
 
 **Network Function Virtualization (NFV)** este o abordare care virtualizează funcțiile de rețea, cum ar fi firewall-urile, routerele și balanserii de sarcină, prin rularea acestora pe servere standard în locul dispozitivelor hardware dedicate. Aceasta oferă flexibilitate, scalabilitate și economii de costuri în infrastructura de rețea.
 
-### Hypervisor
+### Hipervizor {#hypervisor}
 
 Un **hipervizor** este un strat software care permite crearea și gestionarea mașinilor virtuale. Acesta asigură abstractizarea hardware, permițând rularea mai multor mașini virtuale pe un singur server fizic.
 
@@ -180,7 +180,7 @@ Legăturile furnizorilor se referă la diferitele tipuri de opțiuni de conectiv
 
 **Legăturile prin satelit** utilizează sateliți de comunicații pentru a transmite date pe distanțe mari. Acestea sunt adesea utilizate în zone îndepărtate, unde alte opțiuni de conectivitate sunt limitate.
 
-### Digital Subscriber Line (DSL)
+### Acces la internet prin linia telefonică (DSL) {#digital-subscriber-line-dsl}
 
 **Digital Subscriber Line (DSL)** este o tehnologie care oferă acces la internet de mare viteză prin intermediul liniilor telefonice existente. Oferă viteze mai mari decât conexiunile dial-up tradiționale și este disponibilă pe scară largă în mediile rezidențiale și de afaceri.
 

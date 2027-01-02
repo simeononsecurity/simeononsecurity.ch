@@ -80,13 +80,13 @@ Das ARP-Anfragepaket enthält die IP-Adresse des beabsichtigten Ziels. Dieses Pa
 
 Wenn das Gerät mit der angeforderten IP-Adresse die ARP-Anfrage erhält, antwortet es mit einem **ARP-Antwortpaket**. Dieses Antwortpaket enthält die MAC-Adresse des antwortenden Geräts. Das ursprüngliche Gerät aktualisiert daraufhin seinen ARP-Cache mit der neu erhaltenen MAC-Adresse.
 
-#### ARP-Cache
+#### Einträge im ARP-Zwischenspeicher {#arp-cache}
 
 Der ARP-Cache, auch ARP-Tabelle genannt, ist eine lokale Datenbank, die auf einem Gerät gespeichert ist. Sie führt Aufzeichnungen über IP-zu-MAC-Adresszuordnungen, die durch ARP-Anfragen und -Antworten entdeckt wurden. Der ARP-Cache hilft, die Netzwerkleistung zu optimieren, indem er die Notwendigkeit häufiger ARP-Anfragen reduziert.
 
 Allerdings haben Einträge im ARP-Cache eine begrenzte Lebensdauer und können ungültig werden, wenn das entsprechende Gerät seine MAC-Adresse ändert oder nicht mehr erreichbar ist. Regelmäßige ARP-Anfragen und Aktualisierungen sorgen dafür, dass der Cache aktuell bleibt.
 
-#### ARP-Spoofing
+#### Gefälschte ARP-Zuordnungen {#arp-spoofing}
 
 **ARP-Spoofing** ist eine bösartige Technik, die von Angreifern verwendet wird, um ARP-Tabellen zu manipulieren und den Netzwerkverkehr abzufangen. Beim ARP-Spoofing senden Angreifer gefälschte ARP-Antworten mit ihrer eigenen MAC-Adresse und täuschen so Geräte, ihre MAC-Adresse mit einer bestimmten IP-Adresse zu verknüpfen.
 

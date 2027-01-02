@@ -16,7 +16,7 @@ coverCaption: "Libérez vos compétences en matière de dépannage de réseaux"
 
 [Revenir au cours Network+](/network-plus-start)
 
-## Introduction
+## Repérer et résoudre une panne réseau {#introduction}
 
 Le dépannage des réseaux est une compétence essentielle pour les professionnels de l'informatique afin d'identifier et de résoudre les problèmes des réseaux informatiques. Qu'il s'agisse d'une connexion Internet lente, de pannes de réseau ou de problèmes de connectivité, le **dépannage réseau** vous permet de **diagnostiquer** et de **réparer** ces problèmes de manière efficace. Dans cet article, nous allons explorer la **méthodologie** du dépannage réseau, y compris les étapes à suivre et les outils utilisés.
 
@@ -88,7 +88,7 @@ En conservant une **base de connaissances** des problèmes antérieurs et de leu
 
 ______
 
-## Conclusion
+## Récapitulatif de la méthode de dépannage {#conclusion}
 
 Le dépannage des réseaux est un processus systématique qui consiste à identifier et à résoudre les problèmes des réseaux informatiques. En suivant une méthodologie bien définie, les professionnels de l'informatique peuvent diagnostiquer et résoudre efficacement les problèmes de réseau, minimisant ainsi les temps d'arrêt et garantissant une performance optimale du réseau.
 

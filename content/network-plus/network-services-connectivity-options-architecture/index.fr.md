@@ -16,7 +16,7 @@ coverCaption: "Libérer la puissance des services de réseau et de la connectivi
 
 [Revenir au cours Network+](/network-plus-start)
 
-## Introduction
+## Services réseau, liaisons et choix d’architecture {#introduction}
 
 Dans le monde des réseaux, divers services, options de connectivité et cadres architecturaux jouent un rôle crucial dans l'établissement d'une communication efficace et fiable. Cet article explore trois services réseau essentiels, à savoir le protocole de configuration dynamique des hôtes (DHCP), le système de noms de domaine (DNS) et le protocole de temps réseau (NTP). Nous nous pencherons sur leurs fonctionnalités, discuterons de l'architecture de base des réseaux d'entreprise et des centres de données, et donnerons un aperçu des concepts et des options de connectivité de l'informatique en nuage.
 
@@ -168,7 +168,7 @@ Les réseaux de stockage (SAN) offrent une connectivité de stockage haute perfo
 
 Les réseaux de stockage SAN sont essentiels pour les applications nécessitant un accès rapide et à faible latence aux ressources de stockage.
 
-## Conclusion
+## Récapitulatif des services et des liaisons réseau {#conclusion}
 
 Les services de réseau, les options de connectivité et les cadres architecturaux constituent la base de la communication moderne et de l'échange de données. Le protocole DHCP simplifie la configuration du réseau, le protocole DNS traduit les noms de domaine en adresses IP et le protocole NTP assure une synchronisation précise du temps. La compréhension de l'architecture des réseaux d'entreprise et des centres de données, comme l'architecture à trois niveaux et l'architecture spine et leaf, permet de concevoir des réseaux évolutifs et efficaces. En outre, une bonne connaissance des concepts du cloud et des options de connectivité permet aux entreprises de prendre des décisions éclairées quant à l'utilisation des services du cloud. En maîtrisant ces concepts fondamentaux, les administrateurs réseau peuvent construire des infrastructures réseau robustes et fiables qui répondent aux besoins évolutifs des entreprises.
 

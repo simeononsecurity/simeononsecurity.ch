@@ -184,7 +184,7 @@ Los enlaces de proveedores hacen referencia a los distintos tipos de opciones de
 
 **La línea de abonado digital (DSL)** es una tecnología que proporciona acceso a Internet de alta velocidad a través de las líneas telefónicas existentes. Ofrece velocidades más rápidas que las conexiones telefónicas tradicionales y está ampliamente disponible en entornos residenciales y empresariales.
 
-### Cable
+### Acceso a Internet por cable coaxial {#cable}
 
 **Internet por cable** utiliza los mismos cables coaxiales que la televisión por cable para proporcionar acceso a Internet de alta velocidad. Es popular en zonas residenciales y ofrece velocidades más rápidas que DSL.
 

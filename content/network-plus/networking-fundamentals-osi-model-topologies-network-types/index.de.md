@@ -160,7 +160,7 @@ Eine **virtuelle Netzwerkschnittstellenkarte (vNIC)** ist eine virtualisierte Ne
 
 **Netzwerkfunktionsvirtualisierung (NFV)** ist ein Ansatz, bei dem Netzwerkfunktionen wie Firewalls, Router und Load Balancer virtualisiert werden, indem sie auf Standardservern statt auf dedizierten Hardwaregeräten ausgeführt werden. Er bietet Flexibilität, Skalierbarkeit und Kosteneinsparungen in der Netzwerkinfrastruktur.
 
-### Hypervisor
+### Hypervisor für virtuelle Maschinen {#hypervisor}
 
 Ein **Hypervisor** ist eine Softwareschicht, die die Erstellung und Verwaltung von virtuellen Maschinen ermöglicht. Er bietet eine Abstraktion der Hardware, so dass mehrere virtuelle Maschinen auf einem einzigen physischen Server laufen können.
 
@@ -180,7 +180,7 @@ Provider-Links beziehen sich auf die verschiedenen Arten von Konnektivitätsopti
 
 **Satellitenverbindungen** nutzen Kommunikationssatelliten, um Daten über große Entfernungen zu übertragen. Sie werden häufig in abgelegenen Gebieten eingesetzt, in denen andere Verbindungsmöglichkeiten begrenzt sind.
 
-### Digital Subscriber Line (DSL)
+### Internetzugang über die Telefonleitung (DSL) {#digital-subscriber-line-dsl}
 
 **Digital Subscriber Line (DSL)** ist eine Technologie, die einen Hochgeschwindigkeits-Internetzugang über bestehende Telefonleitungen ermöglicht. Sie bietet schnellere Geschwindigkeiten als herkömmliche Wählverbindungen und ist sowohl im privaten als auch im geschäftlichen Umfeld weit verbreitet.
 

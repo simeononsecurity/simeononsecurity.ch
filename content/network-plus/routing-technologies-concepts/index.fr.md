@@ -16,7 +16,7 @@ coverCaption: "Naviguer sur l'autoroute numérique : Optimiser le routage des r�
 
 [Revenir au cours Network+](/network-plus-start)
 
-## Introduction
+## Rôle du routage dans un réseau {#introduction}
 
 Dans le monde interconnecté d'aujourd'hui, un routage efficace des réseaux est essentiel pour une transmission et une communication fluides des données. Les technologies et les concepts de routage jouent un rôle crucial dans l'orientation du trafic réseau et l'optimisation des performances du réseau. Cet article explore différents protocoles de routage, tels que RIP, OSPF, EIGRP et BGP, ainsi que les protocoles de routage à état de liens, à vecteur de distance et hybrides. Nous nous pencherons également sur la configuration et l'utilisation du routage statique et des routes par défaut. En outre, nous comparerons et opposerons différents dispositifs et leur emplacement sur le réseau.
 
@@ -116,7 +116,7 @@ L'emplacement de ces dispositifs dépend de l'architecture et des besoins du ré
 
 ______
 
-## Conclusion
+## Récapitulatif des choix de routage {#conclusion}
 
 La compréhension des **technologies et concepts de routage** est cruciale pour les administrateurs de réseaux et les professionnels de l'informatique. **Les protocoles de routage dynamique** comme **RIP, OSPF, EIGRP et BGP** automatisent le processus d'échange d'informations de routage et s'adaptent aux changements du réseau. **Les protocoles de routage à état de lien, à vecteur de distance et hybrides** offrent différentes approches pour déterminer les itinéraires optimaux. **Le routage statique et les itinéraires par défaut** permettent un contrôle manuel des décisions de routage. **Les techniques de gestion de la bande passante** telles que **la mise en forme du trafic et la qualité de service** garantissent une utilisation efficace du réseau. Comparer et placer les équipements réseau de manière appropriée permet d'améliorer les performances et la sécurité du réseau.
 

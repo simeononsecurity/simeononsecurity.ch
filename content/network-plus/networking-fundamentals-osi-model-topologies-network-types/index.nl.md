@@ -160,7 +160,7 @@ Een **virtuele netwerkinterfacekaart (vNIC)** is een gevirtualiseerde netwerkint
 
 **Network Function Virtualization (NFV)** is een aanpak waarbij netwerkfuncties, zoals firewalls, routers en loadbalancers, worden gevirtualiseerd door ze op standaardservers uit te voeren in plaats van op speciale hardwareapparaten. Het biedt flexibiliteit, schaalbaarheid en kostenbesparingen in netwerkinfrastructuur.
 
-### Hypervisor
+### Hypervisor voor virtuele machines {#hypervisor}
 
 Een **hypervisor** is een softwarelaag die het creëren en beheren van virtuele machines mogelijk maakt. Het biedt hardware-abstractie, waardoor meerdere VM's op één fysieke server kunnen draaien.
 

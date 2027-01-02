@@ -71,7 +71,7 @@ Ein Team möchte Tickets schneller einordnen. Beim **Beschneiden** entfallen aus
 
 Vergleiche für **Lernziel 1.1** beide Modelle anhand derselben zurückgehaltenen Fälle. Erkennt die Referenz 19 von 20 dringenden Tickets und das kleinere Modell 15, sinkt die Trefferquote für diese Klasse von 95 % auf 75 %. *Verlangst du für dringende Tickets mindestens 90 % Trefferquote, verwirf das kleinere Modell auch bei höherer Gesamtgenauigkeit.*
 
-## Prompt-Engineering
+## Prompts entwerfen {#prompt-engineering}
 
 Das Verhalten eines Modells steuerst du über die Prompts und Rollen, die du ihm gibst, ohne es neu zu trainieren.
 

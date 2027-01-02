@@ -176,7 +176,7 @@ Comparez le raccordement de l’interface virtuelle de la troisième machine à 
 
 Les liens vers les fournisseurs font référence aux différents types d'options de connectivité proposées par les fournisseurs de services. Voici quelques liens de fournisseurs courants :
 
-### Satellite
+### Liaisons par satellite {#satellite}
 
 **Les liaisons par satellite** utilisent des satellites de communication pour transmettre des données sur de longues distances. Elles sont souvent utilisées dans les zones reculées où les autres options de connectivité sont limitées.
 
