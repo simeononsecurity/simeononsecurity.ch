@@ -119,5 +119,16 @@
     },
     "correctanswer": "C",
     "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). The worker still accepts the retired chain despite the host inventory. Check the trust store loaded by the worker, then verify acceptance of the approved chain and rejection of the retired chain after correction."
+  },
+  {
+    "question": "A release policy follows NIST SP 800-131A Rev. 2 and has no SHA-1 signing exception. A new package matches its SHA-256 file checksum, but the signature report identifies SHA-1. The archive policy separately permits verification of approved historical signatures. Which decision fits the records?",
+    "answers": {
+      "A": "Approve the new release because its stronger file checksum matched",
+      "B": "Approve new SHA-1 signatures until the broader NIST transition deadline",
+      "C": "Stop both the new release and every approved historical signature verification",
+      "D": "Block the new release and handle historical verification under the archive policy"
+    },
+    "correctanswer": "D",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography), defensive response to a cryptanalytic finding. The file checksum does not identify the algorithm used to sign the package. Rev. 2 restricts new SHA-1 signatures and lists verification of existing signatures as legacy use. Apply the archive policy separately."
   }
 ]

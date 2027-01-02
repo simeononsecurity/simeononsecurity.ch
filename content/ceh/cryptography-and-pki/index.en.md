@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Encryption, Certificate Status, and Cryptographic Recovery"
+title: "CEH v13: Encryption, PKI, Signing Transitions, and Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Check certificate status, verify signing workers, recover keys, and restore archives."
+description: "Study CEH v13 encryption and PKI. Check certificate status, verify signing transitions, and recover keys and archives."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -154,6 +154,20 @@ A fictional advisory initially lists every `R7` verifier. Revision 2 restricts t
 **Write two decisions for each path.** For the primary, record the advisory as outside scope based on the verified build and revised affected range. Keep the local policy finding open. For recovery, record both decisions as unverified. The image label misses the minor version and the policy loaded at startup.
 
 **Evidence for closure.** Keep the advisory revision, running build, package origin, and effective policy with each decision. After the approved policy change, confirm normal verification succeeds and the disabled profile stays unavailable on both paths. Record the recovery results after a rehearsal. Update the advisory disposition separately if the rehearsal identifies an affected build.
+
+### Apply NIST guidance to a signing transition {#apply-nist-signature-transition-guidance}
+
+Read the guidance for the operation under review. Section 9 of [NIST SP 800-131A Rev. 2](https://csrc.nist.gov/pubs/sp/800/131/a/r2/final) restricts SHA-1 for generating new digital signatures to uses expressly allowed by NIST protocol-specific guidance. The table treats verifying existing SHA-1 signatures as legacy use. NIST's [December 2022 transition announcement](https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications) sets December 31, 2030 as the planned end of applying new protection with SHA-1 across applications. Use the signing rule for new signatures today. Evaluate historical verification under the policy for the retained records.
+
+A release team's policy follows the Rev. 2 signing rule. No protocol-specific exception applies. A separate records policy permits verification of approved historical artifacts in an isolated archive. Review three records before approving the transition.
+
+| Record | Evidence and decision |
+|---|---|
+| New installer | Its manifest's SHA-256 file checksum matches. The independent signature report identifies SHA-1 in the signature. Keep the release blocked. The file checksum and signature checks measure different things. |
+| Replacement signing job | Its configuration lists an approved signing profile. The release reviewer has yet to receive a signed candidate or its verification result. Keep the new path unverified and request the signed artifact and the independent report. |
+| Retained release | The archive inventory identifies an approved historical artifact and the archive verifier accepts its existing signature. Record the legacy verification under the archive policy. A new release still requires its own current approval. |
+
+**Evidence to close.** Record the guidance revision, policy, tested release path, artifact identifier, verifier's algorithm result, and release decision. Recheck every path permitted to publish, including recovery. Track archive verification and access separately from signing and release approval.
 
 ### Worked case with supplied records
 

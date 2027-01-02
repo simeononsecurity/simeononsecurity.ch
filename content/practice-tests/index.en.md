@@ -1,6 +1,6 @@
 ---
 title: "Cybersecurity Practice Tests - SimeonOnSecurity"
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 description: "Free cybersecurity practice tests for CompTIA, Cisco, EC-Council, and ISC2 certifications. Test your skills in network security, ethical hacking, and more."
 genre: ["Cybersecurity", "practice tests", "network security", "ethical hacking", "information security"]
 tags: ["Cybersecurity", "practice tests", "network security", "ethical hacking", "information security", "certification exams", "skills assessment"]
@@ -54,7 +54,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 
 | EC-Council Certification Practice Tests      |  Description                      |
 |----------------------------------------------|------------------------|
-| [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) | 11 defensive judgment scenarios across all nine CEH Blueprint 5.0 domains, including cryptographic advisory response and trust-anchor retirement. Find incident and control examples in the [CEH course](/ceh-start/). |
+| [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) | 12 defensive judgment scenarios across all nine CEH Blueprint 5.0 domains, including cryptographic advisory response, trust-anchor retirement, and signing transitions. Find incident and control examples in the [CEH course](/ceh-start/). |
 | [EC-Council CEH v13 Defensive Verification Cases](/ceh-start/#defensive-evidence-cases) | Review supplied records and retest decisions across eight blueprint domains, including [cryptographic advisory response](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory), [verification of a running patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch), and [archive recovery after an encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration). |
 | [EC-Council's Certified Ethical Hacker (CEH) - Practice Test](/ceh-practice-test) | Practice test for EC-Council's CEH certification. |
 
