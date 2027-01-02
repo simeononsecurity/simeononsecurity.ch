@@ -104,7 +104,7 @@ PY
 
 **Mehrere Namen in einer Zeile erfordern nicht die Zustimmung aller.** GitHub akzeptiert die Zustimmung eines geeigneten Eigentümers für den passenden Pfad. Verwende unterschiedliche benannte Eigentümer für Anforderungs- und Runbook-Pfade. Das Pilotprojekt verlangt außerdem Produkt- und Betriebsbestätigungen für den endgültigen Vorschlag.
 
-### Code-Owner im Zielbranch ermitteln {#find-code-owner-from-base-branch}
+### Zuständigkeit im Zielbranch anhand von CODEOWNERS ermitteln {#find-code-owner-from-base-branch}
 
 Im vorgegebenen Fall ändert ein Pull Request `docs/policy.md` und schlägt eine neue zuständige Person für die Datei vor. Im geschützten Branch `main` nennt `.github/CODEOWNERS` weiterhin die derzeitige für die Richtlinie zuständige Person. GitHub fordert das Code-Owner-Review anhand der Datei im Zielbranch an.
 
