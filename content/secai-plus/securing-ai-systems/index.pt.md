@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Segurança de sistemas de IA: verifique acesso e dados"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verifique a recuperação autorizada e compare a interface mascarada com os dados enviados ao modelo."
 genre: ["Curso CompTIA SecAI+", "Proteção de Sistemas de IA", "Aprendizado de Máquina Adversarial", "Segurança de LLM", "Ameaças de IA", "MITRE ATLAS", "OWASP", "Segurança de IA", "CY0-001", "Segurança Cibernética"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injeção de prompt", "jailbreaking", "envenenamento de modelo", "envenenamento de dados", "ataque de backdoor", "ataque de trojan", "inversão de modelo", "roubo de modelo", "inferência de associação", "distorção de modelo", "ataque de aprendizado por transferência", "ataque à integridade da saída", "tratamento inseguro de saída", "agência excessiva", "dependência excessiva", "guardrails de modelo", "firewall de prompt", "cadeia de suprimentos de IA", "privilégio mínimo"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injeção de prompt", "evasão das restrições do modelo", "envenenamento de modelo", "envenenamento de dados", "ataque de backdoor", "ataque de trojan", "inversão de modelo", "roubo de modelo", "inferência de associação", "distorção de modelo", "ataque de aprendizado por transferência", "ataque à integridade da saída", "tratamento inseguro de saída", "agência excessiva", "dependência excessiva", "guardrails de modelo", "firewall de prompt", "cadeia de suprimentos de IA", "privilégio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "Uma ilustração de um sistema de IA seguro com camadas de proteção ao redor de um modelo de IA, com elementos visuais como criptografia, controle de acesso e sistemas de monitoramento, sobre um fundo escuro."
 coverCaption: "Defenda sistemas de IA contra ataques adversariais para o exame CY0-001"
+archive-tags: ["jailbreaking"]
 ---
 
 [Clique aqui para voltar à página do curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/)

@@ -1,15 +1,16 @@
 ---
 title: "Lektion 1: Hermes Agent für Sicherheit und Automatisierung: Profile, Skills und Bots erklärt"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verstehe Hermes Agent und seine Teile, also Profile, Skills, Speicher, Bots, das Gateway und das Kanban-Board, und lerne, wann das persistente Modell einen projektbezogenen CLI-Coding-Agenten schlägt."
 genre: ["Künstliche Intelligenz", "Automatisierung", "Selbst gehostet", "KI-Sicherheit"]
-tags: ["hermes agent", "hermes profile", "hermes bots", "bot-modus", "orchestrierung von ki-agenten", "multi-agent", "kanban-dispatcher", "agent-skills", "progressive offenlegung", "persistenter speicher", "lokale ki-agenten", "openai-kompatibler endpunkt", "ollama", "vllm", "llama.cpp", "tailscale", "private edge", "ki-broker", "cli-coding-agent", "sicherheitsautomatisierung", "agent-profile", "agent-gateway", "geplante agenten", "cron-agenten", "aufgabe delegieren", "subagenten", "selbst gehostete ki", "agentskills.io", "model context protocol", "heimlabor-ki"]
+tags: ["hermes agent", "hermes profile", "Bots von Hermes", "bot-modus", "orchestrierung von ki-agenten", "Mehragentensysteme", "Aufgabenverteilung mit Kanban", "Agentenfähigkeiten", "progressive offenlegung", "persistenter speicher", "lokale ki-agenten", "openai-kompatibler endpunkt", "ollama", "vllm", "llama.cpp", "tailscale", "privater Netzzugang", "ki-broker", "Programmieragent für die Kommandozeile", "sicherheitsautomatisierung", "agent-profile", "Zugangsvermittlung für Agenten", "geplante agenten", "cron-agenten", "aufgabe delegieren", "subagenten", "selbst gehostete ki", "agentskills.io", "model context protocol", "heimlabor-ki"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Illustration mehrerer beschrifteter Agent-Profile, die mit einem gemeinsamen Koordinationsboard und einem lokalen Modellendpunkt vor dunklem Hintergrund verbunden sind"
 coverCaption: ""
+archive-tags: ["agent-gateway", "agent-skills", "cli-coding-agent", "hermes bots", "kanban-dispatcher", "multi-agent", "private edge"]
 ---
 [Zurück zum Kurs zu Hermes Agent und lokaler KI (auf Englisch)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

@@ -6,10 +6,11 @@ toc: true
 draft: false
 description: "OpenAI互換ブローカーの背後にある推論バックエンドとして、Ollama、vLLM、llama.cpp、Strataを比較します。読み込みライフサイクル、ヘルスチェック、マルチGPU、そして2026年向けの判断表を扱います。"
 genre: ["ローカルAI", "セルフホストAI", "開発者ツール", "AIインフラ"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "strata推論エンジン", "ローカル推論バックエンド", "OpenAI互換バックエンド", "AIブローカーのバックエンド", "セルフホストLLM", "ローカルLLMランタイム", "モデル読み込みライフサイクル", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "gguf量子化", "awq gptq fp8", "kvキャッシュ量子化", "llama-serverヘルス", "読み込みなしのヘルスチェック", "api ps ollama", "バックエンド非依存ブローカー", "スティッキールーティング", "アイドルタイムアウトでのアンロード", "マルチGPU推論", "mixture of expertsのオフロード", "qwen3.8", "16gb vram", "ローカルコーディングエージェント", "hermesエージェント", "ブローカー化されたエージェントワークフロー"]
+tags: ["Ollama と vLLM の比較", "llama.cpp と Ollama の比較", "vLLM と llama.cpp の比較", "strata推論エンジン", "ローカル推論バックエンド", "OpenAI互換バックエンド", "AIブローカーのバックエンド", "セルフホストLLM", "ローカルLLMランタイム", "モデル読み込みライフサイクル", "keep_alive ollama", "vLLM のテンソル並列化", "llama.cpp のテンソル分割", "n-gpu-layers", "gguf量子化", "awq gptq fp8", "kvキャッシュ量子化", "llama-serverヘルス", "読み込みなしのヘルスチェック", "api ps ollama", "バックエンド非依存ブローカー", "スティッキールーティング", "アイドルタイムアウトでのアンロード", "マルチGPU推論", "mixture of expertsのオフロード", "qwen3.8", "16gb vram", "ローカルコーディングエージェント", "hermesエージェント", "ブローカー化されたエージェントワークフロー"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "4つのローカル推論バックエンドが1つのOpenAI互換ブローカーに接続する様子を比較したイラスト。暗い背景に描かれています。"
 coverCaption: ""
+archive-tags: ["llama.cpp vs ollama", "ollama vs vllm", "tensor parallel vllm", "tensor split llama.cpp", "vllm vs llama.cpp"]
 ---
 [Hermes AgentとローカルAIコースに戻る (英語)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

@@ -1,15 +1,16 @@
 ---
 title: "Recuperació de fonts amb IA: mapa, RAG i proves de denegació"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Associa cada denegació d’accés amb el seu registre de recuperació. Fes servir la consulta de fonts basada primer en mapes, la cerca nativa, la verificació de fonts en viu i l'avaluació opcional de RAG sense canviar l'autoritat."
 genre: ["Intel·ligència artificial", "Col·laboració d'equip", "Enginyeria de programari"]
-tags: ["curs de col·laboració amb IA", "mapa de fonts", "cerca nativa", "generació augmentada per recuperació", "avaluació de RAG", "embeddings", "base de dades vectorial"]
+tags: ["curs de col·laboració amb IA", "mapa de fonts", "cerca nativa", "generació augmentada per recuperació", "avaluació de RAG", "vectors de representació", "base de dades vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Il·lustració de professionals que revisen treball compartit d'un projecte en un espai de treball de ciberseguretat"
 coverCaption: ""
+archive-tags: ["embeddings"]
 ---
 
 [Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)

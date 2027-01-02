@@ -1,15 +1,16 @@
 ---
 title: "Les 2: Ollama, vLLM, llama.cpp en Strata: een lokale inferentiebackend kiezen in 2026"
 date: 2026-10-21
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Vergelijk Ollama, vLLM, llama.cpp en Strata als de inferentiebackend achter een OpenAI-compatibele broker. Laadlevenscyclus, gezondheidscontroles, multi-GPU en een beslissingstabel voor 2026."
 genre: ["Lokale AI", "Zelfgehoste AI", "Ontwikkelaarstools", "AI-infrastructuur"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "strata inference engine", "lokale inferentiebackend", "openai-compatibele backend", "ai-broker-backend", "zelfgehoste llm", "lokale llm-runtime", "model-laadlevenscyclus", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "gguf-quantisatie", "awq gptq fp8", "kv-cache-quantisatie", "llama-server health", "health check zonder laden", "api ps ollama", "backend-agnostische broker", "sticky routing", "idle timeout ontladen", "multi-gpu-inferentie", "mixture of experts offload", "qwen3.8", "16 GB videogeheugen", "lokale codeeragent", "hermes agent", "gebrokerde agentic workflow"]
+tags: ["vergelijking van Ollama met vLLM", "vergelijking van llama.cpp met Ollama", "vergelijking van vLLM met llama.cpp", "Strata voor lokale inferentie", "lokale inferentiebackend", "openai-compatibele backend", "inferentieserver achter de AI-broker", "zelfgehoste llm", "lokale llm-runtime", "model-laadlevenscyclus", "keep_alive ollama", "tensorparallellisme in vLLM", "tensorverdeling in llama.cpp", "n-gpu-layers", "gguf-quantisatie", "awq gptq fp8", "kv-cache-quantisatie", "statuscontrole van llama-server", "health check zonder laden", "api ps ollama", "backend-agnostische broker", "vaste route per sessie", "idle timeout ontladen", "multi-gpu-inferentie", "expertgewichten naar CPU-geheugen verplaatsen", "qwen3.8", "16 GB videogeheugen", "lokale codeeragent", "hermes agent", "gebrokerde agentic workflow"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Een illustratie die vier lokale inferentiebackends vergelijkt die één OpenAI-compatibele broker voeden op een donkere achtergrond."
 coverCaption: ""
+archive-tags: ["ai-broker-backend", "llama-server health", "llama.cpp vs ollama", "mixture of experts offload", "ollama vs vllm", "sticky routing", "strata inference engine", "tensor parallel vllm", "tensor split llama.cpp", "vllm vs llama.cpp"]
 ---
 [Terug naar de cursus Hermes Agent en lokale AI (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

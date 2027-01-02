@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Sicurezza dei sistemi IA: verifica accessi e dati"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verifica il recupero autorizzato e confronta l’anteprima mascherata con i dati inviati al modello."
-genre: ["Corso CompTIA SecAI+", "Protezione dei sistemi di IA", "Machine learning avversariale", "Sicurezza degli LLM", "Minacce all'IA", "MITRE ATLAS", "OWASP", "Sicurezza dell'IA", "CY0-001", "Cybersecurity"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "iniezione di prompt", "jailbreaking", "avvelenamento del modello", "avvelenamento dei dati", "attacco backdoor", "attacco trojan", "inversione del modello", "furto del modello", "inferenza di appartenenza", "distorsione del modello", "attacco con transfer learning", "attacco all'integrità dell'output", "gestione non sicura dell'output", "agenzia eccessiva", "affidamento eccessivo", "guardrail del modello", "firewall per prompt", "catena di fornitura dell'IA", "privilegio minimo"]
+genre: ["Corso CompTIA SecAI+", "Protezione dei sistemi di IA", "Machine learning avversariale", "Sicurezza degli LLM", "Minacce all'IA", "MITRE ATLAS", "OWASP", "Sicurezza dell'IA", "CY0-001", "Sicurezza informatica"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "iniezione di prompt", "elusione delle restrizioni del modello", "avvelenamento del modello", "avvelenamento dei dati", "attacco backdoor", "attacco trojan", "inversione del modello", "furto del modello", "inferenza di appartenenza", "distorsione del modello", "attacco con transfer learning", "attacco all'integrità dell'output", "gestione non sicura dell'output", "agenzia eccessiva", "affidamento eccessivo", "guardrail del modello", "firewall per prompt", "catena di fornitura dell'IA", "privilegio minimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "Un'illustrazione di un sistema di IA sicuro con strati di protezione attorno a un modello di IA, con elementi visivi come crittografia, controllo degli accessi e sistemi di monitoraggio, su uno sfondo scuro."
 coverCaption: "Difendi i sistemi di IA dagli attacchi avversariali per l'esame CY0-001"
+archive-tags: ["jailbreaking"]
 ---
 
 [Clicca qui per tornare alla pagina del corso CompTIA SecAI+ (in inglese)](https://simeononsecurity.com/secai-plus-start/)

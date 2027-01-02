@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: AI-systemen beveiligen: toegang en gegevens controleren"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Controleer toegestane gegevensophaling en vergelijk gemaskeerde weergave met wat naar het model gaat."
 genre: ["CompTIA SecAI+ cursus", "AI-systemen beveiligen", "Adversariële machine learning", "LLM-beveiliging", "AI-dreigingen", "MITRE ATLAS", "OWASP", "AI-beveiliging", "CY0-001", "Cyberbeveiliging"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "promptinjectie", "jailbreaking", "modelvergiftiging", "datavergiftiging", "backdoor-aanval", "trojaanse aanval", "modelinversie", "modeldiefstal", "membership inference", "model-skewing", "transfer-learning-aanval", "aanval op uitvoerintegriteit", "onveilige uitvoerverwerking", "overmatige agency", "overreliance", "model-guardrails", "promptfirewall", "AI-toeleveringsketen", "least privilege"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "promptinjectie", "omzeiling van modelbeperkingen", "modelvergiftiging", "datavergiftiging", "backdoor-aanval", "trojaanse aanval", "modelinversie", "modeldiefstal", "afleiden van opname in trainingsdata", "modelvertekening", "transfer-learning-aanval", "aanval op uitvoerintegriteit", "onveilige uitvoerverwerking", "overmatige agency", "overmatig vertrouwen in AI", "gedragsgrenzen voor modellen", "promptfirewall", "AI-toeleveringsketen", "minimale toegangsrechten"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "Een illustratie van een beveiligd AI-systeem met beschermingslagen rond een AI-model, met visuele elementen zoals versleuteling, toegangscontrole en monitoringsystemen, tegen een donkere achtergrond."
 coverCaption: "Verdedig AI-systemen tegen adversariële aanvallen voor het CY0-001-examen"
+archive-tags: ["jailbreaking", "least privilege", "membership inference", "model-guardrails", "model-skewing", "overreliance"]
 ---
 
 [Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina (in het Engels)](https://simeononsecurity.com/secai-plus-start/)

@@ -1,15 +1,16 @@
 ---
 title: "Les 1: Hermes Agent voor beveiliging en automatisering: profielen, skills en bots uitgelegd"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Begrijp Hermes Agent en zijn onderdelen: profielen, skills, geheugen, bots, de gateway en het kanbanbord. Leer wanneer het persistente model beter werkt dan een CLI-codeeragent per project."
 genre: ["Kunstmatige intelligentie", "Automatisering", "Zelf gehost", "AI-beveiliging"]
-tags: ["hermes agent", "hermes-profielen", "hermes-bots", "botmodus", "orchestratie van AI-agents", "multi-agent", "kanban-dispatcher", "agent-skills", "progressieve ontsluiting", "persistent geheugen", "lokale AI-agents", "openai-compatibel eindpunt", "ollama", "vllm", "llama.cpp", "tailscale", "private edge", "ai-broker", "cli-codeeragent", "beveiligingsautomatisering", "agentprofielen", "agentgateway", "geplande agents", "cron-agents", "taak delegeren", "subagents", "zelfgehoste AI", "agentskills.io", "model context protocol", "homelab-AI"]
+tags: ["hermes agent", "hermes-profielen", "bots van Hermes", "botmodus", "orchestratie van AI-agents", "systemen met meerdere agenten", "taakverdeling via Kanban", "agentvaardigheden", "progressieve ontsluiting", "persistent geheugen", "lokale AI-agents", "openai-compatibel eindpunt", "ollama", "vllm", "llama.cpp", "tailscale", "besloten netwerktoegang", "bemiddeling tussen AI-diensten", "cli-codeeragent", "beveiligingsautomatisering", "agentprofielen", "agentgateway", "geplande agents", "geplande agenttaken", "taak delegeren", "subagenten", "zelfgehoste AI", "agentskills.io", "model context protocol", "homelab-AI"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Illustratie van verschillende gelabelde agentprofielen die zijn gekoppeld aan een gedeeld coördinatiebord en een lokaal modeleindpunt op een donkere achtergrond"
 coverCaption: ""
+archive-tags: ["agent-skills", "ai-broker", "cron-agents", "hermes-bots", "kanban-dispatcher", "multi-agent", "private edge", "subagents"]
 ---
 [Terug naar de cursus Hermes Agent en lokale AI (in het Engels)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Securizarea sistemelor IA: verifică accesul și datele"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Testează accesul autorizat la surse și compară afișarea mascată cu datele trimise modelului."
 genre: ["Curs CompTIA SecAI+", "Securizarea sistemelor de IA", "Învățare automată adversarială", "Securitatea LLM", "Amenințări IA", "MITRE ATLAS", "OWASP", "Securitatea IA", "CY0-001", "Securitate cibernetică"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecție de prompt", "jailbreaking", "otrăvirea modelului", "otrăvirea datelor", "atac cu backdoor", "atac troian", "inversarea modelului", "furtul modelului", "inferența de apartenență", "denaturarea modelului", "atac prin învățare prin transfer", "atac asupra integrității rezultatelor", "gestionarea nesigură a rezultatelor", "agenție excesivă", "supraîncredere", "garduri de protecție ale modelului", "firewall de prompturi", "lanțul de aprovizionare al IA", "privilegiu minim"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecție de prompt", "ocolirea restricțiilor modelului", "otrăvirea modelului", "otrăvirea datelor", "atac cu backdoor", "atac troian", "inversarea modelului", "furtul modelului", "inferența de apartenență", "denaturarea modelului", "atac prin învățare prin transfer", "atac asupra integrității rezultatelor", "gestionarea nesigură a rezultatelor", "agenție excesivă", "supraîncredere", "garduri de protecție ale modelului", "firewall de prompturi", "lanțul de aprovizionare al IA", "privilegiu minim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "O ilustrație a unui sistem de IA securizat cu straturi de protecție în jurul unui model de IA, cu elemente vizuale precum criptare, controlul accesului și sisteme de monitorizare, pe un fundal întunecat."
 coverCaption: "Apărați sistemele de IA împotriva atacurilor adversariale pentru examenul CY0-001"
+archive-tags: ["jailbreaking"]
 ---
 
 [Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+ (în engleză)](https://simeononsecurity.com/secai-plus-start/)

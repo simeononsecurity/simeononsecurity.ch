@@ -1,15 +1,16 @@
 ---
 title: "Lecția 1: Hermes Agent pentru securitate și automatizare: profiluri, skilluri și boți explicați"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Înțelegeți Hermes Agent și componentele sale: profiluri, skilluri, memorie, boți, gateway-ul și board-ul kanban. Aflați când modelul persistent depășește un agent CLI de codare per proiect."
 genre: ["Inteligență artificială", "Automatizare", "Auto-găzduit", "Securitatea IA"]
-tags: ["hermes agent", "profiluri hermes", "boți hermes", "modul bot", "orchestrare agenți ia", "multi-agent", "dispecer kanban", "skilluri de agent", "divulgare progresivă", "memorie persistentă", "agenți ia locali", "endpoint compatibil openai", "ollama", "vllm", "llama.cpp", "tailscale", "margine privată", "broker ia", "agent cli de codare", "automatizare de securitate", "profiluri de agent", "gateway de agent", "agenți programați", "agenți cron", "delegare sarcină", "subagenți", "ia auto-găzduită", "agentskills.io", "model context protocol", "ia pentru home lab"]
+tags: ["hermes agent", "profiluri hermes", "boți hermes", "modul bot", "orchestrare agenți ia", "sisteme cu mai mulți agenți", "dispecer kanban", "skilluri de agent", "divulgare progresivă", "memorie persistentă", "agenți ia locali", "endpoint compatibil openai", "ollama", "vllm", "llama.cpp", "tailscale", "margine privată", "broker ia", "agent cli de codare", "automatizare de securitate", "profiluri de agent", "gateway de agent", "agenți programați", "agenți cron", "delegare sarcină", "subagenți", "ia auto-găzduită", "agentskills.io", "model context protocol", "ia pentru home lab"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Ilustrație cu mai multe profiluri de agent etichetate, legate la un board comun de coordonare și la un endpoint de model local, pe fundal întunecat"
 coverCaption: ""
+archive-tags: ["multi-agent"]
 ---
 [Reveniți la cursul Hermes Agent și IA locală (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

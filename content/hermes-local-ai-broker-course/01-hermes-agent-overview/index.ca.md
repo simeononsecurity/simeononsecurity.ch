@@ -1,15 +1,16 @@
 ---
 title: "Lliçó 1: Hermes Agent per a seguretat i automatització: perfils, skills i bots explicats"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Enteneu Hermes Agent i les seves parts, perfils, skills, memòria, bots, la passarel·la i el tauler kanban, i apreneu quan el model persistent supera un agent de codi CLI per projecte."
 genre: ["Intel·ligència artificial", "Automatització", "Autoallotjat", "Seguretat de la IA"]
-tags: ["hermes agent", "perfils de Hermes", "bots de Hermes", "mode bot", "orquestració d'agents d'IA", "multiagent", "despatxador kanban", "skills d'agent", "divulgació progressiva", "memòria persistent", "agents d'IA locals", "punt final compatible amb OpenAI", "ollama", "vllm", "llama.cpp", "tailscale", "vora privada", "broker d'IA", "agent de codi CLI", "automatització de seguretat", "perfils d'agent", "passarel·la d'agents", "agents programats", "agents cron", "delegació de tasques", "subagents", "IA autoallotjada", "agentskills.io", "model context protocol", "IA de laboratori domèstic"]
+tags: ["hermes agent", "perfils de Hermes", "bots de Hermes", "mode bot", "orquestració d'agents d'IA", "multiagent", "despatxador kanban", "skills d'agent", "divulgació progressiva", "memòria persistent", "agents d'IA locals", "punt final compatible amb OpenAI", "ollama", "vllm", "llama.cpp", "tailscale", "vora privada", "broker d'IA", "agent de codi CLI", "automatització de seguretat", "perfils d'agent", "passarel·la d'agents", "agents programats", "agents cron", "delegació de tasques", "agents delegats", "IA autoallotjada", "agentskills.io", "model context protocol", "IA de laboratori domèstic"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Il·lustració de diversos perfils d'agent etiquetats enllaçats a un tauler de coordinació compartit i a un punt final de model local sobre un fons fosc"
 coverCaption: ""
+archive-tags: ["subagents"]
 ---
 [Torneu al curs Hermes Agent i IA local (en anglès)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

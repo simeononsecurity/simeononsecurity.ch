@@ -1,15 +1,17 @@
 ---
 title: "CompTIA SecAI+ CY0-001: AI-basisbegrippen en herkomstcontrole"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Controleer opgehaalde bronrevisies en beoordeel welke beweringen door ondertekende herkomstgegevens worden ondersteund."
-genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machine learning", "Deep learning", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
-tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "vectorrepresentaties", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
+genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machinaal leren", "Diep leren", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
+tags: ["CompTIA SecAI+", "CY0-001", "machinaal leren", "diep leren", "Transformer-architectuur", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "promptontwerp", "systeemprompts", "bijtraining van modellen", "quantisatie", "snoeien van modelgewichten", "generatie met opgehaalde bronnen", "vectorrepresentaties", "vectoropslag", "data-herkomst", "herkomstbewijs van gegevens", "gegevensintegriteit", "AI-levenscyclus", "menselijke tussenkomst in het proces", "AI-grondbeginselen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Een futuristisch datacenter gevuld met rijen gloeiende serverracks en holografische displays, tegen een donkere achtergrond met levendige blauwe en groene accenten."
 coverCaption: "Beheers de AI-grondbeginselen achter het CY0-001-examen"
+archive-genres: ["Machine learning"]
+archive-tags: ["data-provenance", "fine-tuning", "human-in-the-loop", "machine learning", "prompt engineering", "pruning", "retrieval-augmented generation", "transformers"]
 ---
 
 [Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina (in het Engels)](https://simeononsecurity.com/secai-plus-start/)

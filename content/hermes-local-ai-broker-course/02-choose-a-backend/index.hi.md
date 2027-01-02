@@ -6,10 +6,11 @@ toc: true
 draft: false
 description: "OpenAI-संगत ब्रोकर के पीछे इन्फ़रेंस बैकएंड के रूप में Ollama, vLLM, llama.cpp और Strata की तुलना करें। लोड जीवनचक्र, स्वास्थ्य जांच, मल्टी-GPU, और 2026 के लिए निर्णय तालिका।"
 genre: ["स्थानीय AI", "स्व-होस्टेड AI", "डेवलपर टूल", "AI अवसंरचना"]
-tags: ["ollama बनाम vllm", "llama.cpp बनाम ollama", "vllm बनाम llama.cpp", "strata इन्फ़रेंस इंजन", "स्थानीय इन्फ़रेंस बैकएंड", "openai संगत बैकएंड", "AI ब्रोकर बैकएंड", "स्व-होस्टेड llm", "स्थानीय llm रनटाइम", "मॉडल लोड जीवनचक्र", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "gguf क्वांटाइज़ेशन", "awq gptq fp8", "kv कैश क्वांटाइज़ेशन", "llama-server स्वास्थ्य", "बिना लोड स्वास्थ्य जांच", "api ps ollama", "बैकएंड-निरपेक्ष ब्रोकर", "स्टिकी रूटिंग", "निष्क्रिय टाइमआउट अनलोड", "मल्टी gpu इन्फ़रेंस", "मिश्रण-के-विशेषज्ञ ऑफ़लोड", "qwen3.8", "16gb vram", "स्थानीय कोडिंग एजेंट", "hermes agent", "ब्रोकरयुक्त एजेंटिक वर्कफ़्लो"]
+tags: ["ollama बनाम vllm", "llama.cpp बनाम ollama", "vllm बनाम llama.cpp", "strata इन्फ़रेंस इंजन", "स्थानीय इन्फ़रेंस बैकएंड", "openai संगत बैकएंड", "AI ब्रोकर बैकएंड", "स्व-होस्टेड llm", "स्थानीय llm रनटाइम", "मॉडल लोड जीवनचक्र", "keep_alive ollama", "vLLM में टेंसर समानांतरता", "llama.cpp में टेंसर विभाजन", "n-gpu-layers", "gguf क्वांटाइज़ेशन", "awq gptq fp8", "kv कैश क्वांटाइज़ेशन", "llama-server स्वास्थ्य", "बिना लोड स्वास्थ्य जांच", "api ps ollama", "बैकएंड-निरपेक्ष ब्रोकर", "स्टिकी रूटिंग", "निष्क्रिय टाइमआउट अनलोड", "मल्टी gpu इन्फ़रेंस", "मिश्रण-के-विशेषज्ञ ऑफ़लोड", "qwen3.8", "16gb vram", "स्थानीय कोडिंग एजेंट", "hermes agent", "ब्रोकरयुक्त एजेंटिक वर्कफ़्लो"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "गहरे बैकग्राउंड पर एक OpenAI-संगत ब्रोकर को फ़ीड करते चार स्थानीय इन्फ़रेंस बैकएंड की तुलना करता चित्रण।"
 coverCaption: ""
+archive-tags: ["tensor parallel vllm", "tensor split llama.cpp"]
 ---
 [Hermes Agent और स्थानीय AI कोर्स पर लौटें (अंग्रेज़ी में)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

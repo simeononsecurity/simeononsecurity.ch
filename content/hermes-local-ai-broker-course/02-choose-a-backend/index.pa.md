@@ -6,10 +6,11 @@ toc: true
 draft: false
 description: "OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ ਪਿੱਛੇ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ ਵਜੋਂ Ollama, vLLM, llama.cpp ਅਤੇ Strata ਦੀ ਤੁਲਨਾ ਕਰੋ। ਲੋਡ ਜੀਵਨ ਚੱਕਰ, ਹੈਲਥ ਚੈੱਕ, ਮਲਟੀ-GPU ਅਤੇ 2026 ਲਈ ਫੈਸਲਾ ਸਾਰਣੀ।"
 genre: ["ਲੋਕਲ AI", "ਸਵੈ-ਹੋਸਟਿਡ AI", "ਡਿਵੈਲਪਰ ਟੂਲ", "AI ਢਾਂਚਾ"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "strata ਇਨਫ਼ਰੈਂਸ ਇੰਜਣ", "ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ", "OpenAI ਅਨੁਕੂਲ ਬੈਕਐਂਡ", "AI ਬ੍ਰੋਕਰ ਬੈਕਐਂਡ", "ਸਵੈ-ਹੋਸਟਿਡ llm", "ਲੋਕਲ llm ਰਨਟਾਈਮ", "ਮਾਡਲ ਲੋਡ ਜੀਵਨ ਚੱਕਰ", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "gguf ਕਵਾਂਟਾਈਜ਼ੇਸ਼ਨ", "awq gptq fp8", "kv ਕੈਸ਼ ਕਵਾਂਟਾਈਜ਼ੇਸ਼ਨ", "llama-server ਹੈਲਥ", "ਬਿਨਾਂ ਲੋਡ ਹੈਲਥ ਚੈੱਕ", "api ps ollama", "ਬੈਕਐਂਡ-ਅਣਜਾਣ ਬ੍ਰੋਕਰ", "ਸਟਿੱਕੀ ਰਾਊਟਿੰਗ", "idle ਟਾਈਮਆਊਟ ਅਨਲੋਡ", "ਮਲਟੀ gpu ਇਨਫ਼ਰੈਂਸ", "mixture of experts ਆਫਲੋਡ", "qwen3.8", "16gb vram", "ਲੋਕਲ ਕੋਡਿੰਗ ਏਜੰਟ", "hermes agent", "ਬ੍ਰੋਕਰਾਈਜ਼ਡ ਏਜੰਟਿਕ ਵਰਕਫ਼ਲੋ"]
+tags: ["Ollama ਅਤੇ vLLM ਦੀ ਤੁਲਨਾ", "llama.cpp ਅਤੇ Ollama ਦੀ ਤੁਲਨਾ", "vLLM ਅਤੇ llama.cpp ਦੀ ਤੁਲਨਾ", "strata ਇਨਫ਼ਰੈਂਸ ਇੰਜਣ", "ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡ", "OpenAI ਅਨੁਕੂਲ ਬੈਕਐਂਡ", "AI ਬ੍ਰੋਕਰ ਬੈਕਐਂਡ", "ਸਵੈ-ਹੋਸਟਿਡ llm", "ਲੋਕਲ llm ਰਨਟਾਈਮ", "ਮਾਡਲ ਲੋਡ ਜੀਵਨ ਚੱਕਰ", "keep_alive ollama", "vLLM ਵਿੱਚ ਟੈਂਸਰ ਸਮਾਂਤਰਤਾ", "llama.cpp ਵਿੱਚ ਟੈਂਸਰ ਵੰਡ", "n-gpu-layers", "gguf ਕਵਾਂਟਾਈਜ਼ੇਸ਼ਨ", "awq gptq fp8", "kv ਕੈਸ਼ ਕਵਾਂਟਾਈਜ਼ੇਸ਼ਨ", "llama-server ਹੈਲਥ", "ਬਿਨਾਂ ਲੋਡ ਹੈਲਥ ਚੈੱਕ", "api ps ollama", "ਬੈਕਐਂਡ-ਅਣਜਾਣ ਬ੍ਰੋਕਰ", "ਸਟਿੱਕੀ ਰਾਊਟਿੰਗ", "idle ਟਾਈਮਆਊਟ ਅਨਲੋਡ", "ਮਲਟੀ gpu ਇਨਫ਼ਰੈਂਸ", "mixture of experts ਆਫਲੋਡ", "qwen3.8", "16gb vram", "ਲੋਕਲ ਕੋਡਿੰਗ ਏਜੰਟ", "hermes agent", "ਬ੍ਰੋਕਰਾਈਜ਼ਡ ਏਜੰਟਿਕ ਵਰਕਫ਼ਲੋ"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "ਚਾਰ ਲੋਕਲ ਇਨਫ਼ਰੈਂਸ ਬੈਕਐਂਡਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਤਸਵੀਰ ਜੋ ਗੂੜ੍ਹੇ ਪਿਛੋਕੜ 'ਤੇ ਇੱਕ OpenAI-ਅਨੁਕੂਲ ਬ੍ਰੋਕਰ ਨੂੰ ਡਾਟਾ ਦਿੰਦੇ ਹਨ।"
 coverCaption: ""
+archive-tags: ["llama.cpp vs ollama", "ollama vs vllm", "tensor parallel vllm", "tensor split llama.cpp", "vllm vs llama.cpp"]
 ---
 [Hermes Agent ਅਤੇ ਲੋਕਲ AI ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

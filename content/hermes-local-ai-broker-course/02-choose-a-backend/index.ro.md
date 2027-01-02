@@ -1,15 +1,16 @@
 ---
 title: "Lecția 2: Ollama, vLLM, llama.cpp și Strata: alegerea unui backend local de inferență în 2026"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comparați Ollama, vLLM, llama.cpp și Strata ca backend de inferență în spatele unui broker compatibil OpenAI. Ciclul de încărcare, verificările de sănătate, multi-GPU și un tabel de decizie pentru 2026."
 genre: ["IA locală", "IA auto-găzduită", "Instrumente pentru dezvoltatori", "Infrastructură IA"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "motor de inferență strata", "backend local de inferență", "backend compatibil openai", "backend broker ia", "llm auto-găzduit", "runtime llm local", "ciclul de viață al încărcării modelului", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "cuantizare gguf", "awq gptq fp8", "cuantizare cache kv", "sănătate llama-server", "verificare de sănătate fără încărcare", "api ps ollama", "broker independent de backend", "rutare sticky", "descărcare la timeout de inactivitate", "inferență multi gpu", "descărcare mixture of experts", "qwen3.8", "16gb vram", "agent local de codare", "hermes agent", "flux de lucru agentic brokerizat"]
+tags: ["comparație între Ollama și vLLM", "comparație între llama.cpp și Ollama", "comparație între vLLM și llama.cpp", "motor de inferență strata", "backend local de inferență", "backend compatibil openai", "backend broker ia", "llm auto-găzduit", "runtime llm local", "ciclul de viață al încărcării modelului", "keep_alive ollama", "paralelism tensorial în vLLM", "împărțirea tensorilor în llama.cpp", "n-gpu-layers", "cuantizare gguf", "awq gptq fp8", "cuantizare cache kv", "sănătate llama-server", "verificare de sănătate fără încărcare", "api ps ollama", "broker independent de backend", "rutare sticky", "descărcare la timeout de inactivitate", "inferență multi gpu", "descărcare mixture of experts", "qwen3.8", "16gb vram", "agent local de codare", "hermes agent", "flux de lucru agentic brokerizat"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "O ilustrație care compară patru backenduri locale de inferență care alimentează un broker compatibil OpenAI, pe un fundal întunecat."
 coverCaption: ""
+archive-tags: ["llama.cpp vs ollama", "ollama vs vllm", "tensor parallel vllm", "tensor split llama.cpp", "vllm vs llama.cpp"]
 ---
 [Reveniți la cursul Hermes Agent și IA locală (în engleză)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

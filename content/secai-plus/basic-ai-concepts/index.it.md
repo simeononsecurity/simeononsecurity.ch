@@ -1,15 +1,17 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Fondamenti di IA e verifica della provenienza"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verifica le revisioni delle fonti recuperate e valuta quali informazioni sono sostenute da una provenienza firmata."
-genre: ["Corso CompTIA SecAI+", "Concetti di IA", "Machine learning", "Deep learning", "Modelli linguistici di grandi dimensioni", "IA generativa", "Gestione dei dati", "Sicurezza dell'IA", "CY0-001", "Intelligenza artificiale"]
-tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformer", "IA generativa", "modelli linguistici di grandi dimensioni", "modelli linguistici di piccole dimensioni", "prompt engineering", "prompt di sistema", "fine-tuning", "quantizzazione", "potatura dei pesi", "generazione aumentata dal recupero", "embedding", "archiviazione vettoriale", "tracciabilità dei dati", "provenienza dei dati", "integrità dei dati", "ciclo di vita dell'IA", "human-in-the-loop", "fondamenti dell'IA"]
+genre: ["Corso CompTIA SecAI+", "Concetti di IA", "Apprendimento automatico", "Apprendimento profondo", "Modelli linguistici di grandi dimensioni", "IA generativa", "Gestione dei dati", "Sicurezza dell'IA", "CY0-001", "Intelligenza artificiale"]
+tags: ["CompTIA SecAI+", "CY0-001", "apprendimento automatico", "apprendimento profondo", "transformer", "IA generativa", "modelli linguistici di grandi dimensioni", "modelli linguistici di piccole dimensioni", "progettazione dei prompt", "prompt di sistema", "adattamento mirato del modello", "quantizzazione", "potatura dei pesi", "generazione aumentata dal recupero", "embedding", "archiviazione vettoriale", "tracciabilità dei dati", "provenienza dei dati", "integrità dei dati", "ciclo di vita dell'IA", "intervento umano nel processo", "fondamenti dell'IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Un data center futuristico pieno di file di rack server luminosi e display olografici, su uno sfondo scuro con accenti blu e verdi vivaci."
 coverCaption: "Padroneggia i fondamenti dell'IA alla base dell'esame CY0-001"
+archive-genres: ["Machine learning"]
+archive-tags: ["fine-tuning", "human-in-the-loop", "machine learning", "prompt engineering"]
 ---
 
 [Clicca qui per tornare alla pagina del corso CompTIA SecAI+ (in inglese)](https://simeononsecurity.com/secai-plus-start/)

@@ -6,10 +6,11 @@ toc: true
 draft: false
 description: "比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。"
 genre: ["本地 AI", "自托管 AI", "开发者工具", "AI 基础设施"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "strata 推理引擎", "本地推理后端", "openai 兼容后端", "ai 代理后端", "自托管 llm", "本地 llm 运行时", "模型加载生命周期", "keep_alive ollama", "张量并行 vllm", "张量分割 llama.cpp", "n-gpu-layers", "gguf 量化", "awq gptq fp8", "kv 缓存量化", "llama-server 健康检查", "非加载健康检查", "api ps ollama", "后端无关代理", "粘性路由", "空闲超时卸载", "多 gpu 推理", "专家混合卸载", "qwen3.8", "16gb 显存", "本地编码代理", "hermes agent", "代理化智能工作流"]
+tags: ["Ollama 与 vLLM 对比", "llama.cpp 与 Ollama 对比", "vLLM 与 llama.cpp 对比", "strata 推理引擎", "本地推理后端", "openai 兼容后端", "ai 代理后端", "自托管 llm", "本地 llm 运行时", "模型加载生命周期", "keep_alive ollama", "张量并行 vllm", "张量分割 llama.cpp", "n-gpu-layers", "gguf 量化", "awq gptq fp8", "kv 缓存量化", "llama-server 健康检查", "非加载健康检查", "api ps ollama", "后端无关代理", "粘性路由", "空闲超时卸载", "多 gpu 推理", "专家混合卸载", "qwen3.8", "16gb 显存", "本地编码代理", "hermes agent", "代理化智能工作流"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "比较四个本地推理后端接入同一个 OpenAI 兼容代理服务的示意图，背景深色。"
 coverCaption: ""
+archive-tags: ["llama.cpp vs ollama", "ollama vs vllm", "vllm vs llama.cpp"]
 ---
 [返回 Hermes Agent 与本地 AI 课程 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

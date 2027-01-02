@@ -6,10 +6,11 @@ toc: true
 draft: false
 description: "了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。"
 genre: ["人工智能", "自动化", "自托管", "AI 安全"]
-tags: ["hermes agent", "hermes 配置文件", "hermes 机器人", "bot mode", "AI 代理编排", "多代理", "看板调度器", "代理技能", "渐进式披露", "持久记忆", "本地 AI 代理", "OpenAI 兼容端点", "ollama", "vllm", "llama.cpp", "tailscale", "私有边缘", "AI 代理", "cli 编码代理", "安全自动化", "代理配置文件", "代理网关", "定时代理", "cron 代理", "委派任务", "子代理", "自托管 AI", "agentskills.io", "模型上下文协议", "家庭实验室 AI"]
+tags: ["hermes agent", "hermes 配置文件", "hermes 机器人", "机器人模式", "AI 代理编排", "多代理", "看板调度器", "代理技能", "渐进式披露", "持久记忆", "本地 AI 代理", "OpenAI 兼容端点", "ollama", "vllm", "llama.cpp", "tailscale", "私有边缘", "AI 代理", "cli 编码代理", "安全自动化", "代理配置文件", "代理网关", "定时代理", "cron 代理", "委派任务", "子代理", "自托管 AI", "agentskills.io", "模型上下文协议", "家庭实验室 AI"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "多组带标签的代理配置文件连接到共享协调板和本地模型端点的示意图，背景深色"
 coverCaption: ""
+archive-tags: ["bot mode"]
 ---
 [返回 Hermes Agent 与本地 AI 课程 (英语)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

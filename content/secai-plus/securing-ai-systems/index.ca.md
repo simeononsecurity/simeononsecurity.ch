@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Sistemes d’IA segurs: verifica l’accés i els controls de dades"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comprova la recuperació autoritzada i compara una previsualització emmascarada amb les dades enviades al model."
 genre: ["Curs CompTIA SecAI+", "Protegir els sistemes d'IA", "Aprenentatge automàtic adversarial", "Seguretat d'LLM", "Amenaces d'IA", "MITRE ATLAS", "OWASP", "Seguretat de la IA", "CY0-001", "Ciberseguretat"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecció de prompts", "jailbreaking", "enverinament de models", "enverinament de dades", "atac de porta del darrere", "atac troià", "inversió de model", "robatori de model", "inferència de pertinença", "esbiaixament de model", "atac d'aprenentatge per transferència", "atac a la integritat de la sortida", "tractament insegur de sortides", "agència excessiva", "dependència excessiva", "barreres de seguretat del model", "tallafocs de prompts", "cadena de subministrament d'IA", "privilegi mínim"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecció de prompts", "elusió de restriccions del model", "enverinament de models", "enverinament de dades", "atac de porta del darrere", "atac troià", "inversió de model", "robatori de model", "inferència de pertinença", "esbiaixament de model", "atac d'aprenentatge per transferència", "atac a la integritat de la sortida", "tractament insegur de sortides", "agència excessiva", "dependència excessiva", "barreres de seguretat del model", "tallafocs de prompts", "cadena de subministrament d'IA", "privilegi mínim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "Il·lustració d'un sistema d'IA segur amb capes de protecció al voltant d'un model d'IA, amb elements visuals com xifratge, control d'accés i sistemes de monitoratge, sobre un fons fosc."
 coverCaption: "Defenseu els sistemes d'IA contra atacs adversaris per a l'examen CY0-001"
+archive-tags: ["jailbreaking"]
 ---
 
 [Feu clic aquí per tornar a la pàgina del curs CompTIA SecAI+ (en anglès)](https://simeononsecurity.com/secai-plus-start/)

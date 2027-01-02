@@ -1,15 +1,16 @@
 ---
 title: "Delegació d’agents d’IA: assignar treballadors i revisar resultats"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Decidiu quan ajuda un segon agent d’IA, assigneu una tasca delimitada a cada treballador, eviteu conflictes d’edició i integreu les proves a la sessió principal."
 genre: ["Intel·ligència artificial", "Enginyeria del programari"]
-tags: ["delegació d’agents d’IA", "subagents", "agents treballadors", "context de l’orquestrador", "arbres de treball d’IA", "tasques d’IA en paral·lel"]
+tags: ["delegació d’agents d’IA", "agents delegats", "agents treballadors", "context de l’orquestrador", "arbres de treball d’IA", "tasques d’IA en paral·lel"]
 cover: "/img/cover/effective-ai-agent-delegation.webp"
 coverAlt: "Un agent principal assigna tasques independents de recerca i revisió de proves abans d’unir informes breus d’evidències"
 coverCaption: ""
+archive-tags: ["subagents"]
 ---
 
 [Torna al curs pràctic de flux de treball amb IA](/effective-ai-course-start/)

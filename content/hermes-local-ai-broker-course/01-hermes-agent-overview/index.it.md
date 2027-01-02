@@ -1,11 +1,11 @@
 ---
 title: "Lezione 1: Hermes Agent per sicurezza e automazione: profili, skill e bot spiegati"
 date: 2026-10-21
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Comprendi Hermes Agent e le sue parti, profili, skill, memoria, bot, il gateway e la board kanban, e scopri quando il modello persistente batte un agente di coding CLI per progetto."
-genre: ["Intelligenza artificiale", "Automazione", "Self-hosted", "Sicurezza dell'IA"]
+genre: ["Intelligenza artificiale", "Automazione", "Hosting autonomo", "Sicurezza dell'IA"]
 tags: ["hermes agent", "profili hermes", "bot hermes", "modalità bot", "orchestrazione di agenti IA", "multi-agente", "dispatcher kanban", "skill degli agenti", "divulgazione progressiva", "memoria persistente", "agenti IA locali", "endpoint compatibile OpenAI", "ollama", "vllm", "llama.cpp", "tailscale", "edge privato", "broker IA", "agente di coding CLI", "automazione della sicurezza", "profili degli agenti", "gateway degli agenti", "agenti pianificati", "agenti cron", "delega dei compiti", "sottoagenti", "IA self-hosted", "agentskills.io", "Model Context Protocol", "IA per home lab"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Illustrazione di diversi profili di agenti etichettati collegati a una board di coordinamento condivisa e a un endpoint di modello locale su uno sfondo scuro"

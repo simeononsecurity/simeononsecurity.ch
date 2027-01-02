@@ -1,15 +1,16 @@
 ---
 title: "Lección 2: Ollama, vLLM, llama.cpp y Strata: cómo elegir un backend de inferencia local en 2026"
 date: 2026-10-21
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Compara Ollama, vLLM, llama.cpp y Strata como backend de inferencia detrás de un broker compatible con OpenAI. Ciclo de carga, comprobaciones de estado, multi-GPU y una tabla de decisión para 2026."
 genre: ["IA local", "IA autohospedada", "Herramientas para desarrolladores", "Infraestructura de IA"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "motor de inferencia strata", "backend de inferencia local", "backend compatible con openai", "backend de broker de ia", "llm autohospedado", "entorno de ejecución de llm local", "ciclo de carga de modelos", "keep_alive ollama", "paralelismo de tensores vllm", "división de tensores llama.cpp", "n-gpu-layers", "cuantización gguf", "awq gptq fp8", "cuantización de caché kv", "estado de llama-server", "comprobación de estado sin carga", "api ps ollama", "broker independiente del backend", "enrutamiento pegajoso", "descarga por inactividad", "inferencia multi gpu", "descarga de mezcla de expertos", "qwen3.8", "16gb vram", "agente de programación local", "hermes agent", "flujo de trabajo agéntico con broker"]
+tags: ["comparación entre Ollama y vLLM", "comparación entre llama.cpp y Ollama", "comparación entre vLLM y llama.cpp", "motor de inferencia strata", "backend de inferencia local", "backend compatible con openai", "backend de broker de ia", "llm autohospedado", "entorno de ejecución de llm local", "ciclo de carga de modelos", "keep_alive ollama", "paralelismo de tensores vllm", "división de tensores llama.cpp", "n-gpu-layers", "cuantización gguf", "awq gptq fp8", "cuantización de caché kv", "estado de llama-server", "comprobación de estado sin carga", "api ps ollama", "broker independiente del backend", "enrutamiento pegajoso", "descarga por inactividad", "inferencia multi gpu", "descarga de mezcla de expertos", "qwen3.8", "16gb vram", "agente de programación local", "hermes agent", "flujo de trabajo agéntico con broker"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Una ilustración que compara cuatro backends de inferencia local que alimentan un único broker compatible con OpenAI sobre un fondo oscuro."
 coverCaption: ""
+archive-tags: ["llama.cpp vs ollama", "ollama vs vllm", "vllm vs llama.cpp"]
 ---
 [Volver al curso de Hermes Agent e IA local (en inglés)](https://simeononsecurity.com/hermes-local-ai-broker-course-start/)
 

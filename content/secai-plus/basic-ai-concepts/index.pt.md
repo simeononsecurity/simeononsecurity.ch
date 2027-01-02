@@ -1,15 +1,16 @@
 ---
 title: "CompTIA SecAI+ CY0-001: Fundamentos de IA e verificação de procedência"
 date: 2025-01-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Verifique as revisões das fontes recuperadas e avalie o que um registro assinado demonstra sobre a procedência da mídia."
 genre: ["Curso CompTIA SecAI+", "Conceitos de IA", "Aprendizado de Máquina", "Aprendizado Profundo", "Grandes Modelos de Linguagem", "IA Generativa", "Gestão de Dados", "Segurança de IA", "CY0-001", "Inteligência Artificial"]
-tags: ["CompTIA SecAI+", "CY0-001", "aprendizado de máquina", "aprendizado profundo", "transformers", "IA generativa", "grandes modelos de linguagem", "pequenos modelos de linguagem", "engenharia de prompt", "prompts de sistema", "ajuste fino", "quantização", "poda", "geração aumentada por recuperação", "representações vetoriais", "armazenamento vetorial", "linhagem de dados", "procedência de dados", "integridade de dados", "ciclo de vida de IA", "humano no circuito", "fundamentos de IA"]
+tags: ["CompTIA SecAI+", "CY0-001", "aprendizado de máquina", "aprendizado profundo", "arquitetura Transformer", "IA generativa", "grandes modelos de linguagem", "pequenos modelos de linguagem", "engenharia de prompt", "prompts de sistema", "ajuste fino", "quantização", "poda", "geração aumentada por recuperação", "representações vetoriais", "armazenamento vetorial", "linhagem de dados", "procedência de dados", "integridade de dados", "ciclo de vida de IA", "humano no circuito", "fundamentos de IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Um data center futurista repleto de fileiras de racks de servidores brilhantes e telas holográficas, sobre um fundo escuro com detalhes vibrantes em azul e verde."
 coverCaption: "Domine os fundamentos de IA por trás do exame CY0-001"
+archive-tags: ["transformers"]
 ---
 
 [Clique aqui para voltar à página do curso CompTIA SecAI+ (em inglês)](https://simeononsecurity.com/secai-plus-start/)
