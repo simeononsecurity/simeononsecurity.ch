@@ -68,7 +68,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### EC-Council Courses
 
-- #### [EC-Council CEH v13 Course with Defensive Verification and Recovery Cases](/ceh-start/) {#certified-ethical-hacker-ceh-v13-course}
+- #### [EC-Council CEH v13 Course: Defensive Cases and Cryptographic Recovery](/ceh-start/) {#certified-ethical-hacker-ceh-v13-course}
 
 ### ISC2 Courses
 

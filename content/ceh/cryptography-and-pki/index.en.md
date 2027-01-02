@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Encryption, PKI, and Cryptographic Recovery Checks"
+title: "CEH v13: Encryption, PKI, Advisory Verification, and Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Practice CEH v13 encryption and PKI. Verify advisory mitigations, approved modes, key recovery, and archive restoration."
+description: "Study CEH v13 encryption and PKI. Verify fixes across signing workers and recover keys and archives."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -197,6 +197,20 @@ A vendor's advisory calls for a **fixed cryptographic module**. The deployment a
 **Compare the startup and request records.** The primary runs the fixed build. Its startup report identifies the listed module, operational environment, and approved mode. The request record shows the approved-service indicator specified in the policy for the operation. A compatibility worker has the same fixed package but uses a different module for the same operation. The recovery image lists the fixed package and has no startup or request record.
 
 **Decide by path.** The primary satisfies both checks for the operation reviewed. The compatibility worker's package record supports the update, but its request record fails the approved-mode check. Keep its validation open until the service owner routes the operation through the approved module and verifies the result. Leave recovery unverified. After an approved change, check the module and its effective mode after restart and on each recovery path. Record which operation and runtime evidence support each decision.
+
+### Verify the cryptographic fix after a worker replacement {#verify-cryptographic-fix-after-a-worker-replacement}
+
+A fictional advisory requires build `C-24` and the effective mitigation policy `P-8` on signing workers. The change ticket says the fixes passed at 09:00 UTC. At 09:20, the service adds a worker and replaces another. The routing pool reports healthy. Decide which workers the ticket covers now.
+
+| Active worker instance at 09:20 | Supplied record |
+|---|---|
+| `worker-a / A17` | Its 08:55 startup record lists `C-24` and `P-8`. A 09:00 verification request to instance `A17` passed. |
+| `worker-b / B12` | The 09:00 pass belongs to the retired instance `B11`. Instance `B12` reports `C-24` without an effective policy record. |
+| `worker-c / C03` | The launch template specifies `C-24` and `P-8`. No startup record or verification request identifies `C03`. |
+
+**Worked decision.** The ticket verifies `A17` for the supplied check. Leave `B12` and `C03` unverified. A worker name, a launch template, and an aggregate health status do not establish which instance ran a verification request. Ask the service owner for each current instance's running build, effective policy, and verification result tied to that instance. Apply the approved containment policy while those records are missing.
+
+**Check the next replacement.** Run the same verification on a replacement before the owner admits it to the signing pool. Reconcile the pool's current instance list with the verification records. Keep the instance ID, policy revision, tested operation, result, and time with the advisory ticket.
 
 ### Verify an advisory fix backported by a distributor {#verify-a-backported-cryptographic-fix}
 

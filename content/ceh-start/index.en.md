@@ -1,9 +1,9 @@
 ---
-title: "EC-Council CEH v13 Course with Defensive Verification and Recovery Cases"
+title: "EC-Council CEH v13 Course: Defensive Cases and Cryptographic Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify incidents, recover keys, and restore archives."
+description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify cryptographic fixes, recover keys, and restore archives."
 lastmod: 2027-01-02
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -273,6 +273,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Reconcile a revised advisory with local policy](/ceh/cryptography-and-pki/#reconcile-advisory-and-local-policy) by recording distinct dispositions for the affected build range and the deployed policy
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path
 - [Verify approved cryptographic mode after an update](/ceh/cryptography-and-pki/#verify-approved-cryptographic-mode) by matching the deployed module, effective mode, and observed operation
+- [Verify the cryptographic fix after a worker replacement](/ceh/cryptography-and-pki/#verify-cryptographic-fix-after-a-worker-replacement) by matching current signing workers to their own runtime verification records
 - [Verify a backported cryptographic fix](/ceh/cryptography-and-pki/#verify-a-backported-cryptographic-fix) by checking the distributor advisory, package origin, and deployed build
 - [Verify archive recovery after an encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration) by reconciling retained records and restoring a standby snapshot
 - [Verify releases after a signing key compromise](/ceh/cryptography-and-pki/#verify-release-after-signing-key-compromise) by checking the replacement key and current policy on each install path
