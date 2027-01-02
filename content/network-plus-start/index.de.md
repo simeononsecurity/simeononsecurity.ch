@@ -82,7 +82,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 - Verschiedene Verbindungstypen in Storage Area Networks erklären
 - Fibre Channel, FCoE und iSCSI-Technologien besprechen
 
-### [Cloud-Computing und Infrastrukturkonzepte (auf Englisch)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloud-computing-und-infrastrukturkonzepte}
+### [Clouddienste und Infrastrukturkonzepte (auf Englisch)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloud-computing-und-infrastrukturkonzepte}
 
 - Bereitstellungsmodelle verstehen: öffentlich, privat, hybrid und Community
 - Dienstmodelle erklären: SaaS, IaaS, PaaS und DaaS

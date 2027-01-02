@@ -82,7 +82,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Spiegazione dei diversi tipi di connessione nelle storage area network
 - Discussione delle tecnologie Fibre Channel, FCoE e iSCSI
 
-### [Cloud computing e concetti di infrastruttura (in inglese)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloud-computing-e-concetti-di-infrastruttura}
+### [Servizi di calcolo in cloud e concetti di infrastruttura (in inglese)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) {#cloud-computing-e-concetti-di-infrastruttura}
 
 - Comprensione dei modelli di deployment: pubblico, privato, ibrido e community
 - Spiegazione dei modelli di servizio: SaaS, IaaS, PaaS e DaaS
