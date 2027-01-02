@@ -2926,6 +2926,22 @@ class FencedProseTests(unittest.TestCase):
             ["branch in enlaces branch por sd wan", "case in examinar el strata case", "review github issues"],
         )
 
+    def test_retains_gre_and_local_tunnel_terms(self):
+        source = "## GRE tunnel checks"
+        for locale, heading in {
+            "de": "GRE-Tunnel prüfen",
+            "fr": "Vérifier le tunnel GRE",
+            "it": "Verificare il tunnel GRE",
+            "nl": "De GRE-tunnel controleren",
+        }.items():
+            with self.subTest(locale=locale):
+                self.assertEqual(copied_english_headings(source, f"## {heading}", locale), [])
+                self.assertEqual(copied_english_headings(source, source, locale), ["gre tunnel checks"])
+        self.assertEqual(
+            copied_english_headings(source, "## Vérifier les checks du tunnel GRE", "fr"),
+            ["checks in vérifier les checks du tunnel gre"],
+        )
+
     def test_retains_course_plan_names_and_acronyms_in_localized_headings(self):
         source = (
             "## Observed in ChatGPT Pro\n## Ethernet Switching\n## Multi-GPU Control\n"

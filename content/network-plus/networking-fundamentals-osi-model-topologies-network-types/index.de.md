@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI-Paketverfolgung und virtuelle Netze"
+title: "CompTIA Network+ N10-009: OSI-Paketverfolgung und Tunnelprüfung"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostiziere den Pfad am virtuellen Switch anhand von VLAN-Nachweisen. Verfolgen Sie ICMP und HTTP über einen Router, prüfen Sie die Wiederherstellung und wählen Sie Netzwerkentwürfe für N10-009."
+description: "Verfolge Pakete in VLANs und virtuellen Netzen. Prüfe GRE-Weiterleitung und IPsec-Schutz für N10-009."
 genre: ["Technologie", "Vernetzung", "IT-Infrastruktur", "Netzarchitektur", "Informatik", "Datenkommunikation", "Informationstechnologie", "Netzwerksicherheit", "Netzwerk-Management", "Internet"]
 tags: ["Netzwerk-Grundlagen", "OSI-Modell", "Netzwerktopologien", "Netzwerktypen", "Datenkapselung", "Netzwerkschichten", "Maschentopologie", "Sterntopologie", "Bus-Topologie", "Ringtopologie", "Hybridtopologie", "Peer-to-Peer-Netzwerk", "Client-Server-Netzwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "Hypervisor", "Satellitenverbindungen", "DSL", "Kabelinternet", "Mietleitung", "metro-optisch"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ Ein **Storage Area Network (SAN)** ist ein spezielles Netzwerk für Speicherzwec
 ### Mehrpunkt-Tunnel mit mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** ist eine Technik zur Schaffung virtueller privater Netze (VPNs), bei der Datenpakete eingekapselt und über ein Mehrpunktnetz gesendet werden. Sie ermöglicht eine effiziente Kommunikation zwischen mehreren Standorten oder Endpunkten.
+
+### Prüfe, was ein GRE-Tunnel schützt (Ziele 1.4 und 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+Laut Laborprotokoll erreicht die Zweigstelle den Hub über das zugrunde liegende Netz. Der Hub entkapselt ein GRE-Testpaket und leitet es an das Testsubnetz weiter. Beide Gateways melden für diesen Verkehr keine IPsec-Sicherheitsassoziation, obwohl die Richtlinie IPsec-Verschlüsselung verlangt.
+
+Dokumentiere die erfolgreiche Weiterleitung im Test. Die Verschlüsselungsanforderung bleibt offen. Prüfe nach der genehmigten Änderung bei demselben Test die Assoziation, ihre Verkehrsselektoren und die Änderung der Zähler für geschützte Pakete. GRE kapselt Pakete. Verschlüsselung ist eine separate Funktion.
+
+[GRE-Kopf und Nutzdaten](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec-Sicherheitsassoziationen](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Virtuelle Netzwerkkonzepte
 

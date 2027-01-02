@@ -56,6 +56,8 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 [ভার্চুয়াল সুইচে VLAN-এর অমিল খুঁজুন](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[GRE টানেল কী সুরক্ষা দেয় যাচাই করুন (উদ্দেশ্য 1.4 ও 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [কেবল, কানেক্টর ও IP ঠিকানা (ইংরেজিতে)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#কবল-কনকটর-ও-ip-ঠকন}
 
 - বিভিন্ন কেবল ধরন ও তাদের উপযুক্ত ব্যবহারের সংক্ষিপ্ত পরিচয়

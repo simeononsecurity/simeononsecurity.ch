@@ -56,6 +56,8 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 [Znajdź nieprawidłowe przypisanie VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Sprawdź, co chroni tunel GRE (cele 1.4 i 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Kable, złącza i adresowanie IP (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kable-złącza-i-adresowanie-ip}
 
 - Omówienie typów kabli i ich właściwego zastosowania

@@ -56,6 +56,8 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 
 [Find a virtual switch VLAN mismatch](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Verify what a GRE tunnel protects (objectives 1.4 and 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Cables, Connectors, and IP Addressing](/network-plus/cables-connectors-ip-addressing-guide/)
 
 - Overview of different cable types and their appropriate usage

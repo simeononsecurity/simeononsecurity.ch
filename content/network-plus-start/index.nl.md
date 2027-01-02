@@ -56,6 +56,8 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 
 [Vind een verkeerde VLAN-toewijzing](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Controleer wat een GRE-tunnel beveiligt (doelstellingen 1.4 en 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Kabels, connectoren en IP-adressering (in het Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabels-connectoren-en-ip-adressering}
 
 - Overzicht van kabeltypen en hun juiste gebruik

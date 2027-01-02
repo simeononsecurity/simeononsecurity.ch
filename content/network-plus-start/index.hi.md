@@ -56,6 +56,8 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 [वर्चुअल स्विच पर बेमेल VLAN पहचानें](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[जाँचें कि GRE टनल क्या सुरक्षा देती है (उद्देश्य 1.4 और 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [केबल, कनेक्टर और IP एड्रेसिंग (अंग्रेज़ी में)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#कबल-कनकटर-और-ip-एडरसग}
 
 - विभिन्न केबल प्रकारों और उनके उपयुक्त उपयोग का अवलोकन

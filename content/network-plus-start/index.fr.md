@@ -56,6 +56,8 @@ Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.fi
 
 [Repérer une mauvaise affectation VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Vérifier ce que protège un tunnel GRE (objectifs 1.4 et 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Câbles, connecteurs et adressage IP (en anglais)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#câbles-connecteurs-et-adressage-ip}
 
 - Panorama des différents types de câbles et de leur usage approprié

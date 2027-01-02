@@ -56,6 +56,8 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 [仮想スイッチで VLAN 割り当ての違いを見つける](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[GRE トンネルが何を保護するか確認する（目標 1.4 と 1.8）](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ケーブルコネクターipアドレス指定}
 
 - さまざまなケーブル種別と適切な用途の概要

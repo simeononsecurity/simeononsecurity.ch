@@ -56,6 +56,8 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 [Identifică o atribuire VLAN greșită](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Verifică ce protejează un tunel GRE (obiectivele 1.4 și 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Cabluri, conectori și adresare IP (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabluri-conectori-și-adresare-ip}
 
 - Prezentare generală a tipurilor de cabluri și a utilizării lor potrivite

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009：OSI 数据包跟踪与虚拟网络"
+title: "CompTIA Network+ N10-009: OSI 数据包跟踪与隧道验证"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "利用 VLAN 证据诊断虚拟交换路径。为 N10-009 备考，练习跨路由器追踪 ICMP 和 HTTP、验证链路恢复并比较现代网络设计。"
+description: "跟踪 VLAN 和虚拟网络中的数据包。验证 GRE 转发和 IPsec 保护，为 N10-009 备考。"
 genre: ["技术", "联网", "信息技术基础设施", "网络架构", "计算机科学", "数据通信", "信息技术", "网络安全", "网络管理", "互联网"]
 tags: ["网络基础知识", "OSI 模型", "网络拓扑结构", "网络类型", "数据封装", "网络层", "网状拓扑", "星型拓扑结构", "总线拓扑结构", "环形拓扑结构", "混合拓扑", "点对点网络", "客户机服务器网络", "局域网", "MAN", "广域网", "无线局域网", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "虚拟机管理程序", "卫星链接", "数字订购线路", "有线网络", "租赁线路", "城域光"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ coverCaption: "释放网络基础知识的力量。"
 ### 多点通用路由封装（mGRE）
 
 **多点通用路由封装（mGRE）** 是一种用于创建虚拟专用网络（VPN）的技术，它将数据包封装后通过多点网络发送。它能在多个站点或端点之间实现高效通信。
+
+### 验证 GRE 隧道提供哪些保护（目标 1.4 和 1.8） {#verify-gre-forwarding-and-ipsec-protection}
+
+实验记录显示，分支通过底层网络到达中心节点。中心节点解封装 GRE 测试数据包并将其转发到测试子网。两个网关都报告此流量没有 IPsec 安全关联，而策略要求使用 IPsec 加密。
+
+记录测试数据包已成功转发。加密要求仍未满足。完成获批变更后，用同一测试检查安全关联、流量选择器以及受保护数据包计数器的变化。GRE 负责封装。加密需要单独的机制。
+
+[GRE 首部和载荷](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec 安全关联](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## 虚拟网络概念
 

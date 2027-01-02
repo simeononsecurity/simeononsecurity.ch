@@ -2602,7 +2602,7 @@ def copied_english_table_cells(
 
 
 FIXED_NETWORK_HEADING_IDENTIFIERS = re.compile(
-    r"\b(?:802\.11|ARP|BGP|CAN|DAD|DHCP|DNS|DNSSEC|DSL|EAP|EIGRP|"
+    r"\b(?:802\.11|ARP|BGP|CAN|DAD|DHCP|DNS|DNSSEC|DSL|EAP|EIGRP|GRE|"
     r"IPsec|IPv4|IPv6|IoT|LAN|MAC|MAN|MPLS|mGRE|N10-009|NDP|NFV|NTP|"
     r"NUD|OSI|OSPF|P2P|PAN|QoS|RIP|SAN|SD-?WAN|SLAAC|SSID|TCP|TTL|UDP|"
     r"VLAN|vNIC|vSwitch|WAN|WLAN)\b"
@@ -2623,7 +2623,7 @@ HEADING_SHARED_TERMS = {
     },
     "de": {
         "gateway", "index", "negative", "private", "repository", "route", "routing", "server",
-        "switch", "test", "text", "tools", "version",
+        "switch", "test", "text", "tools", "tunnel", "version",
     },
     "es": {
         "base", "cables", "control", "decide", "define", "exterior", "final", "interior",
@@ -2638,16 +2638,16 @@ HEADING_SHARED_TERMS = {
         "module", "modules", "options", "page", "pages", "place", "placement", "plan", "plans",
         "ports", "provenance", "publication", "question", "restriction", "route", "routes",
         "section", "service", "services", "session", "source", "sources", "surface", "tables",
-        "techniques", "technologies", "tests", "types", "version", "zone",
+        "techniques", "technologies", "tests", "tunnel", "types", "version", "zone",
     },
     "it": {
         "antenna", "area", "base", "browser", "cache", "chat", "client", "gateway", "per",
-        "repository", "router", "routing", "software", "standard", "switch", "test", "ticket",
+        "repository", "router", "routing", "software", "standard", "switch", "test", "ticket", "tunnel",
     },
     "nl": {
         "adapters", "agent", "concrete", "conflict", "context", "diagnose", "direct", "index",
         "interface", "lab", "link", "model", "module", "modules", "open", "per", "project",
-        "route", "router", "server", "start", "switch", "test", "training",
+        "route", "router", "server", "start", "switch", "test", "training", "tunnel",
     },
     "pl": {
         "format", "model", "plan", "portal", "radio", "standard", "test", "transfer",

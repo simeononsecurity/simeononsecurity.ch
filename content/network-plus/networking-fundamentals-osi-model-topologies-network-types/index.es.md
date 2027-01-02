@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: seguimiento de paquetes OSI y redes virtuales"
+title: "CompTIA Network+ N10-009: seguimiento de paquetes OSI y verificación de túneles"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica una ruta de conmutación virtual con evidencia de VLAN. Rastrea ICMP y HTTP a través de un router, comprueba la recuperación de un enlace y evalúa diseños de red para N10-009."
+description: "Rastrea paquetes en VLAN y redes virtuales. Comprueba el reenvío GRE y la protección IPsec para N10-009."
 genre: ["Tecnología", "Red", "Infraestructura informática", "Arquitectura de red", "Informática", "Comunicación de datos", "Tecnologías de la información", "Seguridad de las redes", "Gestión de redes", "Internet"]
 tags: ["fundamentos de redes", "Modelo OSI", "topologías de red", "tipos de red", "data encapsulation", "capas de red", "topología de malla", "topología en estrella", "topología de bus", "topología de anillo", "topología híbrida", "red de pares", "red cliente-servidor", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervisor", "enlaces por satélite", "DSL", "internet por cable", "línea arrendada", "metro-óptico"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ Una **red de área de almacenamiento (SAN)** es una red especializada diseñada 
 ### Encapsulación de enrutamiento genérico multipunto (mGRE)
 
 **La encapsulación de enrutamiento genérico multipunto (mGRE)** es una técnica utilizada para crear redes privadas virtuales (VPN) encapsulando paquetes de datos y enviándolos a través de una red multipunto. Permite una comunicación eficaz entre varios sitios o puntos finales.
+
+### Comprueba qué protege un túnel GRE (objetivos 1.4 y 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+En el registro del laboratorio, una sede llega al concentrador por la red subyacente. El concentrador desencapsula un paquete GRE de prueba y lo reenvía a la subred de pruebas. Ninguna de las dos puertas de enlace registra una asociación de seguridad IPsec para ese tráfico, aunque la política exige cifrarlo con IPsec.
+
+Anota que el reenvío de prueba funcionó. El requisito de cifrado sigue pendiente. Tras el cambio aprobado, comprueba la asociación, sus selectores de tráfico y la variación de los contadores de paquetes protegidos durante la misma prueba. GRE encapsula los paquetes. El cifrado requiere un mecanismo separado.
+
+[Cabecera GRE y carga útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asociaciones de seguridad IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Conceptos de red virtual
 

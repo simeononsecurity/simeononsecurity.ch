@@ -758,6 +758,9 @@ Latin product names, fixed identifiers, literal data and runtime output.
   Dutch `lab`, German `Routing`, and Portuguese `compare`. Translate copied
   expansions and surrounding English words. Keep the existing rendered heading
   ID if the reader-facing label changes.
+- Keep uppercase `GRE` in tunnel headings. In German, French, Italian and Dutch,
+  `tunnel` also appears in local usage. Keep exact English headings and
+  descriptors such as `checks` in review.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.

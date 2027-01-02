@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI-pakkettracering en virtuele netwerken"
+title: "CompTIA Network+ N10-009: OSI-pakkettracering en tunnelcontrole"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnosticeer een pad via de virtuele switch met VLAN-gegevens. Volg ICMP en HTTP via een router, controleer herstel van een uplink en vergelijk moderne netwerkontwerpen voor N10-009."
+description: "Volg pakketten door VLAN’s en virtuele netwerken. Controleer GRE-doorsturing en IPsec-beveiliging voor N10-009."
 genre: ["Technologie", "Netwerken", "IT-infrastructuur", "Netwerkarchitectuur", "Informatica", "Datacommunicatie", "Informatie Technologie", "Netwerkbeveiliging", "Netwerkbeheer", "Internet"]
 tags: ["netwerkbeginselen", "OSI-model", "netwerktopologieën", "netwerktypes", "gegevensinkapseling", "netwerklagen", "netwerktopologie", "stertopologie", "bustopologie", "ringtopologie", "hybride topologie", "peer-to-peer netwerk", "client-server-netwerk", "LAN", "MAN", "WAN", "WLAN", "PAN", "KAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellietverbindingen", "DSL", "kabelinternet", "huurlijn", "metro-optisch"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen 
 ### Meerpuntsinkapseling met mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** is een techniek die wordt gebruikt om virtuele privénetwerken (VPN's) te maken door gegevenspakketten in te kapselen en ze over een multipuntsnetwerk te verzenden. Het maakt efficiënte communicatie mogelijk tussen meerdere sites of eindpunten.
+
+### Controleer wat een GRE-tunnel beveiligt (doelstellingen 1.4 en 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+In het labverslag bereikt het filiaal de hub via het onderliggende netwerk. De hub verwijdert de GRE-inkapseling van een testpakket en stuurt het door naar het testsubnet. Beide gateways melden voor dit verkeer geen IPsec-beveiligingsassociatie, terwijl het beleid IPsec-versleuteling vereist.
+
+Leg de geslaagde doorsturing van het testpakket vast. De versleutelingseis is nog open. Controleer na de goedgekeurde wijziging tijdens dezelfde test de associatie, de verkeersselectors en de verandering in de tellers van beveiligde pakketten. GRE zorgt voor inkapseling. Versleuteling vereist een afzonderlijk mechanisme.
+
+[GRE-header en payload](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec-beveiligingsassociaties](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Virtuele netwerkconcepten
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI Packet Tracing and Virtual Networks"
+title: "CompTIA Network+ N10-009: OSI Packet Tracing and Tunnel Verification"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnose a virtual switch path using VLAN evidence. Trace ICMP and HTTP across a router, test an uplink failure, and choose modern network designs for CompTIA Network+ N10-009."
+description: "Trace packets across VLANs and virtual networks. Check GRE forwarding and IPsec protection for Network+ N10-009."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "OSI and Modern Networks", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -137,6 +137,14 @@ A **storage area network (SAN)** is a specialized network designed for storage p
 ### Multipoint Generic Routing Encapsulation (mGRE)
 
 **Multipoint Generic Routing Encapsulation (mGRE)** is a technique used to create virtual private networks (VPNs) by encapsulating data packets and sending them over a multipoint network. It enables efficient communication between multiple sites or endpoints.
+
+### Verify what a GRE tunnel protects (objectives 1.4 and 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+In a supplied lab record, the branch reaches the hub across the underlying network. The hub decapsulates a GRE test packet and forwards it to the test subnet. Both gateways report no IPsec security association for that traffic, although policy requires IPsec encryption.
+
+Record successful forwarding for the test. The encryption requirement is unmet. After the approved change, check the association, its traffic selectors, and the change in protected-packet counters during the same test. GRE provides encapsulation. It leaves encryption to a separate mechanism.
+
+[GRE header and payload](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec security associations](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Virtual Network Concepts
 

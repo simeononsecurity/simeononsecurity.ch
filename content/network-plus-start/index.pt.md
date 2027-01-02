@@ -56,6 +56,8 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 [Identifique uma VLAN incorreta no comutador virtual](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Verifique o que um túnel GRE protege (objetivos 1.4 e 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabos-conectores-e-endereçamento-ip}
 
 - Visão geral dos diferentes tipos de cabo e do uso adequado de cada um

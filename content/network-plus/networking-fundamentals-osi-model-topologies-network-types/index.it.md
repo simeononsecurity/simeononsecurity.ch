@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: tracciamento dei pacchetti OSI e reti virtuali"
+title: "CompTIA Network+ N10-009: tracciamento dei pacchetti OSI e verifica dei tunnel"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica un percorso sullo switch virtuale tramite i dati VLAN. Segui ICMP e HTTP attraverso un router, verifica il ripristino di un collegamento e valuta progetti di rete per N10-009."
+description: "Segui i pacchetti tra VLAN e reti virtuali. Verifica l’inoltro GRE e la protezione IPsec per N10-009."
 genre: ["Tecnologia", "Collegamento in rete", "Infrastruttura IT", "Architettura di rete", "Informatica", "Comunicazione dati", "Tecnologia dell'informazione", "Sicurezza di rete", "Gestione della rete", "Internet"]
 tags: ["fondamenti di rete", "OSI model", "topologie di rete", "Tipi di rete", "incapsulamento dei dati", "Livelli di rete", "topologia di rete", "topologia a stella", "topologia bus", "topologia ad anello", "topologia ibrida", "rete peer-to-peer", "rete client-server", "LAN", "UOMO", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hypervisor", "satellite link", "DSL", "Internet via cavo", "linea affittata", "metro-ottico"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ La **Software-Defined Wide Area Network (SDWAN)** è una tecnologia che semplifi
 ### Incapsulamento multipunto con mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 Il **Multipoint Generic Routing Encapsulation (mGRE)** è una tecnica utilizzata per creare reti private virtuali (VPN) incapsulando i pacchetti di dati e inviandoli su una rete multipunto. Consente una comunicazione efficiente tra più siti o endpoint.
+
+### Verifica che cosa protegge un tunnel GRE (obiettivi 1.4 e 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+Nel registro del laboratorio, la sede raggiunge il concentratore attraverso la rete sottostante. Il concentratore decapsula un pacchetto GRE di prova e lo inoltra alla sottorete di test. Nessuno dei due gateway segnala un’associazione di sicurezza IPsec per quel traffico, benché la policy richieda la cifratura IPsec.
+
+Registra l’inoltro riuscito della prova. Il requisito di cifratura resta insoddisfatto. Dopo la modifica approvata, controlla l’associazione, i suoi selettori di traffico e la variazione dei contatori dei pacchetti protetti durante la stessa prova. GRE incapsula i pacchetti. La cifratura richiede un meccanismo separato.
+
+[Intestazione GRE e carico utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associazioni di sicurezza IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Concetti di rete virtuale
 

@@ -56,6 +56,8 @@ coverCaption: "助力你的网络职业生涯"
 
 [找出虚拟交换机上的 VLAN 分配错误](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[验证 GRE 隧道提供哪些保护（目标 1.4 和 1.8）](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#线缆连接器与-ip-编址}
 
 - 不同线缆类型及其适用场景概览

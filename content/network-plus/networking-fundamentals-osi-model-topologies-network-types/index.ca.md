@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: traça de paquets OSI i xarxes virtuals"
+title: "CompTIA Network+ N10-009: traça de paquets OSI i verificació de túnels"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostica el camí d’un commutador virtual amb proves de VLAN. Segueix ICMP i HTTP per un encaminador, comprova la recuperació d’un enllaç i tria dissenys de xarxa per al N10-009."
+description: "Segueix paquets per VLAN i xarxes virtuals. Comprova la transmissió GRE i la protecció IPsec per al N10-009."
 genre: ["CompTIA Network+", "N10-009", "Xarxes informàtiques", "Curs de certificació"]
 tags: ["CompTIA Network+", "N10-009", "Seguiment de paquets OSI i disseny de xarxa", "Laboratori de xarxa", "Diagnòstic de xarxes", "Preparació de l’examen"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -137,6 +137,14 @@ La **commutació d’etiquetes multiprotocol (MPLS)** encamina trànsit mitjanç
 ### Encapsulació d’encaminament genèrica multipunt (mGRE)
 
 L’**mGRE** encapsula paquets i permet que una interfície de túnel serveixi diversos punts remots. Afegeix protecció criptogràfica quan la xarxa privada ho requereixi.
+
+### Comprova què protegeix un túnel GRE (objectius 1.4 i 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+En un registre del laboratori, la seu arriba al concentrador per la xarxa subjacent. El concentrador desencapsula un paquet GRE de prova i el reenvia a la subxarxa de proves. Les dues passarel·les indiquen que el trànsit no té cap associació de seguretat IPsec, tot i que la política exigeix xifratge.
+
+Registra el reenviament correcte del paquet de prova. El requisit de xifratge queda pendent. Després del canvi aprovat, comprova l’associació, els selectors de trànsit i la variació dels comptadors de paquets protegits amb la mateixa prova. GRE aporta encapsulació. El xifratge requereix un mecanisme separat.
+
+[Capçalera GRE i càrrega útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associacions de seguretat IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Conceptes de xarxa virtual
 

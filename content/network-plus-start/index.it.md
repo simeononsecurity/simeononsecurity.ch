@@ -56,6 +56,8 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 [Individua una VLAN errata sullo switch virtuale](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Verifica che cosa protegge un tunnel GRE (obiettivi 1.4 e 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Cavi, connettori e indirizzamento IP (in inglese)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cavi-connettori-e-indirizzamento-ip}
 
 - Panoramica dei diversi tipi di cavo e del loro uso appropriato

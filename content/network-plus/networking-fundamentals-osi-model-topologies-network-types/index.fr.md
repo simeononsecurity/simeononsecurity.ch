@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009 : suivi des paquets OSI et réseaux virtuels"
+title: "CompTIA Network+ N10-009: suivi des paquets OSI et vérification des tunnels"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostiquez un trajet de commutation virtuelle à partir des relevés VLAN. Suivez ICMP et HTTP sur un routeur, vérifiez le rétablissement d’une liaison et comparez les architectures pour le N10-009."
+description: "Suivez les paquets dans les VLAN et réseaux virtuels. Vérifiez le transfert GRE et la protection IPsec pour le N10-009."
 genre: ["Technologie", "Mise en réseau", "Infrastructure informatique", "Architecture du réseau", "Informatique", "Communication de données", "Technologie de l'information", "Sécurité des réseaux", "Gestion du réseau", "Internet"]
 tags: ["principes fondamentaux de la mise en réseau", "Modèle OSI", "topologies de réseaux", "types de réseaux", "encapsulation des données", "couches du réseau", "topologie du maillage", "topologie en étoile", "topologie du bus", "topologie en anneau", "topologie hybride", "réseau peer-to-peer", "réseau client-serveur", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hyperviseur", "liens satellites", "DSL", "internet par câble", "ligne louée", "métro-optique"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ Un **réseau de stockage (SAN)** est un réseau spécialisé conçu à des fins 
 ### Encapsulation de routage générique multipoint (mGRE)
 
 **L'encapsulation générique multipoint (mGRE)** est une technique utilisée pour créer des réseaux privés virtuels (VPN) en encapsulant des paquets de données et en les envoyant sur un réseau multipoint. Elle permet une communication efficace entre plusieurs sites ou points d'extrémité.
+
+### Vérifier ce que protège un tunnel GRE (objectifs 1.4 et 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+Selon le relevé du laboratoire, la succursale atteint le concentrateur par le réseau sous-jacent. Le concentrateur désencapsule un paquet GRE d’essai et le transmet au sous-réseau de test. Les deux passerelles signalent l’absence d’association de sécurité IPsec pour ce trafic, alors que la politique exige le chiffrement IPsec.
+
+Consignez la réussite du transfert de test. L’exigence de chiffrement reste insatisfaite. Après la modification approuvée, vérifiez l’association, ses sélecteurs de trafic et l’évolution des compteurs de paquets protégés pendant le même test. GRE encapsule les paquets. Le chiffrement relève d’un mécanisme distinct.
+
+[En-tête GRE et charge utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associations de sécurité IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Concepts de réseaux virtuels
 

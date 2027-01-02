@@ -56,6 +56,8 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 [ਵਰਚੁਅਲ ਸਵਿੱਚ ਉੱਤੇ ਬੇਮੇਲ VLAN ਲੱਭੋ](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[ਜਾਂਚੋ ਕਿ GRE ਟਨਲ ਕੀ ਸੁਰੱਖਿਆ ਦਿੰਦੀ ਹੈ (ਉਦੇਸ਼ 1.4 ਅਤੇ 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [ਕੇਬਲ, ਕਨੈਕਟਰ ਅਤੇ IP ਐਡਰੈਸਿੰਗ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ਕਬਲ-ਕਨਕਟਰ-ਅਤ-ip-ਐਡਰਸਗ}
 
 - ਵੱਖ-ਵੱਖ ਕੇਬਲ ਕਿਸਮਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਢੁਕਵੀਂ ਵਰਤੋਂ ਦਾ ਸੰਖੇਪ

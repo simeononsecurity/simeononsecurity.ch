@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: śledzenie pakietów OSI i sieci wirtualne"
+title: "CompTIA Network+ N10-009: śledzenie pakietów OSI i weryfikacja tuneli"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Rozpoznaj problem na przełączniku wirtualnym z użyciem danych VLAN. Prześledź ICMP i HTTP przez router, sprawdź przywrócenie łącza i porównaj nowoczesne projekty sieci przed egzaminem N10-009."
+description: "Śledź pakiety w sieciach VLAN i wirtualnych. Sprawdź przekazywanie GRE i ochronę IPsec na potrzeby N10-009."
 genre: ["Technologia", "Tworzenie sieci", "Infrastruktura IT", "Architektura sieci", "Informatyka", "Transmisja danych", "Technologia informacyjna", "Bezpieczeństwo sieci", "Zarządzanie siecią", "Internet"]
 tags: ["podstawy sieci", "Model OSI", "topologie sieci", "typy sieci", "enkapsulacja danych", "warstwy sieci", "Topologia siatki", "topologia gwiazdy", "topologia magistrali", "topologia pierścienia", "topologia hybrydowa", "sieć peer-to-peer", "sieć klient-serwer", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hiperwizor", "łącza satelitarne", "DSL", "internet kablowy", "linia dzierżawiona", "metro-optyczny"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ Sieć **klient-serwer** obejmuje klientów, którzy żądają usług lub zasobó
 ### Enkapsulacja wielopunktowa mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** to technika wykorzystywana do tworzenia wirtualnych sieci prywatnych (VPN) poprzez enkapsulację pakietów danych i wysyłanie ich przez sieć wielopunktową. Umożliwia ona wydajną komunikację między wieloma lokalizacjami lub punktami końcowymi.
+
+### Sprawdź, co chroni tunel GRE (cele 1.4 i 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+Według zapisu z laboratorium oddział osiąga węzeł centralny przez sieć bazową. Węzeł usuwa enkapsulację GRE z pakietu testowego i przekazuje go do podsieci testowej. Obie bramy zgłaszają brak asocjacji bezpieczeństwa IPsec dla tego ruchu, choć polityka wymaga szyfrowania IPsec.
+
+Zapisz, że przekazanie pakietu testowego się powiodło. Wymóg szyfrowania pozostaje niespełniony. Po zatwierdzonej zmianie sprawdź asocjację, selektory ruchu i zmiany liczników chronionych pakietów podczas tego samego testu. GRE zapewnia enkapsulację. Szyfrowanie wymaga oddzielnego mechanizmu.
+
+[Nagłówek GRE i ładunek](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asocjacje bezpieczeństwa IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Koncepcje sieci wirtualnych
 

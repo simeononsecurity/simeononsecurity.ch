@@ -56,6 +56,8 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 [Localitza una assignació de VLAN incorrecta](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Comprova què protegeix un túnel GRE (objectius 1.4 i 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-connectors-i-adreçament-ip}
 
 - Visió general dels diferents tipus de cable i del seu ús adequat

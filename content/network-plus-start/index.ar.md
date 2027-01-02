@@ -56,6 +56,8 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 [حدّد تعيين VLAN غير المطابق على محوّل افتراضي](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[تحقّق مما يحميه نفق GRE (الهدفان 1.4 و1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [الكابلات والموصلات وعنونة IP (بالإنجليزية)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#الكابلات-والموصلات-وعنونة-ip}
 
 - نظرة عامة على أنواع الكابلات المختلفة واستخداماتها المناسبة

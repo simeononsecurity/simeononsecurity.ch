@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: urmărirea pachetelor OSI și rețele virtuale"
+title: "CompTIA Network+ N10-009: urmărirea pachetelor OSI și verificarea tunelurilor"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostichează o cale pe comutatorul virtual folosind dovezi despre VLAN. Urmărește ICMP și HTTP printr-un router, verifică restabilirea unei legături și compară proiecte de rețea pentru N10-009."
+description: "Urmărește pachete prin VLAN-uri și rețele virtuale. Verifică retransmiterea GRE și protecția IPsec pentru N10-009."
 genre: ["Tehnologie", "Rețea", "Infrastructura IT", "Arhitectura de rețea", "Informatică", "Comunicarea datelor", "Tehnologia informației", "Securitatea rețelelor", "Managementul rețelei", "Internet"]
 tags: ["fundamentele rețelelor", "Modelul OSI", "topologii de rețea", "tipuri de rețele", "încapsularea datelor", "straturi de rețea", "topologie de plasă", "topologie în stea", "topologie bus", "topologie în inel", "topologie hibridă", "rețea peer-to-peer", "rețea client-server", "LAN", "MAN", "WAN", "WLAN", "PAN", "CAN", "SAN", "SDWAN", "MPLS", "mGRE", "vSwitch", "vNIC", "NFV", "hipervizor", "legături prin satelit", "DSL", "internet prin cablu", "linie închiriată", "metro-optic"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -141,6 +141,14 @@ O **rețea de stocare (SAN)** este o rețea specializată concepută în scopuri
 ### Încapsulare multipunct prin mGRE {#multipoint-generic-routing-encapsulation-mgre}
 
 **Multipoint Generic Routing Encapsulation (mGRE)** este o tehnică utilizată pentru a crea rețele private virtuale (VPN) prin încapsularea pachetelor de date și trimiterea lor printr-o rețea multipunct. Aceasta permite o comunicare eficientă între mai multe site-uri sau puncte finale.
+
+### Verifică ce protejează un tunel GRE (obiectivele 1.4 și 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+În înregistrarea laboratorului, sucursala ajunge la nodul central prin rețeaua de bază. Nodul central decapsulează un pachet GRE de test și îl trimite către subrețeaua de test. Ambele porți de acces raportează lipsa unei asocieri de securitate IPsec pentru acel trafic, deși politica cere criptare IPsec.
+
+Înregistrează retransmiterea reușită a pachetului de test. Cerința de criptare rămâne neîndeplinită. După schimbarea aprobată, verifică asocierea, selectorii de trafic și variația contoarelor de pachete protejate în același test. GRE asigură încapsularea. Criptarea necesită un mecanism separat.
+
+[Antetul GRE și datele utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asocieri de securitate IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Concepte de rețea virtuală
 

@@ -56,6 +56,8 @@ coverCaption: "Укрепите свою карьеру в сетях"
 
 [Найдите ошибочное назначение VLAN](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Проверьте, что защищает туннель GRE (цели 1.4 и 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Кабели, разъёмы и IP-адресация (на английском)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#кабели-разъёмы-и-ip-адресация}
 
 - Обзор различных типов кабелей и их правильного использования

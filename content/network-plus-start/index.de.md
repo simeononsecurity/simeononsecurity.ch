@@ -56,6 +56,8 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 
 [Eine falsche VLAN-Zuweisung am virtuellen Switch finden](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#find-virtual-switch-vlan-mismatch)
 
+[Prüfe, was ein GRE-Tunnel schützt (Ziele 1.4 und 1.8)](/network-plus/networking-fundamentals-osi-model-topologies-network-types/#verify-gre-forwarding-and-ipsec-protection)
+
 ### [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabel-steckverbinder-und-ip-adressierung}
 
 - Überblick über Kabeltypen und ihren passenden Einsatz

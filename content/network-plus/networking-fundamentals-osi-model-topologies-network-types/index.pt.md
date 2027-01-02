@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: rastreamento de pacotes OSI e redes virtuais"
+title: "CompTIA Network+ N10-009: rastreamento de pacotes OSI e verificação de túneis"
 date: 2023-07-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
-description: "Diagnostique um caminho no comutador virtual com evidências de VLAN. Rastreie ICMP e HTTP em um roteador, comprove a recuperação do enlace e escolha projetos de rede para a prova N10-009."
+description: "Rastreie pacotes em VLANs e redes virtuais. Verifique o encaminhamento GRE e a proteção IPsec para N10-009."
 genre: ["CompTIA Network+", "N10-009", "Redes de computadores", "Curso de certificação"]
 tags: ["CompTIA Network+", "N10-009", "Rastreamento de pacotes no modelo OSI e projeto de redes", "Laboratório de redes", "Diagnóstico de redes", "Preparação para a prova"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -137,6 +137,14 @@ A **comutação de rótulos multiprotocolo (MPLS)** encaminha tráfego por rótu
 ### Encapsulamento de roteamento genérico multiponto (mGRE)
 
 O **mGRE** encapsula pacotes e permite usar uma interface de túnel para vários pontos remotos. Em redes privadas que exigem confidencialidade, proteja o tráfego com uma camada de criptografia adequada.
+
+### Verifique o que um túnel GRE protege (objetivos 1.4 e 1.8) {#verify-gre-forwarding-and-ipsec-protection}
+
+No registro de laboratório, a filial alcança o concentrador pela rede subjacente. O concentrador desencapsula um pacote GRE de teste e o encaminha à sub-rede de testes. Os dois gateways informam que não há associação de segurança IPsec para esse tráfego, embora a política exija criptografia IPsec.
+
+Registre que o encaminhamento de teste funcionou. O requisito de criptografia continua pendente. Após a mudança aprovada, verifique a associação, os seletores de tráfego e a variação dos contadores de pacotes protegidos durante o mesmo teste. GRE encapsula pacotes. A criptografia exige um mecanismo separado.
+
+[Cabeçalho GRE e carga útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associações de segurança IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
 ## Conceitos de redes virtuais
 
