@@ -137,7 +137,7 @@ Il ciclo di vita documentato porta una rivendicazione attraverso un insieme fiss
 
 I worker guidano la board tramite un **toolset `kanban_*`** dedicato, non eseguendo `hermes kanban` da shell. Il riepilogo di completamento di un worker è un'autodichiarazione, non un fatto verificato. Per qualsiasi cosa con effetti collaterali, come file scritti o upload, l'orchestratore o una corsia di revisione ricontrolla l'output in modo indipendente prima che il lavoro sia definitivo. Il [riferimento Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documenta la board, il ciclo di vita e il toolset.
 
-## Quando Hermes batte un agente CLI per progetto
+## Quando Hermes Agent batte un agente CLI per progetto {#quando-hermes-batte-un-agente-cli-per-progetto}
 
 **Un agente di coding CLI per progetto è limitato a un repository per una sessione.** È lo strumento giusto per modifiche mirate dentro un checkout. Hermes aggiunge persistenza, pianificazione, messaggistica e coordinamento multi-agente, al costo di più configurazione. Scegli in base alla forma del lavoro, non al marchio.
 

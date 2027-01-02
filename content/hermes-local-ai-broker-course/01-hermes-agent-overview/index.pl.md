@@ -137,7 +137,7 @@ Udokumentowany cykl życia przeprowadza roszczenie przez stały zestaw stanów:
 
 Pracownicy sterują tablicą przez dedykowany **zestaw narzędzi `kanban_*`**, a nie przez wywoływanie `hermes kanban` w powłoce. Podsumowanie ukończenia pracownika to samoopis, nie zweryfikowany fakt. W przypadku wszystkiego ze skutkami ubocznymi, takimi jak zapisane pliki lub przesłane dane, orkiestrator lub ścieżka recenzenta niezależnie sprawdza wynik, zanim praca zostanie uznana za ostateczną. [Dokumentacja referencyjna kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) opisuje tablicę, cykl życia i zestaw narzędzi.
 
-## Kiedy Hermes wygrywa z agentem CLI dla pojedynczego projektu
+## Kiedy Hermes Agent wygrywa z agentem CLI dla pojedynczego projektu {#kiedy-hermes-wygrywa-z-agentem-cli-dla-pojedynczego-projektu}
 
 **Agent kodujący CLI dla pojedynczego projektu jest ograniczony do jednego repozytorium na jedną sesję.** To właściwe narzędzie do skupionych edycji w kopii roboczej. Hermes dodaje trwałość, harmonogramy, komunikację i koordynację wielu agentów, kosztem większej konfiguracji. Wybieraj według kształtu pracy, nie według marki.
 

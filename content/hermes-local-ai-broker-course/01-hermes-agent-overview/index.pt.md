@@ -137,7 +137,7 @@ O ciclo de vida documentado move uma reivindicação por um conjunto fixo de est
 
 Workers conduzem o quadro por um **conjunto de ferramentas `kanban_*`** dedicado, não executando `hermes kanban` no shell. O resumo de conclusão de um worker é um autorrelato, não um fato verificado. Para qualquer coisa com efeitos colaterais, como arquivos escritos ou uploads, o orquestrador ou uma faixa de revisão verifica a saída de forma independente antes que o trabalho seja final. A [referência do Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documenta o quadro, o ciclo de vida e o conjunto de ferramentas.
 
-## Quando o Hermes supera um agente CLI por projeto
+## Quando o Hermes Agent supera um agente CLI por projeto {#quando-o-hermes-supera-um-agente-cli-por-projeto}
 
 **Um agente de codificação CLI por projeto tem escopo de um repositório por uma sessão.** É a ferramenta certa para edições focadas dentro de um checkout. O Hermes adiciona persistência, agendamento, mensagens e coordenação multiagente, ao custo de mais configuração. Escolha pela forma do trabalho, não pela marca.
 

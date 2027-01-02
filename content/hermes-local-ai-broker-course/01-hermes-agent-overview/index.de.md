@@ -137,7 +137,7 @@ Der dokumentierte Lebenszyklus führt eine Beanspruchung durch eine feste Menge 
 
 Worker steuern das Board über ein eigenes **`kanban_*`-Werkzeugset**, nicht durch Aufrufe von `hermes kanban` in der Shell. Die Abschlusszusammenfassung eines Workers ist eine Selbstauskunft, kein geprüfter Fakt. Bei allem mit Nebenwirkungen, etwa geschriebenen Dateien oder Uploads, prüft der Orchestrator oder eine Review-Spur die Ausgabe unabhängig nach, bevor die Arbeit gilt. Die [Kanban-Referenz](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) dokumentiert Board, Lebenszyklus und Werkzeugset.
 
-## Wann Hermes einen projektbezogenen CLI-Agenten schlägt
+## Wann Hermes Agent einen projektbezogenen CLI-Agenten schlägt {#wann-hermes-einen-projektbezogenen-cli-agenten-schlägt}
 
 **Ein projektbezogener CLI-Coding-Agent ist auf ein Repository für eine Sitzung begrenzt.** Er ist das richtige Werkzeug für gezielte Änderungen in einem Checkout. Hermes ergänzt Persistenz, Zeitplanung, Messaging und Multi-Agent-Koordination, zum Preis von mehr Einrichtung. Wähle nach der Form der Arbeit, nicht nach der Marke.
 

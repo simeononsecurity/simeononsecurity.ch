@@ -137,7 +137,7 @@ Ciclul de viață documentat mută o revendicare printr-un set fix de stări:
 
 Workerii conduc board-ul printr-un **set de instrumente `kanban_*`** dedicat, nu prin apeluri shell la `hermes kanban`. Rezumatul de finalizare al unui worker este o autodeclarare, nu un fapt verificat. Pentru orice cu efecte secundare, precum fișiere scrise sau încărcări, orchestratorul sau o linie de revizuire reverifică independent rezultatul înainte ca lucrarea să fie finală. [Referința Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documentează board-ul, ciclul de viață și setul de instrumente.
 
-## Când Hermes depășește un agent CLI per proiect
+## Când Hermes Agent depășește un agent CLI per proiect {#când-hermes-depășește-un-agent-cli-per-proiect}
 
 **Un agent de codare CLI per proiect este limitat la un singur depozit pentru o singură sesiune.** Este instrumentul potrivit pentru editări focalizate într-un checkout. Hermes adaugă persistență, programare, mesagerie și coordonare între agenți, cu costul unei configurări mai mari. Alegeți după forma lucrării, nu după marcă.
 

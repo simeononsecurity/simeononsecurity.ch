@@ -137,7 +137,7 @@ De gedocumenteerde levenscyclus brengt een claim door een vaste set toestanden:
 
 Workers besturen het bord via een toegewijde **`kanban_*`-toolset**, niet door `hermes kanban` via de shell aan te roepen. De voltooiingssamenvatting van een worker is een zelfrapportage, geen geverifieerd feit. Voor alles met neveneffecten, zoals geschreven bestanden of uploads, controleert de orchestrator of een reviewbaan de uitvoer onafhankelijk opnieuw voordat het werk definitief is. De [Kanban-referentie](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documenteert het bord, de levenscyclus en de toolset.
 
-## Wanneer Hermes beter is dan een CLI-agent per project
+## Wanneer Hermes Agent beter is dan een CLI-agent per project {#wanneer-hermes-beter-is-dan-een-cli-agent-per-project}
 
 **Een CLI-codeeragent per project is beperkt tot één repository voor één sessie.** Het is het juiste instrument voor gerichte bewerkingen binnen een checkout. Hermes voegt persistentie, planning, berichtbezorging en multi-agent-coördinatie toe, tegen de prijs van meer installatie. Kies op basis van de vorm van het werk, niet op basis van het merk.
 

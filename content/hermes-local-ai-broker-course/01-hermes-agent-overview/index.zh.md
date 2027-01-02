@@ -137,7 +137,7 @@ researcher chat
 
 工作者通过专用 **`kanban_*` 工具集**驱动看板，而不是通过 shell 调用 `hermes kanban`。工作者的完成摘要是自我报告，不是已验证事实。对于有副作用的事情，例如写入文件或上传，编排器或审查通道会在工作最终确定前独立复查输出。[看板参考](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban)记录了看板、生命周期和工具集。
 
-## Hermes 何时优于按项目的 CLI 代理
+## Hermes Agent 何时优于按项目的 CLI 代理 {#hermes-何时优于按项目的-cli-代理}
 
 **按项目的 CLI 编码代理限定在一个仓库、一个会话。** 它是检出目录内专注编辑的正确工具。Hermes 增加持久化、调度、消息和多代理协调，代价是更多配置。按工作形态选择，而不按品牌。
 

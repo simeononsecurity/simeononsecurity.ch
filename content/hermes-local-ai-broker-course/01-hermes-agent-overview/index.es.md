@@ -137,7 +137,7 @@ El ciclo de vida documentado mueve una reserva por un conjunto fijo de estados:
 
 Los trabajadores dirigen el tablero mediante un **conjunto de herramientas `kanban_*`** dedicado, no invocando `hermes kanban` desde la shell. El resumen de finalización de un trabajador es una autodeclaración, no un hecho verificado. Para cualquier cosa con efectos secundarios, como archivos escritos o cargas, el orquestador o un carril de revisión vuelven a comprobar la salida de forma independiente antes de dar el trabajo por definitivo. La [referencia de Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documenta el tablero, el ciclo de vida y el conjunto de herramientas.
 
-## Cuándo Hermes supera a un agente CLI por proyecto
+## Cuándo Hermes Agent supera a un agente CLI por proyecto {#cuándo-hermes-supera-a-un-agente-cli-por-proyecto}
 
 **Un agente de programación CLI por proyecto está limitado a un repositorio para una sesión.** Es la herramienta adecuada para ediciones concretas dentro de una copia de trabajo. Hermes añade persistencia, programación, mensajería y coordinación multiagente, a cambio de más configuración. Elige según la forma del trabajo, no según la marca.
 

@@ -137,7 +137,7 @@ El cicle de vida documentat mou una reclamació per un conjunt fix d'estats:
 
 Els treballadors mouen el tauler amb un **conjunt d'eines `kanban_*`** dedicat, no cridant `hermes kanban` per shell. El resum de finalització d'un treballador és una autodeclaració, no un fet verificat. Per a qualsevol cosa amb efectes secundaris, com fitxers escrits o càrregues, l'orquestrador o un carril revisor torna a comprovar la sortida de manera independent abans que el treball sigui definitiu. La [referència de Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documenta el tauler, el cicle de vida i el conjunt d'eines.
 
-## Quan Hermes supera un agent CLI per projecte
+## Quan Hermes Agent supera un agent CLI per projecte {#quan-hermes-supera-un-agent-cli-per-projecte}
 
 **Un agent de codi CLI per projecte està limitat a un repositori durant una sessió.** És l'eina adequada per a edicions concretes dins d'una còpia de treball. Hermes afegeix persistència, planificació, missatgeria i coordinació multiagent, a canvi de més configuració. Trieu per la forma del treball, no per la marca.
 

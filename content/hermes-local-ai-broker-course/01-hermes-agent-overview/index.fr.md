@@ -137,7 +137,7 @@ Le cycle de vie documenté fait passer une réservation par un ensemble fixe d'�
 
 Les workers pilotent le tableau via un **ensemble d'outils `kanban_*`** dédié, pas en appelant `hermes kanban` en shell. Le résumé d'achèvement d'un worker est une auto-déclaration, pas un fait vérifié. Pour tout ce qui a des effets de bord, comme des fichiers écrits ou des téléversements, l'orchestrateur ou une voie de réviseur revérifie la sortie indépendamment avant que le travail soit final. La [référence Kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) documente le tableau, le cycle de vie et l'ensemble d'outils.
 
-## Quand Hermes surpasse un agent CLI par projet
+## Quand Hermes Agent surpasse un agent CLI par projet {#quand-hermes-surpasse-un-agent-cli-par-projet}
 
 **Un agent de codage CLI par projet est limité à un dépôt pour une session.** C'est le bon outil pour des modifications ciblées dans une copie de travail. Hermes ajoute la persistance, la planification, la messagerie et la coordination multi-agents, au prix d'une configuration plus lourde. Choisissez selon la forme du travail, pas selon la marque.
 
