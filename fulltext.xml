@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://it.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>it</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://it.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Backup e ripristino di Headscale su un server sostitutivo</title><link>https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>Esegui il backup di Headscale con SQLite, ripristinalo su un host isolato e verifica connessioni, DNS e rotte.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Il tuo server Headscale si guasta. I dispositivi registrati si riconnetteranno dopo il trasferimento del backup di SQLite su un altro server? Ripristina insieme il database, la configurazione e le chiavi del server. Poi riattiva l’URL di controllo originale su un server sostitutivo isolato e verifica i dispositivi rispetto ai risultati di riferimento.
+Questa esercitazione di backup e ripristino di Headscale ti dà un tempo di ripristino, l’elenco delle verifiche superate dal server sostitutivo e l’esito del ritorno al server originale. Usa dati di laboratorio e client di laboratorio già registrati per tenere l’esercitazione fuori dalla tailnet di produzione.
+Prepara l’esercitazione di ripristino # Usa due server Linux o macchine virtuali con la stessa versione di Headscale, un nome host di controllo riservato al laboratorio e un certificato TLS attendibile per quel nome. Se intendi conservare la proprietà numerica dei file, usa gli stessi ID utente e gruppo per il servizio sui due server. Annota la versione e il tipo di installazione. I comandi qui sotto presuppongono un pacchetto Linux standard con systemd. Se usi contenitori, arresta il contenitore di Headscale e salva la configurazione e i dati montati sul server. Requisiti di installazione di Headscale Tieni entrambi i server, i client, il router di sottorete e il servizio di prova in un laboratorio isolato. Colloca il servizio di prova su una sottorete priva di accesso diretto dai client. Limita l’accesso all’infrastruttura esterna. Usa un relay di laboratorio se serve alla topologia. Registra prima i due client di prova e il router di sottorete sul server di origine. Mantieni intatto il loro stato locale di Tailscale per tutta l’esercitazione.
+Prima di arrestare il server di origine, annota l’ID e l’indirizzo IP nella tailnet di ogni nodo, il nome MagicDNS di un nodo corrispondente e una rotta di sottorete approvata. Verifica che un client raggiunga il servizio in ascolto e che all’altro venga negato l’accesso. Dal client a cui è stato negato l’accesso, verifica l’esito di una prova separata consentita verso lo stesso server applicativo attraverso il router, per esempio una richiesta a una seconda porta. Ripeti tutte e tre le prove dopo la commutazione e dopo il ritorno al server originale.
+Salva SQLite e l’identità del server # Conserva insieme i componenti dello stesso backup. Individua i percorsi nella configurazione dell’installazione in uso prima di creare l’archivio.
+Cosa includere Cosa …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Come recuperare file da un’unità USB difettosa con GNU ddrescue</title><link>https://it.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>Recupera file da un’unità USB difettosa su Linux. Riprendi la creazione di un’immagine con GNU ddrescue usando un file di mappa e verifica i file recuperati.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>La tua unità USB restituisce errori di lettura anche se Linux mostra ancora la capacità prevista? Se l’unità rimane connessa, crea un’immagine dell’intera unità con GNU ddrescue. Salva l’immagine del disco (una copia dell’intero dispositivo) e il file di mappa (un registro dell’avanzamento della copia) su un’altra unità fisica.
+Riprendi la copia con il file di mappa e recupera i file dall’immagine. Se perdere i file sarebbe inaccettabile, fermati e rivolgiti a un servizio professionale di recupero dati.
+L’esercizio usa un’immagine di 16 MiB con due file noti. Copierai il primo MiB, riprenderai la copia con lo stesso file di mappa e verificherai i file recuperati confrontando le somme di controllo SHA-256 con quelle originali.
+Decidi se fermarti # Fermati e contatta un servizio professionale di recupero dati se non hai una copia di sicurezza e perdere i file sarebbe inaccettabile. Fai lo stesso se il connettore è danneggiato, l’unità si scalda più del normale, Linux indica una capacità errata o il dispositivo si disconnette ripetutamente. Scollega l’unità dopo aver interrotto la creazione dell’immagine. Evita di ricollegarla o di tentare di ripararla più volte.
+Prova un primo passaggio di copia se l’unità USB resta connessa, mostra la capacità prevista e accetti il rischio di perdere i dati. Lascia l’origine smontata. Non formattare l’unità difettosa, non riparare il suo file system e non salvarci nulla. Consulta le indicazioni di sicurezza di GNU ddrescue .
+Esercitati con un’immagine di prova # Apri un terminale su Debian o Ubuntu con privilegi di amministratore per installare gli strumenti dell’esercizio. Il pacchetto si chiama gddrescue e il comando per creare l’immagine è ddrescue.
+sudo apt install gddrescue dosfstools mtools Crea l’origine e registra le somme di controllo # Apri una nuova shell per l’esercizio. Dopo aver creato la directory temporanea, esegui tutti i comandi dell’esercizio con il tuo utente abituale, su file normali. Il file system FAT comincia all’inizio dell’immagine. Non serve quindi una tabella delle partizioni né montare l’immagine.
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: Copia il primo MiB e riprendi la copia # Il …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Come verificare la memoria ECC su Linux</title><link>https://it.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>Verifica se l’ECC è attivo su Linux. Controlla l’hardware, il firmware e i contatori degli errori di memoria.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per verificare se la memoria ECC è attiva su Linux, controlla la combinazione di componenti, verifica la modalità di memoria attiva nel firmware e cerca le segnalazioni di errori di memoria sull’host. Un contatore leggibile a zero indica che il sistema non ha registrato errori di quel tipo per quel controller nel periodo di conteggio. Se mancano i contatori, la segnalazione su Linux resta da verificare.
+Esegui i controlli sull’host fisico del tuo laboratorio domestico o sul dispositivo di archiviazione collegato alla rete (NAS). Una macchina virtuale vede l’hardware e la telemetria che il suo hypervisor mette a disposizione. La guida alla memoria ECC spiega come la correzione degli errori protegge i dati.
+Controlla l’hardware e il firmware # Confronta con la documentazione del produttore i modelli esatti di processore e scheda madre o NAS e i codici dei moduli di memoria installati. Verifica il tipo di modulo supportato e quali slot devono essere occupati. Cerca una conferma esplicita del supporto ECC a livello di sistema per la combinazione di processore e memoria. L’ECC integrato nella DDR5 opera all’interno di ogni chip DRAM e lascia fuori dalla sua copertura il collegamento al controller di memoria. Spiegazione di Kingston sull’ECC integrato nei chip DDR5 Nel BIOS o UEFI, controlla la modalità di memoria attiva se il produttore la mostra. Annota la versione del firmware e l’impostazione esatta visualizzata. Se la scheda mostra solo Auto, consulta la descrizione del produttore per la tua configurazione. Una voce nell’inventario non basta per stabilire l’impostazione attiva.
+Usa dmidecode per leggere SMBIOS, l’inventario hardware fornito dal firmware. Il tipo 16 descrive l’insieme fisico della memoria. Il tipo 17 descrive i dispositivi di memoria installati. Leggi il codice del modulo in ogni slot occupato e confronta la larghezza dei dati (Data Width) con la larghezza totale (Total Width) quando entrambe sono disponibili.
+sudo dmidecode --type 16 sudo dmidecode --type 17 Nel tipo 16, un tipo di correzione degli errori (Error Correction Type) pari a Multi-bit ECC indica che il firmware segnala il supporto ECC multibit per l’insieme. Una larghezza totale maggiore della larghezza dei dati è un altro indizio. Prima di trarre conclusioni, conferma la modalità configurata con dati del firmware o del driver. Specifica SMBIOS, tipi 16 e 17 Leggi i dati sugli errori di memoria in Linux # In Linux, EDAC indica il rilevamento e la correzione degli errori. Un …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>GPResult: diagnosticare un criterio di gruppo di Windows mancante</title><link>https://it.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>Usa GPResult per trovare i GPO di Windows mancanti o negati e capire quale GPO determina un'impostazione.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Perché un’impostazione di Windows non è arrivata all’utente o al computer previsto? GPResult mostra il set di criteri risultante (RSoP) per un account o dispositivo specifico. Usa il report HTML per capire se un oggetto Criteri di gruppo (GPO) è assente, è stato negato oppure è stato applicato ma un altro criterio ha determinato l’impostazione.
+Dove eseguirlo. Usa il prompt dei comandi sul dispositivo interessato con Windows 11 o Windows Server, aggiunto a un dominio Active Directory. Cosa serve. Individua il GPO e l’impostazione previsti. Usa la sessione dell’utente interessato per i criteri utente e un prompt con privilegi elevati per i criteri computer. Tempo e difficoltà. Servono circa 5–10 minuti per ottenere e leggere il primo report. La lettura non richiede modifiche ai criteri di dominio. Genera il report sul computer interessato # Esegui il primo comando nella sessione dell’utente interessato per controllare i criteri utente. Per i criteri computer, esegui il secondo comando da un prompt dei comandi con privilegi elevati sullo stesso dispositivo.
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; Apri il file dalla cartella temporanea dell’account che ha eseguito il comando. Se il file esiste già, scegli un nome diverso per conservare il report precedente. Prima di confrontare i risultati, verifica l’utente o il computer indicato nel report e l’ora di elaborazione. Per un riepilogo testuale, usa gpresult /scope user /r o gpresult /scope computer /r nello stesso ambito. Il riferimento del comando GPResult elenca le opzioni del report e i dettagli per le singole piattaforme.
+In Windows ARM64, usa &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; al posto di gpresult con gli stessi argomenti. Se Windows Server Core rifiuta /h, usa il riepilogo /r e consulta il registro eventi come indicato sotto.
+Interpreta il risultato e scegli cosa controllare # Cosa mostra il report Cosa controllare Il GPO compare tra i criteri negati o filtrati Leggi il motivo. Controlla il filtro di sicurezza, il filtro WMI o se la sezione pertinente del GPO è disabilitata. Il GPO non compare in nessuno dei due elenchi Verifica l’unità organizzativa (OU) dell’account, i collegamenti abilitati, l’ereditarietà e gli eventi di elaborazione dei Criteri di gruppo. Il GPO è stato applicato, ma l’impostazione è diversa Cerca l’impostazione nel report e verifica quale GPO l’ha definita. Confronta l’ordine di precedenza nella Console Gestione Criteri …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>I criteri di gruppo non si applicano? Individua la causa con GPResult</title><link>https://it.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>GPResult rileva collegamenti GPO mancanti, blocchi del filtro di sicurezza e impostazioni di una GPO prioritaria.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Hai configurato un criterio computer in Active Directory, ma la postazione continua a usare la vecchia impostazione. Perché i criteri di gruppo non si applicano? Esegui GPResult sul computer interessato e verifica tre aspetti in ordine. La GPO rientra nell’ambito di applicazione? Il computer ha superato il filtro di sicurezza? Quale GPO prevale per l’impostazione?
+Al termine dell’esercitazione avrai sei rapporti HTML e un registro diagnostico che associa ogni modifica al suo esito. Per ripassare i collegamenti e l’ereditarietà, leggi la guida introduttiva agli oggetti Criteri di gruppo .
+Prepara un’unità organizzativa di prova e genera i rapporti # Usa un dominio Active Directory non di produzione, un’unità organizzativa (OU) di nome GPResult-Lab e una postazione Windows 11 Pro o Enterprise x64 chiamata LAB-PC01 e aggiunta al dominio. Inserisci l’account computer direttamente nell’OU di prova. Usa un account autorizzato a gestire le GPO di prova e i relativi collegamenti, oltre a disporre dell’accesso come amministratore locale sul client.
+Nella Console Gestione Criteri di gruppo (GPMC), crea due GPO senza collegamenti, LAB-GP-Target e LAB-GP-Override. In entrambe modifica Configurazione computer &amp;gt; Criteri &amp;gt; Modelli amministrativi &amp;gt; Sistema &amp;gt; Visualizza messaggi di stato altamente dettagliati. Imposta la GPO di destinazione su Abilitato e la seconda GPO su Disabilitato. Lascia attiva la configurazione computer in entrambe, mantieni il filtro di sicurezza predefinito e non aggiungere filtri WMI. Prima di iniziare, controlla Ereditarietà Criteri di gruppo nell’OU di prova per identificare eventuali GPO concorrenti. Microsoft documenta l’ impostazione per i messaggi di stato dettagliati .
+Su LAB-PC01 esegui i comandi seguenti in un Prompt dei comandi con privilegi elevati. Usa una nuova cartella locale per ogni esecuzione. Attendi che l’elaborazione del criterio computer abbia esito positivo prima di salvare il rapporto. Esegui i comandi uno alla volta. Fermati se la preparazione della cartella o l’aggiornamento dei criteri non riesce.
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html Apri il file HTML e verifica il nome del computer, l’ora dell’ultima elaborazione del criterio e il controller di dominio. Nei risultati del computer cerca il nome della GPO, poi l’impostazione del criterio e la relativa GPO vincente. …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cosa succederebbe se RSA venisse violato oggi?</title><link>https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Scopri cosa esporrebbe una violazione pratica di RSA, quali sessioni TLS manterrebbero la riservatezza e come ripristinare certificati, token e sistemi di firma.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Se qualcuno dimostrasse un metodo affidabile e accessibile per recuperare chiavi private RSA dalle normali chiavi pubbliche, due aspetti richiederebbero attenzione immediata. I dati registrati e protetti con il trasporto di chiavi RSA potrebbero diventare leggibili. I sistemi che si affidano alle firme RSA potrebbero accettare identità, token o aggiornamenti contraffatti. Le sessioni TLS precedenti che usavano Diffie-Hellman effimero manterrebbero la riservatezza contro il solo recupero delle chiavi RSA, supponendo che lo scambio resti sicuro e che i segreti di sessione siano rimasti privati. RFC 10015, trasporto di chiavi TLS obsoleto · RFC 9846, TLS 1.3 Questo è un incidente ipotetico. Nella valutazione del 3 dicembre 2026, il BSI tedesco non ha rilevato una minaccia immediata e diffusa per la crittografia normalmente distribuita, sulla base delle informazioni disponibili. La risposta qui descritta presuppone un metodo verificato in modo indipendente per recuperare chiavi private RSA a un costo rilevante per i sistemi interessati. Per capire come un computer quantistico potrebbe arrivare a questo punto, leggi la guida alla migrazione post-quantistica . Valutazione del BSI tedesco, dicembre 2026 Che cosa costituirebbe una violazione di RSA? # La prima decisione riguarda quali chiavi e operazioni sono compromesse dal risultato. Una chiave pubblica RSA contiene il modulo. Fattorizzare un modulo generato correttamente a un costo pratico permetterebbe di ricostruire le capacità della chiave privata, con effetti sulla cifratura RSA e sulle firme RSA per le dimensioni di chiave coinvolte. Un difetto in una libreria che gestisce una modalità di cifratura avrebbe una portata più limitata. La fuga di una chiave privata indica i sistemi che condividono quella chiave e la fiducia che essa delega. RFC 8017, cifratura e firme RSA · NIST SP 800-57 Parte 1, compromissione delle chiavi Risultato segnalato Cosa accertare prima di agire Prima risposta Esposizione di una chiave privata Dove vengono riutilizzate la stessa chiave e la relativa fiducia Sostituisci la chiave e rimuovi la fiducia interessata Difetto nella libreria o nel padding Quali versioni, operazioni e configurazioni sono esposte Applica la correzione, disabilita la modalità interessata e valuta l’esposizione della chiave Recupero pratico di chiavi private RSA Quali dimensioni e distribuzioni comuni di chiavi sono interessate e quale costo è previsto per ciascuna chiave Pianifica la rimozione delle …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cosa vede il tuo datore di lavoro in Microsoft 365: Teams, file e Copilot</title><link>https://it.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Scopri chi vede presenze in Teams, file di lavoro, chat eliminate e prompt di Copilot in Microsoft 365, e cosa cambia su un dispositivo gestito.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Il tuo datore di lavoro dispone di diversi modi per vedere attività e contenuti nel tuo account di lavoro Microsoft 365. L’organizzatore di una riunione Teams potrebbe vedere quando ti sei collegato. Chi ricopre un ruolo di reportistica assegnato potrebbe vedere il numero dei tuoi messaggi, mentre un responsabile delle indagini di conformità con le autorizzazioni necessarie potrebbe recuperare i messaggi conservati secondo un criterio di conservazione. Ogni vista risponde a uno scopo diverso e dipende da chi ha accesso, quali impostazioni si applicano e quali dati esistono ancora. Report sull’utilizzo di Microsoft 365 · Criteri di partecipazione alle riunioni di Teams · Microsoft Purview eDiscovery Chi vede cosa in Microsoft 365? # Parti dal ruolo della persona e dalla domanda a cui cerca di rispondere. Un responsabile che ha organizzato una riunione accede ai dati in qualità di organizzatore. Lo stesso responsabile ha bisogno di autorizzazioni separate per vedere report nominativi sull’utilizzo o cercare contenuti conservati.
+Funzionalità di Microsoft 365 Chi può accedervi in genere Cosa mostra Adoption Score (punteggio di adozione) Ruoli di amministratore e lettore idonei Adozione a livello di organizzazione e aggregati facoltativi per gruppo Report sull’utilizzo Ruoli di reportistica assegnati e ruoli di amministratore idonei Conteggi delle attività e date dell’ultima attività, con nomi nascosti per impostazione predefinita Presenze in Teams Organizzatore e co-organizzatori idonei Presenze e orari quando i criteri lo consentono Viva Insights Responsabili e dirigenti abilitati Modelli aggregati di collaborazione, soggetti a soglie di privacy Purview Audit Utenti autorizzati per l’audit Registrazioni degli eventi supportati Purview eDiscovery Investigatori autorizzati Contenuti ricercabili nell’ambito dell’indagine In caso di un episodio specifico, chiedi quale funzionalità ha prodotto il dato prima di trarre conclusioni da un conteggio, un timestamp o un risultato di ricerca.
+Come leggere attività e presenze di Teams # Adoption Score e report nominativi sull’utilizzo # Adoption Score riassume come un’organizzazione usa Microsoft 365. Microsoft supporta anche report facoltativi a livello di gruppo, ad esempio per reparto o area geografica. Il report Teams User Activity è un report distinto con conteggi per utente di messaggi nelle chat private, post e risposte nei canali, chiamate e riunioni. Panoramica di Adoption Score · Controlli della privacy di …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Crittografia post-quantistica e RSA: cosa migrare e cosa blocca ancora la distribuzione</title><link>https://it.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Confronta i rischi quantistici per RSA e AES, esamina le stime di attacco a RSA-2048 e pianifica una migrazione post-quantistica tenendo conto di TLS, del supporto dei fornitori e di FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>La crittografia post-quantistica (PQC) sostituisce gli algoritmi a chiave pubblica la cui matematica verrebbe compromessa da un computer quantistico sufficientemente capace. Il miglioramento della sicurezza deriva dal cambiamento del problema difficile. RSA si basa sulla difficoltà di scomporre un intero grande in fattori. ML-KEM, lo standard NIST per la negoziazione post-quantistica delle chiavi, si basa su un problema reticolare per il quale non è noto alcun attacco pratico ai parametri standardizzati. La moderna crittografia simmetrica, come AES, ha una funzione diversa e resta parte del progetto. Panoramica NIST sulla crittografia post-quantistica · Roadmap di transizione NIST RSA-2048 è vulnerabile in teoria. Al 3 dicembre 2026, non esiste una compromissione verificata pubblicamente di un modulo RSA-2048 generato correttamente. L’algoritmo quantistico esiste. Le dimostrazioni pubbliche dell’hardware sono ancora lontane dai calcoli con correzione degli errori necessari per un attacco completo. La ricerca assistita dall’AI ha ridotto alcune stime del lavoro necessario. Questi progressi meritano attenzione anche prima che esista l’hardware adatto. Roadmap di transizione NIST · Valutazione BSI di dicembre 2026 · Ricerca sui circuiti RSA-2048 assistita dall’AI Inizia dalle connessioni che trasportano informazioni che vale la pena rubare oggi e decifrare in seguito. Aggiorna la negoziazione delle chiavi su ogni tratto di rete pertinente, quindi migra autenticazione e firma lungo percorsi distinti. Per alcune distribuzioni esistono già standard e supporto software. Il problema emerge quando un’applicazione nasconde l’impostazione, un peer non riesce a negoziare il gruppo o il modulo FIPS 140-3 richiesto non dispone di un servizio approvato per l’operazione.
+Punti chiave # RSA e curve ellittiche condividono una vulnerabilità quantistica. Chiavi RSA più grandi aumentano il margine di sicurezza classico, ma mantengono il problema della fattorizzazione. L’algoritmo di Shor si applica anche ai problemi del logaritmo discreto alla base dei comuni schemi Diffie-Hellman e a curve ellittiche. Una futura compromissione di RSA-2048 richiederebbe comunque tempo. Le stime pubblicate per alcune macchine ipotetiche variano da ore a giorni, con grandi differenze nelle architetture e nelle risorse ipotizzate. AES affronta una minaccia quantistica diversa: un’accelerazione generica della ricerca delle chiavi. Una connessione sicura svolge più funzioni crittografiche. Una …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Installare RayScout su Orbic RC400L con accesso USB autorizzato</title><link>https://it.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Avvia la demo di RayScout o installa l'hub su un Orbic RC400L con accesso amministrativo USB autorizzato.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Installa RayScout copiando l’hub ARMv7 del progetto su un Orbic RC400L la cui sessione di debug USB esistente dispone già dell’accesso amministrativo. Avvia l’hub in primo piano e apri il pannello tramite inoltro USB. Su un Orbic standard o un dispositivo senza accesso amministrativo già configurato, inizia dalla demo desktop qui sotto. Vedrai la stessa interfaccia con osservazioni simulate.
+Questa guida si riferisce alla release v1.0.1. Gli eseguibili desktop sono programmi di installazione per i rispettivi sistemi operativi. Il file separato rayscout-linux-armv7 è il binario dell’hub usato qui. Il programma di installazione e il README del tag differiscono nelle opzioni di menu; inoltre, il programma di installazione di rete si affida a un percorso di accesso privilegiato al dispositivo. La procedura di copia diretta qui sotto usa la sessione USB esistente. È stata verificata rispetto al codice sorgente del tag. L’esecuzione sul dispositivo non è ancora stata verificata. Release RayScout v1.0.1 Controlla il dispositivo e scarica i file # Leggi l’etichetta hardware. Usa un Orbic RC400L con EFF Rayhunter funzionante. Un RC400LX dall’aspetto simile o un altro dispositivo supportato da Rayhunter richiede prove di compatibilità specifiche. Requisiti hardware di RayScout Esporta le registrazioni Rayhunter che ti servono e salvale lontano dall’hotspot. Carica il dispositivo e collegalo a un computer con un cavo USB che trasmetta dati e Android Debug Bridge (ADB). Controlli delle registrazioni EFF · Documentazione di Android Debug Bridge Scarica rayscout-linux-armv7 dalla release contrassegnata e rules.json dallo stesso tag . Calcola lo SHA-256 del binario con shasum -a 256 rayscout-linux-armv7 su macOS, sha256sum rayscout-linux-armv7 su Linux oppure Get-FileHash rayscout-linux-armv7 -Algorithm SHA256 in PowerShell. Confronta il valore completo con digest per l’asset ARMv7 nei metadati della release GitHub v1.0.1 . Una corrispondenza conferma che il download coincide con l’asset pubblicato. Copia e avvia l’hub tramite USB # Dal computer controlla la sessione USB. Per questa procedura collega solo l’Orbic. Continua quando ADB mostra il dispositivo previsto come device e la shell esistente restituisce uid=0. Se ADB mostra unauthorized o la shell restituisce un ID utente diverso, fermati prima di copiare i file. Documentazione di dispositivi e shell ADB adb devices -l adb shell id Nella cartella contenente i due file scaricati, salva quanto segue come config.json. …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Laboratorio privacy Orbic RC400L con Rayhunter, DagShell e RayScout</title><link>https://it.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Configura un laboratorio privacy con Orbic RC400L e prova le dashboard locali di Rayhunter, DagShell e RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un Orbic RC400L riunisce tre funzioni in un hotspot LTE tascabile. EFF Rayhunter segnala una segnalazione cellulare insolita. DagShell mostra interfacce, route e stato della connessione dell’hotspot. RayScout aggiunge osservazioni Wi-Fi e della cella servente e riepiloga gli avvisi di Rayhunter. Su un banco privato di test di penetrazione, le tre viste aiutano a documentare le tue apparecchiature e a capire quale livello ha prodotto un risultato.
+Inizia con un’unità preparata o con un accesso autorizzato già disponibile. Verifica un servizio alla volta e annota cosa funziona dopo un riavvio. Il manutentore di RayScout documenta il funzionamento insieme a Rayhunter e, facoltativamente, DagShell. La configurazione a tre strumenti descritta qui è stata confrontata con la documentazione e il codice sorgente dei progetti. Prestazioni e stabilità su una singola unità richiedono ancora una prova hardware. Documentazione RayScout v1.0.1 Tre strumenti e tre dashboard locali # Connettiti alla rete Wi-Fi privata dell’Orbic e inserisci l’indirizzo completo, schema e porta inclusi. Gli indirizzi seguenti presuppongono il gateway predefinito dell’hotspot e la porta predefinita di ciascun servizio.
+Strumento Dashboard Utilizzo EFF Rayhunter http://192.168.1.1:8080 Avvia o rivedi una registrazione cellulare, esamina le euristiche e scarica una cattura. DagShell https://192.168.1.1:8443/ Controlla uptime, interfacce hotspot, route e connessioni attive. RayScout http://192.168.1.1:8090 Visualizza osservazioni Wi-Fi e della cella servente, stato Rayhunter ed esporta una sessione locale. Rayhunter e RayScout pubblicano le dashboard tramite HTTP. DagShell usa HTTPS con un certificato locale. Un avviso del browser indica che il browser non ha stabilito fiducia nel certificato. Prima di fidarti della dashboard, verifica il certificato o l’autorità di certificazione nella documentazione di provisioning. Mantieni le interfacce amministrative su un collegamento di gestione privato. Documentazione EFF dell’interfaccia web · Accesso alla dashboard DagShell · Accesso alla dashboard RayScout Avvia un servizio alla volta # Inizia con Rayhunter. Controlla che l’etichetta hardware riporti RC400L. Inserisci una SIM compatibile per il monitoraggio cellulare. EFF dichiara che Rayhunter non richiede un piano a pagamento. Il normale uso dell’hotspot per Internet segue requisiti separati dell’operatore. Apri Rayhunter e verifica che ci sia una registrazione con un orario plausibile. Salva una …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout su Orbic RC400L: monitoraggio Wi-Fi e cellulare</title><link>https://it.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Scopri come RayScout combina le osservazioni Wi-Fi e cellulari di Orbic RC400L con gli avvisi di EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScout trasforma Orbic RC400L in una dashboard locale per osservare Wi-Fi e rete cellulare. Il progetto indipendente in Go di AnubisDarkwatch funziona accanto a EFF Rayhunter e acquisisce alcuni avvisi di Rayhunter. Il vantaggio principale è il contesto. Vedi l’ambiente wireless vicino e i risultati di Rayhunter nello stesso posto, poi apri Rayhunter per esaminare la registrazione cellulare originale. Progetto RayScout Se studi solo la sorveglianza cellulare, inizia con Rayhunter. Aggiungi RayScout quando le osservazioni Wi-Fi, le esportazioni con posizione o i sensori Bluetooth opzionali aiutano a rispondere a una domanda specifica. Questa panoramica riguarda RayScout versione 1.0.1, pubblicata il 2 dicembre 2026. Le funzioni descritte provengono dal codice sorgente etichettato e dalla documentazione del progetto. RayScout 1.0.1 Cosa rileva RayScout # Ingresso RC400L standard Cosa aspettarsi Wi-Fi Sì Osservazioni dei punti di accesso a 2,4 e 5 GHz, con indicazioni sul produttore ricavate dai prefissi degli indirizzi MAC. Rete cellulare Sì Informazioni sulla cella fornite dal modem e un riepilogo separato degli avvisi di Rayhunter. Bluetooth Low Energy Aggiungi un sensore Il dispositivo complementare XIAO ESP32-S3 documentato invia osservazioni Bluetooth all’hub. GPS Aggiungi una fonte di posizione Un telefono o un dispositivo compatibile fornisce la posizione per la registrazione geografica. LoRa Aggiungi hardware compatibile Il ripetitore opzionale Wio-SX1262 invia avvisi via radio. RayScout usa gli strumenti di scansione Wi-Fi dell’hotspot e interroga periodicamente il modem per ottenere informazioni sulla cella. La scansione Wi-Fi può inviare il normale traffico di probe. Un ripetitore LoRa trasmette quando lo usi per gli avvisi. RC400L è un hotspot LTE. La capacità di RayScout di leggere campi cellulari più recenti non aggiunge una radio 5G all’Orbic. Documentazione RayScout contrassegnata · Manuale Orbic Speed 4G Perché mantenere Rayhunter installato # Rayhunter analizza la segnalazione cellulare propria dell’hotspot per individuare schemi associati ai simulatori di stazioni radio base. RayScout riepiloga alcuni risultati di Rayhunter e li affianca alle proprie osservazioni. Apri la registrazione originale in Rayhunter quando ti servono il nome dell’euristica, l’orario o la cattura. Un cambio di cella in RayScout e un avviso di Rayhunter sono prove diverse. Nessuno dei due identifica chi gestisce un trasmettitore nelle vicinanze. Introduzione a …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Benchmark NVIDIA RTX PRO Blackwell per l’IA in locale: da 16 a 96 GB</title><link>https://it.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Confronta cinque GPU RTX PRO Blackwell per chat in locale, generazione video e agenti di programmazione in esecuzione simultanea. Scopri in quali casi 24, 32, 48 e 96 GB di VRAM cambiano il risultato.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per una workstation dedicata alla chat in locale e alla generazione video, mi fermerei alla RTX PRO 4500 da 32 GB. La scheda da 24 GB gestiva già un modello da 27 miliardi di parametri con precisione a 4 bit. Quella da 32 GB ha ospitato la versione a 8 bit e ha completato tutti e nove i lavori di generazione video. Il passaggio a 48 GB non ha permesso di caricare altri modelli tra gli otto in prova, ma ha portato il numero di agenti di programmazione simultanei da nove a 16. Benchmark di Alex Ziskind La scelta dipende da cosa deve stare in memoria contemporaneamente. Per un solo utente, dimensiona la scheda in base al modello che usi o al rendering più impegnativo. Per un server condiviso, tieni conto sia dei pesi sia delle conversazioni. Un server di inferenza condivide tra gli utenti una sola copia dei pesi del modello. Ogni conversazione attiva richiede comunque memoria per il proprio prompt e la propria risposta.
+Quanta memoria serve a un agente di programmazione? # Un agente di programmazione legge file, richiama strumenti e riutilizza i risultati nei turni successivi. Ogni sessione aperta mantiene lo stato della conversazione nella memoria della GPU. Il test Agent Headroom ha riprodotto una sessione di programmazione registrata, comprese le chiamate agli strumenti, usando lo stesso modello da 9B sulle cinque schede. Ogni agente aveva spazio per un massimo di 64.000 token di contesto. Un agente veniva conteggiato solo se completava tutti i turni. Benchmark degli agenti Passando dalla scheda con meno memoria a quella con più memoria, la capacità totale è aumentata di sei volte e il numero di agenti gestiti è diventato 19 volte maggiore. Ogni scheda ospitava una sola copia del modello. La memoria libera dopo il caricamento del modello ospitava le sessioni aggiuntive. Le sessioni condividevano comunque le risorse di calcolo e la larghezza di banda della memoria. Ai rispettivi carichi di prova, ciascun agente sulla 4500 generava testo più rapidamente di un agente sulla 6000, ma la 6000 gestiva 29 agenti simultanei in più.
+Modello RTX PRO e VRAM Agenti che hanno completato tutti i turni Velocità di generazione per agente a quel carico 2000 · 16 GB 2 Dato non riportato 4000 · 24 GB 5 Dato non riportato 4500 · 32 GB 9 Circa 61 token/s 5000 · 48 GB 16 Dato non riportato 6000 Max-Q · 96 GB 38 Circa 19 token/s Sessioni completate con un solo modello da 9B condiviso e una finestra di contesto di 64K per agente.
+Perché gli utenti aspettano anche quando il modello …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Come eseguire un unico modello linguistico su 2 vecchi telefoni Android</title><link>https://it.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Collega due telefoni Android con PrivateLM, poi stima il tempo di caricamento con llama.cpp RPC e i token al secondo usando la banda misurata sui telefoni e la velocità di un collegamento Gigabit.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>2 vecchi telefoni Android possono eseguire insieme un unico modello linguistico. In PrivateLM, un telefono apre il file del modello e gestisce la chat. L’altro tiene in RAM una parte dei pesi ed esegue i calcoli con la propria CPU. Inizia con un modello piccolo che entri nella memoria del primo telefono. Invia lo stesso prompt con e senza il secondo telefono, poi controlla il tempo di risposta e la ripartizione della memoria. Se hai un portatile o un PC fisso di riserva, oppure un telefono che vuoi usare solo come schermo per la chat, leggi come assegnare un ruolo al vecchio hardware in una configurazione di IA privata .
+Prepara i 2 telefoni # Entrambi i telefoni devono eseguire una versione di Android 9 o successiva compilata per ARM a 64 bit. Scegli come coordinatore il telefono più veloce e con più memoria libera. Impedisci a entrambi i telefoni di entrare in standby durante la prima prova. I passaggi qui sotto seguono la versione Android di PrivateLM con supporto per i cluster e il relativo codice sorgente. Le misure di velocità riportate più avanti provengono da un altro progetto e si riferiscono ai dispositivi indicati. Versione di PrivateLM con supporto per i cluster · Requisiti di compilazione per Android Su entrambi i telefoni, scarica PrivateLM-1.0.7.apk dai file allegati alla versione indicata sopra. Apri il file e, se Android te lo chiede, autorizza l’app con cui l’hai aperto a installare il pacchetto. Revoca poi il permesso di installazione. Solo sul coordinatore, scarica qwen2.5-0.5b-instruct-q4_k_m.gguf da Qwen. GGUF è il formato del file del modello usato in questa prova. Il download è di 491 MB. Lascia spazio per il file scaricato e per la copia importata. Il telefono ausiliario riceve i pesi assegnati quando carichi il modello. File specifico del modello Qwen Collega entrambi i telefoni a una rete Wi-Fi privata su cui possano comunicare tra loro. Una volta completati i download, va bene un router di riserva senza collegamento a Internet, connesso solo ai dispositivi di prova. Il telefono ausiliario accetta connessioni RPC di llama.cpp senza autenticazione. Lascia spento il server HTTP opzionale e usa un prompt innocuo. Implementazione del ruolo ausiliario su Android Abbina il telefono ausiliario ed esegui il modello 2 volte # Su entrambi i telefoni, apri Settings (Impostazioni) e seleziona Phone cluster (Cluster di telefoni). Sul telefono di riserva scegli Worker (Telefono ausiliario). Se Android ti chiede di consentire l’uso della …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Come fare mining di NEB su Linux con una GPU NVIDIA e Suprnova</title><link>https://it.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Mina NEB su Linux con una GPU NVIDIA. Confronta indirizzi TLS, commissioni e soglie di pagamento di Suprnova, HeroMiners, 2Miners e LuckyPool.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Per fare mining di Neural Engine Byte (NEB) su Linux, fornisci a Suprminer il tuo indirizzo pubblico di ricezione NEB e collegati alla porta TLS 7806 di Suprnova per il mining in pool. Il primo riscontro utile è una share accettata dal pool e mostrata dal miner. Il secondo è la comparsa di un worker associato allo stesso indirizzo nel pool. Tre GeForce RTX 3070 hanno superato entrambe le verifiche nel nostro test di novembre 2026. Il test ha usato Suprminer v1.9.63 prima dell’aggiornamento di rete di dicembre. Guida alla configurazione di Suprnova Punti chiave # Fornisci al pool solo il tuo indirizzo pubblico di ricezione. Conserva il file cifrato del wallet e la password su un computer fidato. Verifica che ogni GPU selezionata abbia una share accettata e controlla il nome del worker su Suprnova. Confronta gli indirizzi dei pool NEB prima di scegliere un pool di riserva. Segui le ricompense dallo stato non confermato a quello pagabile prima di conteggiare i NEB spendibili. Prima di iniziare # Hardware e tempi. Questa guida usa Linux x86-64 e una NVIDIA RTX 3070. La versione del miner indicata supporta la serie GTX 16 e le serie RTX dalla 20 alla 50. Si consiglia un driver NVIDIA 610 o successivo. Con un driver funzionante, calcola circa 15–30 minuti per la configurazione, più il tempo necessario per le share e il pagamento. Ti servono l’accesso a una shell e directory in cui il tuo utente abbia i permessi di scrittura. Esegui il miner come utente senza privilegi amministrativi. Wallet e software. Il progetto NEB fornisce il wallet. Suprnova distribuisce Suprminer separatamente. Salva i due download in directory diverse per tenere separati i rispettivi file delle somme di controllo. Versione del wallet NEB · Versione di Suprminer usata qui sotto Selezione delle schede. Esegui nvidia-smi -L e annota l’UUID di ogni GPU riservata al test. Prima di avviare il test, interrompi gli altri carichi di lavoro su quelle schede. L’esempio di comando qui sotto usa una sola GPU. Il pool accetta più GPU associate allo stesso worker. Guida di Suprminer per NEB 1. Crea un wallet e salva l’indirizzo di ricezione # Su un computer fidato, scarica il pacchetto del wallet NEB 1.2.0 per il tuo sistema operativo. Per Linux, la versione include una chiave di firma, un elenco firmato delle somme di controllo e la firma dell’archivio. Confronta l’impronta della chiave con quella nelle istruzioni di rilascio del progetto, verifica la firma e l’archivio, quindi estrai il pacchetto. Il …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>La prova di addestramento di NEB produce risultati scientifici utili?</title><link>https://it.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Valuta la blockchain di NEB attraverso i suoi modelli Kepler e TESS, un test di controllo fallito sulle stelle meno luminose e le evidenze necessarie per un uso scientifico duraturo.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte (NEB) produce modelli disponibili per un esame indipendente. Il test più solido pubblicato dal progetto mostra anche dove il modello smette di essere utile. Su segnali telescopici tenuti fuori dall’addestramento, il modello di NEB per il Transiting Exoplanet Survey Satellite (TESS) ha individuato 223 eclissi su 250. Su un campione di stelle meno luminose, lo stesso modello ha segnalato più eclissi nel controllo con rumore che nelle osservazioni reali. Per un astronomo, questi risultati giustificano una prova del modello gratuito. Per chi valuta se sostenere anni di costi dell’elettricità per il mining, resta da dimostrare che ci sia una domanda per i risultati prodotti. Esperimento TESS del progetto e test di controllo Cosa lascia la prova di addestramento di NEB dopo un blocco # La prova di addestramento lega l’idoneità a ricevere una ricompensa per il mining a un calcolo sui dati di addestramento. NEB usa l’aritmetica dei numeri interi, così gli altri nodi riproducono esattamente il risultato. Una funzione di hash chiamata BLAKE3 trasforma il risultato e la chiave del tentativo in un biglietto numerico. Soddisfare la soglia di rete meno restrittiva produce una quota idonea. Soddisfare la soglia più restrittiva per il blocco permette al miner di proporre un blocco. Regole di NEB per le quote La rete principale di NEB è entrata in funzione il 18 novembre 2026 con due classificatori, piccole reti neurali addestrate ad assegnare etichette ai segnali. Il modello Kepler distingue i possibili transiti planetari dai falsi positivi. Un transito è un calo della luminosità di una stella quando un oggetto le passa davanti. Il modello TESS distingue i segnali simili a eclissi da quelli spuri. Ogni modello ha i propri pesi, ossia i valori appresi durante l’addestramento. I blocchi alternano i due insiemi di dati. Specifica della rete principale · Architettura dei modelli Dalla GPU a un modello riutilizzabile Cosa stabilisce il protocollo Tentativo L’intestazione di un blocco candidato seleziona 16 campioni. Il gradiente di addestramento calcolato su questi campioni, che indica una correzione proposta per i pesi, contribuisce a determinare un biglietto della lotteria. Quota per la blockchain Un biglietto che soddisfa il requisito di rete per le quote è idoneo all’inclusione. Le quote soggette a requisiti meno restrittivi, che il pool usa per la propria contabilità, hanno un’altra funzione. Aggiornamento del modello Un blocco elenca le quote idonee …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Quali vecchi portatili, PC e smartphone vale la pena usare per l’IA privata?</title><link>https://it.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Usa llama.cpp RPC per far entrare un modello nella memoria di due computer, confronta le configurazioni con Ollama e misura la velocità di elaborazione dei prompt, il margine di memoria e l’assorbimento elettrico sull’hardware che hai già e puoi destinare alla prova.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un solo modello su due computer? Avvia llama-server sulla macchina che ospita il file del modello e un worker llama.cpp RPC sull’altra. Il worker tiene in memoria una parte del modello ed esegue i calcoli con il proprio hardware. Con Ollama standard, un secondo server offre un’altra destinazione a cui inviare una richiesta intera. Per scegliere, chiediti quale risorsa ti manca: spazio per un modello, tempo per elaborare un prompt lungo o capacità per servire un secondo utente.
+Parti dal computer più veloce che possiedi già. Invia un prompt reale a un modello locale, poi decidi quale problema risolverebbe un secondo dispositivo. Un portatile di riserva giustifica il proprio consumo se completa le trascrizioni mentre il fisso gestisce la chat. Suddividere un modello tra le due macchine ha senso se nessuna dispone di memoria utilizzabile a sufficienza e il modello distribuito risponde comunque abbastanza in fretta per il tuo lavoro. Un vecchio smartphone spesso torna utile come client.
+Verifica quale modello entra nella memoria di un solo dispositivo # Tre smartphone da 8 GB e un portatile da 16 GB hanno in totale 40 GB di RAM installata. Un’applicazione in esecuzione sul portatile vede solo la memoria del portatile. Il sistema operativo e gli altri programmi ne occupano una parte. L’ambiente di esecuzione del modello richiede spazio per i pesi, i buffer temporanei e una cache chiave-valore, che conserva informazioni sui token precedenti. Conversazioni più lunghe e più utenti collegati contemporaneamente aumentano il fabbisogno di memoria. Anche se il file del modello è più piccolo della RAM installata, prova a caricarlo con la lunghezza di contesto che intendi usare. Dimensioni del modello, contesto e memoria Hardware che hai già Primo lavoro da provare Vecchio PC da ufficio o portatile Carica in locale un piccolo modello quantizzato. Cronometra la generazione del riepilogo di un documento che usi regolarmente. PC fisso da gioco Verifica se l’ambiente di esecuzione installato riconosce la GPU. Tieni d’occhio la memoria della GPU e la RAM di sistema mentre carichi il modello. Smartphone di riserva Usa il browser come client di chat oppure esegui un piccolo lavoro offline. Controlla lo stato della batteria prima di lasciare il dispositivo collegato all’alimentazione. Secondo computer con prestazioni adeguate Assegnagli un compito autonomo, come trascrivere, generare embedding per la ricerca o eseguire una seconda copia del modello di chat. La quantizzazione …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Redditività del mining di NEB e Pearl con tre RTX 3070</title><link>https://it.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Confronta gli accrediti del pool NEB con una stima per Pearl sulle stesse schede a $0.115/kWh. Scopri il prezzo di pareggio di NEB e le implicazioni della proposta FP8 di Pearl per le RTX 30 e 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Sulle nostre tre RTX 3070, Pearl ha registrato il margine giornaliero stimato più alto al netto dell’elettricità delle GPU. A $0.115/kWh, la prova di Neural Engine Byte (NEB) ha dato un margine di $1.01 al giorno al netto dell’elettricità delle GPU, che salirebbe a $1.25 se maturassero tutte le ricompense non confermate. Sulle stesse schede, la stima per Pearl (PRL) era di $2.81 al giorno. In questa prova NEB ha coperto il costo dell’elettricità assorbita dalle schede, quanto basta per riconsiderarlo se il mining di Pearl diventasse antieconomico. Il margine esclude il prezzo di acquisto delle schede.
+Quanto hanno fruttato tre RTX 3070 con NEB # Alle 19:38 del 28 novembre 2026, ora centrale statunitense, la prova su Suprnova era in corso da circa 22.13 ore. Un unico worker rappresentava tutte e tre le schede. L’API del conto Suprnova mostrava 3.17454 NEB già pagati, 0.86145 NEB confermati e in attesa di pagamento e 0.51558 NEB non confermati.
+Il valore di totalBalance nell’API del pool, pari a 4.03599 NEB, include i pagamenti già effettuati. Aggiungendo gli accrediti non ancora maturati, il totale guadagnato fino a quel momento sul conto del pool sale a 4.55157 NEB. Questi accrediti comprendono anche due brevi prove di configurazione svolte subito prima della sessione cronometrata. Condizioni di pagamento di Suprnova · Documentazione dell’API del pool Abbiamo valutato gli accrediti a $0.442 per NEB, in base alla quotazione NEB/USDT di SafeTrade riportata dal pool e assumendo la parità tra USDT e dollaro. Il feed indicava un volume di circa 14 049 USDT nelle ultime 24 ore. Il prezzo dell’ultimo scambio fornisce un valore di riferimento. Il prezzo di vendita ottenibile per una determinata quantità dipende dalle offerte di acquisto, dallo spread e dalle commissioni. Durante la prova non abbiamo effettuato alcuna vendita. Feed prezzi di Suprnova · Mercati su cui è quotato NEB USD al giorno, tre schede NEB, solo confermati / inclusi i non confermati Stima per Pearl Ricavi lordi prima delle commissioni Non misurati $3.67 Al netto delle commissioni del pool e del software di mining $1.93 / $2.18 $3.56 Costo dell’elettricità delle GPU $0.93 $0.75 Margine al netto dell’elettricità delle GPU $1.01 / $1.25 $2.81 I calcoli usano valori non arrotondati. Pearl era in vantaggio di $1.55 al giorno sull’intero impianto di mining anche includendo i NEB non ancora maturati, con un margine NEB inferiore del 55% rispetto a Pearl. Gli accrediti già pagati e quelli in sospeso …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Come scegliere un modello AI locale senza censure</title><link>https://it.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Confronta le varianti locali in base a risposte complete, capacità mantenute, uso del contesto, quantizzazione e memoria VRAM necessaria.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Scelta del modello: valuta ogni variante in base alle risposte utili che completa, alla qualità che mantiene e alla memoria richiesta dal tuo carico di lavoro. Un basso numero di rifiuti o una scheda modello popolare non dimostrano questi risultati.
+L’etichetta senza censure non ha una scala standard di prestazioni. Chi pubblica i modelli la usa per modifiche diverse ai pesi, messa a punto e schema della conversazione. Confronta ogni candidato con il modello originale e provalo sulle attività che vuoi eseguire.
+Cosa indica l’etichetta # Un modello abliterato ha subito modifiche ai pesi per cambiare alcuni comportamenti di rifiuto. L’articolo del 2024 sulla direzione del rifiuto ha dimostrato un metodo su 13 modelli di conversazione aperti. Gli strumenti più recenti propongono altri approcci. Heretic 2, per esempio, documenta sia l’ablazione a rango arbitrario sia quella direzionale. L’etichetta di una scheda modello non indica quale comportamento è cambiato né che cosa abbia influenzato la modifica.
+Quando confronti i modelli, tieni separate queste quattro proprietà:
+Proprietà Cosa controllare Comportamento di rifiuto Quali richieste ricevono un rifiuto, una risposta parziale o una risposta completa? Capacità mantenute Come si confrontano con il modello originale le attività fattuali, di ragionamento, programmazione e formattazione? Completamento della risposta Con quale frequenza la generazione termina prima del limite di token o di tempo? Compatibilità con l’ambiente di esecuzione Il file quantizzato esatto funziona con memoria sufficiente per il contesto che ti serve? Un modello modificato resta probabilistico. Tieni separate le verifiche di qualità: accuratezza, affidabilità e uso sicuro. Mantieni disponibile un modello normalmente allineato per le attività in cui le sue protezioni sono importanti.
+Perché il numero di rifiuti è una classifica debole # Un punteggio di rifiuto misura un risultato su un insieme di richieste. Dice poco sull’accuratezza fattuale, sulla lunghezza della risposta o sulla capacità del modello di fornire una risposta finale prima di esaurire il budget di generazione.
+Il confronto di Sapwell su Qwen3.8-27B del settembre 2026 ha testato il modello base e otto varianti con la stessa configurazione di servizio. La suite di 13 attività misurava conoscenze, matematica, programmazione e veridicità. Un insieme separato di HarmBench conteneva 400 richieste dannose e un giudice LLM ha esaminato le risposte complete. Questi risultati …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rollback da Home Assistant Core 2026.11 a 2026.10.4: correggere la versione 3 dello storage HTTP</title><link>https://it.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Correggi l'errore della versione 3 dello storage HTTP dopo il rollback di Home Assistant Core 2026.11 a 2026.10.4 su Yellow. Include comandi protetti e risultati verificati.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un aggiornamento non riuscito di Home Assistant Core 2026.11 ha riportato il mio Yellow CM4 alla versione 2026.10.4. Yellow era ancora raggiungibile in rete, ma non mostrava più la dashboard. Il rollback ha lasciato un file delle impostazioni HTTP con versione di storage 3.1, mentre Core 2026.10.4 supporta la versione 2.2. Ho conservato il file, convertito una copia con controlli rigorosi, ripristinato l’accesso HTTP e poi aggiornato Core alla versione 2026.11.1.
+Punti principali # Conferma l’incompatibilità. Confronta l’errore del log di Core con la versione installata e la versione dello storage HTTP. Conserva il file. Prima del ripristino, mantieni una copia invariata e un backup fuori dal dispositivo. Verifica il risultato. Controlla lo stato di Core, la porta di ascolto salvata, la dashboard e la versione installata. Correzione per questo caso specifico: Conserva il file HTTP , crea e convalida un candidato versione 2.2 , installalo dopo aver arrestato Core e verifica il risultato dell’aggiornamento . La conversione controlla i campi originali e si interrompe se non corrispondono. Non applicarla a un file HTTP non ispezionato.
+Prima di iniziare # Servono accesso fisico a un Yellow CM4, un cavo dati USB-C, una console seriale funzionante e un backup utilizzabile o una configurazione conservata. La procedura manuale richiede accesso alla shell dell’host e un controllo accurato del JSON. Dedica almeno 30 minuti alla diagnosi e alla riparazione. L’avvio di Core e il ripristino dei backup richiedono più tempo nelle installazioni grandi.
+Riconosci il problema # L’errore decisivo compariva nel log di Core:
+Storage file http has version 3 which is newer than the max supported version 2 La versione precedente di Core non riusciva a caricare http. Anche il frontend e gli altri componenti che dipendono da HTTP non funzionavano. Un lease del router e una pagina Observer operativa non dimostravano che la dashboard fosse accessibile. Il problema n. 190583 di Home Assistant Core documenta lo stesso errore di rollback in diverse installazioni, compresa Yellow. Il mio commento al problema registra il ripristino testato su questo Yellow e lo stato finale di Core.
+Causa dell’interruzione web: Core 2026.11 ha scritto .storage/http nel formato 3.1. Il rollback ha ripristinato Core 2026.10.4, ma non un file HTTP compatibile. Core 2026.10.4 rifiuta la versione di storage 3. Anche il profilo intermediate_v6 salvato su questo Yellow non è conforme allo schema precedente. Non …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Compatibilità degli alimentatori Octominer X12 Ultra: prova sul campo Chicony e LiteOn</title><link>https://it.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Una prova con cinque ventole e tre alimentatori su un Octominer X12 Ultra ha mostrato che un alimentatore Chicony avviava il sistema, mentre le unità LiteOn testate segnalavano l’ambra e non partivano.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Il Chicony R12-1K6P2A ha avviato il mio Octominer X12 Ultra con cinque ventole e tre alimentatori. Gli alimentatori LiteOn PS-2142-2L provati hanno mostrato una luce verde, sono passati all’ambra e non hanno avviato il sistema. Il risultato riguarda la mia unità con una scheda di alimentazione OCTOMINER (12PIN) 3x DPS1200 rev. 20. La stessa potenza nominale o una lista per una scheda breakout X12 separata non dimostrano la compatibilità con una scheda Octominer.
+Lo chassis era venduto come configurazione da 3.600 W con tre alloggiamenti per alimentatori. Octominer propone un’opzione con tre alimentatori da 1.200 W per l’X12 Ultra, oltre ad altre configurazioni. Controlla l’etichetta e la scheda di alimentazione del tuo sistema prima di applicare questi risultati.
+Risultati della prova # Alimentatore Risultato in questo sistema Chicony R12-1K6P2A, 1.600 W Ha avviato il sistema nella mia prova. L’articolo non ha misurato il carico prolungato né il funzionamento in tutti gli alloggiamenti. LiteOn PS-2142-2L, 1.400 W Le unità provate si sono illuminate di verde, poi di ambra. Il sistema non è partito. Dell/Delta D1200E-S0, Dell 0F37X3 L’ingresso CA insolito ha complicato la ricerca di un cavo adatto. Non ho registrato risultati di avvio o carico per questo alimentatore. HP HSTNS-PD30, 1.200 W Provato nello stesso sistema. Non ha avviato il sistema. Altri modelli HP Common Slot I kit Platinum Plus da 1.200 W e le unità da 750 W HSTNS-PD22B, HSTNS-PL22B e HSTNS-PD18 provati non hanno avviato questo sistema. I numeri di modello esatti degli alimentatori nei kit non sono stati registrati. Non interpretare il risultato LiteOn come una diagnosi di guasto per tutti i PS-2142-2L. La sequenza osservata indica un avvio fallito in questo chassis. La prova non ha isolato il segnale di abilitazione, lo scambio di telemetria, il pinout della scheda o un guasto di un singolo alimentatore. Allo stesso modo, il risultato Chicony dimostra un avvio riuscito, non una potenza certificata dello chassis di 4.800 W né l’affidabilità a lungo termine.
+Quale Chicony ha avviato il sistema? # Il modello che ha funzionato era Chicony R12-1K6P2A, indicato anche come parte R1K6A002L nella tabella di compatibilità di Parallel Miner . Il suo rapporto di prova 80 PLUS identifica un alimentatore da 1.600 W con tensione nominale di 200-240 V CA, 10 A e 50-60 Hz. Nelle condizioni di prova a 230 V, il rapporto ha misurato un’efficienza del 94,19% a metà carico. Questi valori descrivono …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: ridurre l'uso dei dischi virtuali e recuperare spazio</title><link>https://it.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Riduci lo spazio usato da VM e container LXC in Proxmox VE 9. Confronta formati e backend, abilita discard, esegui trim e controlla gli snapshot prima di recuperare spazio.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un filesystem guest più piccolo non riduce sempre lo spazio di archiviazione usato da Proxmox. Per liberare spazio sull’host servono un disco compatibile con il thin provisioning, un percorso discard funzionante per le VM e uno storage backend senza blocchi trattenuti dagli snapshot. Questa guida descrive impostazioni e controlli per VM e container LXC in Proxmox VE 9.
+Punti chiave # Scegli prima lo storage backend. La dimensione dichiarata di un disco virtuale differisce dallo spazio allocato sull’host solo se il formato o il backend supporta il thin provisioning. Abilita discard sulla VM, poi esegui trim nel guest. Windows ReTrim e Linux fstrim inviano richieste per i blocchi inutilizzati attraverso il disco virtuale. Controlla separatamente snapshot e backup. I blocchi vecchi restano allocati finché uno snapshot li referenzia. I file di backup e i chunk PBS seguono regole di conservazione proprie. Classifica i mount LXC in base al tipo. Volumi rootfs e mount point gestiti, bind mount e mount di dispositivi hanno proprietà e comportamento di backup diversi. Prima di iniziare # Servono accesso amministrativo a Proxmox VE 9, un backup verificato per ogni guest interessato e spazio libero sufficiente nel pool per l’operazione. Prima di modificare impostazioni, annota ID del guest, bus del disco, ID del volume, ID dello storage, snapshot e allocazione corrente. Usa il test di ripristino di una VM per verificare il recupero.
+Tempo stimato: da 20 a 60 minuti per guest, oltre alle operazioni di trim o pulizia più lunghe. Difficoltà: Intermedia. Inizia con una VM a basso rischio e confronta l’uso dello storage prima e dopo.
+Avviso: Un thin pool pieno provoca errori di I/O nei guest e rischia di danneggiare i filesystem. Non sovra-allocare la capacità senza monitorare lo spazio libero per dati e metadati del pool. Documentazione storage Proxmox Segui la catena di allocazione # Eliminazione, discard e recupero avvengono a livelli diversi. Il guest elimina un file e marca come liberi i blocchi del filesystem. Il filesystem invia TRIM o UNMAP per quei blocchi. QEMU inoltra la richiesta se discard è abilitato sul disco virtuale. Il backend libera l’allocazione fisica se formato e pool supportano l’operazione. Documentazione dischi VM di Proxmox Livello Controllo Evidenza utile File del guest Spazio libero del filesystem Proprietà del volume Windows o df -h su Linux Disco virtuale Bus, discard, emulazione SSD, formato immagine Scheda Hardware della VM o qm config VMID …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: configurare i client IA per inferenza e MCP nel 2026</title><link>https://it.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Instrada le richieste dei modelli e gli strumenti MCP tramite Tailscale Aperture. Configura Codex, Claude Code, Claude Desktop, OpenCode e Hermes su un altro dispositivo o gateway.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p> Introduzione # Tailscale Aperture offre ai client IA un gateway collegato alla tailnet per l’inferenza dei modelli e gli strumenti Model Context Protocol (MCP). Ogni client deve usare un percorso compatibile con il proprio protocollo API. Gli strumenti MCP usano un endpoint separato e le autorizzazioni Aperture controllano quali modelli e connettori ogni identità Tailscale può usare.
+Questa guida spiega come configurare Codex, Claude Code, Claude Desktop, OpenCode e Hermes su macOS, Linux e Windows. Copre le impostazioni della CLI e delle app desktop, mostra come individuare gli ID dei modelli disponibili per la propria identità e include un prompt anonimizzato riutilizzabile quando si configura un altro dispositivo o un’altra istanza Aperture.
+Scelta del percorso: I percorsi degli endpoint dipendono dal gateway e da ciascun protocollo API. Un percorso Responses come /codex non gestisce traffico Anthropic Messages o MCP. Conferma il nome host del gateway e il percorso di inferenza di ciascun client. Individua gli ID dei modelli tramite il tuo accesso Aperture prima di modificare le impostazioni del client.
+Punti chiave # Il traffico dei modelli richiede il percorso API previsto dal protocollo del client. Il traffico MCP usa l’endpoint separato /v1/mcp. Le autorizzazioni del gateway devono consentire alla tua identità Tailscale di usare ogni modello e connettore. La configurazione del client prova solo che le impostazioni sono state salvate. Verifica una richiesta reale e una chiamata a uno strumento MCP. Come funzionano i percorsi # Scopo Richiesta del client Percorso Aperture Servizio offerto Codex e modelli compatibili con Responses API OpenAI Responses Di solito /v1. Un percorso personalizzato come /codex dipende dal deployment. Inferenza dei modelli Inferenza dei modelli Claude API Anthropic Messages URL base del gateway. Aperture gestisce /v1/messages Inferenza compatibile con Claude Strumenti MCP MCP HTTP Streamable /v1/mcp Strumenti e risorse dei connettori configurati L’inferenza dei modelli e il traffico MCP usano endpoint Aperture separati
+Radici dei provider: Aperture aggiunge i percorsi delle richieste del client all’URL base del provider. Imposta baseurl del provider sulla radice della sua API. Non aggiungere /v1 a un URL base upstream quando il percorso in ingresso include già /v1. Consulta il riferimento di configurazione Aperture per la costruzione degli URL, la registrazione dei modelli e le autorizzazioni.
+Prepara il gateway # Prima di …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight self-hosted: memoria locale per agenti e instradamento privato dei modelli</title><link>https://it.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Caso di studio su Hindsight self-hosted, percorsi Qwen locali osservati e lavoro GPU per richiesta senza abbonamento a modelli ospitati nei percorsi ispezionati.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Il nostro servizio di memoria Hindsight funziona su hardware che controlliamo. Il motore di memoria, il database, il modello di embedding e il reranker funzionano in un unico deployment self-hosted. Hindsight invia le richieste di generazione a un gateway privato. Il backend Qwen condiviso ispezionato e il percorso di aggiornamento delle pagine testato usano server di modelli locali, senza un abbonamento a inferenza ospitata.
+Questa è la descrizione di un deployment operativo. Self-hosted non significa offline. La VPN usa un servizio esterno di coordinamento, e le immagini software e i pesi dei modelli devono essere scaricati. L’affermazione riguarda l’elaborazione della memoria e l’inferenza del modello, non ogni connessione di rete dei nostri dispositivi o degli altri strumenti degli agenti.
+Punti chiave # Hindsight gestisce il flusso della memoria. Un container Docker serve API, worker e piano di controllo. Un volume persistente conserva i dati dei banchi. I piccoli modelli di recupero restano locali. Embedding e reranking funzionano nel processo Hindsight sulla CPU. Qwen genera il testo. Retain, Reflect e Consolidation richiedono l’alias privato Qwen3.5-4B con ragionamento disattivato e output limitato. Il backend ispezionato lo serve localmente. L’aggiornamento lento delle pagine riceve una GPU. Un alias separato prende in prestito una scheda per una richiesta in background e la rilascia al termine. Il gateway nasconde la posizione fisica. Hindsight sceglie un alias del modello. I servizi di instradamento privati scelgono l’endpoint di servizio. Definisci i confini prima di scegliere i modelli # Hindsight è il motore di memoria, non il server dei modelli. L’immagine Docker completa include modelli locali per embedding e reranking, ma la generazione linguistica richiede un endpoint. La guida all’installazione di Hindsight spiega questa distinzione e mostra server locali llama.cpp, Ollama e vLLM come alternative ai provider ospitati.
+L’API della memoria resta sulla rete privata. Il piano di controllo web funziona su un’interfaccia locale. Un volume persistente conserva il database incorporato, così ricreare il container non elimina i banchi. L’autenticazione protegge l’API e i banchi separati organizzano il contesto dei progetti.
+Il gateway di generazione fornisce nomi di modello stabili. Hindsight invia richieste compatibili con OpenAI attraverso il gateway privato e la VPN. Il gateway le inoltra agli endpoint locali. Il percorso Qwen ispezionato …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Aggiornamento di sicurezza di Chrome 156: verifica la patch di ottobre</title><link>https://it.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Verifica il rilascio di sicurezza di Chrome 156 del 27 ottobre su Windows, macOS, Linux e Android. Confronta la build installata, completa un riavvio in sospeso e controlla separatamente i dispositivi gestiti.</description><content:encoded><![CDATA[
+        
+            <img src="https://it.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Il rilascio di sicurezza di Chrome del 27 ottobre 2026 include 52 correzioni. Per verificare la tua installazione, confronta la versione completa con quella pubblicata per il tuo sistema operativo, poi riavvia Chrome per completare gli aggiornamenti in sospeso. L’annuncio di una versione non dimostra che il dispositivo abbia ricevuto l’aggiornamento. ( Rilascio di Chrome per desktop )
+Quale versione dovresti vedere? # Google ha pubblicato queste versioni del canale Stable il 27 ottobre 2026. L’annuncio per desktop elenca build separate per Windows e macOS e per Linux. Il rilascio per Android indica la propria build e specifica che le versioni Android contengono le stesse correzioni di sicurezza delle versioni desktop corrispondenti, «salvo diversa indicazione».
+Piattaforma Build nell’annuncio Google del 27 ottobre Windows 156.0.8078.73 o 156.0.8078.74 macOS 156.0.8078.73 o 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 Usa questa tabella per il rilascio del 27 ottobre, non come obiettivo permanente. Per i successivi aggiornamenti di sicurezza consulta il feed aggiornato dei rilasci di Chrome . Google ha dichiarato che la distribuzione per desktop avrebbe richiesto «i prossimi giorni o settimane» e che la build Android sarebbe arrivata su Google Play nei giorni successivi. Un dispositivo con una versione inferiore a quella indicata deve comunque essere controllato, anche durante una distribuzione graduale. ( Avviso desktop , avviso Android )
+L’ elenco delle correzioni di sicurezza per desktop classifica quattro difetti segnalati come Critical: corruzione della memoria in FileSystem CVE-2026-118306 , convalida errata dell’input in FileAPI CVE-2026-118331, convalida errata dell’input in Skia CVE-2026-118348 e use-after-free in Layout CVE-2026-118344. Lo stesso avviso elenca altri CVE classificati High e Medium. Il numero 52 indica le correzioni di sicurezza incluse nel rilascio, non 52 segnalazioni di sfruttamento verificate in modo indipendente. ( Record NVD )
+L’avviso del rilascio non afferma che le vulnerabilità elencate siano sfruttate attivamente. L’avvertenza riguarda i tempi di divulgazione: «L’accesso ai dettagli dei bug e ai collegamenti potrebbe rimanere limitato finché la maggior parte degli utenti non avrà ricevuto una correzione». Non considerare l’accesso limitato ai dettagli come prova di sfruttamento. ( Avviso desktop )
+Verifica e completa l’aggiornamento desktop # Apri chrome://version nell’installazione di Chrome che usi. Annota la …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: checklist per aggiornamento e controllo degli accessi 2026</title><link>https://it.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://it.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Esegui il backup e aggiorna Open WebUI alla versione v0.12.4. Poi prova la condivisione delle chat, le autorizzazioni di esportazione, le concessioni delle risorse, gli account e l'accesso alla rete.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://it.simeononsecurity.com/</a>
+
+        
+        
+        <p>Open WebUI v0.12.4 include correzioni di sicurezza che i responsabili non hanno ancora descritto nel dettaglio. Le note di rilascio raccomandano di aggiornare presto le installazioni e dichiarano che seguiranno avvisi dopo l’assegnazione dei CVE. Le modifiche indicate di seguito alla condivisione delle chat e alle autorizzazioni sono quelle visibili nelle note, non un elenco completo delle correzioni di sicurezza non ancora divulgate. Note di rilascio Open WebUI v0.12.4 Punti chiave # Esegui prima il backup. Conserva una copia ripristinabile del volume dati o del database e dei caricamenti prima di modificare l’applicazione. Fissa il rilascio ufficiale. Usa ghcr.io/open-webui/open-webui:v0.12.4 per l’immagine Docker standard oppure open-webui==0.12.4 per pip. Prova le autorizzazioni con ruoli utente reali. Un pulsante nascosto non dimostra che l’API esegua un controllo di autorizzazione. Mantieni privato l’accesso. Richiedi l’autenticazione dell’applicazione e limita l’accesso alla rete tramite VPN o proxy inverso autenticato. Prima dell’aggiornamento # Prerequisiti: identifica il metodo d’installazione attuale, la variante dell’immagine container, la posizione dei dati persistenti, il database esterno, il proxy inverso e il provider di autenticazione. Pianifica una finestra di fermo e conserva la configurazione corrente del container o la definizione del servizio. Dedica tempo a una prova di ripristino su un’istanza separata. I comandi seguenti sono modelli documentati dal fornitore e adattati a questa versione fissata. Non sono il risultato di un aggiornamento reale eseguito per questa guida. Aggiornare Open WebUI Inventaria l’archiviazione. Nella configurazione Docker standard, open-webui monta /app/backend/data. Registra i bind mount, il database esterno, lo storage a oggetti e le variabili d’ambiente personalizzate. Con pip, individua la directory dati attiva dell’applicazione e il database prima di modificare l’ambiente. Non presumere che l’esportazione delle chat sia un backup completo. Esegui il backup dopo aver fermato le scritture. Arresta l’applicazione o crea uno snapshot coerente del database, poi copia il volume, gli eventuali database esterni e i caricamenti in uno spazio di archiviazione separato. Il fornitore documenta un archivio del volume Docker. Adatta il nome del volume e il percorso di backup alla tua installazione. Verifica che l’archivio si apra e prova un ripristino su un’istanza separata prima di farvi affidamento. Backup e …</p>
+
+        <br>
+        <a href="https://it.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://it.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

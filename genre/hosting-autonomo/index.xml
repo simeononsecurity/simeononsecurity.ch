@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hosting Autonomo on simeononsecurity</title><image><url>https://it.simeononsecurity.com/img/banner.webp</url><title>Hosting Autonomo on simeononsecurity</title><link>https://it.simeononsecurity.com/genre/hosting-autonomo/</link></image><link>https://it.simeononsecurity.com/genre/hosting-autonomo/</link><description>Recent content in Hosting Autonomo on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>it</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://it.simeononsecurity.com/genre/hosting-autonomo/index.xml" rel="self" type="application/rss+xml"/><item><title>Backup e ripristino di Headscale su un server sostitutivo</title><link>https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><category>
+"Sicurezza di rete"
+, "Hosting autonomo"</category><guid>https://it.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Esegui il backup di Headscale con SQLite, ripristinalo su un host isolato e verifica connessioni, DNS e rotte.</description><enclosure url="https://it.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp" length="32112" type="image/webp"/></item><item><title>Lezione 1: Hermes Agent per sicurezza e automazione: profili, skill e bot spiegati</title><link>https://it.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"Intelligenza artificiale"
+, "Automazione"
+, "Hosting autonomo"
+, "Sicurezza dell'IA"</category><guid>https://it.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Comprendi Hermes Agent e le sue parti, profili, skill, memoria, bot, il gateway e la board kanban, e scopri quando il modello persistente batte un agente di coding CLI per progetto.</description><enclosure url="https://it.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item><item><title>Tailscale e Headscale a confronto</title><link>https://it.simeononsecurity.com/articles/tailscale-vs-headscale-comparison-guide/</link><pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate><category>
+"VPN"
+, "Sicurezza di rete"
+, "Hosting autonomo"
+, "WireGuard"
+, "Zero Trust"
+, "Reti mesh"
+, "Software libero"
+, "Infrastruttura cloud"
+, "Accesso remoto"
+, "Gestione della rete"</category><guid>https://it.simeononsecurity.com/articles/tailscale-vs-headscale-comparison-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Confronta Tailscale e Headscale per modello di hosting, gestione delle identità, funzionalità, costi, operatività e supporto, e scegli la VPN mesh basata su WireGuard più adatta alle tue esigenze.</description><enclosure url="https://it.simeononsecurity.com/img/cover/tailscale-vs-headscale-comparison-guide.webp" length="134092" type="image/webp"/></item></channel></rss>
