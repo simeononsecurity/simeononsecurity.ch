@@ -82,7 +82,7 @@ Si la passation contredit une source actuelle, signale le conflit.
 
 **Dans de nombreux produits, les sessions des travailleurs ont leur propre contexte,** mais l’héritage et l’isolation varient. Consultez les règles actuelles du produit avant de supposer qu’un travailleur voit les mêmes instructions, fichiers ou outils que l’agent principal. Les guides de [sous-agents Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents) et de [sous-agents Claude Code](https://code.claude.com/docs/en/sub-agents) décrivent le fonctionnement de chaque produit.
 
-## Utiliser la compaction avec prudence
+## Résumer le contexte avec prudence {#utiliser-la-compaction-avec-prudence}
 
 **La compaction raccourcit l’historique actif.** Codex, Claude Code et OpenCode diffèrent dans le moment et la méthode de compaction. Traitez un résumé compacté comme une aide à la reprise, pas comme le dossier complet du projet. Conservez exigences et décisions dans des fichiers, puis vérifiez-les après la compaction. Consultez les recommandations actuelles sur les [bonnes pratiques Codex](https://learn.chatgpt.com/docs/learn/best-practices), les [commandes Claude Code](https://code.claude.com/docs/en/commands) et la [compaction OpenCode 2](https://opencode.ai/v2/docs/compaction). OpenCode 1 et OpenCode 2 utilisent des schémas différents. Vérifiez `opencode --version` avant de copier des réglages.
 
