@@ -96,7 +96,7 @@ Skills staan in **`~/.hermes/skills/`**, de bron van waarheid. Meegeleverde skil
 
 Beide geheugenbestanden staan in **`~/.hermes/memories/`** en worden bij sessiestart als bevroren momentopname geïnjecteerd. **Geheugen wordt niet automatisch gecomprimeerd.** Een schrijfactie boven de tekenlimiet geeft een fout terug in plaats van items stil te laten vallen, dus consolideert of verwijdert de agent items in dezelfde beurt en probeert opnieuw. Sessiezoekopdracht, ondersteund door zoeken in volledige tekst over de statusdatabase, is het aparte instrument voor onbeperkt terugzoeken. De [documentatie over persistent geheugen](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) beschrijft beide gedragingen.
 
-## Hermes-profielen en accounts voor berichtendiensten {#bots-en-messaging-bots}
+## Hermes Agent-profielen en accounts voor berichtendiensten {#bots-en-messaging-bots}
 
 **Een Bot is een profiel, zonder nieuw primitief om te leren.** Bot Mode is een desktopinterface boven het profiel, dus een Bot heeft zijn eigen rol, model, geheugen, skills en avatar, allemaal opgeslagen onder `~/.hermes/profiles/<name>/`. De CLI bereikt dezelfde agent met `hermes -p <bot> chat`, en de routines van een Bot verschijnen in `hermes cron list`.
 

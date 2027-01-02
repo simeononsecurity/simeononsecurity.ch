@@ -96,7 +96,7 @@ Les skills viuen a **`~/.hermes/skills/`**, la font de veritat. Les skills inclo
 
 Els dos fitxers de memòria són a **`~/.hermes/memories/`** i s'injecten com una instantània congelada a l'inici de la sessió. **La memòria no es compacta automàticament.** Una escriptura per sobre del límit de caràcters retorna un error en lloc d'eliminar entrades en silenci, així que l'agent consolida o elimina entrades al mateix torn i torna a provar. La cerca de sessions, basada en cerca de text complet sobre la base de dades d'estat, és l'eina separada per a un record sense límits. La [documentació de memòria persistent](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) descriu tots dos comportaments.
 
-## Perfils de Hermes i comptes de missatgeria {#bots-i-bots-de-missatgeria}
+## Perfils de Hermes Agent i comptes de missatgeria {#bots-i-bots-de-missatgeria}
 
 **Un Bot és un perfil, sense cap primitiva nova per aprendre.** El mode bot és una interfície d'escriptori sobre el perfil, així que un Bot té el seu propi rol, model, memòria, skills i avatar, tots emmagatzemats a `~/.hermes/profiles/<name>/`. La CLI arriba al mateix agent amb `hermes -p <bot> chat`, i les rutines d'un Bot apareixen a `hermes cron list`.
 

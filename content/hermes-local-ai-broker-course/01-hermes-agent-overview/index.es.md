@@ -96,7 +96,7 @@ Las habilidades viven en **`~/.hermes/skills/`**, la fuente de verdad. Las habil
 
 Ambos archivos de memoria están en **`~/.hermes/memories/`** y se inyectan como una instantánea congelada al iniciar la sesión. **La memoria no se compacta automáticamente.** Una escritura que supera el límite de caracteres devuelve un error en lugar de descartar entradas en silencio, así que el agente consolida o elimina entradas en el mismo turno y reintenta. La búsqueda de sesiones, respaldada por una búsqueda de texto completo sobre la base de datos de estado, es la herramienta separada para el recuerdo sin límites. La [documentación de memoria persistente](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) describe ambos comportamientos.
 
-## Perfiles de Hermes y cuentas de mensajería {#bots-y-bots-de-mensajería}
+## Perfiles de Hermes Agent y cuentas de mensajería {#bots-y-bots-de-mensajería}
 
 **Un Bot es un perfil, sin ninguna primitiva nueva que aprender.** El modo Bot es una interfaz de escritorio sobre el perfil, así que un Bot tiene su propio rol, modelo, memoria, habilidades y avatar, todos almacenados en `~/.hermes/profiles/<name>/`. La CLI alcanza al mismo agente con `hermes -p <bot> chat`, y las rutinas de un Bot aparecen en `hermes cron list`.
 

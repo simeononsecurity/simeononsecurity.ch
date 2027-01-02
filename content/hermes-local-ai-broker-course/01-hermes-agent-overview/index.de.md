@@ -96,7 +96,7 @@ Skills liegen in **`~/.hermes/skills/`**, der maßgeblichen Quelle. Mitgeliefert
 
 Beide Speicherdateien liegen in **`~/.hermes/memories/`** und werden beim Sitzungsstart als eingefrorene Momentaufnahme eingespeist. **Der Speicher verdichtet sich nicht automatisch.** Ein Schreibvorgang über dem Zeichenlimit gibt einen Fehler zurück, statt Einträge still zu verwerfen. Der Agent konsolidiert oder entfernt Einträge also im selben Durchlauf und versucht es erneut. Die Sitzungssuche, gestützt auf Volltextsuche in der Zustandsdatenbank, ist das separate Werkzeug für unbegrenzten Rückgriff. Die [Dokumentation zum persistenten Speicher](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) beschreibt beide Verhaltensweisen.
 
-## Hermes-Profile und Konten für Nachrichtendienste {#bots-und-messaging-bots}
+## Hermes Agent-Profile und Konten für Nachrichtendienste {#bots-und-messaging-bots}
 
 **Ein Bot ist ein Profil, ohne neues Primitiv zum Lernen.** Der Bot-Modus ist eine Desktop-Oberfläche über dem Profil, ein Bot hat also eigene Rolle, eigenes Modell, eigenen Speicher, eigene Skills und eigenen Avatar, alles unter `~/.hermes/profiles/<name>/` gespeichert. Die CLI erreicht denselben Agenten mit `hermes -p <bot> chat`, und die Routinen eines Bots erscheinen in `hermes cron list`.
 
