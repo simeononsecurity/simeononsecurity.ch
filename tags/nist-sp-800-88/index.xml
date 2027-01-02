@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>NIST SP 800-88 on simeononsecurity</title><image><url>https://es.simeononsecurity.com/img/banner.webp</url><title>NIST SP 800-88 on simeononsecurity</title><link>https://es.simeononsecurity.com/tags/nist-sp-800-88/</link></image><link>https://es.simeononsecurity.com/tags/nist-sp-800-88/</link><description>Recent content in NIST SP 800-88 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>es</language><lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://es.simeononsecurity.com/tags/nist-sp-800-88/index.xml" rel="self" type="application/rss+xml"/><item><title>Sobrescritura DoD 5220.22-M y saneamiento actual de soportes</title><link>https://es.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link><pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate><category>
+"DoD 5220.22-M"
+, "Saneamiento de soportes"
+, "NISPOM"
+, "NIST SP 800-88"
+, "Sobrescritura de datos"
+, "Seguridad de los datos"</category><guid>https://es.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Qué significaba la sobrescritura DoD 5220.22-M y cómo elegir y verificar un método actual de saneamiento de soportes.</description><enclosure url="https://es.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp"/></item><item><title>NIST SP 800-88 Rev. 2: guía de saneamiento de medios</title><link>https://es.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</link><pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate><category>
+"Saneamiento de medios"
+, "NIST SP 800-88"
+, "Discos duros"
+, "SSD"
+, "Memorias USB"
+, "Discos ópticos"
+, "Seguridad de datos"</category><guid>https://es.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Elige Clear, Purge o Destroy para discos duros, SSD y memorias flash extraíbles. Verifica y documenta el resultado.</description><enclosure url="https://es.simeononsecurity.com/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp" length="91898" type="image/webp"/></item></channel></rss>

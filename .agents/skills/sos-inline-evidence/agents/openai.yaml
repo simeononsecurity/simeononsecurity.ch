@@ -1,4 +1,0 @@
-interface:
-  display_name: "SimeonOnSecurity Evidence Figures"
-  short_description: "Produce source-verified article figures"
-  default_prompt: "Use $sos-inline-evidence to create an exact figure for the procedure in this section."
