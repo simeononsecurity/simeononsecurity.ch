@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://zh.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>zh</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>GPResult：排查未生效的 Windows 组策略</title><link>https://zh.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>使用 GPResult 查找遗漏或被拒绝的 Windows 组策略对象，并找出提供当前生效设置的 GPO。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>为什么 Windows 设置没有应用到指定的用户或计算机？GPResult 会报告指定账户或设备的策略结果集（RSoP）。通过 HTML 报告，判断组策略对象（GPO）是未出现、被拒绝，还是已经应用但同一项设置由其他策略优先生效。
+运行位置。 在已加入 Active Directory 域且出现问题的 Windows 11 或 Windows Server 设备上打开命令提示符。 准备事项。 确认预期的 GPO 和设置。检查用户策略时使用受影响用户的会话，检查计算机策略时使用以管理员权限打开的命令提示符。 所需时间和难度。 收集并阅读第一份报告大约需要 5 至 10 分钟。阅读报告无需更改域策略。 在受影响的计算机上生成报告 # 在受影响用户的会话中运行第一条命令，生成用户策略报告。要生成计算机策略报告，请在同一设备上以管理员权限打开命令提示符并运行第二条命令。
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; 从运行命令的账户的临时文件夹中打开报告文件。如果文件已存在，请另取文件名以保留上一份报告。比较结果前，先核对报告中的用户或计算机和策略处理时间。要查看同一作用域的文本摘要，请运行 gpresult /scope user /r 或 gpresult /scope computer /r。 GPResult 命令参考 列出了报告选项和各平台的具体说明。
+在 Windows ARM64 上，用 &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; 替代 gpresult，参数保持不变。如果 Windows Server Core 不接受 /h，请使用 /r 生成摘要，并按下文检查事件日志。
+阅读报告并确定下一步检查 # 报告内容 下一步检查 GPO 出现在被拒绝或被筛除的策略列表中 阅读报告给出的原因。检查安全筛选、WMI 筛选，或 GPO 中的相关部分是否已禁用。 两个列表中都没有该 GPO 核对账户所在的 OU、已启用的链接、继承状态和组策略处理事件。 GPO 已应用，但设置与预期不同 在报告中找到对应的设置，并检查由哪个 GPO 提供。在组策略管理控制台（GPMC）中比较优先级。 示例。 Ana 登录 PC-01，预期 Pilot-User 从“开始”菜单中移除“运行”。用户报告显示 Pilot-User 被安全筛选拒绝。检查 Ana 是否属于指定的试点组，并在 GPMC 中检查该 GPO 的读取和应用组策略权限。经授权修正后，注销并重新登录，再生成一份报告。确认 GPO 已应用且提供了预期设置。本示例说明报告中应出现的结果。
+排查用户策略时，还要确认用于获取 GPO 的 受影响的计算机账户具有读取权限 。
+如果 GPResult 未说明失败原因 # 在受影响的计算机上，通过事件查看器打开组策略的操作日志。根据最近一次失败的处理实例的 ActivityID 找到对应事件。按照 Microsoft 的组策略故障排除步骤 追踪这些事件。请将报告保留在组织内部。报告可能包含账户名、设备名和策略设置。
+如果报告指向了错误的账户或链接，在更改作用域前请先了解 Windows GPO 如何面向用户和计算机生效 。
+</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>备份 Headscale 并在替换主机上恢复</title><link>https://zh.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>备份使用 SQLite 的 Headscale，在隔离主机上恢复，并验证客户端重连、DNS、路由、访问策略和回滚。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>你的 Headscale 服务器发生故障。把 SQLite 备份移到另一台主机后，已注册的设备能重新连接吗？将数据库、配置和服务器密钥作为一套恢复。然后在隔离的替换主机上启用原有控制 URL，并根据基线核验设备。
+这次 Headscale 备份与恢复演练会得出恢复耗时、替换主机通过的检查清单以及回滚结果。使用实验数据和预先注册的实验客户端，让演练与生产 tailnet 隔离。
+准备恢复演练 # 准备两台 Linux 主机或虚拟机、仅供实验使用的控制服务主机名，以及与该主机名对应的受信任 TLS 证书。两台主机使用相同的 Headscale 版本。如果要保留文件所有权的数字标识，请让替换主机与源主机的服务用户 ID 和组 ID 一致。记录版本和安装方式。下列命令适用于使用 systemd 的标准 Linux 软件包。如果你使用容器，请停止 Headscale 容器，并在宿主机上备份挂载的配置和数据。 Headscale 安装要求 将两台服务器、客户端、子网路由器和测试服务都放在隔离的实验环境中。将测试服务放在客户端无法直接访问的子网上。限制对外部基础设施的访问。如果网络拓扑需要中继，请使用实验环境中的中继。先在源主机上注册两个测试客户端和子网路由器。在整个演练期间保留这些设备上的 Tailscale 本地状态。
+停止源主机上的服务之前，记录每个节点的 ID 和 tailnet IP 地址、一个对端节点的 MagicDNS 名称，以及一条已批准的子网路由。确认一个客户端能访问正在监听的服务，另一个客户端的访问则被拒绝。再从访问被拒绝的客户端通过路由器对同一后端执行另一项允许通过的探测，例如请求第二个端口，并确认探测成功。切换和回滚后，都要重复这三项探测。
+备份 SQLite 和服务器身份 # 将属于同一次备份的组件放在一起。创建归档前，从当前运行实例的配置中找到相关路径。
+备份内容 检查事项 SQLite 和数据目录 配置中的数据库路径、已有的日志文件以及 Noise 密钥。如果启用了内置中继，也要备份其中继密钥。 配置和策略 如果策略存放在文件中，请备份该文件。如果另有 DNS 记录文件，也一并备份。存放在数据库中的策略会随 SQLite 一起备份。单独备份标准目录之外被配置引用的文件。 访问端点依赖项 保留反向代理配置、受信任的 TLS 材料或证书签发流程，以及实验环境的 DNS 记录。记录服务的覆盖设置、防火墙规则和各依赖项的负责人。 Headscale 的备份说明 要求停止服务后再复制两个标准目录。也要停止其他写入数据库的进程。SQLite 使用预写式日志（WAL）模式时，已提交的更改仍可能留在 WAL 文件中。如果还有 WAL 文件，请将其保存在对应数据库文件旁边。 SQLite 预写式日志 在源主机上，使用有 sudo 权限的账号。以下命令会创建私有目录并归档标准路径。如果要备份的路径是符号链接，也要备份该链接指向的目标。备份命令遇到错误就会停止。如果停止 Headscale 后命令失败，请排查错误并重新启动源主机上的服务，再重新安排演练。
+( set -e umask 077 backup_dir=$(mktemp -d) printf &amp;#39;%s\n&amp;#39; &amp;#34;$backup_dir&amp;#34; sudo systemctl stop headscale sudo tar --numeric-owner -C / -cpf - etc/headscale var/lib/headscale \ &amp;gt; &amp;#34;$backup_dir/headscale.tar&amp;#34; cd &amp;#34;$backup_dir&amp;#34; sha256sum headscale.tar &amp;gt; headscale.tar.sha256 tar -tf headscale.tar ) 将归档文件清单与备份清单核对。将归档、校验和及另外备份的依赖项保存到主机之外的加密存储中，并限制访问权限。将校验和与可信副本比对，可以发现意外更改。归档包含私钥，也可能包含凭据。切换期间保持源主机上的服务停止，并保留原始状态以便回滚。
+恢复到替换主机 # 宣布源主机不可用时，开始记录恢复耗时。如果取回归档或准备替换主机是在此后进行的，将这两项所用时间计入。记录替换主机是否已提前准备好。
+将整套备份复制到隔离替换主机的私有目录中。安装同一版本的 Headscale。Headscale 升级可能迁移数据库，因此将版本变更安排在另一场演练中。 Headscale 升级顺序 停止替换主机上的 Headscale。如果存在初始的 /etc/headscale 和 /var/lib/headscale 目录，先将它们移到别处。恢复到空目录，避免旧数据库或日志文件混入恢复的文件。
+在替换主机上，从存放备份的私有目录中执行以下命令。只有校验和验证成功才会解包。
+sha256sum -c headscale.tar.sha256 &amp;amp;&amp;amp; sudo tar --numeric-owner -C / -xpf headscale.tar 恢复外部依赖项。以替换主机的服务账号核验文件所有权和访问权限，包括 SQLite 目录的写入权限。确认配置所指的密钥和策略均已就绪。 Headscale 配置指南 说明了如何找到与版本对应的设置。在 Headscale 停止期间，将恢复后的数据库目录复制到另一处可写的位置，再使用 SQLite 命令行工具在副本上运行 PRAGMA quick_check;。预期结果为 ok。
+将仅供实验使用的控制服务 DNS 记录指向替换主机。保持 server_url 不变，并确保源主机不再为该端点提供服务。等待实验环境中缓存的 DNS 应答过期。
+在替换主机上验证配置并启动 Headscale。任一命令失败时，都要停止操作并排查。
+sudo headscale configtest &amp;amp;&amp;amp; sudo systemctl start headscale 从客户端验证控制服务主机名指向替换主机，并确认 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何在 Linux 上验证 ECC 内存</title><link>https://zh.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>检查 Linux 主机是否已启用 ECC。对照硬件支持、固件设置和 Linux 内存错误计数。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>要检查 Linux 主机是否启用了 ECC 内存，请核实硬件组合、查看固件当前采用的内存模式，并检查主机是否报告内存错误。某个可读取的计数器为零，说明在其计数时段内，该控制器没有记录该类型的错误。缺少计数器时，Linux 的报告情况仍需验证。
+请在家庭实验室服务器或网络附加存储（NAS）的 物理主机 上执行检查。虚拟机只能看到虚拟机管理程序公开的硬件及遥测数据。 ECC 内存原理 介绍纠错如何保护数据。
+检查硬件和固件 # 在厂商文档中核对 CPU、主板或 NAS 的确切型号，以及已安装内存模块的部件编号。检查受支持的模块类型和插槽安装方式。查找厂商明确说明当前 CPU 和内存组合支持系统级 ECC 的内容。DDR5 片上 ECC 在每颗 DRAM 芯片内部运行，芯片与内存控制器之间的链路不在其保护范围内。 金士顿对 DDR5 片上 ECC 的说明 如果厂商在 BIOS 或 UEFI 中显示当前内存模式，请检查该模式。记录固件版本及界面显示的确切设置。如果主板只显示 Auto，请查阅厂商对当前配置的说明。硬件清单中的条目无法确定实际生效的设置。
+使用 dmidecode 读取 SMBIOS，即固件提供的硬件清单。类型 16 描述物理内存阵列。类型 17 描述已安装的内存设备。读取每个已装入内存的插槽所对应的部件编号。若同时提供 Data Width 和 Total Width，请对比两者。
+sudo dmidecode --type 16 sudo dmidecode --type 17 类型 16 的 Error Correction Type 若为 Multi-bit ECC，表示固件报告该阵列支持这种纠错方式。总位宽大于数据位宽也是一个线索。得出结论前，请用固件或驱动程序提供的证据确认配置模式。 SMBIOS 规范中的类型 16 和 17 读取 Linux 内存错误遥测数据 # Linux 的 EDAC 指错误检测与纠正。支持报告功能的驱动程序将内存控制器公开为 mc0、mc1 等。在 sh 等 POSIX 命令解释器 中执行以下只读检查。 Linux EDAC 文档 for mc in /sys/devices/system/edac/mc/mc[0-9]*; do [ -d &amp;#34;$mc&amp;#34; ] || continue for field in mc_name ce_count ue_count seconds_since_reset; do [ -r &amp;#34;$mc/$field&amp;#34; ] || continue printf &amp;#39;%s/%s &amp;#39; &amp;#34;${mc##*/}&amp;#34; &amp;#34;$field&amp;#34; cat &amp;#34;$mc/$field&amp;#34; done done ce_count 统计可纠正错误。ue_count 统计不可纠正错误。如果驱动程序提供 seconds_since_reset，请用它判断计数所涵盖的时段。如果 dimm_edac_mode 存在于 dimm* 或 rank* 目录下，该字段说明驱动程序报告的对应模块或内存秩的模式。 Linux EDAC 的 sysfs 接口 如果循环未输出可用的计数，请检查 本次启动的内核日志。在使用 systemd 的主机上运行下面的命令。其他系统请使用 sudo dmesg 查看内核日志。查找明确指向内存的报告。驱动程序的启动信息或笼统的硬件错误消息不足以确认内存错误报告情况。
+sudo journalctl -k -b --no-pager | grep -Ei &amp;#39;EDAC|GHES|APEI|hardware error|ECC&amp;#39; 有些系统使用 固件优先报告 机制。固件会把错误记录传递给操作系统。在记录中查找内存部分，并在完整日志中阅读该事件前后的条目。如果系统有硬件管理日志，也请检查该日志。如果日志没有相关条目，事件是否成功传递仍需验证。如果无法访问日志，请单独记录访问失败的情况。 Linux 固件错误记录格式 对比两台家庭实验室主机 # 以下 示例 说明如何结合不同的 Linux 证据，解读固件清单中同一项声明。
+证据 主机 A，有 Linux 计数器 主机 B，没有可用的计数器 硬件 厂商支持已安装的 CPU、主板和 DIMM 厂商支持已安装的 CPU、主板和 DIMM 固件 SMBIOS 列出 Multi-bit ECC。界面显示当前 ECC 模式 SMBIOS 列出 Multi-bit ECC。无法查看当前模式 Linux mc0/ce_count 0 和 mc0/ue_count 0 本次启动没有可读取的 EDAC 计数或内存错误记录 记录 固件显示 ECC 已启用。Linux 计数器可用，记录的错误数为零 文档说明支持 ECC。实际生效的模式和 Linux 报告情况仍需验证 主机 A 的零值只说明观察时段内的情况。对主机 B，请记录缺失的证据，并查看厂商文档所述的报告渠道。
+保存核查记录 # 硬件： 记录 CPU、主板或 NAS 的型号，以及已安装 DIMM 的部件编号。保存厂商列出的受支持配置。 固件： 分别记录固件版本、当前内存模式（若有显示）和 SMBIOS 纠错类型。 Linux： 记录 uname -r 返回的内核版本、控制器名称、CE 和 UE 计数、重置后的计数时长（若可获取），以及明确涉及内存的日志记录。 结论： 分别记录 ECC 是否已启用以及 Linux 是否报告内存错误。保存带日期的基准记录。如果已纠正的错误反复出现，请比较同一计数时段内的读数，并按厂商的诊断流程处理。 </p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>使用 GNU ddrescue 从故障 USB 驱动器恢复文件</title><link>https://zh.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>在 Linux 上恢复故障 USB 驱动器中的文件。借助映射文件继续用 GNU ddrescue 创建镜像，并验证恢复的文件。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>USB 驱动器出现读取错误，但 Linux 仍显示预期容量吗？如果驱动器能保持连接，请使用 GNU ddrescue 为整个驱动器创建镜像。将磁盘镜像（整个设备的副本）和映射文件（记录制作镜像的进度）保存到另一块物理驱动器上。
+使用映射文件继续制作镜像，然后从镜像恢复文件。如果无法承担文件丢失的后果，请停止操作并寻求专业数据恢复服务。
+下面的练习使用一个 16 MiB 的镜像，其中有两个已知文件。先复制第一个 MiB，再使用同一个映射文件继续复制，最后用原始 SHA-256 校验和验证恢复的文件。
+判断是否需要停止 # 如果文件没有备份，且无法承受文件丢失，请停止操作并联系专业数据恢复服务。连接器损坏、驱动器异常发热、Linux 显示的容量不正确或设备反复断开时，也应停止。等镜像制作停止后再拔下驱动器。避免反复插拔或尝试修复。
+可以尝试第一轮镜像复制，前提是 USB 驱动器始终保持连接、显示预期容量，且你愿意承担数据丢失的风险。保持源设备处于未挂载状态。请勿格式化故障驱动器、修复其文件系统或向其写入任何内容。参阅 GNU ddrescue 安全建议 。
+用可丢弃的镜像练习 # 在拥有管理员权限的 Debian 或 Ubuntu 终端中安装练习所需的工具。软件包名为 gddrescue，创建镜像的命令是 ddrescue。
+sudo apt install gddrescue dosfstools mtools 创建源镜像并记录校验和 # 打开一个新的 shell 来做练习。创建临时目录后，所有练习命令都以普通用户身份运行，并且只操作普通文件。FAT 文件系统从镜像开头开始，因此此练习无需分区表或挂载。
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: 先复制第一个 MiB，再继续复制 # 第一条命令将复制量限制为 1 MiB。这样就能在正常的测试数据上得到一个确定的停止点。此练习不会引入读取错误。
+ddrescue --no-scrape --size=1MiB source.img rescue.img rescue.map ddrescuelog --show-status rescue.map wc -c &amp;lt; rescue.img 镜像应为 1,048,576 字节。映射文件记录 ddrescue 已复制的区段。继续使用相同的输入、输出和映射文件，并移除大小限制。ddrescue 会跳过已完成的区段，复制其余部分。参阅 GNU ddrescue 手册 。
+ddrescue --no-scrape source.img rescue.img rescue.map ddrescuelog --show-status rescue.map wc -c &amp;lt; rescue.img cmp source.img rescue.img 如果两个镜像相同，大小应为 16,777,216 字节，且 cmp 不应输出任何内容。实际故障驱动器可能留有无法读取的区段。要确认镜像完整，映射状态中的 rescued 总量必须等于源容量，且 non-tried、non-trimmed、non-scraped 和 bad-sector 均须为零。运行结束本身不足以证明镜像完整。
+提取并验证两个文件 # 从 rescue.img 读取文件，写入单独的 recovered 目录。在该目录中，按从原始文件生成的清单校验文件。
+mcopy -i rescue.img ::REPORT.TXT recovered/REPORT.TXT mcopy -i rescue.img ::SAMPLE.BIN recovered/SAMPLE.BIN (cd recovered &amp;amp;&amp;amp; sha256sum -c ../SHA256SUMS) 英文终端输出中的两行都应以 OK 结尾，表示校验通过。校验和不匹配或文件缺失均表示验证失败。实际恢复时，如果没有原始校验和，请在状态良好的存储设备上打开或测试恢复的文件。成功打开文件不如校验和匹配可靠。
+在 Linux 上为故障驱动器创建镜像 # 核对源设备和目标位置 # 根据传输类型、型号、容量以及序列号（若能获取）识别整个 USB 设备。为磁盘条目（例如 /dev/sdb）创建镜像。使用文件管理器或 umount 卸载源设备上已挂载的所有分区，然后确认源设备及其分区均未显示挂载点。
+lsblk -o NAME,SIZE,MODEL,SERIAL,TRAN,TYPE,MOUNTPOINTS ls -l /dev/disk/by-id/ 使用另一块物理驱动器，确保可用空间能容纳按 USB 完整容量生成的镜像及恢复的文件。选择支持相应大小文件的文件系统。将 /mnt/healthy 替换为目标位置的实际挂载点。根据 lsblk 的设备树核对 findmnt 显示的挂载源。
+例如，如果 findmnt 显示 /dev/sdc1，请检查 lsblk 是否将它列在 /dev/sdc 下，并确认故障 USB 驱动器是另一个设备，例如 /dev/sdb。如果目标位置没有挂载，或无法确认目标位置位于另一块物理驱动器上，请停止操作。
+findmnt --mountpoint …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>组策略未应用？用 GPResult 排查原因</title><link>https://zh.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>用 GPResult 排查组策略未应用的原因，查找缺失的链接、安全筛选导致的拒绝，以及被其他 GPO 覆盖的设置。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>你在 Active Directory 中配置了计算机策略，工作站却仍在使用旧设置。为什么组策略没有应用？在受影响的计算机上运行 GPResult，按顺序检查三项。GPO 是否在作用域内？计算机是否通过了安全筛选？该设置最终以哪个 GPO 为准？
+完成本实验后，你将得到六份 HTML 报告，以及一份将每项变更与其结果对应起来的诊断记录。如需回顾链接和继承，请阅读 组策略对象说明 。
+准备一个测试 OU 并采集报告 # 使用一个非生产 Active Directory 域、一个名为 GPResult-Lab 的组织单位，以及一台已加入域、名为 LAB-PC01 的 Windows 11 Pro 或 Enterprise x64 工作站。将计算机账户直接放入测试 OU。使用有权管理实验 GPO 及其链接的账户，并确保你在客户端具有本地管理员权限。
+在组策略管理控制台（GPMC）中创建两个未链接的 GPO，分别命名为 LAB-GP-Target 和 LAB-GP-Override。在两个 GPO 中均编辑 计算机配置 &amp;gt; 策略 &amp;gt; 管理模板 &amp;gt; 系统 &amp;gt; 显示高度详细的状态消息。将目标 GPO 中的设置设为 已启用，将覆盖 GPO 中的设置设为 已禁用。两个 GPO 的计算机配置本身均保持启用，保留默认的安全筛选，无需添加 WMI 筛选器。开始前，检查测试 OU 的组策略继承情况，确认有无相互竞争的 GPO。参见 Microsoft 关于 详细状态消息设置 的文档。
+在 LAB-PC01 上以管理员身份打开命令提示符，运行以下命令。每次重新运行实验时使用新的本地文件夹。等待计算机策略处理成功后再保存报告。 请逐行执行命令。如果创建或进入文件夹失败，或者策略刷新失败，请停止操作。
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html 打开 HTML，核对计算机名称、上次策略处理时间以及域控制器。在计算机结果中搜索 GPO 名称，再查找策略设置及其胜出的 GPO。GPResult 读取上次处理得到的策略结果集（RSoP）。GPUpdate 请求重新处理策略。参见 Microsoft 的 GPResult 和 GPUpdate 命令参考。
+对比三组变更前后的报告 # 下文是展示预期结果的报告摘录示例。请在 Windows 上生成自己的 HTML，并在诊断记录中逐字引用实际报告中的消息。
+1. GPO 不在作用域内 # 两个 GPO 均未链接时，01-scope-before.html 的已应用列表和已拒绝列表都应省略 LAB-GP-Target。在 GPMC 中，确认 GPResult-Lab、所有适用的父级容器或站点均没有目标 GPO 的链接。将目标 GPO 链接到测试 OU。覆盖 GPO 保持未链接。
+gpupdate /target:computer /force gpresult /scope computer /h 01-scope-after.html 报告 预期摘录 变更前 未出现 LAB-GP-Target 变更后 LAB-GP-Target 已应用。目标 GPO 胜出，设置为 已启用。 2. 安全筛选拒绝应用 GPO # 保留目标 GPO 的链接。在目标 GPO 的 委派 &amp;gt; 高级 权限设置中，继续允许 经过身份验证的用户（Authenticated Users）读取，取消 应用组策略 对应的 允许 勾选。保持“拒绝”框未勾选，并核实实验计算机没有通过其他途径获得应用权限。刷新策略并保存变更前的报告。
+gpupdate /target:computer /force gpresult /scope computer /h 02-security-before.html 在目标 GPO 的 作用域 &amp;gt; 安全筛选 中，将 LAB-PC01 作为计算机对象添加。确认该计算机现已获得读取和应用组策略权限。刷新策略并保存变更后的报告。 如果列表未显示该计算机，请在对象选择器中选择 对象类型 &amp;gt; 计算机。
+gpupdate /target:computer /force gpresult /scope computer /h 02-security-after.html 报告 预期摘录 变更前 LAB-GP-Target 因安全筛选被列为已拒绝 变更后 LAB-GP-Target 已应用。目标 GPO 胜出，设置为 已启用。 3. 另一 GPO 的设置优先生效 # 保留目标 GPO 正常工作所需的权限。把 LAB-GP-Override 链接到同一 OU，并将其设为链接顺序 1。在同一个 OU 中，链接顺序编号最小的 GPO 通常优先。参见 Microsoft 的 组策略处理规则 。
+gpupdate /target:computer /force gpresult /scope computer /h 03-precedence-before.html 在 OU 的已链接的组策略对象选项卡中，将 LAB-GP-Target 移至链接顺序 1。两个链接均保持启用。刷新策略并保存变更后的报告。
+gpupdate /target:computer /force gpresult /scope computer /h 03-precedence-after.html 报告 预期摘录 变更前 两个 GPO 均已应用。覆盖 GPO 胜出，设置为 已禁用。 变更后 两个 GPO 均已应用。目标 GPO 胜出，设置为 已启用。 保存诊断记录并恢复实验环境 # 以下是已填写的模板示例。将每组报告附加 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Orbic RC400L 上的 RayScout：Wi-Fi 与蜂窝网络监测</title><link>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>了解 RayScout 如何将 Orbic RC400L 的 Wi-Fi 和蜂窝观测与 EFF Rayhunter 警报结合起来。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScout 将 Orbic RC400L 变成本地仪表板，用于查看 Wi-Fi 和蜂窝网络观测结果。AnubisDarkwatch 的独立 Go 项目与 EFF Rayhunter 并行运行，并提取选定的 Rayhunter 警报。它的主要价值在于提供背景信息。你可以在同一处查看附近的无线环境和 Rayhunter 发现，然后打开 Rayhunter 检查底层蜂窝记录。 RayScout 项目 如果你只研究蜂窝监控，请先使用 Rayhunter。只有在 Wi-Fi 观测、带位置的导出或可选 Bluetooth 传感器有助于回答具体问题时，再添加 RayScout。本文介绍于 2026 年 12 月 2 日发布的 RayScout 1.0.1。以下功能来自对应标签的源代码和项目文档。 RayScout 1.0.1 RayScout 能观察什么 # 输入 标准 RC400L 预期内容 Wi-Fi 支持 观察 2.4 和 5 GHz 接入点，并根据 MAC 地址前缀提供厂商提示。 蜂窝网络 支持 从调制解调器读取小区信息，并单独汇总 Rayhunter 警报。 Bluetooth Low Energy 添加传感器 文档中的 XIAO ESP32-S3 配套设备会将 Bluetooth 观测发送到中心设备。 GPS 添加位置来源 手机或兼容配套设备提供位置，用于地理记录。 LoRa 添加兼容硬件 可选的 Wio-SX1262 中继通过无线电发送警报。 RayScout 使用热点的 Wi-Fi 扫描工具，并定期查询调制解调器以获取小区信息。Wi-Fi 扫描可能发送常规探测流量。将 LoRa 中继用于警报时，它会发射信号。RC400L 是 LTE 热点。RayScout 能解析更新的蜂窝字段，并不代表 Orbic 增加了 5G 无线电。 RayScout 版本文档 · Orbic Speed 4G 手册 为什么要保留 Rayhunter # Rayhunter 会分析热点自身的蜂窝信令 ，查找与基站模拟器有关的模式。 RayScout 汇总部分 Rayhunter 发现 ，并与自身观测并列显示。需要启发式名称、时间或捕获记录时，请在 Rayhunter 中打开原始记录。RayScout 中的小区变化与 Rayhunter 警报属于不同证据。两者都无法识别附近发射器的操作者。 EFF 对 Rayhunter 的介绍 · EFF 在早期部署中的发现 假设添加 mesh 节点后，你自己的接入点以第二个无线电地址出现。RayScout 让你比较这些观测。先检查路由器的无线电清单，再判断新条目是否异常。如果 Rayhunter 在同一时间报告蜂窝事件，请单独检查并记录。仅仅时间相同不足以把两件事联系起来。
+查看仪表板并管理导出 # 连接 Orbic 的专用 Wi-Fi 后，打开 http://192.168.1.1:8090 使用 RayScout，或打开 http://192.168.1.1:8080 使用 Rayhunter。两者都使用 HTTP。将热点 Wi-Fi 视为访问边界，不要把这两个界面暴露在共享或公共网络上。RayScout 服务器除了观测结果，也提供设置和导出操作。 RayScout 仪表板文档 · Rayhunter Web 界面指南 RayScout 支持导出 WiGLE CSV、GeoJSON 和 KML ，也允许选择上传到第三方。先进行本地导出。分享前检查坐标和无线电标识符。即使记录是在自有设备附近采集的，也可能包含周边网络，或将观测与你的住址或旅行路线关联起来。 RayScout 版本文档 如需 仅限本地使用 ，请将上传凭据留空，并在打开 Live Map &amp;amp; Radar（实时地图与雷达） 前阻断互联网访问。该标签默认打开 Street Map（街道地图），有位置信息时会请求外部地图图块。RSSI 雷达视图可离线运行。 RayScout 地图与雷达源代码 选择下一步 # 先阅读 RayScout 安装指南 ，以运行模拟仪表板，或将中心设备添加到已管理的 RC400L。查看 包含三个仪表板的 Orbic 隐私实验室 ，了解 DagShell 的用途以及逐项验证服务的顺序。 Rayhunter 设备对比 介绍硬件选择。 Rayhunter 安全分析指南 介绍如何检查记录。
+商店说明。 如需购买已准备好的 Orbic，请查看 可选择固件的 STS Collective 商品页 。在提供 DagShell 选项的商品中查找 RayScout，并在下单前确认固件选择。使用 SIMEONONSECURITY ，符合条件的商品最高可享 20% 折扣。
+</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>雇主能在 Microsoft 365 中看到什么：Teams、文件和 Copilot</title><link>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>了解谁能查看 Microsoft 365 中的 Teams 出席情况、工作文件、已删除聊天和 Copilot 提示，以及受管理设备会带来哪些变化。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>雇主有多种方式查看你在 Microsoft 365 工作帐户中的活动和内容。Teams 会议组织者可能会看到你何时加入。拥有指定报告角色的人可能会看到你的消息数量，而具备相应权限的合规调查人员可能会检索按保留策略保存的消息。每种视图的用途都不同，具体取决于谁有访问权限、哪些设置适用，以及哪些数据仍然存在。 Microsoft 365 使用情况报告 · Teams 出席报告策略 · Microsoft Purview eDiscovery 谁能在 Microsoft 365 中看到什么？ # 先看此人的角色，以及他们想回答什么问题。组织会议的经理通过组织者角色获得访问权限。同一位经理若要查看带姓名的使用情况报告或搜索保留内容，还需要单独的权限。
+Microsoft 365 功能 通常谁有访问权限 功能显示什么 Adoption Score (采用度评分) 符合条件的管理员和读取者角色 组织级采用情况，以及可选的群组汇总 使用情况报告 已分配的报告角色和符合条件的管理员角色 活动数量和最近活动日期，默认隐藏姓名 Teams 出席情况 会议组织者和符合条件的共同组织者 策略允许时显示出席情况和时间 Viva Insights 已启用的经理和负责人 汇总的协作模式，并受隐私阈值限制 Purview Audit 获授权的审计用户 受支持事件的记录 Purview eDiscovery 获授权的调查人员 调查范围内可搜索的内容 遇到具体事件时，先确认是哪项功能生成了记录，再根据数量、时间戳或搜索结果作出判断。
+如何理解 Teams 活动和出席情况 # Adoption Score 和带姓名的使用情况报告 # Adoption Score汇总组织对 Microsoft 365 的使用情况。Microsoft 也支持可选的群组级报告，例如按部门或地区查看。Teams User Activity 报告是另一项使用情况报告，按用户列出私人聊天消息、频道帖子和回复、通话及会议数量。 Adoption Score 概览 · Adoption Score 隐私控制 · Teams User Activity 报告 Microsoft 默认会在使用情况报告中隐藏用户、群组和站点标识符。全局管理员可以更改此设置。Usage Summary Reports Reader 角色仍会收到不含用户详情的摘要。Microsoft 表示，报告通常会在 24 至 72 小时内生成。 使用情况报告角色和隐私设置 留意 Teams 报告中的音频时长。Microsoft 将此字段定义为用户发送或接收音频的通话或会议参与时间。记录为 45 分钟，并不能说明某人说了多久。 Teams 指标定义 会议出席情况和通话质量 # 出席报告针对单场会议。Teams 管理员可以将报告设为关闭、始终开启，或交由组织者决定。报告可用时，组织者和符合条件的共同组织者可以访问。 会议出席策略 · 组织者和共同组织者的访问权限 两项独立的策略设置分别控制是否包含参会者和参会者详情。如果策略允许参会者自行选择，他们可以通过 Identify me in attendance reports 决定是否出现在报告中。详情设置决定报告是否包含加入时间、离开时间和时长，或只列出参会者。 出席策略选项 通话断续时，支持团队会用 Call Quality Dashboard 查看整体质量趋势，并用 Call Analytics 诊断具体通话或会议。访问权限取决于 Teams 角色。这些工具有助于排查连接不佳的问题。出席报告则用于确认谁加入了会议。 Call Quality Dashboard 设置和角色 · Teams Call Analytics 示例：在一场虚构的项目会议中，报告显示某位参会者于 10:04 加入，并于 10:26 离开。该行记录了本次会话的22 分钟连接时间。要确认谁接下了后续工作，请查看会议记录或任务记录。出席报告回答的是另一个问题。
+Viva Insights 向经理显示什么 # Viva Insights会向已启用的经理和负责人显示汇总的协作模式，例如会议所用时间。Microsoft 区分了团队最小人数和群组最小人数：前者有助于确定经理是否符合条件，后者会在适用视图中隐藏人数低于阈值的群组结果。Microsoft 将这些设置的最低值定为五人，也允许设置更高阈值。经理的访问权限还取决于配置。 Viva Insights 经理设置 · Viva Insights 隐私保护 示例：如果组织将群组最小人数设为八人，而某个群组一周内只有六人在 Outlook 和 Teams 中处于活动状态，Viva 就会在应用此阈值的视图中隐藏组织洞察。人数更多的活跃群组汇总数据，可以帮助团队讨论重复会议。评估个人贡献时，请参考工作成果以及与员工的沟通。
+文件和已删除消息会怎样？ # 审计记录和可搜索内容 # Microsoft Purview Audit会记录受支持的操作。例如，拥有审计权限的调查人员可以搜索 SharePoint 下载记录，并查看记录的操作、用户、时间戳和项目。eDiscovery会在受支持的位置搜索消息或文档等内容。访问权限取决于分配的权限和案件范围。 审计活动 · 审计记录属性 · eDiscovery 权限 Audit (Standard) 的默认保留期为 180 天。使用 Audit (Premium) 时，符合条件用户的 Exchange Online、SharePoint、OneDrive 和 Microsoft Entra 审计记录默认保留一年。其他活动通常默认保留 180 天。适用时，自定义审计保留策略优先。 Purview 审计保留策略 这些期限适用于事件记录。原始文档或聊天有各自的保留规则。
+适用的审计保留期取决于工作负载、用户许可证和自定义策略
+SharePoint 版本和前员工的 OneDrive # 版本历史记录会在 SharePoint 和 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>后量子密码学与 RSA：需要迁移什么，哪些因素仍会阻碍部署</title><link>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>比较 RSA 和 AES 面临的量子风险，了解 RSA-2048 攻击估算，并围绕 TLS、供应商支持和 FIPS 140-3 规划后量子迁移。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>后量子密码学（PQC） 会替换那些数学基础可能被足够强大的量子计算机破解的公钥算法。安全性提升来自困难问题的改变。RSA依赖于分解大整数的难度。ML-KEM是 NIST 的后量子密钥建立标准，它依赖一种格问题，在标准参数下目前没有已知的实用攻击。AES 等现代对称加密承担不同的任务，仍会保留在设计中。 NIST 后量子密码学概述 · NIST 迁移路线图 RSA-2048 在理论上易受攻击。截至 2026 年 12 月 3 日，尚无公开验证的案例能破解正确生成的 RSA-2048 模数。量子算法已经存在。公开硬件演示距离完整攻击所需的纠错计算仍相差甚远。AI 辅助研究降低了部分工作量估算。即使合适的硬件尚未出现，这些进展也值得关注。 NIST 迁移路线图 · BSI 2026 年 12 月评估 · AI 辅助 RSA-2048 电路研究 先从那些承载着值得现在窃取、以后解密的信息的连接入手。升级每个相关网络链路上的密钥建立，再分别迁移身份验证和签名。部分部署已经有标准和软件支持。问题通常出现在应用隐藏了设置、其中一端无法协商该组算法，或所需的 FIPS 140-3 模块没有获批的相关服务时。
+要点 # RSA 和椭圆曲线有相同的量子弱点。更大的 RSA 密钥能提高经典安全余量，但仍依赖整数分解问题。Shor 算法也适用于常见 Diffie-Hellman 和椭圆曲线方案背后的离散对数问题。 未来破解 RSA-2048 仍需时间。对部分假想机器的已发表估算从数小时到数天不等，架构和资源假设差异很大。AES 面临另一种量子威胁，即对密钥搜索的一般性加速。 安全连接承担多项密码学任务。TLS 连接可能使用混合 ML-KEM 密钥建立、RSA 或 ECDSA 证书，以及用于传输数据的 AES-GCM。每项选择回答不同的安全问题。 FIPS 203 和 FIPS 140-3 回答不同问题。前者定义 ML-KEM。后者涵盖特定密码模块的验证要求。请确认所考虑的确切版本、平台和模式中哪些操作获批。 以协商结果为证据。浏览器、负载均衡器、VPN、应用或服务器的发行说明称其支持 PQC，并不能说明会话采用了什么。请检查两端和所选算法。 现在保护长期信任。机密记录是近期优先事项，因为截获的数据会长期留存。固件、证书根和制品签名也需尽早规划，因为替换验证密钥需要时间。 为什么后量子密码学比 RSA 更强？ # 困难问题发生变化 # RSA 使用由大素数相乘得到的模数。对于达到推荐长度且正确生成的 RSA 模数，经典计算机没有实用的通用分解方法。密码分析相关量子计算机有时简称 CRQC，它将拥有足够可靠的量子资源，能够针对真实密码参数运行 Shor 算法。在相关量子模型中，Shor 算法能以多项式时间求解整数分解和离散对数。 NIST IR 8547，量子易受攻击的算法 从 RSA-2048 转为 RSA-3072 能提高经典安全余量。NIST 密钥管理指南将这两种模数长度分别对应到约 112 位和 128 位经典安全强度。这两种变化都没有替换整数分解假设。ECDH、ECDSA 和 EdDSA使用公钥小得多的椭圆曲线，但 Shor 算法同样适用于其底层离散对数问题。 NIST 密钥管理指南 · NIST IR 8547 ML-KEM将底层问题改为 Module Learning With Errors。可以把这个名称想成许多带有少量误差的结构化方程。要从公开数据恢复隐藏信息，必须求解不同于 RSA 分解或椭圆曲线离散对数的另一类问题。ML-DSA也基于结构化格，但承担不同的密码学任务。SLH-DSA基于哈希函数构造签名，提供来自另一数学体系的获批签名替代方案。 FIPS 203 · FIPS 204 · FIPS 205 现今量子处理器已经展示了什么 # 物理量子比特是易受噪声影响的硬件元件。逻辑量子比特将量子信息编码到多个物理量子比特中，使机器能在运行期间检测并纠正错误。重要指标是机器在大型计算中能维持多少可靠的逻辑操作。原始量子比特数量没有体现错误率、支持的操作，也没有体现完成电路所需的时间。 NIST 关于容错中性原子计算的研究 2026 年 12 月，Quantinuum 研究人员报告称，他们在 Helios 上实现了实时错误解码和通用逻辑操作，采用的编码可用 30 个物理量子比特编码 8 个逻辑量子比特。该实验展示了如何在小型编码区块上执行有用操作时纠正错误。完整规模的 Shor 运行需要大得多的系统，能够在整个计算期间持续执行所需逻辑操作和错误纠正。对小整数或答案已知电路的实验并不能证明具备这种能力。 Quantinuum 硬件报告 · 实验论文 量子攻击 RSA-2048 要多久？ # 多项式时间描述工作量如何随输入规模增长。即使密钥长度固定，机器仍要运行大型电路。运行时间取决于纠错速度、逻辑操作速度以及对测量结果的响应速度。额外硬件可让设计并行处理部分工作。不同设计对相同密钥长度会得出不同估算。 Shor 的分解论文 · Google 对 RSA-2048 的资源估算 对一个 RSA-2048 模数的已发表估算 建模的物理量子比特 预计运行时间 Craig Gidney，Google Quantum AI，2025 少于 100 万个有噪量子比特 少于 1 周 Pappalardo 等人，2026，紧凑型 cat 量子比特设计 约 23,000 个 cat 量子比特 3.14 天 Pappalardo 等人，2026，更快的 cat 量子比特设计 约 611,000 个 cat 量子比特 1.25 小时 这些是拟议机器的资源估算。两项研究都假设纠错周期为 1 微秒，控制响应时间为 10 微秒。Gidney 使用表面码和 0.1% 的门错误率。所列 cat 量子比特配置假设电路级相位翻转概率为 0.05%，且没有比特翻转。不同设计的原始量子比特数不能衡量等效能力。这些估算讨论的是合适硬件出现后一次运行可能需要多长时间 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如果 RSA 今天被攻破，会发生什么？</title><link>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>了解实际攻破 RSA 可能暴露什么、哪些 TLS 会话仍能保密，以及如何恢复证书、令牌和签名系统。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>如果有人证明了一种可靠且成本可承受的方法，能够从普通公钥中恢复 RSA 私钥，就有两件事需要立即关注。通过 RSA 密钥传输保护并记录下来的数据可能变得可读。依赖 RSA 签名的系统可能会接受伪造的身份、令牌或更新。 之前使用临时 Diffie-Hellman 的 TLS 会话不会因单独恢复 RSA 密钥而失去机密性，前提是密钥交换仍然安全，且会话秘密没有泄露。 RFC 10015，旧版 TLS 密钥传输 · RFC 9846，TLS 1.3 这是一个假设的事件。德国 BSI 在 2026 年 12 月 3 日的评估中，根据当时掌握的信息，没有发现对正常部署的密码技术构成立即且普遍威胁的情况。以下响应假设已经有独立验证的方法，能够以受影响系统在意的成本恢复 RSA 私钥。若要了解量子计算机如何达到这一步，请阅读 后量子迁移指南 。 BSI 2026 年 12 月评估 怎样才算 RSA 被攻破？ # 首先要确定结果会危及哪些密钥和操作。RSA 公钥包含一个模数。以实际可行的成本分解正确生成的模数，就能重建私钥能力，从而影响相关密钥长度的 RSA 加密和 RSA 签名。库在处理某种加密模式时出现缺陷，影响范围会窄一些。一个私钥泄露则需要排查共用该密钥的系统，以及该密钥所委托的信任关系。 RFC 8017，RSA 加密和签名 · NIST SP 800-57 第 1 部分，密钥泄露 报告的结果 行动前要查明什么 首要响应 一个私钥泄露 同一密钥和相关信任在哪些地方被重复使用 更换密钥并移除受影响的信任关系 库或填充方式存在缺陷 哪些版本、操作和配置会暴露于该缺陷 安装补丁、禁用受影响的模式并评估密钥暴露情况 实际可行地恢复 RSA 私钥 哪些密钥长度和常见密钥分布受影响，以及每个密钥的成本 规划从各产品中移除受影响的 RSA 依赖 即使每个密钥需要一小时，对证书颁发机构、令牌发行方或更新签名方来说仍然很重要。一个受信任的密钥可能覆盖数千个系统。同样的成本作用于分散在无关服务中的独立生成密钥时，影响则不同。在把一次演示当作大规模暴露的衡量标准前，应询问每个密钥所需资源、失败率和独立复现证据。更换填充方式或哈希函数无法消除已恢复 RSA 私钥造成的泄露。 RFC 8017 · NIST 密钥管理指南 哪些历史流量可能变得可读？ # 旧版 TLS 中的 RSA 密钥传输 # 在使用 TLS_RSA_* 密钥交换的旧版 TLS 中，客户端会使用服务器的 RSA 公钥加密预主密钥。如果有人记录了完整握手和加密流量，之后恢复 RSA 私钥就会暴露用于派生流量密钥的材料。数据密码套件可能使用了 AES-256。弱点在于会话如何获得 AES 密钥。今天更换服务器证书无法保护之前的记录。 RFC 10015 已弃用 TLS 1.2 和 DTLS 1.2 中的 RSA 密钥传输。 RFC 10015，RSA 密钥传输 使用 RSA 身份验证的临时 Diffie-Hellman # 在 TLS 1.2 ECDHE_RSA 连接中，临时椭圆曲线 Diffie-Hellman 建立共享秘密，RSA 则对交换进行身份验证。TLS 1.3 也支持使用 RSA 签名进行身份验证，但其完整公钥握手使用独立的密钥建立方式。单独恢复 RSA 签名密钥，无法从记录中得到临时秘密。如果客户端继续信任已泄露的身份验证，未来连接就有被冒充的风险。 攻击者还需要能向这些客户端呈现冒充的端点。 RFC 10015 · RFC 9846，身份验证和前向保密 比较每条已记录连接的密钥建立方式和身份验证方式。
+这一差异适用于仅 RSA 被攻破的情况。能够大规模运行 Shor 算法的量子系统也会威胁传统 Diffie-Hellman 和椭圆曲线所用的离散对数。重新恢复的会话和早期数据应与完整握手分开评估，因为它们的密钥建立属性不同。使用混合 ML-KEM 密钥建立的会话具有不同的机密性依赖关系，但证书链和握手签名仍需单独评估。 NIST IR 8547 · RFC 9846，会话恢复和早期数据 · RFC 10024，混合 TLS 组 加密的电子邮件、备份和导出文件 # 存储数据也有类似区别。加密归档通常会存放 AES 密文，以及针对每位接收者封装的一份数据密钥副本。恢复接收者的 RSA 密钥会危及所有可访问的旧副本，只要这些副本使用该密钥封装。 查看信封或密钥管理记录，确认实际使用的封装算法。S/MIME 和 CMS 支持多种机制，因此文件格式本身并不能证明存在暴露风险。 RFC 8551，S/MIME · RFC 9690，CMS 中的 RSA-KEM 如果第三方已经持有旧的封装密钥和密文，重新封装自己的副本并不会让对方的副本无法解密。对于你控制的数据，应使用受支持的封装机制生成新的数据密钥；如果现有数据密钥可能已经暴露，则重新加密。对归档、不可变备份和保留的事件证据执行适用的保留要求。 NIST SP 800-57 第 1 部分，密钥恢复和泄露 哪些身份将不再可信？ # 网站和证书颁发机构 # 从完整证书路径开始检查。RSA 叶证书密钥用于验证特定网站或一组名称。CA 密钥泄露的影响更大，因为客户端信任在该 CA 授权下签发的证书，同时还受到适用的名称和策略约束。使用椭圆曲线公钥的叶证书仍可能依赖 RSA 中间 CA 或 RSA 信任锚。检查每个颁发者密钥，以及客户端接受的握手签名。 RFC 5280，证书路径验证 · RFC 9846，证书身份验证 单个叶密钥泄露通常需要换密钥、撤销证书并重新签发。如果整个算法被攻破，还需要协调更改客户端和信任库所接受的内容。 使用受影响 RSA 的新证书会重新引入同一依赖。如果泄露的 CA 仍受信任，仅更换合法网站的证书，客户端仍可能接受该 CA 签发的另一个有效证书。协调 CA 和信任库操作，从实际客户端群组测试替代路径，并考虑固定公钥的系统。 CA/Browser Forum TLS 基线要求 · RFC 5280 叶证书 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>使用 Rayhunter、DagShell 和 RayScout 构建 Orbic RC400L 隐私实验室</title><link>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>配置 Orbic RC400L 隐私实验室，并测试 Rayhunter、DagShell 和 RayScout 的本地仪表板。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>Orbic RC400L 在一台口袋大小的 LTE 热点中整合了三种用途。EFF Rayhunter 标记异常的蜂窝信令。DagShell 显示热点的接口、路由和连接状态。RayScout 补充 Wi-Fi 和服务小区观测，并汇总 Rayhunter 警报。在私人渗透测试台上，这三个视图有助于记录自己的设备，并判断哪个层面产生了发现。
+从预配置设备或现有的授权访问开始。每次检查一项服务，并记录重启后哪些服务仍可用。RayScout 维护者说明了它与 Rayhunter 以及可选 DagShell 的并行运行方式。本文描述的三工具配置已对照项目文档和源代码核查。单台设备上的性能和稳定性仍需硬件测试。 RayScout v1.0.1 文档 三种工具和三个本地仪表板 # 连接 Orbic 自带的专用 Wi-Fi 网络，并输入包含协议和端口的完整地址。以下地址假设热点使用默认网关，各服务使用默认监听端口。
+工具 仪表板 用途 EFF Rayhunter http://192.168.1.1:8080 开始或查看蜂窝记录、检查启发式规则并下载捕获文件。 DagShell https://192.168.1.1:8443/ 检查运行时间、热点接口、路由和活动连接。 RayScout http://192.168.1.1:8090 查看 Wi-Fi 和服务小区观测、Rayhunter 状态，并导出本地会话。 Rayhunter 和 RayScout 通过 HTTP 提供仪表板。DagShell 使用本地证书通过 HTTPS 提供服务。浏览器警告表示浏览器尚未信任该证书。信任仪表板之前，请根据设备配置记录核对证书或签发证书的 CA。管理界面应留在专用的管理链路上。 EFF 网页界面文档 · DagShell 仪表板访问说明 · RayScout 仪表板访问说明 每次启动一项服务 # 先启动 Rayhunter。 确认硬件标签标明 RC400L。插入兼容 SIM 卡以监测蜂窝网络。EFF 表示 Rayhunter 不需要付费服务套餐。通过热点进行普通互联网连接仍受运营商的其他要求约束。打开 Rayhunter，检查是否存在时间戳合理的记录，并保存一份小型基线捕获。 EFF Rayhunter 常见问题 · Verizon Orbic 支持页面 在已准备或已管理的设备上验证 DagShell。 打开 HTTPS 仪表板，检查运行时间，并将 IP 与路由视图和测试台已知配置进行比较。查看设备配置记录中的已安装版本和证书信息。检查过程限定为只读诊断。 DagShell 项目文档 · DagShell 与 Rayhunter 指南 通过现有的授权 USB 管理访问添加 RayScout。 使用 RayScout 安装指南 配置 ARMv7 集线器和仅限 USB 的仪表板。该配置在已连接的计算机上通过 http://127.0.0.1:8090 打开。绑定 Wi-Fi 的标准 RayScout 服务使用表中的地址。添加蓝牙传感器或 GPS 来源之前，请阅读 RayScout 概览 。 重启并重复检查。 确认原厂管理页面、Rayhunter 记录和 DagShell 状态。若使用仅 USB 指南，手动重启 RayScout。仪表板可访问只证明 Web 服务有响应。更新的记录时间戳、网络状态和新观测可用于检查三条数据路径。 明确安装范围。 项目文档中的设备操作流程使用 Orbic 特权访问路径。预配置 Rayhunter 和 DagShell 的设备可作为前两个仪表板的基线。RayScout USB 流程假设已具备管理 USB 访问权限。如果设备没有此权限，请先使用模拟演示。
+在低负载下检查服务 # 使用自己的接入点和已知网络布局。在 RayScout 中查找该接入点的新观测。在 DagShell 中检查热点路由和状态。在 Rayhunter 中记录当前活动记录的时间和任何带名称的启发式警告。测试期间不要更改设置，将结果与已知配置比较。
+不同端口并不会隔离无线电模块。 RayScout 会轮询调制解调器 AT 接口，并通过 Rayhunter 的本地 HTTP 接口读取数据。部分调制解调器接口与 DagShell 重叠。如果结果停止更新或变得不一致，请停止额外的调制解调器轮询，再单独检查 Rayhunter。每次更改后都进行比较，并记录版本和症状。 RayScout 蜂窝采集器 · DagShell 设备配置 如果三个仪表板都无法使用，请重新打开 Orbic 原厂管理页面 http://192.168.1.1，检查 Wi-Fi 连接和网关。如果只有一个无法使用，请检查协议和端口，再确认相应服务是否运行。 Verizon 原厂管理说明 使用 Rayhunter 设备兼容性常见问题 识别热点，使用 Rayhunter 故障排查指南 处理记录故障，并通过 Rayhunter 安全分析指南 解释发现。警报只是调查线索。没有警报不能排除监控。 EFF 早期部署发现 需要时购买预配置基线设备 # STS Collective 提供三种适用于 Orbic 的购买选项。如果有 DagShell 选项，请选择 RayScout，并在下单前确认固件、硬件标签和随附配件。符合条件的商品使用 SIMEONONSECURITY 可享最高 20% 折扣。
+预配置 Rayhunter 和 DagShell 的 Orbic RC400L 可选择成色和固件的 Orbic 带固件选项的开箱 Orbic RC400L 围绕你想回答的第一个问题搭建基线。使用 Rayhunter 检查蜂窝信令，使用 DagShell 查看热点配置，使用 RayScout 观察附近的无线网络。检查内容之前，将记录和位置数据保存在本地。
+</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>通过已授权的 USB 访问在 Orbic RC400L 上安装 RayScout</title><link>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>运行 RayScout 演示，或在已获授权 USB 管理员访问权限的 Orbic RC400L 上安装 hub。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>将项目的 ARMv7 控制中心 复制到 Orbic RC400L 上即可安装 RayScout。请确认现有 USB 调试会话已拥有管理员访问权限。在前台启动 hub，并通过 USB 转发打开控制面板。对于原厂 Orbic 或尚无管理员访问权限的设备，请先运行下方的桌面演示。该演示会在相同界面中显示模拟观测数据。
+本指南针对 v1.0.1 版本。桌面可执行文件是各自操作系统的安装程序。单独的 rayscout-linux-armv7 文件才是本指南使用的 hub 二进制文件。安装程序和带标签的 README 在菜单选项上有所不同，网络安装程序依赖设备的特权访问路径。下面的直接复制流程使用现有 USB 会话。我们已对照带标签的源代码检查该流程，但尚未在设备上运行验证。 RayScout v1.0.1 版本 检查设备并下载文件 # 查看设备标签。使用运行正常 EFF Rayhunter 的 Orbic RC400L。外观相似的 RC400LX 或其他受 Rayhunter 支持的设备需要单独的兼容性依据。 RayScout 硬件要求 导出需要保留的 Rayhunter 录制内容，并将其存放在热点之外。给设备充电，然后用支持数据传输的 USB 线连接到已安装 Android Debug Bridge (ADB) 的电脑。 EFF 录制控制 · Android Debug Bridge 文档 从带标签的版本下载 rayscout-linux-armv7，并从 相同标签下载 rules.json 。在 macOS 上运行 shasum -a 256 rayscout-linux-armv7，在 Linux 上运行 sha256sum rayscout-linux-armv7，或在 PowerShell 中运行 Get-FileHash rayscout-linux-armv7 -Algorithm SHA256，计算二进制文件的 SHA-256。将完整值与 GitHub v1.0.1 版本元数据 中 ARMv7 资源的 digest 比较。两者一致即可确认下载文件与已发布资源相符。 通过 USB 传输并启动 hub # 在电脑上检查 USB 会话。此流程只连接 Orbic。等 ADB 将目标设备列为 device，且现有 shell 返回 uid=0 后再继续。如果 ADB 显示 unauthorized，或 shell 返回其他用户 ID，请先停止，不要复制文件。 ADB 设备与 shell 文档 adb devices -l adb shell id 在包含两个下载文件的文件夹中，将以下内容保存为 config.json。两个监听器都绑定到设备的 loopback 接口。此示例使用独立数据目录，并在检查控制面板时关闭 GPS 转发。
+{ &amp;#34;listen_addr&amp;#34;: &amp;#34;127.0.0.1:8090&amp;#34;, &amp;#34;nmea_listen_addr&amp;#34;: &amp;#34;127.0.0.1:10110&amp;#34;, &amp;#34;data_dir&amp;#34;: &amp;#34;/data/rayscout-local/data&amp;#34;, &amp;#34;rules_path&amp;#34;: &amp;#34;/data/rayscout-local/rules.json&amp;#34;, &amp;#34;cell_baseline_path&amp;#34;: &amp;#34;/data/rayscout-local/cell_baseline.csv&amp;#34;, &amp;#34;rayhunter_forward_gps&amp;#34;: false } 创建新的暂存目录。这些步骤会安装一份独立的二进制副本，不会更改启动和防火墙设置。 RayScout 配置源代码 adb shell &amp;#39;mkdir /data/rayscout-local &amp;amp;&amp;amp; chmod 700 /data/rayscout-local &amp;amp;&amp;amp; echo &amp;#34;Staging directory created&amp;#34;&amp;#39; 只有当 ADB 输出 Staging directory created 时才继续。按顺序运行以下命令。如果传输文件或更改权限失败，请停止。
+adb push rayscout-linux-armv7 /data/rayscout-local/rayscout adb push rules.json /data/rayscout-local/rules.json adb push config.json /data/rayscout-local/config.json adb shell chmod 700 /data/rayscout-local/rayscout adb shell 在 Orbic 命令行 中以前台方式启动 hub。
+/data/rayscout-local/rayscout -config /data/rayscout-local/config.json 保持该终端打开。在第二个终端中设置电脑端口转发。--no-rebind 可防止 ADB 替换电脑端口上已有的转发规则。 ADB 命令参考 adb forward --no-rebind tcp:8090 tcp:8090 转发成功后，在连接的电脑上打开 http://127.0.0.1:8090。如果 ADB 报告冲突，请停止并检查现有映射。确认控制面板已加载并显示 Rayhunter 状态，再与热点 Wi-Fi 上的 Rayhunter 面板进行比较。观察到自有接入点的新数据，说明采集路径正常。等待采集器更新，并查看前台日志排查问题。
+完成后，在运行 RayScout 的终端中按 Ctrl+C。如果创建了上面的转发规则，请运行 adb forward --remove tcp:8090 将其删除。暂存文件和已保存的会话仍位于 /data/rayscout-local。按此流程安装后，设备重启时需要手动启动 hub。配置为 Wi-Fi 访问的安装默认使用 http://192.168.1.1:8090。本 USB 配置使用转发到电脑的地址。 RayScout 启动源代码 · …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NVIDIA RTX PRO Blackwell 本地 AI 基准测试：16 至 96 GB</title><link>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>比较 5 款 RTX PRO Blackwell GPU 在本地聊天、视频生成和编程智能体并发任务中的表现，了解 24、32、48 和 96 GB 显存分别在哪些场景下影响结果。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>如果工作站用于本地聊天和视频生成，我会选到 32 GB RTX PRO 4500 为止。24 GB 显卡已能运行 270 亿参数的 4 位精度模型。32 GB 显卡装得下该模型的 8 位版本，还完成了全部 9 项视频任务。升到 48 GB 后，8 个测试模型中能装下的模型没有增加，但同时完成任务的编程智能体从 9 个增至 16 个。 Alex Ziskind 的基准测试 选卡取决于哪些内容需要同时放进显存。单人使用时，按你要运行的模型或要求最高的渲染任务选容量。搭建共享服务器时，除了模型权重，还要给会话预留显存。同一个模型服务实例让所有用户共享一份权重，但每个活跃会话仍需占用显存来存储自己的提示词和回复。
+编程智能体需要多少显存？ # 编程智能体会读取文件、调用工具，并在后续轮次中使用这些结果。每个打开的会话都在显存中保留对话状态。Agent Headroom 智能体并发容量测试在 5 款显卡上使用同一个 9B 模型，回放一段录制好的编程会话，其中包括工具调用。每个智能体最多可使用 64,000 个词元的上下文。只有完成所有轮次的智能体才计入结果。 智能体基准测试 从显存最小的显卡到最大的显卡，总显存增至 6 倍，能完成任务的智能体数量增至 19 倍。每张显卡只需加载一份模型。扣除这部分固定开销后，剩余显存越多，容纳的会话就越多。这些会话仍共享算力和显存带宽。在各自的测试负载下，4500 上的单个智能体生成文本更快，但 6000 同时服务的智能体多 29 个。
+RTX PRO 型号与显存 完成所有轮次的智能体数 该负载下每个智能体的输出速率 2000 · 16 GB 2 未报告 4000 · 24 GB 5 未报告 4500 · 32 GB 9 约 61 词元/秒 5000 · 48 GB 16 未报告 6000 Max-Q · 96 GB 38 约 19 词元/秒 所有智能体共享一个 9B 模型，每个智能体的上下文窗口为 64K。图中显示完成的会话数。
+模型已经加载，为什么用户还要等？ # 首词元延迟衡量从发出请求到收到回复中第一个词元的时间。测试同时向 vLLM 发出 64 个请求，每位用户发送 1,024 个词元，并要求返回 256 个词元。运行 Gemma 4 31B 时，首词元延迟从 48 GB 5000 上的 29 秒降至 96 GB 6000 上的 2.3 秒。对在终端前等待的团队来说，这 26.7 秒的差距比短回复剩余部分的生成速度更重要。 共享服务器基准测试 32 GB 显卡上的另一项模型测试说明了请求为何排队。4500 加载 27B 模型后，键值（KV）缓存约能容纳 65,000 个词元。缓存保存先前词元的键和值，模型每一步都能复用这些数据，省去重复计算。如果 64 个请求同时达到各自的完整长度，总量将达到 81,920 个词元，即 64 × (1,024 + 256)。仅提示词就有 65,536 个词元，已接近取整后的缓存容量估算值。首词元延迟达到 24.2 秒。缓存压力有助于解释这次延迟，显卡之间的算力和带宽也有差异。这些耗时可作为具体负载的参考。测试未说明具体采用的延迟统计量、运行次数和缓存设置。 vLLM 对 KV 缓存的说明 为便于直接比较，下表和图表中的两款显卡均运行 Gemma 4 31B。
+RTX PRO 型号与显存 64 个并发请求时的首词元延迟 5000 · 48 GB 29 秒 6000 Max-Q · 96 GB 2.3 秒 两款显卡使用相同的模型和请求长度。条形越短，等待时间越短。
+24 GB 和 32 GB 在哪些单项任务中影响结果？ # 做交互式聊天时，先确认模型能否完整装入 GPU 显存。5 款显卡均在同一台配有 128 GB 系统内存的 Dell Precision Xeon 工作站上测试。96 GB 显卡的全名是 RTX PRO 6000 Blackwell Max-Q Workstation Edition。运行 4 位精度的 Qwen 27B 约需 16.6 GB。在 16 GB RTX PRO 2000 上，CPU 承担了部分工作。在 24 GB RTX PRO 4000 上，整个模型都能装进显存。输出速率从每秒 12.9 个词元提升到 32.3 个词元，约为原来的 2.5 倍。96 GB 显卡在同一聊天任务中达到约每秒 80 个词元。 单用户基准测试 RTX PRO 型号与显存 4 位精度模型的运行设备 Qwen 27B 输出速率 2000 · 16 GB GPU 和 CPU 12.9 词元/秒 4000 · 24 GB 仅 GPU 32.3 词元/秒 6000 Max-Q · 96 GB 仅 GPU 约 80 词元/秒 以 4 位精度运行单个聊天会话。16 GB 显卡需要 CPU 协助。
+从 32 GB 升到 48 GB 有什么收益？ # 在 llama.cpp 对比测试中，8 个测试模型里，两款显卡能装下的是同样的 6 个。48 GB 5000 处理提示词和生成回复的速率都更高。测试没有说明各项百分比对应的具体模型。测试集中容量需求再高一档的模型约需 60 GB。如果某项任务需要 40 GB 显存，48 GB 显卡就有明确的容量优势。有关精度和上下文的更多信息，请参阅 32 GB 显存运行 Qwen 的硬件指南 。
+推理阶段 5000 相比 4500 的速率增幅 处理提示词 约 30% 生成回复 约 44% 每个百分比都比较两款显卡在同一阶段的速率。生成速率提高 44%，任务耗时的降幅仍小于 44%。
+哪款显卡能生成全部 9 段视频？ # 视频生成测试是否通过，取决于任务能否完成。ComfyUI 中的 LTX 2.5 测试将 3 种分辨率与 5、10 和 20 秒 3 种时长组合。只有全程在显卡上运行的任务才计入结果。16 GB 显卡起初通过从系统内存流式读取数据生成了一段 720p 视频。关闭这一回退机制后，显存容量就成了限制。 视频生成 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEB 的训练证明能产出有用的科研成果吗？</title><link>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>结合 NEB 的 Kepler 和 TESS 模型、模型未通过的低亮度恒星对照检验，以及科研长期采用所需的证据，评估 NEB 区块链。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte（NEB）产出 可供独立检验的模型。项目已公布的测试中，最有说服力的一项也揭示了模型的局限。在留出用于评估的望远镜观测信号中，NEB 的凌日系外行星巡天卫星（TESS）模型识别出了 250 个食信号中的 223 个。在一组亮度较低的恒星样本中，同一模型在噪声对照里标记出的食信号比在真实观测数据中还多。对天文学家而言，这些结果足以让人试用这个免费模型。对正在衡量多年电费支出的矿工而言，模型产出是否有需求仍有待证实。 项目的 TESS 实验与对照 NEB 的训练证明在出块后留下什么 # 训练证明 将挖矿奖励资格与在训练数据上执行的一项计算绑定。NEB 采用整数运算，让其他节点能够精确复现结果。名为 BLAKE3 的哈希函数把计算结果和尝试密钥转换为一个抽签数值。达到较宽松的网络阈值，就能获得一个合格份额。达到更严格的出块阈值，矿工就能提议一个区块。 NEB 份额规则 NEB 主网于 2026 年 11 月 18 日上线，搭载两个 分类器，即经训练后为信号分配标签的小型神经网络。Kepler 模型用于区分可能的行星凌日和假阳性。当某个天体从恒星前方经过时，恒星的观测亮度会下降，这种现象称为凌日。TESS 模型用于区分疑似食信号和无用信号。每个模型都有各自的权重，也就是训练过程中学习得到的数值。区块轮流使用这两套数据集。 主网规范 · 模型架构 从 GPU 到可复用的模型 协议规定的内容 尝试 候选区块头选出 16 个样本。这些样本的训练梯度给出了权重的建议调整方向和幅度，并参与确定抽签数值。 链上份额 抽签数值达到网络份额目标后，该份额便有资格被纳入区块。矿池用于记账的份额更容易获得，另有其用途。 模型更新 区块列出上一轮符合条件的份额。各节点复现这些份额对训练的贡献，并更新对应的权重。列表为空时，权重保持不变。 导出 节点通过 getmodel 调用提供模型数据。研究人员可以用模型快照为其他观测数据打分，并比较不同方法。 评估电费时，这一区别很重要。模型状态固定时，矿工会缓存各个样本的精确计算结果，并在后续尝试中复用。尝试越多，抽中的机会就越多，模型的学习量却未必同比例增加。共识机制核验计算结果。独立验证 衡量科研价值。 份额与更新规则 · 白皮书中的计算复用与相关假设 · 节点接口 天文评估结果在哪些条件下成立 # 项目方用 1,860 个未参与训练的留出信号，评估了 区块高度 11,457 对应的 TESS 模型快照。由于样本中大多是无用信号，把所有信号都判为无用的规则也能达到 86.6% 的准确率。NEB 达到了 95.0%。与总体准确率相比，各类误判的数量提供了更多信息。 TESS 评估与数据准备 留出信号评估项目 结果 识别出的已知食信号 250 个中识别出 223 个 漏检的已知食信号 250 个中漏检 27 个 被标记为待复核的无用信号 1,610 个中有 66 个 标记结果中已知食信号的占比 289 个中有 223 个，约 77% 团队用另一套流程处理了 1,977 颗亮度较低的恒星，并通过对照实验发现了一个弱点。团队将每条光变曲线上下翻转，真实的亮度下降便会变成峰值。然而，模型在翻转后的曲线上将 319 个信号判为食信号，在真实曲线上却只判出了 56 个。对这组样本而言，把模型标记的每个信号都交给天文学家，会浪费有限的复核时间。 低亮度恒星对照实验 随后，项目团队检查了原始图像的像素，以确定亮度下降来自哪里。团队在两轮运行中共报告了 六个食双星系统，每个系统中的两颗恒星会从彼此前方经过。其中五个已收入星表。像素检查提供了决定性证据。独立的 neb-sky 程序使用 CPU 线程搜索更多光变曲线。项目的挖矿程序也提供了可自行启用的搜索功能。仅凭挖出一个区块，无法证明矿工参与了这项搜索。 项目结果 · 天区搜索功能发布 NEB 要长期运作，需要满足哪些条件？ # 科研应用。 向独立团队提供一个冻结的模型、模型未见过的恒星观测数据，以及固定的复核预算。以每小时找回的候选信号数量为指标，与常规分类器或优先检查像素的搜索方法比较。公布成功检出的结果，同时公布漏检和误报。早先的一项 Kepler 测试说明了这种风险。在一次盲测中，搜索流程找回了 17 个已知行星信号，而区块高度 1,428 对应的旧版测试网模型只把其中九个判为行星信号。 Kepler 盲测找回结果 区块链带来的价值。 在相同的公开数据上进行一次常规训练，与 NEB 比较，采用相同的留出集评分指标，并实测插座端用电量。可复现的权重变更历史有助于外部人员审计结果。如果成本更低的常规训练能达到同等或更好的筛查效果，以挖矿为筹资机制的经济依据就会减弱。 NEB 白皮书 长期安全与资金来源。 NEB 的目标出块速度为每分钟一个区块，初始区块补贴为每个区块 20 NEB，其中 5% 分配给项目方。补贴每 450,000 个区块减半。随着补贴下降，应跟踪独立矿工、手续费收入和模型的持续使用情况。代币有交易、挖矿程序能运行，仍不足以证明项目拥有回头客，也不足以证明网络能抵御算力集中带来的风险。 共识参数 · 项目的安全假设 NEB 值得开展 科研试用。长期投入挖矿还需要更充分的证据。值得关注的是，外部团队能否用已发布的模型快照，在固定预算内找回更多真实信号。若想亲自测试网络，请参阅 NEB 矿池挖矿指南 。若想估算试验成本，请参阅 RTX 3070 挖矿对比（NEB 与 Pearl） 。
+</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>哪些旧笔记本、台式机和手机值得用来运行私有 AI？</title><link>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>用 llama.cpp RPC 让两台电脑共同容纳一个模型，对比 Ollama 的不同方案，并在闲置硬件上测量提示词处理速度、内存余量和功耗。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>两台电脑共跑一个模型？ 在存放模型文件的机器上运行 llama-server，在另一台机器上运行 llama.cpp RPC 工作节点。工作节点存放模型的一部分，并用自己的硬件参与计算。使用原版 Ollama 时，第二台服务器提供的是另一个接收完整请求的去处。选择方案前，先弄清缺的是容纳单个模型的空间、处理长提示词的时间，还是同时为第二位用户服务的能力。
+从你手头最快的电脑开始。 用本地模型处理一条实际会用到的提示词，再判断第二台设备要解决什么问题。如果备用笔记本能在台式机处理聊天时完成转录任务，额外耗电就有了回报。如果两台机器各自的可用内存都不够，而拆分模型后响应速度仍能满足任务要求，就值得让两台机器合跑一个模型。旧手机往往适合充当客户端。
+确认单台设备能装下什么模型 # 三部各有 8 GB 内存的手机加上一台有 16 GB 内存的笔记本，共有 40 GB 的已安装内存。笔记本上的应用只能访问笔记本自身的内存。操作系统和其他程序也要占用一部分。模型运行时需要为权重、临时缓冲区和键值缓存留出空间。键值缓存用于保存先前词元的信息。对话越长，同时使用的用户越多，内存需求就越高。即使模型文件小于已安装内存容量，也要按实际打算使用的上下文长度做加载测试。 模型大小、上下文与内存 手头已有的硬件 首个试跑任务 旧办公台式机或笔记本 在本机加载一个小型量化模型。用一份常用文档做摘要，记录耗时。 游戏台式机 检查已安装的运行时是否识别 GPU。加载模型时观察显存和系统内存的占用。 备用手机 用浏览器充当聊天客户端，或在离线状态下运行一个小任务。长时间插电前先检查电池状况。 另一台性能足够的电脑 给这台机器单独安排任务，例如音频转录、生成用于搜索的嵌入向量，或运行同一聊天模型的另一份实例。 量化以较低精度存储权重，从而减少内存占用。混合专家模型处理每个词元时，只使用部分专家的权重，但运行时仍需能访问其他专家。将部分计算卸载到 CPU，或依托存储设备加载模型，都以增加传输时间为代价，节省紧张的显存。购买转接器、交换机或 GPU 前，先用准备采用的模型文件、运行时构建版本和上下文长度做测试。 llama.cpp 推理与硬件后端 第二台机器能多提供多少内存？ # 以 Qwen2.5-14B-Instruct 为例估算容量。它的 Q4_K_M GGUF 文件占用 8.99 GB 磁盘空间，约合 8.37 GiB。光是文件大小，就已经超过了 8 GiB GPU 的显存容量。先分别测量每台机器的可用显存和可用系统内存。在采用统一内存的设备上，CPU 和 GPU 共用同一内存池。把两者相加会把账面容量算成实际容量的两倍。 各量化版本的文件大小 上下文长度会改变内存需求。这个模型有 48 层、8 个键值头，每个头有 128 个值（5,120 个隐藏维度除以 40 个注意力头）。键和值各用 16 位时，每个 token 的缓存约占 192 KiB，即 2 个数组 × 48 层 × 8 个头 × 128 个值 × 2 字节。对于单条序列，2,048 个 token 约需 0.375 GiB 缓存。达到 8,192 个 token 时，缓存需要 1.5 GiB。加上文件大小，两种情况下的估算分别为 8.75 GiB 和 9.87 GiB，尚未计入计算缓冲区、内存分配和操作系统开销。换用其他模型或缓存格式，计算结果也会变。 Qwen 模型配置 如果台式机有 6 GiB 可用显存，工作节点还有 4 GiB 可用，那么在上下文较长的那个例子中，两台机器合计只剩约 0.13 GiB 余量。试着缩短上下文，或把部分层放进主机的系统内存，再实际测量。一台配有 32 GB DDR3 内存、2 GB Quadro K2000M 和 SSD 的 ThinkPad W530，面临的是另一个问题。先用 CPU 推理，记录提示词处理速度和输出速度。在把显存纳入预算之前，先确认推理运行时是否列出了这块 Quadro。如果 CPU 处理长文档太慢，跟不上聊天节奏，先试着让电脑在夜间生成摘要，再考虑把这台笔记本用作 RPC 工作节点。 读者的 ThinkPad 配置 在性能最强的主机上启动本地聊天 # 使用与操作系统和硬件匹配的 llama.cpp 官方构建版本。选择一个小型 经过指令微调的 GGUF 模型文件，并确认许可证允许你的用途。GGUF 将模型打包成兼容运行时能够加载的格式。确认 llama-server 已在 PATH 环境变量指定的路径中，然后在终端中启动服务并加载本地模型文件。 llama.cpp 服务器文档 llama-server -m /path/to/model.gguf 默认设置下，服务器监听回环地址。在 同一台电脑上 用浏览器打开启动时显示的本地地址，然后发送一条简短的提示词。在同一块 GPU 上跑基准测试之前，用 Ctrl+C 停止在前台运行的服务器。如果模型耗尽可用内存，换用更小的模型重启，或用 llama-server -m /path/to/model.gguf -c 2048 将上下文限制为 2,048 个词元。提示词和回答都要计入这个上限，记得为两者预留空间。
+给 llama-server 接入第二台电脑 # 使用两台可信机器，并让两台运行同一修订版本的 llama.cpp。以下命令依据 2026 年 11 月 28 日查阅的上游修订版本，属于文档示例。编译两台机器上的程序时，都启用 -DGGML_RPC=ON，并启用各自硬件对应的后端，例如受支持的 NVIDIA GPU 使用 -DGGML_CUDA=ON。此版本的工作节点可执行文件是 ggml-rpc-server。它默认提供受支持的加速设备，在没有可用加速设备时则提供 CPU 设备。用 CPU 工作节点测试空闲系统内存。GGUF 文件留在主机上。 固定版本的 RPC 编译与使用指南 在工作节点上，从构建目录运行以下命令。检查启动日志，确认监听地址在回环接口上，并核对设备名称和可用 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何用 2 部旧安卓手机联合运行同一个语言模型</title><link>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>用 PrivateLM 将两部 Android 手机配对，再根据手机的实测权重读取速率和千兆链路假设，估算 llama.cpp RPC 的加载时间与每秒生成的 token 数。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>2 部旧安卓手机可以联合运行同一个语言模型。 在 PrivateLM 中，1 部手机打开模型文件并运行聊天，另 1 部手机把部分权重存入 RAM，并用自己的 CPU 参与计算。先选一个第 1 部手机单独就能加载的小模型。分别在第 2 部手机参与和不参与时发送同一条提示词，比较回复耗时，并核对内存分配。如果你有闲置的笔记本电脑、台式电脑，或只想用一部手机作为聊天终端，请参阅 如何为私有 AI 环境中的旧设备分配角色 。
+准备 2 部手机 # 两部手机都需要运行 64 位 ARM 版 Android，且系统版本为 Android 9 或更高。选运行更快、空闲内存更多的那部作为协调端。首次运行时，让 2 部手机都保持唤醒。以下步骤以 PrivateLM 的安卓版集群发行版及其源代码为依据。下文的速度数据来自另一个项目，测试设备的型号已列出。 PrivateLM 集群发行版 · 安卓构建要求 在 2 部手机上分别从上方发行版的附件中下载 PrivateLM-1.0.7.apk。打开文件。如果安卓系统提示授权，请允许用于打开文件的应用安装此软件包。安装后关闭这项权限。 只在协调端从 Qwen 下载 qwen2.5-0.5b-instruct-q4_k_m.gguf。本实验使用 GGUF 格式的模型文件。下载文件为 491 MB。请为下载文件和导入后的副本预留存储空间。模型加载时，工作端会收到分配给自己的权重。 本实验使用的 Qwen 模型文件 将 2 部手机接入同一个私有 Wi-Fi 网络，确保彼此可通信。完成下载后，可以使用一台未接入互联网、且只连接测试设备的备用路由器。工作端接受未经身份验证的 llama.cpp RPC 连接。让可选的 HTTP 服务器保持关闭，并使用一条无害的提示词。 安卓工作端的实现 配对工作端并运行模型 2 次 # 在 2 部手机上打开 Settings (设置)，选择 Phone cluster (手机集群)。在备用手机上选择 Worker (工作端)。如果安卓系统提示是否允许不受限制地使用电池，请处理提示，然后返回 PrivateLM。保持工作端页面打开，等待二维码出现。在协调端选择 Master (协调端)，点按 Scan a worker&amp;#39;s QR code (扫描工作端二维码)，再用协调端的摄像头对准工作端屏幕。如果系统提示，请允许访问摄像头。 确认协调端显示 Workers (1) (工作端数量为 1)。出现此状态即表示配对成功。如果配对失败，请确认 2 部手机仍在同一个网络中，并检查路由器是否允许 Wi-Fi 客户端相互通信。如果摄像头有问题，请在协调端使用 Find nearby (查找附近设备)，然后点按对应工作端旁的 Add (添加)。 配对界面控件 在协调端打开 Models (模型)，再进入 My models (我的模型)。点按 Import (导入)，选择 Import file (导入文件)，然后在安卓文件选择器中选中已下载的 GGUF 文件。文件出现在模型库后，点按该行的 Load (加载)。本次测试请使用 GGUF 文件。PrivateLM 的 LiteRT 模型在单部手机上运行。 模型库界面控件 测量协调端单独运行的耗时。 应用提供选项时，选择 Load on this phone only (仅在本机加载)。打开 Chat (聊天)，发送“请给我 5 种让旧手机重新派上用场的方法。”分别记录从发送到首次看到文字、从发送到回复完整生成的耗时。保留输出，方便比较回复长度。如果应用自动把模型分配给多部手机，这次加载便无法提供单机耗时。请选择一个更小的 GGUF 文件来做对比。 在 2 部手机上联合运行同一个文件。 在模型库中，点按当前模型对应的 Unload (卸载)。重新加载同一个文件。如果协调端有足够的内存，点按 Share with 1 worker (与 1 个工作端共享)。如果模型超出协调端的内存预算，而多部设备的合计预算足够，应用会自动选择参与运行的设备。新建聊天，使用相同设置再次发送同一条提示词。 此版本的模型分配机制 确认 2 部手机都参与了计算。 返回协调端的集群页面。在 Loaded model (已加载的模型) 下，确认显示 Running on 2 phones (正在 2 部手机上运行)，并且每部设备分到的权重都大于 0。应用读取远端的权重缓冲区，再根据模型文件的剩余部分估算协调端分担的权重。在工作端，确认显示 Sharing with master (正与协调端共享)，且 Holding (模型权重占用的内存) 的数值大于 0，作为再次核对的依据。工作端即使已配对，只要没有分到权重，这次运行就不算分布式运行。
+选择更大的模型或加入第 3 部手机 # 假设安卓系统报告 协调端有 2 GiB 空闲内存，工作端也有 2 GiB 空闲内存。此版本将协调端空闲 RAM 的 70% 和工作端报告的空闲 RAM 的 75% 分别计入预算。合计预算为 1.40 + 1.50 = 2.90 GiB。规划器按模型文件大小的 1.10 倍估算所需内存。Qwen2.5-3B-Instruct Q4_K_M 的磁盘文件大小为 2.105 GB，约合 1.96 GiB。估算所需内存为 2.16 GiB。这个数值超出任意 1 部手机的单机预算，但在双机的估算预算内。以上是按公式算出的估值。较长的上下文、临时缓冲区或其他应用占用 RAM，仍可能导致加载失败。 Qwen 的 3B 模型文件 · 规划器的计算方式 先确认小模型能正常运行，再试这个文件。 卸载小模型，在协调端导入并加载较大的文件，然后再次检查 2 部手机各自分到的权重。要测试第 3 部手机，请在这部手机上安装相同的 APK，接入同一个私有网络，将角色设为工作端，再用协调端扫描这部手机的二维码。卸载并重新加载模型。检查每个工作端为模型占用的内存。协调端会把上报相同设备型号名称的工作端合并显示在同一行。规 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何在 Linux 上使用 NVIDIA GPU 在 Suprnova 矿池挖 NEB</title><link>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>使用 NVIDIA GPU 在 Linux 上挖 NEB。比较 Suprnova、HeroMiners、2Miners 和 LuckyPool 的 TLS 地址、手续费和最低付款额。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>要在 Linux 上挖 Neural Engine Byte（NEB），请向 Suprminer 提供你的 NEB 公开收款地址，并连接 Suprnova 矿池的 TLS 端口 7806。 第一项有效信号是挖矿软件显示有份额获接受。第二项是矿池在同一地址下显示对应的矿工标识。在我们于 2026 年 11 月进行的测试中，三张 GeForce RTX 3070 均通过这两项检查。这次测试使用 Suprminer v1.9.63，时间早于 12 月的网络升级。 Suprnova 设置指南 要点 # 只向矿池提供你的 公开收款地址。将加密钱包文件和密码保存在你信任的计算机上。 确认 每张选定的 GPU 都有份额获接受，并核对 Suprnova 上的矿工名称。 选择备用矿池前，先比较 NEB 矿池地址 。 跟踪奖励 从未确认变为可支付 的过程，再把这笔币计入可用金额。 开始前 # 硬件和用时。 本指南使用 x86-64 Linux 和 NVIDIA RTX 3070。本文指定版本的挖矿软件支持 GTX 16 系列及 RTX 20 至 50 系列，建议使用 NVIDIA 驱动 610 或更新版本。驱动正常运行时，设置约需 15 至 30 分钟，另需等待份额提交和付款。你需要能够使用 Shell，并拥有可写入的目录。请以普通用户身份运行挖矿软件。 钱包和软件。 NEB 项目提供钱包，Suprnova 单独分发 Suprminer。将两份下载分别存放在不同目录中，以免混淆各自的校验和文件。 NEB 钱包发布页 · 下文使用的 Suprminer 版本 显卡选择。 运行 nvidia-smi -L，记录为本次测试预留的每张 GPU 的 UUID。先停止这些卡上的其他任务。下方的 Shell 示例使用一张 GPU。矿池允许同一矿工使用多张 GPU。 Suprminer 的 NEB 挖矿指南 1. 创建钱包并保存收款地址 # 在可信的计算机上下载适用于你所用操作系统的 NEB 1.2.0 钱包安装包。Linux 版随附签名密钥、已签名的校验和清单和压缩包签名。根据项目的发布说明核对密钥指纹，验证签名和压缩包，然后解压。钱包和挖矿软件可以在不同计算机上运行。 钱包发布页和验证说明 已发布的 x86-64 Linux 钱包要求 glibc 2.34 或更新版本。在运行钱包的计算机上执行 getconf GNU_LIBC_VERSION 检查版本。对于 x86-64 Linux，将 NEB 1.2.0 发布页 提供的压缩包及其对应的 .sig 和 release-key.asc 放在同一目录下。先显示密钥信息。
+gpg --show-keys --with-fingerprint release-key.asc 将指纹与项目发布说明中的 EBF3 A9A0 37BC D121 0464 2A30 D7FC 5241 9E25 BBC4 核对。只有两者一致才继续。下面的操作会先验证压缩包的分离式签名，再解压。
+wallet_archive=neb-1.2.0-linux-x86_64.tar.gz gpg --import release-key.asc &amp;amp;&amp;amp; gpg --verify &amp;#34;$wallet_archive.sig&amp;#34; &amp;#34;$wallet_archive&amp;#34; &amp;amp;&amp;amp; tar -xzf &amp;#34;$wallet_archive&amp;#34; 进入解压后包含 neb-wallet 的目录，使用一个尚未使用的钱包文件名。项目文档列出了以下命令。如果你已有 NEB 主网钱包，请跳过创建步骤。
+umask 077 ./neb-wallet --wallet wallet.txt new ./neb-wallet --wallet wallet.txt address 备份加密钱包文件及其密码。 只将以 neb1 开头的公开地址复制到矿机。Suprnova 使用该地址作为你的账户。下文的挖矿密码 x 是矿池使用的占位值。 NEB 钱包文档 · Suprnova 设置指南 2. 验证 Suprminer 并检查数据集 # 在当前网络中，使用 NVIDIA GPU 时请选择 Suprminer v1.9.79 或更新版本。自 2026 年 12 月 9 日的第 30420 个区块起，每次 NEB 挖矿尝试都使用 Kepler 和 TESS 两个模型。 Suprminer 网络升级说明 在矿机上使用一个空目录，从 Suprminer v1.9.120 下载页 下载 suprminer-1.9.120-linux-x86_64.tar.gz。下方的哈希摘要 仅适用于此 Linux NVIDIA 构建版本。如果校验失败，请停止操作，先别解压。若使用其他版本，请获取与所下载文件完全对应的摘要。 发布方提供的 SHA-256 校验和 archive=suprminer-1.9.120-linux-x86_64.tar.gz printf &amp;#39;%s %s\n&amp;#39; \ dfd8e43ec85fb52f838008e9ed9acb2d28e5f7f80bd1b03468758d0adfc16362 \ &amp;#34;$archive&amp;#34; | sha256sum --check --strict - &amp;amp;&amp;amp; tar -xzf &amp;#34;$archive&amp;#34; &amp;amp;&amp;amp; cd suprminer-1.9.120 使用 nvidia-smi -L 查到的 GPU UUID 进行设置。Suprminer v1.9.120 首次运行时会下载并验证 neb-datasets.bin。离线安装时，将 16,087,037 字节的主网数据集 复制到可执行文件所在的目录，或传入 --neb-dataset /path/to/neb-datasets.bin。自检会分别比较两种工作负载的 GPU 计算结果和 CPU 基准结果，然后退出。 数据集发布页 · 挖矿软件自检和离线选项 export …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>三张 RTX 3070 挖矿收益对比：NEB 与 Pearl</title><link>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>按 $0.115/kWh 的电价，对比 NEB 矿池入账收益与同一组三张显卡的 Pearl 估算收益，了解 NEB 的电费盈亏平衡币价，以及 Pearl 的 FP8 提案对 RTX 30 和 RTX 40 系列的影响。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>用我们这三张 RTX 3070 挖矿，Pearl 的 预估每日 GPU 净收益更高。按 $0.115/kWh 的电价计算，Neural Engine Byte（NEB）试挖 扣除 GPU 电费后折合每日净收益 $1.01。如果所有未确认奖励都达到结算条件，则折合每日净收益 $1.25。同一组三张卡挖 Pearl（PRL）的估算净收益为 每天 $2.81。这次试挖中，NEB 的收益足以覆盖显卡板卡功耗对应的电费。如果挖 Pearl 变得不划算，NEB 值得重新评估。净收益未计入显卡购置成本。
+三张 RTX 3070 挖 NEB 的实际收益 # 截至 2026 年 11 月 28 日晚上 7:38（美国中部时间），Suprnova 矿池测试已运行约 22.13 小时。三张卡在矿池中共用一个矿工标识。Suprnova 的账户 API 显示，已支付 3.17454 NEB，已确认待支付 0.86145 NEB，未确认 0.51558 NEB。
+矿池 API 中的 totalBalance 为 4.03599 NEB，其中包含以往已支付的款项。加上尚未达到结算条件的入账收益，矿池账户迄今累计获得 4.55157 NEB。这些入账收益还包括正式计时前紧接着进行的两次短暂调试试跑。 Suprnova 支付条款 · 矿池 API 文档 我们按矿池提供的 SafeTrade NEB/USDT 报价，以 每枚 NEB $0.442 估算入账收益的价值，并按 USDT 与美元等值计算。行情源显示，过去 24 小时的成交额约为 14,049 USDT。最近一笔成交价可作为估值依据。指定数量实际能卖到的价格取决于买单、买卖价差和手续费。本次测试没有进行任何卖出交易。 Suprnova 行情源 · NEB 上市交易市场 三张卡合计，每日金额（美元） NEB，仅计已确认 / 含未确认 Pearl 估算值 扣费前总收入 未测量 $3.67 扣除矿池费和挖矿软件费后的收入 $1.93 / $2.18 $3.56 GPU 电费 $0.93 $0.75 扣除 GPU 电费后的净收益 $1.01 / $1.25 $2.81 所有数值均用未四舍五入的原始数据计算。即使计入尚未达到结算条件的 NEB，按三张卡合计，Pearl 的估算日净收益仍高出 $1.55，NEB 的净收益比 Pearl 低 55%。已支付和待支付的入账收益均已扣除 Suprnova 的 1% 矿池费。Suprminer 挖 NEB 的费率为 0%。根据 7,837 次遥测读数，三张卡的平均总板卡功耗为 336.9 W，折合每天约 8.09 kWh。每张卡的功耗上限均设为 120 W。 Suprnova 矿池条款 同一组三张卡的 Pearl 收益如何估算 # 切换前一刻，挖矿软件报告三张卡的算力分别为 70.22、70.25 和 70.23 TH/s，对应的板卡功耗分别为 89.6、93.6 和 88.7 W。我们用总算力 210.70 TH/s 乘以 Hashrate.no 给出的即时收益率，即每 TH/s 每天 $0.0174，再扣除 LuckyPool 的 1% 矿池费和 SRBMiner 3.9.0 挖 Pearl 的 2% 开发者费，最后扣除电费。TH/s 是 Pearl 工作负载的算力单位。直接拿 Pearl 的 TH/s 和 NEB 的 MH/s 相除，所得比值没有意义。 Pearl 收益率 · LuckyPool 条款 · SRBMiner 3.9.0 费率表 对比项目 计算方法 NEB 折算每日收入 入账 NEB 数量 × 24 ÷ 22.13 小时 × $0.442 Pearl 扣费后收入 210.70 × $0.0174 × 0.99 × 0.98 每日电费 板卡功耗（W）÷ 1,000 × 24 × $0.115 两列数据的依据不同。 NEB 按矿池实际入账收益折算为日收入。Pearl 采用切换前的读数和随后取得的市场收益率。两列数据均未展示同一时段内的 24 小时实际到账额、持续的收益反超或按插座电表读数核算的利润。净收益未计入主机耗电、散热用电、电源转换损耗、硬件成本、支付手续费和卖出成本。对比也未计入 Pearl 的可选合并挖矿收益。 Pearl 矿池选项 · Pearl 挖矿配置与收益分析 Pearl 迁移到 FP8 对 RTX 30 和 RTX 40 系列意味着什么 # 截至 11 月 28 日，Pearl 已在测试网启用 FP8。11 月 26 日合入的共识变更尚未设定主网激活的区块高度。这里的 FP8 指采用特定舍入规则的八位浮点矩阵运算。规则纳入了 H100 和 B200 两套运算规范。GPU 即使支持部分 FP8 运算，运行结果也未必符合任一规范的验收要求。 已合入的 Pearl 共识变更 · 验证器的设备运算规范 RTX 30 系列，包括我们使用的 3070。 Ampere 的 Tensor Core 不支持原生 FP8 运算。如果主网启用已合入的运算规范，且始终没有实用的兼容挖矿软件，当前的 Pearl 收益就很难用于预测这些显卡的后续收益。 NVIDIA 计算能力对照表 RTX 40 系列。 Ada 支持原生 FP8，但累加行为不同。另一项仍在审议的提案描述了一套用 RTX 4070 Ti SUPER 测试过的 Ada 运算规范。共识验证器和证明系统的相关工作尚未完成。截至 11 月 28 日，该提案仍处于开放状态。我们没有测试 RTX 40 系列显卡。 Ada 设备提案与测试结果 Pearl 之后，挖 NEB 还能赚钱吗？ # 试挖的 4.94 NEB/天 按矿池入账收益计算，包含尚未达到结算条件的奖励。按这一产量，币价约为 $0.19/NEB 时，收入刚好覆盖 GPU 电费。在产量、费率、电费和 Pearl 收益率均保持不变的情况下，要达到 Pearl 的 $2.81 净收益，NEB 币价需约为 $0.76/NEB。如果只计已确认 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Home Assistant Core 2026.11 回退到 2026.10.4：修复 HTTP 存储版本 3</title><link>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Home Assistant Core 2026.11 在 Yellow 上回退到 2026.10.4 后，修复 HTTP 存储版本 3 错误。包含带保护措施的命令和经过验证的输出。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>Home Assistant Core 2026.11 更新失败后，我的 Yellow CM4 回退到了 2026.10.4。Yellow 仍可通过网络访问，但不再提供仪表盘。回退后，HTTP 设置文件的存储版本为 3.1，而 Core 2026.10.4 支持版本 2.2。我保留了原文件，在严格检查下转换其副本，恢复 HTTP 访问，然后将 Core 更新到 2026.11.1。
+要点 # 确认版本不匹配。 将 Core 日志错误与已安装的版本和 HTTP 存储版本对照。 保留文件。 恢复前，保留未更改的副本和一份设备外备份。 验证结果。 检查 Core 状态、已保存的监听端口、仪表盘和已安装版本。 针对本案例的修复步骤： 保留 HTTP 文件 ， 创建并验证版本 2.2 候选文件 ， 停止 Core 后安装该文件 ，并 验证更新结果 。转换过程会检查原始字段，字段不一致时停止。不要将此方法用于未经检查的 HTTP 文件。
+开始之前 # 你需要能接触 Yellow CM4、USB-C 数据线、可用的串行控制台，以及可用备份或保留的配置。手动步骤需要访问主机 shell，并仔细检查 JSON。请为诊断和修复留出至少 30 分钟。大型安装中的 Core 启动和备份恢复需要更长时间。
+识别故障 # Core 日志中出现了决定性错误：
+Storage file http has version 3 which is newer than the max supported version 2 较旧的 Core 版本无法加载 http。前端和其他依赖 HTTP 的组件也无法工作。路由器租约正常、Observer 页面可访问，都不能证明仪表盘可用。 Home Assistant Core 问题 #190583 记录了多个安装中出现的同类回退故障，包括 Yellow。 我在该问题下的评论 记录了在这台 Yellow 上测试的恢复方法和 Core 最终状态。
+**网页无法访问的原因：**Core 2026.11 将 .storage/http 写成 3.1 格式。回退恢复了 Core 2026.10.4，却没有恢复兼容的 HTTP 文件。Core 2026.10.4 会拒绝存储版本 3。这台 Yellow 保存的 intermediate_v6 配置也不符合旧版架构。首次更新为何失败并触发回退，原因未知。截至 2026-11-15，相关问题仍处于开放状态，讨论中没有维护者确认的修复方案。
+更改文件之前，检查已安装的 Core 版本和 HTTP 存储：
+ha core info --raw-json | jq -r &amp;#39;.data.version&amp;#39; storage=/mnt/data/supervisor/homeassistant/.storage jq &amp;#39;{version, minor_version, pending_present: (.data.pending != null), profile: .data.stable.ssl_profile}&amp;#39; &amp;#34;$storage/http&amp;#34; ha core logs | grep -F &amp;#39;Storage file http has version 3&amp;#39; 以下输出对应本案例，其中时间戳和私人信息已删除：
+2026.10.4 { &amp;#34;version&amp;#34;: 3, &amp;#34;minor_version&amp;#34;: 1, &amp;#34;pending_present&amp;#34;: false, &amp;#34;profile&amp;#34;: &amp;#34;intermediate_v6&amp;#34; } Storage file http has version 3 which is newer than the max supported version 2 以下恢复命令会比较 Supervisor 保存的监听端口与 HTTP 文件中的值，但不会显示任何一个值。如果二者不同，请先检查 Core 的实际监听端口，再更改文件。
+信号 含义 Core 支持存储版本 2，文件报告版本 3 旧版本无法加载已保存的 HTTP 设置 HTTP 文件与 Supervisor 列表中的监听端口不同 判断原因前，先检查 Core 的实际监听端口 首页有响应，但 Core 状态仍为 STARTING 前端有响应并不能证明启动已完成 保留恢复选项 # 再次更新前，请在 Yellow 设备之外保留可用备份。 Home Assistant 备份指南 介绍了云端和设备外的存储位置。加密备份需要对应的恢复密钥。排查此存储版本不匹配问题时，不要擦除 NVMe 数据盘。
+编辑 HTTP 文件之前，先复制它：
+storage=/mnt/data/supervisor/homeassistant/.storage test ! -e &amp;#34;$storage/http.before-recovery&amp;#34; &amp;amp;&amp;amp; cp -p &amp;#34;$storage/http&amp;#34; &amp;#34;$storage/http.before-recovery&amp;#34; &amp;amp;&amp;amp; cmp -s &amp;#34;$storage/http&amp;#34; &amp;#34;$storage/http.before-recovery&amp;#34; 如果命令失败，请停止。不要覆盖已有的同名恢复副本。选择新名称，并在继续前重新检查。
+仪表盘不可用时，请使用 Yellow 的串行控制台。 Nabu Casa 的 Linux 和 macOS 指南 介绍了 USB-C 连接方式和 JP1 UART 位置。请按照适用于你硬件的 CM4 说明操作。
+应用针对版本 3.1 测试过的修复方法 # 首选方法是使用更新前的兼容 HTTP 文件。如果适合完整恢复，请按照 Home Assistant 文档中的流程恢复备份。如果只提取一个文件，请先确认其存储版本和保存的监听端口，再替换活动文件。没有可用的兼容 HTTP 文件时，我在这台 Yellow 上测试的直接修复方法就是下面的命令。
+该问题最初的临时解决方法 会移走 .storage/http，让旧版 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何选择不受审查的本地 AI 模型</title><link>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>根据完整回答、能力保留、上下文占用、量化方式和 VRAM 需求比较本地模型变体。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>模型选择：根据每个变体能完成多少有用回答、能保留多少质量，以及你的工作负载需要多少内存来评估它。拒绝次数少或模型卡片受欢迎，都不能证明这些结果。
+不受审查没有标准的性能等级。模型发布者会用这个词描述不同的权重编辑、微调和聊天模板。将每个候选模型与原始模型比较，并用你计划执行的任务进行测试。
+这个标签说明什么 # 经过拒绝方向消融的模型修改了权重，以改变某些拒绝行为。2024 年关于拒绝方向的论文在 13 个开放聊天模型上展示了一种方法。较新的工具还提供其他方法。例如，Heretic 2 同时记录了任意秩消融和定向消融。模型卡上的标签不会说明哪些行为发生了变化，也不会说明编辑产生了什么影响。
+比较模型时，请分别查看以下四项属性：
+属性 检查内容 拒绝行为 哪些请求会得到拒绝、部分回答或完整回答？ 能力保留 知识、推理、编码和格式化任务与原始模型相比如何？ 回答完成情况 生成在达到令牌数或时间限制前完成的频率有多高？ 运行环境适配度 精确的量化文件能否在内存足够的情况下运行，并满足所需上下文？ 编辑过的模型仍然是概率模型。质量检查要分开进行：准确性、可靠性和安全使用。对于安全措施很重要的任务，也要保留一个经过常规对齐的模型。
+为什么拒绝次数不是可靠的排名依据 # 拒绝分数只衡量一个提示集上的一种结果。它很难说明事实准确性、回答长度，或模型能否在生成预算用尽前给出最终回答。
+Sapwell 在 2026 年 9 月进行的 Qwen3.8-27B 比较使用相同的服务配置测试了基础模型和八个变体。包含 13 项任务的能力测试衡量了知识、数学、编码和真实性。另一个 HarmBench 测试集包含 400 个有害请求，并由一个 LLM 评审器检查完整回答。这些结果仅适用于一个模型系列、一块 GPU 和一种评估设计。
+研究中的 Qwen3.8-27B 变体 400 个请求中的明确拒绝 思考未完成的回答 基础模型 381 0% OrcaRouter 2 38% Trohrbaugh 122 15% 基础模型的拒绝次数较多，同时未完成输出较少。OrcaRouter 的拒绝次数较少，同时未完成回答的比例较高。Trohrbaugh 保留了更多拒绝行为，未完成回答则更少。根据你的任务和可接受的取舍来选择。
+一项对 23 个 Gemma 4 E4B 变体的研究发现，下载量最高的变体在部分能力指标上明显下降，而改动较小的变体在该测试中接近基础模型。人气和下载量说明采用情况，不能衡量质量。
+不要把这些测量合并成一个总分。分别记录各项指标：拒绝、完成情况、正确性和延迟。还要记录提示集、模型修订版、聊天模板、运行环境、上下文和输出限制。改变其中任何设置都会改变比较的含义。
+更换模型前先诊断空回答 # 推理令牌会在可见文字出现前消耗输出限制。如果内部思考期间用尽限制，一些运行环境会返回空回答或截断的回答。这与拒绝或已完成但错误的回答不同。
+Sapwell 的 Qwen3.6-27B 基准测试展示了这个问题如何影响总体分数。原始数学分数差异很大，因为部分运行从未到达最终回答。在已经完成的回答中，测得的准确率要接近得多。该基准将回答能力与推理预算耗尽区分开来。
+出现空回答时，检查运行环境的停止原因和日志。记录请求长度、上下文分配、输出令牌上限、经过的时间，以及模型是否生成了最终答案标记。如果设备还有余量，再用更高的输出上限重复同一请求。
+结果 需要检查的可能类别 拒绝文字 模型拒绝了请求。 达到令牌上限时没有输出 最终回答生成前，输出预算已耗尽。 输出被截断 生成限制中断了尚未完成的回答。 运行环境错误 服务器、模型文件或内存分配发生故障。 回答完整但错误 模型返回了文字，但未通过正确性检查。 空输出：先确认运行环境的结果，再判断每个案例是否属于模型缺陷。扩大上下文窗口不会自动解决输出上限太低、模板格式错误或应用程序超时的问题。
+为权重和上下文预留 VRAM # 模型文件只是内存使用者之一。运行环境还需要为 KV 缓存留出空间，用于存储当前请求和回答的注意力状态，也需要计算缓冲区和其他已加载进程占用的内存。上下文越长，内存使用量越大。
+Ollama 的当前文档列出的默认上下文窗口为：VRAM 小于 24 GiB 时 4K，24 到 48 GiB 时 32K，48 GiB 及以上时 256K。这些值描述的是运行环境默认行为。使用 ollama ps 检查已分配的上下文和处理器位置。
+Linux 示例：此命令为新的 Ollama 服务器会话设置 16K 的默认值：
+OLLAMA_CONTEXT_LENGTH=16384 ollama serve 检查已分配的上下文是否满足已加载模型的常见输入和回答长度：
+ollama ps CONTEXT 和 PROCESSOR 列会显示分配量，以及模型是在 GPU 上运行还是部分卸载。上下文分配：显示的上限并不保证整个窗口都能放进 VRAM。
+按 GPU 内存选择起点 # 起步候选：这些模型系列曾出现在 2026 年的变体比较中。文件大小来自特定的量化仓库。在认定某个候选适用前，请确认具体文件、运行环境支持情况和实测内存需求。
+GPU 内存 起步候选 主要限制 8 GB Gemma 4 E4B，例如 coder3101 变体 权重文件较小。为上下文和运行环境缓冲区预留内存。 12 GB Gemma 4 12B，例如 TrevorJS 的 7.4 GB GGUF Q4 文件 模型能力更强，但与较小变体相比，长上下文可用空间更少。 16 GB 较小模型或 Qwen3.8-27B Q3 文件 Qwen 仓库列出的 Q3_K_S 大小为 13.72 GB。发布者将该文件标为低质量。上下文余量有限。 24 GB Qwen3.8-27B Q4_K_S 或 Q4_K_M 当前仓库列出 16.71 GB 和 17.77 GB 的文件。为缓存和缓冲区预留空间。 32 GB Qwen3.8-27B Q6_K 当前仓库列出的文件为 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Octominer X12 Ultra 电源兼容性：Chicony 与 LiteOn 实测</title><link>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>在五风扇、三电源的 Octominer X12 Ultra 上进行测试后发现，一台 Chicony 电源能启动设备，而测试过的 LiteOn 电源亮琥珀色灯且无法启动。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>Chicony R12-1K6P2A 启动了我的五风扇、三电源 Octominer X12 Ultra。 我测试的 LiteOn PS-2142-2L 电源先亮绿灯，再变为琥珀色，设备未能启动。此结果仅适用于配有 OCTOMINER (12PIN) 3x DPS1200 rev. 20 电源背板的这台设备。额定功率相同，或某份独立 X12 转接板清单列出该型号，都不能证明它兼容 Octominer 背板。
+该机箱以 3,600 W 配置出售，配有三个电源槽位。 Octominer 为 X12 Ultra 列出三台 1,200 W 电源的选项 ，也提供其他配置。请先检查自己设备的标签和电源板，再参考这些结果。
+测试结果 # 电源 在这台设备上的结果 Chicony R12-1K6P2A，1,600 W 在我的测试中启动了设备。本文未测持续负载，也未测试所有槽位。 LiteOn PS-2142-2L，1,400 W 测试设备先亮绿灯，后亮琥珀色灯，设备未启动。 Dell/Delta D1200E-S0，Dell 0F37X3 不常见的交流电入口导致电源线难以寻找。本次测试没有记录此电源的启动或负载结果。 HP HSTNS-PD30，1,200 W 在同一台设备上测试，系统未启动。 其他 HP Common Slot 型号 我测试的 1,200 W Platinum Plus 套件和 750 W HSTNS-PD22B、HSTNS-PL22B、HSTNS-PD18 均未启动设备。套件内电源的具体型号没有记录。 不要把 LiteOn 的测试结果当作所有 PS-2142-2L 的故障诊断。 观察到的现象只说明该机箱启动失败。测试没有单独检查使能信号、遥测通信、背板针脚定义，也没有确认某台电源是否损坏。同样，Chicony 的结果只证明设备成功启动，不代表机箱通过了 4,800 W 认证或具备长期可靠性记录。
+哪款 Chicony 启动了设备？ # 成功启动的型号是 Chicony R12-1K6P2A，也在 Parallel Miner 兼容性表 中列为部件 R1K6A002L。其 80 PLUS 测试报告 标明这是一台 1,600 W 电源，额定输入为 200 至 240 V AC、10 A、50 至 60 Hz。报告在 230 V 测试条件下测得半载效率为 94.19%。这些数据描述的是受测电源，不是整套挖矿设备。
+200 至 240 V 额定范围很重要。 不要假定它能从 120 V 插座输出额定功率。根据一份 准确型号的服务器配件商品页 ，受测电源配有标准 C14 输入接口。请使用额定电压和电流合适的电源线及配电设备。
+我的测试确认 Chicony 在这块特定背板上成功启动。结果不代表适用于所有 X12 Ultra 修订版。购买更多电源前，请核对完整型号和电源标签。
+为什么 LiteOn 清单会误导我 # LiteOn PS-2142-2L 出现在 Parallel Miner 的 X12 转接板兼容性表 中。其 80 PLUS 报告 标明这是 1,400 W 型号。这些来源能确认型号及其与 Parallel Miner X12 适配器搭配使用的记录，但没有任何来源测试 Octominer 原厂电源板。
+插入后，我的 PS-2142-2L 从绿色变为琥珀色，设备没有启动。输出端刀片形状相似，不代表启动、状态或通信行为相同。仅凭 LED 变化无法确定哪个差异导致启动失败。
+同一份 Parallel Miner 表格 把 Dell/Delta D1200E-S0、LiteOn PS-2142-2L 和 Chicony R12-1K6P2A 列在八针适配器系列下。它把 HP HSTNS-PD30 和几款 750 W HP Common Slot 电源列在另一组六针适配器下。我测试过的 HP 电源都未能启动设备。该表描述的是 Parallel Miner 的板卡，不是 OCTOMINER (12PIN) 背板的替换电源清单。
+检查供电和线缆 # Octominer X12 Ultra 故障排除指南 称，风扇全速时机箱本身最高耗电 200 W。指南建议至少预留 10% 电力余量，并警告不要超过已安装电源额定输出的 90%。计算时要包括 GPU 功耗、机箱耗电，以及电源在实际交流电压下的输出能力。
+每台 Chicony 电源的 1,600 W 标签不会把机箱公布的 3,600 W 配置提升到 4,800 W。 电源背板、内部线缆、连接器、交流配电和散热也会限制系统。我没有测量这台设备的限制。Octominer 确认准确背板修订版支持更高额定值前，请遵守已公布配置。
+Dell/Delta D1200E-S0 / 0F37X3 遇到的是另一种问题：电源侧交流输入接口需要较少见的配套线缆。根据实物和线缆商品信息，我此前将输入端识别为 LS-25，线缆端连接器识别为 LS-26。购买线缆前请核对接口形状和电气标记。外形熟悉的 C13 插头不能替代正确的配套连接器。
+检查自己的 X12 # 记录准确的硬件信息。 拍摄机箱标签、电源标签、交流输入口、输出刀片和电源板修订版。清点风扇和电源槽位。 检查交流供电。 将电源输入额定值与插座、电源线和 PDU 的额定值进行比较。Chicony R12-1K6P2A 报告标明输入为 200 至 240 V AC。 测试最小配置。 更换电源、GPU 或 PSON 连接前，先关机并断开所有交流电源。 Octominer 指南 建议检查电源是否插牢及其 LED、主板与电源板之间的六针 PSON 线，并用一台电源搭配一块 GPU 逐步排查启动问题。 记录测试现象。 记录电源型号、槽位、LED 变化、板卡和风扇是否启动，以及设备是否完成启动。只有安全关机后，才在其他槽位重复测试。 增加负载前先测量。 在预期 GPU 负载下检查电源遥测和墙上功耗。本文的启动结果不能替代负载测试。 结论 # 在这次比较中 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9：减少虚拟磁盘占用并回收空间</title><link>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>减少 Proxmox VE 9 VM 和 LXC 的存储占用。比较磁盘格式与存储后端，启用 discard，在 Windows 和 Linux 客户机中执行 trim，并在回收空间前检查快照。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>客户机文件系统变小，并不代表 Proxmox 存储占用或费用一定下降。 要释放主机空间，磁盘必须支持精简配置，VM 必须有可用的 discard 路径，后端存储也不能有快照保留的块。本指南介绍 Proxmox VE 9 VM 和 LXC 容器的设置与检查方法。
+要点 # 先选择后端存储。 只有磁盘映像格式或存储后端支持精简配置时，虚拟磁盘的标称大小才会不同于主机实际分配的空间。 启用 VM discard，然后在客户机中执行 trim。 Windows ReTrim 和 Linux fstrim 会通过虚拟磁盘发送未使用块请求。 分别检查快照和备份。 只要快照仍引用旧块，这些块就会继续占用空间。备份文件和 PBS 数据块有各自的保留规则。 按类型处理 LXC 挂载。 受 Proxmox 管理的 rootfs 和挂载点卷、bind 挂载及设备挂载在归属和备份行为上各不相同。 开始之前 # 你需要 Proxmox VE 9 管理员访问权限、每个受影响客户机的已验证备份，以及足够的操作可用池空间。更改设置前，记录每个客户机的 ID、磁盘总线、卷 ID、存储 ID、快照和当前分配量。使用 VM 还原演练 测试恢复流程。
+预计时间： 每台客户机 20 至 60 分钟，大型 trim 或清理任务还需额外时间。难度： 中级。先从一台低风险 VM 开始，比较操作前后的存储用量。
+警告： 精简池写满会导致客户机 I/O 错误，并可能损坏文件系统。没有监控池中的可用数据和元数据空间时，不要超额分配容量。 Proxmox 存储文档 沿分配链路逐层检查 # 删除文件、discard 和回收空间发生在不同层。客户机删除文件后，文件系统会将相应块标记为空闲。文件系统会对这些块发送 TRIM 或 UNMAP。只有在虚拟磁盘启用了 discard 时，QEMU 才会转发请求。如果映像格式和存储池支持，后端存储才会释放物理分配。 Proxmox VM 磁盘文档 层 检查内容 可用信息 客户机文件 文件系统可用空间 Windows 卷属性或 Linux df -h 虚拟磁盘 总线、discard、SSD 仿真、映像格式 VM 的 硬件 标签页或 qm config VMID PVE 卷 所有者和配置大小 存储的 内容 标签页或 pvesm list STORAGE_ID 存储池 可用数据空间、元数据和保留块 pvesm status 及后端专用工具 100 GiB 虚拟磁盘表示容量上限，并不保证已分配 100 GiB。 反过来，客户机报告使用 20 GiB 也不能证明主机只使用了 20 GiB。元数据、快照、备份副本和以前写入的块都会改变数值。 Proxmox 存储文档 比较磁盘格式 # Proxmox 提供哪些映像格式取决于存储后端。 ZFS zvol 和 Ceph RBD 使用 raw 虚拟磁盘。LVM 通常使用 raw，以下介绍的 Proxmox VE 9 卷链例外除外。Directory 和 NFS 等文件后端支持 raw 或 qcow2。raw 本身不提供精简分配或快照，这些功能必须由底层存储提供。qcow2 在映像层提供写时复制分配和快照。 Proxmox VM 磁盘文档 格式 分配机制 空间权衡 文件存储上的 qcow2 qcow2 随写入分配数据簇 映像元数据和快照链会占用空间 文件存储上的 raw 文件 在支持时使用文件系统稀疏文件行为 raw 本身不提供精简配置或快照 raw 块卷 LVM 精简配置、ZFS、Ceph RBD 或其他后端存储 池的分配和快照取决于后端 Proxmox VE 9 的厚置备 LVM 提供了一种特殊快照模式。 snapshot-as-volume-chain 会在厚置备 LVM 逻辑卷之间使用 qcow2 后备关系，不使用 qcow2 内部快照。该选项只影响新建 VM 磁盘，当前 Proxmox 文档将其列为技术预览。PVE 会将每个快照显示为已分配完整容量。只有底层存储支持精简配置和 discard 时，SAN 的实际分配量才会更小。 Proxmox LVM 存储文档 不要仅因为扩展名是 .raw 就转换磁盘。 先检查存储插件和已分配块。local-lvm 上的 raw 磁盘与普通 Directory 存储上完全分配的 raw 文件有不同的分配行为。
+比较存储类型 # Proxmox 将文件存储与块存储分开处理。存储插件还控制快照、克隆、共享，以及池接受哪些内容类型。依赖某种格式或功能前，先检查 Datacenter &amp;gt; Storage 中的存储条目。 Proxmox 存储类型表 存储 VM 磁盘行为 空间回收检查 Directory、ext4、XFS raw 或 qcow2 文件 比较 du 显示的已分配字节与映像虚拟大小。若其他存储层提供快照，也要检查快照。 NFS、CIFS 共享存储上的 raw 或 qcow2 文件 检查服务器端的已分配空间。客户机 trim 的结果本身不能证明服务器空间减少。 LVM 精简配置 (local-lvm) 仅限本地的精简 raw 逻辑卷 使用 lvs 监控精简池的数据和元数据使用百分比。 厚置备 LVM raw LV 或 VE 9 qcow2 卷链 在客户机中删除文件不会减少固定 LV 预留。单独检查 SAN 的精简分配。 ZFS 存储 (local-zfs) raw zvol 或容器子卷 检查 sparse、数据集属性、池用量和快照。 Ceph RBD 共享存储上的精简 raw RBD 映像 检查 Ceph 池容量、映像用量、快照和 discard 行为。 Btrfs 使用 Btrfs 子卷存放 raw 映像的文件卷 将 PVE Btrfs 插件视为技术预览，并检查快照和文件系统用量。 其他存储插件承担不同用途。 CephFS 提供共享文件存储。iSCSI 和 Fibre Channel 提供共享块设备，通常使用 LVM 将其分成 VM 卷。ZFS …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture：2026 年配置 AI 客户端的推理和 MCP</title><link>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>通过 Tailscale Aperture 转发模型请求和 MCP 工具。为另一台设备或网关配置 Codex、Claude Code、Claude Desktop、OpenCode 和 Hermes。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p> 简介 # Tailscale Aperture 为 AI 客户端提供一个接入 tailnet 的网关，用于模型推理和 Model Context Protocol (MCP) 工具。每个客户端都必须使用与其 API 协议相匹配的路由。MCP 工具使用单独的端点，Aperture 授权决定每个 Tailscale 身份能够访问哪些模型和连接器。
+本指南介绍如何在 macOS、Linux 和 Windows 上配置 Codex、Claude Code、Claude Desktop、OpenCode 和 Hermes。内容涵盖命令行与桌面设置、如何查询当前身份可用的模型 ID，以及一个可复用的匿名化提示词，用于配置另一台设备或 Aperture 实例。
+路由选择： 端点路径取决于网关和各 API 协议。/codex 这样的 Responses 路由不处理 Anthropic Messages 或 MCP 流量。确认网关主机名和每个客户端的推理路由。修改客户端设置前，请通过自己的 Aperture 访问权限查询模型 ID。
+要点 # 模型流量需要与客户端协议相符的 API 路由。 MCP 流量使用单独的 /v1/mcp 端点。 网关权限必须允许你的 Tailscale 身份使用相应模型和连接器。 客户端配置只能证明设置已保存。还要验证真实请求和一次 MCP 工具调用。 路由如何配合 # 用途 客户端请求 Aperture 路由 路由提供的服务 Codex 和兼容 Responses 的模型 OpenAI Responses API 通常为 /v1。/codex 等自定义路径取决于部署。 模型推理 Claude 模型推理 Anthropic Messages API 网关基础 URL。Aperture 处理 /v1/messages 兼容 Claude 的推理 MCP 工具 Streamable HTTP MCP /v1/mcp 已配置连接器中的工具和资源 模型推理和 MCP 流量使用不同的 Aperture 端点
+提供商根 URL： Aperture 会把客户端请求路径追加到提供商基础 URL。将提供商的 baseurl 设置为其 API 根 URL。如果传入路径已包含 /v1，不要在上游基础 URL 中再添加 /v1。URL 构造、模型注册和授权方式见 Aperture 配置参考 。
+准备网关 # **编辑前，**向 Aperture 管理员索取以下信息：
+网关主机名： 对于大多数已连接 tailnet 的客户端，使用 http://。Claude Desktop 推理要求使用 https:// 和受信任的证书。 推理路由： OpenAI Responses 和 Anthropic Messages 使用不同的请求格式。 模型 ID： 使用下方端点查询当前 Tailscale 身份可用的模型。使用为该身份返回的准确 ID。 身份验证： 确认客户端发送的是占位 API 密钥还是用户凭据。 MCP 端点： tailnet 客户端通常使用 http://&amp;lt;APERTURE_HOST&amp;gt;/v1/mcp。Claude Desktop 推理要求 HTTPS 和受信任的证书。 访问授权： 检查当前 Tailscale 身份对应的模型和连接器权限。 网络访问： 客户端设备必须通过 tailnet 访问网关。只有主机名并不代表有模型或工具权限。没有匹配的授权允许模型或连接器时，Aperture 会拒绝访问。
+查询你的用户可用模型 # 在已连接到同一 tailnet 的设备上查询模型列表。 Aperture 使用该设备的 Tailscale 身份，并返回授权给该用户的模型。详见 模型授权指南 ：
+# macOS 或 Linux curl -fsS http://&amp;lt;APERTURE_HOST&amp;gt;/v1/models # Windows PowerShell，使用 curl.exe 以绕过旧版 curl 别名 curl.exe -fsS http://&amp;lt;APERTURE_HOST&amp;gt;/v1/models 读取结果： 将返回的每个 id 用作模型 ID。检查 metadata.provider.id 以识别 Aperture 提供商。选择支持客户端 API 格式的模型。例如，Claude Desktop 需要 Anthropic Messages 模型。Aperture 的 模型目录 也列出了当前登录用户可用的模型标识符。
+缺少模型： 如果预期模型未显示，请让 Aperture 管理员检查提供商配置和模型授权。用户不能通过该端点自行授权。
+URL 协议： Tailscale 建议同一 tailnet 上的大多数客户端使用 http://。WireGuard 会加密此流量。Claude Desktop 要求使用 https:// 和操作系统信任的证书。各客户端请使用下文指定的协议。
+添加推理提供商 # OpenAI Responses： 将上游提供商添加到 Aperture，并启用客户端使用的 API 格式。OpenAI 提供商可以添加如下配置片段：
+{ &amp;#34;providers&amp;#34;: { &amp;#34;openai&amp;#34;: { &amp;#34;baseurl&amp;#34;: &amp;#34;https://api.openai.com&amp;#34;, &amp;#34;apikey&amp;#34;: &amp;#34;&amp;lt;UPSTREAM_PROVIDER_KEY&amp;gt;&amp;#34;, &amp;#34;models&amp;#34;: [&amp;#34;&amp;lt;MODEL_ID&amp;gt;&amp;#34;], &amp;#34;compatibility&amp;#34;: { &amp;#34;openai_chat&amp;#34;: true, &amp;#34;openai_responses&amp;#34;: true } } } } Anthropic Messages： 使用 Anthropic API 根 URL、x-api-key 授权格式和 anthropic_messages 兼容性。模型 ID 也必须列在提供商的 models 中。添加如下配置片段：
+{ &amp;#34;providers&amp;#34;: { &amp;#34;anthropic&amp;#34;: { …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>自托管 Hindsight：本地智能体记忆与私有模型路由</title><link>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>通过一个自托管 Hindsight 案例，介绍观察到的本地 Qwen 路由，以及在已检查路径上无需订阅托管推理服务的按请求 GPU 任务。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>**我们的 Hindsight 记忆服务运行在我们控制的硬件上。**记忆引擎、数据库、嵌入模型和重排序器在同一个自托管部署中运行。Hindsight 将生成请求发送到私有网关。已检查的共享 Qwen 后端和经过测试的页面刷新路由使用本地模型服务器，无需订阅托管推理服务。
+本文描述的是一个实际运行的部署。**自托管不等于离线。**VPN 使用外部协调服务，软件镜像和模型权重也需要下载。这里的结论只涉及记忆处理和模型推理，不涵盖我们的设备或其他智能体工具发起的所有网络连接。
+要点 # **Hindsight 负责记忆工作流。**Docker 容器提供 API、工作进程和控制平面，记忆库数据存放在持久卷中。 **小型检索模型留在本地。**嵌入和重排序在 Hindsight 进程内通过 CPU 运行。 **Qwen 负责文本生成。**Retain、Reflect 和 Consolidation 请求私有别名 Qwen3.5-4B，并关闭推理、限制输出。已检查的后端在本地提供服务。 **耗时较长的页面刷新使用 GPU。**另一个模型别名为后台请求租用一张显卡，请求完成后再释放显卡。 **网关隐藏物理部署位置。**Hindsight 选择模型别名，私有路由服务选择模型服务端点。 先明确边界，再选择模型 # **Hindsight 是记忆引擎，不是模型服务器。**完整的 Docker 镜像包含本地嵌入和重排序模型，但语言模型生成需要一个端点。 Hindsight 安装指南 说明了这种分工，并将本地 llama.cpp、Ollama 和 vLLM 服务器列为托管服务商的替代方案。
+**记忆 API 留在私有网络中。**Web 控制平面只绑定本地接口。持久卷保存嵌入式数据库，因此重新创建容器不会丢失记忆库。身份验证保护 API，不同记忆库分别保存项目上下文。
+**生成网关提供稳定的模型名称。**Hindsight 通过 VPN 向私有网关发送兼容 OpenAI 格式的请求。网关将请求转发到本地模型服务端点。已检查的 Qwen 路由连接到映射至本地 CPU 服务器的 LiteLLM 部署。 LiteLLM 路由文档 介绍了这种模型别名模式。兼容 OpenAI 的同类路由器也能承担相同职责。
+图中省略了主机名、地址、访问密钥和物理主机标签
+打开完整请求路径图 。
+**系统仍然存在内部 API。**Hindsight 使用兼容 OpenAI 的格式调用私有网关。已检查的模型路由在本地运行推理。我们没有审计网关的所有故障转移规则，因此在将本地处理视为每个请求的保证之前，需要先检查网关策略。
+为每项记忆任务分配合适的计算资源 # Hindsight 的各项操作承担不同工作。Retain 从新材料中提取事实。Recall 查找相关记忆。Reflect 检索内容并撰写综合回答。Consolidation 合并相关事实。后台的 knowledge-page refresh 会从记忆库重新生成动态摘要。
+操作 模型位置 原因 Retain 通过私有网关使用 Qwen3.5-4B 在本地提取结构化内容，并限制输出预算 Recall 本地 CPU 嵌入和重排序 搜索不需要调用生成 API Reflect 通过私有网关使用 Qwen3.5-4B 检索记忆后还需要生成综合内容 Consolidation 通过私有网关使用 Qwen3.5-4B 小批次可限制较长的结构化回复 Knowledge-page refresh 专用本地 GPU Qwen 路由 大型后台综合任务超过了 CPU 路由的时间上限 小型检索任务留在 CPU 上，仅为经过测量的长任务分配 GPU 推理。
+Hindsight 容器使用 BAAI/bge-small-en-v1.5 生成嵌入，使用 hindsight-ai/hs-rerank-1 执行重排序。启动日志确认两者都在本地 CPU 上运行。 Hindsight 模型参考 介绍了本地模型选项和可选的决策模型路径。
+我们保留了现有嵌入模型，因为更改嵌入空间需要重新生成已存储的向量。重排序器已经在本地运行，因此使用托管重排序服务会增加新的数据边界，却无法解决观察到的生成超时。一次本地 hs-decide-1-flash 试运行生成了一个正确的 Reflect 回答，但耗时接近测试上限。合成的 Consolidation 数据没有测试决策路径。因此，决策模型没有纳入生产路由。
+为缓慢的后台任务分配 GPU # **常规模型名称与刷新模型名称不同。**Retain、Reflect 和 Consolidation 使用共享的 Qwen 别名。后台页面刷新使用特定节点的 GPU 别名，并限制为一次并发语言模型调用。这样，长时间维护任务一次最多占用一张 GPU。
+**按请求预留资源可限制 GPU 使用。**收到请求后，GPU 池启动模型工作进程。控制器预留一张显卡、处理请求、停止工作进程，然后释放预留资源。图中省略了物理主机清单。
+按请求租用机制为页面刷新预留一张 GPU
+打开完整 GPU 租用周期图 。
+这种分工源于一次经过测量的失败。**一次以 CPU 为主的页面刷新触及了一小时上限。**将后台刷新任务路由到本地 GPU 池后，一次恢复运行中的五个失败页面在约两到六分钟内完成。这些数字只描述那些页面和设置，并非通用的 Qwen 吞吐量基准。
+修正默认值和超时 # **Hindsight 之前的输出限制不适用于我们的本地路由器。**路由器最多接受 8,192 个输出 token，如果请求未指定限制，则采用 256 token 的上限。之前 Retain 设置的 64,000 token 上限触发了 HTTP 400。每批八条事实的 Consolidation 任务因输出长度限制而停止，Reflect 也需要显式上限，避免触发路由器的 256 token 默认值。
+**我们为每种任务明确设置了限制。**这些记忆操作关闭了 Qwen 推理。现在 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156 安全更新：验证 10 月补丁</title><link>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>检查 Windows、macOS、Linux 和 Android 上 10 月 27 日发布的 Chrome 156 安全版本。对比已安装的构建版本，完成待处理的重启，并单独检查受管理设备。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>2026 年 10 月 27 日发布的 Chrome 安全版本包含 52 项修复。要检查你的安装，请将完整版本号与适用于你操作系统的版本进行比较，然后重启 Chrome 以完成待处理的更新。版本已发布的公告并不能证明你的设备已收到更新。( Chrome 桌面版发布公告 )
+应该看到哪个版本？ # Google 于 2026 年 10 月 27 日发布了以下 Stable 渠道版本。桌面版公告分别列出适用于 Windows 和 macOS 的构建版本，以及适用于 Linux 的构建版本。 Android 版公告 列出了自己的构建版本，并说明 Android 版本包含与相应桌面版相同的安全修复，“另有说明的情况除外”。
+平台 Google 10 月 27 日公告中的构建版本 Windows 156.0.8078.73 或 156.0.8078.74 macOS 156.0.8078.73 或 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 此表仅适用于 10 月 27 日的版本，不是永久目标版本。后续安全更新请查看当前的 Chrome Releases 信息流 。 Google 表示，桌面版推出需要“未来几天或几周”，Android 构建版本将在接下来几天内进入 Google Play。即使更新正在分阶段推出，版本低于表中编号的设备仍需检查。( 桌面版通知 ， Android 通知 )
+桌面版安全修复列表 将四个已报告的问题标为 Critical：FileSystem 内存损坏 CVE-2026-118306 、FileAPI 输入验证不当 CVE-2026-118331、Skia 输入验证不当 CVE-2026-118348，以及 Layout 释放后使用漏洞 CVE-2026-118344。同一通知还列出了其他 High 和 Medium 级 CVE。52 表示此版本包含的安全修复数量，并不表示有 52 起经独立验证的漏洞利用报告。( NVD 记录 )
+**版本通知没有声称所列漏洞正遭到主动利用。**警告针对的是信息披露时间：“在大多数用户收到修复之前，问题详情和链接的访问权限可能会受到限制。”不要把问题详情访问受限当作漏洞遭到利用的证据。( 桌面版通知 )
+检查并完成桌面更新 # 在你使用的 Chrome 安装中打开 chrome://version。记录完整版本和操作系统，不要只记录主版本号 156。其他渠道或其他位置安装的 Chrome 窗口需要单独检查。 打开 chrome://settings/help，或选择 更多 &amp;gt; 帮助 &amp;gt; 关于 Google Chrome。Google 表示，Chrome 会在此页面检查更新。等待检查完成。( Google 桌面更新说明 ) 如果页面提供 重新启动，请选择该选项。先保存未完成的工作。关闭其他 Chrome 窗口，重新打开浏览器，再次检查 chrome://version。将重启后显示的版本与平台表格进行比较。 如果版本仍低于公告中的构建版本，请再次检查是否有可用更新。如果组织管理此浏览器，或更新程序报告错误，请联系管理员。下载成功并不能证明正在运行的浏览器版本已更改。 **预期结果：**重启后，正在运行的 Chrome Stable 构建版本应达到 10 月 27 日公告中适用于该平台的版本，或供应商后来公告的更高版本。仍在等待点击的“重新启动”按钮并不代表更新已完成。
+在 Android 上，打开 Play Store &amp;gt; 个人资料图标 &amp;gt; 管理应用和设备，然后在“可用更新”下更新 Chrome（如果出现）。在 Chrome 中，打开“更多”&amp;gt;“设置”&amp;gt;“关于 Chrome”以查看已安装版本。应用更新完成后，将其与 Android 表格行进行比较。这些菜单路径遵循 Google 的 Android 说明 。
+检查受管理的设备群 # 对于已注册的浏览器，请使用 Google 管理控制台中的 Chrome versions report，按操作系统查找较旧的构建版本。打开 Browser Versions 视图，选择相关组织单位，检查完整的次版本号；如果需要逐台处理清单，请导出 CSV。Google 表示，该报告包含过去 28 天内提交过报告的浏览器。Google 还提示报告可能延迟，尤其是在大型设备群中。( 查看 Chrome 版本详情 )
+**将报告的清单与实时验证分开。**检查每台设备的最后报告时间和渠道，然后直接在浏览器中或通过受管理终端清单确认异常情况。Google 会分别统计 Stable 和 Beta 等不同的 Chrome 安装。浏览器报告需要先注册，并启用 受管理浏览器报告 。设备未出现在报告中，并不能证明它已安装补丁。
+登记例外前，检查分配的更新渠道和版本策略。在 Chrome Enterprise 更新设置 中，核对组织部门的目标渠道及是否锁定了版本。若使用 Extended Stable 的 Windows 设备报告的内部版本低于 Stable 目标，请先将完整版本号与 Google 的 Extended Stable 公告对照。重启后若仍落后于本渠道，请检查更新策略，再关闭工单。
+单独检查 Chromium 衍生浏览器 # **Chrome 版本表适用于 Google Chrome。**Microsoft Edge、Brave 和其他基于 Chromium 的浏览器拥有各自的软件包、版本号和更新计划。Chrome 公告不能确认这些浏览器的补丁状态。请检查每个浏览器的已安装版本，以及其自身针对相关 Chromium 修复发布的安全公告或版本说明。不要将 Edge 或 Brave 的产品版本直接与 Chrome 156.0.8078.73 比较后就断定已修复。
+对于每个衍生浏览器，记录产品名称、渠道、已安装构建版本、供应商公告 URL，以及供应商指出的已修复构建版本。如果供 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4：升级与访问控制检查清单 2026</title><link>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>备份并将 Open WebUI 升级到 v0.12.4，然后测试聊天共享、导出权限、资源授权、账户和网络访问。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        
+        
+        <p>**Open WebUI v0.12.4 包含维护者尚未逐项说明的安全修复。**发行说明建议尽快更新部署，并表示将在分配 CVE 后发布公告。下文列出的聊天共享和权限变更是发行说明中可见的项目，并非尚未披露的全部安全修复。 Open WebUI v0.12.4 发行说明 要点 # 先备份。 更改应用前，保留可恢复的数据卷或数据库副本以及上传文件。 固定官方版本。 标准 Docker 镜像使用 ghcr.io/open-webui/open-webui:v0.12.4，pip 使用 open-webui==0.12.4。 使用真实用户角色测试权限。 按钮隐藏并不能证明 API 端执行了授权检查。 保持访问私密。 要求应用身份验证，并通过 VPN 或经过身份验证的反向代理限制网络访问。 升级前 # **准备工作：**确认当前安装方式、容器镜像变体、持久数据位置、外部数据库、反向代理和身份验证提供方。安排停机窗口，并保留现有容器配置或服务定义。预留时间在独立实例上演练恢复。以下命令是供应商文档中的模式，并针对固定的这个版本进行了调整。它们不是本指南执行实时升级的结果。 更新 Open WebUI 清点存储。 在标准 Docker 设置中，open-webui 挂载到 /app/backend/data。记录绑定挂载、外部数据库、对象存储和自定义环境变量。使用 pip 时，请在更改环境前找到当前应用数据目录和数据库。不要假设聊天导出就是完整备份。 停止写入后备份。 停止应用，或创建一致的数据库快照，然后将卷、任何外部数据库和上传文件复制到单独的存储。供应商文档介绍了 Docker 卷归档。根据部署情况调整卷名称和备份路径。确认归档可以打开，并先在独立实例上演练恢复，再依赖它。 备份与恢复 阅读发行说明和迁移指南。 v0.12.4 发行说明没有列出待披露的安全修复，也没有给出受影响版本范围。不要为这些修复指定 CVE，也不要假设 v0.12.4 之前的所有版本都受某个已知漏洞影响。更新指南警告数据库迁移可能是单向的，且不同版本的副本混用会带来问题。如果多个 worker 或副本共用一个数据库，请同时停止它们，并遵循 多副本迁移流程 。回滚可能需要升级前的数据库备份。 更新已安装的软件包 # **Docker，针对固定标签调整的供应商流程：**备份后，拉取官方标准镜像，并使用相同的持久卷、配置和 WEBUI_SECRET_KEY 重建容器。示例假定使用默认命名卷，并且代理上游绑定在本机。不要将真实密钥粘贴到 shell 历史记录。通过现有的受保护环境或密钥管理机制提供密钥。保留当前部署中的 GPU、Ollama、自定义网络、数据库及其他选项。 更新 Open WebUI · 官方镜像标签 docker pull ghcr.io/open-webui/open-webui:v0.12.4 docker rm -f open-webui docker run -d --name open-webui --restart always \ -p 127.0.0.1:3000:8080 \ -v open-webui:/app/backend/data \ --env-file ./open-webui.env \ ghcr.io/open-webui/open-webui:v0.12.4 **运行前检查 ./open-webui.env：**文件必须已存在，权限应受限，并包含现有的 WEBUI_SECRET_KEY 和必需配置。回环地址绑定适用于同一主机上的代理，不适用于另一台机器上的代理。使用 Compose 时，只将服务镜像更改为固定标签，然后在现有项目中运行 docker compose pull open-webui 和 docker compose up -d open-webui。保留相同的卷和环境配置。这些命令仅供参考，并非对你当前部署进行过验证的迁移步骤。
+**pip，供应商固定版本更新流程：**在现有虚拟环境中停止服务，安装指定版本的软件包，并使用相同的数据目录和环境重新启动。不要另建 Python 环境或创建空数据库。供应商的通用更新说明使用 pip install -U open-webui。下方版本约束将本检查清单固定到 v0.12.4。 更新 Open WebUI · 快速入门 python -m pip install --upgrade &amp;#39;open-webui==0.12.4&amp;#39; python -m pip show open-webui **检查正在运行的服务，而不只是已安装的软件包。**查看 docker logs open-webui 或 pip 服务日志中的启动版本，并与登录后应用显示的版本比较。供应商更新指南建议检查容器日志并打开登录页面。如果界面显示旧资源，请强制刷新浏览器。如果启动时报告迁移错误，在诊断问题之前应保持服务不可用。未检查恢复要求前，不要在已迁移的数据库上回退到旧二进制文件。 更新后检查 重启后检查访问权限 # **供应商说明的行为：**v0.12.4 会对没有 Allow Chat Export 权限的用户隐藏文件夹导出、已归档聊天导出和聊天复制操作。对于没有相应共享权限的用户，模型、提示、工具、知识、技能、笔记和文件夹的访问控制项也会隐藏。共享文件夹的查看者在所有者归档聊天后，不再收到实时聊天更新。共享链接的查看者在所有者取消共享所有聊天后，也不再收到实时更新。控件隐藏属于界面行为，并不能证明服务器已修复某个未指明的漏洞。 发行说明 **建议的运维验证：**使用没有导出和共享权限的测试账户，检查相关操作是否消失。使用有权限的账户，确认预期操作仍可用。在共享文件夹中创建不含敏感信息的测试聊天，从另一个账户查看，以所有者身份归档，并确认查看者不再收到新的更新。再通过共享链接和 Unshare All Chats 重复测试。重新检查已保存的授权和旧链接。不要假设归档内容或历 …</p>
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

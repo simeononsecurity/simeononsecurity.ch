@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>认证课程 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>认证课程 on simeononsecurity</title><link>https://zh.simeononsecurity.com/genre/%E8%AE%A4%E8%AF%81%E8%AF%BE%E7%A8%8B/</link></image><link>https://zh.simeononsecurity.com/genre/%E8%AE%A4%E8%AF%81%E8%AF%BE%E7%A8%8B/</link><description>Recent content in 认证课程 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Sat, 29 Jul 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/genre/%E8%AE%A4%E8%AF%81%E8%AF%BE%E7%A8%8B/index.xml" rel="self" type="application/rss+xml"/><item><title>CompTIA Network+ N10-009：网络工具、网关恢复与链路邻居</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link><pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+检查网关，并将交换机链路两端的 LLDP 记录与布线方案对照。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 课程与网络故障排除实验</title><link>https://zh.simeononsecurity.com/network-plus-start/</link><pubDate>Fri, 28 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus-start/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+通过分阶段实验、三故障实操考核、给定的命令记录和 IPv6 返回路径练习，掌握 N10-009 故障排查。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_person_holding_a_Network.webp" length="150980" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：网络故障排查与变更范围</title><link>https://zh.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link><pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+验证网络故障假设，限制修复范围，并核实受影响与未受影响用户的服务。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：无线网络安全与物联网设备接入</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+为 Network+ N10-009 练习 WPA2、WPA3、PSK、802.1X 和物联网分段。记录实验中的故障并验证服务恢复。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：Wi-Fi 标准与信道规划</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link><pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 Wi-Fi 标准、PHY 速率和实测吞吐量。根据测量数据规划信道并核查漫游，准备 N10-009 考试。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：ARP、NDP 与 IPv6 地址冲突</title><link>https://zh.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link><pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 DHCP 与静态 ARP 绑定，再用抓包记录和接口状态核实 IPv6 地址冲突后的恢复。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：路由选择与网关故障切换 · QoS</title><link>https://zh.simeononsecurity.com/network-plus/routing-technologies-concepts/</link><pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 N10-009 的路由来源优先级、最长前缀匹配及网关故障切换，并在实验中验证 OSPF 和转发结果。 核实 QoS 队列。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：DHCP、DNS 故障排查与安全授时</title><link>https://zh.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link><pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+诊断 DHCP 租约失败和 DNS 缓存中的否定响应，验证加密 DNS 上的 DNSSEC，并用 NTS 核查时间源。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: OSI 数据包跟踪与隧道验证</title><link>https://zh.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+跟踪 VLAN 和虚拟网络中的数据包。验证 GRE 转发和 IPsec 保护，为 N10-009 备考。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp"/></item></channel></rss>

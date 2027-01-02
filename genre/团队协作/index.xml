@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>团队协作 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>团队协作 on simeononsecurity</title><link>https://zh.simeononsecurity.com/genre/%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/</link></image><link>https://zh.simeononsecurity.com/genre/%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/</link><description>Recent content in 团队协作 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/genre/%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/index.xml" rel="self" type="application/rss+xml"/><item><title>AI 代理治理试点：章程、权威来源与测试</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-pilot-foundation/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-pilot-foundation/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+连接 AI 工具前，先定义试点角色、权威来源、策略模板和验收测试。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>AI 协作课程：审查、发布与恢复</title><link>https://zh.simeononsecurity.com/ai-collaboration-course-start/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/ai-collaboration-course-start/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+在 GitHub、Confluence 和 Jira 中建立经过审查的 AI 协作流程，测试权限、核验发布结果，并处理部分交付后的恢复。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>AI 协作综合实训：核验审核人和发布记录</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-retention-capstone/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-retention-capstone/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+核验 GitHub、Confluence 和 Jira 中两条保留工作流的独立审核人、访问检查和发布记录。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>AI 源检索：地图查询、RAG 与拒绝访问证据</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-map-first-retrieval/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-map-first-retrieval/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+将访问拒绝与对应的检索记录匹配。先用来源地图查找，再用原生搜索并核验当前来源。可选评估 RAG，但不要改变来源的权威性。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>Confluence 与 Jira：访问继承与角色测试</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-confluence-jira-setup/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-confluence-jira-setup/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+核查 Confluence 的继承访问权限和 Jira 的重叠授权，并记录允许和拒绝测试后的事项状态。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>GitHub AI 代理的策略、清单与 CI 证据</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-github-agents-actions/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-github-agents-actions/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+将 Actions 运行与 PR 的当前修订版本对应起来。记录上下文清单，加载智能体策略，并通过基于可信基线的 GitHub Actions 检查验证保留期限提案。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>GitHub AI 协作：代码库所有者与审查证据</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-github-repository/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-github-repository/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+确定 GitHub 中适用的代码所有者，并核对最终差异的批准记录。为经过审查的 AI 贡献建立来源地图、文件所有权和受保护的发布边界。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>发布证据与安全重试 · GitHub、Confluence、Jira</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-confluence-jira-publication/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-confluence-jira-publication/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+解读回读证据，判断应该暂停、核验还是重试发布步骤。通过版本检查和部分发布恢复，在 Confluence、GitHub 与 Jira 中发布固定的保留期限提案。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>非编码人员的 GitHub AI 工作流：Issues 与拉取请求</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-github-browser-workflow/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-github-browser-workflow/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+无需本地开发环境，即可使用浏览器编辑、Issues、聊天上下文包和经过审查的拉取请求。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>恢复决策与交接核验</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-drift-recovery-handoffs/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-drift-recovery-handoffs/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+发布结果未知时，核验独立交接。识别过时的来源和策略适配器，恢复中断的发布，并验证代理之间的独立交接。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item><item><title>一个事实源，多种工具：混合团队的 AI 协作框架</title><link>https://zh.simeononsecurity.com/articles/one-source-many-tools-ai-collaboration-framework/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "知识管理"
+, "软件工程"
+, "团队协作"</category><guid>https://zh.simeononsecurity.com/articles/one-source-many-tools-ai-collaboration-framework/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+建立共享的 AI 协作体系，明确事实来源与责任人、管理上下文版本和变更审查，并决定何时使用项目地图、何时使用 RAG。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item></channel></rss>

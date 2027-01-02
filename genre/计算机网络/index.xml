@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>计算机网络 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>计算机网络 on simeononsecurity</title><link>https://zh.simeononsecurity.com/genre/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</link></image><link>https://zh.simeononsecurity.com/genre/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</link><description>Recent content in 计算机网络 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Sat, 09 Mar 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/genre/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/index.xml" rel="self" type="application/rss+xml"/><item><title>RAID 技术解析</title><link>https://zh.simeononsecurity.com/articles/understanding-raid_-types-and-their-uses-in-data-storage/</link><pubDate>Sat, 09 Mar 2024 00:00:00 +0000</pubDate><category>
+"数据备份方案"
+, "存储技术解析"
+, "企业技术提示"
+, "服务器基础设施"
+, "IT 数据保护"
+, "计算机网络"
+, "计算机硬件见解"
+, "数据中心管理"
+, "云存储策略"
+, "企业 IT"</category><guid>https://zh.simeononsecurity.com/articles/understanding-raid_-types-and-their-uses-in-data-storage/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+通过 RAID 配置提升数据完整性和系统可用性。本指南介绍不同 RAID 级别及其在数据存储中的用途。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp" length="37620" type="image/webp"/></item><item><title>采用合适的布线方案改善长距离网络</title><link>https://zh.simeononsecurity.com/articles/networking-over-long-distances_-understanding-cabling-types/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><category>
+"计算机网络"
+, "通信技术"
+, "数据布线"
+, "光纤"
+, "信息技术基础设施"
+, "以太网网络"
+, "电信"
+, "无线网络"
+, "企业 IT 解决方案"
+, "网络工程"</category><guid>https://zh.simeononsecurity.com/articles/networking-over-long-distances_-understanding-cabling-types/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解适合长距离网络的线缆，以及改善通信的方法。本指南帮助 IT 专业人员选择可靠的解决方案。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/networking-over-long-distances_-understanding-cabling-types.webp" length="59222" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：网络工具、网关恢复与链路邻居</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link><pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+检查网关，并将交换机链路两端的 LLDP 记录与布线方案对照。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：网络故障排查与变更范围</title><link>https://zh.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link><pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+验证网络故障假设，限制修复范围，并核实受影响与未受影响用户的服务。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：无线网络安全与物联网设备接入</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+为 Network+ N10-009 练习 WPA2、WPA3、PSK、802.1X 和物联网分段。记录实验中的故障并验证服务恢复。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：Wi-Fi 标准与信道规划</title><link>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link><pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 Wi-Fi 标准、PHY 速率和实测吞吐量。根据测量数据规划信道并核查漫游，准备 N10-009 考试。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：ARP、NDP 与 IPv6 地址冲突</title><link>https://zh.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link><pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 DHCP 与静态 ARP 绑定，再用抓包记录和接口状态核实 IPv6 地址冲突后的恢复。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：路由选择与网关故障切换 · QoS</title><link>https://zh.simeononsecurity.com/network-plus/routing-technologies-concepts/</link><pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 N10-009 的路由来源优先级、最长前缀匹配及网关故障切换，并在实验中验证 OSPF 和转发结果。 核实 QoS 队列。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp"/></item><item><title>CompTIA Network+ N10-009：DHCP、DNS 故障排查与安全授时</title><link>https://zh.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link><pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+诊断 DHCP 租约失败和 DNS 缓存中的否定响应，验证加密 DNS 上的 DNSSEC，并用 NTS 核查时间源。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: OSI 数据包跟踪与隧道验证</title><link>https://zh.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "计算机网络"
+, "认证课程"</category><guid>https://zh.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+跟踪 VLAN 和虚拟网络中的数据包。验证 GRE 转发和 IPsec 保护，为 N10-009 备考。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp"/></item></channel></rss>

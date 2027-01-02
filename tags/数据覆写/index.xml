@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>数据覆写 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>数据覆写 on simeononsecurity</title><link>https://zh.simeononsecurity.com/tags/%E6%95%B0%E6%8D%AE%E8%A6%86%E5%86%99/</link></image><link>https://zh.simeononsecurity.com/tags/%E6%95%B0%E6%8D%AE%E8%A6%86%E5%86%99/</link><description>Recent content in 数据覆写 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/tags/%E6%95%B0%E6%8D%AE%E8%A6%86%E5%86%99/index.xml" rel="self" type="application/rss+xml"/><item><title>DoD 5220.22-M 覆写与现行存储介质净化方法</title><link>https://zh.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link><pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate><category>
+"DoD 5220.22-M"
+, "存储介质净化"
+, "NISPOM"
+, "NIST SP 800-88"
+, "数据覆写"
+, "数据安全"</category><guid>https://zh.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解旧版 DoD 5220.22-M 覆写预设的含义，以及如何选择和验证现行存储介质净化方法。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp"/></item></channel></rss>
