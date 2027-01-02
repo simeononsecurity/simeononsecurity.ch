@@ -1,7 +1,7 @@
 ---
 title: "第 1 课：面向安全与自动化的 Hermes Agent：配置文件、技能和机器人详解"
 date: 2026-10-21
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。"
@@ -39,16 +39,16 @@ coverCaption: ""
 
 **Hermes Agent** 是产品。**代理**是正在运行的、回应你的助手。**配置文件**是代理读写的持久化 home。区分这三个术语，可以消除多代理设置中的大部分困惑。
 
-配置文件是 **`~/.hermes/profiles/<name>/`** 下的独立 Hermes home 目录。每个都拥有自己的 **`config.yaml`**、**`.env`**、**`SOUL.md`**、记忆、会话、技能、cron 任务和状态数据库。只有当目录带有身份文件（如 `config.yaml`、`.env`、`SOUL.md`、`profile.yaml`、`auth.json` 或 `state.db`）时，Hermes 才将其视为配置文件。仅因日志留下的空文件夹会被忽略。
+配置文件是 **`~/.hermes/profiles/<name>/`** 下的独立 Hermes 主目录。每个都拥有自己的 **`config.yaml`**、**`.env`**、**`SOUL.md`**、记忆、会话、技能、cron 任务和状态数据库。只有当目录带有身份文件（如 `config.yaml`、`.env`、`SOUL.md`、`profile.yaml`、`auth.json` 或 `state.db`）时，Hermes 才将其视为配置文件。仅因日志留下的空文件夹会被忽略。
 
 配置文件相关的词语有精确含义。把下表当作本页余下部分的词汇表。
 
 | 术语 | 含义 |
 |---|---|
-| **profile** | 持久化 Hermes home，拥有自己的配置、密钥、记忆、会话、技能、cron 和状态 |
+| **profile** | 持久化的 Hermes 主目录，拥有自己的配置、密钥、记忆、会话、技能、cron 和状态 |
 | **agent** | 使用某个配置文件的运行中助手。产品名称是 Hermes Agent |
 | **Bot** | 在 Bot Mode 名册中出现的配置文件，带头像和固定聊天 |
-| **messaging bot** | 通过机器人令牌接入网关的 Telegram、Discord 或 Slack 账号 |
+| **消息机器人** | 通过机器人令牌接入网关的 Telegram、Discord 或 Slack 账号 |
 | **subagent** | 由 `delegate_task` 创建的子任务，拥有全新对话，用于推理子任务 |
 
 *每个 Bot 都是配置文件。并非每个配置文件都是 Bot。* [官方配置文件文档](https://hermes-agent.nousresearch.com/docs/user-guide/profiles)直接给出这些定义。
@@ -92,7 +92,7 @@ researcher chat
 | **`MEMORY.md`** | 环境事实、约定、经验教训 | 2,200 字符（约 800 令牌），始终在提示中 |
 | **`USER.md`** | 用户身份和偏好 | 1,375 字符（约 500 令牌），始终在提示中 |
 | **skills** | 过程性知识 | 按需加载，打开前无提示成本 |
-| **session search** | “我们讨论过 X 吗”式召回 | 无限，对过去会话进行全文搜索 |
+| **会话搜索** | “我们讨论过 X 吗”式召回 | 无限，对过去会话进行全文搜索 |
 
 两个记忆文件都位于 **`~/.hermes/memories/`**，并在会话开始时作为冻结快照注入。**记忆不会自动压缩。** 写入超过字符限制会返回错误，而不是静默丢弃条目，因此代理会在同一轮中合并或删除条目后重试。会话搜索由状态数据库的全文搜索支持，是用于无限召回的独立工具。[持久记忆文档](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory)描述了这两种行为。
 
@@ -146,7 +146,7 @@ researcher chat
 | **单一仓库中的一次性编辑** | 按项目的 CLI 代理 | 会话范围，无常驻基础设施 |
 | **跨会话恢复的工作** | Hermes 配置文件 | 记忆和技能持久保存在配置文件 home 中 |
 | **多个代理处理共享任务** | Hermes 看板 | 持久卡片、父卡和单一所有者调度 |
-| **计划或重复任务** | Hermes cron 和例程 | 任务在网关下无人值守运行 |
+| **计划或重复任务** | Hermes 的 `cron` 任务和例程 | 任务在网关下无人值守运行 |
 | **聊天平台投递** | Hermes 消息机器人 | 网关路由 Telegram、Discord 或 Slack |
 | **按角色分离凭据** | Hermes 配置文件 | 每个 home 有自己的 `.env` 和审计轨迹 |
 
