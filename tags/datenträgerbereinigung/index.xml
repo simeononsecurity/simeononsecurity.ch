@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Datenträgerbereinigung on simeononsecurity</title><image><url>https://de.simeononsecurity.com/img/banner.webp</url><title>Datenträgerbereinigung on simeononsecurity</title><link>https://de.simeononsecurity.com/tags/datentr%C3%A4gerbereinigung/</link></image><link>https://de.simeononsecurity.com/tags/datentr%C3%A4gerbereinigung/</link><description>Recent content in Datenträgerbereinigung on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>de</language><lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://de.simeononsecurity.com/tags/datentr%C3%A4gerbereinigung/index.xml" rel="self" type="application/rss+xml"/><item><title>DoD 5220.22-M: Überschreiben und heutige Datenträgerbereinigung</title><link>https://de.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link><pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate><category>
+"DoD 5220.22-M"
+, "Datenträgerbereinigung"
+, "NISPOM"
+, "NIST SP 800-88"
+, "Daten überschreiben"
+, "Datensicherheit"</category><guid>https://de.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Was das alte Überschreibprofil DoD 5220.22-M bedeutete und wie Sie heute eine Datenträgerbereinigung wählen und prüfen.</description><enclosure url="https://de.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp"/></item><item><title>NIST SP 800-88 Rev. 2: Leitfaden zur Datenträgerbereinigung</title><link>https://de.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</link><pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate><category>
+"Datenträgerbereinigung"
+, "NIST SP 800-88"
+, "Festplatten"
+, "SSDs"
+, "USB-Sticks"
+, "Optische Datenträger"
+, "Datensicherheit"</category><guid>https://de.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Clear, Purge oder Destroy für HDDs, SSDs und wechselbare Flash-Speicher. Prüfen und dokumentieren Sie das Ergebnis.</description><enclosure url="https://de.simeononsecurity.com/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp" length="91898" type="image/webp"/></item></channel></rss>
