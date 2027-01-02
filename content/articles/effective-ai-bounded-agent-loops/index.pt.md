@@ -30,7 +30,7 @@ coverCaption: ""
 
 **Pré-requisitos:** o [pacote de tarefas](/articles/effective-ai-task-packets/), o [registro de verificação](/articles/effective-ai-output-verification/) e a [lição sobre delegação](/articles/effective-ai-agent-delegation/). Reserve 45 minutos. O nível é intermediário. Use uma cópia nova do laboratório sintético para saber de antemão qual será a primeira verificação que falhará.
 
-## Escreva o contrato do loop
+## Defina as regras do ciclo de execução {#escreva-o-contrato-do-loop}
 
 **Para o pedido de filtro por status**, defina o contrato antes de qualquer nova tentativa:
 
@@ -80,11 +80,11 @@ Evidência necessária: execução completa dos testes e status de saída do com
 
 **Pare para uma análise humana** se o requisito entrar em conflito com outra fonte aprovada, uma permissão bloquear a ação, o limite de tentativas acabar ou a ação solicitada ultrapassar um limite de publicação. A transferência deve indicar o estado exato e a decisão pendente.
 
-## Separe loops de monitores
+## Separe os ciclos de execução do monitoramento {#separe-loops-de-monitores}
 
 **Um loop de edição** executa dentro de uma tarefa limitada e verifica o resultado após cada ação. **Um monitor agendado** desperta depois para inspecionar uma condição. Um monitor precisa de sua própria frequência, limite de alteração, regra de notificação e condição de parada. Não transforme o loop de edição do laboratório em uma tarefa recorrente. A próxima lição avalia sistemas persistentes antes de ativá-los.
 
-## Execute um loop controlado
+## Execute um ciclo controlado {#execute-um-loop-controlado}
 
 **Comece com o laboratório intacto.** Os dois testes de referência passam. Na nova extração, crie `tests/test_loop_contract.py` com a verificação abaixo. Esse arquivo expressa uma funcionalidade desejada ausente no projeto inicial. Ele não pertence ao ZIP inicial mantido.
 
