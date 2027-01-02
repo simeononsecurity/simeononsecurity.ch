@@ -1,7 +1,7 @@
 ---
 title: "Confluence 与 Jira：访问继承与角色测试"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "核查 Confluence 的继承访问权限和 Jira 的重叠授权，并记录允许和拒绝测试后的事项状态。"
@@ -29,7 +29,7 @@ coverCaption: ""
 
 **套餐要求：**Confluence Free 不支持内容限制。Jira Free 缺少可配置的权限方案、空间角色和工作项安全方案。本步骤需使用 Standard 或更高套餐的合适沙箱。测试前，请根据参考资料确认实际套餐和权限。
 
-**导航说明：**当前 Jira 文档使用“space”和“work item”。部分租户仍显示“project”和“issue”。请选择公司管理的配置。本流程不涵盖团队管理配置中的权限行为。无需使用 Rovo、Marketplace 应用、Jira Service Management 审批或付费聊天连接器。
+**导航说明：**当前 Jira 文档使用`space`（空间）和`work item`（工作项）。部分租户仍显示`project`（项目）和`issue`（事项）。请选择公司管理的配置。本流程不涵盖团队管理配置中的权限行为。无需使用 Rovo、Marketplace 应用、Jira Service Management 审批或付费聊天连接器。
 
 **预期结果：**完成权限矩阵、命名的正式依据页面、仅供实验室使用的 Jira 工作流，以及由独立用户提供的拒绝访问证据。请在测试结果旁记录租户套餐和角色假设。
 
