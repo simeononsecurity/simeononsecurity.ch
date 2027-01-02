@@ -162,7 +162,7 @@ Bei der Wahl deiner Datenquellen zählen zwei Eigenschaften am meisten:
 - **Vertrauenswürdigkeit** bedeutet, dass die Quelle zuverlässig und frei von bösartigen oder minderwertigen Datensätzen ist.
 - **Echtheit** bedeutet, dass die Daten echt sind und nicht gefälscht oder unterwegs manipuliert wurden.
 
-## Menschzentriertes KI-Design
+## Menschenzentrierte Gestaltung von KI-Systemen {#menschzentriertes-ki-design}
 
 Verantwortungsvolle KI lässt Menschen die Kontrolle über folgenreiche Entscheidungen. Die Lernziele nennen drei Stufen menschlicher Beteiligung.
 

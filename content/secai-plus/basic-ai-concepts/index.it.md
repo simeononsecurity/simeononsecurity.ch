@@ -18,7 +18,7 @@ coverCaption: "Padroneggia i fondamenti dell'IA alla base dell'esame CY0-001"
 
 L'IA non è magia. È statistica, dati e potenza di calcolo che lavorano insieme. Una volta capito come i modelli apprendono, come i prompt li guidano, come la qualità dei dati ne modella il comportamento e come un modello attraversa il suo ciclo di vita, i rischi di sicurezza diventano evidenti e le difese acquistano senso. Questo dominio ha tre obiettivi: confrontare tipi e tecniche di IA, spiegare la sicurezza dei dati per l'IA e spiegare la sicurezza lungo il ciclo di vita dell'IA.
 
-## Fondamenti di IA e machine learning
+## Fondamenti di IA e apprendimento automatico {#fondamenti-di-ia-e-machine-learning}
 
 Il campo si annida in livelli. Ogni livello interno è un approccio più specifico alla costruzione di sistemi che imitano il ragionamento umano.
 

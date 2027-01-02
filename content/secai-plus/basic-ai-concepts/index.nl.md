@@ -18,7 +18,7 @@ coverCaption: "Beheers de AI-grondbeginselen achter het CY0-001-examen"
 
 AI is geen magie. Het is statistiek, data en rekenkracht die samenwerken. Zodra u ziet hoe modellen leren, hoe prompts ze sturen, hoe datakwaliteit hun gedrag bepaalt en hoe een model door zijn levenscyclus beweegt, worden de beveiligingsrisico's duidelijk en de verdedigingsmaatregelen logisch. Dit domein heeft drie doelstellingen: AI-typen en -technieken vergelijken, gegevensbeveiliging voor AI uitleggen en beveiliging gedurende de hele AI-levenscyclus uitleggen.
 
-## Grondslagen van AI en machine learning
+## Grondslagen van AI en machinaal leren {#grondslagen-van-ai-en-machine-learning}
 
 Het vakgebied is in lagen opgebouwd. Elke binnenlaag is een specifiekere benadering om systemen te bouwen die menselijk redeneren nabootsen.
 
