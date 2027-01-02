@@ -42,11 +42,11 @@ Cisco a dezvoltat EIGRP ca protocol avansat cu vector de distanță. În unele m
 
 Border Gateway Protocol (BGP) este un protocol de gateway exterior utilizat pentru rutarea între sistemele autonome (AS) din Internet. BGP este foarte scalabil și permite sistemelor autonome să facă schimb de informații de rutare. Folosește atribute și politici de traseu pentru a lua decizii de rutare pe baza unor factori precum politicile de rețea, lungimea traseului și traseul AS.
 
-## Protocoale de rutare de tip Link State, Distance Vector și Hybrid Routing Protocols
+## Protocoale bazate pe starea legăturilor, pe vectorul de distanță și protocoale hibride {#protocoale-de-rutare-de-tip-link-state-distance-vector-și-hybrid-routing-protocols}
 
 Protocoalele de rutare pot fi clasificate în link state, distance vector și hibride pe baza funcționării lor și a informațiilor pe care le utilizează pentru a determina rutele.
 
-### Protocoale de rutare în stare de legătură
+### Protocoale de rutare bazate pe starea legăturilor {#protocoale-de-rutare-în-stare-de-legătură}
 
 Într-o arie OSPF, ruterele sincronizează datele despre starea legăturilor și calculează trasee folosind costurile legăturilor. Ruterele de frontieră anunță prefixele accesibile între arii.
 
@@ -64,7 +64,7 @@ Rutarea statică presupune configurarea manuală a tabelei de rutare pe routere,
 
 O rută implicită, cunoscută și sub numele de gateway de ultimă instanță, este utilizată atunci când nu există o rută explicită pentru o rețea de destinație. Acesta acționează ca o rută de tip "catch-all" și este configurat pe routere pentru a direcționa traficul către un gateway implicit atunci când routerul nu cunoaște rețeaua de destinație.
 
-## Distanța administrativă, exterior vs. interior și timp de viață
+## Distanța administrativă, rutarea externă și internă și durata de viață a pachetelor {#distanța-administrativă-exterior-vs-interior-și-timp-de-viață}
 
 {{< youtube id="HR59xk4umWY" >}}
 

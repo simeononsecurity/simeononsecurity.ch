@@ -22,7 +22,7 @@ Netwerkfundamenten spelen een cruciale rol in de onderling verbonden wereld van 
 
 Het **OSI-model (onderlinge verbinding van open systemen)** is een conceptueel raamwerk dat de functies van een netwerk definieert in zeven verschillende lagen. Elke laag heeft specifieke verantwoordelijkheden en interageert met de lagen erboven en eronder. Inzicht in het OSI-model is essentieel om te begrijpen hoe gegevens over een netwerk worden verzonden en verwerkt.
 
-### OSI Model Lagen
+### Lagen van het OSI-model {#osi-model-lagen}
 
 {{< youtube id="G7aVKgGUe9c" >}}
 
@@ -118,7 +118,7 @@ Een **wide area network (WAN)** omspant een groot geografisch gebied en verbindt
 
 Een **draadloos lokaal netwerk (WLAN)** biedt draadloze connectiviteit binnen een beperkt gebied, meestal met behulp van Wi-Fi-technologie. WLAN's worden vaak aangetroffen in huizen, kantoren, coffeeshops en openbare ruimten, en stellen gebruikers in staat om hun apparaten zonder fysieke kabels aan te sluiten.
 
-### PAN (Personal Area Network)
+### Persoonlijk netwerk (PAN) {#pan-personal-area-network}
 
 Een **personal area network (PAN)** bestrijkt een klein gebied, meestal binnen iemands werkruimte of directe omgeving. Het maakt communicatie mogelijk tussen persoonlijke apparaten, zoals smartphones, tablets en draagbare apparaten.
 
@@ -126,11 +126,11 @@ Een **personal area network (PAN)** bestrijkt een klein gebied, meestal binnen i
 
 Een **campusnetwerk (CAN)** verbindt locaties binnen een universiteitscampus of een groot bedrijfsterrein. Het biedt connectiviteit met verschillende gebouwen en faciliteiten binnen het campusgebied, wat communicatie en het delen van middelen vergemakkelijkt.
 
-### SAN (Storage Area Network)
+### Opslagnetwerk (SAN) {#san-storage-area-network}
 
 Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen is voor opslagdoeleinden. Het geeft meerdere servers toegang tot gedeelde opslagbronnen, zoals disk arrays of tape libraries, via een snelle verbinding.
 
-### SDWAN (Software-Defined Wide Area Network)
+### Softwaregedefinieerd netwerk over grote afstanden (SD-WAN) {#sdwan-software-defined-wide-area-network}
 
 **Software-Defined Wide Area Network (SDWAN)** is een technologie die het beheer en de configuratie van WAN's vereenvoudigt door het netwerkbesturingsvlak te scheiden van de onderliggende hardware. Het biedt gecentraliseerde controle en stelt organisaties in staat om hun WAN-infrastructuur dynamisch te beheren.
 

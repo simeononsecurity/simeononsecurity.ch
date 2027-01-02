@@ -30,7 +30,7 @@ Dynamische routeringsprotocollen zijn ontworpen om het uitwisselen van routering
 
 RIP is een afstandsvectorprotocol dat standaard het aantal hops als metriek gebruikt. Een metriek van 16 betekent dat de bestemming onbereikbaar is. RIPv2 verwerkt IPv4-routes en RIPng is het aparte protocol voor IPv6. [RIPv2-specificatie](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-specificatie](https://www.rfc-editor.org/rfc/rfc2080)
 
-### Open kortste pad eerst (OSPF)
+### Routering op basis van verbindingsstatus met OSPF {#open-kortste-pad-eerst-ospf}
 
 OSPF gebruikt het algoritme van Dijkstra en telt de uitgaande kosten van de interfaces op. Het pad met de laagste totale kosten heeft voorrang. Sommige apparaten baseren de standaardkosten op bandbreedte. Controleer de referentiebandbreedte en de ingestelde kosten. [RFC 2328, sectie 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
@@ -42,15 +42,15 @@ Cisco ontwikkelde EIGRP als uitgebreid afstandsvectorprotocol. Sommige leermidde
 
 Border Gateway Protocol (BGP) is een extern gatewayprotocol dat wordt gebruikt voor routering tussen autonome systemen (ASen) op het internet. BGP is zeer schaalbaar en laat autonome systemen toe om routeringsinformatie uit te wisselen. Het gebruikt padattributen en beleidsregels om routeringsbeslissingen te nemen op basis van factoren zoals netwerkbeleid, padlengte en AS-pad.
 
-## Link State, afstandvector en hybride routeringsprotocollen
+## Routeringsprotocollen op basis van verbindingsstatus, afstandsvectoren en hybride methoden {#link-state-afstandvector-en-hybride-routeringsprotocollen}
 
 Routing protocollen kunnen gecategoriseerd worden in link state, afstandsvector en hybride op basis van hun werking en de informatie die ze gebruiken om routes te bepalen.
 
-### Link State Routeerprotocollen
+### Routeringsprotocollen op basis van verbindingsstatus {#link-state-routeerprotocollen}
 
 OSPF-routers synchroniseren binnen hun gebied een database van verbindingen en berekenen paden aan de hand van de verbindingskosten. Gebiedsgrensrouters adverteren bereikbare prefixen tussen gebieden.
 
-### Afstandvectorrouteringsprotocollen
+### Afstandsvectorprotocollen {#afstandvectorrouteringsprotocollen}
 
 Afstandvectorrouteringsprotocollen, zoals RIP, gebruiken een eenvoudige metriek (zoals het aantal hops) en wisselen routeringsinformatie uit met naburige routers. Routers adverteren periodiek hun routeringstabellen aan naburige routers, zodat ze een beeld van het netwerk kunnen vormen. Afstandvectorprotocollen hebben een beperkte kennis van het hele netwerk en kunnen gevoelig zijn voor routing loops.
 
@@ -58,13 +58,13 @@ Afstandvectorrouteringsprotocollen, zoals RIP, gebruiken een eenvoudige metriek 
 
 EIGRP houdt een tabel bij met bestemmingen en paden die buren melden. DUAL bepaalt welke alternatieven in aanmerking komen. Deze tabel verschilt van de verbindingsdatabase van een OSPF-gebied.
 
-## Statische routing en standaard routes
+## Statische routering en standaardroutes {#statische-routing-en-standaard-routes}
 
 Statisch routeren houdt in dat de routeringstabel op routers handmatig geconfigureerd wordt, waarbij de paden om specifieke netwerken te bereiken gespecificeerd worden. Het wordt typisch gebruikt in scenario's waar de netwerktopologie minimaal of voorspelbaar verandert. Statische routes zijn eenvoudig te configureren en kunnen nuttig zijn voor kleine netwerken of specifieke netwerksegmenten.
 
 Een standaardroute, ook wel gateway of last resort genoemd, wordt gebruikt als er geen expliciete route bestaat voor een bestemmingsnetwerk. Het fungeert als een vangnetroute en wordt geconfigureerd op routers om verkeer naar een standaard gateway te leiden wanneer de router het bestemmingsnetwerk niet kent.
 
-## Administratieve afstand, buitenste vs. binnenste en tijd tot leven
+## Administratieve afstand, externe en interne routering en pakketlevensduur {#administratieve-afstand-buitenste-vs-binnenste-en-tijd-tot-leven}
 
 {{< youtube id="HR59xk4umWY" >}}
 

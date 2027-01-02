@@ -38,7 +38,7 @@ OSPF berechnet Pfade mit dem Dijkstra-Algorithmus und addiert die Ausgangskosten
 
 Cisco entwickelte EIGRP als erweitertes Distanzvektorprotokoll. Manche Lernmaterialien nennen es hybrid. EIGRP berechnet Routen mit DUAL und unterstützt Lastverteilung über Pfade mit unterschiedlichen Kosten sowie Routenaggregation.
 
-### Border Gateway Protokoll (BGP)
+### Routing zwischen autonomen Systemen mit BGP {#border-gateway-protokoll-bgp}
 
 Das Border Gateway Protocol (BGP) ist ein Protokoll für externe Gateways, das für das Routing zwischen autonomen Systemen (ASes) im Internet verwendet wird. BGP ist hoch skalierbar und ermöglicht es autonomen Systemen, Routing-Informationen auszutauschen. Es verwendet Pfadattribute und Richtlinien, um Routing-Entscheidungen auf der Grundlage von Faktoren wie Netzwerkrichtlinien, Pfadlänge und AS-Pfad zu treffen.
 
@@ -64,11 +64,11 @@ Beim statischen Routing wird die Routing-Tabelle auf den Routern manuell konfigu
 
 Eine Standardroute, die auch als Gateway der letzten Instanz bezeichnet wird, wird verwendet, wenn keine explizite Route für ein Zielnetz existiert. Sie fungiert als Auffangroute und wird auf Routern so konfiguriert, dass der Datenverkehr zu einem Standard-Gateway geleitet wird, wenn der Router keine Kenntnis über das Zielnetz hat.
 
-## Administrative Entfernung, Exterior vs. Interior, und Time to Live
+## Administrative Distanz, externes und internes Routing sowie Paketlebensdauer {#administrative-entfernung-exterior-vs-interior-und-time-to-live}
 
 {{< youtube id="HR59xk4umWY" >}}
 
-### Administrative Entfernung
+### Administrative Distanz {#administrative-entfernung}
 
 Die administrative Distanz (AD) priorisiert Quellen mit nutzbaren Routen für dasselbe Präfix. Cisco IOS verwendet standardmäßig 110 für OSPF und 120 für RIP. Bei gleichem Präfix wird daher OSPF bevorzugt. Die AD gilt lokal und lässt sich ändern. [Cisco-Referenz zur administrativen Distanz](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
