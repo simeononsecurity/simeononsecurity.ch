@@ -189,7 +189,7 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme spielen eine entscheid
 
 LLDP ist das herstellerunabhängige IEEE-Protokoll zur Geräteerkennung auf der Sicherungsschicht. CDP ist das proprietäre Erkennungsprotokoll von Cisco. Beide melden im aktiven Zustand benachbarten Geräten Kennung, Port und Fähigkeiten. Wählen Sie ein beidseitig unterstütztes Protokoll, prüfen Sie die Zuordnung der lokalen und entfernten Ports und beachten Sie vor der Aktivierung in nicht vertrauenswürdigen Segmenten die Richtlinien.
 
-### Einen Uplink an beiden Enden prüfen {#verify-uplink-neighbor}
+### Die Verbindung zwischen Switches an beiden Enden prüfen {#verify-uplink-neighbor}
 
 Der freigegebene Verkabelungsplan sieht eine Verbindung zwischen Switch A und Switch B vor. Ein aktueller LLDP-Datensatz am Uplink nennt Switch C. Switch C meldet seinerseits Switch A am zugehörigen Port. Vergleiche beide lokalen Schnittstellen und die gemeldeten Gegenstellen-Ports mit dem Verkabelungsplan. Ein alter Nachbareintrag oder ein einzelnes Portetikett liefert weniger belastbare Angaben.
 

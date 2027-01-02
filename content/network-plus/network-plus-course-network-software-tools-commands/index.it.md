@@ -189,7 +189,7 @@ Gli strumenti software di rete e le utility da riga di comando svolgono un ruolo
 
 LLDP è il protocollo IEEE di rilevamento a livello di collegamento, indipendente dal produttore. CDP è il protocollo di rilevamento proprietario di Cisco. Quando sono attivi, entrambi comunicano ai vicini identità, porta e capacità del dispositivo. Scegli un protocollo supportato alle due estremità, verifica la corrispondenza delle porte e applica le regole aziendali prima di abilitare il rilevamento sui segmenti non fidati.
 
-### Verifica un uplink da entrambi gli estremi {#verify-uplink-neighbor}
+### Verifica il collegamento tra switch alle due estremità {#verify-uplink-neighbor}
 
 Il piano di cablaggio approvato indica un collegamento tra gli switch A e B. Un registro LLDP recente sull’uplink indica lo switch C. A sua volta, C indica lo switch A sulla porta corrispondente. Confronta le interfacce locali e gli identificativi delle porte remote annunciati con il piano. Una voce vecchia o una sola etichetta di porta offre un riscontro più debole.
 
