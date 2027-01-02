@@ -3,8 +3,8 @@ title: "CEH v13: Encryption, PKI, and Cryptographic Recovery Checks"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Practice CEH v13 encryption and PKI. Verify advisory mitigations, failover, key recovery, and archive restoration."
-lastmod: 2027-01-01
+description: "Practice CEH v13 encryption and PKI. Verify advisory mitigations, approved modes, key recovery, and archive restoration."
+lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
 cover: "/img/cover/ceh-v13-cryptography-pki-illustration.webp"
@@ -189,6 +189,14 @@ A fictional advisory applies to release family `V7` when the service uses its le
 **Disposition.** Record the primary configuration as outside the affected condition at the time checked. Treat the standby as affected and withhold fallback approval. Leave recovery under investigation until its effective policy is observed. Ask the service owner to apply the approved policy and verify that approved imports still succeed and the disabled option stays unavailable after restart on each applicable path.
 
 **Evidence to retain.** Track the advisory revision, deployed release and policy revision, tested path, service response, and timestamp. Carry forward an exception only for the configuration supported by the evidence.
+
+### Verify approved cryptographic mode after an update {#verify-approved-cryptographic-mode}
+
+A vendor's advisory calls for a **fixed cryptographic module**. The deployment also requires the service to operate in the approved mode documented for its validated module. Treat the advisory fix and the deployment requirement as two separate decisions. Match the module version and operational environment to the validation record and its security policy. [NIST CMVP validated modules](https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules)
+
+**Compare the startup and request records.** The primary runs the fixed build. Its startup report identifies the listed module, operational environment, and approved mode. The request record shows the approved-service indicator specified in the policy for the operation. A compatibility worker has the same fixed package but uses a different module for the same operation. The recovery image lists the fixed package and has no startup or request record.
+
+**Decide by path.** The primary satisfies both checks for the operation reviewed. The compatibility worker's package record supports the update, but its request record fails the approved-mode check. Keep its validation open until the service owner routes the operation through the approved module and verifies the result. Leave recovery unverified. After an approved change, check the module and its effective mode after restart and on each recovery path. Record which operation and runtime evidence support each decision.
 
 ### Verify an advisory fix backported by a distributor {#verify-a-backported-cryptographic-fix}
 
