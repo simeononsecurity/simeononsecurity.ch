@@ -1,7 +1,7 @@
 ---
 title: "レッスン2: Ollama、vLLM、llama.cpp、Strata: 2026年にローカル推論バックエンドを選ぶ"
 date: 2026-10-21
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "OpenAI互換ブローカーの背後にある推論バックエンドとして、Ollama、vLLM、llama.cpp、Strataを比較します。読み込みライフサイクル、ヘルスチェック、マルチGPU、そして2026年向けの判断表を扱います。"
@@ -85,7 +85,7 @@ ______
 
 Ollamaの`GET /api/ps`が際立っています。今どのモデルがVRAMとRAMに常駐しているかを報告し、他の3つが読み込みなしでは提供しない表示を与えます。
 
-**llama.cppの`/health`は、純粋な生存pingではなく準備ゲートとして扱ってください。** その[サーバーREADME](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)は、重みの読み込み中に「Loading model」を報告する503応答と、準備完了後に`{"status":"ok"}`を報告する200応答を記述しています。準備完了のタイムアウトを調整するときは、この503の期間を考慮してください。
+**llama.cppの`/health`は、純粋な生存pingではなく準備ゲートとして扱ってください。** その[サーバーREADME](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)は、重みの読み込み中に`Loading model`（モデル読み込み中）を報告する503応答と、準備完了後に`{"status":"ok"}`を報告する200応答を記述しています。準備完了のタイムアウトを調整するときは、この503の期間を考慮してください。
 
 最小限のプローブの組は次のようになります。どちらのコマンドも未検証の例示で、ホストとポートは伏せ字のルールに従ったプレースホルダーです。
 

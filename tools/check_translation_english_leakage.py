@@ -156,6 +156,7 @@ ACTIONS_LAB_TEXT_LITERALS = re.compile(
 TASK_STATUS_LITERAL = re.compile(r"(?<![\w-])--status[ \t]+open\|done(?![\w|-])")
 TASK_REPORT_OUTPUT_LITERAL = r"(?<![\w-])Total tasks: (?:[0-9]+|N)(?!\w)"
 COURSE_TEXT_LITERALS = {
+    "02-choose-a-backend": re.compile(r'(?<=")Loading model(?=")'),
     "ai-collaboration-github-agents-actions": ACTIONS_LAB_TEXT_LITERALS,
     "ai-collaboration-pilot-foundation": re.compile(PILOT_VALIDATOR_OUTPUT, re.M),
     "effective-ai-bounded-agent-loops": TASK_STATUS_LITERAL,

@@ -814,6 +814,11 @@ Latin product names, fixed identifiers, literal data and runtime output.
   for those lessons.
   Translate the instructions around each literal, and compare the preserved
   message or argument values with the distributed lab.
+- Preserve the quoted `Loading model` response in the Hermes backend
+  lesson's fenced HTTP 503 example. The mixed-phrase check masks the
+  exact response string in that lesson's `text` fences. Translate its
+  surrounding explanation and check the response against the llama.cpp
+  server documentation.
 
 #### Executable fences
 

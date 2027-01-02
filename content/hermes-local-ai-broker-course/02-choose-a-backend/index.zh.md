@@ -1,7 +1,7 @@
 ---
 title: "第 2 课：Ollama、vLLM、llama.cpp 和 Strata：2026 年如何选择本地推理后端"
 date: 2026-10-21
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。"
@@ -85,7 +85,7 @@ ______
 
 Ollama 的 `GET /api/ps` 最为突出。它报告当前驻留在显存和内存中的内容，其他三个后端在不加载的情况下无法提供这一视图。
 
-**把 llama.cpp 的 `/health` 视为就绪门，而不是纯存活 ping。** 其[服务器 README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)记录：权重加载期间返回 503 并报告“Loading model”，就绪后返回 200 并报告 `{"status":"ok"}`。调整就绪超时时要把 503 窗口考虑在内。
+**把 llama.cpp 的 `/health` 视为就绪门，而不是纯存活 ping。** 其[服务器 README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)记录：权重加载期间返回 503 并报告`Loading model`（正在加载模型），就绪后返回 200 并报告 `{"status":"ok"}`。调整就绪超时时要把 503 窗口考虑在内。
 
 一组最小探测如下。两条命令均未经测试，是示例，按脱敏规则使用占位主机和端口。
 

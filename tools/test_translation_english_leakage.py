@@ -5473,6 +5473,7 @@ print('She said "Continue before saving"')
 
     def test_pilot_and_task_literals_only_mask_expected_fenced_text(self):
         examples = {
+            "02-choose-a-backend": ('HTTP 503, body reports "Loading model"', ("Loading model",)),
             "ai-collaboration-pilot-foundation": (
                 "PASS: consistency only, human approval remains required", ("human approval remains",)
             ),
