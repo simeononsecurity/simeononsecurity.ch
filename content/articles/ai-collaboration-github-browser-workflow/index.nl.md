@@ -1,12 +1,12 @@
 ---
 title: "GitHub AI-workflow voor niet-programmeurs: Issues en pull requests"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Gebruik browserbewerkingen, Issues, chatcontextpakketten en beoordeelde pull requests zonder lokale ontwikkelomgeving."
 genre: ["Kunstmatige intelligentie", "Teamwork", "Software-engineering"]
-tags: ["AI-samenwerkingscursus", "GitHub-bewerken in de browser", "GitHub Issues", "pull request", "niet-programmerende bijdragers", "contextpakket", "overdracht voor beoordeling"]
+tags: ["AI-samenwerkingscursus", "GitHub-bewerken in de browser", "GitHub Issues", "verzoek om wijzigingen samen te voegen", "niet-programmerende bijdragers", "contextpakket", "overdracht voor beoordeling"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustratie van professionals die gedeeld projectwerk in een cybersecurity-werkruimte beoordelen"
 coverCaption: ""

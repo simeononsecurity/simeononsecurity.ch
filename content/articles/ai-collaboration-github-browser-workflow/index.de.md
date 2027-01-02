@@ -1,12 +1,12 @@
 ---
 title: "GitHub-KI-Workflow für Nichtprogrammierer: Issues und Pull Requests"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Nutze Browser-Bearbeitung, Issues, Chat-Kontextpakete und geprüfte Pull Requests ohne lokale Entwicklungsumgebung."
 genre: ["Künstliche Intelligenz", "Teamzusammenarbeit", "Softwareentwicklung"]
-tags: ["KI-Zusammenarbeitskurs", "GitHub-Browserbearbeitung", "GitHub Issues", "Pull Request", "nicht programmierende Mitwirkende", "Kontextpaket", "Übergabe zur Prüfung"]
+tags: ["KI-Zusammenarbeitskurs", "GitHub-Browserbearbeitung", "GitHub Issues", "Anfrage zur Übernahme von Änderungen", "nicht programmierende Mitwirkende", "Kontextpaket", "Übergabe zur Prüfung"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cybersicherheits-Arbeitsbereich prüfen"
 coverCaption: ""

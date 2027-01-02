@@ -1,12 +1,12 @@
 ---
 title: "Flux de lucru AI pe GitHub pentru cei care nu programează: Issues și pull request-uri"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Folosește editarea în browser, Issues, pachete de context pentru chat și pull request-uri revizuite, fără un mediu local de dezvoltare."
 genre: ["Inteligență artificială", "Colaborare în echipă", "Inginerie software"]
-tags: ["curs de colaborare AI", "editare GitHub în browser", "GitHub Issues", "pull request", "contribuitori fără cunoștințe de programare", "pachet de context", "predare pentru revizuire"]
+tags: ["curs de colaborare AI", "editare GitHub în browser", "GitHub Issues", "cerere de integrare a modificărilor", "contribuitori fără cunoștințe de programare", "pachet de context", "predare pentru revizuire"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Ilustrație cu profesioniști care revizuiesc munca comună la un proiect într-un spațiu de securitate cibernetică"
 coverCaption: ""

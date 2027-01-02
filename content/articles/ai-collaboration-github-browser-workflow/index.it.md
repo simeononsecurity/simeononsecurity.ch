@@ -1,12 +1,12 @@
 ---
 title: "Workflow GitHub con IA per non programmatori: issue e pull request"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Usa modifiche dal browser, issue, pacchetti di contesto della chat e pull request revisionate senza un ambiente di sviluppo locale."
 genre: ["Intelligenza artificiale", "Collaborazione di team", "Ingegneria del software"]
-tags: ["corso di collaborazione con IA", "modifica GitHub dal browser", "GitHub Issues", "pull request", "collaboratori non programmatori", "pacchetto di contesto", "passaggio per la revisione"]
+tags: ["corso di collaborazione con IA", "modifica GitHub dal browser", "GitHub Issues", "richiesta di integrazione delle modifiche", "collaboratori non programmatori", "pacchetto di contesto", "passaggio per la revisione"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustrazione di professionisti che revisionano un progetto condiviso in un ambiente di lavoro per la cybersicurezza"
 coverCaption: ""

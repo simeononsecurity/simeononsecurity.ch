@@ -1,12 +1,12 @@
 ---
 title: "Workflow GitHub avec IA pour les non-développeurs : issues et pull requests"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Utilisez les modifications dans le navigateur, les issues, les paquets de contexte de chat et les pull requests révisées sans environnement de développement local."
 genre: ["Intelligence artificielle", "Collaboration d'équipe", "Génie logiciel"]
-tags: ["cours de collaboration avec l'IA", "édition GitHub dans le navigateur", "GitHub Issues", "pull request", "contributeurs non développeurs", "paquet de contexte", "passation pour révision"]
+tags: ["cours de collaboration avec l'IA", "édition GitHub dans le navigateur", "GitHub Issues", "demande de fusion", "contributeurs non développeurs", "paquet de contexte", "passation pour révision"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Illustration de professionnels examinant un projet partagé dans un espace de travail de cybersécurité"
 coverCaption: ""

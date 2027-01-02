@@ -1,12 +1,12 @@
 ---
 title: "Workflow AI w GitHub dla osób bez kodowania: Issues i pull requesty"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Korzystaj z edycji w przeglądarce, zgłoszeń, pakietów kontekstu czatu i sprawdzonych pull requestów bez lokalnego środowiska programistycznego."
 genre: ["Sztuczna inteligencja", "Współpraca zespołowa", "Inżynieria oprogramowania"]
-tags: ["kurs współpracy AI", "edycja GitHub w przeglądarce", "GitHub Issues", "pull request", "współtwórcy bez kodowania", "pakiet kontekstu", "przekazanie do przeglądu"]
+tags: ["kurs współpracy AI", "edycja GitHub w przeglądarce", "GitHub Issues", "zgłoszenie zmian do scalenia", "współtwórcy bez kodowania", "pakiet kontekstu", "przekazanie do przeglądu"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Ilustracja przedstawiająca specjalistów sprawdzających wspólną pracę nad projektem w środowisku cyberbezpieczeństwa"
 coverCaption: ""

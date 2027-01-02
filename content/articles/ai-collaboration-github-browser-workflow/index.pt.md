@@ -1,12 +1,12 @@
 ---
 title: "Fluxo de trabalho de IA no GitHub para quem não programa: Issues e pull requests"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Use edições no navegador, Issues, pacotes de contexto do chat e pull requests revisados sem um ambiente de desenvolvimento local."
 genre: ["Inteligência artificial", "Colaboração em equipe", "Engenharia de software"]
-tags: ["curso de colaboração com IA", "edição do GitHub no navegador", "GitHub Issues", "pull request", "colaboradores que não programam", "pacote de contexto", "passagem para revisão"]
+tags: ["curso de colaboração com IA", "edição do GitHub no navegador", "GitHub Issues", "solicitação de mesclagem", "colaboradores que não programam", "pacote de contexto", "passagem para revisão"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Ilustração de profissionais revisando o trabalho compartilhado de um projeto em um ambiente de cibersegurança"
 coverCaption: ""

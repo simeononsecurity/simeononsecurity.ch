@@ -223,6 +223,15 @@ and captions. Keep technical names accurate. Use Gurmukhi for Punjabi.
   shows its own memberships. Other pages can keep a term route available.
   Preserve the existing route or follow the route verification procedure in
   [rule 28](28-website-release-verification.md#preserve-public-routes).
+- When one localized term replaces one existing term with the same members,
+  add a localized term `_index.<locale>.md` at Hugo's logical term path. Obtain
+  the path from the term page's `.Path`. The output URL can omit punctuation
+  present in that path, such as the middle dot in Catalan. Set the term's
+  `url` to the existing public route. Hugo front-matter aliases are disabled
+  on this site. Add an exact locale-host redirect in `static/_redirects` for
+  the natural term URL when templates construct links from the term name.
+  Check the redirect match, tag index link, archive members, pagination and
+  RSS. Compare the full native taxonomy graph for collisions.
 
 ### Terms, acronyms and meaning
 

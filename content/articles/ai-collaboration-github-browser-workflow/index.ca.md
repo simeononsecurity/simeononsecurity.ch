@@ -1,12 +1,12 @@
 ---
 title: "Flux de treball de GitHub amb IA per a persones no programadores: Issues i Pull Requests"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Utilitza edicions des del navegador, Issues, paquets de context del xat i pull requests revisats sense un entorn de desenvolupament local."
 genre: ["Intel·ligència artificial", "Col·laboració d'equips", "Enginyeria de programari"]
-tags: ["curs de col·laboració amb IA", "edició de GitHub des del navegador", "GitHub Issues", "pull request", "col·laboradors no programadors", "paquet de context", "lliurament per a revisió"]
+tags: ["curs de col·laboració amb IA", "edició de GitHub des del navegador", "GitHub Issues", "sol·licitud de canvi", "col·laboradors no programadors", "paquet de context", "lliurament per a revisió"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Il·lustració de professionals que revisen treball compartit en un espai de treball de ciberseguretat"
 coverCaption: ""

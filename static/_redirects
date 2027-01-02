@@ -157,6 +157,17 @@ http://www.simeononsecurity.ch/* https://simeononsecurity.com/:splat 308!
 /articles/secure-cicd-capstone-answer-key /secure-cicd-course/08-capstone-answer-key/ 301!
 /articles/secure-cicd-capstone-answer-key/ /secure-cicd-course/08-capstone-answer-key/ 301!
 
+# Localized tag links for the existing pull request archives
+https://ca.simeononsecurity.com/tags/sollicitud-de-canvi/ https://ca.simeononsecurity.com/tags/pull-request/ 301
+https://de.simeononsecurity.com/tags/anfrage-zur-%C3%BCbernahme-von-%C3%A4nderungen/ https://de.simeononsecurity.com/tags/pull-request/ 301
+https://es.simeononsecurity.com/tags/solicitud-de-incorporaci%C3%B3n-de-cambios/ https://es.simeononsecurity.com/tags/pull-request/ 301
+https://fr.simeononsecurity.com/tags/demande-de-fusion/ https://fr.simeononsecurity.com/tags/pull-request/ 301
+https://it.simeononsecurity.com/tags/richiesta-di-integrazione-delle-modifiche/ https://it.simeononsecurity.com/tags/pull-request/ 301
+https://nl.simeononsecurity.com/tags/verzoek-om-wijzigingen-samen-te-voegen/ https://nl.simeononsecurity.com/tags/pull-request/ 301
+https://pl.simeononsecurity.com/tags/zg%C5%82oszenie-zmian-do-scalenia/ https://pl.simeononsecurity.com/tags/pull-request/ 301
+https://pt.simeononsecurity.com/tags/solicita%C3%A7%C3%A3o-de-mesclagem/ https://pt.simeononsecurity.com/tags/pull-request/ 301
+https://ro.simeononsecurity.com/tags/cerere-de-integrare-a-modific%C4%83rilor/ https://ro.simeononsecurity.com/tags/pull-request/ 301
+
 # Well known work around
 /.well-known/ard.json  /well-known/ai-catalog.json 200!
 /.well_known/*  /well_known/:splat 200!
