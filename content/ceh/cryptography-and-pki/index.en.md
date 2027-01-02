@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Encryption, PKI, Advisory Verification, and Recovery"
+title: "CEH v13: Encryption, Certificate Status, and Cryptographic Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Verify signing workers and client trust, recover keys, and restore archives."
+description: "Study CEH v13 encryption and PKI. Check certificate status, verify signing workers, recover keys, and restore archives."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -270,6 +270,22 @@ A fictional incident confirms exposure of one client authentication private key.
 **Disposition.** Record the issuer, certificate serial, and gateway decision for the fresh connection. Leave containment open because the existing application session still authorizes requests. Ask the application owner to end sessions tied to the affected client identity. Repeat three checks before closing: deny a fresh connection with the revoked certificate, deny a request from the old session, and accept a new request from the approved client. Keep a timestamp and result for each check.
 
 [RFC 5280 certificate revocation list profile](https://www.rfc-editor.org/rfc/rfc5280.html#section-5)
+
+### Verify fresh certificate status after revocation {#verify-fresh-certificate-status}
+
+An Online Certificate Status Protocol (OCSP) response reports certificate status at `thisUpdate`. When present, `nextUpdate` gives the time by which newer status information should be available. `producedAt` records when the responder signed the response. A recent signature time does not establish recent status information. Before accepting a response, verify its certificate identity, signature, responder authorization, and freshness.
+
+A fictitious issuer revokes a client certificate at 10:00 UTC. At 10:06 UTC, incident responders receive three saved records. The incident policy requires fresh status for the affected certificate on every gateway.
+
+| Supplied gateway record | What the record supports |
+|---|---|
+| Primary rejects the affected certificate. A response signed by an authorized responder identifies the correct issuer and serial, reports `revoked`, and has `thisUpdate` at 10:02 and `nextUpdate` at 10:12. | The status is current at the check time. The gateway's rejection confirms the expected outcome on this path. |
+| Standby log shows `good` with `thisUpdate` at 09:45 and `nextUpdate` at 10:05. The response was signed at 10:04. | The status is stale at 10:06. Keep standby verification open and obtain current status plus a fresh decision from this gateway. |
+| Recovery gateway rejected a certificate with the same serial from a different issuer. | The record identifies a different certificate. Retest the affected certificate on the approved recovery path. |
+
+**Evidence for closure.** Record issuer and serial, the verifier's check time, the response validity window, and the actual decision on each gateway. Confirm that the approved replacement certificate still works. If current status is unavailable, follow the incident policy and keep the affected path's verification open.
+
+[OCSP response acceptance requirements](https://www.rfc-editor.org/rfc/rfc6960.html#section-3.2)
 
 ### Verify disk recovery after key rotation {#verify-disk-recovery-after-rotation}
 

@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course: Defensive Cases and Cryptographic Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify cryptographic fixes, recover keys, and restore archives."
+description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Check certificate status, verify cryptographic fixes, and practice key recovery."
 lastmod: 2027-01-02
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -279,6 +279,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Verify archive recovery after an encryption migration](/ceh/cryptography-and-pki/#verify-archive-recovery-after-encryption-migration) by reconciling retained records and restoring a standby snapshot
 - [Verify releases after a signing key compromise](/ceh/cryptography-and-pki/#verify-release-after-signing-key-compromise) by checking the replacement key and current policy on each install path
 - [Verify revocation and active sessions](/ceh/cryptography-and-pki/#verify-revocation-and-active-sessions) after a client key compromise
+- [Verify fresh certificate status after revocation](/ceh/cryptography-and-pki/#verify-fresh-certificate-status) by checking OCSP response freshness and gateway decisions
 - [Choose verification without sharing a signing secret](/ceh/cryptography-and-pki/#choose-verification-without-a-signing-secret) when an independent auditor must verify a release
 - [Check that failed authentication stops data processing](/ceh/cryptography-and-pki/#verify-authenticated-decryption-failure) by comparing the application response and downstream records
 
