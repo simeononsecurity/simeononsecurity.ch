@@ -3,7 +3,7 @@ title: "CEH v13: Encryption, TLS, PKI, and Incident Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Verify TLS negotiations, signing transitions, certificate status, and session exposure after a key compromise."
+description: "Study CEH v13 encryption and PKI. Verify TLS negotiations, signing transitions, certificate status, session exposure, and archive evidence renewal."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -303,6 +303,20 @@ A fictional advisory ends new encryption under profile `ARCHIVE-1`. The archive 
 | Recovery rehearsal | The primary restored a sample from the migrated archive. The standby reports an unavailable key when restoring a retained snapshot. | Hold retirement. Ask the recovery owner to verify the standby's approved key access and repeat the restore. |
 
 **Evidence for retirement.** Reconcile each retained record against the migration inventory. Restore representative records on the primary and standby using approved identities. Confirm the restored samples match the trusted pre-migration inventory and that test access is logged. Record which snapshots and recovery paths passed. Remove legacy recovery access only after the remaining retention obligations are satisfied and the archive owner approves retirement.
+
+### Renew archived integrity evidence before its cutoff {#renew-archived-integrity-evidence}
+
+An **archive timestamp** provides evidence that data existed at a particular time. When the evidence record needs renewal, identify which part of the proof the advisory affects. **Timestamp renewal** covers the previous timestamp. **Hash-tree renewal** covers the archived data and earlier timestamps. Apply the appropriate renewal while the previous proof still meets your policy. [RFC 4998, Section 5](https://www.rfc-editor.org/rfc/rfc4998.html#section-5)
+
+A records policy retires an archive hash algorithm at 18:00 UTC. A separate time-stamping certificate reaches its policy cutoff at the same time. Review the supplied records and choose the renewal or escalation for each.
+
+| Supplied record | Decision |
+|---|---|
+| At 15:00, the original object and its earlier evidence are available and verify. The archive uses the hash algorithm scheduled for retirement. | Complete hash-tree renewal before cutoff. Verify the renewed proof against the archived object and the older timestamps. |
+| At 15:10, the object and its proof verify, and the archive hash algorithm remains approved. The current timestamp is the part affected by the certificate cutoff. | Complete timestamp renewal before cutoff and verify that the new timestamp covers the prior timestamp. |
+| At 21:00, the archive holds one copy and a new approved digest. The earlier evidence passed its cutoff without renewal. No independent intake record is available. | Record the new baseline with its collection time. Keep the earlier integrity claim unverified and look for independently retained, contemporaneous evidence. |
+
+**Self-check.** A migration report counts all three new records as complete. Mark the first two as verified only after the recorded renewal passes validation. Record the third as a new baseline with missing historical assurance. Save the object identifier, affected component, policy cutoff, renewal time, verifier result, and disposition. Reconcile this record with the archive inventory before closing the advisory.
 
 ### Verify releases after a signing key compromise {#verify-release-after-signing-key-compromise}
 
