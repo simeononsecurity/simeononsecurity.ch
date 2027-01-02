@@ -1,7 +1,7 @@
 ---
 title: "GitHub の AI エージェントのポリシー、マニフェスト、CI の証跡"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Actions の実行を現在の PR リビジョンと照合します。コンテキストマニフェストを取得し、エージェントポリシーを読み込み、信頼できるベースとの GitHub Actions チェックで保持期間の提案を検証します。"
@@ -58,7 +58,7 @@ POL-01 バージョン 1
 
 ## ローカルリポジトリを開く
 
-**リポジトリ設定レッスンの checkout を再利用します。** `git status --short` が空で、checkout が残っている場合に限ります。その `export-service-lab` ディレクトリでターミナルを開き、`cd` の後のチェックから始めます。新しい checkout が必要なら、リポジトリの Code メニューから HTTPS clone URL をコピーし、別の空の親ディレクトリで clone します。`OWNER` は自分のサンドボックス所有者に置き換えます。clone は GitHub リポジトリを **`origin`** として記録します。既存の `export-service-lab` に `git clone` を実行しないでください。
+**リポジトリ設定レッスンの checkout を再利用します。** `git status --short` が空で、checkout が残っている場合に限ります。その `export-service-lab` ディレクトリでターミナルを開き、`cd` の後のチェックから始めます。新しい checkout が必要なら、リポジトリの Code メニューから クローン用のHTTPS URL をコピーし、別の空の親ディレクトリで clone します。`OWNER` は自分のサンドボックス所有者に置き換えます。clone は GitHub リポジトリを **`origin`** として記録します。既存の `export-service-lab` に `git clone` を実行しないでください。
 
 ```bash
 git clone https://github.com/OWNER/export-service-lab.git
@@ -71,7 +71,7 @@ test -f check.py && test -f requirement.json && test -f config.json
 
 **続行前に `main`、想定した `origin`、空の status 出力を確認します。** ファイルチェックが失敗したら、リポジトリのブートストラップレッスンに戻ります。GitHub Actions のワークフローは **`.github/workflows/`** 配下の YAML ファイルです。次のワークフローは PR の作成後に実行され、チェック結果を PR に返します。
 
-コマンドは Windows の Git Bash を含む POSIX シェルを使います。clone に成功すると `Cloning into 'export-service-lab'` が表示されます。`git remote -v` は fetch と push 用のリポジトリ URL、`git branch --show-current` は `main` を表示し、short status は何も表示しない必要があります。認証に失敗したら、GitHub がサポートするブラウザーまたは credential manager の手順を完了して再試行します。URL にトークンを入れないでください。誤った remote やブランチは停止条件です。remote を変更する前に、ブラウザーのリポジトリ URL と `git remote -v` を比較します。
+コマンドは Windows の Git Bash を含む POSIX シェルを使います。clone に成功すると `Cloning into 'export-service-lab'` が表示されます。`git remote -v` は fetch と push 用のリポジトリ URL、`git branch --show-current` は `main` を表示し、短縮形式のステータス は何も表示しない必要があります。認証に失敗したら、GitHub がサポートするブラウザーまたは credential manager の手順を完了して再試行します。URL にトークンを入れないでください。誤った remote やブランチは停止条件です。remote を変更する前に、ブラウザーのリポジトリ URL と `git remote -v` を比較します。
 
 ## 信頼できるベースを取得する
 
@@ -159,7 +159,7 @@ jobs:
 
 **チェックアウト先を変更できないコミットに固定します。** 固定したコミットは既知のリリースを示します。最新版かどうかを確認し、依存関係の更新は別にレビューします。このワークフローでは、本番環境のシークレット、公開用の認証情報、モデルへの呼び出しを使いません。信頼できない候補コードを実行する場合に **`pull_request_target`** に切り替えないでください。
 
-PR の **Checks** で `pilot-consistency` ジョブのログを開きます。リポジトリの **Actions** タブでは、コミットごとに実行履歴を確認できます。実行 URL、ジョブ名、コミット ID、失敗または成功を示すログ行を `consistency-results.txt` に保存します。修正後は、失敗した実行と合格した実行の参照を両方残します。フォークからの PR は、実行前にリポジトリのワークフローの権限と承認状況を確認します。承認待ちのジョブは Not run と記録し、実行して合格したジョブには Passed を記録します。ワークフローと候補のログにシークレットを残さないでください。
+PR の **Checks** で `pilot-consistency` ジョブのログを開きます。リポジトリの **Actions** タブでは、コミットごとに実行履歴を確認できます。実行 URL、ジョブ名、コミット ID、失敗または成功を示すログ行を `consistency-results.txt` に保存します。修正後は、失敗した実行と合格した実行の参照を両方残します。フォークからの PR は、実行前にリポジトリのワークフローの権限と承認状況を確認します。承認待ちのジョブは `Not run`（未実行）、実行して合格したジョブは `Passed`（合格）と記録します。ワークフローと候補のログにシークレットを残さないでください。
 
 **信頼できるチェッカーは候補 JSON をデータとして読み込みます。** 候補チェッカーの変更は、信頼対象になる前にメンテナーの別レビューが必要です。ワークフロー定義はレビューが必要な制御面です。候補ジョブを自分で書き換える攻撃者への完全な防御ではありません。ワークフローのパスを保護し、diff を確認します。
 
@@ -288,7 +288,7 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **必須チェックが保留中:** 一度実行し、正確なジョブ名を選びます。**古い証拠:** 新しいベースを取得して調整します。**アダプターが無視される:** 作業ディレクトリ、上書き、ルールの切り替えを確認します。
 
-**ロールバック:** エージェントを停止し、未 merge の提案を閉じます。レビュー済みアダプターを保護された PR で復元します。証拠を **`git worktree remove ../export-trusted`** で保存してから detached worktree を削除します。資格情報をコミット済みファイルとログに入れないでください。
+**ロールバック:** エージェントを停止し、未 merge の提案を閉じます。レビュー済みアダプターを保護された PR で復元します。証拠を保存してから、**`git worktree remove ../export-trusted`** で切り離された作業ツリーを削除します。資格情報をコミット済みファイルとログに入れないでください。
 
 ## 演習と自己確認
 

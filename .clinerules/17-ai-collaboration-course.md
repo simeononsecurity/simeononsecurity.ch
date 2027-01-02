@@ -21,6 +21,9 @@ for the synthetic archive, fixtures and learner instructions.
 
 ## Review Boundaries
 
+- Save rollback evidence outside the detached worktree before running
+  `git worktree remove`. Verify translated steps keep the evidence capture
+  and worktree removal in that order.
 - CODEOWNERS accepts one matching owner among several. Numeric thresholds
   establish no business roles. Label procedural role checks explicitly.
 - Jira transition restrictions govern the actor and cannot enforce two-owner

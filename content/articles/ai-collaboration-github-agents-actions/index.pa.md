@@ -1,7 +1,7 @@
 ---
 title: "GitHub ਏਆਈ ਏਜੰਟਾਂ ਦੀਆਂ ਨੀਤੀਆਂ, ਮੈਨੀਫੈਸਟ ਅਤੇ CI ਸਬੂਤ"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Actions ਦੇ ਚਲਾਏ ਦੌਰ ਨੂੰ PR ਦੀ ਮੌਜੂਦਾ ਸੋਧ ਨਾਲ ਮਿਲਾਓ। ਸੰਦਰਭ ਮੈਨੀਫੈਸਟ ਦਰਜ ਕਰੋ, ਏਜੰਟ ਨੀਤੀਆਂ ਲੋਡ ਕਰੋ ਅਤੇ ਭਰੋਸੇਯੋਗ ਬੇਸ ਉੱਤੇ GitHub Actions ਜਾਂਚਾਂ ਨਾਲ ਰਿਟੈਂਸ਼ਨ ਪ੍ਰਸਤਾਵਾਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।"
@@ -54,11 +54,11 @@ POL-01 ਦਾ ਵਰਜਨ 1
 @AGENTS.md
 ```
 
-**ਨਵੇਂ ਸੈਸ਼ਨ ਵਿੱਚ ਲੋਡ ਹੋਣ ਦੀ ਜਾਂਚ ਕਰੋ।** ਸਰਗਰਮ ਹਦਾਇਤਾਂ ਦੇ ਸਰੋਤ ਪੁੱਛੋ ਅਤੇ ਜੇ ਉਪਲਬਧ ਹੋਵੇ ਤਾਂ ਟੂਲ ਦੀ ਹਦਾਇਤਾਂ ਵਾਲੀ ਸਕਰੀਨ ਵੇਖੋ। Codex ਪਰਤਾਂ ਵਿੱਚ ਖੋਜ ਅਤੇ override ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ। Claude Code import ਅਤੇ memory inspection ਬਾਰੇ ਦੱਸਦਾ ਹੈ। Cline ਵਿੱਚ ਨਿਯਮ ਚਾਲੂ ਕਰਨ ਦੇ controls ਹਨ। ਹਦਾਇਤਾਂ ਦਾ ਸਾਰ permissions ਲਾਗੂ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।
+**ਨਵੇਂ ਸੈਸ਼ਨ ਵਿੱਚ ਲੋਡ ਹੋਣ ਦੀ ਜਾਂਚ ਕਰੋ।** ਸਰਗਰਮ ਹਦਾਇਤਾਂ ਦੇ ਸਰੋਤ ਪੁੱਛੋ ਅਤੇ ਜੇ ਉਪਲਬਧ ਹੋਵੇ ਤਾਂ ਟੂਲ ਦੀ ਹਦਾਇਤਾਂ ਵਾਲੀ ਸਕਰੀਨ ਵੇਖੋ। Codex ਪਰਤਾਂ ਵਿੱਚ ਖੋਜ ਅਤੇ override ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ। Claude Code import ਅਤੇ ਮੈਮੋਰੀ ਦੀ ਜਾਂਚ ਬਾਰੇ ਦੱਸਦਾ ਹੈ। Cline ਵਿੱਚ ਨਿਯਮ ਚਾਲੂ ਕਰਨ ਦੇ controls ਹਨ। ਹਦਾਇਤਾਂ ਦਾ ਸਾਰ permissions ਲਾਗੂ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।
 
 ## ਸਥਾਨਕ ਰਿਪੋਜ਼ਟਰੀ ਖੋਲ੍ਹੋ
 
-**ਰਿਪੋਜ਼ਟਰੀ ਸੈੱਟਅੱਪ ਪਾਠ ਵਾਲਾ checkout ਮੁੜ ਵਰਤੋ**, ਜੇ ਉਹ ਹਾਲੇ ਮੌਜੂਦ ਹੋਵੇ ਅਤੇ `git status --short` ਖਾਲੀ ਹੋਵੇ। `export-service-lab` ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਟਰਮੀਨਲ ਖੋਲ੍ਹੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ `cd` ਤੋਂ ਬਾਅਦ ਵਾਲੀਆਂ ਜਾਂਚਾਂ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ। ਨਵਾਂ checkout ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ Code ਮੀਨੂ ਤੋਂ HTTPS clone URL ਕਾਪੀ ਕਰਕੇ ਕਿਸੇ ਹੋਰ ਖਾਲੀ parent ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ clone ਚਲਾਓ। `OWNER` ਦੀ ਥਾਂ ਆਪਣੇ sandbox ਦਾ ਮਾਲਕ ਲਿਖੋ। Clone GitHub ਰਿਪੋਜ਼ਟਰੀ ਨੂੰ **`origin`** ਵਜੋਂ ਦਰਜ ਕਰਦਾ ਹੈ। ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ `export-service-lab` ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ `git clone` ਨਾ ਚਲਾਓ।
+**ਰਿਪੋਜ਼ਟਰੀ ਸੈੱਟਅੱਪ ਪਾਠ ਵਾਲਾ checkout ਮੁੜ ਵਰਤੋ**, ਜੇ ਉਹ ਹਾਲੇ ਮੌਜੂਦ ਹੋਵੇ ਅਤੇ `git status --short` ਖਾਲੀ ਹੋਵੇ। `export-service-lab` ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਟਰਮੀਨਲ ਖੋਲ੍ਹੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ `cd` ਤੋਂ ਬਾਅਦ ਵਾਲੀਆਂ ਜਾਂਚਾਂ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ। ਨਵਾਂ checkout ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ Code ਮੀਨੂ ਤੋਂ HTTPS ਰਾਹੀਂ ਨਕਲ ਬਣਾਉਣ ਲਈ URL ਕਾਪੀ ਕਰਕੇ ਕਿਸੇ ਹੋਰ ਖਾਲੀ parent ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ clone ਚਲਾਓ। `OWNER` ਦੀ ਥਾਂ ਆਪਣੇ sandbox ਦਾ ਮਾਲਕ ਲਿਖੋ। Clone GitHub ਰਿਪੋਜ਼ਟਰੀ ਨੂੰ **`origin`** ਵਜੋਂ ਦਰਜ ਕਰਦਾ ਹੈ। ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ `export-service-lab` ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ `git clone` ਨਾ ਚਲਾਓ।
 
 ```bash
 git clone https://github.com/OWNER/export-service-lab.git
@@ -71,7 +71,7 @@ test -f check.py && test -f requirement.json && test -f config.json
 
 **ਅੱਗੇ ਵਧਣ ਤੋਂ ਪਹਿਲਾਂ `main`, ਉਮੀਦ ਕੀਤੇ `origin` ਅਤੇ ਹਾਲਤ ਜਾਂਚ ਦੇ ਖਾਲੀ ਨਤੀਜੇ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।** ਜੇ ਕਿਸੇ ਫਾਈਲ ਦੀ ਜਾਂਚ ਅਸਫਲ ਹੋਵੇ ਤਾਂ ਰਿਪੋਜ਼ਟਰੀ ਤਿਆਰ ਕਰਨ ਵਾਲੇ ਪਾਠ ਉੱਤੇ ਵਾਪਸ ਜਾਓ। GitHub Actions ਦਾ ਕਾਰਜ-ਪ੍ਰਵਾਹ **`.github/workflows/`** ਹੇਠ ਰੱਖੀ YAML ਫਾਈਲ ਹੈ। ਹੇਠਲਾ ਕਾਰਜ-ਪ੍ਰਵਾਹ PR ਖੁੱਲ੍ਹਣ ਮਗਰੋਂ ਚੱਲਦਾ ਹੈ ਅਤੇ ਨਤੀਜੇ ਉਸੇ PR ਵਿੱਚ ਦਿਖਾਉਂਦਾ ਹੈ।
 
-ਕਮਾਂਡਾਂ POSIX shell ਵਰਤਦੀਆਂ ਹਨ, Windows ਉੱਤੇ Git Bash ਸਮੇਤ। ਸਫਲ clone `Cloning into 'export-service-lab'` ਦਿਖਾਉਂਦਾ ਹੈ। `git remote -v` ਵਿੱਚ fetch ਅਤੇ push ਲਈ ਰਿਪੋਜ਼ਟਰੀ URL ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, `git branch --show-current` ਨੂੰ `main` ਛਾਪਣਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਛੋਟੇ status ਵਿੱਚ ਕੋਈ ਲਾਈਨ ਨਹੀਂ ਹੋਣੀ ਚਾਹੀਦੀ। Authentication ਫੇਲ੍ਹ ਹੋਵੇ ਤਾਂ GitHub ਦਾ ਮਨਜ਼ੂਰ browser ਜਾਂ credential-manager ਤਰੀਕਾ ਪੂਰਾ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ। URL ਵਿੱਚ token ਨਾ ਪਾਓ। ਗ਼ਲਤ remote ਜਾਂ branch ਹੋਣ ਉੱਤੇ ਰੁਕੋ। Remote ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ browser ਦਾ ਰਿਪੋਜ਼ਟਰੀ URL `git remote -v` ਨਾਲ ਮਿਲਾਓ।
+ਕਮਾਂਡਾਂ POSIX-ਅਨੁਕੂਲ ਸ਼ੈੱਲ ਵਰਤਦੀਆਂ ਹਨ, Windows ਉੱਤੇ Git Bash ਸਮੇਤ। ਸਫਲ clone `Cloning into 'export-service-lab'` ਦਿਖਾਉਂਦਾ ਹੈ। `git remote -v` ਵਿੱਚ fetch ਅਤੇ push ਲਈ ਰਿਪੋਜ਼ਟਰੀ URL ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, `git branch --show-current` ਨੂੰ `main` ਛਾਪਣਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਛੋਟੇ status ਵਿੱਚ ਕੋਈ ਲਾਈਨ ਨਹੀਂ ਹੋਣੀ ਚਾਹੀਦੀ। Authentication ਫੇਲ੍ਹ ਹੋਵੇ ਤਾਂ GitHub ਦਾ ਮਨਜ਼ੂਰ browser ਜਾਂ credential-manager ਤਰੀਕਾ ਪੂਰਾ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ। URL ਵਿੱਚ token ਨਾ ਪਾਓ। ਗ਼ਲਤ remote ਜਾਂ branch ਹੋਣ ਉੱਤੇ ਰੁਕੋ। Remote ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ browser ਦਾ ਰਿਪੋਜ਼ਟਰੀ URL `git remote -v` ਨਾਲ ਮਿਲਾਓ।
 
 ## ਭਰੋਸੇਯੋਗ ਬੇਸ ਦਰਜ ਕਰੋ
 
@@ -86,7 +86,7 @@ python3 check.py validate --base ../export-trusted --candidate .
 git rev-parse origin/main
 ```
 
-**ਛਪੀ commit ID** PR ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਜੋੜੋ। ਬੇਸ ਤੋਂ ਕਾਪੀ ਕੀਤੀਆਂ root ਫਾਈਲਾਂ GitHub-first ਦੇ ਸਰੋਤ ਰਿਕਾਰਡ ਹਨ। **`baseline/`** ਨੂੰ unit-test fixtures ਵਜੋਂ ਰੱਖੋ। Checker ਸਰੋਤ ਦੇ bytes ਦਰਜ ਕਰਦਾ ਹੈ, ਮਾਲਕ ਦੀ ਮਨਜ਼ੂਰੀ ਦਾ ਸਬੂਤ ਨਹੀਂ।
+**ਛਪੀ commit ID** PR ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਜੋੜੋ। ਬੇਸ ਤੋਂ ਕਾਪੀ ਕੀਤੀਆਂ root ਫਾਈਲਾਂ GitHub-first ਦੇ ਸਰੋਤ ਰਿਕਾਰਡ ਹਨ। **`baseline/`** ਨੂੰ ਯੂਨਿਟ ਜਾਂਚਾਂ ਲਈ ਨਮੂਨਾ ਡਾਟਾ ਵਜੋਂ ਰੱਖੋ। Checker ਸਰੋਤ ਦੇ bytes ਦਰਜ ਕਰਦਾ ਹੈ, ਮਾਲਕ ਦੀ ਮਨਜ਼ੂਰੀ ਦਾ ਸਬੂਤ ਨਹੀਂ।
 
 `git worktree add` ਨੂੰ `Preparing worktree` ਦਿਖਾਉਣਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ `git switch -c` ਨੂੰ ਨਵੀਂ branch ਦਾ ਨਾਂ। Proposal checkout ਵਿੱਚ `git status --short` ਖਾਲੀ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਜੇ `../export-trusted` ਪਹਿਲਾਂ ਤੋਂ ਹੈ ਤਾਂ `git worktree list` ਚਲਾ ਕੇ ਉਸ ਦਾ path ਅਤੇ commit ਵੇਖੋ। ਉਸ ਨੂੰ ਮੁੜ ਤਦ ਹੀ ਵਰਤੋ ਜਦੋਂ ਪੁਸ਼ਟੀ ਹੋ ਜਾਵੇ ਕਿ ਇਹੀ ਭਰੋਸੇਯੋਗ ਬੇਸ ਹੈ। ਨਹੀਂ ਤਾਂ ਨਾਲ ਕੋਈ ਨਵਾਂ ਖਾਲੀ path ਚੁਣ ਕੇ ਕਮਾਂਡਾਂ ਅੱਪਡੇਟ ਕਰੋ। ਅਣਜਾਣ ਡਾਇਰੈਕਟਰੀ ਨਾ ਮਿਟਾਓ। Fetch ਜਾਂ authentication ਫੇਲ੍ਹ ਹੋਣ ਨਾਲ ਭਰੋਸੇਯੋਗ-ਬੇਸ ਕਦਮ ਅਧੂਰਾ ਰਹਿੰਦਾ ਹੈ।
 

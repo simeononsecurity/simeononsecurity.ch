@@ -1,7 +1,7 @@
 ---
 title: "GitHub एआई एजेंटों की नीतियाँ, मैनिफ़ेस्ट और CI प्रमाण"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Actions की रन का मौजूदा PR संशोधन से मिलान करें। कॉन्टेक्स्ट मैनिफेस्ट कैप्चर करें, एजेंट नीतियां लोड करें और विश्वसनीय बेस के साथ GitHub Actions जांच द्वारा रिटेंशन प्रस्तावों को सत्यापित करें।"
@@ -54,11 +54,11 @@ POL-01 का संस्करण 1
 @AGENTS.md
 ```
 
-**नए सत्र में लोडिंग सत्यापित करें।** सक्रिय निर्देश स्रोत पूछें और उपलब्ध होने पर टूल का निर्देश प्रदर्शन देखें। Codex स्तरित खोज और overrides को दस्तावेज करता है। Claude Code imports और memory inspection को दस्तावेज करता है। Cline नियम सक्रियण नियंत्रण देता है। निर्देश सारांश अनुमति प्रवर्तन का प्रमाण नहीं है।
+**नए सत्र में लोडिंग सत्यापित करें।** सक्रिय निर्देश स्रोत पूछें और उपलब्ध होने पर टूल का निर्देश प्रदर्शन देखें। Codex स्तरित खोज और overrides को दस्तावेज करता है। Claude Code imports और मेमोरी की जाँच को दस्तावेज करता है। Cline नियम सक्रियण नियंत्रण देता है। निर्देश सारांश अनुमति प्रवर्तन का प्रमाण नहीं है।
 
 ## स्थानीय रिपॉजिटरी खोलें
 
-**रिपॉजिटरी सेटअप पाठ से checkout दोबारा इस्तेमाल करें** यदि वह अभी उपलब्ध है और `git status --short` खाली है। `export-service-lab` निर्देशिका में टर्मिनल खोलें और `cd` के बाद की जांच से शुरू करें। नए checkout के लिए Code मेनू से HTTPS clone URL कॉपी करें और दूसरे खाली parent में clone चलाएं। `OWNER` को अपने sandbox मालिक से बदलें। clone GitHub रिपॉजिटरी को **`origin`** के रूप में दर्ज करता है। मौजूदा `export-service-lab` में `git clone` न चलाएं।
+**रिपॉजिटरी सेटअप पाठ से checkout दोबारा इस्तेमाल करें** यदि वह अभी उपलब्ध है और `git status --short` खाली है। `export-service-lab` निर्देशिका में टर्मिनल खोलें और `cd` के बाद की जांच से शुरू करें। नए checkout के लिए Code मेनू से HTTPS से प्रतिलिपि बनाने का URL कॉपी करें और दूसरे खाली parent में clone चलाएं। `OWNER` को अपने sandbox मालिक से बदलें। clone GitHub रिपॉजिटरी को **`origin`** के रूप में दर्ज करता है। मौजूदा `export-service-lab` में `git clone` न चलाएं।
 
 ```bash
 git clone https://github.com/OWNER/export-service-lab.git
@@ -71,7 +71,7 @@ test -f check.py && test -f requirement.json && test -f config.json
 
 **आगे बढ़ने से पहले `main`, अपेक्षित `origin` और स्थिति जाँच का खाली परिणाम सुनिश्चित करें।** किसी फ़ाइल की जाँच विफल हो तो रिपॉज़िटरी तैयार करने वाले पाठ पर लौटें। GitHub Actions का कार्यप्रवाह **`.github/workflows/`** में रखी YAML फ़ाइल है। नीचे दिया कार्यप्रवाह PR खुलने पर चलता है और परिणाम उसी PR में दिखाता है।
 
-कमांड POSIX shell का उपयोग करते हैं, जिसमें Windows पर Git Bash भी शामिल है। सफल clone `Cloning into 'export-service-lab'` दिखाता है। `git remote -v` fetch और push की रिपॉजिटरी URL दिखाए, `git branch --show-current` `main` दिखाए और short status कोई पंक्ति न दिखाए। प्रमाणीकरण विफल हो तो GitHub का समर्थित browser या credential-manager प्रवाह पूरा करके फिर प्रयास करें। URL में token न रखें। गलत remote या branch पर रुकें। remote बदलने से पहले browser की रिपॉजिटरी URL को `git remote -v` से मिलाएं।
+कमांड POSIX-संगत शेल का उपयोग करते हैं, जिसमें Windows पर Git Bash भी शामिल है। सफल clone `Cloning into 'export-service-lab'` दिखाता है। `git remote -v` fetch और push की रिपॉजिटरी URL दिखाए, `git branch --show-current` `main` दिखाए और संक्षिप्त स्थिति के कमांड से कोई पंक्ति न आए। प्रमाणीकरण विफल हो तो GitHub का समर्थित browser या credential-manager प्रवाह पूरा करके फिर प्रयास करें। URL में token न रखें। गलत remote या branch पर रुकें। remote बदलने से पहले browser की रिपॉजिटरी URL को `git remote -v` से मिलाएं।
 
 ## विश्वसनीय बेस कैप्चर करें
 
@@ -88,7 +88,7 @@ git rev-parse origin/main
 
 **दिखाई गई commit ID को PR विवरण में जोड़ें।** बेस से कॉपी की गई root फ़ाइलें GitHub-first स्रोत रिकॉर्ड हैं। **`baseline/`** को unit-test fixture के रूप में रखें। checker स्रोत bytes कैप्चर करता है, मालिक की स्वीकृति का प्रमाण नहीं।
 
-`git worktree add` को `Preparing worktree` और `git switch -c` को नई branch का नाम दिखाना चाहिए। प्रस्ताव checkout में `git status --short` शुरू में खाली हो। यदि `../export-trusted` पहले से है, `git worktree list` चलाकर path और commit जांचें। सही विश्वसनीय बेस की पुष्टि के बाद ही उसे दोबारा इस्तेमाल करें। अन्यथा नया खाली sibling path चुनें और commands अपडेट करें। अनजान निर्देशिका न हटाएं। विफल fetch या प्रमाणीकरण इस चरण को अधूरा छोड़ता है।
+`git worktree add` को `Preparing worktree` और `git switch -c` को नई branch का नाम दिखाना चाहिए। प्रस्ताव checkout में `git status --short` शुरू में खाली हो। यदि `../export-trusted` पहले से है, `git worktree list` चलाकर path और commit जांचें। सही विश्वसनीय बेस की पुष्टि के बाद ही उसे दोबारा इस्तेमाल करें। अन्यथा उसी मूल फ़ोल्डर में नया खाली पथ चुनें और संबंधित कमांड बदलें। अनजान निर्देशिका न हटाएं। विफल fetch या प्रमाणीकरण इस चरण को अधूरा छोड़ता है।
 
 | कमांड या रिकॉर्ड | सुरक्षित रखने का प्रमाण |
 |---|---|
@@ -304,7 +304,7 @@ FAIL: IMPLEMENTATION_CONFLICT
 - **Claude Code:** [प्रोजेक्ट मेमोरी](https://code.claude.com/docs/en/memory)।
 - **Cline:** [नियम](https://docs.cline.bot/customization/cline-rules)।
 - **Actions:** [सुरक्षित उपयोग संदर्भ](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions)।
-- **Git:** [clone](https://git-scm.com/docs/git-clone) और [worktree](https://git-scm.com/docs/git-worktree) commands।
+- **Git:** [clone](https://git-scm.com/docs/git-clone) और [worktree](https://git-scm.com/docs/git-worktree) के कमांड।
 
 ## अगले कदम
 

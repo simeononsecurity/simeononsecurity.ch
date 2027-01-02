@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI 代理的策略、清单与 CI 证据"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "将 Actions 运行与 PR 的当前修订版本对应起来。记录上下文清单，加载智能体策略，并通过基于可信基线的 GitHub Actions 检查验证保留期限提案。"
@@ -71,7 +71,7 @@ test -f check.py && test -f requirement.json && test -f config.json
 
 **继续前确认当前分支为 `main`、`origin` 正确，且状态输出为空。**如果文件检查失败，请返回仓库设置课程。GitHub Actions 工作流是 **`.github/workflows/`** 下的 YAML 文件。下方工作流会在 PR 开启时运行，并将检查结果报告回 PR。
 
-这些命令使用 POSIX shell，包括 Windows 上的 Git Bash。成功克隆会显示 `Cloning into 'export-service-lab'`。`git remote -v` 应显示仓库的 fetch 和 push URL，`git branch --show-current` 应输出 `main`，简短状态命令则不应输出任何内容。如果身份验证失败，请使用 GitHub 支持的浏览器或凭据管理器流程，然后重试。不要将令牌放进 URL。remote 或分支不正确时必须停止。修改 remote 前，先将浏览器中的仓库 URL 与 `git remote -v` 的结果比较。
+这些命令使用 兼容 POSIX 的命令行解释器，包括 Windows 上的 Git Bash。成功克隆会显示 `Cloning into 'export-service-lab'`。`git remote -v` 应显示仓库的 fetch 和 push URL，`git branch --show-current` 应输出 `main`，简短状态命令则不应输出任何内容。如果身份验证失败，请使用 GitHub 支持的浏览器或凭据管理器流程，然后重试。不要将令牌放进 URL。remote 或分支不正确时必须停止。修改 remote 前，先将浏览器中的仓库 URL 与 `git remote -v` 的结果比较。
 
 ## 捕获可信基线
 

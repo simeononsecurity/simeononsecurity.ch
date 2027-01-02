@@ -1,7 +1,7 @@
 ---
 title: "GitHub এআই এজেন্টের নীতি, ম্যানিফেস্ট ও CI প্রমাণ"
 date: 2026-10-01
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 toc: true
 draft: false
 description: "Actions-এর চালনার সঙ্গে PR-এর বর্তমান সংশোধন মেলান। কনটেক্সট ম্যানিফেস্ট নথিভুক্ত করুন, এজেন্ট নীতি লোড করুন এবং বিশ্বস্ত বেসে GitHub Actions যাচাই দিয়ে রিটেনশন প্রস্তাব যাচাই করুন।"
@@ -54,11 +54,11 @@ POL-01 সংস্করণ 1
 @AGENTS.md
 ```
 
-**নতুন সেশনে লোড হওয়া যাচাই করুন।** সক্রিয় নির্দেশনার উৎস জানতে চান এবং সম্ভব হলে টুলের নির্দেশনা প্রদর্শন দেখুন। Codex স্তরভিত্তিক অনুসন্ধান ও override নথিভুক্ত করে। Claude Code import ও memory inspection নথিভুক্ত করে। Cline-এ নিয়ম সক্রিয় করার নিয়ন্ত্রণ রয়েছে। নির্দেশনার সারাংশ অনুমতি কার্যকর হওয়ার প্রমাণ নয়।
+**নতুন সেশনে লোড হওয়া যাচাই করুন।** সক্রিয় নির্দেশনার উৎস জানতে চান এবং সম্ভব হলে টুলের নির্দেশনা প্রদর্শন দেখুন। Codex স্তরভিত্তিক অনুসন্ধান ও override নথিভুক্ত করে। Claude Code import ও মেমরি পরিদর্শন নথিভুক্ত করে। Cline-এ নিয়ম সক্রিয় করার নিয়ন্ত্রণ রয়েছে। নির্দেশনার সারাংশ অনুমতি কার্যকর হওয়ার প্রমাণ নয়।
 
 ## স্থানীয় রিপোজিটরি খুলুন
 
-**রিপোজিটরি সেটআপ পাঠের checkout আবার ব্যবহার করুন**, যদি সেটি থাকে এবং `git status --short` ফাঁকা হয়। `export-service-lab` ডিরেক্টরিতে টার্মিনাল খুলে নিচের `cd`-এর পরের যাচাই দিয়ে শুরু করুন। নতুন checkout দরকার হলে Code মেনু থেকে HTTPS clone URL কপি করে অন্য একটি খালি parent directory-তে clone চালান। `OWNER`-এর জায়গায় আপনার sandbox-এর মালিক লিখুন। Clone GitHub রিপোজিটরিটিকে **`origin`** হিসেবে নথিভুক্ত করে। আগে থেকে থাকা `export-service-lab` ডিরেক্টরির মধ্যে `git clone` চালাবেন না।
+**রিপোজিটরি সেটআপ পাঠের checkout আবার ব্যবহার করুন**, যদি সেটি থাকে এবং `git status --short` ফাঁকা হয়। `export-service-lab` ডিরেক্টরিতে টার্মিনাল খুলে নিচের `cd`-এর পরের যাচাই দিয়ে শুরু করুন। নতুন checkout দরকার হলে Code মেনু থেকে HTTPS দিয়ে প্রতিলিপি তৈরির URL কপি করে অন্য একটি খালি parent directory-তে clone চালান। `OWNER`-এর জায়গায় আপনার sandbox-এর মালিক লিখুন। Clone GitHub রিপোজিটরিটিকে **`origin`** হিসেবে নথিভুক্ত করে। আগে থেকে থাকা `export-service-lab` ডিরেক্টরির মধ্যে `git clone` চালাবেন না।
 
 ```bash
 git clone https://github.com/OWNER/export-service-lab.git
@@ -71,7 +71,7 @@ test -f check.py && test -f requirement.json && test -f config.json
 
 **এগোনোর আগে `main`, প্রত্যাশিত `origin` এবং অবস্থা যাচাইয়ের ফাঁকা ফল নিশ্চিত করুন।** কোনো ফাইল যাচাই ব্যর্থ হলে রিপোজিটরি প্রস্তুতির পাঠে ফিরে যান। GitHub Actions-এর কর্মপ্রবাহ হলো **`.github/workflows/`**-এ রাখা YAML ফাইল। নিচের কর্মপ্রবাহ PR খোলার পরে চলে এবং ফল সেই PR-এ দেখায়।
 
-কমান্ডগুলো POSIX shell ব্যবহার করে, Windows-এর Git Bash-সহ। সফল clone-এ `Cloning into 'export-service-lab'` দেখা যায়। `git remote -v`-এ fetch ও push-এর জন্য রিপোজিটরির URL থাকা উচিত, `git branch --show-current`-এ `main` দেখানো উচিত, আর ছোট status-এ কোনো লাইন থাকা উচিত নয়। Authentication ব্যর্থ হলে GitHub-সমর্থিত browser বা credential-manager পদ্ধতি সম্পন্ন করে আবার চেষ্টা করুন। URL-এ token দেবেন না। ভুল remote বা branch হলে থামুন। remote বদলানোর আগে browser-এর রিপোজিটরি URL ও `git remote -v` তুলনা করুন।
+কমান্ডগুলো POSIX-সঙ্গত শেল ব্যবহার করে, Windows-এর Git Bash-সহ। সফল clone-এ `Cloning into 'export-service-lab'` দেখা যায়। `git remote -v`-এ fetch ও push-এর জন্য রিপোজিটরির URL থাকা উচিত, `git branch --show-current`-এ `main` দেখানো উচিত, আর ছোট status-এ কোনো লাইন থাকা উচিত নয়। Authentication ব্যর্থ হলে GitHub-সমর্থিত browser বা credential-manager পদ্ধতি সম্পন্ন করে আবার চেষ্টা করুন। URL-এ token দেবেন না। ভুল remote বা branch হলে থামুন। remote বদলানোর আগে browser-এর রিপোজিটরি URL ও `git remote -v` তুলনা করুন।
 
 ## বিশ্বস্ত বেস ধারণ করুন
 
