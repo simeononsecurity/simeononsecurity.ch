@@ -1,4 +1,0 @@
-{{- with partialCached "postcover-assets.html" . .Page -}}
-  <link rel="preload" as="image" fetchpriority="high"
-        {{ printf `imagesrcset="%s"` (htmlEscape .srcset) | safeHTMLAttr }} imagesizes="{{ .sizes }}" media="{{ .media }}">
-{{- end -}}
