@@ -74,7 +74,7 @@ stop_conditions:
 
 **Le copie del repository del percorso misto sono snapshot**, non autorità sui requisiti. Jira pianifica la consegna. GitHub registra il comportamento implementato. Confluence possiede la formulazione approvata dei requisiti. Un riepilogo della chat non diventa mai un’autorità aggiuntiva.
 
-## Pubblica la policy condivisa
+## Pubblica le regole condivise {#pubblica-la-policy-condivisa}
 
 ```text
 POL-01 version 1
