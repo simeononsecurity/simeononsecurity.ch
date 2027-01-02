@@ -1,0 +1,49 @@
+{{ define "main" }}
+  {{ $languageCode := $.Site.Language.Locale }}
+  <div class="terms" itemscope itemtype="https://schema.org/WebPage">
+    <h1 itemprop="headline">{{ .Title }}</h1>
+    <ul class="terms__list">
+      {{ $type := .Type }}
+      {{ $terms := .Data.Terms.ByCount }}
+      {{ $hasArchives := false }}
+      {{ $archiveKeys := dict "tags" "archive-tags" "genre" "archive-genres" }}
+      {{ with index $archiveKeys $type }}
+        {{ with index $.Site.Taxonomies . }}
+          {{ $hasArchives = true }}
+          {{ $routes := newScratch }}
+          {{ range $terms }}
+            {{ $routes.Set .Page.RelPermalink .Page.Path }}
+          {{ end }}
+          {{ range .ByCount }}
+            {{ $route := .Page.RelPermalink }}
+            {{ $path := .Page.Path }}
+            {{ with $routes.Get $route }}
+              {{ errorf "Conflicting taxonomy route %s in %s: %s and %s" $route $.Site.Language.Lang . $path }}
+            {{ end }}
+            {{ $routes.Set $route .Page.Path }}
+          {{ end }}
+          {{ $terms = sort (sort ($terms | append .ByCount) "Name" "asc") "Count" "desc" }}
+        {{ end }}
+      {{ end }}
+      {{ $counter := 0 }}
+      {{ range $terms }}
+        {{ if lt $counter 20 }}
+          {{ $name := .Name }}
+          {{ $count := .Count }}
+          {{ $page := .Page }}
+          {{ if not $hasArchives }}
+            {{ $page = $.Site.GetPage (printf "/%s/%s" $type $name) }}
+          {{ end }}
+          {{ if $page }}
+            <li class="terms__term" itemprop="about" itemscope itemtype="https://schema.org/Thing">
+              <a title="{{ $page.Title | markdownify }} | Articles with this tag" href="{{ $page.Permalink }}" hreflang="{{ $languageCode }}" itemprop="url">
+                <span itemprop="name">#{{ $name }}</span> <span class="terms__term-count">{{ $count }}</span>
+              </a>
+            </li>
+            {{ $counter = add $counter 1 }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    </ul>
+  </div>
+{{ end }}

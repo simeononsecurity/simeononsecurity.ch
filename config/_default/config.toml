@@ -43,6 +43,20 @@ name = "SimeonOnSecurity"
 [permalinks]
   authors = "/authors/:contentbasename/"
 
+[permalinks.term]
+  archive-tags = "/tags/:slug/"
+  archive-genres = "/genre/:slug/"
+
+# Keep the internal archive indexes out of the public output and sitemap.
+[[cascade]]
+  [cascade.build]
+    render = "never"
+  [cascade.params]
+    sitemap_ignore = true
+  [cascade.target]
+    kind = "taxonomy"
+    path = "{/archive-tags,/archive-genres}"
+
 [params]
 enableMissingTranslationPlaceholders = true
 
@@ -186,6 +200,8 @@ includeFields = ''
   category = 'categories'
   tag = 'tags'
   genre = 'genre'
+  archivetag = 'archive-tags'
+  archivegenre = 'archive-genres'
 
 #disableKinds = ["genre"]
 

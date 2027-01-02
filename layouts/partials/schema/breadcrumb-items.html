@@ -3,7 +3,16 @@
 {{- if and (not .IsHome) $title -}}
   {{- $home := .Site.Home.Permalink -}}
   {{- $items = $items | append (dict "@type" "ListItem" "position" 1 "name" (i18n "header_home") "item" $home) -}}
-  {{- range .Ancestors.Reverse -}}
+  {{- $ancestors := .Ancestors.Reverse -}}
+  {{- if eq .Kind "term" -}}
+    {{- $archiveParents := dict "archive-tags" "/tags" "archive-genres" "/genre" -}}
+    {{- with index $archiveParents .Type -}}
+      {{- with $.Site.GetPage . -}}
+        {{- $ancestors = slice . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $ancestors -}}
     {{- if ne .Permalink $home -}}
       {{- $ancestor := . -}}
       {{- $name := .Title | markdownify | plainify | htmlUnescape | strings.TrimSpace -}}
