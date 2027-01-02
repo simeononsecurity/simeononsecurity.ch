@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Захватывающая иллюстрация в стиле мультфильма, показывающая сетевого специалиста, уверенно использующего различные инструменты и команды для устранения неполадок в сети.
 coverCaption: Расширьте свои навыки устранения неполадок в сети!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "нажмите-здесь-чтобы-вернуться-на-страницу-курса-network-plus" >}}
@@ -157,7 +157,7 @@ ______
 
 Третий узел не отвечает. Четвёртый и конечный узлы отвечают. Трафик этой трассировки был переслан дальше. Маршрутизаторы иногда ограничивают ответы ICMP. Проверьте работу службы, прежде чем сообщать об отказе. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Официальное руководство Nmap](https://nmap.org/book/man.html). Запишите время наблюдения, интерфейс, адрес источника, назначение, команду и результат.
+[Справочник Microsoft по команде `nslookup`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Справочник Microsoft по команде `netstat`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Официальное руководство Nmap](https://nmap.org/book/man.html). Запишите время наблюдения, интерфейс, адрес источника, назначение, команду и результат.
 
 ______
 

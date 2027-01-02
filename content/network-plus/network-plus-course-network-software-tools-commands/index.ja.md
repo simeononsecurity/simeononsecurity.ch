@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: ネットワークの専門家が自信を持ってさまざまなツールやコマンドを使い、ネットワークのトラブルシューティングを行っている様子を描いた魅力的な漫画風イラスト。
 coverCaption: ネットワークトラブルシューティングスキルを強化しよう！
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "ネットワークプラスコースページに戻るにはこちらをクリック" >}}
@@ -157,7 +157,7 @@ ______
 
 第3ホップは応答せず、第4ホップと宛先には応答があります。この記録では転送が続きました。一部のルーターはICMP応答を制限します。障害と判断する前にサービスを試験します。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap の公式マニュアル](https://nmap.org/book/man.html). 観測時刻、インターフェース、送信元アドレス、宛先、コマンド、結果を記録します。
+[Microsoft の `nslookup` コマンドリファレンス](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft の `netstat` コマンドリファレンス](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap の公式マニュアル](https://nmap.org/book/man.html). 観測時刻、インターフェース、送信元アドレス、宛先、コマンド、結果を記録します。
 
 ______
 

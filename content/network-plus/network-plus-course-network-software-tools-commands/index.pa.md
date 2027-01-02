@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: ਇੱਕ ਮਨੋਰੰਜਕ ਕਾਰਟੂਨ-ਸਟਾਈਲ ਚਿੱਤਰ ਜੋ ਇੱਕ ਨੈੱਟਵਰਕ ਪ੍ਰੋਫੈਸ਼ਨਲ ਨੂੰ ਵੱਖ-ਵੱਖ ਟੂਲਜ਼ ਅਤੇ ਕਮਾਂਡਾਂ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਨੈੱਟਵਰਕ ਦੀ ਸਮੱਸਿਆ ਦਾ ਹੱਲ ਕਰਦੇ ਵਿਖਾ ਰਿਹਾ ਹੈ।
 coverCaption: ਆਪਣੀਆਂ ਨੈੱਟਵਰਕ ਟ੍ਰਬਲਸ਼ੂਟਿੰਗ ਹੁਨਰਾਂ ਨੂੰ ਸ਼ਕਤੀਸ਼ਾਲੀ ਬਣਾਓ!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "ਨਟਵਰਕ-ਪਲਸ-ਕਰਸ-ਪਜ" >}}
@@ -157,7 +157,7 @@ ______
 
 ਤੀਜਾ ਹੌਪ ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ। ਚੌਥਾ ਹੌਪ ਤੇ ਮੰਜ਼ਿਲ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਇਸ ਰਿਕਾਰਡ ਵਿੱਚ ਪੈਕੇਟ ਅੱਗੇ ਗਏ। ਕੁਝ ਰਾਊਟਰ ICMP ਜਵਾਬ ਸੀਮਤ ਕਰਦੇ ਹਨ। ਖ਼ਰਾਬੀ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਸੇਵਾ ਪਰਖੋ। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap ਦੀ ਅਧਿਕਾਰਤ ਗਾਈਡ](https://nmap.org/book/man.html). ਨਿਰੀਖਣ ਦਾ ਸਮਾਂ, ਇੰਟਰਫੇਸ, ਸਰੋਤ ਪਤਾ, ਮੰਜ਼ਿਲ, ਕਮਾਂਡ ਅਤੇ ਨਤੀਜਾ ਦਰਜ ਕਰੋ।
+[`nslookup` ਕਮਾਂਡ ਲਈ Microsoft ਦੀ ਗਾਈਡ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [`netstat` ਕਮਾਂਡ ਲਈ Microsoft ਦੀ ਗਾਈਡ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap ਦੀ ਅਧਿਕਾਰਤ ਗਾਈਡ](https://nmap.org/book/man.html). ਨਿਰੀਖਣ ਦਾ ਸਮਾਂ, ਇੰਟਰਫੇਸ, ਸਰੋਤ ਪਤਾ, ਮੰਜ਼ਿਲ, ਕਮਾਂਡ ਅਤੇ ਨਤੀਜਾ ਦਰਜ ਕਰੋ।
 
 ______
 

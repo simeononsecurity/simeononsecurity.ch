@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: رسم توضيحي بأسلوب كرتوني يظهر محترف شبكات يستخدم بثقة أدوات وأوامر مختلفة لاستكشاف أخطاء الشبكة وإصلاحها.
 coverCaption: عزز مهاراتك في استكشاف أخطاء الشبكة وإصلاحها!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "انقر-هنا-للعودة-إلى-صفحة-دورة-network-plus" >}}
@@ -157,7 +157,7 @@ ______
 
 لا ترد القفزة الثالثة، بينما ترد الرابعة والوجهة. استمر تمرير الحركة في هذا السجل. تحد بعض الموجّهات من إجابات ICMP. اختبر الخدمة نفسها قبل إعلان انقطاع. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [مرجع Nmap الرسمي](https://nmap.org/book/man.html). سجّل وقت الرصد والواجهة وعنوان المصدر والوجهة والأمر ونتيجته.
+[مرجع Microsoft للأمر `nslookup`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [مرجع Microsoft للأمر `netstat`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [مرجع Nmap الرسمي](https://nmap.org/book/man.html). سجّل وقت الرصد والواجهة وعنوان المصدر والوجهة والأمر ونتيجته.
 
 ______
 

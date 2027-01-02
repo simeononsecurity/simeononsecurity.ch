@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: एक आकर्षक कार्टून-शैली की चित्रण जिसमें एक नेटवर्क पेशेवर आत्मविश्वास से विभिन्न टूल्स और कमांड्स का उपयोग करते हुए नेटवर्क की समस्या का समाधान कर रहा है।
 coverCaption: अपने नेटवर्क ट्रबलशूटिंग कौशल को सशक्त बनाएं!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "नटवरक-पलस-करस-पज-पर-वपस-जन-क-लए-यह-कलक-कर" >}}
@@ -157,7 +157,7 @@ ______
 
 तीसरा हॉप जवाब नहीं देता, लेकिन चौथा हॉप और गंतव्य जवाब देते हैं। इस रिकॉर्ड का ट्रैफ़िक आगे गया। कुछ राउटर ICMP जवाब सीमित करते हैं। आउटेज बताने से पहले सेवा जाँचें। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap की आधिकारिक मार्गदर्शिका](https://nmap.org/book/man.html). जाँच का समय, इंटरफ़ेस, स्रोत पता, गंतव्य, कमांड और उसका परिणाम दर्ज करें।
+[`nslookup` कमांड की Microsoft संदर्भ सामग्री](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [`netstat` कमांड की Microsoft संदर्भ सामग्री](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap की आधिकारिक मार्गदर्शिका](https://nmap.org/book/man.html). जाँच का समय, इंटरफ़ेस, स्रोत पता, गंतव्य, कमांड और उसका परिणाम दर्ज करें।
 
 ______
 

@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: একটি আকর্ষণীয় কার্টুন-স্টাইলের চিত্র যেখানে একজন নেটওয়ার্ক পেশাদার আত্মবিশ্বাসের সাথে বিভিন্ন টুলস এবং কমান্ড ব্যবহার করে নেটওয়ার্ক সমস্যার সমাধান করছেন।
 coverCaption: আপনার নেটওয়ার্ক সমস্যা সমাধানের দক্ষতাকে শক্তিশালী করুন!
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "নটওযরক-পলস-করস-পষঠয-ফর-যত-এখন-কলক-করন" >}}
@@ -157,7 +157,7 @@ ______
 
 তৃতীয় হপ উত্তর দেয় না, কিন্তু চতুর্থ হপ ও গন্তব্য উত্তর দেয়। এই রেকর্ডে প্যাকেট সামনে গেছে। কিছু রাউটার ICMP উত্তর সীমিত করে। বিভ্রাট বলার আগে সেবাটি পরীক্ষা করুন। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap-এর সরকারি নির্দেশিকা](https://nmap.org/book/man.html). পর্যবেক্ষণের সময়, ইন্টারফেস, উৎস ঠিকানা, গন্তব্য, কমান্ড ও ফল লিখে রাখুন।
+[`nslookup` কমান্ডের Microsoft নির্দেশিকা](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [`netstat` কমান্ডের Microsoft নির্দেশিকা](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap-এর সরকারি নির্দেশিকা](https://nmap.org/book/man.html). পর্যবেক্ষণের সময়, ইন্টারফেস, উৎস ঠিকানা, গন্তব্য, কমান্ড ও ফল লিখে রাখুন।
 
 ______
 

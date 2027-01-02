@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: 一幅生动的卡通风格插图，展示一位网络专业人员自信地使用各种工具和命令来排查网络故障。
 coverCaption: 提升您的网络故障排除技能！
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 ---
 
 {{< section-alias "点击这里返回网络课程页面" >}}
@@ -157,7 +157,7 @@ ______
 
 第三跳没有响应，第四跳和目的端却有响应。本记录中的转发继续进行。部分路由器会限制 ICMP 响应。报告故障前先验证服务本身。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
 
-[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap 官方手册](https://nmap.org/book/man.html). 记录观察时间、接口、源地址、目标、命令及结果。
+[Microsoft 的 `nslookup` 命令参考](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft 的 `netstat` 命令参考](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) · [Nmap 官方手册](https://nmap.org/book/man.html). 记录观察时间、接口、源地址、目标、命令及结果。
 
 ______
 
