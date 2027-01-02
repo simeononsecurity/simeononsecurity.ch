@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course: Defensive Verification and Cryptographic Reco
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify TLS, signing, and key replacement after a cryptographic advisory."
+description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify TLS, signing, key replacement, and exposure after a cryptographic advisory."
 lastmod: 2027-01-02
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -36,7 +36,7 @@ The CEH learning path has twenty curriculum modules. The current CEH exam bluepr
 
 Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
 
-The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) provides 14 scenarios across all nine blueprint domains. Use supplied records to check authorization, evidence and control decisions. The cryptography questions cover attachment protection, advisory response, client trust-anchor retirement, signing transitions, TLS negotiations, and key replacement. Each domain links to a related lesson.
+The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) provides 15 scenarios across all nine blueprint domains. Use supplied records to check authorization, evidence and control decisions. The cryptography questions cover attachment protection, advisory response, client trust-anchor retirement, signing transitions, TLS negotiations, key replacement, and historical session exposure. Each domain links to a related lesson.
 
 The module lists summarize **vendor curriculum topics**. For worked practice in this guide, use the linked lesson decisions and the defensive review. In Domain 5, [compare origin and cache records](/ceh/hacking-web-applications/#check-whether-a-shared-cache-preserves-account-boundaries) before closing a report about exposure across accounts.
 
@@ -272,6 +272,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Verify what a TLS 1.3 negotiation established](/ceh/cryptography-and-pki/#verify-tls-13-negotiation-evidence) by checking the cipher suite, key exchange group, and signature scheme
 - [Apply NIST guidance to a signing transition](/ceh/cryptography-and-pki/#apply-nist-signature-transition-guidance) by separating new signatures, legacy verification, and file checksums
 - [Verify key replacement after a generator fix](/ceh/cryptography-and-pki/#verify-key-replacement-after-a-generator-fix) using the package, key, and certificate records from each path
+- [Assess earlier TLS sessions after key compromise](/ceh/cryptography-and-pki/#assess-earlier-tls-sessions-after-key-compromise) using negotiation and secret-handling evidence
 - [Track a temporary mitigation through failover](/ceh/cryptography-and-pki/#track-temporary-cryptographic-mitigation) by recording expiry, correcting the recovery runbook, and verifying the fixed standby
 - [Reconcile a revised advisory with local policy](/ceh/cryptography-and-pki/#reconcile-advisory-and-local-policy) by recording distinct dispositions for the affected build range and the deployed policy
 - [Verify a cryptographic patch](/ceh/cryptography-and-pki/#verify-running-crypto-patch) by matching the running library build and client checks to each service path

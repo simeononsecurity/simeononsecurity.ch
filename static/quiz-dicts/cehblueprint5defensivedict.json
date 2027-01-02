@@ -152,5 +152,16 @@
     },
     "correctanswer": "D",
     "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). The matching public-key fingerprint shows the affected key remains in use. A package update and certificate reissue leave the old key in place. Verify the replacement on each service path and apply the incident policy to certificates issued for the affected key."
+  },
+  {
+    "question": "A certificate key may have been exposed at 11:00 UTC. A completed 09:00 TLS 1.3 session used fresh ephemeral key agreement, and its session secrets were erased. Another endpoint retained a diagnostic record of its own traffic secrets, and access to that record is unknown. What should the incident reviewer record?",
+    "answers": {
+      "A": "Close both historical reviews once the replacement certificate is deployed",
+      "B": "Record the 09:00 session disposition separately and investigate access to the diagnostic record",
+      "C": "Treat both sessions as exposed because each endpoint used a certificate",
+      "D": "Treat the diagnostic endpoint as clear because its retained record predates 11:00"
+    },
+    "correctanswer": "B",
+    "reasoning": "CEH Blueprint 5.0 domain 9 (Cryptography). The certificate-key finding gives no evidence of exposure for the completed session with verified forward secrecy. The retained traffic secrets require their own incident scope and access review."
   }
 ]

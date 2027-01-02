@@ -3,7 +3,7 @@ title: "CEH v13: Encryption, TLS, PKI, and Incident Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Verify TLS negotiations, signing transitions, certificate status, and key replacement."
+description: "Study CEH v13 encryption and PKI. Verify TLS negotiations, signing transitions, certificate status, and session exposure after a key compromise."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -166,6 +166,20 @@ An incident team has identified an affected TLS key. Its inventory records a **p
 | Recovery | The saved image records a fixed package. The recovery bundle retains a certificate issued for `KEY-A`. No fresh client result identifies the key in service. | Hold recovery approval until the rehearsal verifies use of an approved replacement key. |
 
 **Close the incident by path.** Retain the package and key generation records, observed key fingerprints, and fresh client results. Record the revocation of certificates bound to `KEY-A` through the issuer's process. Verify the supported clients reject those certificates under the incident policy and still accept the current service. Test recovery from the retained image before returning the path to service.
+
+### Assess earlier TLS sessions after key compromise {#assess-earlier-tls-sessions-after-key-compromise}
+
+**Forward secrecy** protects earlier session keys from a later compromise of long-term authentication keys when the handshake uses fresh ephemeral key agreement and the session keys have been erased. In certificate-authenticated TLS 1.3, the server certificate key authenticates the handshake. Track that key separately from the traffic secrets for each connection. Check the records for resumed handshakes and early data separately. [RFC 8446, Appendix E.1](https://www.rfc-editor.org/rfc/rfc8446.html#appendix-E.1)
+
+A fictional incident identifies possible exposure of a server's **long-term certificate key** beginning at 11:00 UTC. The owner replaces the key and revokes its certificate. Review three connection records from before 11:00 UTC to determine what the exposure review still needs.
+
+| Connection record | Supplied evidence | Disposition |
+|---|---|---|
+| Customer API | A completed, certificate-authenticated TLS 1.3 handshake used fresh ephemeral keys. The service record confirms erasure of the session secrets. The affected material inventory lists the certificate key only. | Record that the later certificate-key exposure gives no evidence of compromise of this earlier session. |
+| Diagnostic endpoint | A supplied internal record identifies retained traffic secrets for this connection. The incident record has yet to establish who accessed the diagnostic artifact. | Investigate the artifact separately. Record possible session exposure pending access and retention evidence. |
+| Recovery endpoint | The inventory records `TLS enabled`. The available record gives neither the negotiated mode nor any evidence about session secrets. | Keep historical exposure unverified. Request the negotiation and secret-handling evidence for the recovery path. |
+
+**Close two records independently.** Verify that current clients and recovery paths use the replacement key. For historical exposure, retain the time window, affected secret types, negotiation and erasure evidence, and disposition for each set of sessions. Revisit any finding when new evidence changes the time window or affected materials.
 
 ### Track a temporary mitigation through failover {#track-temporary-cryptographic-mitigation}
 
