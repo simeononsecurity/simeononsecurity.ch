@@ -30,7 +30,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 - [CompTIA試験に合格するためのヒント](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ 練習テスト](/network-plus-practice-test/)
-- [公式Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor MesserのNetwork Plus動画](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [追加の学習リソース](/recommendations/learning_resources/)
 
@@ -642,7 +642,7 @@ C では R2 が PC-A 宛ての次ホップとして R1 のトランジットイ�
 
 公式のN10-009目標には5つのドメインがあります。ネットワークの概念が23%、ネットワーク実装が20%、ネットワーク運用が19%、ネットワークセキュリティが14%、ネットワークのトラブルシューティングが24%です。試験を予約する前に、発行元の文書を確認してください。
 
-- [CompTIA Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009試験目標 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6ドキュメント用プレフィックス、RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -693,4 +693,4 @@ C では R2 が PC-A 宛ての次ホップとして R1 のトランジットイ�
 
 ## 模擬試験の範囲
 
-リンク先の Network+ 問題集は現在 68 問です。このページのレッスンと対応表ではさらに多くのテーマを扱います。問題集だけでは N10-009 の全目標を網羅しているとは判断できません。公式の目標一覧をチェックリストに使い、学習済みとしたテーマごとに解答例か障害対応時の判断を記録してください。
+リンク先の Network+ 問題集は現在 {{< quiz-bank-count "netplusdict" >}} 問です。このページのレッスンと対応表ではさらに多くのテーマを扱います。問題集だけでは N10-009 の全目標を網羅しているとは判断できません。公式の目標一覧をチェックリストに使い、学習済みとしたテーマごとに解答例か障害対応時の判断を記録してください。

@@ -30,7 +30,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 - [CompTIA परीक्षाओं में सफल होने के सुझाव](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ अभ्यास परीक्षा](/network-plus-practice-test/)
-- [आधिकारिक Network+ N10-009 परीक्षा उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 परीक्षा के वर्तमान उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messer के Network Plus वीडियो](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [अतिरिक्त सीखने के संसाधन (अंग्रेज़ी में)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -642,7 +642,7 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 
 आधिकारिक N10-009 उद्देश्यों में पाँच डोमेन हैं: नेटवर्किंग अवधारणाएँ 23% पर, नेटवर्क कार्यान्वयन 20% पर, नेटवर्क संचालन 19% पर, नेटवर्क सुरक्षा 14% पर और नेटवर्क समस्या निवारण 24% पर। परीक्षा बुक करने से पहले जारी करने वाले संगठन का दस्तावेज़ जाँचें।
 
-- [CompTIA Network+ N10-009 परीक्षा उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 परीक्षा उद्देश्य (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 परीक्षा के वर्तमान उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 दस्तावेज़ीकरण प्रीफ़िक्स, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -693,4 +693,4 @@ C में R2 को PC-A तक पहुँचने के लिए अग�
 
 ## अभ्यास परीक्षा का दायरा
 
-लिंक किए गए Network+ प्रश्न बैंक में अभी 68 प्रश्न हैं। इस पृष्ठ के पाठ और उद्देश्य तालिकाएँ अधिक विषय समेटते हैं। अकेले प्रश्न बैंक से सभी N10-009 उद्देश्यों की कवरेज साबित नहीं होती। आधिकारिक उद्देश्यों को जाँच सूची बनाएँ और जिस भी विषय को पढ़ा हुआ चिह्नित करें, उसके लिए एक हल किया उदाहरण या समस्या निवारण का निर्णय लिखें।
+लिंक किए गए Network+ प्रश्न बैंक में अभी {{< quiz-bank-count "netplusdict" >}} प्रश्न हैं। इस पृष्ठ के पाठ और उद्देश्य तालिकाएँ अधिक विषय समेटते हैं। अकेले प्रश्न बैंक से सभी N10-009 उद्देश्यों की कवरेज साबित नहीं होती। आधिकारिक उद्देश्यों को जाँच सूची बनाएँ और जिस भी विषय को पढ़ा हुआ चिह्नित करें, उसके लिए एक हल किया उदाहरण या समस्या निवारण का निर्णय लिखें।

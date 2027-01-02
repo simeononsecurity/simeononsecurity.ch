@@ -75,7 +75,8 @@ sed -e 's/<srcdict>/<newdict>/g' \
 
 Verify with `grep` after cloning.
 
-- New dictionary filename appears twice, in JSON-LD `resources.Get` and the `fetch` URL.
+- The structured data and browser fetch use the same dictionary. General quizzes
+  share the `$quizBank` name between `quiz_jsonld.html` and the same-origin `data-bank`.
 - gtag `event_category` matches the new label, e.g. `'SecOT+ Quiz'`.
 - No source exam references remain.
 

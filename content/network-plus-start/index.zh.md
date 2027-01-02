@@ -30,7 +30,7 @@ coverCaption: "助力你的网络职业生涯"
 
 - [通过 CompTIA 考试的技巧](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ 练习测试](/network-plus-practice-test/)
-- [官方 Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messer 的 Network+ 视频](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [更多学习资源](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Packet Tracer 无法复现所有 N10-009 技术。只有当所选设备支持某
 
 官方 N10-009 考试目标列出五个知识域：网络概念占 23%，网络实施占 20%，网络运维占 19%，网络安全占 14%，网络故障排除占 24%。预约考试前，请核对发出机构的文档。
 
-- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 考试目标 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 文档前缀，RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Packet Tracer 无法复现所有 N10-009 技术。只有当所选设备支持某
 
 ## 模拟考试范围
 
-链接中的 Network+ 题库目前有 68 道题。本页课程和目标对照表涵盖的主题更广。单凭题库无法证明所有 N10-009 目标均有覆盖。请以官方目标为核对清单，每将一个主题标记为已学，就记录一个完整解题示例或一次故障排查决策。
+链接中的 Network+ 题库目前有 {{< quiz-bank-count "netplusdict" >}} 道题。本页课程和目标对照表涵盖的主题更广。单凭题库无法证明所有 N10-009 目标均有覆盖。请以官方目标为核对清单，每将一个主题标记为已学，就记录一个完整解题示例或一次故障排查决策。

@@ -79,6 +79,21 @@ Per domain, ~40 concepts × 3 styles yield ~120 questions. Require at least 100 
 - No em dashes anywhere (must print `0`): `grep -c "—" static/quiz-dicts/<examdict>.json`
 - Spot-check per-domain counts add up to the total and each domain is >= 100.
 
+### General practice banks
+
+- Preserve the bank's existing answer-key casing and the order of retained questions.
+  Keep one defensible answer per prompt. Before removing repeats, compare their
+  keyed answers and explanations. After deduplication, check that numbered
+  objective references still match the original set.
+- Use `{{< quiz-bank-count "netplusdict" >}}` where a course hub states a
+  question count. Verify the count against the bank fetched by the linked quiz.
+- Use one `$quizBank` in the legacy layout for `quiz_jsonld.html` and the
+  same-origin `data-bank` URL. Keep Submit disabled until the bank loads.
+  Verify the loading announcement and retry on an HTTP error and an empty bank.
+- Parse the rendered FAQPage object and compare each sampled question with
+  its keyed answer. Append reasoning when present. Match answer-key casing
+  exactly and verify structured answers for banks that omit reasoning.
+
 ## Versioned Objective Reviews
 
 A short objective review uses one original scenario per numbered objective.

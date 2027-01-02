@@ -78,7 +78,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ## Practice Tests
 
-**Current CySA+ practice:** Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) with the current course. The original CySA+ practice link opens the legacy CS0-003 bank.
+**CySA+ practice:** Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) with the current course. Check your appointment code before choosing a bank. Japanese, Portuguese, and Spanish CS0-003 V3 appointments remain available through March 23, 2027.
 
 **CCNA and CISSP practice:** Use the review for your test date. Cisco switches to CCNA v2.0 on February 3, 2027. ISC2 switches to its revised CISSP outline on April 15, 2027.
 

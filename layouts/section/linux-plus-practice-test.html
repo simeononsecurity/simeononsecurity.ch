@@ -1,11 +1,12 @@
 {{ define "main" }}
+{{ $quizBank := "linuxplusdict" }}
 {{ $style := resources.Get "style-append.css" | resources.Minify }}
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 
 {{ partial "google_tag_manager.html" . }}
 {{ partial "practice-quiz-styles.html" . }}
 <main class="utility-frame practice-quiz">
-  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" "linuxplusdict") }}
+  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" $quizBank) }}
   {{ partialCached "breadcrumbs.html" . .Page}}
 
   <h1 class="post-title">
@@ -19,14 +20,16 @@
   <p>This bank covers general Linux concepts. For the current exam, use the
     <a href="{{ "linux-plus-xk0-006-practice-test/" | relURL }}">XK0-006 objective review</a>.</p>
 
-  <div id="quiz-container">
-    <h2 id="question"></h2>
-    <div id="answers"></div>
-    <button id="submit-button">Submit</button>
+  <div id="quiz-container" data-bank="{{ printf "quiz-dicts/%s.json" $quizBank | relURL }}">
+    {{ partial "practice-quiz-status.html" . }}
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="answers" role="group" aria-labelledby="question"></div>
+    <button id="submit-button" type="button" disabled>Submit</button>
     <p id="reasoning"></p>
     <p id="correct-answer"></p>
     <button
       id="continue-button"
+      type="button"
       style="display: none;"
     >
       Continue
@@ -51,15 +54,9 @@
         }, 0);
       }
     }
-    // Fetch the linuxplusdict JSON data from the URL
-    fetch("https://simeononsecurity.com/quiz-dicts/linuxplusdict.json")
-      .then(function(response) {
-        if (!response.ok) {
-          throw new Error("Network response was not OK");
-        }
-        return response.json();
-      })
-      .then(function(linuxplusdict) {
+    {{ (resources.Get "js/practice-quiz-loader.js").Content | safeJS }}
+    loadPracticeQuiz(
+      function(linuxplusdict) {
         console.log("linuxplusdict:", linuxplusdict);
   
         // Once the JSON data is fetched, proceed with the quiz logic
@@ -327,10 +324,8 @@
         } else {
           console.log("Missing continue button element");
         }
-      })
-      .catch(function(error) {
-        console.log("Error fetching linuxplusdict:", error);
-      });
+      }
+    );
   </script>
   {{ partialCached "cybersentinelsclub.html" . }}
   {{ partialCached "displayads-responsive-horizontal.html" . }}

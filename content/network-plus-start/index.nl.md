@@ -30,7 +30,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 
 - [Tips om CompTIA-examens te halen](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ oefentest](/network-plus-practice-test/)
-- [Officiële examendoelstellingen voor Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Video's van Professor Messer over Network+](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Aanvullende leermiddelen](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Gebruik voor de eindopdracht met drie storingen **de aangeleverde registraties**
 
 De officiële N10-009-doelstellingen noemen vijf domeinen: netwerkconcepten 23%, netwerkimplementatie 20%, netwerkoperaties 19%, netwerkbeveiliging 14% en netwerkprobleemoplossing 24%. Controleer het document van de uitgevende organisatie voordat je een examen boekt.
 
-- [CompTIA Network+ N10-009-examendoelstellingen](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009-examendoelstellingen (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6-documentatieprefix, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Raadpleeg ook deze lessen bij controle van de genoemde punten in het officiële 
 
 ## Bereik van het oefenexamen
 
-De gekoppelde Network+-vragenbank telt momenteel 68 vragen. De lessen en de tabellen op deze pagina behandelen meer onderwerpen. De vragenbank alleen bewijst niet dat alle N10-009-doelen aan bod komen. Gebruik de officiële doelen als controlelijst en noteer bij elk afgevinkt onderwerp een uitgewerkt voorbeeld of een beslissing bij het oplossen van een probleem.
+De gekoppelde Network+-vragenbank telt momenteel {{< quiz-bank-count "netplusdict" >}} vragen. De lessen en de tabellen op deze pagina behandelen meer onderwerpen. De vragenbank alleen bewijst niet dat alle N10-009-doelen aan bod komen. Gebruik de officiële doelen als controlelijst en noteer bij elk afgevinkt onderwerp een uitgewerkt voorbeeld of een beslissing bij het oplossen van een probleem.

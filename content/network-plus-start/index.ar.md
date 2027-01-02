@@ -30,7 +30,7 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 - [نصائح لاجتياز اختبارات CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [اختبار تدريبي لـ Network+](/network-plus-practice-test/)
-- [أهداف اختبار Network+ N10-009 الرسمية](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [فيديوهات Network Plus من Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [موارد تعلم إضافية (بالإنجليزية)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -642,7 +642,7 @@ PC-A> tracert 198.51.100.1
 
 تسرد أهداف N10-009 الرسمية خمسة نطاقات: مفاهيم الشبكات بنسبة 23%، وتنفيذ الشبكات بنسبة 20%، وعمليات الشبكات بنسبة 19%، وأمن الشبكات بنسبة 14%، واستكشاف أعطال الشبكات وإصلاحها بنسبة 24%. راجع وثيقة الجهة المصدرة قبل حجز موعد الاختبار.
 
-- [أهداف اختبار CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [أهداف اختبار CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [بادئة توثيق IPv6، RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -693,4 +693,4 @@ PC-A> tracert 198.51.100.1
 
 ## نطاق الاختبار التجريبي
 
-يضم بنك أسئلة Network+ المرتبط حاليًا 68 سؤالًا. تغطي الدروس وجداول الأهداف في هذه الصفحة موضوعات أوسع. لا يثبت البنك وحده تغطية كل هدف من أهداف N10-009. استخدم الأهداف الرسمية قائمةً للتحقق وسجّل مثالًا محلولًا أو قرارًا لتشخيص عطل لكل موضوع تضع عليه علامة إتمام الدراسة.
+يضم بنك أسئلة Network+ المرتبط حاليًا {{< quiz-bank-count "netplusdict" >}} سؤالًا. تغطي الدروس وجداول الأهداف في هذه الصفحة موضوعات أوسع. لا يثبت البنك وحده تغطية كل هدف من أهداف N10-009. استخدم الأهداف الرسمية قائمةً للتحقق وسجّل مثالًا محلولًا أو قرارًا لتشخيص عطل لكل موضوع تضع عليه علامة إتمام الدراسة.

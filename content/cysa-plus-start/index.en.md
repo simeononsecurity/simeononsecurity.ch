@@ -22,9 +22,9 @@ The **CompTIA CySA+** (CS0-004) certification validates the skills of intermedia
 
 The [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) covers all 15 numbered objectives. Use the objective number in each answer explanation to choose a lesson for review. Use its feedback with the lesson checkpoints below.
 
-CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. The [legacy CS0-003 V3 bank](/cysa-plus-practice-test/) remains available for recall practice. Use the official CS0-004 objectives below to track current exam coverage.
+CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. Japanese, Portuguese, and Spanish CS0-003 exams remain available through March 23, 2027.
 
-**Check your exam language.** CompTIA lists localized exam availability in its [current exam schedule](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/). Match the code in your booking to the objective PDF and question bank.
+**Check your appointment code and language.** Use the [V3 objectives and retirement schedule](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/) and the [CS0-003 recall bank](/cysa-plus-practice-test/) for a V3 appointment. For V4, use the official CS0-004 objectives and practice test below.
 
 ### Current CS0-004 study checkpoints
 

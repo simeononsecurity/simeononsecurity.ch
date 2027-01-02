@@ -30,7 +30,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 - [CompTIA ਪਰੀਖਿਆਵਾਂ ਪਾਸ ਕਰਨ ਦੇ ਸੁਝਾਅ](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ ਅਭਿਆਸ ਪਰੀਖਿਆ](/network-plus-practice-test/)
-- [ਅਧਿਕਾਰਤ Network+ N10-009 ਪਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messer ਦੇ Network Plus ਵੀਡੀਓ](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [ਵਾਧੂ ਸਿੱਖਣ ਦੇ ਸਰੋਤ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -642,7 +642,7 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 
 ਅਧਿਕਾਰਤ N10-009 ਉਦੇਸ਼ ਪੰਜ ਡੋਮੇਨ ਦੱਸਦੇ ਹਨ: ਨੈੱਟਵਰਕਿੰਗ ਸੰਕਲਪ 23% ਉੱਤੇ, ਨੈੱਟਵਰਕ ਲਾਗੂਕਰਨ 20% ਉੱਤੇ, ਨੈੱਟਵਰਕ ਕਾਰਜ 19% ਉੱਤੇ, ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ 14% ਉੱਤੇ, ਅਤੇ ਨੈੱਟਵਰਕ ਟਰਬਲਸ਼ੂਟਿੰਗ 24% ਉੱਤੇ। ਪਰੀਖਿਆ ਬੁੱਕ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜਾਰੀ ਕਰਨ ਵਾਲੀ ਸੰਸਥਾ ਦੇ ਦਸਤਾਵੇਜ਼ ਦੀ ਜਾਂਚ ਕਰੋ।
 
-- [CompTIA Network+ N10-009 ਪਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 ਪਰੀਖਿਆ ਉਦੇਸ਼ (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 ਦਸਤਾਵੇਜ਼ ਪ੍ਰੀਫਿਕਸ, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -693,4 +693,4 @@ C ਵਿੱਚ R2 ਨੂੰ PC-A ਵੱਲ ਅਗਲੇ ਹੌਪ ਵਜੋਂ R
 
 ## ਅਭਿਆਸ ਪ੍ਰੀਖਿਆ ਦਾ ਦਾਇਰਾ
 
-ਲਿੰਕ ਕੀਤੇ Network+ ਪ੍ਰਸ਼ਨ ਬੈਂਕ ਵਿੱਚ ਇਸ ਵੇਲੇ 68 ਸਵਾਲ ਹਨ। ਇਸ ਪੰਨੇ ਦੇ ਪਾਠ ਅਤੇ ਸਾਰਣੀਆਂ ਵੱਧ ਵਿਸ਼ੇ ਸਮੇਟਦੇ ਹਨ। ਇਕੱਲਾ ਪ੍ਰਸ਼ਨ ਬੈਂਕ ਸਾਰੇ N10-009 ਉਦੇਸ਼ਾਂ ਦੀ ਕਵਰੇਜ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਅਧਿਕਾਰਤ ਉਦੇਸ਼ਾਂ ਨੂੰ ਜਾਂਚ ਸੂਚੀ ਵਜੋਂ ਵਰਤੋ ਅਤੇ ਹਰ ਪੜ੍ਹੇ ਹੋਏ ਵਿਸ਼ੇ ਲਈ ਇੱਕ ਹੱਲ ਕੀਤੀ ਮਿਸਾਲ ਜਾਂ ਸਮੱਸਿਆ ਹੱਲ ਕਰਨ ਦਾ ਫ਼ੈਸਲਾ ਲਿਖੋ।
+ਲਿੰਕ ਕੀਤੇ Network+ ਪ੍ਰਸ਼ਨ ਬੈਂਕ ਵਿੱਚ ਇਸ ਵੇਲੇ {{< quiz-bank-count "netplusdict" >}} ਸਵਾਲ ਹਨ। ਇਸ ਪੰਨੇ ਦੇ ਪਾਠ ਅਤੇ ਸਾਰਣੀਆਂ ਵੱਧ ਵਿਸ਼ੇ ਸਮੇਟਦੇ ਹਨ। ਇਕੱਲਾ ਪ੍ਰਸ਼ਨ ਬੈਂਕ ਸਾਰੇ N10-009 ਉਦੇਸ਼ਾਂ ਦੀ ਕਵਰੇਜ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਅਧਿਕਾਰਤ ਉਦੇਸ਼ਾਂ ਨੂੰ ਜਾਂਚ ਸੂਚੀ ਵਜੋਂ ਵਰਤੋ ਅਤੇ ਹਰ ਪੜ੍ਹੇ ਹੋਏ ਵਿਸ਼ੇ ਲਈ ਇੱਕ ਹੱਲ ਕੀਤੀ ਮਿਸਾਲ ਜਾਂ ਸਮੱਸਿਆ ਹੱਲ ਕਰਨ ਦਾ ਫ਼ੈਸਲਾ ਲਿਖੋ।

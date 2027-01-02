@@ -30,7 +30,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 
 - [Dicas para passar nos exames CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Teste de prática Network+](/network-plus-practice-test/)
-- [Objetivos oficiais do exame Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Vídeos Network Plus do Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Recursos adicionais de aprendizagem (em inglês)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Se não tiver acesso a um simulador ou à captura de pacotes, faça a prova das 
 
 Os objetivos oficiais do N10-009 listam cinco domínios: Conceitos de Redes com 23%, Implementação de Redes com 20%, Operações de Rede com 19%, Segurança de Redes com 14% e Solução de Problemas de Rede com 24%. Verifique o documento da organização emissora antes de agendar um exame.
 
-- [Objetivos do exame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos do exame CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Prefixo de documentação IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Consulte também estas aulas ao conferir os itens indicados no documento oficial
 
 ## Escopo do simulado
 
-O banco de questões de Network+ indicado contém 68 perguntas. As aulas e as tabelas desta página abrangem mais tópicos. O banco sozinho não comprova a cobertura de todos os objetivos do N10-009. Use os objetivos oficiais como lista de verificação e registre um exemplo resolvido ou uma decisão de diagnóstico para cada tópico marcado como estudado.
+O banco de questões de Network+ indicado contém {{< quiz-bank-count "netplusdict" >}} perguntas. As aulas e as tabelas desta página abrangem mais tópicos. O banco sozinho não comprova a cobertura de todos os objetivos do N10-009. Use os objetivos oficiais como lista de verificação e registre um exemplo resolvido ou uma decisão de diagnóstico para cada tópico marcado como estudado.

@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $quizBank := "aplusdict" }}
 {{ $style := resources.Get "style-append.css" | resources.Minify }}
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 
@@ -6,7 +7,7 @@
 
 {{ partial "practice-quiz-styles.html" . }}
 <main class="utility-frame practice-quiz">
-  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" "aplusdict") }}
+  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" $quizBank) }}
 
   {{ partialCached "breadcrumbs.html" . .Page}}
 
@@ -22,14 +23,16 @@
     <a href="{{ "a-plus-220-1201-practice-test/" | relURL }}">220-1201 Core 1 review</a> or
     <a href="{{ "a-plus-220-1202-practice-test/" | relURL }}">220-1202 Core 2 review</a>.</p>
 
-  <div id="quiz-container">
-    <h2 id="question"></h2>
-    <div id="answers"></div>
-    <button id="submit-button">Submit</button>
+  <div id="quiz-container" data-bank="{{ printf "quiz-dicts/%s.json" $quizBank | relURL }}">
+    {{ partial "practice-quiz-status.html" . }}
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="answers" role="group" aria-labelledby="question"></div>
+    <button id="submit-button" type="button" disabled>Submit</button>
     <p id="reasoning"></p>
     <p id="correct-answer"></p>
     <button
       id="continue-button"
+      type="button"
       style="display: none;"
     >
       Continue
@@ -55,15 +58,9 @@
       }
     }
 
-    // Fetch the aplusdict JSON data from the URL
-    fetch("https://simeononsecurity.com/quiz-dicts/aplusdict.json")
-      .then(function(response) {
-        if (!response.ok) {
-          throw new Error("Network response was not OK");
-        }
-        return response.json();
-      })
-      .then(function(aplusdict) {
+    {{ (resources.Get "js/practice-quiz-loader.js").Content | safeJS }}
+    loadPracticeQuiz(
+      function(aplusdict) {
         console.log("aplusdict:", aplusdict);
   
         // Once the JSON data is fetched, proceed with the quiz logic
@@ -328,10 +325,8 @@
         } else {
           console.log("Missing continue button element");
         }
-      })
-      .catch(function(error) {
-        console.log("Error fetching aplusdict:", error);
-      });
+      }
+    );
   </script>
   {{ partialCached "cybersentinelsclub.html" . }}
   {{ partialCached "displayads-responsive-horizontal.html" . }}

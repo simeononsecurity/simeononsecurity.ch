@@ -84,7 +84,7 @@ The [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) adds o
 
 ## Practice Test Scope
 
-The linked CCNA practice bank currently contains 117 questions and its source items do not carry numbered objective identifiers. Use the Cisco v1.1 exam topics and the six course checkpoints as the coverage checklist. The bank is additional practice, not evidence that every subtopic has been tested. For exam dates on or after February 3, 2027, use the v2.0 crosswalk and objective review below.
+The [general CCNA practice bank](/ccna-practice-test/) contains {{< quiz-bank-count "ccnadict" >}} questions for recall practice. Use the Cisco v1.1 exam topics and the six course checkpoints to track individual objectives and subtopics. For exam dates on or after February 3, 2027, use the v2.0 crosswalk and objective review below.
 
 ## Numbered 200-301 v1.1 objective crosswalk
 

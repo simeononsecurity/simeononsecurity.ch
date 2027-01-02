@@ -30,7 +30,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 
 - [Suggerimenti per superare gli esami CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test di pratica Network+](/network-plus-practice-test/)
-- [Obiettivi ufficiali dell'esame Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi attuali di CompTIA Network+ N10-009, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Video Network Plus di Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Risorse di apprendimento aggiuntive](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Se non hai un simulatore o una cattura dei pacchetti, usa il **percorso basato s
 
 Gli obiettivi ufficiali N10-009 elencano cinque domini: Concetti di rete al 23%, Implementazione di rete al 20%, Operazioni di rete al 19%, Sicurezza di rete al 14% e Risoluzione dei problemi di rete al 24%. Controlla il documento dell'organizzazione che emette la certificazione prima di prenotare un esame.
 
-- [Obiettivi dell'esame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi dell'esame CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Obiettivi attuali di CompTIA Network+ N10-009, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Prefisso di documentazione IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Consulta anche queste lezioni quando verifichi i punti indicati nel documento uf
 
 ## Ambito della prova pratica
 
-La banca dati Network+ collegata contiene 68 domande. Le lezioni e le tabelle di questa pagina trattano più argomenti. La banca da sola non dimostra la copertura di ogni obiettivo N10-009. Usa gli obiettivi ufficiali come elenco di controllo e annota un esempio svolto o una decisione diagnostica per ciascun argomento che segni come studiato.
+La banca dati Network+ collegata contiene {{< quiz-bank-count "netplusdict" >}} domande. Le lezioni e le tabelle di questa pagina trattano più argomenti. La banca da sola non dimostra la copertura di ogni obiettivo N10-009. Usa gli obiettivi ufficiali come elenco di controllo e annota un esempio svolto o una decisione diagnostica per ciascun argomento che segni come studiato.

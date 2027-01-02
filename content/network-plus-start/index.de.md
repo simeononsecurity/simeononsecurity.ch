@@ -30,7 +30,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [Offizielle Prüfungsziele 
 
 - [Tipps zum Bestehen von CompTIA-Prüfungen](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ Übungstest (auf Englisch)](/network-plus-practice-test/)
-- [Offizielle Prüfungsziele für Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktuelle Prüfungsziele für CompTIA Network+ N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messers Network-Plus-Videos](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Weitere Lernressourcen](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Wähle für die drei Fehler die **Auswertung der vorliegenden Protokolle**, fall
 
 Die offiziellen Prüfungsziele für N10-009 nennen fünf Domänen: Netzwerkkonzepte mit 23 %, Netzwerkimplementierung mit 20 %, Netzwerkbetrieb mit 19 %, Netzwerksicherheit mit 14 % und Fehlerbehebung im Netzwerk mit 24 %. Prüfe das Dokument der ausstellenden Organisation, bevor du eine Prüfung buchst.
 
-- [Prüfungsziele für CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Prüfungsziele für CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Aktuelle Prüfungsziele für CompTIA Network+ N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6-Dokumentationspräfix, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Ziehen Sie bei der Prüfung der genannten Punkte im offiziellen Dokument der Ver
 
 ## Umfang der Übungsprüfung
 
-Der verlinkte Network+-Fragenkatalog enthält derzeit 68 Fragen. Die Lektionen und Tabellen auf dieser Seite behandeln mehr Themen. Der Katalog allein belegt keine vollständige Abdeckung aller N10-009-Ziele. Nutzen Sie die offiziellen Ziele als Prüfliste. Halten Sie für jedes als bearbeitet markierte Thema ein gelöstes Beispiel oder eine Entscheidung bei der Fehlersuche fest.
+Der verlinkte Network+-Fragenkatalog enthält derzeit {{< quiz-bank-count "netplusdict" >}} Fragen. Die Lektionen und Tabellen auf dieser Seite behandeln mehr Themen. Der Katalog allein belegt keine vollständige Abdeckung aller N10-009-Ziele. Nutzen Sie die offiziellen Ziele als Prüfliste. Halten Sie für jedes als bearbeitet markierte Thema ein gelöstes Beispiel oder eine Entscheidung bei der Fehlersuche fest.

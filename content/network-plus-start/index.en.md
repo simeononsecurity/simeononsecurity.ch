@@ -30,7 +30,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ Practice Test](/network-plus-practice-test/)
-- [Official Network+ N10-009 Exam Objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messer's Network Plus Videos](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Additional Learning Resources](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Use this **transcript route** for the three-fault final when a simulator or pack
 
 The official N10-009 objectives list five domains: Networking Concepts at 23%, Network Implementation at 20%, Network Operations at 19%, Network Security at 14%, and Network Troubleshooting at 24%. Check the issuing organization's document before booking an exam.
 
-- [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 exam objectives (historical v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 documentation prefix, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Use these additional lesson links when checking the named bullets in the officia
 
 ## Practice Test Scope
 
-The linked Network+ bank currently contains 68 questions. The lessons and the objective crosswalk on this page provide broader topic coverage, but the bank alone does not demonstrate coverage of every N10-009 objective. Use the official objectives as the source checklist and record a worked example or troubleshooting decision for every topic you mark as studied.
+The linked Network+ bank currently contains {{< quiz-bank-count "netplusdict" >}} questions. The lessons and the objective crosswalk on this page provide broader topic coverage, but the bank alone does not demonstrate coverage of every N10-009 objective. Use the official objectives as the source checklist and record a worked example or troubleshooting decision for every topic you mark as studied.

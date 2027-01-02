@@ -41,7 +41,7 @@ Use the [grant-intake continuity exercise](#grant-intake-continuity-exercise) wi
 
 ## Practice Test Scope
 
-The linked CISSP practice bank contains 113 entries, including 60 distinct prompts. The real CISSP exam is adaptive, with 100 to 150 items. Use the practice bank for recall and explain the decision behind each answer. Use the detailed ISC2 outline and lesson exercises to track each task and subtask.
+The [general CISSP practice bank](/cissp-practice-test/) contains {{< quiz-bank-count "cisspdict" >}} questions for recall practice. The real CISSP exam is adaptive, with 100 to 150 items. Explain each answer, then use the detailed ISC2 outline and lesson exercises to track each task and subtask.
 
 ## Resources
 

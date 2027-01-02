@@ -9,14 +9,15 @@
         "correctanswer": "A"
     },
     {
-        "question": "What is the maximum number of hosts that can be addressed on a /25 network?",
+        "question": "How many usable host addresses does a conventional IPv4 /25 subnet have?",
         "answers": {
             "A": "128",
-            "B": "254",
-            "C": "512",
-            "D": "1024"
+            "B": "126",
+            "C": "62",
+            "D": "254"
         },
-        "correctanswer": "C"
+        "correctanswer": "B",
+        "reasoning": "A /25 leaves seven host bits, giving 128 addresses. Exclude the network and broadcast addresses to get 126 usable host addresses."
     },
     {
         "question": "What is the purpose of a VLAN?",
@@ -25,16 +26,6 @@
             "B": "To connect multiple physical networks together",
             "C": "To provide redundancy for network devices",
             "D": "To filter traffic based on MAC addresses"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a router and a switch?",
-        "answers": {
-            "A": "A switch operates at Layer 2 of the OSI model, while a router operates at Layer 3",
-            "B": "A router operates at Layer 2 of the OSI model, while a switch operates at Layer 3",
-            "C": "A router connects multiple LANs together, while a switch connects multiple devices together on a single LAN",
-            "D": "A switch connects multiple LANs together, while a router connects multiple devices together on a single LAN"
         },
         "correctanswer": "A"
     },
@@ -157,96 +148,6 @@
             "D": "To disable the switchport after multiple security violations"
         },
         "correctanswer": "C"
-    },
-    {
-        "question": "What is the purpose of a subnet mask?",
-        "answers": {
-            "A": "To identify the network portion of an IP address",
-            "B": "To identify the host portion of an IP address",
-            "C": "To identify the default gateway of a network",
-            "D": "To identify the DNS server of a network"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the maximum number of hosts that can be addressed on a /25 network?",
-        "answers": {
-            "A": "128",
-            "B": "254",
-            "C": "512",
-            "D": "1024"
-        },
-        "correctanswer": "C"
-    },
-    {
-        "question": "What is the purpose of a VLAN?",
-        "answers": {
-            "A": "To segment a network into multiple broadcast domains",
-            "B": "To connect multiple physical networks together",
-            "C": "To provide redundancy for network devices",
-            "D": "To filter traffic based on MAC addresses"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a router and a switch?",
-        "answers": {
-            "A": "A switch operates at Layer 2 of the OSI model, while a router operates at Layer 3",
-            "B": "A router operates at Layer 2 of the OSI model, while a switch operates at Layer 3",
-            "C": "A router connects multiple LANs together, while a switch connects multiple devices together on a single LAN",
-            "D": "A switch connects multiple LANs together, while a router connects multiple devices together on a single LAN"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a routing protocol?",
-        "answers": {
-            "A": "A protocol used to exchange routing information between routers",
-            "B": "A protocol used to encrypt network traffic",
-            "C": "A protocol used to segment a network into multiple VLANs",
-            "D": "A protocol used to translate IP addresses into domain names"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the purpose of NAT (Network Address Translation)?",
-        "answers": {
-            "A": "To allow multiple devices to share a single public IP address",
-            "B": "To provide encryption for network traffic",
-            "C": "To segment a network into multiple VLANs",
-            "D": "To translate domain names into IP addresses"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a firewall?",
-        "answers": {
-            "A": "A network security device that monitors and filters incoming and outgoing network traffic",
-            "B": "A device used to connect multiple physical networks together",
-            "C": "A protocol used to exchange routing information between routers",
-            "D": "A protocol used to translate IP addresses into domain names"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a VPN (Virtual Private Network)?",
-        "answers": {
-            "A": "A secure connection between two networks over the internet",
-            "B": "A protocol used to encrypt network traffic",
-            "C": "A protocol used to segment a network into multiple VLANs",
-            "D": "A protocol used to translate IP addresses into domain names"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a hub and a switch?",
-        "answers": {
-            "A": "A hub operates at Layer 1 of the OSI model, while a switch operates at Layer 2",
-            "B": "A switch operates at Layer 1 of the OSI model, while a hub operates at Layer 2",
-            "C": "A hub connects multiple devices together on a single LAN, while a switch connects multiple LANs together",
-            "D": "A switch connects multiple devices together on a single LAN, while a hub connects multiple LANs together"
-        },
-        "correctanswer": "A"
     },
     {
         "question": "What is a MAC address?",
@@ -579,14 +480,15 @@
         "correctanswer": "A"
     },
     {
-        "question": "What is the difference between a hub and a switch?",
+        "question": "How does an Ethernet hub handle traffic compared with a Layer 2 switch?",
         "answers": {
-            "A": "A hub is a Layer 1 device that broadcasts data to all connected devices, while a switch is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "B": "A hub is a Layer 2 device that broadcasts data to all connected devices, while a switch is a Layer 1 device that forwards data to specific devices based on their MAC addresses",
-            "C": "A hub and a switch are the same thing and perform the same functions",
-            "D": "A hub and a switch are both Layer 3 devices that route data between different networks"
+            "A": "A hub repeats signals to the other ports. A switch forwards known unicast frames by destination MAC address.",
+            "B": "A hub uses a MAC table. A switch repeats every frame to all other ports.",
+            "C": "Both use a MAC table to pick an outgoing port.",
+            "D": "Both use an IP routing table to choose a next hop."
         },
-        "correctanswer": "A"
+        "correctanswer": "A",
+        "reasoning": "A hub repeats signals at the physical layer. A Layer 2 switch learns source MAC addresses and uses its forwarding table for known unicast destinations."
     },
     {
         "question": "What is a router and how does it differ from a switch?",
@@ -599,16 +501,6 @@
         "correctanswer": "A"
     },
     {
-        "question": "What is a router and how does it differ from a switch?",
-        "answers": {
-            "A": "A Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a switch is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "B": "A Layer 2 device that connects multiple networks together and makes forwarding decisions based on MAC addresses, while a router is a Layer 3 device that forwards data to specific devices based on their IP addresses",
-            "C": "A router and a switch are the same thing and perform the same functions",
-            "D": "A router and a switch are both Layer 4 devices that route data between different networks"
-        },
-        "correctanswer": "A"
-    },
-    {
         "question": "What is network address translation (NAT) and why is it used?",
         "answers": {
             "A": "A technique used to map one public IP address to multiple private IP addresses to conserve public IP addresses",
@@ -649,154 +541,15 @@
         "correctanswer": "A"
     },
     {
-        "question": "What is the difference between a router and a switch?",
+        "question": "Which information does a router use to forward traffic, and which does a Layer 2 switch use?",
         "answers": {
-            "A": "A router is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a switch is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "B": "A switch is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a router is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "C": "A router and a switch are the same thing and perform the same functions",
-            "D": "A router and a switch are both Layer 4 devices that route data between different networks"
+            "A": "The router uses destination IP addresses and the switch uses destination MAC addresses.",
+            "B": "The router uses destination MAC addresses and the switch uses destination IP addresses.",
+            "C": "Both use destination IP addresses.",
+            "D": "Both use destination TCP ports."
         },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is network address translation (NAT) and why is it used?",
-        "answers": {
-            "A": "A technique used to map one public IP address to multiple private IP addresses to conserve public IP addresses",
-            "B": "A technique used to encrypt network traffic to protect it from unauthorized access",
-            "C": "A technique used to segment a network into multiple VLANs for security purposes",
-            "D": "A technique used to assign IP addresses to network devices automatically"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a static IP address and a dynamic IP address?",
-        "answers": {
-            "A": "A static IP address is manually assigned to a device and does not change, while a dynamic IP address is assigned automatically by a DHCP server and can change over time",
-            "B": "A static IP address is assigned automatically by a DHCP server and can change over time, while a dynamic IP address is manually assigned to a device and does not change",
-            "C": "A static IP address and a dynamic IP address are the same thing and can be used interchangeably",
-            "D": "A static IP address is used for wireless networks, while a dynamic IP address is used for wired networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a firewall and why is it important for network security?",
-        "answers": {
-            "A": "A network security device that monitors and controls incoming and outgoing network traffic based on predetermined security policies",
-            "B": "A type of VPN used to connect remote workers to a corporate network",
-            "C": "A network device that connects multiple networks together",
-            "D": "A protocol used to encrypt network traffic"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a private IP address and a public IP address?",
-        "answers": {
-            "A": "A private IP address is used within a private network and is not reachable from the Internet, while a public IP address is assigned to a device that is reachable from the Internet",
-            "B": "A private IP address is assigned to a device that is reachable from the Internet, while a public IP address is used within a private network and is not reachable from the Internet",
-            "C": "A private IP address and a public IP address are the same thing and can be used interchangeably",
-            "D": "A private IP address is used for wired networks, while a public IP address is used for wireless networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a router and a switch?",
-        "answers": {
-            "A": "A router is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a switch is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "B": "A switch is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a router is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "C": "A router and a switch are the same thing and perform the same functions",
-            "D": "A router and a switch are both Layer 4 devices that route data between different networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is network address translation (NAT) and why is it used?",
-        "answers": {
-            "A": "A technique used to map one public IP address to multiple private IP addresses to conserve public IP addresses",
-            "B": "A technique used to encrypt network traffic to protect it from unauthorized access",
-            "C": "A technique used to segment a network into multiple VLANs for security purposes",
-            "D": "A technique used to assign IP addresses to network devices automatically"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a static IP address and a dynamic IP address?",
-        "answers": {
-            "A": "A static IP address is manually assigned to a device and does not change, while a dynamic IP address is assigned automatically by a DHCP server and can change over time",
-            "B": "A static IP address is assigned automatically by a DHCP server and can change over time, while a dynamic IP address is manually assigned to a device and does not change",
-            "C": "A static IP address and a dynamic IP address are the same thing and can be used interchangeably",
-            "D": "A static IP address is used for wireless networks, while a dynamic IP address is used for wired networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a firewall and why is it important for network security?",
-        "answers": {
-            "A": "A network security device that monitors and controls incoming and outgoing network traffic based on predetermined security policies",
-            "B": "A type of VPN used to connect remote workers to a corporate network",
-            "C": "A network device that connects multiple networks together",
-            "D": "A protocol used to encrypt network traffic"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a private IP address and a public IP address?",
-        "answers": {
-            "A": "A private IP address is used within a private network and is not reachable from the Internet, while a public IP address is assigned to a device that is reachable from the Internet",
-            "B": "A private IP address is assigned to a device that is reachable from the Internet, while a public IP address is used within a private network and is not reachable from the Internet",
-            "C": "A private IP address and a public IP address are the same thing and can be used interchangeably",
-            "D": "A private IP address is used for wired networks, while a public IP address is used for wireless networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a router and a switch?",
-        "answers": {
-            "A": "A router is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a switch is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "B": "A switch is a Layer 3 device that connects multiple networks together and makes forwarding decisions based on IP addresses, while a router is a Layer 2 device that forwards data to specific devices based on their MAC addresses",
-            "C": "A router and a switch are the same thing and perform the same functions",
-            "D": "A router and a switch are both Layer 4 devices that route data between different networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is network address translation (NAT) and why is it used?",
-        "answers": {
-            "A": "A technique used to map one public IP address to multiple private IP addresses to conserve public IP addresses",
-            "B": "A technique used to encrypt network traffic to protect it from unauthorized access",
-            "C": "A technique used to segment a network into multiple VLANs for security purposes",
-            "D": "A technique used to assign IP addresses to network devices automatically"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a static IP address and a dynamic IP address?",
-        "answers": {
-            "A": "A static IP address is manually assigned to a device and does not change, while a dynamic IP address is assigned automatically by a DHCP server and can change over time",
-            "B": "A static IP address is assigned automatically by a DHCP server and can change over time, while a dynamic IP address is manually assigned to a device and does not change",
-            "C": "A static IP address and a dynamic IP address are the same thing and can be used interchangeably",
-            "D": "A static IP address is used for wireless networks, while a dynamic IP address is used for wired networks"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is a firewall and why is it important for network security?",
-        "answers": {
-            "A": "A network security device that monitors and controls incoming and outgoing network traffic based on predetermined security policies",
-            "B": "A type of VPN used to connect remote workers to a corporate network",
-            "C": "A network device that connects multiple networks together",
-            "D": "A protocol used to encrypt network traffic"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the difference between a private IP address and a public IP address?",
-        "answers": {
-            "A": "A private IP address is used within a private network and is not reachable from the Internet, while a public IP address is assigned to a device that is reachable from the Internet",
-            "B": "A private IP address is assigned to a device that is reachable from the Internet, while a public IP address is used within a private network and is not reachable from the Internet",
-            "C": "A private IP address and a public IP address are the same thing and can be used interchangeably",
-            "D": "A private IP address is used for wired networks, while a public IP address is used for wireless networks"
-        },
-        "correctanswer": "A"
+        "correctanswer": "A",
+        "reasoning": "A router looks up the destination IP address in its routing table. A Layer 2 switch looks up the destination MAC address in its forwarding table."
     },
     {
         "question": "What is the subnet mask for a /24 network?",
@@ -826,7 +579,8 @@
             "C": "/22",
             "D": "/23"
         },
-        "correctanswer": "B"
+        "correctanswer": "B",
+        "reasoning": "The first two octets contribute 16 prefix bits. The third octet, 248, contributes five more, for a /21."
     },
     {
         "question": "What is BGP and what is its role in Internet routing?",
@@ -879,42 +633,12 @@
         "correctanswer": "D"
     },
     {
-        "question": "What is the purpose of a VLAN?",
-        "answers": {
-            "A": "To group multiple LANs together into a single logical network",
-            "B": "To increase the security of a network by separating traffic into different virtual networks",
-            "C": "To reduce network congestion by dividing a single physical network into multiple logical networks",
-            "D": "To enable communication between different networks using different protocols"
-        },
-        "correctanswer": "B"
-    },
-    {
-        "question": "What is the administrative distance of OSPF?",
-        "answers": {
-            "A": "90",
-            "B": "100",
-            "C": "110",
-            "D": "120"
-        },
-        "correctanswer": "C"
-    },
-    {
         "question": "What is the difference between an intra-area OSPF route and an inter-area OSPF route?",
         "answers": {
             "A": "An intra-area OSPF route is a route within the same area, while an inter-area OSPF route is a route between different areas",
             "B": "An intra-area OSPF route is a route within the same autonomous system (AS), while an inter-area OSPF route is a route between different ASes",
             "C": "An intra-area OSPF route is a route within the same subnet, while an inter-area OSPF route is a route between different subnets",
             "D": "There is no difference between intra-area OSPF routes and inter-area OSPF routes"
-        },
-        "correctanswer": "A"
-    },
-    {
-        "question": "What is the purpose of a route map in BGP?",
-        "answers": {
-            "A": "To apply policies to incoming or outgoing BGP routes based on specified conditions",
-            "B": "To configure the routing tables of BGP routers",
-            "C": "To advertise BGP routes to other autonomous systems (AS)",
-            "D": "To establish a peering relationship between BGP routers in different autonomous systems (AS)"
         },
         "correctanswer": "A"
     },
@@ -969,14 +693,15 @@
         "correctanswer": "D"
     },
     {
-        "question": "How many subnets are in a /22 network?",
+        "question": "How many /24 subnets fit in one /22 network?",
         "answers": {
             "A": "2",
             "B": "4",
             "C": "8",
             "D": "16"
         },
-        "correctanswer": "B"
+        "correctanswer": "B",
+        "reasoning": "A /24 uses two more prefix bits than a /22, giving four equal-sized /24 subnets."
     },
     {
         "question": "What is the broadcast address for the IP address 192.168.10.99/27?",
@@ -1036,7 +761,8 @@
             "C": "192.168.1.126",
             "D": "192.168.1.127"
         },
-        "correctanswer": "A"
+        "correctanswer": "C",
+        "reasoning": "The subnet spans 192.168.1.64 through 192.168.1.127. The latter is the broadcast address, so 192.168.1.126 is the last usable address."
     },
     {
         "question": "What is the subnet mask for a /30 network?",
@@ -1057,16 +783,6 @@
             "D": "16"
         },
         "correctanswer": "C"
-    },
-    {
-        "question": "What is the CIDR notation for the subnet mask 255.255.248.0?",
-        "answers": {
-            "A": "/20",
-            "B": "/21",
-            "C": "/22",
-            "D": "/23"
-        },
-        "correctanswer": "A"
     },
     {
         "question": "How many host addresses are in a /26 subnet?",

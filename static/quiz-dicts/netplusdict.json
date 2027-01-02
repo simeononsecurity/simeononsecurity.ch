@@ -10,17 +10,6 @@
         "reasoning": "The purpose of the subnet mask is to identify the network portion of an IP address, which is used to route packets between networks. The host portion of the IP address is used to identify individual hosts on the network."
     },
     {
-        "question": "What is a MAC address?",
-        "answers": {
-            "a": "A unique identifier assigned to a network interface",
-            "b": "An IP address assigned to a network interface",
-            "c": "A subnet mask assigned to a network interface",
-            "d": "A default gateway assigned to a network interface"
-        },
-        "correctanswer": "a",
-        "reasoning": "A MAC address is a unique identifier assigned to a network interface, which is used to identify devices on a local network. It is a hardware address that is assigned by the manufacturer of the network interface card (NIC)."
-    },
-    {
         "question": "What is a broadcast domain?",
         "answers": {
             "a": "A group of networks that are connected together",
@@ -30,28 +19,6 @@
         },
         "correctanswer": "b",
         "reasoning": "A broadcast domain is a group of devices that receive the same broadcast messages, such as ARP (Address Resolution Protocol) broadcasts. Broadcast messages are sent to all devices on the same network segment, which is defined by the subnet mask."
-    },
-    {
-        "question": "What is a default gateway?",
-        "answers": {
-            "a": "A device that connects two or more networks together",
-            "b": "A device that connects two or more switches together",
-            "c": "A device that connects two or more hosts together",
-            "d": "A device that connects a network to the internet"
-        },
-        "correctanswer": "a",
-        "reasoning": "A default gateway is a device that connects two or more networks together, and is used to route traffic between networks. It is typically a router that is configured with the IP address of the next hop for traffic that is not destined for the local network."
-    },
-    {
-        "question": "What is a VLAN?",
-        "answers": {
-            "a": "A group of devices that are connected to the same switch",
-            "b": "A group of devices that are connected to the same router",
-            "c": "A logical network that is created within a physical network",
-            "d": "A group of networks that are connected together"
-        },
-        "correctanswer": "c",
-        "reasoning": "A VLAN (Virtual Local Area Network) is a logical network that is created within a physical network. It allows devices to be grouped together based on logical criteria, such as department or function, regardless of their physical location on the network. VLANs can help to improve network security and performance."
     },
     {
         "question": "What is the purpose of the Domain Name System (DNS)?",
@@ -120,17 +87,6 @@
         "reasoning": "A protocol is a set of rules for communication between devices on a network. It defines how data is transmitted and received, as well as how devices communicate with each other to establish and maintain connections."
     },
     {
-        "question": "What is a switch?",
-        "answers": {
-            "a": "A Layer 2 device that connects multiple LANs together",
-            "b": "A Layer 3 device that connects multiple networks together",
-            "c": "A Layer 4 device that filters network traffic",
-            "d": "A Layer 7 device that provides application-level security"
-        },
-        "correctanswer": "a",
-        "reasoning": "A switch is a Layer 2 device that connects multiple hosts on the same LAN, and is used to forward data packets between devices on the same network. It uses MAC addresses to determine the destination of each packet."
-    },
-    {
         "question": "What is a gateway?",
         "answers": {
             "a": "A device that connects two or more networks together",
@@ -161,7 +117,7 @@
             "d": "A Layer 7 address that identifies a specific application"
         },
         "correctanswer": "a",
-        "reasoning": "A MAC address is a Layer 2 address that identifies a network interface, and is used to ensure that data is sent to the correct device on a LAN. MAC addresses are assigned by the manufacturer of the network interface and are typically represented in hexadecimal format."
+        "reasoning": "A MAC address identifies an interface for Layer 2 delivery. An interface might use a factory-assigned, locally administered, or randomized MAC address."
     },
     {
         "question": "What is a VLAN?",
@@ -186,15 +142,15 @@
         "reasoning": "A subnet mask is a 32-bit number used to divide an IP address into network and host portions, and is used to determine which devices are on the same network. The subnet mask is represented in decimal format and is often written in conjunction with the IP address, separated by a forward slash (/)."
     },
     {
-        "question": "What is a default gateway?",
+        "question": "On an IPv4 host, what does the default gateway setting identify?",
         "answers": {
-            "a": "The IP address of the first device on a network",
-            "b": "The IP address of the DHCP server on a network",
-            "c": "The IP address of the DNS server on a network",
-            "d": "The IP address of the router used to access devices on another network"
+            "a": "The host's own IPv4 address",
+            "b": "The IPv4 address of the DHCP server",
+            "c": "The IPv4 address of the DNS resolver",
+            "d": "The local next-hop router's IPv4 address"
         },
         "correctanswer": "d",
-        "reasoning": "A default gateway is the IP address of the router used to access devices on another network. When a device needs to send data to a device on another network, it sends the data to the default gateway, which then forwards the data to the appropriate network."
+        "reasoning": "When no more specific route matches the destination IPv4 address, the host sends the packet to its configured next-hop router."
     },
     {
         "question": "What is a patch panel?",
@@ -285,37 +241,15 @@
         "reasoning": "A proxy server is a server that acts as an intermediary between client devices and other servers, such as web servers or email servers. The proxy server can be used to improve performance, security, or privacy of the network traffic, by caching content, filtering requests, or encrypting data."
     },
     {
-        "question": "What is a router?",
+        "question": "What does a Layer 2 Ethernet switch use to forward a known unicast frame?",
         "answers": {
-            "a": "A device used to connect multiple networks together",
-            "b": "A device used to amplify network signals",
-            "c": "A device used to filter network traffic",
-            "d": "A device used to terminate network cables"
+            "a": "The destination MAC address and its MAC address table",
+            "b": "The destination IP address and its routing table",
+            "c": "The destination TCP port and a port-forwarding rule",
+            "d": "The source MAC address and its DNS cache"
         },
         "correctanswer": "a",
-        "reasoning": "A router is a device used to connect multiple networks together, and is responsible for forwarding packets between those networks. Routers use routing protocols to determine the best path for a packet to take, based on factors such as network topology, traffic load, and link availability."
-    },
-    {
-        "question": "What is a switch?",
-        "answers": {
-            "a": "A device used to connect multiple devices together within a network",
-            "b": "A device used to amplify network signals",
-            "c": "A device used to filter network traffic",
-            "d": "A device used to terminate network cables"
-        },
-        "correctanswer": "a",
-        "reasoning": "A switch is a device used to connect multiple devices together within a network, and is responsible for forwarding frames between those devices. Switches use the destination MAC address of a frame to determine the best port to send the frame to, which can improve network performance and security."
-    },
-    {
-        "question": "What is a VLAN?",
-        "answers": {
-            "a": "A logical grouping of network devices within a broadcast domain",
-            "b": "A device used to amplify network signals",
-            "c": "A device used to filter network traffic",
-            "d": "A device used to terminate network cables"
-        },
-        "correctanswer": "a",
-        "reasoning": "A VLAN, short for virtual LAN, is a logical grouping of network devices within a broadcast domain. VLANs can be used to improve network performance, security, or management, by separating traffic from different departments or applications, or by segmenting traffic based on security or compliance requirements."
+        "reasoning": "For a known destination, the switch looks up the destination MAC address in the table for the frame's VLAN and selects the corresponding port."
     },
     {
         "question": "What is a wireless access point?",
@@ -384,39 +318,6 @@
         "reasoning": "A network probe, also known as a network monitor or probe tool, is a software or hardware device used to test the performance and availability of network services, such as web servers, email servers, or databases. Network probes can be used to simulate user activity, monitor response times, and generate alerts when network services are down or performing poorly."
     },
     {
-        "question": "What is a VPN?",
-        "answers": {
-            "a": "A secure connection between two or more networks over the Internet",
-            "b": "A software program used to encrypt network traffic",
-            "c": "A hardware device used to filter network traffic",
-            "d": "A protocol used to manage network devices remotely"
-        },
-        "correctanswer": "a",
-        "reasoning": "VPN, short for Virtual Private Network, is a technology used to create a secure connection between two or more networks over the Internet, using encryption and tunneling protocols. VPNs can be used to connect remote users or branch offices to a corporate network, or to connect two or more networks together securely."
-    },
-    {
-        "question": "What is a network tap?",
-        "answers": {
-            "a": "A hardware device used to monitor network traffic",
-            "b": "A software program used to analyze network traffic",
-            "c": "A hardware device used to filter network traffic",
-            "d": "A software program used to secure remote access to network devices"
-        },
-        "correctanswer": "a",
-        "reasoning": "A network tap, also known as a network port mirror or network splitter, is a hardware device used to monitor network traffic by copying it from one network segment to another. Network taps can be used to monitor network performance, troubleshoot network issues, or detect network security threats, without disrupting normal network operations."
-    },
-    {
-        "question": "What is a load balancer?",
-        "answers": {
-            "a": "A device used to distribute network traffic across multiple servers",
-            "b": "A device used to monitor network traffic for security threats",
-            "c": "A device used to encrypt network traffic",
-            "d": "A protocol used to manage network devices remotely"
-        },
-        "correctanswer": "a",
-        "reasoning": "A load balancer is a device used to distribute network traffic across multiple servers, to optimize performance, availability, and scalability of network services. Load balancers can be used to improve response times, increase server uptime, and reduce server overload and downtime by spreading the network traffic evenly across multiple servers."
-    },
-    {
         "question": "What is the purpose of traceroute?",
         "answers": {
             "a": "To trace the route of network packets from source to destination",
@@ -448,17 +349,6 @@
         },
         "correctanswer": "a",
         "reasoning": "A network scanner, also known as an IP scanner or port scanner, is a software program used to discover and identify network devices and services, by sending packets to target IP addresses or port ranges, and analyzing the responses. Network scanners can be used to detect unauthorized devices or services on the network, identify network vulnerabilities, and audit network configurations."
-    },
-    {
-        "question": "What is SNMP?",
-        "answers": {
-            "a": "A protocol used to manage network devices remotely",
-            "b": "A protocol used to encrypt network traffic",
-            "c": "A protocol used to distribute network traffic across multiple servers",
-            "d": "A protocol used to filter network traffic"
-        },
-        "correctanswer": "a",
-        "reasoning": "SNMP, short for Simple Network Management Protocol, is a protocol used to manage network devices remotely, by collecting and monitoring network device statistics, configurations, and events. SNMP is widely used in network management systems, to automate network device discovery, monitoring, and configuration."
     },
     {
         "question": "What is the difference between a firewall and an IDS?",
@@ -571,28 +461,6 @@
         "reasoning": "A loopback address is an IP address that points back to the same host. The loopback address is used to test network interfaces and applications on a host without relying on external network connectivity. The most common loopback address is 127.0.0.1 for IPv4 and ::1 for IPv6. When a packet is sent to a loopback address, it is not forwarded by any network interface, but is processed locally by the host."
     },
     {
-        "question": "What is a firewall?",
-        "answers": {
-            "a": "A network security device used to filter and control network traffic",
-            "b": "A network troubleshooting tool used to analyze network packets",
-            "c": "A network management tool used to monitor network devices",
-            "d": "A network protocol used to encrypt data transmissions"
-        },
-        "correctanswer": "a",
-        "reasoning": "A firewall is a network security device used to filter and control network traffic. A firewall can be hardware, software, or both, and is placed between two networks to enforce security policies. Firewalls can block or allow traffic based on IP addresses, ports, protocols, or content. Firewalls can also perform stateful inspection, which means they keep track of the state of network connections and allow only legitimate traffic. Firewalls are essential for protecting networks from unauthorized access, malware, and other security threats."
-    },
-    {
-        "question": "What is a proxy server?",
-        "answers": {
-            "a": "A server that acts as an intermediary between clients and servers",
-            "b": "A network security tool used to detect and prevent network intrusions",
-            "c": "A network protocol used to encrypt data transmissions",
-            "d": "A network management tool used to monitor network devices"
-        },
-        "correctanswer": "a",
-        "reasoning": "A proxy server is a server that acts as an intermediary between clients and servers. A proxy server receives requests from clients, forwards them to servers, and returns the responses to clients. A proxy server can be used to improve performance, by caching frequently requested resources, or to enforce security policies, by filtering or blocking traffic. A proxy server can also be used to bypass content restrictions or to hide the identity of clients. There are different types of proxy servers, such as web proxies, reverse proxies, and transparent proxies."
-    },
-    {
         "question": "What is a traceroute?",
         "answers": {
             "a": "A network troubleshooting tool used to trace the path of packets between hosts",
@@ -635,17 +503,6 @@
         },
         "correctanswer": "a",
         "reasoning": "Subnetting is the process of dividing a network into smaller subnetworks, each with its own network address and subnet mask. Subnetting allows network administrators to optimize network performance and address space utilization, as well as enhance network security and manageability. Subnetting is commonly used in large enterprise networks and can be used to segment different departments or user groups, isolate network traffic, and reduce broadcast traffic."
-    },
-    {
-        "question": "What is a subnet mask?",
-        "answers": {
-            "a": "A 32-bit value used to divide an IP address into network and host portions",
-            "b": "A protocol used to encrypt network traffic",
-            "c": "A device used to connect two or more networks together",
-            "d": "A service used to assign IP addresses to network devices"
-        },
-        "correctanswer": "a",
-        "reasoning": "A subnet mask is a 32-bit value used to divide an IP address into network and host portions. The subnet mask specifies which bits of the IP address are used for the network portion and which bits are used for the host portion. For example, a subnet mask of 255.255.255.0 (binary 11111111.11111111.11111111.00000000) indicates that the first 24 bits of an IP address are used for the network portion, and the last 8 bits are used for the host portion. Subnet masks are used in conjunction with IP addresses to identify the network address and subnet of a device."
     },
     {
         "question": "What is a CIDR notation?",

@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $quizBank := "cysaplusdict" }}
 {{ $style := resources.Get "style-append.css" | resources.Minify }}
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 
@@ -6,7 +7,7 @@
 
 {{ partial "practice-quiz-styles.html" . }}
 <main class="utility-frame practice-quiz">
-  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" "cysaplusdict") }}
+  {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" $quizBank) }}
   {{ partialCached "breadcrumbs.html" . .Page}}
 
   <h1 class="post-title">
@@ -15,19 +16,24 @@
     >
   </h1>
 
-  <p>This bank covers legacy CS0-003. For the current exam, take the
+  <p>Use this recall bank for a CS0-003 V3 appointment. CompTIA retired the English exam on
+    December 22, 2026. Japanese, Portuguese, and Spanish V3 exams remain available through
+    <a href="https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/">March 23, 2027</a>.
+    For a CS0-004 appointment, use the
     <a href="{{ "cysa-plus-cs0-004-practice-test/" | relURL }}">CySA+ CS0-004 V4 practice test</a>.</p>
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
 
-  <div id="quiz-container">
-    <h2 id="question"></h2>
-    <div id="answers"></div>
-    <button id="submit-button">Submit</button>
+  <div id="quiz-container" data-bank="{{ printf "quiz-dicts/%s.json" $quizBank | relURL }}">
+    {{ partial "practice-quiz-status.html" . }}
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="answers" role="group" aria-labelledby="question"></div>
+    <button id="submit-button" type="button" disabled>Submit</button>
     <p id="reasoning"></p>
     <p id="correct-answer"></p>
     <button
       id="continue-button"
+      type="button"
       style="display: none;"
     >
       Continue
@@ -52,15 +58,9 @@
         }, 0);
       }
     }
-    // Fetch the cysaplusdict JSON data from the URL
-    fetch("https://simeononsecurity.com/quiz-dicts/cysaplusdict.json")
-      .then(function(response) {
-        if (!response.ok) {
-          throw new Error("Network response was not OK");
-        }
-        return response.json();
-      })
-      .then(function(cysaplusdict) {
+    {{ (resources.Get "js/practice-quiz-loader.js").Content | safeJS }}
+    loadPracticeQuiz(
+      function(cysaplusdict) {
         console.log("cysaplusdict:", cysaplusdict);
   
         // Once the JSON data is fetched, proceed with the quiz logic
@@ -324,10 +324,8 @@
         } else {
           console.log("Missing continue button element");
         }
-      })
-      .catch(function(error) {
-        console.log("Error fetching cysaplusdict:", error);
-      });
+      }
+    );
   </script>
   {{ partialCached "cybersentinelsclub.html" . }}
   {{ partialCached "displayads-responsive-horizontal.html" . }}

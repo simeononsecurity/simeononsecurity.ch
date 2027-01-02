@@ -30,7 +30,7 @@ Consultez le document [Objectifs officiels N10-009 (PDF v6.0)](https://lecbyo.fi
 
 - [Conseils pour réussir les examens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Examen de pratique Network+](/network-plus-practice-test/)
-- [Objectifs officiels de l'examen Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs actuels de CompTIA Network+ N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Vidéos Network Plus de Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Ressources d'apprentissage complémentaires](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Choisissez ce **parcours d’analyse des relevés** pour l’épreuve des trois 
 
 La liste officielle des objectifs N10-009 comporte cinq domaines : Concepts réseau à 23 %, Mise en œuvre réseau à 20 %, Exploitation réseau à 19 %, Sécurité réseau à 14 % et Dépannage réseau à 24 %. Consultez le document de l'organisme émetteur avant de réserver un examen.
 
-- [Objectifs de l'examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs de l'examen CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Objectifs actuels de CompTIA Network+ N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Préfixe de documentation IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Consultez aussi ces leçons en vérifiant les points indiqués dans le document 
 
 ## Portée de l’examen blanc
 
-La banque Network+ en lien contient 68 questions. Les leçons et les tableaux de cette page couvrent davantage de thèmes. La banque seule ne démontre pas la couverture de chaque objectif N10-009. Prenez les objectifs officiels comme liste de contrôle et consignez un exemple résolu ou une décision de dépannage pour chaque thème coché comme étudié.
+La banque Network+ en lien contient {{< quiz-bank-count "netplusdict" >}} questions. Les leçons et les tableaux de cette page couvrent davantage de thèmes. La banque seule ne démontre pas la couverture de chaque objectif N10-009. Prenez les objectifs officiels comme liste de contrôle et consignez un exemple résolu ou une décision de dépannage pour chaque thème coché comme étudié.

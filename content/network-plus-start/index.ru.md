@@ -30,7 +30,7 @@ coverCaption: "Укрепите свою карьеру в сетях"
 
 - [Советы по сдаче экзаменов CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Практический тест Network+](/network-plus-practice-test/)
-- [Официальные цели экзамена Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Действующие цели экзамена CompTIA Network+ N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Видео Professor Messer по Network Plus](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Дополнительные учебные ресурсы](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Packet Tracer не воспроизводит все технологии N10-00
 
 Официальные цели N10-009 перечисляют пять доменов: сетевые концепции 23%, сетевая реализация 20%, сетевые операции 19%, сетевая безопасность 14% и устранение сетевых неполадок 24%. Проверьте документ организации, выдающей экзамен, перед записью на экзамен.
 
-- [Цели экзамена CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Цели экзамена CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Действующие цели экзамена CompTIA Network+ N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Префикс IPv6 для документации, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Packet Tracer не воспроизводит все технологии N10-00
 
 ## Охват пробного экзамена
 
-Банк Network+ по ссылке содержит 68 вопросов. Уроки и таблицы на этой странице охватывают больше тем. Сам по себе банк не подтверждает охват всех целей N10-009. Используйте официальный перечень целей для проверки и записывайте разобранный пример или диагностическое решение по каждой теме, которую отмечаете как изученную.
+Банк Network+ по ссылке содержит {{< quiz-bank-count "netplusdict" >}} вопросов. Уроки и таблицы на этой странице охватывают больше тем. Сам по себе банк не подтверждает охват всех целей N10-009. Используйте официальный перечень целей для проверки и записывайте разобранный пример или диагностическое решение по каждой теме, которую отмечаете как изученную.

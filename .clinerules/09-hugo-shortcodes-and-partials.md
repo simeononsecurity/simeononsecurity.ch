@@ -338,7 +338,7 @@ slot markup, topic targeting, or approved rotation entries. Follow
 | Partial | What it does |
 |---------|-------------|
 | `site_schema.html` | Emits site-wide `Organization` and `WebSite` JSON-LD schema |
-| `quiz_jsonld.html` | Emits `Quiz` and `LearningResource` JSON-LD for practice-test pages |
+| `quiz_jsonld.html` | Emits `FAQPage` JSON-LD with keyed answers for general practice-test pages |
 | `breadcrumbs.html` | Renders breadcrumb nav and emits `BreadcrumbList` JSON-LD |
 | `share-buttons.html` | Social share buttons (Twitter/X, LinkedIn, etc.) |
 | `authorblock.html` | Author bio block rendered at the bottom of articles |

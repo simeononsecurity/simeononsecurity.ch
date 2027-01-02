@@ -13,7 +13,7 @@ coverCaption: ""
 
 ## Practice Test Table
 
-For the current CySA+ exam, use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/). The original CySA+ listing opens the legacy CS0-003 bank.
+Match your CySA+ appointment code to the practice bank. Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) for V4. Japanese, Portuguese, and Spanish CS0-003 V3 appointments remain available through March 23, 2027.
 
 For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-plus-start/). Choose CCNA and CISSP reviews by the exam date listed below.
 
@@ -32,7 +32,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [Linux+ XK0-006 Security Audit Case](/linux-plus/linux-security/#reconcile-three-security-audit-reports) | Compare a vulnerability report, active service evidence, and network observations before closing two findings. |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds an offline analyst lab spanning all four domains. |
-| [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
+| [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for CS0-003 V3. The English exam retired December 22, 2026. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | 28 defensive scenarios covering all 26 numbered PT0-003 objectives, including practice with the `tcprelay` and `Bluestrike` study labels. Find retest and cleanup cases in the [PenTest+ course](/pentest-plus-start/). |
 | [PenTest+ PT0-003 Specialized-System Evidence Case](/pentest-plus/attacks-and-exploits/#review-specialized-system-evidence) | Review supplied mobile, industrial, wireless, and badge records. Cite evidence and identify which claims need follow-up. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |

@@ -30,7 +30,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 
 - [Wskazówki dotyczące zdawania egzaminów CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test praktyczny Network+](/network-plus-practice-test/)
-- [Oficjalne cele egzaminu Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Filmy Professor Messer o Network Plus](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Dodatkowe materiały do nauki](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Jeśli nie masz dostępu do symulatora lub nie możesz przechwycić pakietów, r
 
 Oficjalne cele N10-009 wymieniają pięć dziedzin: Koncepcje sieci 23%, Implementacja sieci 20%, Eksploatacja sieci 19%, Bezpieczeństwo sieci 14% i Rozwiązywanie problemów z siecią 24%. Przed rezerwacją egzaminu sprawdź dokument organizacji wydającej certyfikat.
 
-- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Cele egzaminu CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Prefiks dokumentacyjny IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Przy sprawdzaniu wymienionych punktów oficjalnego dokumentu w wersji 6.0 skorzy
 
 ## Zakres egzaminu próbnego
 
-Podany bank pytań Network+ zawiera obecnie 68 pytań. Lekcje i tabele na tej stronie obejmują więcej tematów. Sam bank nie dowodzi pokrycia wszystkich celów N10-009. Użyj oficjalnych celów jako listy kontrolnej. Przy każdym temacie oznaczonym jako przerobiony zanotuj rozwiązany przykład lub decyzję diagnostyczną.
+Podany bank pytań Network+ zawiera obecnie {{< quiz-bank-count "netplusdict" >}} pytań. Lekcje i tabele na tej stronie obejmują więcej tematów. Sam bank nie dowodzi pokrycia wszystkich celów N10-009. Użyj oficjalnych celów jako listy kontrolnej. Przy każdym temacie oznaczonym jako przerobiony zanotuj rozwiązany przykład lub decyzję diagnostyczną.

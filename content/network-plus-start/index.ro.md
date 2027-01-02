@@ -30,7 +30,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 
 - [Sfaturi pentru promovarea examenelor CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test de practică Network+](/network-plus-practice-test/)
-- [Obiectivele oficiale ale examenului Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Videoclipurile Network Plus ale lui Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Resurse suplimentare de învățare](/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Dacă nu ai acces la un simulator sau nu poți captura pachete, folosește **în
 
 Lista oficială de obiective N10-009 include cinci domenii: Concepte de rețelistică cu 23%, Implementare de rețea cu 20%, Operațiuni de rețea cu 19%, Securitate de rețea cu 14% și Depanare de rețea cu 24%. Verifică documentul organizației emitente înainte de a programa un examen.
 
-- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele examenului CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Prefixul de documentație IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Consultă și aceste lecții când verifici punctele indicate în documentul ofi
 
 ## Sfera testului de pregătire
 
-Banca de întrebări Network+ indicată conține 68 de întrebări. Lecțiile și tabelele de pe această pagină acoperă mai multe subiecte. Banca singură nu demonstrează acoperirea tuturor obiectivelor N10-009. Folosește obiectivele oficiale ca listă de verificare și notează un exemplu rezolvat sau o decizie de depanare pentru fiecare subiect marcat ca studiat.
+Banca de întrebări Network+ indicată conține {{< quiz-bank-count "netplusdict" >}} de întrebări. Lecțiile și tabelele de pe această pagină acoperă mai multe subiecte. Banca singură nu demonstrează acoperirea tuturor obiectivelor N10-009. Folosește obiectivele oficiale ca listă de verificare și notează un exemplu rezolvat sau o decizie de depanare pentru fiecare subiect marcat ca studiat.

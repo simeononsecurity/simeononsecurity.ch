@@ -1,0 +1,3 @@
+{{- $bankPath := printf "static/quiz-dicts/%s.json" (.Get 0) -}}
+{{- $questions := os.ReadFile $bankPath | transform.Unmarshal -}}
+{{- len $questions -}}

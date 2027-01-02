@@ -30,7 +30,7 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 - [CompTIA পরীক্ষায় পাসের টিপস](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ অনুশীলন পরীক্ষা](/network-plus-practice-test/)
-- [সরকারি Network+ N10-009 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Professor Messer-এর Network Plus ভিডিও](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [অতিরিক্ত শিক্ষার সম্পদ (ইংরেজিতে)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -642,7 +642,7 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 
 সরকারি N10-009 উদ্দেশ্যে পাঁচটি ডোমেইন তালিকাভুক্ত: নেটওয়ার্কিং ধারণা 23%, নেটওয়ার্ক বাস্তবায়ন 20%, নেটওয়ার্ক অপারেশন 19%, নেটওয়ার্ক নিরাপত্তা 14% এবং নেটওয়ার্ক সমস্যা সমাধান 24%। পরীক্ষার বুকিং করার আগে ইস্যুকারী সংস্থার নথি যাচাই করুন।
 
-- [CompTIA Network+ N10-009 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 পরীক্ষার উদ্দেশ্য (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 ডকুমেন্টেশন প্রিফিক্স, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -693,4 +693,4 @@ C-তে R2 পরবর্তী ধাপ হিসেবে PC-A-র পথ�
 
 ## অনুশীলন পরীক্ষার পরিধি
 
-লিংকে দেওয়া Network+ প্রশ্নব্যাংকে এখন 68টি প্রশ্ন আছে। এই পৃষ্ঠার পাঠ ও সারণিগুলো আরও বেশি বিষয় নিয়ে আলোচনা করে। শুধু প্রশ্নব্যাংক দিয়ে সব N10-009 উদ্দেশ্যের অন্তর্ভুক্তি প্রমাণ হয় না। সরকারি উদ্দেশ্যগুলো যাচাইয়ের তালিকা হিসেবে ব্যবহার করুন। পড়া শেষ বলে চিহ্নিত প্রতিটি বিষয়ের জন্য একটি সমাধান করা উদাহরণ বা সমস্যা সমাধানের সিদ্ধান্ত লিখুন।
+লিংকে দেওয়া Network+ প্রশ্নব্যাংকে এখন {{< quiz-bank-count "netplusdict" >}}টি প্রশ্ন আছে। এই পৃষ্ঠার পাঠ ও সারণিগুলো আরও বেশি বিষয় নিয়ে আলোচনা করে। শুধু প্রশ্নব্যাংক দিয়ে সব N10-009 উদ্দেশ্যের অন্তর্ভুক্তি প্রমাণ হয় না। সরকারি উদ্দেশ্যগুলো যাচাইয়ের তালিকা হিসেবে ব্যবহার করুন। পড়া শেষ বলে চিহ্নিত প্রতিটি বিষয়ের জন্য একটি সমাধান করা উদাহরণ বা সমস্যা সমাধানের সিদ্ধান্ত লিখুন।

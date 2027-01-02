@@ -30,7 +30,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 
 - [Consells per aprovar els exàmens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Prova de pràctica de Network+](/network-plus-practice-test/)
-- [Objectius oficials de l'examen Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectius vigents de CompTIA Network+ N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Vídeos de Network Plus de Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
 - [Recursos d'aprenentatge addicionals (en anglès)](https://simeononsecurity.com/recommendations/learning_resources/)
 
@@ -638,7 +638,7 @@ Tria aquesta **via d’anàlisi de registres** per a la prova de tres fallades s
 
 La llista oficial d'objectius del N10-009 inclou cinc dominis: Conceptes de xarxa amb un 23%, Implementació de xarxa amb un 20%, Operacions de xarxa amb un 19%, Seguretat de xarxa amb un 14% i Resolució de problemes de xarxa amb un 24%. Consulta el document de l'organització emissora abans de reservar un examen.
 
-- [Objectius de l'examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectius de l'examen CompTIA Network+ N10-009 (v4.0)](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Objectius vigents de CompTIA Network+ N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Prefix de documentació IPv6, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
@@ -689,4 +689,4 @@ Consulta també aquestes lliçons quan revisis els punts indicats al document of
 
 ## Abast de l’examen de pràctica
 
-El banc de Network+ enllaçat conté 68 preguntes. Les lliçons i les taules d’aquesta pàgina tracten més temes. El banc tot sol no demostra la cobertura de tots els objectius del N10-009. Fes servir els objectius oficials com a llista de control i anota un exemple resolt o una decisió de diagnòstic per cada tema que marquis com a estudiat.
+El banc de Network+ enllaçat conté {{< quiz-bank-count "netplusdict" >}} preguntes. Les lliçons i les taules d’aquesta pàgina tracten més temes. El banc tot sol no demostra la cobertura de tots els objectius del N10-009. Fes servir els objectius oficials com a llista de control i anota un exemple resolt o una decisió de diagnòstic per cada tema que marquis com a estudiat.

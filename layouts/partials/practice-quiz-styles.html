@@ -23,10 +23,14 @@
     margin: 0.35em 0 0;
   }
 
-  .practice-quiz :is(#submit-button, #continue-button, #restart-button) {
+  .practice-quiz :is(#submit-button, #continue-button, #restart-button, #quiz-retry-button:not([hidden])) {
     display: block;
     margin: 0.75rem auto;
     background-color: var(--background-secondary);
     color: var(--color);
+  }
+
+  .practice-quiz #quiz-retry-button[hidden] {
+    display: none;
   }
 </style>
