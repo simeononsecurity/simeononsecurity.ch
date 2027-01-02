@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Vincula cada denegación de acceso con su registro de recuperación. Usa la consulta de fuentes basada primero en mapas, la búsqueda nativa, la verificación de fuentes en vivo y la evaluación opcional de RAG sin cambiar la autoridad."
 genre: ["Inteligencia artificial", "Colaboración en equipo", "Ingeniería de software"]
-tags: ["curso de colaboración con IA", "mapa de fuentes", "búsqueda nativa", "generación aumentada por recuperación", "evaluación de RAG", "embeddings", "base de datos vectorial"]
+tags: ["curso de colaboración con IA", "mapa de fuentes", "búsqueda nativa", "generación aumentada por recuperación", "evaluación de RAG", "representaciones vectoriales", "base de datos vectorial"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "Ilustración de profesionales revisando trabajo compartido de un proyecto en un espacio de trabajo de ciberseguridad"
 coverCaption: ""

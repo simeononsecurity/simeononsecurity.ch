@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Verifica las revisiones de las fuentes recuperadas y qué acredita un registro de procedencia firmado para un vídeo."
 genre: ["Curso CompTIA SecAI+", "Conceptos de IA", "Aprendizaje automático", "Aprendizaje profundo", "Modelos de lenguaje grandes", "IA generativa", "Gestión de datos", "Seguridad de IA", "CY0-001", "Inteligencia artificial"]
-tags: ["CompTIA SecAI+", "CY0-001", "aprendizaje automático", "aprendizaje profundo", "transformadores", "IA generativa", "modelos de lenguaje grandes", "modelos de lenguaje pequeños", "ingeniería de prompts", "prompts de sistema", "ajuste fino", "cuantización", "poda", "generación aumentada por recuperación", "embeddings", "almacenamiento vectorial", "linaje de datos", "procedencia de datos", "integridad de datos", "ciclo de vida de la IA", "humano en el bucle", "fundamentos de IA"]
+tags: ["CompTIA SecAI+", "CY0-001", "aprendizaje automático", "aprendizaje profundo", "transformadores", "IA generativa", "modelos de lenguaje grandes", "modelos de lenguaje pequeños", "ingeniería de prompts", "prompts de sistema", "ajuste fino", "cuantización", "poda", "generación aumentada por recuperación", "representaciones vectoriales", "almacenamiento vectorial", "linaje de datos", "procedencia de datos", "integridad de datos", "ciclo de vida de la IA", "humano en el bucle", "fundamentos de IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
 coverAlt: "Un centro de datos futurista lleno de hileras de bastidores de servidores luminosos y pantallas holográficas, sobre un fondo oscuro con acentos vibrantes en azul y verde."
 coverCaption: "Domina los fundamentos de IA que hay detrás del examen CY0-001"
