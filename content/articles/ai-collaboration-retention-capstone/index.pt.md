@@ -31,7 +31,7 @@ coverCaption: ""
 
 **Prepare um diretório de evidências por trilha antes dos testes.** Um revisor deve identificar o ator, as revisões das fontes, a ação tentada, o resultado observado e o estado final sem depender de um resumo do chat.
 
-## Estabeleça duas baselines
+## Prepare dois estados de referência {#estabeleça-duas-baselines}
 
 1. **Crie execuções isoladas** chamadas GitHub-first e Mixed. Mantenha revisões e avaliações separadas.
 2. **Restaure a baseline de sete dias** pelo procedimento aprovado de cada trilha e capture as revisões resultantes.

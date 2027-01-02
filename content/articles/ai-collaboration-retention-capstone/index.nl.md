@@ -199,7 +199,7 @@ Beperking: alleen bronpublicatie is aangetoond. Verwijdertijd: niet uitgevoerd.
 
 Vervang de voorbeeldversies, uitvoerders, weigeringen en herlezingen door gegevens uit het platform voordat je een werkelijk getest geval als `Supported` markeert. Als het abonnement of de rol de test niet toestaat, markeer je het geval als `Blocked` en houd je de cursus met beide sporen onvoltooid.
 
-## Review met een onafhankelijke lezer
+## Laat een onafhankelijke lezer het resultaat beoordelen {#review-met-een-onafhankelijke-lezer}
 
 **Vraag de beoordelaar gebeurtenissen te reconstrueren**, niet alleen je conclusie te lezen. Die moet goedgekeurde baseline, vastgezet voorstel, eigenaarsbesluiten, resulterende revisies, mislukte pogingen, herstel en resterende hiaten vinden zonder jouw vertelling.
 
@@ -268,7 +268,7 @@ Gebruik de meegeleverde registratie. Product en beheer keurden `PROP-042 r1` goe
 
 Noteer `Supported` voor de controle op een verouderde revisie, `Blocked` voor de goedkeuring van `r2` en `Not run` voor de publicatie van `r2`. Koppel beide beslissingen aan `r1`. Vraag vóór publicatie van `r2` beide goedkeuringen voor precies die revisie. Blijkt bij het opnieuw lezen dat `r2` zonder goedkeuring is gepubliceerd, noteer dan `Failed` voor de publicatiecontrole, ook als het aantal bewaartermijndagen klopt.
 
-### Controleer of twee goedkeuringen van verschillende reviewers komen {#check-that-approvals-come-from-separate-reviewers}
+### Controleer of twee verschillende beoordelaars de wijziging hebben goedgekeurd {#check-that-approvals-come-from-separate-reviewers}
 
 De pilot vereist goedkeuring van het vastgelegde voorstel door twee verschillende personen. Twee platformaccounts keuren dezelfde revisie goed. Het aangeleverde identiteitsregister koppelt beide accounts aan dezelfde persoon. De publicatie is nog niet gestart.
 
