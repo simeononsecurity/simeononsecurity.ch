@@ -117,7 +117,7 @@ Een classificatiemodel voor supportvragen heeft alleen de foutcategorie nodig. H
 
 Houd de vrijgave tegen tot de uitgaande aanvraag alleen de goedgekeurde categorie bevat. Inspecteer met een nieuw synthetisch ticket de geserialiseerde aanvraag en de opgeslagen gebeurtenis. Controleer of de categorie de classifier bereikt en het e-mailadres in geen van beide records staat. [NIST-richtlijn voor maskering en de-identificatie](https://csrc.nist.gov/pubs/sp/800/188/final)
 
-## Monitoring en auditing
+## Toezicht op AI-systemen en auditcontroles {#monitoring-en-auditing}
 
 U houdt het systeem continu in de gaten, beschermt het bewijsmateriaal dat het oplevert en controleert de kwaliteit ervan.
 
