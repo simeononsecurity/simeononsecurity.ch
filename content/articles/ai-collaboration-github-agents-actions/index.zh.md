@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## 添加 Actions 检查
+## 添加 GitHub Actions 检查 {#添加-actions-检查}
 
 **在经过维护者审查的引导 PR 中，将文件保存为 `.github/workflows/pilot-consistency.yml`。**将 **`pilot-consistency`** 选为必需的分支保护检查前，先运行此工作流。
 

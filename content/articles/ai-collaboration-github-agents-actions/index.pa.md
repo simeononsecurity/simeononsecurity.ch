@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## Actions ਜਾਂਚ ਜੋੜੋ
+## GitHub Actions ਜਾਂਚ ਜੋੜੋ {#actions-ਜਚ-ਜੜ}
 
 **ਰੱਖ-ਰਖਾਅਕਰਤਾ ਦੀ ਸਮੀਖਿਆ ਵਾਲੇ ਮੁੱਢਲੇ PR ਵਿੱਚ ਇਹ ਫਾਈਲ `.github/workflows/pilot-consistency.yml` ਵਜੋਂ ਸੰਭਾਲੋ।** ਸ਼ਾਖਾ ਦੀ ਸੁਰੱਖਿਆ ਲਈ **`pilot-consistency`** ਨੂੰ ਲਾਜ਼ਮੀ ਜਾਂਚ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਚਲਾਓ।
 

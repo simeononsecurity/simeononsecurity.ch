@@ -128,7 +128,7 @@ Erwartete letzte Validator-Ausgabe:
 PASS: consistency only, human approval remains required
 ```
 
-## Die Actions-Prüfung hinzufügen
+## Die GitHub Actions-Prüfung hinzufügen {#die-actions-prüfung-hinzufügen}
 
 **Speichere dies als `.github/workflows/pilot-consistency.yml`** in einem Bootstrap-PR, den ein Maintainer geprüft hat. Führe sie aus, bevor du **`pilot-consistency`** als erforderliche Branch-Schutzprüfung auswählst.
 

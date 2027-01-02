@@ -128,7 +128,7 @@ Verwachte einduitvoer van de validator:
 PASS: consistency only, human approval remains required
 ```
 
-## De Actions-controle toevoegen
+## De GitHub Actions-controle toevoegen {#de-actions-controle-toevoegen}
 
 **Sla dit op als `.github/workflows/pilot-consistency.yml`** in een door een maintainer gecontroleerde bootstrap-PR. Voer het uit voordat je **`pilot-consistency`** kiest als verplichte branch-protectioncontrole.
 

@@ -128,7 +128,7 @@ Ieșirea finală așteptată a validatorului:
 PASS: consistency only, human approval remains required
 ```
 
-## Adaugă verificarea Actions
+## Adaugă verificarea GitHub Actions {#adaugă-verificarea-actions}
 
 **Salvează ca `.github/workflows/pilot-consistency.yml`** într-un PR de configurare inițială revizuit de administrator. Rulează-l înainte să selectezi **`pilot-consistency`** ca verificare obligatorie pentru protecția ramurii.
 

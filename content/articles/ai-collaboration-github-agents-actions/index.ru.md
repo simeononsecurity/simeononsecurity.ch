@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## Добавьте проверку Actions
+## Добавьте проверку GitHub Actions {#добавьте-проверку-actions}
 
 **Сохраните файл как `.github/workflows/pilot-consistency.yml`** в начальном PR, проверенном сопровождающим. Запустите его, прежде чем выбирать **`pilot-consistency`** как обязательную проверку защиты ветки.
 

@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## Actions যাচাই যোগ করুন
+## GitHub Actions যাচাই যোগ করুন {#actions-যচই-যগ-করন}
 
 **রক্ষণাবেক্ষণকারী পর্যালোচনা করেছেন এমন প্রস্তুতির PR-এ ফাইলটি `.github/workflows/pilot-consistency.yml` নামে রাখুন।** শাখা সুরক্ষার আবশ্যিক যাচাই হিসেবে **`pilot-consistency`** বেছে নেওয়ার আগে কর্মপ্রবাহটি একবার চালান।
 

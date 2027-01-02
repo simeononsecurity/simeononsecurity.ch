@@ -128,7 +128,7 @@ Sortida final esperada del validador:
 PASS: consistency only, human approval remains required
 ```
 
-## Afegeix la comprovació d’Actions
+## Afegeix la comprovació d’GitHub Actions {#afegeix-la-comprovació-dactions}
 
 **Desa el fitxer com a `.github/workflows/pilot-consistency.yml`** en un PR inicial revisat per la persona mantenidora. Executa’l abans de seleccionar **`pilot-consistency`** com a comprovació obligatòria de protecció de branca.
 

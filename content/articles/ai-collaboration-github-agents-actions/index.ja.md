@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## Actions チェックを追加する
+## GitHub Actions チェックを追加する {#actions-チェックを追加する}
 
 **次の内容を `.github/workflows/pilot-consistency.yml` として保存します。** メンテナーがレビューするブートストラップ PR で行います。ブランチ保護の必須チェックとして **`pilot-consistency`** を選ぶ前に実行します。
 

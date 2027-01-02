@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## إضافة فحص Actions
+## إضافة فحص GitHub Actions {#إضافة-فحص-actions}
 
 **احفظ الملف باسم `.github/workflows/pilot-consistency.yml`** في PR التهيئة الذي يراجعه مسؤول المستودع. شغله قبل اختيار **`pilot-consistency`** كفحص مطلوب لحماية الفرع.
 

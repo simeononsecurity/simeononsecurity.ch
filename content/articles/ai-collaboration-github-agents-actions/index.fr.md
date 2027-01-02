@@ -128,7 +128,7 @@ Sortie finale attendue du validateur :
 PASS: consistency only, human approval remains required
 ```
 
-## Ajouter le contrôle Actions
+## Ajouter le contrôle GitHub Actions {#ajouter-le-contrôle-actions}
 
 **Enregistrez ceci sous `.github/workflows/pilot-consistency.yml`** dans une PR de bootstrap examinée par un mainteneur. Exécutez-le avant de sélectionner **`pilot-consistency`** comme contrôle obligatoire de protection de branche.
 

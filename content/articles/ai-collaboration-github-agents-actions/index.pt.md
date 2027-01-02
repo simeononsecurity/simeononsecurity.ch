@@ -128,7 +128,7 @@ Saída final esperada do validador:
 PASS: consistency only, human approval remains required
 ```
 
-## Adicionar a verificação do Actions
+## Adicionar a verificação do GitHub Actions {#adicionar-a-verificação-do-actions}
 
 **Salve como `.github/workflows/pilot-consistency.yml`** em um PR de configuração inicial revisado pela pessoa mantenedora. Execute-o antes de selecionar **`pilot-consistency`** como verificação obrigatória da proteção de branch.
 

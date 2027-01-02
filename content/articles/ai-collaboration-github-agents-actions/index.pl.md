@@ -128,7 +128,7 @@ Oczekiwany końcowy wynik walidatora:
 PASS: consistency only, human approval remains required
 ```
 
-## Dodaj kontrolę Actions
+## Dodaj kontrolę GitHub Actions {#dodaj-kontrolę-actions}
 
 **Zapisz plik jako `.github/workflows/pilot-consistency.yml`** w PR zatwierdzającym konfigurację, przejrzanym przez opiekuna. Uruchom go przed wybraniem **`pilot-consistency`** jako wymaganej kontroli ochrony gałęzi.
 

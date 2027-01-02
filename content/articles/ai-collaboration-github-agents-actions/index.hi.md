@@ -128,7 +128,7 @@ git diff
 PASS: consistency only, human approval remains required
 ```
 
-## Actions जांच जोड़ें
+## GitHub Actions जांच जोड़ें {#actions-जच-जड}
 
 **इसे `.github/workflows/pilot-consistency.yml` के रूप में सहेजें** और अनुरक्षक की समीक्षा वाली शुरुआती PR में रखें। शाखा सुरक्षा में **`pilot-consistency`** को अनिवार्य जाँच चुनने से पहले उसे एक बार चलाएँ।
 
