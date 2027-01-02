@@ -146,7 +146,7 @@ Una **red de área de almacenamiento (SAN)** es una red especializada diseñada 
 
 En el registro del laboratorio, una sede llega al concentrador por la red subyacente. El concentrador desencapsula un paquete GRE de prueba y lo reenvía a la subred de pruebas. Ninguna de las dos puertas de enlace registra una asociación de seguridad IPsec para ese tráfico, aunque la política exige cifrarlo con IPsec.
 
-Anota que el reenvío de prueba funcionó. El requisito de cifrado sigue pendiente. Tras el cambio aprobado, comprueba la asociación, sus selectores de tráfico y la variación de los contadores de paquetes protegidos durante la misma prueba. GRE encapsula los paquetes. El cifrado requiere un mecanismo separado.
+Anota que el reenvío de prueba funcionó. El requisito de cifrado sigue pendiente. Tras el cambio aprobado, verifica el cifrado en la asociación correspondiente, comprueba los selectores de tráfico y compara los contadores de paquetes protegidos durante la misma prueba. GRE encapsula los paquetes. El cifrado requiere un mecanismo separado.
 
 [Cabecera GRE y carga útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asociaciones de seguridad IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

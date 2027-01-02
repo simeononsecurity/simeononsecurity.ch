@@ -94,7 +94,7 @@ Une **topologie hybride** combine plusieurs topologies pour former un réseau pl
 
 La mise en réseau englobe différents types de réseaux, chacun répondant à des besoins et à des cas d'utilisation spécifiques. Voici quelques types de réseaux courants :
 
-### Réseau Peer-to-Peer (P2P)
+### Réseau pair à pair (P2P) {#réseau-peer-to-peer-p2p}
 
 Dans un **réseau pair à pair (P2P)**, les appareils se connectent directement les uns aux autres sans dépendre d'un serveur centralisé. Les réseaux P2P sont souvent utilisés pour le partage de fichiers, les applications collaboratives et les systèmes décentralisés.
 
@@ -146,7 +146,7 @@ Un **réseau de stockage (SAN)** est un réseau spécialisé conçu à des fins 
 
 Selon le relevé du laboratoire, la succursale atteint le concentrateur par le réseau sous-jacent. Le concentrateur désencapsule un paquet GRE d’essai et le transmet au sous-réseau de test. Les deux passerelles signalent l’absence d’association de sécurité IPsec pour ce trafic, alors que la politique exige le chiffrement IPsec.
 
-Consignez la réussite du transfert de test. L’exigence de chiffrement reste insatisfaite. Après la modification approuvée, vérifiez l’association, ses sélecteurs de trafic et l’évolution des compteurs de paquets protégés pendant le même test. GRE encapsule les paquets. Le chiffrement relève d’un mécanisme distinct.
+Consignez la réussite du transfert de test. L’exigence de chiffrement reste insatisfaite. Après la modification approuvée, vérifiez que l’association correspondante chiffre le trafic, contrôlez ses sélecteurs et comparez les compteurs de paquets protégés pendant le même test. GRE encapsule les paquets. Le chiffrement relève d’un mécanisme distinct.
 
 [En-tête GRE et charge utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associations de sécurité IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

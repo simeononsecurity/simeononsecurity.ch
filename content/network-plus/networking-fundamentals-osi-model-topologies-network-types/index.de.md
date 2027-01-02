@@ -72,7 +72,7 @@ In einer **vollvermaschten Topologie** ist jedes Gerät mit jedem anderen Gerät
 
 Bei einer **Teilvermaschung** haben nur ausgewählte Gerätepaare eine direkte Verbindung. Zeichne die vorhandenen Verbindungen ein und prüfe, welche Ausfälle das Netz verkraftet.
 
-### Stern/Hub-und-Speichen-Topologie
+### Sterntopologie mit zentralem Knoten {#sternhub-und-speichen-topologie}
 
 Bei einer **Sterntopologie** sind alle Geräte an einen zentralen Hub oder Switch angeschlossen. Der Hub fungiert als zentraler Verbindungspunkt und erleichtert die Kommunikation zwischen den Geräten. Diese Topologie ist einfach zu verwalten und bietet eine zentrale Steuerung, kann aber bei einem Ausfall des Hubs zu einem Single Point of Failure führen.
 
@@ -94,7 +94,7 @@ Eine **Hybridtopologie** kombiniert mehrere Topologien, um ein flexibleres und s
 
 Die Vernetzung umfasst verschiedene Netzwerktypen, die jeweils auf bestimmte Bedürfnisse und Anwendungsfälle zugeschnitten sind. Hier sind einige gängige Netzwerktypen:
 
-### Peer-to-Peer (P2P) Netzwerk
+### Netz mit gleichberechtigten Teilnehmern (P2P) {#peer-to-peer-p2p-netzwerk}
 
 In einem **Peer-to-Peer (P2P)-Netzwerk** verbinden sich Geräte direkt miteinander, ohne auf einen zentralen Server angewiesen zu sein. P2P-Netzwerke werden häufig für die gemeinsame Nutzung von Dateien, kollaborative Anwendungen und dezentrale Systeme verwendet.
 
@@ -146,7 +146,7 @@ Ein **Storage Area Network (SAN)** ist ein spezielles Netzwerk für Speicherzwec
 
 Laut Laborprotokoll erreicht die Zweigstelle den Hub über das zugrunde liegende Netz. Der Hub entkapselt ein GRE-Testpaket und leitet es an das Testsubnetz weiter. Beide Gateways melden für diesen Verkehr keine IPsec-Sicherheitsassoziation, obwohl die Richtlinie IPsec-Verschlüsselung verlangt.
 
-Dokumentiere die erfolgreiche Weiterleitung im Test. Die Verschlüsselungsanforderung bleibt offen. Prüfe nach der genehmigten Änderung bei demselben Test die Assoziation, ihre Verkehrsselektoren und die Änderung der Zähler für geschützte Pakete. GRE kapselt Pakete. Verschlüsselung ist eine separate Funktion.
+Dokumentiere die erfolgreiche Weiterleitung im Test. Die Verschlüsselungsanforderung bleibt offen. Prüfe nach der genehmigten Änderung bei demselben Test die Verschlüsselung der passenden Assoziation, ihre Verkehrsselektoren und die Zählerstände für geschützte Pakete. GRE kapselt Pakete. Verschlüsselung ist eine separate Funktion.
 
 [GRE-Kopf und Nutzdaten](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec-Sicherheitsassoziationen](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
@@ -178,7 +178,7 @@ Bearbeite den Fall anhand der vorgegebenen Protokolle ohne Simulator. Der virtue
 
 Vergleiche den Anschluss der virtuellen Netzwerkkarte der dritten Maschine mit ihrer freigegebenen Zuweisung zu `VLAN 20`. Prüfe nach der genehmigten Korrektur den Verkehr zwischen den vorgesehenen Maschinen. Bestätige, dass ein getrenntes System in `VLAN 30` sie weiterhin nicht erreicht. Der Pfad auf demselben Host benötigt hier keinen physischen Uplink. [NIST-Leitfaden zur Segmentierung virtueller Netze](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
-## Anbieter-Links
+## Verbindungen zum Netzanbieter {#anbieter-links}
 
 {{< youtube id="M2cJtZXJrpE" >}}
 
@@ -200,7 +200,7 @@ Das **Kabel**-Internet nutzt die gleichen Koaxialkabel, die auch für das Kabelf
 
 Eine **Mietleitung** ist eine dedizierte Punkt-zu-Punkt-Verbindung zwischen zwei Standorten. Sie bietet eine planbare Verbindung. Für vertraulichen Datenverkehr ist eine zusätzliche Verschlüsselung erforderlich.
 
-### Metro-Optisch
+### Optische Verbindungen im Stadtgebiet {#metro-optisch}
 
 **Metro-optische** Netze nutzen die Glasfasertechnologie, um Hochgeschwindigkeitsverbindungen innerhalb eines Ballungsgebiets bereitzustellen. Sie bieten eine hohe Bandbreite und niedrige Latenzzeiten, ideal für datenintensive Anwendungen.
 

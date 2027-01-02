@@ -72,7 +72,7 @@ In een **volledig vermaasde topologie** is elk apparaat verbonden met elk ander 
 
 In een **gedeeltelijk vermaasd netwerk** hebben alleen bepaalde apparaatparen een directe verbinding. Teken de bestaande verbindingen om te bepalen welke storingen het ontwerp opvangt.
 
-### Ster/Hub-en-Spaak Topologie
+### Stertopologie met een centraal knooppunt {#sterhub-en-spaak-topologie}
 
 In een **star topologie** zijn alle apparaten verbonden met een centrale hub of switch. De hub fungeert als centraal verbindingspunt en vergemakkelijkt de communicatie tussen apparaten. Deze topologie is eenvoudig te beheren en biedt gecentraliseerde controle, maar kan een enkelvoudig storingspunt creëren als de hub uitvalt.
 
@@ -94,7 +94,7 @@ Een **hybride topologie** combineert meerdere topologieën om een flexibeler en 
 
 Netwerken omvatten verschillende soorten netwerken, elk voor specifieke behoeften en gebruikssituaties. Hier zijn enkele veelvoorkomende netwerktypes:
 
-### Peer-to-Peer (P2P) netwerk
+### Netwerk met gelijkwaardige deelnemers (P2P) {#peer-to-peer-p2p-netwerk}
 
 In een **peer-to-peer (P2P) netwerk** maken apparaten rechtstreeks verbinding met elkaar zonder afhankelijk te zijn van een gecentraliseerde server. P2P-netwerken worden vaak gebruikt voor het delen van bestanden, samenwerkingstoepassingen en gedecentraliseerde systemen.
 
@@ -146,7 +146,7 @@ Een **storage area network (SAN)** is een gespecialiseerd netwerk dat ontworpen 
 
 In het labverslag bereikt het filiaal de hub via het onderliggende netwerk. De hub verwijdert de GRE-inkapseling van een testpakket en stuurt het door naar het testsubnet. Beide gateways melden voor dit verkeer geen IPsec-beveiligingsassociatie, terwijl het beleid IPsec-versleuteling vereist.
 
-Leg de geslaagde doorsturing van het testpakket vast. De versleutelingseis is nog open. Controleer na de goedgekeurde wijziging tijdens dezelfde test de associatie, de verkeersselectors en de verandering in de tellers van beveiligde pakketten. GRE zorgt voor inkapseling. Versleuteling vereist een afzonderlijk mechanisme.
+Leg de geslaagde doorsturing van het testpakket vast. De versleutelingseis is nog open. Controleer na de goedgekeurde wijziging tijdens dezelfde test of de bijbehorende associatie versleutelt, welke verkeersselectors gelden en hoe de tellers van beveiligde pakketten veranderen. GRE zorgt voor inkapseling. Versleuteling vereist een afzonderlijk mechanisme.
 
 [GRE-header en payload](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec-beveiligingsassociaties](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
@@ -178,7 +178,7 @@ Gebruik deze gegevens voor een oefening zonder simulator. De virtuele switch in 
 
 Vergelijk de aansluiting van de virtuele netwerkinterface van de derde machine met haar goedgekeurde toewijzing aan `VLAN 20`. Controleer na een goedgekeurde correctie of de bedoelde machines communiceren en of een apart systeem in `VLAN 30` nog steeds geïsoleerd is. Op dezelfde host werkt dit pad zonder fysieke uplink. [NIST-richtlijn voor de segmentatie van virtuele netwerken](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
-## Provider koppelingen
+## Aansluitingen op het netwerk van de aanbieder {#provider-koppelingen}
 
 {{< youtube id="M2cJtZXJrpE" >}}
 
@@ -200,7 +200,7 @@ Providerlinks verwijzen naar de verschillende soorten connectiviteitsopties die 
 
 Een **huurlijn** is een speciale punt-tot-puntverbinding tussen twee locaties. Ze biedt voorspelbare connectiviteit. Versleutel vertrouwelijk verkeer over die verbinding.
 
-### Metro-optisch
+### Optische verbindingen in stedelijke gebieden {#metro-optisch}
 
 **Metro-optische** netwerken gebruiken optische vezeltechnologie om hogesnelheidsconnectiviteit binnen een grootstedelijk gebied te bieden. Ze bieden een hoge bandbreedte en een lage latentie, ideaal voor data-intensieve toepassingen.
 

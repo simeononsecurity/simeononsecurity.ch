@@ -68,7 +68,7 @@ A topologia descreve a disposição física ou lógica dos equipamentos e suas l
 
 Em uma **malha completa**, cada nó tem um enlace direto a todos os outros. Em uma **malha parcial**, apenas alguns pares têm enlaces diretos. Caminhos redundantes ajudam na disponibilidade e exigem mais configuração. Desenhe os enlaces antes de avaliar o efeito de uma falha.
 
-### Estrela e hub-and-spoke
+### Topologia em estrela com nó central {#estrela-e-hub-and-spoke}
 
 Em uma **estrela**, todos os equipamentos se ligam a um ponto central, como um switch. Essa disposição facilita a administração, mas uma falha no ponto central derruba os enlaces que dependem dele.
 
@@ -142,7 +142,7 @@ O **mGRE** encapsula pacotes e permite usar uma interface de túnel para vários
 
 No registro de laboratório, a filial alcança o concentrador pela rede subjacente. O concentrador desencapsula um pacote GRE de teste e o encaminha à sub-rede de testes. Os dois gateways informam que não há associação de segurança IPsec para esse tráfego, embora a política exija criptografia IPsec.
 
-Registre que o encaminhamento de teste funcionou. O requisito de criptografia continua pendente. Após a mudança aprovada, verifique a associação, os seletores de tráfego e a variação dos contadores de pacotes protegidos durante o mesmo teste. GRE encapsula pacotes. A criptografia exige um mecanismo separado.
+Registre que o encaminhamento de teste funcionou. O requisito de criptografia continua pendente. Após a mudança aprovada, confirme a criptografia na associação correspondente, verifique os seletores de tráfego e compare os contadores de pacotes protegidos durante o mesmo teste. GRE encapsula pacotes. A criptografia exige um mecanismo separado.
 
 [Cabeçalho GRE e carga útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associações de segurança IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

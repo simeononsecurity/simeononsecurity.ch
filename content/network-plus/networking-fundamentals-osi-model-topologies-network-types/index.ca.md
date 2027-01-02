@@ -142,7 +142,7 @@ L’**mGRE** encapsula paquets i permet que una interfície de túnel serveixi d
 
 En un registre del laboratori, la seu arriba al concentrador per la xarxa subjacent. El concentrador desencapsula un paquet GRE de prova i el reenvia a la subxarxa de proves. Les dues passarel·les indiquen que el trànsit no té cap associació de seguretat IPsec, tot i que la política exigeix xifratge.
 
-Registra el reenviament correcte del paquet de prova. El requisit de xifratge queda pendent. Després del canvi aprovat, comprova l’associació, els selectors de trànsit i la variació dels comptadors de paquets protegits amb la mateixa prova. GRE aporta encapsulació. El xifratge requereix un mecanisme separat.
+Registra el reenviament correcte del paquet de prova. El requisit de xifratge queda pendent. Després del canvi aprovat, comprova que l’associació corresponent aplica xifratge, revisa els selectors de trànsit i compara els comptadors de paquets protegits amb la mateixa prova. GRE aporta encapsulació. El xifratge requereix un mecanisme separat.
 
 [Capçalera GRE i càrrega útil](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associacions de seguretat IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

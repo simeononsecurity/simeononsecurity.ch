@@ -72,7 +72,7 @@ In una **topologia a maglia completa**, ogni dispositivo è collegato a ogni alt
 
 Una maglia completa collega ogni coppia di dispositivi. Una **maglia parziale** offre collegamenti diretti solo tra alcuni dispositivi. Prima di stimare la tolleranza ai guasti, disegna i collegamenti effettivi e verifica quali percorsi alternativi restano disponibili.
 
-### Topologia Star/Hub-and-Spoke
+### Topologia a stella con nodo centrale {#topologia-starhub-and-spoke}
 
 In una topologia **stellare**, tutti i dispositivi sono collegati a un hub o switch centrale. L'hub funge da punto di connessione centrale, facilitando la comunicazione tra i dispositivi. Questa topologia è facile da gestire e fornisce un controllo centralizzato, ma può creare un singolo punto di guasto se l'hub si guasta.
 
@@ -94,7 +94,7 @@ Una **topologia ibrida** combina più topologie per formare una rete più flessi
 
 Le reti comprendono vari tipi di reti, ognuna delle quali risponde a esigenze e casi d'uso specifici. Ecco alcuni tipi di rete comuni:
 
-### Rete Peer-to-Peer (P2P)
+### Rete tra nodi paritari (P2P) {#rete-peer-to-peer-p2p}
 
 In una rete **peer-to-peer (P2P)**, i dispositivi si connettono direttamente tra loro senza affidarsi a un server centralizzato. Le reti P2P sono spesso utilizzate per la condivisione di file, applicazioni collaborative e sistemi decentralizzati.
 
@@ -146,7 +146,7 @@ Il **Multipoint Generic Routing Encapsulation (mGRE)** è una tecnica utilizzata
 
 Nel registro del laboratorio, la sede raggiunge il concentratore attraverso la rete sottostante. Il concentratore decapsula un pacchetto GRE di prova e lo inoltra alla sottorete di test. Nessuno dei due gateway segnala un’associazione di sicurezza IPsec per quel traffico, benché la policy richieda la cifratura IPsec.
 
-Registra l’inoltro riuscito della prova. Il requisito di cifratura resta insoddisfatto. Dopo la modifica approvata, controlla l’associazione, i suoi selettori di traffico e la variazione dei contatori dei pacchetti protetti durante la stessa prova. GRE incapsula i pacchetti. La cifratura richiede un meccanismo separato.
+Registra l’inoltro riuscito della prova. Il requisito di cifratura resta insoddisfatto. Dopo la modifica approvata, verifica la cifratura sull’associazione corrispondente, controlla i selettori di traffico e confronta i contatori dei pacchetti protetti durante la stessa prova. GRE incapsula i pacchetti. La cifratura richiede un meccanismo separato.
 
 [Intestazione GRE e carico utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Associazioni di sicurezza IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
@@ -178,7 +178,7 @@ Analizza questi registri senza eseguire un simulatore. Lo switch virtuale del la
 
 Confronta il collegamento dell’interfaccia virtuale della terza macchina con l’assegnazione approvata a `VLAN 20`. Dopo una correzione approvata, controlla che le macchine previste comunichino e che un altro dispositivo in `VLAN 30` resti isolato. In questo laboratorio il percorso sullo stesso host funziona senza uplink fisico. [Guida NIST alla segmentazione delle reti virtuali](https://csrc.nist.gov/pubs/sp/800/125/b/final)
 
-## Link al provider
+## Collegamenti alla rete dell’operatore {#link-al-provider}
 
 {{< youtube id="M2cJtZXJrpE" >}}
 
@@ -200,7 +200,7 @@ La **Digital Subscriber Line (DSL)** è una tecnologia che fornisce accesso a In
 
 Una **linea affittata** è un collegamento punto-punto dedicato tra due sedi. Offre connettività prevedibile. Cifra il traffico riservato che attraversa il collegamento.
 
-### Metro-ottica
+### Collegamenti ottici metropolitani {#metro-ottica}
 
 Le reti **metro-ottiche** utilizzano la tecnologia della fibra ottica per fornire connettività ad alta velocità all'interno di un'area metropolitana. Offrono un'elevata larghezza di banda e una bassa latenza, ideali per le applicazioni ad alta intensità di dati.
 

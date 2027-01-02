@@ -142,7 +142,7 @@ A **storage area network (SAN)** is a specialized network designed for storage p
 
 In a supplied lab record, the branch reaches the hub across the underlying network. The hub decapsulates a GRE test packet and forwards it to the test subnet. Both gateways report no IPsec security association for that traffic, although policy requires IPsec encryption.
 
-Record successful forwarding for the test. The encryption requirement is unmet. After the approved change, check the association, its traffic selectors, and the change in protected-packet counters during the same test. GRE provides encapsulation. It leaves encryption to a separate mechanism.
+Record successful forwarding for the test. The encryption requirement is unmet. After the approved change, verify encryption on the matching association, check its traffic selectors, and compare the protected-packet counters during the same test. GRE provides encapsulation. It leaves encryption to a separate mechanism.
 
 [GRE header and payload](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [IPsec security associations](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

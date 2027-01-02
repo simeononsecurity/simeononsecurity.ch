@@ -94,7 +94,7 @@ O **topologie hibridă** combină mai multe topologii pentru a forma o rețea ma
 
 Rețelele cuprind diferite tipuri de rețele, fiecare dintre ele răspunzând unor nevoi și cazuri de utilizare specifice. Iată câteva tipuri comune de rețele:
 
-### Rețeaua peer-to-Peer (P2P)
+### Rețea între noduri cu roluri egale (P2P) {#rețeaua-peer-to-peer-p2p}
 
 Într-o **rețea peer-to-peer (P2P)**, dispozitivele se conectează direct între ele fără a se baza pe un server centralizat. Rețelele P2P sunt adesea utilizate pentru partajarea fișierelor, aplicații colaborative și sisteme descentralizate.
 
@@ -146,7 +146,7 @@ O **rețea de stocare (SAN)** este o rețea specializată concepută în scopuri
 
 În înregistrarea laboratorului, sucursala ajunge la nodul central prin rețeaua de bază. Nodul central decapsulează un pachet GRE de test și îl trimite către subrețeaua de test. Ambele porți de acces raportează lipsa unei asocieri de securitate IPsec pentru acel trafic, deși politica cere criptare IPsec.
 
-Înregistrează retransmiterea reușită a pachetului de test. Cerința de criptare rămâne neîndeplinită. După schimbarea aprobată, verifică asocierea, selectorii de trafic și variația contoarelor de pachete protejate în același test. GRE asigură încapsularea. Criptarea necesită un mecanism separat.
+Înregistrează retransmiterea reușită a pachetului de test. Cerința de criptare rămâne neîndeplinită. După schimbarea aprobată, confirmă criptarea în asocierea corespunzătoare, verifică selectorii de trafic și compară contoarele de pachete protejate în același test. GRE asigură încapsularea. Criptarea necesită un mecanism separat.
 
 [Antetul GRE și datele utile](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asocieri de securitate IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 

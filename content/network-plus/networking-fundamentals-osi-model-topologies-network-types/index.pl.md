@@ -94,7 +94,7 @@ W ** topologii pierścienia**, urządzenia są połączone w okrągły łańcuch
 
 Sieć obejmuje różne typy sieci, z których każda zaspokaja określone potrzeby i przypadki użycia. Oto kilka popularnych typów sieci:
 
-### Sieć peer-to-peer (P2P)
+### Sieć równorzędna (P2P) {#sieć-peer-to-peer-p2p}
 
 W **sieci peer-to-peer (P2P)**, urządzenia łączą się ze sobą bezpośrednio, bez polegania na scentralizowanym serwerze. Sieci P2P są często wykorzystywane do udostępniania plików, aplikacji do współpracy i systemów zdecentralizowanych.
 
@@ -146,7 +146,7 @@ Sieć **klient-serwer** obejmuje klientów, którzy żądają usług lub zasobó
 
 Według zapisu z laboratorium oddział osiąga węzeł centralny przez sieć bazową. Węzeł usuwa enkapsulację GRE z pakietu testowego i przekazuje go do podsieci testowej. Obie bramy zgłaszają brak asocjacji bezpieczeństwa IPsec dla tego ruchu, choć polityka wymaga szyfrowania IPsec.
 
-Zapisz, że przekazanie pakietu testowego się powiodło. Wymóg szyfrowania pozostaje niespełniony. Po zatwierdzonej zmianie sprawdź asocjację, selektory ruchu i zmiany liczników chronionych pakietów podczas tego samego testu. GRE zapewnia enkapsulację. Szyfrowanie wymaga oddzielnego mechanizmu.
+Zapisz, że przekazanie pakietu testowego się powiodło. Wymóg szyfrowania pozostaje niespełniony. Po zatwierdzonej zmianie sprawdź szyfrowanie w odpowiedniej asocjacji oraz selektory ruchu i porównaj liczniki chronionych pakietów podczas tego samego testu. GRE zapewnia enkapsulację. Szyfrowanie wymaga oddzielnego mechanizmu.
 
 [Nagłówek GRE i ładunek](https://www.rfc-editor.org/rfc/rfc2784.html#section-2) · [Asocjacje bezpieczeństwa IPsec](https://www.rfc-editor.org/rfc/rfc4301.html#section-4.1)
 
