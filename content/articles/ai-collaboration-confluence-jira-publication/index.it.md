@@ -194,7 +194,7 @@ Le etichette sono illustrative e non costituiscono prove di un tenant. Il regist
 
 **Non ripetere alla cieca l'intera sequenza.** Ripetere un passaggio già completato crea revisioni aggiuntive e rischia di sovrascrivere modifiche indipendenti. Riprendi dallo stato verificato. Se la fonte non è accessibile, scegli `Hold` invece di basarti sul vecchio registro.
 
-### Sospendi una scrittura dall’esito incerto dopo un timeout {#hold-an-unresolved-write}
+### Sospendi la scrittura se scade il tempo di attesa e l’esito è incerto {#hold-an-unresolved-write}
 
 Chi pubblica invia la modifica approvata a trenta giorni per `REQ-17` partendo da `v4`. La richiesta scade. La prima lettura mostra ancora `v4` e sette giorni. Registra lo stato visibile in quel momento.
 

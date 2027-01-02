@@ -194,7 +194,7 @@ Die obigen Bezeichnungen sind Beispiele und keine Mandantennachweise. Dein Proto
 
 **Spiele nicht blind die ganze Abfolge erneut ab.** Ein bereits abgeschlossener Schritt erzeugt zusätzliche Revisionen und kann nicht zusammenhängende Änderungen überschreiben. Setze bei einem verifizierten Zustand fort. Ist die Quelle nicht erreichbar, wähle `Hold`, statt aus dem alten Protokoll zu raten.
 
-### Einen ungeklärten Schreibvorgang nach einem Timeout anhalten {#hold-an-unresolved-write}
+### Einen ungeklärten Schreibvorgang nach einer Zeitüberschreitung anhalten {#hold-an-unresolved-write}
 
 Eine autorisierte Person sendet die freigegebene Änderung auf dreißig Tage für `REQ-17` auf Basis von `v4`. Die Anfrage endet wegen Zeitüberschreitung. Die erste Abfrage zeigt weiterhin `v4` und sieben Tage. Sie erfasst den sichtbaren Stand zu diesem Zeitpunkt.
 
