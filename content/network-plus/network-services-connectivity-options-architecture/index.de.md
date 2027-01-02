@@ -36,11 +36,11 @@ Eine DHCP-Reservierung bindet eine Adresse an eine Clientkennung. Ein Drucker mi
 
 Bei der dynamischen Zuweisung hingegen werden verfügbare IP-Adressen aus dem DHCP-Bereich an Geräte vergeben, die eine Netzwerkverbindung anfordern. Die dynamische Zuweisung ist nützlich für Geräte, die keine feste IP-Adresse benötigen.
 
-### Lease Time und Bereichsoptionen
+### Gültigkeitsdauer und Optionen des DHCP-Adressbereichs {#lease-time-und-bereichsoptionen}
 
 Wenn ein Gerät eine IP-Adresse von einem DHCP-Server abruft, geschieht dies für einen bestimmten Zeitraum, der Lease Time genannt wird. Die Lease Time kann an die Anforderungen der Netzwerkumgebung angepasst werden. Außerdem können DHCP-Bereichsoptionen konfiguriert werden, um den Geräten zusätzliche Parameter wie DNS-Serveradressen und Standard-Gateways zur Verfügung zu stellen.
 
-### DHCP-Relay und IP-Helper/UDP-Weiterleitung
+### DHCP-Anfragen über Subnetzgrenzen weiterleiten {#dhcp-relay-und-ip-helperudp-weiterleitung}
 
 Ein DHCP-Relay leitet Nachrichten zwischen Clients und Servern in verschiedenen Subnetzen weiter. In einer einfachen IPv4-Umgebung wählt der Server anhand der Relay-Adresse `giaddr` das Clientsubnetz und den Adresspool. Vergleichen Sie die empfangene Adresse und den ausgewählten Bereich, um Relayfehler von Poolproblemen zu unterscheiden. [RFC 2131, Abschnitt 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
@@ -72,11 +72,11 @@ DNS kann in internes und externes DNS eingeteilt werden. Das interne DNS kümmer
 
 Zonentransfers sind Mechanismen, die zur Replikation von DNS-Zonendaten zwischen autoritativen Namensservern verwendet werden. Diese Übertragungen gewährleisten konsistente und aktuelle Informationen über mehrere DNS-Server hinweg.
 
-### DNS-Zwischenspeicherung und Time to Live (TTL)
+### Gültigkeitsdauer zwischengespeicherter DNS-Antworten (TTL) {#dns-zwischenspeicherung-und-time-to-live-ttl}
 
 DNS-Caches speichern Antworten, um wiederholte Abfragen zu vermeiden. Die TTL begrenzt die gewöhnliche Wiederverwendung einer Antwort. Fragen Sie bei Änderungen autoritative Server und rekursive Resolver getrennt ab.
 
-### Reverse DNS und rekursiver Lookup
+### Rückwärtsauflösung und rekursive DNS-Abfragen {#reverse-dns-und-rekursiver-lookup}
 
 Reverse DNS, auch bekannt als Reverse Lookup, ist der Prozess der Auflösung einer IP-Adresse in den entsprechenden Domainnamen. Rekursives Lookup bezieht sich auf den DNS-Abfrageprozess, bei dem ein DNS-Resolver die DNS-Hierarchie durchläuft, um die IP-Adresse zu ermitteln, die einem bestimmten Domänennamen zugeordnet ist.
 

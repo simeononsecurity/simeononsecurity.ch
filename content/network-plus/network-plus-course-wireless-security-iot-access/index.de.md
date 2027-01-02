@@ -40,7 +40,7 @@ Ein **vorab geteilter Schlüssel** (PSK) ist ein gemeinsames Geheimnis für den 
 
 EAP stellt ein Rahmenwerk für Authentifizierungsverfahren wie EAP-TLS, EAP-TTLS und PEAP bereit. Mit der passenden Methode und Konfiguration lassen sich einzelne Identitäten prüfen und Anmeldedaten besser schützen.
 
-## Geofencing und Anmeldeportale einordnen
+## Standortbezogene Zugangsregeln und Anmeldeportale {#geofencing-und-anmeldeportale-einordnen}
 
 Beim Geofencing begrenzt eine virtuelle Grenze den zulässigen Standort von Geräten. Eine standortabhängige Richtlinie ist sinnvoll, wenn der Zugriff nur in einem bestimmten Bereich erlaubt sein soll.
 

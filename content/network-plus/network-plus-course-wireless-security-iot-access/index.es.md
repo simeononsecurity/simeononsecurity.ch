@@ -36,13 +36,13 @@ Es importante realizar un **estudio del sitio** y analizar los requisitos de cob
 
 Otro aspecto importante es el aislamiento de las redes de invitados. Las redes de invitados proporcionan acceso a Internet a los visitantes, aislándolos de la red principal. Esto impide el acceso no autorizado a recursos sensibles y protege la integridad de la red principal.
 
-## Entender las Claves Precompartidas (PSKs) y EAP (Protocolo de Autenticación Extensible)
+## Claves precompartidas (PSK) y métodos de autenticación EAP {#entender-las-claves-precompartidas-psks-y-eap-protocolo-de-autenticación-extensible}
 
 Cuando se trata de proteger redes inalámbricas, es esencial entender las **claves compartidas** (PSKs) y el **EAP** (Protocolo de Autenticación Extensible). Las PSK son contraseñas compartidas entre el punto de acceso inalámbrico y los dispositivos cliente. Se utilizan para establecer una conexión segura y evitar accesos no autorizados.
 
 Por otro lado, EAP es un marco de autenticación que proporciona un mecanismo de autenticación más robusto y escalable. Ofrece varios métodos, como EAP-TLS, EAP-TTLS y PEAP, que permiten una autenticación más fuerte y protección contra escuchas y accesos no autorizados.
 
-## Exploración de Geofencing y portal cautivo para mejorar la seguridad inalámbrica {#exploración-de-geofencing-y-captive-portal-para-mejorar-la-seguridad-inalámbrica}
+## Reglas de acceso según la ubicación y portal cautivo {#exploración-de-geofencing-y-captive-portal-para-mejorar-la-seguridad-inalámbrica}
 
 Geofencing y portal cautivo son técnicas avanzadas que pueden mejorar aún más la seguridad inalámbrica. La geovalla consiste en definir límites virtuales y restringir el acceso a la red en función de la ubicación geográfica de los dispositivos. Esto es particularmente útil en escenarios en los que la red sólo debe ser accesible dentro de un área física específica.
 

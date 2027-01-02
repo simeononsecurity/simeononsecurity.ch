@@ -36,13 +36,13 @@ Ważne jest, aby przeprowadzić **ankietę lokalizacji** i przeanalizować wymag
 
 Innym ważnym aspektem jest izolacja sieci dla gości. Sieci gościnne zapewniają dostęp do Internetu odwiedzającym, jednocześnie izolując ich od sieci głównej. Zapobiega to nieautoryzowanemu dostępowi do wrażliwych zasobów i chroni integralność sieci głównej.
 
-## Zrozumienie kluczy wstępnych (PSK) i protokołu EAP (Extensible Authentication Protocol)
+## Klucze współdzielone (PSK) i metody uwierzytelniania EAP {#zrozumienie-kluczy-wstępnych-psk-i-protokołu-eap-extensible-authentication-protocol}
 
 Jeśli chodzi o zabezpieczanie sieci bezprzewodowych, zrozumienie **kluczy współdzielonych** (PSK) i **EAP** (Extensible Authentication Protocol) jest niezbędne. PSK to hasła współdzielone między bezprzewodowym punktem dostępowym a urządzeniami klienckimi. Są one używane do ustanowienia bezpiecznego połączenia i zapobiegania nieautoryzowanemu dostępowi.
 
 Z drugiej strony, EAP jest strukturą uwierzytelniania, która zapewnia bardziej niezawodny i skalowalny mechanizm uwierzytelniania. Oferuje różne metody, takie jak EAP-TLS, EAP-TTLS i PEAP, które umożliwiają silniejsze uwierzytelnianie i ochronę przed podsłuchem i nieautoryzowanym dostępem.
 
-## Geofencing i portal dostępu w sieci bezprzewodowej {#odkrywanie-geofencing-i-captive-portal-w-celu-zwiększenia-bezpieczeństwa-sieci-bezprzewodowej}
+## Zasady dostępu zależne od lokalizacji i portal sieci bezprzewodowej {#odkrywanie-geofencing-i-captive-portal-w-celu-zwiększenia-bezpieczeństwa-sieci-bezprzewodowej}
 
 Geofencing i portal dostępu to zaawansowane techniki, które mogą dodatkowo zwiększyć bezpieczeństwo sieci bezprzewodowej. Geofencing obejmuje definiowanie wirtualnych granic i ograniczanie dostępu do sieci w oparciu o lokalizację geograficzną urządzeń. Jest to szczególnie przydatne w scenariuszach, w których sieć powinna być dostępna tylko w określonym obszarze fizycznym.
 

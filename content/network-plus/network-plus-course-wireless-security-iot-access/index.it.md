@@ -36,13 +36,13 @@ L'impostazione di livelli di potenza adeguati per le reti wireless è fondamenta
 
 Un altro aspetto importante è l'isolamento delle reti guest. Le reti guest forniscono l'accesso a Internet ai visitatori, isolandoli dalla rete principale. Ciò impedisce l'accesso non autorizzato a risorse sensibili e protegge l'integrità della rete principale.
 
-## Comprendere le chiavi preshared (PSK) e EAP (Extensible Authentication Protocol)
+## Chiavi precondivise (PSK) e metodi di autenticazione EAP {#comprendere-le-chiavi-preshared-psk-e-eap-extensible-authentication-protocol}
 
 Quando si tratta di proteggere le reti wireless, è essenziale comprendere le **chiavi condivise** (PSK) e l'**EAP** (Extensible Authentication Protocol). Le PSK sono password condivise tra il punto di accesso wireless e i dispositivi client. Vengono utilizzate per stabilire una connessione sicura e impedire l'accesso non autorizzato.
 
 D'altra parte, EAP è un framework di autenticazione che fornisce un meccanismo di autenticazione più robusto e scalabile. Offre vari metodi come EAP-TLS, EAP-TTLS e PEAP, che consentono un'autenticazione più forte e una protezione contro le intercettazioni e gli accessi non autorizzati.
 
-## Esplorazione di Geofencing e portale di accesso per una maggiore sicurezza wireless {#esplorazione-di-geofencing-e-captive-portal-per-una-maggiore-sicurezza-wireless}
+## Regole di accesso basate sulla posizione e portali di accesso {#esplorazione-di-geofencing-e-captive-portal-per-una-maggiore-sicurezza-wireless}
 
 Il geofencing e il portale di accesso sono tecniche avanzate che possono migliorare ulteriormente la sicurezza wireless. Il geofencing consiste nel definire confini virtuali e limitare l'accesso alla rete in base alla posizione geografica dei dispositivi. Questo è particolarmente utile negli scenari in cui la rete deve essere accessibile solo all'interno di una specifica area fisica.
 

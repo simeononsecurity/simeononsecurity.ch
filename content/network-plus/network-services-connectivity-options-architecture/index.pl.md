@@ -40,7 +40,7 @@ Z drugiej strony, dynamiczne przypisywanie polega na przydzielaniu dostępnych a
 
 Gdy urządzenie uzyskuje adres IP z serwera DHCP, robi to na określony czas zwany czasem dzierżawy. Czas dzierżawy można dostosować do wymagań środowiska sieciowego. Ponadto opcje zakresu DHCP można skonfigurować w celu zapewnienia urządzeniom dodatkowych parametrów, takich jak adresy serwerów DNS i domyślne bramy.
 
-### Przekaźnik DHCP i IP Helper/UDP Forwarding
+### Przekazywanie żądań DHCP między podsieciami {#przekaźnik-dhcp-i-ip-helperudp-forwarding}
 
 Przekaźnik DHCP przekazuje komunikaty między klientami i serwerami w różnych podsieciach. W prostym wdrożeniu IPv4 serwer dobiera podsieć klienta i pulę na podstawie adresu przekaźnika w polu `giaddr`. Porównaj to pole z wybranym zakresem, aby odróżnić błąd przekaźnika od problemu z pulą. [RFC 2131, sekcja 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 

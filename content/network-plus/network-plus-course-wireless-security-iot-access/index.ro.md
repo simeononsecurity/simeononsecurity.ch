@@ -36,13 +36,13 @@ Este important să efectuați un **sondaj al site-ului** și să analizați ceri
 
 Un alt aspect important este izolarea rețelei de oaspeți. Rețelele pentru oaspeți oferă acces la internet vizitatorilor, izolându-i în același timp de rețeaua principală. Acest lucru previne accesul neautorizat la resurse sensibile și protejează integritatea rețelei principale.
 
-## Înțelegerea cheilor partajate (Preshared Keys - PSK) și a protocolului EAP (Extensible Authentication Protocol)
+## Chei partajate în prealabil (PSK) și metode de autentificare EAP {#înțelegerea-cheilor-partajate-preshared-keys---psk-și-a-protocolului-eap-extensible-authentication-protocol}
 
 Când vine vorba de securizarea rețelelor fără fir, înțelegerea **cheie partajate** (PSK) și **EAP** (Extensible Authentication Protocol) este esențială. PSK-urile sunt parolele partajate între punctul de acces wireless și dispozitivele client. Ele sunt utilizate pentru a stabili o conexiune sigură și pentru a preveni accesul neautorizat.
 
 Pe de altă parte, EAP este un cadru de autentificare care oferă un mecanism de autentificare mai robust și mai scalabil. Acesta oferă diverse metode, cum ar fi EAP-TLS, EAP-TTLS și PEAP, care permit o autentificare mai puternică și protecție împotriva ascultării și accesului neautorizat.
 
-## Explorarea geofencing-ului și a portalului captiv pentru o securitate wireless îmbunătățită
+## Reguli de acces în funcție de locație și portaluri captive {#explorarea-geofencing-ului-și-a-portalului-captiv-pentru-o-securitate-wireless-îmbunătățită}
 
 Geofencing și portalul captiv sunt tehnici avansate care pot îmbunătăți și mai mult securitatea wireless. Geofencing presupune definirea unor limite virtuale și restricționarea accesului la rețea pe baza locației geografice a dispozitivelor. Acest lucru este deosebit de util în scenariile în care rețeaua ar trebui să fie accesibilă doar într-o anumită zonă fizică.
 

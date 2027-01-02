@@ -18,7 +18,7 @@ coverCaption: "Ontgrendel de kracht van veilige draadloze netwerken en IoT-toega
 
 Draadloze netwerken zijn een integraal onderdeel van ons leven geworden, ze bieden handige connectiviteit en maken het Internet of Things (IoT) mogelijk. Met de toenemende prevalentie van draadloze technologie is het echter van het grootste belang om te zorgen voor **draadloze beveiliging**. In dit artikel bespreken we de belangrijkste overwegingen voor het beveiligen van draadloze netwerken en het beheren van IoT-toegang.
 
-## MAC-filtering en juiste plaatsing van antennes implementeren
+## Toegang beperken op MAC-adres en antennes plaatsen {#mac-filtering-en-juiste-plaatsing-van-antennes-implementeren}
 
 **MAC-filtering** staat verbindingen toe of weigert ze op basis van een lijst met adressen. De lijst helpt bij inventarisatie en eenvoudige toegangsregels. Een zichtbaar MAC-adres valt na te bootsen. Gebruik voor een persoonlijk netwerk **WPA3 of WPA2** met een sterke wachtzin. Kies **zakelijke authenticatie** voor beheerde gebruikers. Bepaal de dekking met de antenneplaatsing en controleer authenticatie apart. Zie de [beveiligingsrichtlijnen van Wi-Fi Alliance](https://www.wi-fi.org/beacon/the-beacon/whats-new-in-wi-fi-security).
 
@@ -36,13 +36,13 @@ Het is belangrijk om een **site survey** uit te voeren en de dekkingsvereisten t
 
 Een ander belangrijk aspect is de isolatie van gastnetwerken. Gastnetwerken bieden internettoegang aan bezoekers terwijl ze geïsoleerd worden van het hoofdnetwerk. Dit voorkomt ongeoorloofde toegang tot gevoelige bronnen en beschermt de integriteit van het primaire netwerk.
 
-## Inzicht in Preshared Keys (PSK's) en EAP (Extensible Authentication Protocol)
+## Vooraf gedeelde sleutels (PSK) en authenticatiemethoden met EAP {#inzicht-in-preshared-keys-psks-en-eap-extensible-authentication-protocol}
 
 Als het aankomt op het beveiligen van draadloze netwerken, is het essentieel om **preshared keys** (PSK's) en **EAP** (Extensible Authentication Protocol) te begrijpen. PSK's zijn wachtwoorden die gedeeld worden tussen het draadloze toegangspunt en clientapparaten. Ze worden gebruikt om een beveiligde verbinding op te zetten en ongeautoriseerde toegang te voorkomen.
 
 Aan de andere kant is EAP een authenticatieraamwerk dat een robuuster en schaalbaar authenticatiemechanisme biedt. Het biedt verschillende methoden zoals EAP-TLS, EAP-TTLS en PEAP, die sterkere authenticatie en bescherming tegen afluisteren en onbevoegde toegang mogelijk maken.
 
-## Verkennen van Geofencing en aanmeldportaal voor verbeterde draadloze beveiliging {#verkennen-van-geofencing-en-captive-portal-voor-verbeterde-draadloze-beveiliging}
+## Locatiegebonden toegangsregels en het aanmeldportaal {#verkennen-van-geofencing-en-captive-portal-voor-verbeterde-draadloze-beveiliging}
 
 Geofencing en aanmeldportaal zijn geavanceerde technieken die de draadloze beveiliging verder kunnen verbeteren. Geofencing omvat het definiëren van virtuele grenzen en het beperken van netwerktoegang op basis van de geografische locatie van apparaten. Dit is vooral nuttig in scenario's waar het netwerk alleen toegankelijk mag zijn binnen een specifiek fysiek gebied.
 

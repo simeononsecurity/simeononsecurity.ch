@@ -40,7 +40,7 @@ Aan de andere kant worden bij dynamische toewijzing beschikbare IP-adressen uit 
 
 Wanneer een apparaat een IP-adres van een DHCP-server krijgt, doet het dit voor een specifieke periode die de leasetijd wordt genoemd. Leasetijden kunnen aangepast worden om aan de vereisten van de netwerkomgeving te voldoen. Daarnaast kunnen DHCP scope opties geconfigureerd worden om bijkomende parameters, zoals DNS serveradressen en standaard gateways, aan de apparaten te geven.
 
-### DHCP Relay en IP Helper/UDP doorsturen
+### DHCP-verzoeken tussen subnetten doorsturen {#dhcp-relay-en-ip-helperudp-doorsturen}
 
 Een DHCP-relay stuurt berichten door tussen clients en servers in verschillende subnetten. In een eenvoudige IPv4-opzet gebruikt de server het relay-adres `giaddr` om het clientsubnet en de pool te bepalen. Vergelijk dit veld met het gekozen bereik om relayfouten van poolproblemen te onderscheiden. [RFC 2131, paragraaf 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
@@ -72,7 +72,7 @@ DNS kan worden onderverdeeld in intern en extern DNS. Intern DNS zorgt voor naam
 
 Zoneoverdrachten zijn mechanismen die worden gebruikt om DNS-zonegegevens te repliceren tussen gezaghebbende naamservers. Deze overdrachten zorgen voor consistente en bijgewerkte informatie op meerdere DNS-servers.
 
-### DNS-caching en tijd tot leven (TTL)
+### Bewaartijd van DNS-antwoorden (TTL) {#dns-caching-en-tijd-tot-leven-ttl}
 
 DNS-caches bewaren antwoorden om herhaalde aanvragen te beperken. De TTL bepaalt hoe lang een antwoord bij normaal gebruik opnieuw mag worden gebruikt. Vergelijk na een wijziging de gezaghebbende antwoorden met die van de recursieve resolver.
 

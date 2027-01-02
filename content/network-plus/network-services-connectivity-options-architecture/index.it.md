@@ -40,7 +40,7 @@ L'assegnazione dinamica, invece, prevede l'assegnazione degli indirizzi IP dispo
 
 Quando un dispositivo ottiene un indirizzo IP da un server DHCP, lo fa per un periodo specifico chiamato tempo di locazione. I tempi di locazione possono essere personalizzati per soddisfare i requisiti dell'ambiente di rete. Inoltre, le opzioni di ambito DHCP possono essere configurate per fornire ai dispositivi parametri aggiuntivi, come gli indirizzi dei server DNS e i gateway predefiniti.
 
-### Relay DHCP e IP Helper/Inoltro UDP
+### Inoltro delle richieste DHCP tra sottoreti {#relay-dhcp-e-ip-helperinoltro-udp}
 
 Un relay DHCP inoltra i messaggi tra client e server in sottoreti diverse. In una rete IPv4 semplice il server usa l’indirizzo `giaddr` del relay per individuare la sottorete del client e scegliere il pool. Confronta questo campo con l’ambito selezionato per distinguere un errore del relay da un problema di indirizzi disponibili. [RFC 2131, sezione 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
@@ -76,7 +76,7 @@ I trasferimenti di zona sono meccanismi utilizzati per replicare i dati delle zo
 
 La cache DNS conserva le risposte per ridurre le richieste ripetute. Il TTL ne limita il riuso nel funzionamento ordinario. Dopo una modifica, confronta le risposte autoritative con quelle del resolver ricorsivo.
 
-### Reverse DNS e ricerca ricorsiva
+### Risoluzione DNS inversa e ricerca ricorsiva {#reverse-dns-e-ricerca-ricorsiva}
 
 Il DNS inverso, noto anche come reverse lookup, è il processo di risoluzione di un indirizzo IP al nome di dominio corrispondente. La ricerca ricorsiva si riferisce al processo di interrogazione DNS in cui un resolver DNS attraversa la gerarchia DNS per ottenere l'indirizzo IP associato a un determinato nome di dominio.
 
@@ -144,7 +144,7 @@ Questa architettura offre prestazioni, scalabilità e tolleranza ai guasti migli
 
 Il cloud computing ha rivoluzionato il modo in cui le organizzazioni archiviano, elaborano e accedono ai dati e alle applicazioni. La comprensione dei concetti di cloud e delle opzioni di connettività è fondamentale per sfruttare i vantaggi dei servizi cloud.
 
-### Branch Office vs. Datacenter on-Premises vs. Colocation
+### Sede distaccata, centro dati interno e apparati ospitati presso terzi {#branch-office-vs-datacenter-on-premises-vs-colocation}
 
 {{< youtube id="-V2NJCS6qSE" >}}
 

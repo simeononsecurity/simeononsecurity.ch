@@ -40,7 +40,7 @@ Pe de altă parte, atribuirea dinamică presupune alocarea adreselor IP disponib
 
 Atunci când un dispozitiv obține o adresă IP de la un server DHCP, o face pentru o perioadă specifică numită "lease time". Timpii de închiriere pot fi personalizați pentru a satisface cerințele mediului de rețea. În plus, opțiunile de domeniu de aplicare DHCP pot fi configurate pentru a oferi dispozitiveilor parametri suplimentari, cum ar fi adresele serverului DNS și gateway-urile implicite.
 
-### DHCP Relay și IP Helper/UDP Forwarding
+### Retransmiterea solicitărilor DHCP între subrețele {#dhcp-relay-și-ip-helperudp-forwarding}
 
 Un releu DHCP transmite mesaje între clienți și servere din subrețele diferite. Într-o configurație IPv4 simplă, serverul folosește adresa releului `giaddr` pentru a alege subrețeaua clientului și intervalul. Compară adresa primită și intervalul ales pentru a separa o problemă la releu de lipsa adreselor. [RFC 2131, secțiunea 4.3.1](https://www.rfc-editor.org/rfc/rfc2131#section-4.3.1)
 
@@ -72,11 +72,11 @@ DNS poate fi clasificat în DNS intern și DNS extern. DNS intern se ocupă de r
 
 Transferurile de zonă sunt mecanisme utilizate pentru a replica datele zonei DNS între serverele de nume autoritare. Aceste transferuri asigură informații coerente și actualizate pe mai multe servere DNS.
 
-### DNS Caching și Time to Live (TTL)
+### Păstrarea răspunsurilor DNS și durata de viață (TTL) {#dns-caching-și-time-to-live-ttl}
 
 Memoria cache DNS păstrează răspunsurile pentru a reduce solicitările repetate. TTL limitează durata reutilizării în condiții normale. După o schimbare, compară separat răspunsurile autoritative și cele ale rezolvorului recursiv.
 
-### Reverse DNS și căutarea recursivă
+### Rezoluția DNS inversă și căutarea recursivă {#reverse-dns-și-căutarea-recursivă}
 
 Reverse DNS, cunoscut și sub numele de reverse lookup, este procesul de rezolvare a unei adrese IP cu numele de domeniu corespunzător. Recursive lookup se referă la procesul de interogare DNS prin care un rezolvator DNS traversează ierarhia DNS pentru a obține adresa IP asociată cu un anumit nume de domeniu.
 
