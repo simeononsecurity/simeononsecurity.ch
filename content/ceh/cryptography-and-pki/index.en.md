@@ -3,7 +3,7 @@ title: "CEH v13: Encryption, TLS, PKI, and Incident Recovery"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study CEH v13 encryption and PKI. Verify TLS negotiations, signing transitions, certificate status, session exposure, and archive evidence renewal."
+description: "Study CEH v13 encryption and PKI. Verify TLS, signing, key replacement, and archive evidence in a CEH cryptographic incident exercise."
 lastmod: 2027-01-02
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -366,6 +366,29 @@ Two supplied records describe one managed laptop after recovery credential rotat
 **Release decision.** Keep recovery readiness open. Ask the device owner to reconcile the device and active credential identifiers with the recovery store. Retest on the approved rehearsal device. Confirm that the authorized custodian can retrieve the current credential and recover the protected volume, and that an account without the recovery role is denied retrieval.
 
 **Evidence to retain.** Record the device identifier, credential identifier, approval, test conditions, and both outcomes. Keep the recovery credential itself out of the ticket, terminal transcript, and screenshots.
+
+## Cryptographic incident closeout exercise {#cryptographic-incident-closeout-exercise}
+
+A release service, its standby, and a records archive share one change ticket. The advisory requires running **verifier B2** with its legacy profile disabled. The incident policy also withdraws **KEY-A** from new releases and approves **KEY-B**. The archive's older integrity proof reached its policy cutoff at 18:00 UTC. Review the supplied records before approving the ticket.
+
+| Record | Supplied evidence |
+|---|---|
+| Primary release verifier, 19:10 UTC | The active worker reports B2 and the approved policy revision. It accepts a reviewed release signed by KEY-B. The test record confirms the legacy profile is disabled and a supplied artifact signed by KEY-A is rejected under the new-release policy. |
+| Standby release verifier, 19:14 UTC | The installed package is B2. The current worker's running build and policy revision are absent. A fresh verification request accepts a supplied artifact signed by KEY-A for a new release. |
+| Records archive, 21:00 UTC | The archive job reports a new approved digest. The file's older proof reached its cutoff before renewal, and the archive owner has no independently verified earlier copy or intake record. |
+
+**Your task.** Write four entries for the change ticket. Give each entry a disposition, the evidence supporting it, the owner of the next check, and the result needed for closure. Record the standby's software and key decisions separately. Then decide whether to restore standby release authority.
+
+### Check your closeout decisions
+
+| Entry | Defensible disposition | Closure or follow-up evidence |
+|---|---|---|
+| Primary | Verify the primary for the tested operation at 19:10. | Retain the running build, effective policy, and both release results with the worker identity. |
+| Standby software and profile | Keep patch verification open. The package record does not identify the running verifier or the loaded policy. | The service owner supplies the running B2 build, disabled legacy profile, and passing approved verification after restart. |
+| Standby key policy | Record a failed control and withhold standby release authority. The fresh verifier result still accepts KEY-A for a new release. | The release owner shows that this path accepts an approved KEY-B release and rejects the supplied old-key artifact. Reconcile this result with the standby software check before approval. |
+| Archive integrity | Retain the new digest as a baseline from 21:00. Leave the earlier integrity claim unverified. | The archive owner supplies independently preserved evidence that links the retained bytes to the earlier record. Track the result under the archive policy separately from release authorization. |
+
+**Pass condition.** Your four entries distinguish a verified control, an unverified software update, a failed key control, and unresolved historical integrity. Hold standby release authority until both standby checks pass. Use the [running-library check](#verify-running-crypto-patch), [key replacement case](#verify-release-after-signing-key-compromise), and [archive evidence renewal case](#renew-archived-integrity-evidence) to review any missed distinction.
 
 ## Next Steps
 

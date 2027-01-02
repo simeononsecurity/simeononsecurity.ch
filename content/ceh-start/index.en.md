@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course: Defensive Verification and Cryptographic Reco
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Verify TLS, signing, key replacement, and archive evidence renewal after a cryptographic advisory."
+description: "Study 20 CEH v13 modules across nine Blueprint 5.0 domains. Apply TLS, key replacement, and archive evidence checks in a cryptographic incident closeout exercise."
 lastmod: 2027-01-02
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -272,6 +272,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - [Verify what a TLS 1.3 negotiation established](/ceh/cryptography-and-pki/#verify-tls-13-negotiation-evidence) by checking the cipher suite, key exchange group, and signature scheme
 - [Apply NIST guidance to a signing transition](/ceh/cryptography-and-pki/#apply-nist-signature-transition-guidance) by separating new signatures, legacy verification, and file checksums
 - [Verify key replacement after a generator fix](/ceh/cryptography-and-pki/#verify-key-replacement-after-a-generator-fix) using the package, key, and certificate records from each path
+- [Complete the cryptographic incident closeout exercise](/ceh/cryptography-and-pki/#cryptographic-incident-closeout-exercise) and grade your release, failover, and archive decisions
 - [Assess earlier TLS sessions after key compromise](/ceh/cryptography-and-pki/#assess-earlier-tls-sessions-after-key-compromise) using negotiation and secret-handling evidence
 - [Track a temporary mitigation through failover](/ceh/cryptography-and-pki/#track-temporary-cryptographic-mitigation) by recording expiry, correcting the recovery runbook, and verifying the fixed standby
 - [Reconcile a revised advisory with local policy](/ceh/cryptography-and-pki/#reconcile-advisory-and-local-policy) by recording distinct dispositions for the affected build range and the deployed policy
