@@ -747,6 +747,10 @@ Latin product names, fixed identifiers, literal data and runtime output.
   heading matches and neighboring English words in review. Check every
   cleared course finding against its visible heading before accepting a new
   shared word.
+- Apply shared-word exceptions per locale. Examples include Catalan `model`,
+  Dutch `lab`, German `Routing`, and Portuguese `compare`. Translate copied
+  expansions and surrounding English words. Keep the existing rendered heading
+  ID if the reader-facing label changes.
 - Review short identical headings for brands, acronyms and cognates. Every
   unexplained `English_reader_heading_copy` blocks approval even with zero
   `--fail-on-english-fallback` findings. Strict mode does not block these.

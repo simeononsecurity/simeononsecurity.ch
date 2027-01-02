@@ -2831,6 +2831,30 @@ class FencedProseTests(unittest.TestCase):
             ["cloud in module de cloud security", "module", "security in module de cloud security"],
         )
 
+    def test_shared_words_are_locale_specific_in_course_headings(self):
+        examples = (
+            ("ca", "OSI model layers", "Capes del model OSI", "Capes del model OSI layers", "layers"),
+            ("de", "Routing decisions", "Routing zwischen autonomen Systemen", "Routing decisions prüfen", "decisions"),
+            ("es", "Decide which route to install", "Decide qué ruta se instala", "Decide qué route se instala", "route"),
+            ("it", "Configure the gateway", "Configurare il gateway", "Configure il gateway", "configure"),
+            ("nl", "Prepare the lab", "Bereid het lab voor", "Prepare het lab", "prepare"),
+            ("pl", "Compare the model with the reference", "Porównaj model z punktem odniesienia", "Porównaj model z reference", "reference"),
+            ("pt", "Compare the evidence", "Compare as evidências", "Compare as evidence", "evidence"),
+            ("ro", "Check the software version", "Verifică versiunea software", "Verifică software version", "version"),
+        )
+        for locale, source, localized, mixed, leaked in examples:
+            with self.subTest(locale=locale):
+                original = f"## {source}"
+                self.assertEqual(copied_english_headings(original, f"## {localized}", locale), [])
+                self.assertEqual(
+                    copied_english_headings(original, original, locale),
+                    [source.lower()],
+                )
+                self.assertEqual(
+                    copied_english_headings(original, f"## {mixed}", locale),
+                    [f"{leaked} in {mixed.lower()}"],
+                )
+
     def test_retains_case_sensitive_network_identifiers_in_translated_headings(self):
         source = "## DNS\n## Test IPv6 and DHCP for N10-009\n## Routing over a CAN\n## 802.11 Standards"
         localized = "## DNS\n## Vérifier IPv6 et DHCP pour N10-009\n## Routage sur un CAN\n## Normes 802.11"
@@ -2902,7 +2926,7 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(copied_english_headings(source, source, "fr"), ["verify json count types"])
         self.assertEqual(
             copied_english_headings(source, mixed, "fr"),
-            ["count in vérifier les count types json", "types in vérifier les count types json"],
+            ["count in vérifier les count types json"],
         )
 
     def test_blocks_an_unchanged_english_acronym_expansion(self):

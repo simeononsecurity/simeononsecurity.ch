@@ -2602,11 +2602,53 @@ FIXED_HEADING_FRAGMENT_IDENTIFIERS = re.compile(
     r"(?<![A-Za-z0-9_])(?:ATS|CLI|ChatGPT Pro|ChatGPT|Claude Code|Claude|Confluence|Ethernet|"
     r"GPU|GitHub Actions|GitHub|Git|Hermes Agent|Jira|JSON|OpenAI|Packet Tracer|RAG|VRAM)(?![A-Za-z0-9_])"
 )
+# Ignore isolated shared words. Keep exact heading matches in review.
 HEADING_SHARED_TERMS = {
+    "ca": {
+        "agent", "base", "cables", "client", "context", "control", "controls", "decisions",
+        "exterior", "factors", "final", "format", "independent", "interior", "local", "model",
+        "models", "per", "ports", "protocol", "protocols", "text", "topologies", "vector",
+        "virtual",
+    },
+    "de": {
+        "gateway", "index", "negative", "private", "repository", "route", "routing", "server",
+        "switch", "test", "text", "tools", "version",
+    },
+    "es": {
+        "base", "cables", "control", "decide", "define", "exterior", "final", "interior",
+        "local", "plan", "reproducible", "software", "vector", "virtual",
+    },
     "fr": {
-        "architecture", "architectures", "concepts", "configuration", "configurations",
-        "documentation", "interface", "module", "modules", "publication", "question",
-        "service", "services", "source", "sources", "techniques", "version",
+        "action", "actions", "administrative", "agent", "architecture", "architectures",
+        "autoconfiguration", "base", "cache", "cause", "communication", "concepts", "condition",
+        "configuration", "configurations", "contribution", "cycle", "distance", "documentation",
+        "encapsulation", "exact", "exceptions", "format", "formats", "importance", "index",
+        "information", "infrastructure", "interface", "introduction", "local", "messages",
+        "module", "modules", "options", "page", "pages", "place", "placement", "plan", "plans",
+        "ports", "provenance", "publication", "question", "restriction", "route", "routes",
+        "section", "service", "services", "session", "source", "sources", "surface", "tables",
+        "techniques", "technologies", "tests", "types", "version", "zone",
+    },
+    "it": {
+        "antenna", "area", "base", "browser", "cache", "chat", "client", "gateway", "per",
+        "repository", "router", "routing", "software", "standard", "switch", "test", "ticket",
+    },
+    "nl": {
+        "adapters", "agent", "concrete", "conflict", "context", "diagnose", "direct", "index",
+        "interface", "lab", "link", "model", "module", "modules", "open", "per", "project",
+        "route", "router", "server", "start", "switch", "test", "training",
+    },
+    "pl": {
+        "format", "model", "plan", "portal", "radio", "standard", "test", "transfer",
+    },
+    "pt": {
+        "base", "cache", "chat", "compare", "continue", "exterior", "final", "interface",
+        "interior", "local", "prepare", "preserve", "software", "use", "virtual",
+    },
+    "ro": {
+        "agent", "browser", "chat", "conflict", "context", "control", "decide", "direct",
+        "exterior", "feedback", "final", "independent", "index", "interior", "local", "model",
+        "per", "private", "reproduce", "set", "software", "standard", "test", "virtual",
     },
 }
 
