@@ -120,7 +120,7 @@ Dieses Modul behandelt:
 
 ______
 
-## Modul 5: Keywords und der Abschnitt zu Fähigkeiten
+## Modul 5: Suchbegriffe und der Abschnitt zu Fähigkeiten {#modul-5-keywords-und-der-abschnitt-zu-fähigkeiten}
 
 **[→ Zu Modul 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 

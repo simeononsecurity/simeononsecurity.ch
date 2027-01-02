@@ -120,7 +120,7 @@ Deze module behandelt:
 
 ______
 
-## Module 5: Keywords en de vaardighedensectie
+## Module 5: Trefwoorden en het onderdeel vaardigheden {#module-5-keywords-en-de-vaardighedensectie}
 
 **[→ Ga naar module 5](https://simeononsecurity.com/resume-optimization-course/keywords-and-skills-section/)**
 
