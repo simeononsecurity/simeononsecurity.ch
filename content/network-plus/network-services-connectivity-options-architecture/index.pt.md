@@ -48,7 +48,7 @@ Um retransmissor DHCP encaminha mensagens entre clientes e servidores em sub-red
 
 O **Sistema de Nomes de Domínio (DNS)** permite localizar serviços a partir de nomes legíveis e descobrir os endereços correspondentes na Internet e em redes internas.
 
-### Tipos de registros e hierarquia global
+### Tipos de registros DNS e hierarquia dos domínios {#tipos-de-registros-e-hierarquia-global}
 
 Cada tipo de registro representa um dado diferente.
 

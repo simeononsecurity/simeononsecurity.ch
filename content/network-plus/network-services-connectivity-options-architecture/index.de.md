@@ -88,7 +88,7 @@ Das **Network Time Protocol (NTP)** ist ein Netzwerkprotokoll, das eine genaue Z
 
 Das NTP-Stratum bezeichnet die Stellung in der Synchronisationshierarchie. Ein Primärserver mit Stratum 1 ist an eine Referenzuhr wie einen GNSS-Empfänger angeschlossen. Über NTP synchronisierte Server melden die nächsthöhere Stufe. Prüfen Sie Uhrabweichung, Laufzeit und Zustand der Quelle zusätzlich zum Stratum. Das Stratum misst die aktuelle Abweichung der Uhr nicht. [NTPv4-Spezifikation](https://www.rfc-editor.org/rfc/rfc5905)
 
-### Clients und Server
+### Zeitsynchronisation mit NTP-Servern {#clients-und-server}
 
 In einer NTP-Infrastruktur fragen die Clients NTP-Server ab, um genaue Zeitinformationen zu erhalten. NTP-Server halten genaue Zeitreferenzen aufrecht und bieten den Clients Synchronisierungsdienste an.
 
