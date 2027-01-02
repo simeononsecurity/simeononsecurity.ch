@@ -366,7 +366,7 @@ coverCaption: "助力你的网络职业生涯"
 | **SW2 F0/3** | AP1 Port 0 | VLAN 10 员工接入 |
 | **SW2 F0/4** | AP2 Port 0 | VLAN 40 IoT 接入 |
 | **LAP1 Wireless0** | AP1 radio | 员工无线 |
-| **IOT1 wireless** | AP2 radio | IoT 无线 |
+| **IOT1 无线连接** | AP2 radio | IoT 无线 |
 
 所有有线连接使用铜质直通线。在这些设备型号上，Packet Tracer 会自动处理以太网按介质决定的交叉。
 
@@ -561,7 +561,7 @@ Packet Tracer 无法复现所有 N10-009 技术。只有当所选设备支持某
 | **温度、湿度、水浸、电力与 NetFlow** | 分析提供的 CSV 格式样本与阈值。 |
 | **LTE、5G、实际射频勘测** | 分析提供的无线与勘测数据。 |
 | **云 IAM、计费、直连** | 使用本地纸面设计与提供的路由策略样例。无需云账户，也不产生费用。 |
-| **SNMPv3、NTS、PTP、syslog TLS、高级 RADIUS** | 当 Packet Tracer 缺少该功能时，使用提供的命令记录与事件样本。 |
+| **SNMPv3、NTS、PTP、经 TLS 保护的 syslog、高级 RADIUS** | 当 Packet Tracer 缺少该功能时，使用提供的命令记录与事件样本。 |
 | **VRRP、负载均衡器、集群、电力、恢复站点** | 使用提供的故障域记录。在 Packet Tracer 中只演练链路与路由的故障切换。 |
 | **物理访问、摄像头、门禁卡、处置、固件故障** | 使用虚构记录。不要把删除项目当作物理管控或介质数据清除。 |
 
