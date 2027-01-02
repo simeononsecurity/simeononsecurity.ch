@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>en</language><lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate><atom:link href="https://simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Module 1: Red Team Methodology</title><link>https://simeononsecurity.com/red-team-course/red-team-methodology/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/red-team-methodology/</guid><description>The seven-phase red team methodology: preparation, intelligence, reconnaissance, access, post exploitation, cleanup and backout, and reporting, with the judgment behind each.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/red-team-methodology-six-phases-visualization.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/red-team-methodology/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Red team methodology connects an agreed business question to a controlled test and evidence the customer is able to use. This course uses seven phases to organize the work, with feedback between phases as observations change the plan. Your outcome is an evidence-backed conclusion, an explained limit, and a verified restoration record.
+Allow 25 minutes for reading and 30 minutes for the tabletop exercise. No attack tooling is required for this module.
+Learning Outcomes # Recall the phases: place a technique within a larger operation. Explain the objective: distinguish access, business impact, and assessment evidence. Apply a planning method: connect an approved action to a specific observation. Evaluate a result: distinguish prevention, missing telemetry, and insufficient evidence. Create a test plan: define entry conditions, stopping points, cleanup, and acceptance criteria. The Seven Phases # The seven-phase model is this course’s organizing convention. It is not the MITRE ATT&amp;amp;CK matrix, an official maturity score, or a guarantee of one correct sequence. An operation often returns to reconnaissance after a new observation, and some tests finish without persistence or a domain-controller objective.
+Phase Main question Deliverable Mission preparation What is authorized and ready? Scope, test conditions, contacts, and infrastructure inventory Open-source intelligence What does public information support? Attributed observations with confidence and collection dates Active reconnaissance What does interaction with the approved environment reveal? A bounded target and dependency map Target exploitation Does the selected route produce the intended test condition? Reproducible evidence of success, prevention, or a limit Post exploitation Which approved objective follows from the obtained context? An access path and its observed effects Cleanup and backout What must be removed or restored? Artifact ledger, backout actions, and baseline verification Mission objective and reporting What did the assessment prove? Findings, restoration evidence, and remediation priorities Cleanup, backout, and reporting begin during preparation. They are not tasks postponed until the final day. An operation lacking an artifact register, original-state record, or timestamps is difficult to explain even when the technical action succeeds.
+Objectives Before Techniques # A mission objective states the question the assessment is intended to answer. “Obtain …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/red-team-methodology/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1201): Mobile Devices</title><link>https://simeononsecurity.com/a-plus/mobile-devices-laptops-smartphones-tablets/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/mobile-devices-laptops-smartphones-tablets/</guid><description>Master mobile devices for the CompTIA A+ 220-1201 Core 1 exam. Learn laptop hardware, accessories and connectivity, network connectivity, MDM, and mobile synchronization.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-mobile-devices-illustration.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/mobile-devices-laptops-smartphones-tablets/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Mobile Devices is 13% of the CompTIA A+ 220-1201 Core 1 exam. This module covers laptop hardware repair, accessories, connectivity, mobile device management, and synchronization. Mobile support is daily work at any help desk, so know the parts and the settings cold.
+Laptops, smartphones, and tablets pack desktop power into sealed, compact bodies. You repair them with the right replacement parts, connect them with the right cables and radios, and manage them with policy. This module builds the hands-on knowledge you need to support users on the move.
+Laptop Hardware and Components # You replace failed parts inside laptops. Unlike desktops, laptop parts are small, often glued, and model-specific.
+Component Replacement notes Battery Lithium-ion, often glued in. A swollen battery is a fire risk and a mandatory replacement Keyboard Often riveted to the chassis on thin models RAM Uses SODIMM modules, smaller than desktop DIMMs Storage M.2 NVMe, 2.5-inch SATA, or soldered storage Wireless card Mini-PCIe or M.2 with antenna leads If the battery swells, stop using and charging the laptop. Leave the case closed and arrange qualified service under the manufacturer’s damaged-battery procedure. Never press the case flat or pry out a swollen cell.
+Always power down, unplug, and use an ESD strap before opening a laptop. Document screw locations because they vary in length and placement.
+Check replacement options (1.1) # Symptom Evidence before ordering Short battery runtime Compare full-charge capacity with design capacity and check recent power use One unresponsive key Compare the built-in keyboard with an external one and check whether the maker supplies individual keys Memory errors Check for removable modules versus soldered RAM and confirm the supported generation Failing hard disk drive (HDD) Confirm a verified backup and match the replacement solid-state drive (SSD) to the bay and interface Consult the exact model’s service guide before opening the case. A soldered component often requires board-level service.
+Restore the wireless connection (1.1) # A laptop loses Wi-Fi range after a screen replacement. Compare the signal strength beside a working laptop at the same desk on the same network. A strong signal near the access point and a sharp drop across the room warrant an antenna check.
+Check the service manual for antenna routing, connector labels and the battery isolation procedure. Stop if you see swelling, …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/mobile-devices-laptops-smartphones-tablets/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 2: Mission Preparation and Infrastructure</title><link>https://simeononsecurity.com/red-team-course/mission-preparation-and-infrastructure/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/mission-preparation-and-infrastructure/</guid><description>Everything required before an attack: scope and rules of engagement, deconfliction, hardening the attack platform, standing up redirectors, and validating the infrastructure before go.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/red-team-mission-preparation-infrastructure.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/mission-preparation-and-infrastructure/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Mission preparation makes an assessment reproducible and controllable before the first test action. Scope, contacts, infrastructure ownership, evidence storage, and teardown belong in the same plan. This module turns the methodology test card into an operational readiness record.
+Allow 25 minutes for reading and 30 minutes for a preparation review. Complete Module 1 and use your own isolated lab for technical checks.
+Learning Outcomes # Define scope: name approved assets, accounts, actions, and time windows. Explain dependencies: separate the management path, assessment traffic, and evidence storage. Inspect readiness: verify the paths the test depends on without assuming a webpage proves everything works. Resolve uncertainty: pause for a recorded decision when a dependency or target is ambiguous. Create an asset register: account for ownership, expiration, collection, and removal. Scope Is More Than Addresses # An address list is only one part of scope. An approved IP might host several tenants, a public hostname might point to a shared provider, and a login might expose both permitted and excluded resources. Record the relevant identities and actions as well as network locations.
+Rules of engagement (ROE) describe how the assessment is conducted. The document should connect the objective, permitted work, exclusions, contacts, and response to unexpected events. NIST provides a rules-of-engagement template and assessment-planning guidance. NIST SP 800-115 Boundary Example entry Assets Named lab hosts and an application tenant identifier Identities Two designated synthetic accounts Actions Approved discovery and one sample-file permission test Time Explicit start, pause, and end times with a time zone Exclusions Production customer data and unrelated tenants Limits Maximum requests, data volume, and permitted configuration changes Asset ownership and authorization are separate facts. A registration record, DNS response, or customer brand on a page is insufficient to establish permission to test the underlying service. Record any required provider or tenant authorization through the agreed engagement process.
+Make Stop Conditions Operational # A stop condition names an observable event and an immediate response. “Be careful” is not a useful instruction. “Pause if the sample query returns a real customer record, preserve the minimal incident reference, and contact the controller” is specific enough for another operator to …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/mission-preparation-and-infrastructure/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1201): Networking Fundamentals</title><link>https://simeononsecurity.com/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/</guid><description>Master networking for the CompTIA A+ 220-1201 Core 1 exam. Learn TCP and UDP ports, wireless technologies, networked host services, network hardware, SOHO configuration, and tools.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-networking-fundamentals-devices-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Networking is 23% of the CompTIA A+ 220-1201 Core 1 exam, the second-largest domain. This module covers ports and protocols, wireless standards, host services, network hardware, SOHO setup, and tools. Memorize the common ports because the exam tests them directly.
+Weight clarification: Networking is the third-largest Core 1 domain by exam percentage. Hardware is 25%, and Hardware and Network Troubleshooting is 28%. The 23% figure above is the correct weight.
+Every support call eventually touches the network. You diagnose connectivity by knowing which protocol runs on which port, how wireless bands differ, and what each device on the wire does. This module gives you that foundation.
+Common Ports and Protocols # You must know these ports by number. TCP is connection-oriented and reliable, while UDP is connectionless and fast.
+Port Protocol Purpose 20/21 FTP File transfer 22 SSH/SFTP Secure remote shell 23 Telnet Insecure remote shell 25 SMTP Sending email 53 DNS Name resolution 67/68 DHCP IP address assignment 80 HTTP Web traffic 110 POP3 Receiving email 143 IMAP Receiving email 443 HTTPS Encrypted web traffic 445 SMB File and printer sharing 3389 RDP Remote desktop Telnet and FTP send data in clear text, so prefer SSH and HTTPS.
+Read the transport column (2.1) # Transmission Control Protocol (TCP) delivers an ordered stream and retransmits missing data. User Datagram Protocol (UDP) sends individual datagrams without built-in delivery guarantees. Application behavior and network conditions determine the delay you experience.
+Service Transport and purpose FTP TCP 21 carries commands. In active mode the server traditionally sends data from TCP 20 DNS Queries often start on UDP 53. A truncated reply prompts a client to retry over TCP 53 DHCP for IPv4 UDP 67 serves the server and UDP 68 serves the client NetBIOS over TCP/IP UDP 137 handles names, UDP 138 datagrams and TCP 139 sessions LDAP TCP 389 handles directory queries. Some locator services use UDP 389 Remote access uses TCP 22 for SSH and TCP 23 for Telnet. SFTP transfers files through SSH. Remote Desktop Protocol (RDP) typically starts on TCP 3389 and also supports UDP 3389. For Windows file sharing, modern SMB uses TCP 445. CIFS names an older SMB dialect.
+Mail delivery between servers typically uses SMTP on TCP 25. POP3 on TCP 110 retrieves messages. IMAP on TCP 143 synchronizes server folders and message state. For a reader who needs the same folders …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 3: Networking and Active Directory Foundations</title><link>https://simeononsecurity.com/red-team-course/foundations-networking-and-active-directory/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/foundations-networking-and-active-directory/</guid><description>The networking and Active Directory concepts every red team technique builds on: HTTP and HTTPS, TCP and UDP, the domain controller, users, groups, and group nesting.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/networking-active-directory-foundations-illustration.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/foundations-networking-and-active-directory/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Network reachability, authentication, and authorization answer different questions. A reachable server does not prove an account is valid, and a successful login does not grant every permission. This module connects web transports, directory services, DNS, and group membership so you diagnose the right layer before choosing a tool.
+Allow 25 minutes for reading and 20 minutes for a small domain-lab exercise. You need basic IP addressing and access to your own Windows lab.
+Learning Outcomes # Distinguish layers: separate an application protocol from its transport and encryption. Explain the domain: identify the roles of DNS, a domain controller, and a resource server. Trace permissions: follow a group-membership path to an explicit resource permission. Interpret failure: distinguish name resolution, connection, authentication, and access denial. Create an evidence map: connect observations without assuming a complete attack path. Protocols Have Different Jobs # TCP provides an ordered byte stream with mechanisms for acknowledging and retransmitting data. UDP sends datagrams without TCP’s connection and delivery mechanisms. An application using UDP still implements additional reliability or security when its protocol requires it. TCP specification, RFC 9293 Layer Example Question it answers Naming DNS Which address or service location corresponds to this name? Transport TCP or UDP How are bytes or datagrams carried? Channel protection TLS How is the connection authenticated and protected? Application HTTP, SMB, LDAP What operation does the client request? A port number is a clue, not proof of the application behind it. A TCP listener on port 443 still needs protocol validation. A service moved to another port keeps its application behavior, and a proxy often presents a different network endpoint from the underlying application.
+HTTP, TLS, and Visibility # HTTPS protects HTTP traffic using a secure channel. TLS provides confidentiality and integrity for application data and supports authentication of the communicating endpoints. The protection applies between the endpoints of the TLS connection, including an inspecting proxy when one terminates the connection. TLS 1.3 specification, RFC 8446 Encryption does not establish ordinary behavior. A network observer still has connection-level information such as destination addresses, timing, and traffic volume. Endpoint tools and a configured inspection proxy have different …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/foundations-networking-and-active-directory/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1201): Hardware Components</title><link>https://simeononsecurity.com/a-plus/hardware-components-cpu-ram-storage-motherboards/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/hardware-components-cpu-ram-storage-motherboards/</guid><description>Master hardware for the CompTIA A+ 220-1201 Core 1 exam. Learn cables and connectors, RAM, storage devices, motherboards and CPUs, power supplies, and printers.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-hardware-components-overview.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/hardware-components-cpu-ram-storage-motherboards/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Hardware is 25% of the CompTIA A+ 220-1201 Core 1 exam, the largest Core 1 domain. This module covers cables, RAM, storage, motherboards, CPUs, power supplies, and printers. This domain is the hands-on heart of A+, so learn the parts by sight and by spec. Hardware is 25% of the CompTIA A+ 220-1201 Core 1 exam, a major Core 1 domain. This module covers cables, RAM, storage, motherboards, CPUs, power supplies, and printers. This domain is the hands-on heart of A+, so learn the parts by sight and by spec.
+Weight clarification: Hardware is 25% of Core 1, but Hardware and Network Troubleshooting is the largest Core 1 domain at 28%. Use the current objective table on the A+ course hub to prioritize study time.
+For print workflows, PCL is a printer-control language commonly associated with broad compatibility, while PostScript describes page content with a device-independent page-description language. Verify the supported driver and rendering behavior for the actual printer. An automatic document feeder (ADF) processes a stack of pages; a flatbed scans an item placed on the glass. Multipart forms require impact printing because physical strikes create the copies. Confirm paper type and printer capability before sending a job.
+Hardware is the physical foundation of every system you support. You pick the right RAM, install the correct drive, seat a CPU without bending pins, and size a power supply that will not fail under load. This module covers the components you touch every day.
+Choose a display (3.1) # Resolution counts pixels across and down. Pixel density measures how tightly pixels fit. At the same resolution, a smaller screen has more pixels per inch. Two screens with the same pixel count still differ in motion, contrast and color.
+A liquid crystal display (LCD) controls how much light from a backlight passes through each pixel. Compare panel design and backlight design separately. For example, an IPS panel and a Mini-LED backlight work together in some displays.
+Technology What to compare TN (twisted nematic) LCD Color shifts when viewed from an angle IPS (in-plane switching) LCD Color consistency across viewing angles VA (vertical alignment) LCD Contrast between dark and bright areas Mini-LED Zones of small backlight LEDs behind an LCD. Bright objects sometimes produce halos OLED Individual pixels emit light and switch off for black For a shared design station, compare viewing angles and measured color …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/hardware-components-cpu-ram-storage-motherboards/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 4: Windows Internals and Authentication</title><link>https://simeononsecurity.com/red-team-course/foundations-windows-internals-and-authentication/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/foundations-windows-internals-and-authentication/</guid><description>How Windows stores configuration and credentials: the registry and hives, registry paths, NTLM hashes, and the difference between domain and local authentication.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/windows-internals-authentication-registry-structure.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/foundations-windows-internals-and-authentication/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Windows security context determines which account a process represents, which objects it is permitted to access, and which user profile it reads. This module connects registry paths, security identifiers, access tokens, and authentication. You will inspect a disposable Windows VM and produce an identity record before changing anything.
+Allow 25 minutes for reading and 20 minutes for the optional lab. Complete the networking and Active Directory module first.
+Learning Outcomes # Identify registry context: distinguish predefined keys from the loaded hives behind them. Read a token: separate account identity, group membership, and enabled privileges. Explain authentication artifacts: distinguish an NT password hash from a network challenge response and a Kerberos ticket. Check an observation: use account authority, SID, process context, and timestamps together. Create a context record: document the identity and registry view behind each lab observation. The Registry Model # The registry organizes operating-system and application configuration into keys and named values. A key contains subkeys and values, while each value has a name, a type, and data. A path identifies a location, but the process context and registry view determine what a particular program reads.
+Term Meaning Example Key Container for subkeys and values Software\ExampleApp Value name Identifier within a key DisplayMode Value type Interpretation of the data REG_SZ for a string Value data Stored setting Light Hive Logical registry collection with backing files A loaded user profile hive A hive is more specific than a top-level name displayed in Registry Editor. For example, HKEY_LOCAL_MACHINE, abbreviated HKLM, groups several machine hives. A user’s NTUSER.DAT backs much of their user configuration. Microsoft registry-hive documentation Predefined Keys and Profiles # HKEY_USERS, abbreviated HKU, exposes loaded user hives. It is not an inventory of every account ever used on the machine. An existing profile on disk and a currently loaded hive are different observations.
+HKEY_CURRENT_USER, abbreviated HKCU, resolves through the calling process’s user context. Do not equate it with the person sitting at the keyboard. Microsoft also documents limitations around cached predefined handles and impersonation, so programs impersonating a client need the appropriate user-key API. Microsoft predefined-key documentation Calling context Important question Alice’s ordinary …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/foundations-windows-internals-and-authentication/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1201): Virtualization and Cloud Computing</title><link>https://simeononsecurity.com/a-plus/virtualization-cloud-computing-concepts/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/virtualization-cloud-computing-concepts/</guid><description>Master virtualization and cloud computing for the CompTIA A+ 220-1201 Core 1 exam. Learn virtual machines, hypervisors, VDI, containers, cloud models, and cloud characteristics.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-virtualization-cloud-computing.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/virtualization-cloud-computing-concepts/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Virtualization and Cloud Computing is 11% of the CompTIA A+ 220-1201 Core 1 exam. This module covers virtual machines, hypervisor types, VDI, containers, cloud models, and cloud characteristics. This is the smallest Core 1 domain, but the concepts appear across modern IT support.
+Virtualization runs many systems on one machine. Cloud computing rents that capacity from a provider so you pay only for what you use. Together they power most of the infrastructure you support today. This module gives you the vocabulary and the models.
+Virtualization Concepts # You run software-defined computers on physical hardware.
+A virtual machine (VM) emulates a full computer with its own OS, isolated from the host. A sandbox restricts untrusted code and reduces host exposure. Escapes, shared folders, network access, and management mistakes remain possible. Test and development environments let you try changes without risking production. Snapshots capture a VM state so you roll back after a failed change. Virtualization saves money by packing many workloads onto fewer physical servers.
+Hypervisor Types # You pick the hypervisor that fits the workload.
+Type Runs on Example Use Type 1 (bare metal) Directly on hardware ESXi, Hyper-V, Proxmox VE Data centers, servers Type 2 (hosted) On top of an OS VirtualBox, VMware Workstation Desktops, labs, testing Type 1 hypervisors run directly on host hardware, while Type 2 products run through a host OS. Security and speed depend on the product, workload, patch level, and configuration. Neither type guarantees guest isolation.
+Virtualization Requirements # You meet the prerequisites before a VM runs well.
+CPU support for Intel VT-x or AMD-V, enabled in UEFI. Enough RAM to allocate to each guest plus the host. Storage for virtual disks, ideally on fast SSDs. Network configuration with bridged, NAT, or host-only adapters. Security isolation controls to reduce guest-to-host risk. Account for VM escapes, shared resources, network paths, and management mistakes. Plan a test environment (4.1) # A developer needs two VMs to exchange sample records without reaching the office network. Choose an isolated virtual network with only the two guests attached. A bridged adapter joins the external network. Network address translation (NAT) usually permits outbound traffic. A host-only network generally includes the host.
+Practice check. A host has 80 GB free. Each guest needs 30 GB and you budget an …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/virtualization-cloud-computing-concepts/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 5: Command and Control Operations</title><link>https://simeononsecurity.com/red-team-course/command-and-control-operations/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/command-and-control-operations/</guid><description>Follow C2 task delivery, polling latency, uncertain outcomes, and operator handovers through worked examples and a task-ledger exercise.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/command-and-control-operations-cybersecurity.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/command-and-control-operations/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Command and control (C2) connects an operator’s decisions to an agent running in a test environment. A useful operator distinguishes a submitted task from a delivered task, a completed action, and a returned result. Those states explain delays, prevent duplicate changes, and support an accurate activity record.
+Allow about 18 minutes, plus time to complete the timing exercise. The exercise uses invented timestamps and requires no deployed agent.
+What You Will Learn # Identify the client, team server, agent, listener, and redirector roles. Explain how polling affects task latency without treating it as a stealth guarantee. Calculate delivery delay from a short event timeline. Compare evidence from the console, network, and endpoint. Produce a task ledger with ownership, deadlines, and recovery decisions. Term Meaning Client Operator interface connected to the shared backend Team server Backend coordinating sessions, tasks, and operation records Beacon Cobalt Strike’s agent on an assessment endpoint Listener Named configuration for an agent’s communication channel Redirector Intermediary forwarding selected assessment traffic Task ledger Your record of requests, results, and unresolved state Separate the Components # The client, team server, and Beacon serve different roles. The client is the operator’s interface, while the team server coordinates the operation and the agent performs work on an endpoint. Extension scripts loaded into one operator’s client do not automatically appear in every other client. Mandiant’s component analysis documents these boundaries. Read the component analysis .
+A redirector adds another communication dependency. A request reaching the intermediary proves less than a valid task exchange reaching the agent. A listener’s display name is an organizational label, so record the actual destination, transport, owning server, and configuration revision alongside it.
+The management connection and the agent channel also have separate failure modes. An operator might retain access to the console while an endpoint loses its permitted outbound route. Avoid describing both conditions as “the server is up” in a handover.
+Observation What it establishes What remains unknown Client connects Management access works Agent delivery path Redirector responds A web endpoint answered Correct forwarding and task decoding Agent checks in Recent communication occurred Success of a particular task Task result arrives Output …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/command-and-control-operations/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1201): Hardware and Network Troubleshooting</title><link>https://simeononsecurity.com/a-plus/hardware-network-troubleshooting-core1/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/hardware-network-troubleshooting-core1/</guid><description>Master hardware and network troubleshooting for the CompTIA A+ 220-1201 Core 1 exam. Diagnose motherboards, RAM, CPUs, power, drives, displays, mobile devices, printers, and networks.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-hardware-network-troubleshooting.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/hardware-network-troubleshooting-core1/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Hardware and Network Troubleshooting is 28% of the CompTIA A+ 220-1201 Core 1 exam, tied with two Core 2 domains for the largest listed percentage across the two exams. This module covers the troubleshooting methodology and how to diagnose hardware, displays, mobile devices, printers, and networks. The exam tests process as much as parts, so learn the methodology in order.
+Troubleshooting is the skill that defines a good technician. You follow a repeatable process, read the symptoms, form a theory, and prove it before you replace anything. This module turns scattered symptoms into a reliable diagnosis.
+The CompTIA Troubleshooting Methodology # Exam scope (5.1–5.6). The claim below about an exact exam sequence is outdated. CompTIA explicitly excludes the methodology from testing. Use the sequence for support work and practice diagnosis across the six groups of faults.
+You follow these steps in order on every problem. The exam expects this exact sequence.
+Identify the problem. Gather information, question the user, and back up data before changes. Establish a theory of probable cause. Question the obvious. Test the theory to confirm it. If it fails, form a new theory or escalate. Establish a plan of action and identify potential effects. Implement the solution or escalate as needed. Verify full functionality and apply preventive measures. Document findings, actions, and outcomes. Motherboard, RAM, CPU, and Power Issues # You read the symptoms of core component failure.
+Symptom Likely cause POST beep codes RAM, GPU, or CPU not detected No power, no fans Dead PSU or wall power Random shutdowns Overheating or failing PSU Burning smell Failed PSU or component Swollen capacitors Failing motherboard Continuous reboots RAM, overheating, or corrupt firmware Overheating often traces to dust, failed fans, or dried thermal paste.
+Safety check (5.1). A burning smell, smoke or a swollen capacitor takes priority over reproducing a crash. Stop testing, follow site safety procedures and disconnect power only if safe. Keep a suspect power supply closed. For a blank screen with POST beeps and no hazard signs, match the exact pattern to the model’s service guide before choosing a part.
+Compare power and performance symptoms (5.1) # Observation Safe first check No lights or fans In the absence of damage or odor, verify the outlet, power lead and external switch before considering an internal fault Sluggish performance followed …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/hardware-network-troubleshooting-core1/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 6: Beacon Execution and Beacon Object Files</title><link>https://simeononsecurity.com/red-team-course/beacon-execution-and-beacon-object-files/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/beacon-execution-and-beacon-object-files/</guid><description>Understand BOF file formats, architecture compatibility, client integration, runtime limits, and failure boundaries through a benign test design.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/beacon-object-file-execution-process.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/beacon-execution-and-beacon-object-files/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course A Beacon Object File (BOF) extends an agent with compiled code executed inside its process. Understanding the file format is only the starting point. You also need to reason about compatibility, dependencies, input handling, runtime behavior, and the consequences of a failure.
+Allow about 18 minutes, plus time to build the compatibility record. The examples are illustrative and do not require running an offensive payload.
+What You Will Learn # Distinguish object files, executable images, scripts, and runtime code. Explain how execution location changes the failure boundary. Inspect architecture metadata without executing an object file. Evaluate compatibility and evidence before selecting an execution method. Create a test record covering valid input, invalid input, and failure handling. Term Meaning COFF Common Object File Format used for compiled object modules BOF Object code following a loader’s expected entry and API conventions ABI Application binary interface governing how compiled components interact Aggressor Script Cobalt Strike client scripting and integration layer In-process execution Code running within an existing process Fork and run Tool-specific workflow using another process for a task Understand the File Format # A COFF object file contains compiled sections, symbols, and relocation information. A linker ordinarily combines object files into an executable image. An object file is therefore not interchangeable with a complete Windows executable, even if both contain machine code. Read Microsoft’s PE and COFF specification .
+A BOF loader supplies another route from an object file to execution. Cobalt Strike resolves the supported components and invokes code using its conventions. The extension depends on its loader’s supported APIs and runtime assumptions, rather than inheriting every facility of a normally linked application. Read the BOF documentation .
+Source language is distinct from the object format. C is common, but vendor tooling also demonstrates a C++ development template. The compiled result still needs the required entry convention and compatible runtime behavior. Read the vendor’s development and debugging guide .
+Artifact Typical consumer Important distinction Object file Linker or compatible custom loader Contains unresolved integration requirements Executable image Operating-system image loader Includes image structure and loading metadata Client script Operator application’s script engine …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/beacon-execution-and-beacon-object-files/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1202): Operating Systems</title><link>https://simeononsecurity.com/a-plus/operating-systems-windows-linux-macos/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/operating-systems-windows-linux-macos/</guid><description>Master operating systems for the CompTIA A+ 220-1202 Core 2 exam. Learn OS types, installations, Windows editions, tools, command line, settings, networking, macOS, and Linux.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-operating-systems-workspace.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/operating-systems-windows-linux-macos/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Operating Systems is 28% of the CompTIA A+ 220-1202 Core 2 exam, the largest Core 2 domain. This module covers OS types, installations, Windows editions, tools, the command line, settings, and macOS and Linux. Core 2 is software-focused, and this domain rewards hands-on practice in real systems.
+Weight clarification: Operating Systems is 28% of Core 2 and ties Security at 28%. Use the current objective table on the A+ course hub for domain comparisons.
+The operating system is where users and hardware meet. You install it, configure it, fix it, and secure it. This module covers the three desktop platforms and the Windows tools and commands you will use every shift.
+OS Types and Filesystems # You match the OS and filesystem to the device.
+OS Common filesystem Windows NTFS, ReFS, FAT32, exFAT macOS APFS, HFS+ Linux ext4, XFS, Btrfs Chrome OS Cloud-centric, ext4 underneath Mobile (Android/iOS) Sandboxed app storage NTFS supports permissions, encryption, and large files. FAT32 is universal but caps files at 4 GB. exFAT removes that cap for large external drives.
+Check compatibility and file size separately. Verify read and write support on both devices. A single file exactly 4 GiB in size exceeds the FAT32 limit even on an empty drive.
+Choose a platform by its workload. For a workstation, check whether the required desktop application supports Windows, macOS or Linux. A browser-based application on Chrome OS still needs a plan for offline work. For a phone or tablet, check the mobile release separately. An iPhone runs iOS, an iPad runs iPadOS and an Android device needs a compatible Android package.
+Check the storage role. ReFS adds corruption detection for supported Windows storage workloads. APFS supports snapshots on a Mac. For Linux, ext4 suits general desktop storage, while XFS handles large files and concurrent writes well. Before sharing an external disk, verify both systems support reading and writing the selected format.
+Installations and Upgrades # You deploy Windows the right way for the situation.
+Method Use Clean install Fresh OS, wipes the disk In-place upgrade Keeps apps and files Image deployment Mass rollout from one image Repair install Fixes a broken OS, keeps data Separate partitioning from formatting. A partition table identifies regions of the disk. Formatting creates a filesystem on a selected volume. If a replacement PC needs a remote network installation, confirm the deployment service …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/operating-systems-windows-linux-macos/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 7: Malleable C2 and Communication Evasion</title><link>https://simeononsecurity.com/red-team-course/malleable-c2-and-communication-evasion/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/malleable-c2-and-communication-evasion/</guid><description>Separate profile validity, working communication, telemetry, and detection with a local HTTP exercise and controlled comparison record.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/malleable-c2-communication-evasion-techniques.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/malleable-c2-and-communication-evasion/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course A Malleable C2 profile describes configurable aspects of Cobalt Strike communication and related behavior. It changes indicators, but a changed indicator is insufficient evidence of a bypass. This module teaches you to separate configuration validity, successful communication, collected telemetry, and detection outcomes.
+Allow about 20 minutes, plus time for the local HTTP exercise. The exercise sends harmless requests to your own loopback interface and does not deploy an agent.
+What You Will Learn # Define profiles, transforms, polling, jitter, and observation points. Explain which parts of an HTTP exchange different sensors observe. Inspect two local requests and compare their records. Evaluate the evidence behind a claim of reduced detection. Create a controlled comparison with explicit assumptions and limits. Term Meaning Profile Configuration describing selected communication and runtime behavior Transform Reversible operation used to encode and recover exchanged data Polling Checking periodically for work or results Jitter Variation applied to a timing interval Telemetry Recorded observations of system or network activity Detection Logic interpreting observations as a condition of interest Understand Profile Scope # The communication profile describes where data appears in transactions and how the receiving side recovers it. This is more specific than changing a display name or cosmetic label. Both ends need compatible expectations for the exchange to work. Read the Malleable C2 overview .
+Other profile sections govern aspects of memory, process injection, and post-exploitation jobs. Keep those settings separate from a claim about network behavior. A change in one category is not evidence of a result in another. Read the profile-extension overview .
+Configuration behavior is version-specific. The 4.13 documentation introduces overrides for a defined subset of settings when generating new payloads. Check the documented override scope instead of assuming a restart is always required or every running agent inherits an edit. Read the override documentation .
+Question Evidence needed Was the profile accepted? Validation output and selected configuration Did the exchange work? Correct decoded result through the tested path What did a sensor see? Sensor record, configuration, and timestamp Did a rule alert? Rule identity, outcome, and evaluation window Separate Four Outcomes # Syntactic validity means a configuration passed …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/malleable-c2-and-communication-evasion/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1202): Security</title><link>https://simeononsecurity.com/a-plus/security-threats-vulnerabilities-best-practices/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/security-threats-vulnerabilities-best-practices/</guid><description>Study CompTIA A+ 220-1202 security. Check antivirus and firewall status, verify a Windows restore point, and review wireless security and hardening.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-security-physical-logical-wireless-malware.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/security-threats-vulnerabilities-best-practices/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Security is 28% of the CompTIA A+ 220-1202 Core 2 exam, tied for the largest Core 2 domain. This module covers physical and logical security, Windows settings, wireless protocols, malware, social engineering, hardening, and data destruction. Security knowledge protects every system you support, so master these controls.
+Security is everyone’s job, and the technician is the first line of defense. You lock down access, configure permissions, recognize attacks, and remove malware. This module builds the practical security skills the exam demands.
+Physical and Logical Security # You combine physical barriers with logical access controls.
+Physical Logical Bollards, fences, mantraps Access Control Lists (ACLs) Badge readers, key fobs Least privilege Biometrics (fingerprint, face) Zero Trust Locks, cameras, lighting Multifactor authentication (MFA) MFA combines factors: something you know (password), something you have (token), and something you are (biometric). Least privilege gives each user only the access the job requires.
+Follow a contractor’s access (2.1) # A contractor enters with a smart card or a mobile digital key on an enrolled phone. Door locks control entry. Equipment locks deter removal. Video surveillance records activity and an alarm alerts staff to events such as a forced door.
+Control Role during a support visit Identity and access management (IAM) Ties the account and approved roles to the contractor Single sign-on (SSO) Reuses an authenticated session across eligible services Security Assertion Markup Language (SAML) Carries identity assertions from an identity provider to a relying service Privileged access management (PAM) Grants and records approved administrative access for a short window Data loss prevention (DLP) Applies rules to sensitive transfers such as copying a report to removable media At the end of the visit, verify physical and logical access expire separately. Check for active account sessions even after the contractor returns the badge.
+At the perimeter, bollards block vehicle access, fences mark and restrict entry, and lighting improves visibility. A mechanical key operates a matching lock. A lost electronic key fob needs prompt revocation in the access system. Record which doors the credential covered.
+At sign-in, a directory service stores and organizes users and groups. An access control list (ACL) assigns rights to identities. Under Zero Trust, a connection from inside …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/security-threats-vulnerabilities-best-practices/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 8: Open-Source Intelligence</title><link>https://simeononsecurity.com/red-team-course/open-source-intelligence/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/open-source-intelligence/</guid><description>Evaluate public sources, RDAP, DNS, certificate logs, and scan data. Build a traceable OSINT brief with worked examples and source-quality checks.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/open-source-intelligence-osint-collection-techniques.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/open-source-intelligence/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Open-source intelligence (OSINT) turns publicly available information into an answer to a defined question. Collection alone produces observations. Useful intelligence adds provenance, context, corroboration, uncertainty, and a decision the assessment team is authorized to make.
+Allow about 25 minutes, plus time to complete the evidence-ledger exercise. All organizations, observations, and assessment decisions in the worked case are fictional.
+What You Will Learn # Distinguish a source observation from an inference and a confirmed finding. Explain the limits of registration, DNS, certificate, and scan-index data. Apply search operators and normalize a synthetic list of names. Compare evidence freshness and independent corroboration. Create a research brief which supports a bounded next action. Term Meaning Provenance Where information originated and how you obtained it Observation A specific item recorded from a source Inference A conclusion drawn from one or more observations Corroboration Additional evidence supporting or challenging a claim RDAP Registration Data Access Protocol for structured registration queries Certificate transparency Public logging system for certificates and precertificates ASN Autonomous system number identifying a routing administration Start With a Question # A research question limits both collection and interpretation. “Which externally named services need ownership clarification before our approved scan?” produces a different collection plan from “Which public documents describe the organization’s remote-work policy?” Write the question before opening tools.
+A finding needs a supported statement and its boundary. A search result mentioning a product does not prove the product is deployed now. A service banner naming a version does not establish the installed patch state or exploitability.
+Decision relevance keeps the work focused. If a source does not change the answer or the next authorized action, collecting more of it adds handling work without improving the result. Maintain a short list of unresolved questions instead of an unlimited list of names.
+Research question Useful evidence Premature conclusion Who manages a service? Current inventory plus registration context Shared IP means shared ownership Was a name publicly disclosed? Dated certificate or document record The service is live today Is a technology plausible? Recent technical publication Every listed product is deployed Map the …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/open-source-intelligence/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1202): Software Troubleshooting</title><link>https://simeononsecurity.com/a-plus/software-troubleshooting-windows-apps-malware/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/software-troubleshooting-windows-apps-malware/</guid><description>Master software troubleshooting for the CompTIA A+ 220-1202 Core 2 exam. Diagnose Windows OS issues, mobile OS and application problems, security symptoms, and malware removal.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-software-troubleshooting-illustration.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/software-troubleshooting-windows-apps-malware/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Software Troubleshooting is 23% of the CompTIA A+ 220-1202 Core 2 exam. This module covers Windows OS issues, mobile OS and application problems, security symptoms, and malware removal. Pair this domain with the Core 1 troubleshooting methodology because the same process applies to software.
+Software problems frustrate users and fill the ticket queue. You read the symptoms, match them to a cause, and apply the fix that solves the problem without losing data. This module covers the software faults you will see most.
+Windows OS Troubleshooting # You diagnose the common Windows failures.
+Treat each cause as a possibility. For a boot failure, check whether firmware detects the expected drive before considering boot repair. If a standalone hard drive grinds or repeatedly clicks, stop access, power down safely and arrange a recovery assessment. Skip startup repairs and disk scans.
+Symptom Likely cause Fix BSOD / stop error Bad driver, RAM, or hardware Check driver, run memory test Boot failure Corrupt boot files Startup Repair, bootrec Frequent shutdowns Overheating or PSU Check temps and power Services not starting Dependency or corruption Check Services and Event Viewer Slow performance Startup bloat, low disk, malware Trim startup, free space, scan Time drift Dead CMOS battery or NTP Replace battery, sync time Start with read-only checks. The repair commands below change system files or filesystem structures. Confirm a tested backup, recovery access and approval before attempting repairs. A failing drive warrants a recovery decision before a long disk scan.
+You repair core files from the command line:
+Choose one tool for the diagnosed fault. Avoid running the block as a sequence. chkdsk /r scans for bad sectors and attempts to recover readable data. The scan does not repair damaged hardware.
+sfc /scannow # Repair system files DISM /Online /Cleanup-Image /RestoreHealth # Repair the component store chkdsk C: /f /r # Fix filesystem errors and recover readable data Decide whether to repair (3.1) # Windows symptom What to compare Slow profile load Time to the sign-in screen versus time from sign-in to a usable desktop. Compare a second authorized profile Low memory warning Memory use before and after the affected application opens USB controller resource warning Device behavior with nonessential peripherals disconnected safely. A powered hub adds power but leaves controller limits in place No OS found Firmware …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/software-troubleshooting-windows-apps-malware/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 9: Active Reconnaissance and Scanning</title><link>https://simeononsecurity.com/red-team-course/active-reconnaissance-and-scanning/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/active-reconnaissance-and-scanning/</guid><description>Interpret Nmap port states, scan methods, and vantage points through a loopback exercise, segmentation case, and evidence-based scan plan.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/active-reconnaissance-cybersecurity-scanning.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/active-reconnaissance-and-scanning/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Active reconnaissance sends requests to a system to answer a defined question about its current behavior. A scan result describes what the scanner observed from a particular location at a particular time. It becomes useful when you preserve the method, interpret the limits, and connect the result to an approved next action.
+Allow about 20 minutes, plus time for the loopback exercise. The exercise uses one port on your own machine.
+What You Will Learn # Distinguish host discovery, port state, service identification, and vulnerability validation. Explain the differences between TCP SYN and connect scans. Run a bounded local scan and preserve its output. Analyze conflicting observations from different vantage points. Create a scan plan with evidence requirements and stopping conditions. Term Meaning Vantage point Network location and routing context of the observer Host discovery Probes used to identify responsive addresses Port scan Probes used to classify transport endpoints Service identification Evidence about the application using an endpoint Deconfliction Coordination which distinguishes assessment activity from other events Scan manifest Record of targets, options, timing, source, and purpose Ask a Bounded Question # Start with the decision. “Does the training web service accept TCP connections on its assigned port?” needs less probing than a complete asset inventory. Define the target, transport, port, and allowed method before choosing options.
+Scope and ownership remain separate from reachability. A name resolving to an address does not expand your authorization to every service or tenant using it. Carry unresolved ownership questions from Module 8 into the scan plan instead of resolving them through speculative probes.
+Source selection determines which network boundary the scan tests. Use the agreed assessment source and record its identity. A redirector is a forwarding role, not a requirement for every scan, and a disposable source still creates costs, records, and coordination obligations.
+Question Smallest relevant observation Is this port reachable? Transport response from the approved source Which service answers? Authorized application-level response Does a control block access? Response plus control-side evidence Is a vulnerability present? Separate validated conditions beyond a port label Understand Scan States # Nmap states describe the scanner’s interpretation of responses. An open TCP port accepts …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/active-reconnaissance-and-scanning/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>CompTIA A+ (220-1202): Operational Procedures</title><link>https://simeononsecurity.com/a-plus/operational-procedures-documentation-communication/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/a-plus/operational-procedures-documentation-communication/</guid><description>Master operational procedures for the CompTIA A+ 220-1202 Core 2 exam. Learn documentation, change management, backups, safety, environmental controls, communication, scripting, and AI basics.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/comptia-a-plus-operational-procedures.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/operational-procedures-documentation-communication/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> Click Here to Return To the CompTIA A+ Course Page Operational Procedures is 21% of the CompTIA A+ 220-1202 Core 2 exam. This module covers documentation, change management, backups, safety, environment, professionalism, scripting, remote access, and AI basics. This domain is about doing the job correctly and professionally, not just technically.
+A great technician follows process. You document your work, manage change safely, back up before you break things, stay safe, and treat customers well. This module covers the professional habits that keep IT running and keep you employed.
+Documentation Best Practices # You record everything so others can follow your work.
+Document Purpose Ticketing system Tracks issues and resolutions Asset management / CMDB Inventories hardware and software Standard Operating Procedures (SOPs) Step-by-step process guides Knowledge base Reusable how-to articles Network topology diagrams Maps the network layout Trace a printer ticket (4.1) # Example ticket. “Clinic reception reports the badge reader on the assigned printer stopped responding after a driver change. I classified this as a printing issue affecting one desk. Secure printing works in the next room.” Link the authorized requester and device records. Assign severity from the impact matrix and route unresolved driver issues to the endpoint team.
+Progress and resolution. Record the test time, result and next owner. For example, “The previous driver restored the badge prompt. Reception verified release with a test page with no patient information.” Add the approved package version and installation options to the standard procedure. Submit reusable, sanitized troubleshooting steps for knowledge base review.
+Asset record. An inventory lists devices. A configuration management database (CMDB) also links them to services and dependencies. Trace the asset tag from purchase through assignment, service and retirement. Verify warranty coverage before ordering a replacement and recover any transferable license when retiring the device.
+Change Management # You control change so it does not cause outages.
+Request the change with a documented form. Assess risk and the scope of impact. Test in a sandbox before production. Get approval from the change board. Plan a rollback in case the change fails. Implement during a maintenance window. Document the result. A rollback plan is what saves you when a change goes wrong.
+Classify a printer change (4.1–4.2) # A clinic requests a printer …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/a-plus/operational-procedures-documentation-communication/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 10: Initial Access: Phishing and Delivery</title><link>https://simeononsecurity.com/red-team-course/initial-access-phishing-and-delivery/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/initial-access-phishing-and-delivery/</guid><description>Distinguish phishing delivery, interaction, execution, and access. Interpret campaign metrics, modern Office controls, and Windows architecture with worked examples.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/initial-access-phishing-cybersecurity-illustration.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/initial-access-phishing-and-delivery/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Initial access is the establishment of a usable starting context for an assessment. A delivered message, a clicked link, and code execution represent different outcomes. Your test should identify which boundary it examines and collect evidence appropriate to the tested boundary.
+Allow about 20 minutes, plus time to design the simulation record. The worked examples use synthetic events and require no messages sent to real recipients.
+What You Will Learn # Distinguish delivery, interaction, execution, and communication outcomes. Explain how email, document, identity, and endpoint controls affect an access path. Analyze a synthetic campaign’s rates and ambiguous events. Evaluate whether two simulations support a fair comparison. Create a bounded initial-access test specification and handover record. Term Meaning Delivery A message or artifact reaches the specified destination Interaction A recorded action such as following a link Execution Instructions run in an identified process and security context Foothold Usable access within the assessment’s permitted scope Mark of the Web Windows zone information associated with some downloaded files Simulation artifact Harmless material used to exercise an agreed control or behavior Choose the Access Boundary # Phishing is one initial-access technique, not a universally reliable route. Its outcome depends on the scenario, delivery path, controls, and user context. An assessment might instead examine a public application boundary or begin from a deliberately supplied test account.
+Remote code execution means an input causes instructions to run remotely. An upload feature alone does not establish this condition. File validation, storage location, server configuration, execution permissions, and how the uploaded content is handled determine the effect.
+A web shell is server-side code exposing a command interface through a web application. Its presence is an execution and access concern, not the ordinary outcome of every uploaded document. Keep a suspected upload weakness separate from proof of server-side execution. Read MITRE ATT&amp;amp;CK’s web-shell description .
+Proposed test Boundary examined Minimal useful proof Mail simulation Delivery and recipient response Correlated message and interaction records Document-control test Opening and execution policy Policy result for an inert test artifact Application assessment Input handling and authorization Bounded reproducible behavior …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/initial-access-phishing-and-delivery/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 11: Situational Awareness and Host Operations</title><link>https://simeononsecurity.com/red-team-course/situational-awareness-and-host-operations/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/situational-awareness-and-host-operations/</guid><description>Build a current host-state record using Windows and Linux identity, process, socket, and routing evidence, with a worked snapshot comparison.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/situational-awareness-post-exploitation-techniques.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/situational-awareness-and-host-operations/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Situational awareness is a current, evidence-backed picture of the host and security context where an assessment action would run. It starts with identity and scope, then adds the process, network, and service facts needed for the next decision. Collecting every available field is less useful than answering the right questions accurately.
+Allow about 18 minutes, plus time to create the host-state record. Commands below inspect local state and do not require credential extraction.
+What You Will Learn # Identify the host, account, process, and network context separately. Explain why an interface address does not establish a usable route. Apply read-only Windows or Linux checks in a training environment. Analyze changes between two host snapshots. Create a handover record with freshness and collection limits. Term Meaning Host identity Evidence tying the current system to an approved asset Security context Identity and permissions used by the current process or thread PID Process identifier, valid within its host and lifetime Listener Socket accepting incoming communication Route Rule selecting how traffic reaches a destination Snapshot Observations collected during a stated time window Establish Identity Before Interpretation # A hostname or IP address is one part of an identity check. Match it against the approved inventory and available asset identifiers. DHCP changes, aliases, cloned lab systems, and virtual interfaces make a single label insufficient in some environments.
+The account context is a separate fact. A visible desktop user, a remote session’s user, and a service account need not be the same principal. Reuse the SID and token distinctions from Module 4 before interpreting access results.
+Freshness belongs beside each observation. A process list gathered before a service restart does not describe the replacement process. Record the collection window and repeat only the checks invalidated by a relevant state change.
+Question Evidence Common shortcut to avoid Which host? Inventory match plus local identifiers One familiar name Which account? Current identity and authority Visible desktop owner Which process? PID, image, start time, and context Process filename alone When observed? Timestamp and collection window Undated pasted output Build a Minimal Snapshot # Choose fields by purpose. Before a local configuration check, you need the current account and target object’s context. Before interpreting an outbound …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/situational-awareness-and-host-operations/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 12: User Persistence</title><link>https://simeononsecurity.com/red-team-course/user-persistence/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/user-persistence/</guid><description>Understand user startup triggers, HKCU context, and restoration. Follow a benign Notepad Run-entry lab with evidence and cleanup checks.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/user-persistence-techniques-windows-registry.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/user-persistence/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course User persistence arranges for an action to recur in a user’s context after a defined trigger. A configuration entry, a successful launch, and a verified removal are three separate outcomes. This module uses a visible Notepad startup entry in a disposable Windows VM to examine the complete lifecycle.
+Allow about 20 minutes, plus two lab sign-ins. Use a dedicated test account and save your work before signing out.
+What You Will Learn # Distinguish logon-triggered startup from boot-triggered services. Explain user identity, executable availability, and policy dependencies. Inspect startup configuration before changing it. Observe a benign entry through creation, trigger, and removal. Create a lifecycle record with independent cleanup evidence. Term Meaning Startup entry Configuration requesting execution at a defined trigger Run value Named registry value specifying a command at user logon RunOnce value Startup configuration intended for a single logon execution HKCU HKEY_CURRENT_USER, resolved for the calling context Trigger Event which makes the configured action eligible to run Restoration Return to the recorded baseline with verification Define the Persistence Requirement # Persistence is optional unless the assessment objective requires it. A short test with a controlled starting context might have no reason to create a recurring action. If recurrence is needed, define the trigger, account, duration, and removal owner before choosing a mechanism.
+A Run entry uses logon, so a reboot without the relevant user signing in is not a complete test. A service with automatic startup follows a different lifecycle. User persistence also does not automatically increase the account’s permissions. Read Microsoft’s Run and RunOnce documentation .
+Configuration success proves only the entry was written. The referenced executable must exist, the relevant user must encounter the trigger, and policy must permit the resulting action. Separate those dependencies in both your test and your report.
+Mechanism Trigger context Question to verify User Run value Relevant user’s logon Which user hive and command? User Startup shortcut Relevant user’s logon Which shortcut, target, and arguments? Scheduled task Configured trigger and principal Which conditions and execution identity? Automatic service Service-control startup behavior Which account, dependencies, and service state? Resolve the User Context # HKCU is context-dependent. It is not a …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/user-persistence/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 13: Local Privilege Escalation</title><link>https://simeononsecurity.com/red-team-course/local-privilege-escalation/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/local-privilege-escalation/</guid><description>Evaluate Windows privilege escalation paths through service permissions, DLL loading, evidence quality, and a read-only lab exercise.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/local-privilege-escalation-techniques-windows-api.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/local-privilege-escalation/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Local privilege escalation crosses a permission boundary on a host. A writable directory, unusual service, or scanner finding starts an investigation. Establish which identity controls which operation, which privileged process consumes the result, and what evidence supports the claimed impact.
+This module develops a permission-boundary record. You will inspect a prepared training service without modifying it, compare incomplete findings, and design a minimal validation with a clear stopping point.
+Allow 35–50 minutes. Difficulty: intermediate. The worked case is illustrative, not an observed compromise.
+Learning Outcomes # Define service permissions, file permissions, and DLL search behavior. Explain why a suspicious configuration is an incomplete escalation claim. Inspect a training service and its filesystem permissions. Compare evidence for competing escalation hypotheses. Produce a validation record with a remediation and retest condition. Before You Begin # Use a disposable Windows lab VM with an instructor-provided service named CourseLabService and a documented application directory. Read Windows identity and tokens and host awareness first. Run the inspection from the account whose permissions you intend to assess.
+If no training service exists, complete the paper exercise below. Do not substitute an unfamiliar production service. The inspection commands query state, while service installation, ACL changes, and restarts require a separate exercise specification.
+Requirement Record before inspection Principal Account SID, groups, integrity level, and relevant token privileges Object Exact service name, executable path, and application version Boundary Current rights and the additional operation under review Trigger Permitted event and its expected service impact Evidence Timestamp, command result, trace location, and baseline owner Define the Boundary # A discretionary access control list, or DACL, specifies allowed and denied access entries on an object. Effective access depends on the requested operation and the caller’s token. Reading a configuration is different from changing it, and changing a file is different from replacing its containing directory.
+The service object and its executable are separate securable objects. Permission to query a service does not imply permission to reconfigure it. A service’s configuration, binary, and supporting directories therefore need separate evidence. Microsoft documents …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/local-privilege-escalation/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 14: Privileged Persistence and Process Migration</title><link>https://simeononsecurity.com/red-team-course/privileged-persistence-and-process-migration/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/privileged-persistence-and-process-migration/</guid><description>Understand Windows service persistence, process lifetime, architecture, and migration tradeoffs through read-only inspection and a service lifecycle exercise.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/windows-service-architecture-privileged-persistence-process-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/privileged-persistence-and-process-migration/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Privileged persistence preserves an approved execution opportunity across a defined interruption. A Windows service is one possible mechanism. Its configured account, startup behavior, running process, and recovery dependencies need separate verification.
+This module teaches you to build a service lifecycle record and judge whether process migration serves a concrete requirement. A running callback proves connectivity at one moment. It does not establish boot durability, service health, or successful restoration.
+Allow 35–45 minutes. Difficulty: intermediate. The timeline exercise uses synthetic observations.
+Learning Outcomes # Distinguish service configuration, service state, and process lifetime. Explain account selection and filesystem redirection. Inspect a prepared service without changing its configuration. Evaluate migration against stability and evidence requirements. Create a lifecycle record covering trigger, observation, and restoration. Before You Begin # Use the prepared Windows lab VM and service manifest from local privilege escalation . You need the exact training service name, expected executable path, permitted inspection account, and the owner’s expected start and stop behavior. An instructor-provided trace supports the paper exercise if no VM is available.
+The commands below are read-only queries. A separate service demonstration needs an approved benign service program, a bounded trigger, and a restoration plan. An arbitrary console executable is not a substitute for a program implementing the service interface.
+Prerequisite Why it matters Service manifest Separates lab-owned objects from operating-system services Baseline account Establishes the identity expected during execution Lifecycle description Defines whether the service stays running or completes a task Collection window Connects configuration and process evidence in time Recovery owner Resolves failures before another experiment starts Separate Four States # Service configuration specifies properties such as executable path, startup mode, and account. Service state describes its current relationship with the Service Control Manager, or SCM. Process state describes a particular executing instance. Session state describes the operator’s connection or task transport.
+These states often change together, but they are not interchangeable. A service is configured even while stopped. A process might exit before an operator retrieves its result. A …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/privileged-persistence-and-process-migration/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 15: Persistence Cleanup and Defense Evasion</title><link>https://simeononsecurity.com/red-team-course/persistence-cleanup-and-defense-evasion/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/persistence-cleanup-and-defense-evasion/</guid><description>Restore persistence changes with a precise artifact ledger, correct registry identity, evidence preservation, and independent verification of cleanup.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/persistence-cleanup-defense-evasion-cybersecurity.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/persistence-cleanup-and-defense-evasion/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Cleanup restores agreed system state after an exercise. It removes or reverses the team’s changes while preserving the evidence needed to explain them. Deleting a visible file is only one possible step, and a failed query does not prove an artifact is absent.
+This module develops a restoration ledger linking ownership, baseline, action, verification, and unresolved work. It also separates defense-evasion testing from evidence destruction, so the assessment’s final state remains reviewable.
+Allow 30–45 minutes. Difficulty: intermediate. The worked cleanup case uses synthetic records.
+Learning Outcomes # Define restoration, artifact ownership, and verification scope. Explain how registry identity and loaded hives affect cleanup. Inspect the exact Run entry from the earlier benign exercise. Analyze failed queries, file identity changes, and remaining processes. Create a restoration ledger with an independent review condition. Before You Begin # Bring the baseline records from user persistence and privileged persistence . You need the original account SID, registry location and view, named values, owned files, process observations, and any configuration fields changed during the exercise.
+Use the same disposable VM for the inspection example. If you did not complete the Notepad Run-entry exercise, use the synthetic case instead. This lesson does not create another persistence mechanism or assume every reader has a matching artifact.
+Input Why cleanup needs it Original state Distinguishes restoration from deletion Ownership evidence Prevents removing a similarly named customer object Exact identity Selects the intended user’s configuration Runtime record Finds lab activity still running after trigger removal Evidence location Preserves observations for the final report Define the Restoration Target # A created object usually needs removal if the exercise owns it and the agreement requires no residual artifact. A modified object needs restoration of the affected fields to the agreed baseline. An observed object needs no cleanup merely because it appeared in a tool’s output.
+For example, the earlier Notepad exercise created a named Run value, not the Windows Notepad application. Removing the lab value and closing its identified window addresses those changes. Deleting the operating-system executable would damage an unrelated component.
+Object category Appropriate disposition Created lab value Remove the exact owned value after …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/persistence-cleanup-and-defense-evasion/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Module 16: Domain Privilege Escalation and Kerberos Abuse</title><link>https://simeononsecurity.com/red-team-course/domain-privilege-escalation-and-kerberos-abuse/</link><pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate><guid>https://simeononsecurity.com/red-team-course/domain-privilege-escalation-and-kerberos-abuse/</guid><description>Analyze Kerberos service-ticket exposure, account privilege, encryption choices, and delegation evidence with a domain escalation review record.</description><content:encoded><![CDATA[
+        
+            <img src="https://simeononsecurity.com/img/cover/kerberoasting-domain-privilege-escalation-cyber-security.webp">
+            
+        
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/domain-privilege-escalation-and-kerberos-abuse/">Read the full article at https://simeononsecurity.com/</a>
+
+        
+        
+        <p> ← Return to the Red Team Course Domain privilege escalation combines identity, ticket, directory, and authorization evidence. Kerberoasting is one possible path. A service principal name (SPN) identifies a service account for Kerberos, but it does not grant administrative authority to the account.
+This module builds a ticket and privilege review. You will distinguish a ticket request from offline password analysis, compare service-account designs, and produce a defensible decision about the next approved test.
+Allow 40–55 minutes. Difficulty: intermediate. Examples use synthetic account names and expected evidence.
+Learning Outcomes # Define KDC, TGT, TGS, SPN, service account, and delegation. Explain why ticket encryption and account privilege are separate questions. Inspect ticket-cache and directory evidence in an approved lab. Compare traditional service accounts with managed service accounts. Create a domain escalation review with evidence and limits. Before You Begin # Use the domain lab and collection agreement from networking and Active Directory . Record the requesting principal, domain controller, account names, SPNs, encryption types, and the purpose of each service. Do not request tickets for customer accounts outside the approved scope.
+Record Why it matters Requesting identity Attributes the ticket request to a real principal Service account Separates SPN ownership from authorization Encryption type Determines which analysis paths are relevant Group membership Establishes potential impact after authentication Collection window Connects directory and controller evidence Map Kerberos Roles # Ticket exposure and account impact require separate evidence
+Kerberos uses a key distribution center (KDC) to issue tickets. A ticket-granting ticket (TGT) represents an authenticated session. A ticket-granting service ticket (TGS) authorizes access to a named service and is issued for an SPN.
+Component Role Does it prove privilege? KDC Issues tickets for the domain No TGT Requests later service tickets No TGS Targets one service SPN No SPN Maps a service name to an account No Group membership Contributes to authorization Sometimes, after policy evaluation An SPN is a directory mapping, not an access-control decision. A service account might have no elevated groups, or it might run a critical application with delegated rights. Review both the account and the service it supports.
+Separate Request and Crack # Kerberoasting describes requesting service …</p>
+
+        <br>
+        <a href="https://simeononsecurity.com/red-team-course/domain-privilege-escalation-and-kerberos-abuse/">Read More at https://simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

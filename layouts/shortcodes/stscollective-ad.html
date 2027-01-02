@@ -1,8 +1,0 @@
-{{/* Embeds an existing STS Collective in-article ad partial directly inside
-     an article body. Usage: {{< stscollective-ad "rayhunter" >}} (or
-     "flockyou" / "eyespy" / "stscollective"). Uses the same campaign
-     policy and locale-specific creative as the site's ad slots. */}}
-{{ $brand := .Get 0 | default "stscollective" }}
-{{ if in (slice "stscollective" "rayhunter" "flockyou" "eyespy") $brand }}
-  {{ partial "ads/render-campaign.html" (dict "page" .Page "path" (printf "stscollective/%s-lazy.html" $brand)) }}
-{{ end }}
