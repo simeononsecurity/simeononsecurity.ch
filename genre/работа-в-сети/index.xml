@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Работа В Сети on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Работа В Сети on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/genre/%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B2-%D1%81%D0%B5%D1%82%D0%B8/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/genre/%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B2-%D1%81%D0%B5%D1%82%D0%B8/</link>
+
+    <description>Recent content in Работа В Сети on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 11 Jul 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/genre/%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B2-%D1%81%D0%B5%D1%82%D0%B8/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: стандарты Wi-Fi и планирование каналов</title>
+        
+          <link>https://ru.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link>
+        
+        <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Компьютерные сети"
+            
+              , "Курс подготовки к сертификации"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Сравните стандарты Wi-Fi, скорость PHY и измеренную пропускную способность. Спланируйте каналы и оцените роуминг по замерам для N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: выбор маршрута и переключение шлюза · QoS</title>
+        
+          <link>https://ru.simeononsecurity.com/network-plus/routing-technologies-concepts/</link>
+        
+        <pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Компьютерные сети"
+            
+              , "Курс подготовки к сертификации"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Сравните предпочтение источников, самый длинный префикс и переключение шлюза для N10-009. Проверьте OSPF и пересылку в лаборатории. Проверьте очереди QoS.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: DHCP, диагностика DNS и защищённое время</title>
+        
+          <link>https://ru.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link>
+        
+        <pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Компьютерные сети"
+            
+              , "Курс подготовки к сертификации"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Диагностируйте сбои аренды DHCP и отрицательные ответы из кэша DNS. Проверьте DNSSEC и источники времени с NTS.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: трассировка пакетов OSI и проверка туннелей</title>
+        
+          <link>https://ru.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link>
+        
+        <pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Компьютерные сети"
+            
+              , "Курс подготовки к сертификации"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Проследите пакеты в VLAN и виртуальных сетях. Проверьте пересылку GRE и защиту IPsec для N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

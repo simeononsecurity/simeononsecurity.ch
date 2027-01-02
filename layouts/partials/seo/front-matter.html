@@ -1,8 +1,0 @@
-{{- $metadata := dict -}}
-{{- $source := os.ReadFile . | strings.TrimPrefix "\ufeff" -}}
-{{- $yaml := findRESubmatch "(?s)^---\r?\n(.*?)\r?\n---(?:\r?\n|$)" $source 1 -}}
-{{- $toml := findRESubmatch "(?s)^\\+\\+\\+\r?\n(.*?)\r?\n\\+\\+\\+(?:\r?\n|$)" $source 1 -}}
-{{- with or $yaml $toml -}}
-  {{- $metadata = transform.Unmarshal (index . 0 1) | default dict -}}
-{{- end -}}
-{{- return $metadata -}}

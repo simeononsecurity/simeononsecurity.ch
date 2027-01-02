@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Сетевые Инструменты on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Сетевые Инструменты on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/</link>
+
+    <description>Recent content in Сетевые Инструменты on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 15 Feb 2024 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Устранение проблем с сетевым подключением для надежной работы</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/ensuring-network-reliability_-how-to-troubleshoot-connection-issues/</link>
+        
+        <pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Советы по сетям"
+            
+              , "ИТ-решения"
+            
+              , "Непрерывность бизнеса"
+            
+              , "Кибербезопасность"
+            
+              , "Устранение технических неполадок"
+            
+              , "Цифровая инфраструктура"
+            
+              , "Надежность интернета"
+            
+              , "Восстановление систем"
+            
+              , "Управление сетью"
+            
+              , "Техническая поддержка"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/ensuring-network-reliability_-how-to-troubleshoot-connection-issues/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Стабилизируйте сеть с помощью проверенных методов диагностики проблем подключения и поддержания надежной работы.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/ensuring-network-reliability_-how-to-troubleshoot-connection-issues.webp" length="200054" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: Сетевые инструменты, восстановление шлюза и соседи</title>
+        
+          <link>https://ru.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link>
+        
+        <pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Компьютерные сети"
+            
+              , "Курс подготовки к сертификации"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Проверьте шлюзы и сопоставьте записи LLDP на обоих концах соединения с планом кабельных подключений.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

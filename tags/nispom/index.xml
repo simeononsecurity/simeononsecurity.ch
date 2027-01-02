@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NISPOM on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>NISPOM on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/nispom/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/nispom/</link>
+
+    <description>Recent content in NISPOM on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 20 Jun 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/nispom/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Признаки внутренних угроз</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/insider-threat-indicators-and-identifying-potential-risk/</link>
+        
+        <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "признаки внутренних угроз"
+            
+              , "снижение внутренних угроз"
+            
+              , "потенциальные риски"
+            
+              , "кибербезопасность"
+            
+              , "безопасность данных"
+            
+              , "мониторинг сотрудников"
+            
+              , "контроль доступа"
+            
+              , "аналитика поведения пользователей"
+            
+              , "обучение по вопросам безопасности"
+            
+              , "соответствие нормативным требованиям"
+            
+              , "защита данных"
+            
+              , "мониторинг сети"
+            
+              , "поведение сотрудников"
+            
+              , "доступ к данным"
+            
+              , "необычная сетевая активность"
+            
+              , "изменение рабочего распорядка"
+            
+              , "финансовые трудности"
+            
+              , "недовольство"
+            
+              , "поведение в интернете"
+            
+              , "политики безопасности"
+            
+              , "план реагирования на инциденты"
+            
+              , "NISPOM"
+            
+              , "HIPAA"
+            
+              , "GDPR"
+            
+              , "управление рисками"
+            
+              , "обнаружение угроз"
+            
+              , "снижение внутренних угроз"
+            
+              , "привилегированный доступ"
+            
+              , "подозрительное поведение"
+            
+              , "предотвращение внутренних угроз"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/insider-threat-indicators-and-identifying-potential-risk/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Узнайте о возможных признаках внутренних угроз и эффективных способах снижения рисков для защиты организации.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/An_animated_illustration_showing_a_team_of_diverse.webp" length="107600" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Понимание руководств по классификации безопасности и их роли в защите информации</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/understanding-security-classification-guides/</link>
+        
+        <pubDate>Sat, 17 Jun 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "руководства по классификации безопасности"
+            
+              , "защита информации"
+            
+              , "классифицированная информация"
+            
+              , "постановления правительства"
+            
+              , "снижение рисков"
+            
+              , "контроль доступа"
+            
+              , "информационная безопасность"
+            
+              , "процедуры маркировки"
+            
+              , "процедуры обработки"
+            
+              , "национальная безопасность"
+            
+              , "соответствие"
+            
+              , "внутренние угрозы"
+            
+              , "обмен информацией"
+            
+              , "интеллектуальная собственность"
+            
+              , "принятие решений"
+            
+              , "юридические обязательства"
+            
+              , "этические обязательства"
+            
+              , "международное сотрудничество"
+            
+              , "ISO 27001"
+            
+              , "NISPOM"
+            
+              , "Указ президента США № 13526"
+            
+              , "классификация информации"
+            
+              , "защита данных"
+            
+              , "обработка информации"
+            
+              , "контролируемое совместное использование"
+            
+              , "конфиденциальность информации"
+            
+              , "целостность информации"
+            
+              , "культура информационной безопасности"
+            
+              , "рекомендации по информационной безопасности"
+            
+              , "методы обеспечения информационной безопасности"
+            
+              , "информированность в области информационной безопасности"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/understanding-security-classification-guides/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Узнайте, как руководства по классификации безопасности помогают защищать классифицированную информацию и соблюдать нормативные требования.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/An_image_depicting_a_locked_document_folder_with_a_shield.webp" length="69962" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Перезапись DoD 5220.22-M и современная очистка носителей</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link>
+        
+        <pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "DoD 5220.22-M"
+            
+              , "Очистка носителей"
+            
+              , "NISPOM"
+            
+              , "NIST SP 800-88"
+            
+              , "Перезапись данных"
+            
+              , "Безопасность данных"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Что означал профиль перезаписи DoD 5220.22-M и как выбрать и проверить современный метод очистки носителей.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

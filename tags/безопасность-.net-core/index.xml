@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Безопасность .NET Core on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Безопасность .NET Core on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C-.net-core/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C-.net-core/</link>
+
+    <description>Recent content in Безопасность .NET Core on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 28 Feb 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C-.net-core/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Стандарты безопасного кодирования для разработчиков на C#</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/</link>
+        
+        <pubDate>Tue, 28 Feb 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Безопасное кодирование"
+            
+              , "Разработка на C Sharp"
+            
+              , "Программирование на C Sharp"
+            
+              , "Методы безопасного кодирования"
+            
+              , "Безопасность C Sharp"
+            
+              , "Безопасность ASP.NET"
+            
+              , "Безопасность .NET Core"
+            
+              , "Проверка ввода"
+            
+              , "Хеширование паролей"
+            
+              , "Криптография"
+            
+              , "Минимальные привилегии"
+            
+              , "Статический анализ кода"
+            
+              , "Безопасность веб-приложений"
+            
+              , "Защита от SQL-инъекций"
+            
+              , "Защита от межсайтового скриптинга"
+            
+              , "Защита данных"
+            
+              , "Проверки работоспособности"
+            
+              , "Управление сеансами"
+            
+              , "Рекомендации OWASP"
+            
+              , "Стандарты безопасного кодирования на C Sharp"
+            
+              , "Руководство по безопасности C Sharp"
+            
+              , "Советы по безопасному кодированию"
+            
+              , "Разработка безопасного программного обеспечения"
+            
+              , "Фреймворки для безопасной разработки"
+            
+              , "Методы безопасного кодирования"
+            
+              , "Рекомендации по безопасному кодированию"
+            
+              , "Безопасное программирование на C Sharp"
+            
+              , "Уязвимости в коде"
+            
+              , "Средства безопасного кодирования"
+            
+              , "Руководства по безопасному кодированию"
+            
+              , "Рекомендуемые методы безопасного кодирования на C Sharp"
+            
+              , "Руководство по безопасному кодированию на C Sharp"
+            
+              , "Стандарты безопасного кодирования для разработчиков на C Sharp"
+            
+              , "Методы безопасного кодирования на C Sharp"
+            
+              , "Как внедрить безопасное кодирование в C Sharp"
+            
+              , "Советы по безопасному кодированию для программистов на C Sharp"
+            
+              , "Безопасное кодирование веб-приложений на C Sharp"
+            
+              , "Основы безопасного кодирования на C Sharp"
+            
+              , "Приемы безопасного кодирования для разработчиков на C Sharp"
+            
+              , "Средства безопасного кодирования на C Sharp"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Ознакомьтесь с лучшими практиками безопасного кодирования на языке C#, чтобы минимизировать риск нарушения безопасности и защитить конфиденциальные данные.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/A_cartoon_developer_with_a_lock_icon_as_the_head_surrounded.webp" length="224142" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
