@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CompTIA Network+ on simeononsecurity</title><image><url>https://fr.simeononsecurity.com/img/banner.webp</url><title>CompTIA Network+ on simeononsecurity</title><link>https://fr.simeononsecurity.com/genre/comptia-network+/</link></image><link>https://fr.simeononsecurity.com/genre/comptia-network+/</link><description>Recent content in CompTIA Network+ on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>fr</language><lastBuildDate>Sat, 29 Jul 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://fr.simeononsecurity.com/genre/comptia-network+/index.xml" rel="self" type="application/rss+xml"/><item><title>CompTIA Network+ N10-009 : Outils réseau, rétablissement et voisins de liaison</title><link>https://fr.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link><pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vérifiez la passerelle et comparez les relevés LLDP aux deux extrémités d’une liaison avec le plan de câblage.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp"/></item><item><title>Cours CompTIA Network+ N10-009 et travaux pratiques de dépannage</title><link>https://fr.simeononsecurity.com/network-plus-start/</link><pubDate>Fri, 28 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus-start/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Préparez le dépannage N10-009 avec des ateliers progressifs, un examen final à trois pannes, des traces fournies et un exercice sur le trajet retour IPv6.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_person_holding_a_Network.webp" length="150980" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : Diagnostic réseau et périmètre du changement</title><link>https://fr.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link><pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Testez une hypothèse, limitez la correction et vérifiez le service pour les utilisateurs concernés et non concernés.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : sécurité sans fil et accès des appareils IoT</title><link>https://fr.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Étudiez WPA2, WPA3, PSK et 802.1X pour Network+ N10-009. Provoquez une panne contrôlée en labo et documentez le rétablissement.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : normes Wi-Fi et planification des canaux</title><link>https://fr.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link><pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Comparez les normes Wi-Fi, les débits PHY et le débit mesuré. Planifiez les canaux et évaluez l’itinérance à partir de mesures pour N10-009.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : ARP, NDP et conflits d’adresses IPv6</title><link>https://fr.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link><pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Comparez les associations ARP statiques et issues de DHCP. Vérifiez le rétablissement IPv6 par capture et état d’interface.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : choix des routes et basculement de passerelle · QoS</title><link>https://fr.simeononsecurity.com/network-plus/routing-technologies-concepts/</link><pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Comparez la préférence des routes, le préfixe le plus long et le basculement de passerelle. Vérifiez OSPF pour N10-009. Vérifiez les files QoS.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp"/></item><item><title>CompTIA Network+ N10-009 : DHCP, diagnostic DNS et heure sécurisée</title><link>https://fr.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link><pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Diagnostiquez les échecs DHCP et les réponses DNS négatives en cache. Vérifiez DNSSEC et les sources de temps avec NTS.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp"/></item><item><title>CompTIA Network+ N10-009: suivi des paquets OSI et vérification des tunnels</title><link>https://fr.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><category>
+"CompTIA Network+"
+, "N10-009"
+, "Réseaux informatiques"
+, "Cours de certification"</category><guid>https://fr.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Suivez les paquets dans les VLAN et réseaux virtuels. Vérifiez le transfert GRE et la protection IPsec pour le N10-009.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp"/></item></channel></rss>
