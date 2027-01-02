@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Reklama Routera on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Reklama Routera on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/reklama-routera/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/reklama-routera/</link>
+
+    <description>Recent content in Reklama Routera on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Mon, 10 Jul 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/reklama-routera/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: ARP, NDP i konflikty adresów IPv6</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link>
+        
+        <pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj powiązania ARP z DHCP i statyczne. Sprawdź przywrócenie IPv6 na podstawie przechwyconych pakietów i stanu interfejsu.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

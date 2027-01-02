@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Administracja Systemem Windows on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Administracja Systemem Windows on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/genre/administracja-systemem-windows/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/genre/administracja-systemem-windows/</link>
+
+    <description>Recent content in Administracja Systemem Windows on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/genre/administracja-systemem-windows/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>GPResult: Diagnostyka brakujących zasad grupy w Windows</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link>
+        
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Administracja systemem Windows"
+            
+              , "Active Directory"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Znajdź w GPResult brakujące lub odrzucone obiekty GPO i ustal, który obiekt określa obowiązujące ustawienie.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp" length="133218" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Zasady grupy nie są stosowane? Znajdź przyczynę za pomocą GPResult</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link>
+        
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Administracja systemem Windows"
+            
+              , "Rozwiązywanie problemów systemowych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Użyj GPResult, by znaleźć brakujące linki GPO, odmowy filtrowania zabezpieczeń i ustawienia nadpisane przez inne GPO.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp" length="43976" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>10 najlepszych praktyk bezpieczeństwa PowerShell dla ochrony skryptów</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/powershell-security-best-practices-safeguarding/</link>
+        
+        <pubDate>Tue, 25 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Najlepsze praktyki bezpieczeństwa PowerShell"
+            
+              , "Bezpieczeństwo skryptów"
+            
+              , "Bezpieczeństwo haseł"
+            
+              , "Bezpieczeństwo IT"
+            
+              , "Cyberbezpieczeństwo"
+            
+              , "Administracja systemem Windows"
+            
+              , "Automatyzacja"
+            
+              , "Bezpieczne kodowanie"
+            
+              , "Bezpieczeństwo sieci"
+            
+              , "Ochrona danych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/powershell-security-best-practices-safeguarding/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Zabezpiecz skrypty i sesje PowerShell za pomocą kontroli wykonywania, podpisywania kodu, bezpiecznej obsługi sekretów, ograniczeń dostępu i rejestrowania zdarzeń.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_symbolic_illustration_showing_a_shield_prot.webp" length="76288" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

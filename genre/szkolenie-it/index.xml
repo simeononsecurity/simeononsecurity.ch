@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Szkolenie IT on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Szkolenie IT on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/genre/szkolenie-it/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/genre/szkolenie-it/</link>
+
+    <description>Recent content in Szkolenie IT on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 27 Jul 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/genre/szkolenie-it/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: Diagnozowanie sieci i zakres zmian</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link>
+        
+        <pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Sprawdź hipotezę, ogranicz naprawę i przetestuj usługę dla użytkowników objętych awarią i grupy kontrolnej.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: standardy Wi-Fi i planowanie kanałów</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link>
+        
+        <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

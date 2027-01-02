@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Wydajność Sieci Bezprzewodowej on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Wydajność Sieci Bezprzewodowej on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/wydajno%C5%9B%C4%87-sieci-bezprzewodowej/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/wydajno%C5%9B%C4%87-sieci-bezprzewodowej/</link>
+
+    <description>Recent content in Wydajność Sieci Bezprzewodowej on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Mon, 24 Jul 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/wydajno%C5%9B%C4%87-sieci-bezprzewodowej/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: bezpieczeństwo sieci bezprzewodowej i dostęp urządzeń IoT</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link>
+        
+        <pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Przećwicz WPA2, WPA3, PSK, 802.1X i segmentację IoT przed egzaminem Network+ N10-009. Udokumentuj usterkę w laboratorium i sprawdź przywrócenie usługi.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: standardy Wi-Fi i planowanie kanałów</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link>
+        
+        <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

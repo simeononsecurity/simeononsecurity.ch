@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pamięci USB on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Pamięci USB on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/pami%C4%99ci-usb/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/pami%C4%99ci-usb/</link>
+
+    <description>Recent content in Pamięci USB on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 11 Feb 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/pami%C4%99ci-usb/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>NIST SP 800-88 Rev. 2. Przewodnik po bezpiecznym usuwaniu danych z nośników</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</link>
+        
+        <pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Bezpieczne usuwanie danych"
+            
+              , "NIST SP 800-88"
+            
+              , "Dyski twarde"
+            
+              , "Dyski SSD"
+            
+              , "Pamięci USB"
+            
+              , "Płyty optyczne"
+            
+              , "Bezpieczeństwo danych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Dobierz Clear, Purge lub Destroy dla HDD, SSD i wymiennych nośników flash. Zweryfikuj i udokumentuj wynik.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp" length="91898" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

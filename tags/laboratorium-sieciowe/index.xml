@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Laboratorium Sieciowe on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Laboratorium Sieciowe on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/laboratorium-sieciowe/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/laboratorium-sieciowe/</link>
+
+    <description>Recent content in Laboratorium Sieciowe on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 29 Jul 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/laboratorium-sieciowe/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: Narzędzia sieciowe, przywracanie bramy i sąsiedzi</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</link>
+        
+        <pubDate>Sat, 29 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-network-software-tools-commands/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Sprawdź bramę i porównaj zapisy LLDP z obu końców łącza przełącznika z dokumentacją okablowania.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp" length="147920" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Kurs CompTIA Network&#43; N10-009 i ćwiczenia z diagnozowania usterek sieci</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus-start/</link>
+        
+        <pubDate>Fri, 28 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus-start/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Ćwicz diagnostykę N10-009 z kolejnymi laboratoriami, finałem z trzema usterkami, zapisami poleceń i ćwiczeniem trasy powrotnej IPv6.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_person_holding_a_Network.webp" length="150980" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: Diagnozowanie sieci i zakres zmian</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</link>
+        
+        <pubDate>Thu, 27 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-troubleshooting-methodology/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Sprawdź hipotezę, ogranicz naprawę i przetestuj usługę dla użytkowników objętych awarią i grupy kontrolnej.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_illustration_depicting_a_network_engineer_u.webp" length="159928" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: bezpieczeństwo sieci bezprzewodowej i dostęp urządzeń IoT</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link>
+        
+        <pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Przećwicz WPA2, WPA3, PSK, 802.1X i segmentację IoT przed egzaminem Network+ N10-009. Udokumentuj usterkę w laboratorium i sprawdź przywrócenie usługi.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: standardy Wi-Fi i planowanie kanałów</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</link>
+        
+        <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-plus-course-wireless-standards-technologies/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_different_wi.webp" length="171798" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: ARP, NDP i konflikty adresów IPv6</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</link>
+        
+        <pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj powiązania ARP z DHCP i statyczne. Sprawdź przywrócenie IPv6 na podstawie przechwyconych pakietów i stanu interfejsu.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_symbolic_illustration_depicting_the_seamless.webp" length="89092" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: wybór tras i przełączanie bramy · QoS</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/routing-technologies-concepts/</link>
+        
+        <pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/routing-technologies-concepts/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009. Sprawdź kolejki QoS.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_illustration_of_interconnected_network_devi.webp" length="62296" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: DHCP, diagnostyka DNS i bezpieczny czas</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</link>
+        
+        <pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/network-services-connectivity-options-architecture/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Diagnozuj awarie dzierżaw DHCP i negatywne odpowiedzi DNS w pamięci podręcznej. Sprawdzaj DNSSEC i źródła czasu z NTS.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_cartoon_illustration_showcasing_various_networks.webp" length="250792" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA Network&#43; N10-009: śledzenie pakietów OSI i weryfikacja tuneli</title>
+        
+          <link>https://pl.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</link>
+        
+        <pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "CompTIA Network&#43;"
+            
+              , "N10-009"
+            
+              , "Sieci komputerowe"
+            
+              , "Kurs certyfikacyjny"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/network-plus/networking-fundamentals-osi-model-topologies-network-types/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Śledź pakiety w sieciach VLAN i wirtualnych. Sprawdź przekazywanie GRE i ochronę IPsec na potrzeby N10-009.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp" length="91778" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

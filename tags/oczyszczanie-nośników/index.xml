@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oczyszczanie Nośników on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Oczyszczanie Nośników on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/oczyszczanie-no%C5%9Bnik%C3%B3w/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/oczyszczanie-no%C5%9Bnik%C3%B3w/</link>
+
+    <description>Recent content in Oczyszczanie Nośników on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sun, 12 Feb 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/oczyszczanie-no%C5%9Bnik%C3%B3w/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Nadpisywanie DoD 5220.22-M i obecne metody oczyszczania nośników</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</link>
+        
+        <pubDate>Sun, 12 Feb 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "DoD 5220.22-M"
+            
+              , "Oczyszczanie nośników"
+            
+              , "NISPOM"
+            
+              , "NIST SP 800-88"
+            
+              , "Nadpisywanie danych"
+            
+              , "Bezpieczeństwo danych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Co oznaczał profil DoD 5220.22-M i jak wybrać oraz zweryfikować aktualną metodę oczyszczania nośników.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp" length="126584" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

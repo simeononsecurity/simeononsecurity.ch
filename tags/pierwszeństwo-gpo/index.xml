@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+
+
+
+
+
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pierwszeństwo GPO on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Pierwszeństwo GPO on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/pierwsze%C5%84stwo-gpo/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/pierwsze%C5%84stwo-gpo/</link>
+
+    <description>Recent content in Pierwszeństwo GPO on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/pierwsze%C5%84stwo-gpo/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Zasady grupy nie są stosowane? Znajdź przyczynę za pomocą GPResult</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link>
+        
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Administracja systemem Windows"
+            
+              , "Rozwiązywanie problemów systemowych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Użyj GPResult, by znaleźć brakujące linki GPO, odmowy filtrowania zabezpieczeń i ustawienia nadpisane przez inne GPO.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp" length="43976" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
