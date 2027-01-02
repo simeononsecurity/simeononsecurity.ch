@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ro.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ro</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ro.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Backup și restaurare Headscale pe un server de înlocuire</title><link>https://ro.simeononsecurity.com/articles/headscale-backup-restore-drill/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/headscale-backup-restore-drill/</guid><description>Salvează Headscale cu SQLite, restaurează copia pe o gazdă izolată și verifică reconectarea, DNS și rutele.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/headscale-backup-restore-drill.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Serverul tău Headscale se defectează. Se vor reconecta dispozitivele înregistrate după ce muți copia bazei SQLite pe alt server? Restaurează împreună baza de date, configurația și cheile serverului. Apoi reactivează adresa URL de control inițială pe un server de înlocuire izolat și verifică dispozitivele față de rezultatele de referință.
+Acest exercițiu de backup și restaurare Headscale îți oferă timpul de recuperare, lista verificărilor trecute de serverul de înlocuire și rezultatul revenirii la serverul inițial. Folosește date de laborator și clienți de laborator înregistrați dinainte pentru a ține exercițiul în afara rețelei tailnet de producție.
+Pregătește exercițiul de recuperare # Folosește două servere Linux sau mașini virtuale cu aceeași versiune Headscale, un nume de gazdă pentru serviciul de control rezervat laboratorului și un certificat TLS de încredere pentru acel nume. Dacă vrei să păstrezi proprietarii fișierelor după ID-urile numerice, folosește pe ambele servere aceleași ID-uri pentru utilizatorul și grupul serviciului. Notează versiunea și tipul de instalare. Comenzile de mai jos presupun un pachet Linux standard cu systemd. Dacă folosești containere, oprește containerul Headscale și fă o copie a configurației și a datelor montate pe server. Cerințe de instalare Headscale Ține ambele servere, clienții, routerul de subrețea și serviciul de test într-un laborator izolat. Pune serviciul de test într-o subrețea la care clienții nu au acces direct. Restricționează accesul la infrastructura externă. Folosește un releu de laborator dacă topologia o cere. Înregistrează mai întâi cei doi clienți de test și routerul de subrețea pe serverul sursă. Păstrează intactă starea lor locală Tailscale pe tot parcursul exercițiului.
+Înainte de a opri serverul sursă, notează ID-ul și adresa IP din tailnet ale fiecărui nod, numele MagicDNS al unui nod pereche și o rută de subrețea aprobată. Confirmă că un client ajunge la serviciul care ascultă și că accesul celuilalt este respins. De pe clientul respins, confirmă că o probă separată permisă către același server de aplicație reușește prin router, de exemplu o cerere către un al doilea port. Repetă toate cele trei probe după comutare și după revenire.
+Fă o copie pentru SQLite și identitatea serverului # Păstrează împreună componentele aceleiași copii de siguranță. Găsește căile în configurația instalării active înainte de a crea arhiva.
+Ce incluzi Ce verifici SQLite și directorul de date Calea configurată către …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/headscale-backup-restore-drill/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cum recuperezi fișiere de pe o unitate USB defectă cu GNU ddrescue</title><link>https://ro.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/</guid><description>Recuperează fișiere de pe o unitate USB defectă în Linux. Reia crearea imaginii cu GNU ddrescue folosind un fișier de hartă și verifică fișierele recuperate.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/recover-failing-usb-drive-ddrescue.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Unitatea ta USB dă erori la citire, deși Linux încă afișează capacitatea așteptată? Dacă unitatea rămâne conectată, creează o imagine a întregii unități cu GNU ddrescue. Salvează imaginea de disc (o copie a întregului dispozitiv) și fișierul de hartă (o evidență a progresului copierii) pe o altă unitate fizică.
+Reia copierea cu fișierul de hartă și recuperează fișierele din imagine. Dacă pierderea fișierelor ar fi inacceptabilă, oprește-te și apelează la un serviciu profesionist de recuperare.
+Exercițiul folosește o imagine de 16 MiB cu două fișiere cunoscute. Vei copia primul MiB, vei relua copierea cu același fișier de hartă și vei verifica fișierele recuperate cu ajutorul sumelor de control SHA-256 originale.
+Decide dacă trebuie să te oprești # Oprește-te și apelează la un serviciu profesionist de recuperare dacă nu ai o copie de rezervă și pierderea fișierelor ar fi inacceptabilă. Procedează la fel dacă mufa este deteriorată, unitatea se încălzește mai mult decât de obicei, Linux raportează o capacitate greșită sau dispozitivul se deconectează repetat. Deconectează unitatea după ce s-a oprit crearea imaginii. Evită reconectările și încercările repetate de reparare.
+Încearcă o primă trecere de copiere dacă unitatea USB rămâne conectată, raportează capacitatea așteptată și accepți riscul de a pierde date. Lasă sursa demontată. Nu formata unitatea defectă, nu repara sistemul de fișiere și nu salva nimic pe unitate. Consultă recomandările de siguranță pentru GNU ddrescue .
+Exersează pe o imagine de test # Deschide un terminal în Debian sau Ubuntu cu drepturi de administrator ca să instalezi instrumentele pentru exercițiu. Pachetul se numește gddrescue, iar comanda pentru crearea imaginii este ddrescue.
+sudo apt install gddrescue dosfstools mtools Creează sursa și înregistrează sumele de control # Deschide o sesiune nouă de terminal pentru exercițiu. După ce creezi directorul temporar, rulează toate comenzile cu contul tău obișnuit, folosind fișiere normale. Sistemul de fișiere FAT începe chiar la începutul imaginii. Exercițiul nu necesită un tabel de partiții sau montarea imaginii.
+lab=$(mktemp -d) &amp;amp;&amp;amp; cd &amp;#34;$lab&amp;#34; || exit 1 mkdir originals recovered printf &amp;#39;123,456\n&amp;#39; &amp;gt; originals/REPORT.TXT head -c 2097152 /dev/zero | LC_ALL=C tr &amp;#39;\000&amp;#39; &amp;#39;A&amp;#39; &amp;gt; originals/SAMPLE.BIN (cd originals &amp;amp;&amp;amp; sha256sum REPORT.TXT SAMPLE.BIN) &amp;gt; SHA256SUMS truncate -s 16M source.img mkfs.fat source.img mcopy -i source.img originals/REPORT.TXT originals/SAMPLE.BIN :: Copiază primul MiB și …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/recover-failing-usb-drive-ddrescue/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cum verifici memoria ECC în Linux</title><link>https://ro.simeononsecurity.com/articles/verify-ecc-memory-linux/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/verify-ecc-memory-linux/</guid><description>Verifică dacă ECC este activ în Linux. Verifică hardware-ul, firmware-ul și contoarele de erori de memorie.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/ecc-memory-linux-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pentru a verifica dacă memoria ECC este activă în Linux, verifică ce componente folosești, consultă modul de memorie activ în firmware și caută rapoarte de erori de memorie pe sistem. Un contor care poate fi citit și are valoarea zero arată că, în intervalul de numărare, nu s-au înregistrat erori de acel tip pentru controlerul respectiv. În lipsa contoarelor, raportarea erorilor în Linux rămâne neconfirmată.
+Fă verificările pe sistemul fizic al serverului din laboratorul de acasă sau pe dispozitivul de stocare în rețea (NAS). O mașină virtuală vede componentele și datele de monitorizare pe care le pune la dispoziție hipervizorul. Ghidul despre memoria ECC explică modul în care corectarea erorilor protejează datele.
+Verifică hardware-ul și firmware-ul # Compară modelele exacte ale procesorului și plăcii de bază sau ale sistemului NAS, precum și codurile modulelor de memorie instalate, cu documentația producătorului. Verifică tipul de modul acceptat și ce sloturi trebuie ocupate. Caută o confirmare explicită că sistemul acceptă ECC pentru combinația ta de procesor și memorie. ECC-ul integrat în DDR5 funcționează în interiorul fiecărui cip DRAM și nu acoperă legătura cu controlerul de memorie. Explicația Kingston despre ECC-ul integrat în cipurile DDR5 În BIOS sau UEFI, verifică modul de memorie activ dacă producătorul îl afișează. Notează versiunea firmware-ului și valoarea exactă afișată. Dacă placa afișează doar Auto, consultă descrierea producătorului pentru configurația ta. O intrare în inventar nu precizează ce setare este activă.
+Folosește dmidecode pentru a citi SMBIOS, inventarul hardware furnizat de firmware. Tipul 16 descrie ansamblul fizic de memorie. Tipul 17 descrie dispozitivele de memorie instalate. Citește codul modulului din fiecare slot ocupat și compară lățimea datelor (Data Width) cu lățimea totală (Total Width) când sunt disponibile ambele valori.
+sudo dmidecode --type 16 sudo dmidecode --type 17 În tipul 16, câmpul tip de corectare a erorilor (Error Correction Type) cu valoarea Multi-bit ECC indică faptul că, potrivit firmware-ului, ansamblul acceptă ECC pentru mai mulți biți. O lățime totală mai mare decât lățimea datelor este un alt indiciu. Înainte de a trage o concluzie, confirmă modul configurat folosind date de la firmware sau de la driver. Specificația SMBIOS, tipurile 16 și 17 Citește datele despre erorile de memorie în Linux # În Linux, EDAC desemnează detectarea și corectarea erorilor. Un driver compatibil cu raportarea …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/verify-ecc-memory-linux/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>GPResult: Diagnosticarea unei politici de grup Windows care lipsește</title><link>https://ro.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/</guid><description>Găsește cu GPResult GPO-urile absente sau respinse și identifică GPO-ul care stabilește setarea aplicată.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>De ce nu s-a aplicat o setare Windows utilizatorului sau calculatorului vizat? GPResult afișează setul de politici rezultat (RSoP) pentru un anumit cont sau dispozitiv. Raportul HTML arată dacă un obiect de politică de grup (GPO) lipsește, a fost respins sau s-a aplicat, dar alt GPO are prioritate pentru setarea respectivă.
+Unde rulezi comanda. Folosește Linia de comandă pe dispozitivul afectat cu Windows 11 sau Windows Server, înscris într-un domeniu Active Directory. De ce ai nevoie. Identifică GPO-ul și setarea pe care te aștepți să le vezi. Folosește sesiunea utilizatorului afectat pentru politica de utilizator și o linie de comandă cu privilegii ridicate pentru politica de calculator. Timp și dificultate. Rezervă aproximativ 5 până la 10 minute pentru a genera și a citi primul raport. Citirea raportului nu necesită modificări ale politicii de domeniu. Generează raportul pe calculatorul afectat # În sesiunea utilizatorului afectat, rulează prima comandă pentru politica de utilizator. Pentru politica de calculator, rulează a doua comandă din Linia de comandă cu privilegii ridicate, pe același dispozitiv.
+gpresult /scope user /h &amp;#34;%TEMP%\gp-user.html&amp;#34; gpresult /scope computer /h &amp;#34;%TEMP%\gp-computer.html&amp;#34; Deschide fișierul din folderul temporar al contului care a rulat comanda. Dacă fișierul există deja, alege un nume nou pentru a păstra raportul anterior. Înainte de a compara rezultatele, verifică utilizatorul sau calculatorul indicat și momentul procesării politicilor. Pentru un rezumat text, folosește gpresult /scope user /r sau gpresult /scope computer /r pentru același tip de politică. Documentația comenzii GPResult prezintă opțiunile de raportare și detaliile specifice platformei.
+Pe Windows ARM64, folosește &amp;#34;%SystemRoot%\SysWOW64\gpresult.exe&amp;#34; în loc de gpresult, cu aceleași argumente. Dacă Windows Server Core respinge /h, folosește rezumatul /r și verifică jurnalul de evenimente conform instrucțiunilor de mai jos.
+Citește rezultatul și alege ce verifici # Ce arată raportul Ce verifici în continuare GPO-ul apare la politicile respinse sau excluse prin filtrare Citește motivul. Verifică filtrul de securitate, filtrul WMI sau dacă secțiunea GPO relevantă este dezactivată. GPO-ul nu apare în niciuna dintre liste Verifică unitatea organizațională a contului, legăturile activate, moștenirea și evenimentele de procesare a politicii de grup. GPO-ul s-a aplicat, dar setarea diferă Găsește setarea în raport și verifică ce GPO a stabilit-o. Compară …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/gpresult-troubleshoot-group-policy/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Politica de grup nu se aplică? Diagnostichează problema cu GPResult</title><link>https://ro.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/group-policy-not-applying-gpresult/</guid><description>Folosește GPResult pentru a găsi legături GPO lipsă, refuzuri de securitate și setări suprascrise de alt GPO.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/group-policy-gpresult-diagnostics.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Configurezi o politică pentru computere în Active Directory, dar stația de lucru continuă să folosească vechea setare. De ce nu se aplică politica de grup? Rulează GPResult pe computerul afectat și verifică trei lucruri, în această ordine. Obiectul GPO se află în domeniul de aplicare? Computerul a trecut de filtrarea de securitate? Care obiect GPO a avut prioritate pentru setare?
+La finalul exercițiului vei avea șase rapoarte HTML și o fișă de diagnosticare care asociază fiecare modificare cu rezultatul ei. Pentru a recapitula legăturile și moștenirea, citește prezentarea obiectelor politicii de grup .
+Pregătește o unitate organizațională de test și salvează rapoartele # Folosește un domeniu Active Directory care nu este în producție, o singură unitate organizațională (OU) numită GPResult-Lab și o singură stație de lucru numită LAB-PC01, asociată domeniului, cu Windows 11 Pro sau Enterprise x64. Plasează contul computerului direct în OU de test. Folosește un cont autorizat să gestioneze obiectele GPO de laborator și legăturile lor. Asigură-te că ai și acces de administrator local pe client.
+În Consola de gestionare a politicii de grup (GPMC), creează două obiecte GPO fără legături, numite LAB-GP-Target și LAB-GP-Override. În fiecare, editează Configurație computer &amp;gt; Politici &amp;gt; Șabloane administrative &amp;gt; Sistem &amp;gt; Afișează mesaje de stare foarte detaliate. Pentru obiectul țintă selectează Activat, iar pentru cel care îl suprascrie selectează Dezactivat. Lasă configurația computerului activă în ambele obiecte, păstrează filtrarea de securitate implicită și nu adăuga niciun filtru WMI. Înainte de a începe, verifică moștenirea politicii de grup în OU de test pentru a identifica obiecte GPO concurente. Microsoft documentează setarea pentru mesajele de stare detaliate .
+Rulează comenzile următoare pe LAB-PC01 într-o fereastră Linie de comandă deschisă cu drepturi de administrator. Folosește un folder local nou pentru fiecare rulare. Înainte de a salva raportul, așteaptă finalizarea cu succes a procesării politicii de computer. Executați comenzile pe rând. Opriți-vă dacă pregătirea dosarului sau actualizarea politicii eșuează.
+set &amp;#34;GPRESULT_RUN=%USERPROFILE%\GPResult-Lab-%RANDOM%-%RANDOM%&amp;#34; mkdir &amp;#34;%GPRESULT_RUN%&amp;#34; &amp;amp;&amp;amp; cd /d &amp;#34;%GPRESULT_RUN%&amp;#34; gpupdate /target:computer /force gpresult /scope computer /h 01-scope-before.html Deschide fișierul HTML și verifică numele computerului, ora ultimei procesări a politicii și controlerul de domeniu. În rezultatele computerului, …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/group-policy-not-applying-gpresult/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Ce s-ar întâmpla dacă RSA ar fi compromis astăzi?</title><link>https://ro.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Află ce ar putea expune compromiterea practică a RSA, ce sesiuni TLS și-ar păstra confidențialitatea și cum să refaci certificatele, tokenurile și sistemele de semnare.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Dacă cineva ar demonstra o metodă fiabilă și accesibilă pentru recuperarea cheilor private RSA din chei publice obișnuite, două aspecte ar necesita atenție imediată. Datele înregistrate și protejate prin transportul cheilor RSA ar putea deveni lizibile. Sistemele care se bazează pe semnături RSA ar putea accepta identități, tokenuri sau actualizări falsificate. Sesiunile TLS anterioare care au folosit Diffie-Hellman efemer și-ar păstra confidențialitatea împotriva recuperării cheilor RSA de una singură, dacă schimbul rămâne sigur, iar secretele sesiunii rămân private. RFC 10015, transportul vechi de chei TLS · RFC 9846, TLS 1.3 Acesta este un incident ipotetic. În evaluarea din 3 decembrie 2026, BSI din Germania nu a identificat, pe baza informațiilor disponibile, o amenințare imediată și generalizată la adresa criptografiei implementate în mod obișnuit. Răspunsul de mai jos presupune o metodă verificată independent de recuperare a cheilor private RSA, la un cost relevant pentru sistemele afectate. Pentru context despre cum ar putea ajunge un computer cuantic în acest punct, citește ghidul de migrare post-cuantică . Evaluarea BSI din decembrie 2026 Ce ar însemna compromiterea RSA? # Prima decizie este ce chei și operațiuni afectează rezultatul. O cheie publică RSA conține modulul. Factorizarea unui modul generat corect la un cost practic ar permite reconstruirea capacității cheii private, afectând atât criptarea, cât și semnăturile RSA pentru dimensiunile de cheie vizate. O eroare a unei biblioteci la gestionarea unui singur mod de criptare ar avea un domeniu mai restrâns. Scurgerea unei chei private indică sistemele care folosesc aceeași cheie și încrederea delegată de aceasta. RFC 8017, criptare și semnături RSA · NIST SP 800-57 Partea 1, compromiterea cheilor Rezultatul raportat Ce trebuie stabilit înainte de acțiune Primul răspuns O cheie privată a fost expusă Unde sunt reutilizate aceeași cheie și încrederea asociată Înlocuiește cheia și elimină încrederea afectată Eroare într-o bibliotecă sau în padding Ce versiuni, operațiuni și configurații sunt expuse Aplică remedierea, dezactivează modul afectat și evaluează expunerea cheii Recuperare practică a cheilor private RSA Ce dimensiuni de chei și distribuții obișnuite sunt afectate și cât costă fiecare cheie Planifică eliminarea dependențelor RSA afectate din produse Chiar și o oră pentru fiecare cheie ar conta pentru o autoritate de certificare, un emitent de tokenuri sau un semnatar de actualizări. O …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Ce vede angajatorul tău în Microsoft 365: Teams, fișiere și Copilot</title><link>https://ro.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Află cine vede prezența în Teams, fișierele de lucru, conversațiile șterse și prompturile Copilot în Microsoft 365 și ce se schimbă pe un dispozitiv gestionat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Angajatorul tău are mai multe modalități de a vedea activitatea și conținutul din contul tău de serviciu Microsoft 365. Organizatorul unei întâlniri Teams poate vedea când te-ai conectat. O persoană cu un rol de raportare atribuit poate vedea numărul mesajelor tale, iar un investigator de conformitate cu permisiunile necesare poate recupera mesajele păstrate conform unei politici de retenție. Fiecare vizualizare are un scop diferit și depinde de cine are acces, ce setări se aplică și ce date mai există. Rapoarte de utilizare Microsoft 365 · Politica de prezență Teams · Microsoft Purview eDiscovery Cine vede ce în Microsoft 365? # Începe cu rolul persoanei și întrebarea la care încearcă să răspundă. Un manager care a organizat o întâlnire are acces prin rolul de organizator. Același manager are nevoie de permisiuni separate pentru a vedea rapoarte de utilizare cu nume sau pentru a căuta conținut păstrat.
+Funcție Microsoft 365 Cine are de obicei acces Ce afișează funcția Adoption Score (scor de adoptare) Roluri eligibile de administrator și cititor Utilizarea la nivelul organizației și agregări opționale pe grupuri Rapoarte de utilizare Roluri de raportare atribuite și roluri eligibile de administrator Numărul activităților și datele ultimei activități, cu numele ascunse implicit Prezență Teams Organizatorul întâlnirii și coorganizatorii eligibili Prezența și orele, dacă politica permite Viva Insights Manageri și lideri cu funcția activată Tipare agregate de colaborare, supuse pragurilor de confidențialitate Purview Audit Utilizatori autorizați pentru audit Înregistrări ale evenimentelor acceptate Purview eDiscovery Investigatori autorizați Conținut care poate fi căutat în domeniul investigației În cazul unui incident concret, află ce funcție a generat înregistrarea înainte să tragi concluzii pe baza unui număr, a unui marcaj temporal sau a unui rezultat de căutare.
+Cum interpretezi activitatea și prezența în Teams # Adoption Score și rapoarte de utilizare cu nume # Adoption Score rezumă modul în care o organizație folosește Microsoft 365. Microsoft permite și rapoarte opționale pe grupuri, de exemplu pe departament sau regiune. Raportul Teams User Activity este un raport de utilizare separat, cu numărul de mesaje din conversații private, postări și răspunsuri în canale, apeluri și întâlniri pentru fiecare utilizator. Prezentare generală Adoption Score · Setări de confidențialitate Adoption Score · Raport Teams User Activity În mod implicit, Microsoft …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Criptografie post-cuantică versus RSA: ce trebuie migrat și ce încă blochează implementarea</title><link>https://ro.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Comparați riscurile cuantice pentru RSA și AES, analizați estimările unui atac asupra RSA-2048 și planificați migrarea post-cuantică ținând cont de TLS, suportul furnizorilor și FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Criptografia post-cuantică (PQC) înlocuiește algoritmii cu cheie publică a căror matematică ar fi învinsă de un computer cuantic suficient de capabil. Îmbunătățirea securității vine din schimbarea problemei dificile. RSA se bazează pe dificultatea factorizării unui număr întreg mare. ML-KEM, standardul NIST pentru stabilirea post-cuantică a cheilor, se bazează pe o problemă de rețele pentru care nu se cunoaște niciun atac practic la parametrii standardizați. Criptarea simetrică modernă, precum AES, are un rol diferit și rămâne parte din proiectare. Prezentarea NIST a criptografiei post-cuantice · Foaia de parcurs NIST pentru tranziție RSA-2048 este vulnerabil în teorie. La 3 decembrie 2026, nu există nicio spargere verificată public a unui modul RSA-2048 generat corect. Algoritmul cuantic există. Demonstrațiile publice cu hardware sunt încă departe de calculul cu corectarea erorilor necesar unui atac complet. Cercetarea asistată de IA a redus unele estimări ale volumului de lucru necesar. Aceste progrese merită atenție chiar înainte de apariția hardware-ului adecvat. Foaia de parcurs NIST pentru tranziție · Evaluarea BSI din decembrie 2026 · Cercetare asistată de IA privind circuite RSA-2048 Începeți cu conexiunile care transportă informații ce merită furate acum și decriptate mai târziu. Actualizați stabilirea cheilor pe fiecare segment de rețea relevant, apoi migrați autentificarea și semnăturile pe traseele lor. Unele implementări au deja standarde și suport software. Lacuna apare când o aplicație ascunde setarea, unul dintre parteneri nu poate negocia grupul sau modulul FIPS 140-3 necesar nu oferă un serviciu aprobat pentru operație.
+Idei principale # RSA și curbele eliptice au aceeași slăbiciune cuantică. Cheile RSA mai mari măresc marja de securitate clasică, dar păstrează problema factorizării. Algoritmul lui Shor se aplică și problemelor logaritmului discret din spatele schemelor uzuale Diffie-Hellman și ale curbelor eliptice. Chiar și spargerea viitoare a RSA-2048 ar necesita timp. Estimările publicate pentru unele mașini ipotetice variază de la ore la zile, cu diferențe mari în ipotezele despre arhitectură și resurse. AES se confruntă cu altă amenințare cuantică, o accelerare generică a căutării cheilor. O conexiune securizată îndeplinește mai multe roluri criptografice. O conexiune TLS ar putea folosi stabilirea hibridă a cheilor cu ML-KEM, un certificat RSA sau ECDSA și AES-GCM pentru datele în tranzit. Fiecare alegere răspunde unei alte …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Instalează RayScout pe un Orbic RC400L cu acces USB autorizat</title><link>https://ro.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Rulează demonstrația RayScout sau instalează hubul pe un Orbic RC400L cu acces administrativ USB autorizat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Instalează RayScout copiind hubul ARMv7 al proiectului pe un Orbic RC400L a cărui sesiune USB de depanare existentă are deja acces de administrator. Pornește hubul în prim-plan și deschide tabloul de bord prin redirecționare USB. Pe un Orbic standard sau pe un dispozitiv fără acces administrativ existent, începe cu demonstrația pentru desktop de mai jos. Vei obține aceeași interfață, cu observații simulate.
+Acest ghid descrie versiunea v1.0.1. Fișierele executabile pentru desktop sunt programe de instalare pentru sistemele de operare respective. Fișierul separat rayscout-linux-armv7 este binarul hubului folosit aici. Programul de instalare și README-ul cu etichetă au opțiuni de meniu diferite, iar instalatorul de rețea depinde de o cale privilegiată de acces la dispozitiv. Procedura de copiere directă de mai jos folosește sesiunea USB existentă. A fost verificată în raport cu sursa etichetată. Rularea pe dispozitiv nu a fost încă verificată. Versiunea RayScout v1.0.1 Verifică dispozitivul și descarcă fișierele # Citește eticheta hardware. Folosește un Orbic RC400L pe care funcționează EFF Rayhunter. Un RC400LX asemănător sau un alt dispozitiv acceptat de Rayhunter necesită dovezi separate de compatibilitate. Cerințele hardware RayScout Exportă înregistrările Rayhunter de care ai nevoie și salvează-le în afara hotspotului. Încarcă dispozitivul și conectează-l la un computer cu Android Debug Bridge (ADB), folosind un cablu USB care transferă date. Comenzile de înregistrare EFF · Documentația Android Debug Bridge Descarcă rayscout-linux-armv7 din versiunea etichetată și rules.json din aceeași etichetă . Calculează SHA-256 al binarului cu shasum -a 256 rayscout-linux-armv7 pe macOS, sha256sum rayscout-linux-armv7 pe Linux sau Get-FileHash rayscout-linux-armv7 -Algorithm SHA256 în PowerShell. Compară valoarea completă cu digest pentru resursa ARMv7 din metadatele versiunii GitHub v1.0.1 . O potrivire confirmă că descărcarea corespunde resursei publicate. Transferă și pornește hubul prin USB # Pe computer, verifică sesiunea USB. Pentru această procedură, conectează numai Orbic. Continuă când ADB afișează dispozitivul așteptat ca device, iar shell-ul existent raportează uid=0. Dacă ADB raportează unauthorized sau shell-ul are alt ID de utilizator, oprește-te înainte să copiezi fișierele. Documentația ADB despre dispozitive și shell adb devices -l adb shell id În dosarul care conține cele două fișiere descărcate, salvează următorul conținut ca config.json. Ambii …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Laborator de confidențialitate Orbic RC400L cu Rayhunter, DagShell și RayScout</title><link>https://ro.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Configurează un laborator de confidențialitate Orbic RC400L și testează tablourile locale Rayhunter, DagShell și RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un Orbic RC400L reunește trei funcții într-un hotspot LTE de buzunar. EFF Rayhunter semnalează activitate celulară neobișnuită. DagShell afișează interfețele, rutele și starea conexiunii hotspotului. RayScout adaugă observații Wi-Fi și despre celula deservitoare, apoi rezumă alertele Rayhunter. Pe o stație privată de testare a penetrării, cele trei vizualizări te ajută să-ți documentezi echipamentul și să înțelegi ce nivel a produs o constatare.
+Începe cu o unitate pregătită sau cu acces autorizat deja disponibil. Verifică câte un serviciu și notează ce funcționează după repornire. Administratorul RayScout documentează funcționarea alături de Rayhunter și, opțional, DagShell. Configurația cu trei instrumente descrisă aici a fost verificată în raport cu documentația și codul sursă al proiectelor. Performanța și stabilitatea pe o singură unitate necesită încă un test hardware. Documentația RayScout v1.0.1 Trei instrumente și trei tablouri locale # Conectează-te la rețeaua Wi-Fi privată a dispozitivului Orbic și introdu adresa completă, inclusiv schema și portul. Adresele de mai jos presupun gateway-ul implicit al hotspotului și portul implicit de ascultare al fiecărui serviciu.
+Instrument Tablou de bord Utilizare EFF Rayhunter http://192.168.1.1:8080 Pornește sau verifică o înregistrare celulară, inspectează euristicile și descarcă o captură. DagShell https://192.168.1.1:8443/ Verifică timpul de funcționare, interfețele hotspotului, rutele și conexiunile active. RayScout http://192.168.1.1:8090 Vezi observațiile Wi-Fi și ale celulei, starea Rayhunter și exportă o sesiune locală. Rayhunter și RayScout oferă tablourile prin HTTP. DagShell folosește HTTPS cu un certificat local. Un avertisment al browserului înseamnă că acesta nu a stabilit încrederea în certificat. Verifică certificatul sau autoritatea de certificare semnatară în evidența de aprovizionare înainte să ai încredere în tablou. Păstrează interfețele administrative pe o conexiune privată de management. Documentația EFF despre interfața web · Accesarea tabloului DagShell · Accesarea tabloului RayScout Pornește câte un serviciu # Începe cu Rayhunter. Verifică dacă eticheta hardware indică RC400L. Introdu un SIM compatibil pentru monitorizarea celulară. EFF precizează că Rayhunter nu necesită un plan de servicii plătit. Utilizarea obișnuită a hotspotului pentru Internet ține de cerințe separate ale operatorului. Deschide Rayhunter și verifică existența unei înregistrări cu un marcaj temporal plauzibil. …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout pe Orbic RC400L: monitorizarea Wi-Fi și celulară</title><link>https://ro.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Află cum RayScout combină observațiile Wi-Fi și celulare ale Orbic RC400L cu alertele EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>RayScout transformă Orbic RC400L într-un tablou de bord local pentru observații Wi-Fi și celulare. Proiectul independent în Go al AnubisDarkwatch rulează alături de EFF Rayhunter și preia alerte selectate de la Rayhunter. Principalul avantaj este contextul. Vezi într-un singur loc mediul wireless din apropiere și constatările Rayhunter, apoi deschizi Rayhunter pentru a examina înregistrarea celulară originală. Proiectul RayScout Pentru cercetarea exclusivă a supravegherii celulare, începe cu Rayhunter. Adaugă RayScout atunci când observațiile Wi-Fi, exporturile cu locație sau senzorii Bluetooth opționali te ajută să răspunzi la o întrebare concretă. Această prezentare descrie RayScout versiunea 1.0.1, publicată la 2 decembrie 2026. Funcțiile de mai jos provin din sursa etichetată și documentația proiectului. RayScout 1.0.1 Ce observă RayScout # Intrare RC400L standard La ce să te aștepți Wi-Fi Da Observații ale punctelor de acces de 2,4 și 5 GHz, cu indicii despre producător bazate pe prefixele adreselor MAC. Rețea celulară Da Informații despre celulă de la modem și un rezumat separat al alertelor Rayhunter. Bluetooth Low Energy Adaugă un senzor Modulul complementar XIAO ESP32-S3 documentat trimite observații Bluetooth către hub. GPS Adaugă o sursă de locație Un telefon sau un modul compatibil furnizează poziția pentru înregistrări geografice. LoRa Adaugă hardware compatibil Releul opțional Wio-SX1262 transmite alerte prin radio. RayScout folosește instrumentele hotspotului pentru scanarea Wi-Fi și interoghează periodic modemul pentru informații despre celule. Scanarea Wi-Fi poate transmite trafic obișnuit de sondare. Releul LoRa transmite când îl folosești pentru alerte. RC400L este un hotspot LTE. Capacitatea RayScout de a interpreta câmpuri celulare mai noi nu adaugă un radio 5G la Orbic. Documentația RayScout pentru versiune · Manualul Orbic Speed 4G De ce să păstrezi Rayhunter instalat # Rayhunter analizează semnalizarea celulară proprie hotspotului pentru modele asociate cu simulatoare de stații de bază. RayScout rezumă constatările selectate din Rayhunter și le afișează alături de propriile observații. Deschide înregistrarea originală în Rayhunter când ai nevoie de numele euristicii, momentul sau captura. O schimbare de celulă în RayScout și o alertă Rayhunter sunt dovezi diferite. Niciuna nu identifică operatorul unui emițător din apropiere. Prezentarea Rayhunter de la EFF · Constatările EFF din primele implementări Să presupunem că punctul tău de …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Teste de performanță NVIDIA RTX PRO Blackwell pentru IA locală: de la 16 la 96 GB</title><link>https://ro.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Compară cinci GPU-uri RTX PRO Blackwell în conversații rulate local, generare video și execuția simultană a agenților de programare. Vezi când contează cei 24, 32, 48 și 96 GB de VRAM.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pentru o stație de lucru pe care aș rula conversații locale și generare video, m-aș opri la RTX PRO 4500 cu 32 GB. Placa de 24 GB a rulat deja un model cu 27 de miliarde de parametri la precizie de 4 biți. Pe placa de 32 GB a încăput versiunea pe 8 biți și s-au finalizat toate cele nouă sarcini video. După trecerea la 48 GB, niciun model suplimentar din cele opt testate nu a încăput în întregime în memoria GPU, dar a crescut numărul de agenți de programare care rulează simultan de la nouă la 16. Testele de performanță ale lui Alex Ziskind Alegerea plăcii depinde de ce trebuie să încapă simultan în memorie. Pentru un singur utilizator, dimensionează placa după model sau după cea mai solicitantă randare. Pentru un server partajat, rezervă memorie atât pentru conversații, cât și pentru ponderi. Un server care rulează un model folosește o singură copie a ponderilor pentru toți utilizatorii. Fiecare conversație activă are totuși nevoie de memorie pentru propriul prompt și propriul răspuns.
+De câtă memorie are nevoie un agent de programare? # Un agent de programare citește fișiere, apelează instrumente și folosește rezultatele în schimburile ulterioare. Fiecare sesiune deschisă păstrează starea conversației în memoria GPU. Testul Agent Headroom a reluat o sesiune de programare înregistrată, inclusiv apelurile la instrumente, folosind același model 9B pe cinci plăci. Fiecărui agent i s-a alocat spațiu pentru până la 64.000 de tokenuri de context. Un agent a fost numărat numai dacă a finalizat fiecare schimb. Testul agenților de programare De la placa cu cea mai mică memorie la cea cu cea mai mare, o capacitate totală de șase ori mai mare a permis rularea unui număr de agenți de 19 ori mai mare. Fiecare placă a găzduit o singură copie a modelului. Memoria disponibilă peste acest necesar fix a permis deschiderea mai multor sesiuni. Sesiunile au continuat să împartă resursele de calcul și lățimea de bandă a memoriei. La nivelurile de încărcare testate pentru cele două plăci, un agent de pe 4500 a generat text mai repede decât unul de pe 6000, dar 6000 a deservit simultan cu 29 mai mulți agenți.
+Model RTX PRO și VRAM Agenți care au finalizat fiecare schimb Viteză de generare per agent la sarcina respectivă 2000 · 16 GB 2 Neraportată 4000 · 24 GB 5 Neraportată 4500 · 32 GB 9 Aproximativ 61 tokenuri/s 5000 · 48 GB 16 Neraportată 6000 Max-Q · 96 GB 38 Aproximativ 19 tokenuri/s Sesiuni finalizate cu un singur model 9B partajat și o fereastră de context de 64K per agent. …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Ce laptopuri, PC-uri și telefoane vechi merită folosite pentru AI în regim privat?</title><link>https://ro.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Folosește llama.cpp RPC pentru a încadra un model în memoria a două calculatoare, compară opțiunile de rulare cu Ollama și măsoară viteza de procesare a prompturilor, memoria rămasă disponibilă și puterea electrică absorbită de echipamentele pe care le ai de rezervă.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un singur model pe două calculatoare? Rulează llama-server pe calculatorul care găzduiește fișierul modelului și un worker llama.cpp RPC pe celălalt. Workerul păstrează o parte din model și efectuează calculele cu propriile resurse hardware. Cu versiunea standard a Ollama, un al doilea server îți oferă o altă destinație pentru o cerere întreagă. Alege în funcție de resursa care îți lipsește: spațiu pentru un singur model, timp pentru procesarea unui prompt lung sau capacitate pentru un al doilea utilizator.
+Începe cu cel mai rapid calculator pe care îl ai deja. Încearcă o solicitare reală pe un model local, apoi stabilește ce problemă ar rezolva un al doilea dispozitiv. Consumul unui laptop de rezervă se justifică dacă acesta termină transcrierile în timp ce PC-ul desktop se ocupă de chat. Merită să împarți un model între cele două calculatoare dacă niciunul nu are suficientă memorie disponibilă și dacă, după împărțire, modelul răspunde suficient de repede pentru sarcina ta. Un telefon vechi își găsește adesea utilitatea ca dispozitiv client.
+Verifică ce încape pe un singur dispozitiv # Trei telefoane cu câte 8 GB și un laptop cu 16 GB însumează 40 GB de RAM instalată. O aplicație de pe laptop vede doar memoria laptopului. Sistemul de operare și celelalte programe au nevoie de o parte din ea. Mediul de execuție al modelului are nevoie de spațiu pentru ponderi, zone tampon temporare și o memorie cache cheie-valoare, care păstrează informații despre tokenurile anterioare. Conversațiile mai lungi și un număr mai mare de utilizatori simultani cresc necesarul de memorie. Chiar dacă fișierul modelului este mai mic decât memoria RAM instalată, testează încărcarea la lungimea de context pe care o vei folosi. Dimensiunea modelului, contextul și memoria Echipamente pe care le ai deja Prima sarcină de încercat PC sau laptop vechi de birou Încarcă local un model cuantizat de mici dimensiuni. Cronometrează rezumarea unui document pe care îl folosești frecvent. PC desktop pentru jocuri Verifică dacă mediul de execuție instalat recunoaște GPU-ul. Urmărește memoria GPU și memoria RAM a sistemului în timpul încărcării modelului. Telefon de rezervă Folosește browserul drept client de chat sau rulează o sarcină simplă fără conexiune la internet. Verifică starea bateriei înainte de a lăsa dispozitivul conectat la încărcător. Al doilea calculator cu resurse suficiente Dă-i o sarcină proprie, precum transcrierea, generarea de reprezentări vectoriale pentru căutare sau rularea …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cum să minezi NEB pe Linux cu un GPU NVIDIA și Suprnova</title><link>https://ro.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Minează NEB pe Linux cu un GPU NVIDIA. Compară adresele TLS, comisioanele și pragurile de plată la Suprnova, HeroMiners, 2Miners și LuckyPool.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pentru a mina Neural Engine Byte (NEB) pe Linux, furnizează programului Suprminer adresa ta publică de primire NEB și conectează-te la portul TLS 7806 al Suprnova pentru minare în pool. Primul indiciu util este o contribuție marcată ca acceptată în programul de minare. Al doilea este apariția unui worker la aceeași adresă în pool. Trei plăci GeForce RTX 3070 au trecut ambele verificări în testul nostru din noiembrie 2026. Testul a folosit Suprminer v1.9.63, înainte de actualizarea rețelei din decembrie. Ghid de configurare Suprnova Idei principale # Furnizează poolului doar adresa ta publică de primire. Păstrează fișierul criptat al portofelului și parola pe un calculator de încredere. Verifică dacă fiecare GPU selectat are o contribuție acceptată și dacă numele workerului apare pe Suprnova. Compară adresele pool-urilor de minare NEB înainte să alegi unul de rezervă. Urmărește recompensele de la starea neconfirmată până când devin eligibile pentru plată, înainte de a le lua în calcul ca monede disponibile pentru cheltuire. Înainte să începi # Echipament și timp. Acest ghid folosește Linux pe x86-64 și o placă NVIDIA RTX 3070. Versiunea de Suprminer folosită în ghid acceptă seria GTX 16 și seriile RTX de la 20 la 50 și recomandă driverul NVIDIA 610 sau o versiune mai nouă. Rezervă aproximativ 15 până la 30 de minute pentru configurare dacă driverul funcționează, plus timpul necesar pentru contribuții și plată. Ai nevoie de acces la un shell și la directoare în care ai drept de scriere. Rulează programul de minare ca utilizator obișnuit. Portofel și software. Proiectul NEB furnizează portofelul. Suprnova distribuie separat Suprminer. Păstrează cele două pachete în directoare diferite pentru a ține separat fișierele cu sumele de control. Versiunea publicată a portofelului NEB · Versiunea Suprminer folosită mai jos Selectarea plăcilor. Rulează nvidia-smi -L și notează UUID-ul fiecărui GPU rezervat pentru acest test. Oprește mai întâi celelalte sarcini care rulează pe plăcile respective. Exemplul de comenzi shell de mai jos folosește un singur GPU. Poolul acceptă mai multe GPU-uri sub același worker. Ghidul Suprminer pentru NEB 1. Creează un portofel și salvează adresa de primire # Pe un calculator de încredere, descarcă pachetul portofelului NEB 1.2.0 pentru sistemul tău de operare. Pentru pachetul Linux, versiunea publicată include o cheie de semnare, o listă semnată cu sumele de control și o semnătură a arhivei. Compară amprenta cheii cu cea din …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cum să rulezi un singur model lingvistic pe două telefoane Android vechi</title><link>https://ro.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Conectează două telefoane Android cu PrivateLM, apoi estimează timpul de încărcare prin RPC în llama.cpp și numărul de tokenuri generate pe secundă, folosind lățimea de bandă măsurată pe telefoane și viteza presupusă a unei legături gigabit.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Două telefoane Android vechi pot rula împreună un singur model lingvistic. În PrivateLM, un telefon deschide fișierul modelului și rulează conversația. Celălalt păstrează în RAM o parte din ponderi și efectuează calcule pe procesorul propriu. Începe cu un model mic care încape pe primul telefon. Trimite aceeași solicitare cu și fără al doilea telefon, apoi verifică timpul de răspuns și repartizarea memoriei. Dacă ai un laptop sau un calculator de rezervă ori vrei să folosești un telefon doar ca ecran de chat, vezi cum să alegi un rol pentru echipamentele vechi într-o configurație de IA privată .
+Pregătește cele două telefoane # Ambele telefoane trebuie să ruleze o versiune de Android 9 sau mai recentă, compilată pentru ARM pe 64 de biți. Alege drept coordonator telefonul mai rapid, cu mai multă memorie liberă. Nu lăsa niciunul dintre telefoane să intre în repaus în timpul primei rulări. Pașii de mai jos se bazează pe versiunea PrivateLM cu suport pentru clustere Android și pe codul ei sursă. Măsurătorile de viteză de mai jos provin dintr-un proiect separat, care precizează ce dispozitive a folosit. Versiunea PrivateLM cu suport pentru clustere · Cerințe de compilare pentru Android Pe ambele telefoane, descarcă PrivateLM-1.0.7.apk din fișierele versiunii indicate mai sus. Deschide fișierul și, dacă Android îți cere, permite aplicației cu care l-ai deschis să instaleze pachetul. După instalare, dezactivează din nou permisiunea. Doar pe coordonator, descarcă qwen2.5-0.5b-instruct-q4_k_m.gguf de la Qwen. GGUF este formatul fișierului de model folosit în acest exercițiu. Fișierul descărcat are 491 MB. Lasă loc atât pentru fișierul descărcat, cât și pentru copia importată. Telefonul auxiliar primește ponderile alocate când se încarcă modelul. Fișierul exact al modelului Qwen Conectează ambele telefoane la o rețea Wi-Fi privată în care pot comunica între ele. După ce termini descărcările, poți folosi un router de rezervă fără conexiune la internet, la care ai conectat doar dispozitivele de test. Telefonul auxiliar acceptă conexiuni RPC llama.cpp fără autentificare. Lasă serverul HTTP opțional dezactivat și folosește o solicitare inofensivă. Implementarea rolului auxiliar pe Android Asociază telefonul auxiliar și rulează modelul de două ori # Pe ambele telefoane, deschide Settings (Setări) și selectează Phone cluster (Cluster de telefoane). Pe telefonul de rezervă, alege Worker (Auxiliar). Dacă Android îți cere să permiți utilizarea nerestricționată a bateriei, …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Produce dovada de antrenare a NEB rezultate utile pentru cercetare?</title><link>https://ro.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Evaluează blockchainul NEB pe baza modelelor sale Kepler și TESS, a unui test de control nereușit pe stele mai puțin luminoase și a dovezilor necesare pentru utilizarea științifică pe termen lung.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Neural Engine Byte (NEB) produce modele disponibile pentru examinare independentă. Testul publicat care oferă cele mai solide dovezi arată și unde modelul încetează să mai fie util. Pe semnalele telescopice rezervate pentru evaluare, modelul NEB pentru Transiting Exoplanet Survey Satellite (TESS) a identificat 223 din 250 de eclipse. Pe un eșantion de stele mai puțin luminoase, același model a semnalat mai multe eclipse în testul de control cu zgomot decât în observațiile reale. Pentru un astronom, aceste rezultate justifică testarea unui model gratuit. Pentru un miner care cântărește costul energiei electrice pe mai mulți ani, cererea pentru rezultatele produse rămâne nedovedită. Experimentul TESS și testul de control ale proiectului Ce rămâne după un bloc în sistemul NEB bazat pe dovada de antrenare # Dovada de antrenare condiționează eligibilitatea pentru o recompensă de minerit de un calcul efectuat pe datele de antrenare. NEB folosește aritmetică întreagă, astfel încât celelalte noduri să reproducă exact rezultatul. O funcție hash numită BLAKE3 transformă rezultatul și cheia încercării într-un bilet numeric. Dacă biletul îndeplinește pragul mai permisiv al rețelei, minerul obține o contribuție eligibilă. Dacă îndeplinește pragul mai strict pentru bloc, minerul poate propune un bloc. Regulile NEB pentru contribuții Rețeaua principală NEB a fost lansată pe 18 noiembrie 2026 cu două clasificatoare, rețele neuronale mici antrenate să atribuie etichete semnalelor. Modelul Kepler separă posibilele tranzituri planetare de rezultatele fals pozitive. Un tranzit este o scădere a luminozității unei stele atunci când un obiect trece prin fața ei. Modelul TESS separă semnalele asemănătoare eclipselor de semnalele fără relevanță. Fiecare model are propriile ponderi, valorile numerice învățate în timpul antrenării. Blocurile folosesc alternativ cele două seturi de date. Specificația rețelei principale · Arhitectura modelelor De la GPU la un model reutilizabil Ce stabilește protocolul Încercare Un antet candidat selectează 16 eșantioane. Gradientul calculat pe baza lor în cadrul antrenării, care indică o ajustare propusă a ponderilor, contribuie la calcularea unui bilet de loterie. Contribuție la lanț Un bilet care îndeplinește pragul stabilit de rețea pentru contribuții este eligibil pentru includere. Contribuțiile cu prag mai permisiv, folosite de un pool pentru evidența internă, au un scop distinct. Actualizarea modelului Un bloc enumeră contribuțiile eligibile …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rentabilitatea minării NEB și Pearl pe trei plăci RTX 3070</title><link>https://ro.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Compară recompensele NEB creditate de pool cu estimarea pentru Pearl pe aceleași plăci, la $0.115/kWh. Vezi la ce preț NEB se acoperă costul electricității și ce înseamnă propunerea FP8 a Pearl pentru RTX 30 și 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Pearl a avut marja zilnică estimată mai mare după costul electricității plăcilor video pe cele trei plăci RTX 3070 ale noastre. La $0.115/kWh, testul Neural Engine Byte (NEB) a dat o marjă de $1.01 pe zi după scăderea costului electricității consumate de plăci sau de $1.25 dacă toate recompensele neconfirmate ajungeau la maturitate. Pentru aceleași plăci, estimarea la minarea Pearl (PRL) a fost de $2.81 pe zi. În acest test, NEB a acoperit costul electricității consumate de plăci, suficient cât să merite reevaluat dacă minarea Pearl devine nerentabilă. Marja exclude prețul de achiziție al plăcilor.
+Cât au produs trei plăci RTX 3070 la minarea NEB # La 7:38 seara, ora centrală a SUA, pe 28 noiembrie 2026, trecuseră aproximativ 22.13 ore de la începutul testului Suprnova. Toate cele trei plăci figurau sub un singur worker. API-ul de cont Suprnova indica 3.17454 NEB plătiți, 0.86145 NEB confirmați și în așteptarea plății și 0.51558 NEB neconfirmați.
+Valoarea de 4.03599 NEB din câmpul totalBalance al API-ului poolului include plățile anterioare. Cu recompensele care încă nu ajunseseră la maturitate, totalul câștigat până atunci în contul de la pool ajunge la 4.55157 NEB. Aceste recompense includ și sumele obținute în două rulări scurte de configurare, imediat înaintea sesiunii cronometrate. Condițiile de plată Suprnova · Documentația API-ului poolului Am evaluat recompensele la $0.442 per NEB, cotația SafeTrade pentru perechea NEB/USDT afișată de pool, considerând USDT la paritate cu dolarul. Fluxul de date indica un volum de aproximativ 14 049 USDT în ultimele 24 de ore. Prețul ultimei tranzacții servește la evaluare. Prețul la care se poate vinde o anumită cantitate depinde de ofertele de cumpărare, de diferența dintre cotațiile de cumpărare și de vânzare și de comisioane. Testul nu a inclus nicio vânzare. Fluxul de cotații Suprnova · Piețele pe care este listat NEB USD pe zi, trei plăci NEB, recompense confirmate / cu cele neconfirmate incluse Estimare Pearl Venit brut înainte de comisioane Nemăsurat $3.67 După comisioanele poolului și ale programului de minare $1.93 / $2.18 $3.56 Costul electricității consumate de plăci $0.93 $0.75 Marjă după scăderea costului electricității consumate de plăci $1.01 / $1.25 $2.81 Calculele folosesc valori de intrare nerotunjite. Pearl a avut un avans de $1.55 pe zi pentru întregul sistem de minare, chiar și cu recompensele NEB care încă nu ajunseseră la maturitate. Marja NEB a fost cu 55% mai mică decât cea estimată pentru …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cum să alegi un model AI local fără cenzură</title><link>https://ro.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Compară variantele locale după răspunsuri complete, capacități păstrate, utilizarea contextului, cuantizare și memoria VRAM necesară.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Alegerea modelului: evaluează fiecare variantă după răspunsurile utile pe care le finalizează, calitatea pe care o păstrează și memoria de care are nevoie volumul tău de lucru. Un număr mic de refuzuri sau o fișă populară a modelului nu demonstrează aceste rezultate.
+Eticheta fără cenzură nu are o scară standard de performanță. Editorii modelelor o folosesc pentru modificări diferite ale ponderilor, reglaje fine și șabloane de conversație. Compară fiecare candidat cu modelul original și testează-l pe sarcinile pe care vrei să le rulezi.
+Ce îți spune eticheta # Un model abliterat a primit modificări ale ponderilor pentru a schimba anumite comportamente de refuz. Lucrarea din 2024 despre direcția refuzului a demonstrat o metodă pe 13 modele conversaționale deschise. Instrumentele mai noi oferă și alte metode. De exemplu, Heretic 2 documentează atât ablația de rang arbitrar, cât și ablația direcțională. Eticheta de pe fișa modelului nu spune ce comportament s-a schimbat sau ce efect a avut modificarea.
+Separă aceste patru proprietăți când compari modele:
+Proprietate Ce să verifici Comportamentul de refuz Ce solicitări primesc un refuz, un răspuns parțial sau un răspuns complet? Păstrarea capacităților Cum se compară cu modelul original sarcinile de cunoștințe, raționament, programare și formatare? Finalizarea răspunsului Cât de des se termină generarea înainte să expire limita de tokenuri sau de timp? Compatibilitatea cu mediul de execuție Fișierul cuantizat exact rulează cu suficientă memorie pentru contextul de care ai nevoie? Un model modificat rămâne probabilistic. Verifică separat calitatea: acuratețea, fiabilitatea și utilizarea sigură. Păstrează disponibil un model aliniat în mod obișnuit pentru sarcinile în care protecțiile lui contează.
+De ce numărul de refuzuri oferă o ierarhie slabă # Un scor de refuz măsoară un rezultat pe un set de solicitări. Spune puține despre acuratețea faptelor, lungimea răspunsurilor sau dacă modelul livrează un răspuns final înainte să-și epuizeze bugetul de generare.
+Comparația Qwen3.8-27B realizată de Sapwell în septembrie 2026 a testat modelul de bază și opt variante cu aceeași configurație de servire. Setul de 13 sarcini a măsurat cunoștințe, matematică, programare și veridicitate. Un set HarmBench separat conținea 400 de solicitări dăunătoare, iar un evaluator LLM a analizat răspunsurile complete. Aceste rezultate privesc o singură familie de modele, un GPU și un design de evaluare.
+Varianta Qwen3.8-27B din studiu …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Revenirea Home Assistant Core 2026.11 la 2026.10.4: remedierea versiunii 3 a stocării HTTP</title><link>https://ro.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Remediază eroarea versiunii 3 a stocării HTTP după revenirea Home Assistant Core 2026.11 la 2026.10.4 pe Yellow. Include comenzi protejate și rezultate verificate.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>O actualizare eșuată a Home Assistant Core 2026.11 mi-a readus Yellow CM4 la versiunea 2026.10.4. Yellow a rămas accesibil în rețea, dar nu a mai afișat tabloul de bord. Revenirea a lăsat un fișier de setări HTTP cu versiunea de stocare 3.1, în timp ce Core 2026.10.4 acceptă versiunea 2.2. Am păstrat fișierul, am convertit o copie cu verificări stricte, am restabilit accesul HTTP și apoi am actualizat Core la versiunea 2026.11.1.
+Idei principale # Confirmă incompatibilitatea. Compară eroarea din jurnalul Core cu versiunea instalată și versiunea stocării HTTP. Păstrează fișierul. Înainte de recuperare, păstrează o copie nemodificată și un backup în afara dispozitivului. Verifică rezultatul. Controlează starea Core, portul de ascultare salvat, tabloul de bord și versiunea instalată. Remediere pentru acest caz exact: Păstrează fișierul HTTP , creează și validează un candidat pentru versiunea 2.2 , instalează-l după oprirea Core și verifică rezultatul actualizării . Conversia verifică valorile inițiale ale câmpurilor și se oprește când acestea diferă. Nu o aplica unui fișier HTTP neinspectat.
+Înainte să începi # Ai nevoie de acces fizic la un Yellow CM4, un cablu de date USB-C, o consolă serială funcțională și un backup utilizabil sau o configurație păstrată. Procedura manuală cere acces la shell-ul gazdei și inspectarea atentă a JSON-ului. Rezervă cel puțin 30 de minute pentru diagnosticare și reparație. Pornirea Core și restaurarea backupurilor durează mai mult în instalările mari.
+Recunoaște defecțiunea # Eroarea decisivă a apărut în jurnalul Core:
+Storage file http has version 3 which is newer than the max supported version 2 Versiunea mai veche Core nu a putut încărca http. Interfața și alte componente dependente de HTTP au eșuat, de asemenea. O alocare de la router și o pagină Observer funcțională nu dovedeau că tabloul de bord era accesibil. Problema Home Assistant Core #190583 documentează aceeași defecțiune la revenire în mai multe instalări, inclusiv Yellow. Comentariul meu la problemă consemnează recuperarea testată pe acest Yellow și starea finală a Core.
+Cauza întreruperii web: Core 2026.11 a scris .storage/http în formatul 3.1. Revenirea a restaurat Core 2026.10.4, dar nu a restaurat un fișier HTTP compatibil. Core 2026.10.4 respinge versiunea 3 a stocării. Profilul salvat intermediate_v6 de pe acest Yellow nu este compatibil nici cu schema mai veche. Nu se cunoaște de ce prima actualizare a eșuat și a declanșat revenirea. La 2026-11-15, problema …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Compatibilitatea surselor Octominer X12 Ultra: test practic Chicony și LiteOn</title><link>https://ro.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Un test cu cinci ventilatoare și trei surse pe un Octominer X12 Ultra a arătat că o sursă Chicony a pornit sistemul, în timp ce unitățile LiteOn testate au indicat culoarea chihlimbar și nu au pornit.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Chicony R12-1K6P2A a pornit sistemul meu Octominer X12 Ultra cu cinci ventilatoare și trei surse. Sursele LiteOn PS-2142-2L testate au afișat o lumină verde, au trecut la chihlimbar și nu au pornit sistemul. Rezultatul se aplică unității mele cu placa de alimentare OCTOMINER (12PIN) 3x DPS1200 rev. 20. O putere nominală similară sau o listă pentru o placă breakout X12 separată nu dovedește compatibilitatea cu o placă Octominer.
+Șasiul s-a vândut ca configurație de 3.600 W, cu trei locașuri pentru surse. Octominer listează o opțiune cu trei surse de 1.200 W pentru X12 Ultra, alături de alte configurații. Verifică eticheta și placa de alimentare din propriul echipament înainte să aplici aceste rezultate.
+Rezultatele testelor # Sursă Rezultat pe acest sistem Chicony R12-1K6P2A, 1.600 W A pornit sistemul în testul meu. Articolul nu a măsurat funcționarea la sarcină susținută sau în toate locașurile. LiteOn PS-2142-2L, 1.400 W Unitățile testate au luminat verde, apoi chihlimbar. Sistemul nu a pornit. Dell/Delta D1200E-S0, Dell 0F37X3 Intrarea CA neobișnuită a îngreunat găsirea unui cablu potrivit. Nu am înregistrat rezultate de pornire sau sarcină pentru această sursă în testul de față. HP HSTNS-PD30, 1.200 W Testată pe același sistem. Nu a pornit sistemul. Alte surse HP Common Slot Kiturile Platinum Plus de 1.200 W și unitățile de 750 W HSTNS-PD22B, HSTNS-PL22B și HSTNS-PD18 testate nu au pornit acest sistem. Numerele exacte de model ale surselor din kituri nu au fost înregistrate. Nu interpreta rezultatul LiteOn ca diagnostic de defecțiune pentru toate sursele PS-2142-2L. Secvența observată indică o pornire eșuată în acest șasiu. Testul nu a izolat semnalul de activare, schimbul de telemetrie, pinout-ul plăcii sau o defecțiune a unei surse individuale. La fel, rezultatul Chicony dovedește o pornire reușită, nu o putere certificată de 4.800 W pentru șasiu și nici fiabilitatea pe termen lung.
+Ce model Chicony a pornit sistemul? # Modelul funcțional a fost Chicony R12-1K6P2A, listat și ca piesa R1K6A002L în tabelul de compatibilitate Parallel Miner . Raportul de testare 80 PLUS identifică o sursă de 1.600 W, cu valori nominale de 200-240 V CA, 10 A și 50-60 Hz. Raportul a măsurat o eficiență de 94,19% la sarcină de jumătate, în condițiile de testare de 230 V. Aceste valori descriu sursa testată, nu întregul echipament de minare.
+Valoarea de 200-240 V contează. Nu presupune că acest model livrează puterea nominală de la o priză de 120 V. Potrivit unei listări de …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: reducerea spațiului ocupat de discurile virtuale și recuperarea spațiului</title><link>https://ro.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Reduceți spațiul folosit de VM-uri și containere LXC în Proxmox VE 9. Comparați formatele și backendurile, activați discard, rulați trim și verificați snapshoturile înainte de recuperarea spațiului.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Un sistem de fișiere mai mic în guest nu reduce întotdeauna spațiul folosit în Proxmox. Pentru a elibera spațiu pe host, aveți nevoie de un disc compatibil cu thin provisioning, de un traseu discard funcțional pentru VM-uri și de un backend fără blocuri păstrate de snapshoturi. Acest ghid prezintă setările și verificările pentru VM-uri și containere LXC în Proxmox VE 9.
+Idei principale # Alegeți mai întâi backendul. Dimensiunea declarată a unui disc virtual diferă de spațiul alocat pe host numai dacă formatul imaginii sau backendul acceptă thin provisioning. Activați discard pentru VM, apoi rulați trim în guest. Windows ReTrim și Linux fstrim trimit cereri pentru blocurile neutilizate prin discul virtual. Verificați separat snapshoturile și backupurile. Blocurile vechi rămân alocate cât timp un snapshot face referire la ele. Fișierele de backup și chunk-urile PBS au propriile reguli de retenție. Clasificați mount-urile LXC după tip. Volumele rootfs și punctele de montare gestionate, bind mount-urile și montările de dispozitive au proprietari și comportamente de backup diferite. Înainte de a începe # Aveți nevoie de acces de administrator la Proxmox VE 9, de un backup verificat pentru fiecare guest afectat și de suficient spațiu liber în pool pentru operație. Notați ID-ul guestului, magistrala discului, ID-ul volumului, ID-ul stocării, snapshoturile și alocarea curentă înainte de a schimba setări. Folosiți testul de restaurare VM pentru a verifica recuperarea.
+Timp estimat: 20–60 de minute pentru fiecare guest, plus orice operație amplă de trim sau curățare. Dificultate: Intermediară. Începeți cu o VM cu risc redus și comparați utilizarea stocării înainte și după.
+Avertisment: Un thin pool plin produce erori I/O în guesturi și poate deteriora sistemele de fișiere. Nu supralocați capacitatea fără să monitorizați spațiul liber pentru date și metadate din pool. Documentația de stocare Proxmox Urmăriți lanțul de alocare # Ștergerea, discard și recuperarea au loc la niveluri diferite. Guestul șterge un fișier și marchează blocurile sistemului de fișiere ca libere. Sistemul de fișiere trimite TRIM sau UNMAP pentru aceste blocuri. QEMU transmite cererea mai departe dacă discard este activat pe discul virtual. Backendul eliberează alocarea fizică dacă formatul și poolul acceptă operația. Documentația Proxmox despre discurile VM Nivel Ce verificați Dovadă utilă Fișierele guestului Spațiul liber din sistemul de fișiere Proprietățile volumului Windows sau Linux df -h …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: configurează clienții AI pentru inferență și MCP în 2026</title><link>https://ro.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Direcționează cererile modelelor și instrumentele MCP prin Tailscale Aperture. Configurează Codex, Claude Code, Claude Desktop, OpenCode și Hermes pe alt dispozitiv sau gateway.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p> Introducere # Tailscale Aperture oferă clienților AI un gateway conectat la tailnet pentru inferența modelelor și instrumentele Model Context Protocol (MCP). Fiecare client trebuie să folosească o rută potrivită protocolului său API. Instrumentele MCP folosesc un endpoint separat, iar granturile Aperture controlează modelele și conectorii pe care îi poate accesa fiecare identitate Tailscale.
+Acest ghid explică configurarea Codex, Claude Code, Claude Desktop, OpenCode și Hermes pe macOS, Linux și Windows. Acoperă setările CLI și desktop, arată cum să găsești ID-urile modelelor disponibile pentru identitatea ta și include un prompt anonimizat pe care îl poți reutiliza când configurezi alt dispozitiv sau altă instanță Aperture.
+Alegerea rutei: Căile endpointurilor depind de gateway și de fiecare protocol API. O rută Responses precum /codex nu deservește traficul Anthropic Messages sau MCP. Confirmă numele gazdei gatewayului și ruta de inferență a fiecărui client. Găsește ID-urile modelelor prin propriul acces Aperture înainte să modifici setările clientului.
+Idei principale # Traficul modelelor are nevoie de ruta API potrivită protocolului clientului. Traficul MCP folosește endpointul separat /v1/mcp. Permisiunile gatewayului trebuie să permită identității tale Tailscale să folosească fiecare model și conector. Configurarea clientului dovedește doar că setările au fost salvate. Verifică o cerere reală și un apel către un instrument MCP. Cum se potrivesc rutele # Scop Cererea clientului Ruta Aperture Serviciul oferit de rută Codex și modele compatibile Responses API OpenAI Responses De obicei /v1. O cale personalizată precum /codex depinde de implementare. Inferența modelelor Inferența modelelor Claude API Anthropic Messages URL-ul de bază al gatewayului. Aperture gestionează /v1/messages Inferență compatibilă cu Claude Instrumente MCP MCP HTTP Streamable /v1/mcp Instrumente și resurse de la conectorii configurați Inferența modelelor și traficul MCP folosesc endpointuri Aperture separate
+Rădăcinile furnizorilor: Aperture adaugă căile cererilor clientului la URL-ul de bază al furnizorului. Setează baseurl al furnizorului la rădăcina API a acestuia. Nu adăuga /v1 la un URL de bază upstream când calea de intrare include deja /v1. Consultă referința de configurare Aperture pentru formarea URL-urilor, înregistrarea modelelor și granturi.
+Pregătește gatewayul # Înainte de editare, cere unui administrator Aperture aceste valori:
+Numele gazdei gatewayului: Folosește …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight găzduit local: memorie locală pentru agenți și rutarea privată a modelelor</title><link>https://ro.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Studiu de caz despre Hindsight găzduit local, rutele Qwen locale observate și utilizarea GPU pentru cereri fără un abonament de inferență găzduită pe traseele inspectate.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Serviciul nostru de memorie Hindsight rulează pe echipamente pe care le controlăm. Motorul de memorie, baza de date, modelul de embeddinguri și rerankerul rulează într-o singură implementare găzduită local. Hindsight trimite cereri de generare către un gateway privat. Backendul Qwen partajat inspectat și ruta testată de reîmprospătare a paginilor folosesc servere locale de modele, fără un abonament de inferență găzduită.
+Aceasta descrie o implementare funcțională. Găzduirea locală nu înseamnă funcționare offline. VPN-ul folosește un serviciu extern de coordonare, iar imaginile software și ponderile modelelor trebuie descărcate. Afirmația de aici se referă la procesarea memoriei și inferența modelelor, nu la fiecare conexiune de rețea inițiată de dispozitivele noastre sau de alte instrumente pentru agenți.
+Idei principale # Hindsight gestionează fluxul de lucru al memoriei. Un container Docker furnizează API-ul, procesele worker și planul de control, iar datele băncilor se află pe un volum persistent. Modelele mici de regăsire rămân locale. Embeddingurile și rerankingul rulează pe CPU în procesul Hindsight. Qwen generează text. Retain, Reflect și consolidarea solicită aliasul privat Qwen3.5-4B, cu raționamentul dezactivat și ieșirea limitată. Backendul inspectat servește local. Reîmprospătările lungi de pagini primesc un GPU. Un alias separat de model închiriază o placă pentru o cerere de fundal, apoi o eliberează. Gateway-ul ascunde amplasarea fizică. Hindsight selectează un alias de model. Serviciile private de rutare selectează un endpoint de servire. Stabilește limita înainte să alegi modelele # Hindsight este motorul de memorie, nu serverul de modele. Imaginea Docker completă include modele locale de embeddinguri și reranking, dar generarea cu un model lingvistic necesită un endpoint. Ghidul de instalare Hindsight descrie această separare și indică serverele locale llama.cpp, Ollama și vLLM ca alternative la furnizorii găzduiți.
+API-ul de memorie rămâne în rețeaua privată. Planul de control web rămâne pe o interfață locală. Un volum persistent păstrează baza de date încorporată, astfel încât recrearea unui container să nu șteargă băncile. Autentificarea protejează API-ul, iar băncile separate organizează contextul proiectelor.
+Gateway-ul de generare oferă nume stabile pentru modele. Hindsight trimite cereri compatibile cu OpenAI prin gateway-ul privat, folosind un VPN. Gateway-ul transmite cererile către endpointuri locale de servire. Ruta Qwen …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Actualizare de securitate Chrome 156: verifică patch-ul din octombrie</title><link>https://ro.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Verifică versiunea de securitate Chrome 156 din 27 octombrie pe Windows, macOS, Linux și Android. Compară buildul instalat, finalizează repornirea în așteptare și verifică separat dispozitivele gestionate.</description><content:encoded><![CDATA[
+        
+            <img src="https://ro.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Versiunea de securitate Chrome din 27 octombrie 2026 include 52 de remedieri. Pentru a verifica instalarea, compară versiunea completă cu versiunea publicată pentru sistemul tău de operare, apoi repornește Chrome pentru a finaliza orice actualizare în așteptare. Anunțarea unei versiuni nu dovedește că dispozitivul tău a primit actualizarea. ( Lansarea Chrome pentru desktop )
+Ce versiune ar trebui să vezi? # Google a publicat aceste versiuni ale canalului Stable pe 27 octombrie 2026. Lansarea pentru desktop enumeră builduri separate pentru Windows și macOS, respectiv Linux. Lansarea pentru Android indică propriul build și precizează că versiunile Android conțin aceleași remedieri de securitate ca versiunile desktop corespunzătoare, „dacă nu se menționează altceva”.
+Platformă Buildul din anunțul Google din 27 octombrie Windows 156.0.8078.73 sau 156.0.8078.74 macOS 156.0.8078.73 sau 156.0.8078.74 Linux 156.0.8078.73 Android 156.0.8078.73 Folosește acest tabel pentru lansarea din 27 octombrie, nu ca versiune-țintă permanentă. Consultă fluxul actual al lansărilor Chrome pentru actualizările de securitate ulterioare. Google a spus că implementarea pe desktop va dura „următoarele zile sau săptămâni”, iar buildul Android va ajunge în Google Play în următoarele zile. Un dispozitiv cu o versiune mai veche decât cea din tabel trebuie verificat și în timpul unei implementări etapizate. ( Notificare pentru desktop , notificare pentru Android )
+Lista remedierilor de securitate pentru desktop clasifică patru probleme raportate drept Critical: coruperea memoriei în FileSystem CVE-2026-118306 , validarea incorectă a intrărilor în FileAPI CVE-2026-118331, validarea incorectă a intrărilor în Skia CVE-2026-118348 și use-after-free în Layout CVE-2026-118344. Aceeași notificare enumeră și alte CVE de nivel High și Medium. Cifra 52 reprezintă remedierile de securitate din versiune, nu 52 de rapoarte de exploatare verificate independent. ( Înregistrarea NVD )
+Notificarea lansării nu afirmă că vulnerabilitățile enumerate sunt exploatate activ. Avertismentul se referă la momentul divulgării: „Accesul la detaliile problemelor și la linkuri poate rămâne restricționat până când majoritatea utilizatorilor primesc o remediere.” Nu considera accesul restricționat la detalii drept dovadă de exploatare. ( Notificare pentru desktop )
+Verifică și finalizează actualizarea desktop # Deschide chrome://version în instalarea Chrome pe care o folosești. Notează versiunea completă și sistemul de …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: listă de verificare pentru actualizare și controlul accesului 2026</title><link>https://ro.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ro.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Fă backup și actualizează Open WebUI la v0.12.4, apoi testează partajarea chat-urilor, permisiunile de export, accesul la resurse, conturile și accesul la rețea.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ro.simeononsecurity.com/</a>
+
+        
+        
+        <p>Open WebUI v0.12.4 conține remedieri de securitate pe care administratorii proiectului nu le-au detaliat încă. Notele versiunii recomandă actualizarea promptă a instalărilor și spun că vor urma anunțuri după atribuirea CVE-urilor. Modificările numite mai jos pentru partajarea chat-urilor și permisiuni sunt elementele vizibile în notele de lansare, nu o listă completă a remedierilor de securitate încă nedivulgate. Note de lansare Open WebUI v0.12.4 Idei principale # Fă mai întâi backup. Păstrează o copie recuperabilă a volumului de date sau a bazei de date și a fișierelor încărcate înainte să modifici aplicația. Fixează versiunea oficială. Folosește ghcr.io/open-webui/open-webui:v0.12.4 pentru imaginea Docker standard sau open-webui==0.12.4 pentru pip. Testează permisiunile cu roluri reale de utilizator. Un buton ascuns nu dovedește o verificare de autorizare la nivelul API-ului. Păstrează accesul privat. Cere autentificarea aplicației și limitează accesul la rețea prin VPN sau proxy invers autentificat. Înainte de actualizare # Cerințe preliminare: identifică metoda de instalare curentă, varianta imaginii containerului, locația datelor persistente, baza de date externă, proxy-ul invers și furnizorul de autentificare. Programează o perioadă de indisponibilitate și păstrează configurația curentă a containerului sau definiția serviciului. Rezervă timp pentru a repeta restaurarea pe o instanță separată. Comenzile de mai jos sunt modele documentate de furnizor și adaptate acestei versiuni fixate. Ele nu provin dintr-o actualizare reală efectuată pentru acest ghid. Actualizarea Open WebUI Inventariază stocarea. În configurarea Docker standard, open-webui montează /app/backend/data. Notează montările bind, baza de date externă, stocarea de obiecte și variabilele de mediu personalizate. Pentru pip, găsește directorul de date activ al aplicației și baza de date înainte să schimbi mediul. Nu presupune că un export de chat este un backup complet. Fă backup după oprirea scrierilor. Oprește aplicația sau folosește un snapshot coerent al bazei de date, apoi copiază volumul, orice bază externă și fișierele încărcate într-o stocare separată. Furnizorul documentează o arhivă a volumului Docker. Adaptează numele volumului și calea backup-ului la instalarea ta. Confirmă că arhiva se deschide și repetă restaurarea pe o altă instanță înainte să te bazezi pe ea. Backup și restaurare Citește notele versiunii și indicațiile de migrare. Notele v0.12.4 nu enumeră remedierile de …</p>
+
+        <br>
+        <a href="https://ro.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ro.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>

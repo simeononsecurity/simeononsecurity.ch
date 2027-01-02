@@ -1,4 +1,0 @@
-{{- .EnableAllLanguages -}}
-{{- range index hugo.Data.course_archive_terms .Site.Language.Lang -}}
-  {{- $.AddPage (dict "kind" "term" "path" .path "title" .title "url" .url) -}}
-{{- end -}}
